@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mechwarrior/windows/mechwarriorcharactergenerator.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mechwarrior_windows_mechwarriorcharactergener_20261218.zip
+TITLE: mechwarriorcharactergenerator.zip
+
+ZIP archive with 4 entries:
+  mechwarriorcharactergenerator/ (0 bytes)
+  mechwarriorcharactergenerator/setup.exe (139776 bytes)
+  mechwarriorcharactergenerator/SETUP.LST (4659 bytes)
+  mechwarriorcharactergenerator/warrior.cab (1555713 bytes)

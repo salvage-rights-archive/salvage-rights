@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/factions/mercenaries/rhondas_ireegulars.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_factions_mercenaries_rhondas_ireegulars_zip_20261218.zip
+TITLE: rhondas_ireegulars.zip
+
+ZIP archive with 1 entries:
+  rhondas_ireegulars.txt (42197 bytes)

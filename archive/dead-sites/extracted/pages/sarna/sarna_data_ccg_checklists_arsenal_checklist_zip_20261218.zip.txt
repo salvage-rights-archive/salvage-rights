@@ -1,0 +1,80 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/arsenal_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_arsenal_checklist_zip_20261218.zip
+TITLE: arsenal_checklist.zip
+
+ZIP archive with 1 entries:
+  arsenal_checklist.txt (12431 bytes)
+
+--- Preview: arsenal_checklist.txt ---
+Name                               Type                                                  Artist                Rarity
+Advanced Manufacturing Techniques  Command * Resource                                    Kevin McCann          C
+Airdropped Supplies                Command                                               Colin MacNeil         R
+Bandersnatch                       Mech * Inner Sphere                                   Kelly D. Krantz       U
+Battle Armor Squad                 Battle Armor * Inner Sphere                           Mike Raabe            C
+Behemoth (Flamer Variant)          Vehicle * Inner Sphere * Davion * Steiner             Christina Wald        U
+Berserk Elemental Point            Battle Armor * Clan                                   Thomas M. Baxa        U
+Black Hawk S                       Mech * Omni * Clan                                    Clint Langley         U
+Black Lanner A                     Mech * Omni * Clan * Jade Falcon                      Sam Wood              C
+Blitzkrieg Elemental Point         Battle Armor * Clan                                   Tom Kyffin            U
+Bulldog                            Vehicle * Inner Sphere                                Tom Wänerstrand       C
+Bulldog (AC/2 Variant)             Vehicle * Inner Sphere                                Tom Wänerstrand       C
+Bulldog (LRM Variant)              Vehicle * Inner Sphere                                Tom Wänerstrand       C
+Burke                              Vehicle * Inner Sphere                                Mike Raabe            U
+Carpet Bombing                     Mission                                               Franz Vohwinkel       C
+Castle Defense                     Mission * Inner Sphere                                David Seeley          C
+Cauldron-Born Prime                Mech * Omni * Clan                                    Patrick Beel          C
+Cavalry                            Vehicle * Inner Sphere                                David Seeley          C
+Chameleon                          Mech * Inner Sphere                                   Kevin McCann          U
+Chaos March Veteran                Command * Inner Sphere * Liao * Marik                 David Seeley          U
+Combat Drop                        Command                                               Clint Langley         U
+Command Circuit                    Command                                               Doug Chaffee          R
+Coordinator Theodore Kurita        Command * Unique * Inner Sphere * Kurita              Zina Saunders         R
+Covert Elemental Point             Battle Armor * Clan                                   Kevin McCann          U
+Cyrano                             Vehicle * Inner Sphere                                Simon Harrison        R
+Daishi S                           Mech * Omni * Clan * Smoke Jaguar                     Joel Biske            U
+Dan Allard                         Command * Unique * Mercenary * Inner Sphere           D. Alexander Gregory  R
+Defensive Embankment               Command * Enhancement * Terrain                       Tom Kyffin            U
+Demolisher                         Vehicle * Inner Sphere                                Tom Kyffin            C
+Demon                              Vehicle * Inner Sphere                                Chippy                U
+Desert Wasteland                   Command * Enhancement * Terrain                       Hannibal King         C
+Diamond Willís                     Command                                               D. Alexander Gregory  R
+Doc Trevena                        Command * Unique * Inner Sphere * Steiner             Tony Roberts          R
+Elizabeth OíBannon                 Command * Unique * Inner Sphere                       Sam Wood              R
+Enhanced IR Sensors                Command * Enhancement                                 Christina Wald        U
+Ferro-Fibrous Upgrade              Command * Enhancement                                 Janet Aulisio         C
+Final Push                         Mission * Inner Sphere                                Hannibal King         U
+Fire Falcon A                      Mech * Omni * Clan * Jade Falcon                      Franz Vohwinkel       R
+Fire Falcon C                      Mech * Omni * Clan * Jade Falcon                      Franz Vohwinkel       U
+Fire Falcon Prime                  Mech * Omni * Clan                                    Franz Vohwinkel       C
+Fire From Cover                    Mission                                               Clint Langley         C
+Front-Loaded Supply Lines          Mission                                               Simon Gurr            C
+Galleon-3058                       Vehicle * Inner Sphere                                Kevin McCann          U
+Grendel D                          Mech * Omni * Clan * Smoke Jaguar                     Andrew J. Hepworth    C
+Grizzly                            Mech * Clan * Ghost Bear                              David Seeley          C
+Hanse Davionís Legacy              Command * Unique * Legacy * Inner Sphere * Davion     Zina Saunders         R
+Holovid Frameup                    Command * Subterfuge * Inner Sphere * Liao * Steiner  Liz Danforth          R
+Hot-Loaded LRMs                    Command * Enhancement * Inner Sphere                  Charles Gillespie     U
+J. Edgar (MG Variant)              Vehicle * Inner Sphere                                Charles Gillespie     C
+Jade Monkey                        Command * Enhancement * Inner Sphere                  Janine Johnston       R
+Janos Marikís Legacy               Command * Unique * Legacy * Inner Sphere * Marik      Janine Johnston       R
+Jerrard Cranston                   Command * Unique * Inner Sphere * Davion              Janet Hamlin          R
+Jump Troops                        Command * Inner Sphere                                Jock                  C
+Katrina Steinerís Legacy           Command * Unique * Legacy * Inner Sphere * Steiner    Liz Danforth          R
+Keith Smith                        Command * Unique * Inner Sphere * Davion * St. Ives   Douglas Shuler        R
+Kodiak                             Mech * Clan * Ghost Bear                              Sam Wood              R
+Lightning                          Vehicle * Inner Sphere                                Jock                  R
+Linebacker C                       Mech * Omni * Clan * Wolf                             Kevin McCann          C
+Mad Cat Pryde                      Mech * Omni * Clan * Jade Falcon                      Hannibal King         R
+Mad Cat S                          Mech * Omni * Clan * Wolf                             Hannibal King         U
+Magi                               Vehicle * Inner Sphere                                David Seeley          R
+Maximillian Liaoís Legacy          Command * Unique * Legacy * Inner Sphere * Liao       Janet Aulisio         R
+Mech Recall                        Command * Subterfuge * Inner Sphere * Liao            John Matson           R
+MechWarrior Peter                  Command * Unique * Clan * Wolf                        William Simpson       U
+Nice Grouping                      Mission                                               Tony Roberts          U
+Night Gyr C                        Mech * Omni * Clan * Jade Falcon * Smoke Jaguar       Colin MacNeil         C
+Nightshade                         Vehicle * Inner Sphere                                Dermot Power          R
+Nobori-nin C                       Mech * Omni * Clan                                    Dermot Power          C
+Ontos (LRM Variant)                Vehicle * Inner Sphere                                Mark Poole            R
+Ontos-3058                         Vehicle * Inner Sphere                                Mark Poole            C
+Partisan-3058  

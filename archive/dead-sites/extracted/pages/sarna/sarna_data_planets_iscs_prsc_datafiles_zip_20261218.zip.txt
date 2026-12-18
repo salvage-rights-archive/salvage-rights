@@ -1,0 +1,24 @@
+SOURCE: https://www.sarna.net/files/download/data/planets/iscs/prsc_datafiles.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_planets_iscs_prsc_datafiles_zip_20261218.zip
+TITLE: prsc_datafiles.zip
+
+ZIP archive with 18 entries:
+  prsc 2575.dat (60448 bytes)
+  prsc 2575.xls (235520 bytes)
+  prsc 2750.dat (60464 bytes)
+  prsc 2750.xls (235520 bytes)
+  prsc 3025.dat (60032 bytes)
+  prsc 3025.xls (235520 bytes)
+  prsc 3030.dat (60045 bytes)
+  prsc 3030.xls (235520 bytes)
+  prsc 3040.dat (60106 bytes)
+  prsc 3040.xls (235520 bytes)
+  prsc 3052.dat (60177 bytes)
+  prsc 3052.xls (235520 bytes)
+  prsc 3057.dat (60237 bytes)
+  prsc 3057.xls (235520 bytes)
+  prsc 3062.dat (60147 bytes)
+  prsc 3062.xls (235520 bytes)
+  prsc all eras.dat (110555 bytes)
+  prsc all eras.xls (453120 bytes)

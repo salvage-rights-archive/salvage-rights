@@ -1,0 +1,26 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/c_m_hit_n_run_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_c_m_hit_n_run_20261218.zip
+TITLE: c_m_hit_n_run_v1.zip
+
+ZIP archive with 2 entries:
+  HITnRUN.dpk (134553 bytes)
+  HITnRUN.txt (399 bytes)
+
+--- Preview: HITnRUN.txt ---
+Author: Mechcom
+Email: nkyb@wcoil.com
+Mission Title: HITnRUN
+Mission Description: Destroy enemy orbital guns and protect your own
+Planet: Cermak
+Multi-player
+Mission objective: Destroy enemy orbital guns
+Mission settings: Small Artillery 0
+Sensor Probes 0
+Time Limit: 20:00 minutes
+Camera Drones 0
+Large Artillery 0
+Resource Points: 350000
+Drop Weight 700 tons
+Tech Base: your choice
+

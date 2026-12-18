@@ -1,0 +1,91 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_therock1_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_therock1_v1_zip_20261218.zip
+TITLE: pa_s_therock1_v1.zip
+
+ZIP archive with 2 entries:
+  TheRock1.dpk (197308 bytes)
+  TheRock1.txt (3682 bytes)
+
+--- Preview: TheRock1.txt ---
+Author: Bravo6
+
+E-mail: edpearce@dropshipcommand.com
+
+Title: The Rock 1
+
+Mission Description: This is a recon in force with destruction of command and control.
+
+
+Planet: Port Arthur  
+ 
+
+Primary objectives:  
+1. Destroy San Jose City Hall
+2. Destroy the Clan Headquarters Topside
+3. Move to the extraction point.
+
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 600000
+                  Drop limit: 500
+                  Tech. Base: Clan
+		  Hacks: Swabb patch
+		  Dificulty level: Regular-Veteran 
+
+
+Briefing:
+
+This mission will bring glory to the Lizard Clan. I had to eliminate all support in order to 
+out bid my opponent. You will drop with less than a binary but you have sufficient RP and 
+Tonnage to take the best mechs and pilots you can find.
+
+This mission is a recon in force that includes destruction of command and control in this sector. 
+
+You must recon as much of this part of the island as you can prior to departure. Speed is not an 
+issue so you are free to emphasis armor over swiftness.
+
+The enemy intends to field eight lances in this sector.  Two of the lances are assault and heavy 
+mechs. The other lances are a mixture of medium and heavy mechs with a few scout mechs.
+
+This island fortress, called The Rock by the local garrison, has a number of artillery positions 
+each having a variety of turrets.
+
+We have reports of at least two repair bays in the area. You will need them. They are located at 
+Battery Hearn and Geary Point (This is a plus for anyone who knows Corregidor).
+
+
+Author comments: 
+
+This is  my first attempt to copy a location from real life. "The Rock" is taken from it's 
+namesake: Corregidor. I researched the island and found limited maps but what I did find 
+identified the location of every artillery battery, the major roads, the major hills and 
+ravines as well as the tunnel entrances, docks and the airfield. The town of San Jose is
+identified but not the plots. I even put in the parade ground south of mile long barracks.
+
+I put artillery clusters at each location where a battery is on Corregidor. There was some 
+information on the batteries, enough to identify that the batteries were a number of types 
+of weapons systems within each battery. Most batteries had close support from machine gun 
+emplacements.
+
+I placed two lances where mile-long barracks was on Corregidor and placed 
+a headquarters complex where the base hospital was. There are other facilities that are not 
+identified. I placed a lance at each of those facilities. One map showed houses around the 
+hospital and parade ground. This is similar to bases where I've been stationed so I added 
+them as well. I duplicated the topography as much as I could but found that I was unable 
+to reflect the detail as much as I wished. The defenders had an extensive rail system that
+I was unable to represent. 
+
+I tried to duplicate the real island as much as possible. The only additions I made were a 
+small base at Geary Pt. and a lance pad and mechwarrior barracks near Engineer's Dock. I 
+added a creek and a couple bridges for effect as well.
+ 
+I tried to come as close as possible to scale. To do that I had to divide the island into 
+separate maps. This map is the "Head" of The Rock. The next mission will be located on the 
+"Tail" of the rock. The tail has the air field and Navy Radio Intercept Tunnel plus other 
+facilities. I had to pivot the island to fit it on the map. The Island's North is Northwest 
+on the map.

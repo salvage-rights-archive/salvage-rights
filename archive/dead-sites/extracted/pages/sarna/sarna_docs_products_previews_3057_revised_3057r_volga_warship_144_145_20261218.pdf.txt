@@ -1,0 +1,112 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3057_revised/3057r_volga_warship_144-145.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3057_revised_3057r_volga_warship_144_145_20261218.pdf
+TITLE: 3057r_volga_warship_144-145.pdf
+
+VOLGA (TRANSPORT)                                                                                                             144
+
+                                                                  VOLGA (TRANSPORT)                                                    Weapons:               Capital Attack Values (Standard)
+
+                                                                                                                                       Arc (Heat)Type      Short Medium Long Extreme Class
+
+                                                                  Tech: Star League (2750)/Clan                                        Nose (266 Heat-SL, 274 Heat-Clan)
+                                                                  Introduced: 2709
+                                                                  Mass: 780,000 tons                                                   2 NAC/20 (200 rounds) 40 40            40  -- Capital AC
+                                                                  Length: 715 meters
+                                                                  Sail Diameter: 1,205 meters                                          1 NL45              5               5  5   5 Capital Laser
+                                                                  Fuel: 1,900 tons (4,750)
+                                                                  Tons/Burn-day: 39.52                                                 [Clan]
+                                                                  Safe Thrust: 2
+                                                                  Maximum Thrust: 3                                                    4 ER Large Lasers , 7 (68) 7 (68) 4 (40) 4 (40) Laser
+                                                                  Sail Integrity: 4
+                                                                  KF Drive Integrity: 16                                               4 ER Medium Lasers
+                                                                  Heat Sinks: 477 (954)
+                                                                  Structural Integrity: 75                                             4 Med. Pulse Lasers 3 (28) 3 (28) --       -- Pulse Laser
+                                                                  Battle Value: 53,948 [SL], 58,630
+                                                                                                                                       [SL]
+
+                                                                                                                                       4 ER Large Laser, 5 (52) 3 (32) 3 (32) --    Laser
+
+                                                                                                                                       4 Medium Lasers
+
+                                                                                                                                       4 Med. Pulse Lasers 2 (24) --          --  -- Pulse Laser
+
+                                                                                                                                       FL/FR (330 Heat-SL, 338 Heat-Clan)
+
+                                                                                                                                       2 NAC/30 (266 rounds) 60 60            60  -- Capital AC
+
+                                                                                                                                       1 NL45              5               5  5   5 Capital Laser
+
+      In 2703, the SLDF commissioned Eaton AeroSpace to                                              [Clan]                            [Clan]
+produce an armored cargo transport vessel in an effort to
+ensure a steady source of supplies to SLDF bases, particularly                                                                         4 ER Large Lasers , 7 (68) 7 (68) 4 (40) 4 (40) Laser
+in the Periphery states. Using the hull of a mothballed Quixote-
+class frigate, Eaton produced the Volga-class transport.          Armor                                                                4 ER Medium Lasers
+                                                                        Fore: 120 [SL], 150 [Clan]
+      The small drive of the Quixote, which had proved a serious        Fore-Sides: 106 [SL], 132 [Clan]                               [SL]
+drawback for the frigate, enabled the new transport to carry an         Aft-Sides: 106 [SL], 132 [Clan]
+unusually large amount of cargo--almost 25 percent of the               Aft: 112 [SL], 140 [Clan]                                      4 ER Large Lasers, 5 (52) 3 (32) 3 (32) --   Laser
+vessel's mass. The Volga was well armored for a cargo
+transport as well; the design saw extensive action during the                                                                          4 Medium Lasers
+war to liberate Terra, and more recently during the Clan
+invasion. About two dozen Volgas left the Inner Sphere with the                                                                        LBS/RBS (198 Heat)
+Exodus fleet, so it is not surprising that a number have
+appeared in the fleets of several Clans. Although not present in                                                                       2 NL35              7               7  7   7 Capital Laser
+the initial attack fleets, Volgas began to reappear in the Inner
+Sphere shortly after the Battle of Tukayyid. These vessels have                                                                        1 Heavy N-Gauss
+been used to transport materiel and personnel into the
+occupation zone and transport large amounts of raw materials      Cargo [SL]                                                           (100 rounds)        30 30              30  30 Naval Gauss
+back to the Clan homeworlds.                                            Bay 1: Fighters (6)
+                                                                        Bay 2: Fighters (6)                  2 Doors                   [Clan]
+      The Clans have added a lithium-fusion battery system to           Bay 3: Cargo (213,517 tons)          2 Doors
+the Volga, but apparently have made few other changes to the                                                 1 Door                    4 ER PPC            6 (60) 6 (60) 6 (60) --  PPC
+vessel's basic design. Clan techs have upgraded the Volga's
+computers and life-support system, but such upgrades are                                                                               4 Med. Pulse Lasers 3 (28) 3 (28) --       -- Pulse Laser
+considered part of the routine periodic maintenance performed
+on all classes of naval designs. The Volga's weapons systems                                                                           [SL]
+remain unchanged from their Star League configuration. These
+systems provide superb protection against aerospace fighters,     Cargo [Clan]                                                         4 ER PPC            4 (40) 4 (40) 4 (40) --  PPC
+but are only marginally effective against WarShips. This lack of        Bay 1: Fighters (10)
+firepower, along with a poorly designed coolant system that             Bay 2: Fighters (10)                 2 Doors                   4 Med. Pulse Lasers 2 (24) --          --  -- Pulse Laser
+allows only 45 percent of the systems to operate at any one             Bay 3: Cargo (204,473.5 tons)        2 Doors
+time, resulted in the destruction of more than 200 Volgas during                                             1 Door                    AL/AR (240 Heat)
+the war against the Usurper.
+                                                                                                                                       2 NL45              9               9  9   9 Capital Laser
+
+                                                                                                                                       [Clan]
+
+                                                                  DropShip Capacity: 4                                                 4 ER PPC            6 (60) 6 (60) 6 (60) --  PPC
+                                                                  Grav Decks: 2 (145 and 120 meters diameter)
+                                                                  Escape Pods: 20                                                      4 Large Pulse Lasers 4 (40) 4 (40) 4 (40) -- Pulse Laser
+                                                                  Life Boats: 20
+                                                                  Crew: 47 officers, 200 enlisted/non-rated, 33 gunners, 24 bay        [SL]
+                                                                  personnel [SL], 40 bay personnel [Clan]
+                                                                                                                                       4 ER PPC            4 (40) 4 (40) 4 (40) --  PPC
+
+                                                                                                                                       4 Large Pulse Lasers 4 (36) 4 (36) --      -- Pulse Laser
+
+                                                                                                                                       Aft (196 Heat-SL, 204 Heat-Clan)
+
+                                                                                                                                       2 NAC/20 (200 rounds) 40 40            40  -- Capital AC
+
+                                                                                                                                       [Clan]
+
+                                                                  Ammunition: 400 rounds NAC/20 ammunition (160 tons), 532 rounds      4 ER Large Lasers , 7 (68) 7 (68) 4 (40) 4 (40) Laser
+                                                                  NAC/30 ammunition (425.6 Tons), 200 rounds Heavy N-Gauss
+                                                                  ammunition (100 tons)                                                4 ER Medium Lasers
+
+                                                                                                                                       4 Med. Pulse Lasers 3 (28) 3 (28) --       -- Pulse Laser
+
+                                                                                                                                       [SL]
+
+                                                                  Notes [SL]: Equipped with 1,013 tons of improved ferro-aluminum      4 ER Large Lasers , 5 (52) 3 (32) 3 (32) --  Laser
+                                                                  armor.
+                                                                                                                                       4 Medium Lasers
+
+                                                                                                                                       4 Med. Pulse Lasers 2 (24) --          --  -- Pulse Laser
+
+                                                                  Notes [Clan]: Equipped with 1,099.5 tons of improved ferro-aluminum
+                                                                  armor and lithium-fusion Batteries.
+
+
+VOLGA (TRANSPORT)  CLAN  145

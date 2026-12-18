@@ -1,0 +1,69 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/pm5_playmaker.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_pm5_playmaker_zip_20261218.zip
+TITLE: pm5_playmaker.zip
+
+ZIP archive with 1 entries:
+  pm5_playmaker.txt (1983 bytes)
+
+--- Preview: pm5_playmaker.txt ---
+                          BattleMech Technical Readout
+
+PM5 Playmaker
+
+Mass: 35 tons
+Chassis: Endo Steel
+Power Plant: VOX 280 XL
+Cruising Speed: 86.4 km/h
+Maximum Speed: 129.6 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #9
+
+Type: PM5 Playmaker
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.0
+Engine:               280 XL                              8.0
+   Walking MP:          8
+   Running MP:         12 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         116  FF                             6.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            11               16
+   Center Torso (Rear):                       5
+   R/L Torso:                8               11
+   R/L Torso (Rear):                          5
+   R/L Arm:                  6               12
+   R/L Leg:                  8               15
+
+  BV : 1017   Cost : 6195061
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER PPC                        RA         3       15       7.0
+Streak SRM-2                  LT         1        2       1.5
+Streak SRM-2                  LT         1        2       1.5
+Streak SRM-2                  CT         1        2       1.5
+@Streak SRM-2 (50)            LT         1        0       1.0
+*** ACTUATORS RA RH LA LH 
+*** ES LA1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 LL1 LL1 LT1 LT1 LT1 LT1 
+*** FF RL1 RL1 RA1 RA1 RA1 RA1 RA1 RT1 RT1 RT1 RT1 RT1 RT1 RT1 
+ 
+*** END
+
+

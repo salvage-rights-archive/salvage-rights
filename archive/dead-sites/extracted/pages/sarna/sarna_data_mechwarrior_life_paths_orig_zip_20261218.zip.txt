@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/mechwarrior/life_paths_orig.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mechwarrior_life_paths_orig_zip_20261218.zip
+TITLE: life_paths_orig.zip
+
+ZIP archive with 1 entries:
+  life_paths_orig.doc (138752 bytes)

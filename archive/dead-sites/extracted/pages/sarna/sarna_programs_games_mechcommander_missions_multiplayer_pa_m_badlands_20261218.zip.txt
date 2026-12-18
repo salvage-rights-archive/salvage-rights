@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_badlands_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_badlands_20261218.zip
+TITLE: pa_m_badlands_v1.zip
+
+ZIP archive with 2 entries:
+  BadLands.dpk (216713 bytes)
+  Badlands.txt (703 bytes)
+
+--- Preview: Badlands.txt ---
+Author: Doc Halloween
+
+Email address: dochalloween@hotmail.com	
+
+Mission title: Badlands
+
+Mission description:
+The Badlands; no man's land is where you are being sent. Enough is enough. The dry canyon beds are being used as supply routes for both the Clan and IS troops. We are loosing vital needed supplies daily due to fortifications being built along these routes.
+
+Planet: Port Author
+
+Multiplayer mission
+
+Primary Mission objective:
+Capture the enemy Command Station.
+
+Mission settings:
+Small Artillery: 0
+Sensor Probes: 0
+Time Limit: 0
+Large Artillery: 0
+Resource Points: 600000
+Drop Weight: 800
+ 
+Author comments:
+Will provide comments upon review of my mission by DSC.
+

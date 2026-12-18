@@ -1,0 +1,49 @@
+SOURCE: https://www.sarna.net/files/data/weapons/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_weapons_index_20261218.html
+TITLE: Sarna.net Downloads: data/weapons index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+weapons
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+battlespace_weapons.zip
+|
+7.89 KB |
+928 |
+Battlespace weapons |
+|
+naval_weapons_-_clan.zip
+|
+13.97 KB |
+799 |
+Naval weapons - Clan |
+|
+naval_weapons_-_inner_sphere.zip
+|
+15.49 KB |
+707 |
+Naval weapons - Inner Sphere |
+|
+weapon_stats.zip
+|
+8.05 KB |
+1,907 |
+Weapon stats |

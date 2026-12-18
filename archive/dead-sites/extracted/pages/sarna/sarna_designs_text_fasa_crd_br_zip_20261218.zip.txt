@@ -1,0 +1,51 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/crd-br.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_crd_br_zip_20261218.zip
+TITLE: crd-br.zip
+
+ZIP archive with 1 entries:
+  crd-br.txt (1358 bytes)
+
+--- Preview: crd-br.txt ---
+CRD-4BR Crusader                 65 tons
+
+Equipment                          Mass
+Internal Structure:                6.5
+Engine:                260         13.5
+   Walking MP: 4
+   Running MP: 6
+   Jumping MP: 0
+Heat Sinks:          10 [20]        0
+Gyro:                               3
+Cockpit:                            3
+Armor Factor:          192          12
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       21        33
+Center Torso (rear)          8
+R/L Torso          15        24
+R/L Torso (rear)             6
+R/L Arm            10        20
+R/L Leg            15        21
+
+Weapons and AmmoLocationCritical  Tonnage
+LRM 15             RA      3        7
+LRM 15             LA      3        7
+Ammo (LRM) 16      RT      2        2
+CASE               RT      1       0.5
+Ammo (LRM) 16      LT      2        2
+CASE               LT      1       0.5
+SRM 2 Streak       RL      1       1.5
+SRM 2 Streak       LL      1       1.5
+Ammo (SRM) 50      CT      1        1
+MG                 RA      1       0.5
+MG                 LA      1       0.5
+Ammo (MG) 200      CT      1        1
+Medium Laser       RA      1        1
+Medium Laser       LA      1        1
+  
+  Cost & CV
+            Cost:  5,717,772 C-bills
+            Combat Value:  3549
+

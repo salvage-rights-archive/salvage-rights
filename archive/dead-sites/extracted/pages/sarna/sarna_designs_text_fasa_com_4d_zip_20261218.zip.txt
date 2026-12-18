@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/com-4d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_com_4d_zip_20261218.zip
+TITLE: com-4d.zip
+
+ZIP archive with 1 entries:
+  com-4d.txt (1469 bytes)
+
+--- Preview: com-4d.txt ---
+_____COM-4D____________________________COMMANDO________________________
+
+
+
+TONNAGE:							25
+
+INTERNAL STRUCTURE:		endo steel			 1.25
+
+ENGINE:				200 XL				 4.25
+
+	WALKING MP:	 8(16)
+	RUNNING MP:	12(16)
+	JUMPING MP:	 0
+
+HEAT SINKS:			10(20)
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			88 				 5.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			3		  9
+	CENTER TORSO		8		13/2
+	Rt/Lt TORSO		6		10/2
+	Rt/Lt ARM		4		  8
+	Rt/Lt LEG		6		 11
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RA		2		 5.0
+Machine Gun			LA		1		 0.5
+Machine Gun			LA		1		 0.5
+AMMO (MG) 100			LT		1		 0.5
+Gaurdian ECM			CT		2		 1.5
+MASC				H		1		 0.5
+
+
+	I have always liked this mech but hated its weapon 
+configuration.  The basic problem with most light mechs is that they have 
+to get too close to other mechs to be able to deliver any damage to 
+them.  By replacing the limited range SRMs with an ER Large Laser the 
+Commando no longer has to get close to anything to inflict at least some 
+damage.  The MGs are also very useful for dispaching those pesky infantry 
+squads.  The name Commando implies that the mech should hide out and 
+sniper at enemys.  Now with the Gaurdian ECM it is able to hide from all 
+enemys until such time as it wishes to attack and with the MASC it is 
+able to "bug out" with the best of them.  Its only weakess is its 
+inability to jump; you can't have everything.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

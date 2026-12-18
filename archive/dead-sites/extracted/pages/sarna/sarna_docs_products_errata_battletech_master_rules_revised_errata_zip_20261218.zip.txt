@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/battletech_master_rules_revised_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_battletech_master_rules_revised_errata_zip_20261218.zip
+TITLE: battletech_master_rules_revised_errata.zip
+
+ZIP archive with 1 entries:
+  battletech_master_rules_revised_errata.txt (697 bytes)
+
+--- Preview: battletech_master_rules_revised_errata.txt ---
+BATTLETECH MASTER RULES (Revised) 
+ 
+ERRATA 1.0
+Compiled Game Rules Errata for First printing as of 10/01/00
+
+CONSTRUCTION
+
+Inner Sphere Weapons and Equipment Table (p. 121)
+The Damage column for the Rocket Launchers 10, 15 and 20 should all read: '1/missile.'
+
+Clan Weapons and Equipment Table (p. 123)
+In between rows ATM 12* and LRM 5, insert the following two rows
+
+ATM ER ammo* * 1/missile 4 1-9 10-18 19-27 * * *
+ATM HE Ammo* * 3/missile - 1-3 4-6 7-9 * * *
+
+TABLES
+
+Clan Weapons and Equipment Table (p. 174)
+In between rows ATM 12* and LRM 5, insert the following two rows
+
+ATM ER ammo* * 1/missile 4 1-9 10-18 19-27 * * *
+ATM HE Ammo* * 3/missile - 1-3 4-6 7-9 * * 
+

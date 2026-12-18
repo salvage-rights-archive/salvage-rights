@@ -1,0 +1,48 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/is-c3s.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_is_c3s_zip_20261218.zip
+TITLE: is-c3s.zip
+
+ZIP archive with 1 entries:
+  is-c3s.txt (5780 bytes)
+
+--- Preview: is-c3s.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3058  RTX1-OD Raptor-D                25  O X E   D 428   1763  0   4520385   175 7/11/0    56  6  8/2    7/2    5  6  10 3xSSRM2(50) 2xSL 2xMG(100) beagle c3s tag
+DRAG  RTX1-O Raptor                   25  O X E   D 967   1847  0   4836589   175 7/11/0    56  6  8/2    7/2    5  6  10 2xLL+ 2xML+ SL+ <==CLAN TECH  c3s
+VR60  SDR-C Spider                    30      E F   500   0     0   3414840   240 8/12/8    54  6  8/4    6/2    5  5  10 MPL ML c3s
+VR60  JR7-C Jenner                    35        F   651   0     0   3589875   245 7/11/5    63  7  9/3    8/4    4  6  10 3xML SRM4(25) () c3s
+3058  OW-1 Owens-Primary              35  O X       695   1771  0   7877605   280 8/12/0    112 9  16/5   12/4   10 15 10 ML 2xSL 2xLRM5(24) beagle c3s tag
+3058  OW-1A Owens-A                   35  O X       551   1852  0   7790387   280 8/12/0    112 9  16/5   12/4   10 15 10 2xSSRM2(50) 2xMG(200) SPL beagle c3s tag
+3058  OW-1B Owens-B                   35  O X       629   1805  0   8074574   280 8/12/0    112 9  16/5   12/4   10 15 10 4xSL SRM6(15) artemis beagle c3s tag
+3058  OW-1C Owens-C                   35  O X       729   1808  0   7944637   280 8/12/0    112 9  16/5   12/4   10 15 10 LL 2xML beagle c3s tag
+3058  OW-1D Owens-D                   35  O X       526   1754  0   7943887   280 8/12/0    112 9  16/5   12/4   10 15 10 SRM4(25) NARC(6) beagle c3s tag
+VR60  OW-1E Owens-E                   35  O X       745   0     0   7882874   280 8/12/0    112 9  16/5   12/4   10 15 10 2xSL ML 2xLRM5(24) beagle c3s tag
+DRAG  OW-1 Owens                      35  O X       1152  0     0   3534210   280 8/12/0    112 9  16/5   12/4   10 15 10 3xML+ <==CLAN TECH  MRM10(24) beagle c3s tag
+VR60  PNT-C Panther                   35      E     696   0     0   3082410   140 4/6/4     104 9  14/7   10/5   10 12 13 PPC+ SRM4(25) () c3s
+3058  SR1-OA Strider-A                40  O   E     635   1940  0   5159437   240 6/9/0     120 9  15/6   14/5   12 14 10 SL 2xNARC(12) beagle c3s tag ()
+3058  SR1-OC Strider-C                40  O   E     759   1868  0   4716250   240 6/9/0     120 9  15/6   14/5   12 14 10 LL 2xLRM5(48) c3s ()
+3058  SR1-OD Strider-D                40  O   E     770   2074  0   5145437   240 6/9/0     120 9  15/6   14/5   12 14 10 2xMPL SL 2xSSRM2(50) beagle c3s tag ()
+VR60  STN-C Sentinel                  40            586   0     0   3581480   240 6/9/0     88  9  10/7   8/5    8  10 10 UAC5(20) SRM2(50) c3s
+3058  FS9-OB Firestarter-B            45  O X E   D 1004  3193  0   10484860  270 6/9/6     136 9  20/7   16/6   12 16 12 LPL 2xMPL SL FL FL* c3s tag
+3058  FS9-OC Firestarter-C            45  O X E   D 939   3116  0   10330798  270 6/9/6     136 9  20/7   16/6   12 16 12 2xLRM10(24) SL FL FL* c3s
+3058  FS9-OD Firestarter-D            45  O X E   D 1210  3160  0   10926656  270 6/9/6     136 9  20/7   16/6   12 16 12 PPC+ ML LRM5(24) FL FL* c3s ecm
+VR60  WFT-C Wolf Trap                 45    X E     836   0     0   8214758   270 6/9/0     120 9  17/6   13/5   11 15 10 LB10(20) ML LRM10(12) () c3s
+3058  BJ2-OB Blackjack-B              50  O X E   D 1298  3270  0   9521094   200 4/6/4     152 9  22/9   18/6   14 18 10 GR(16) LRM10(24) SL artemis c3s
+VR60  CRB-C Crab                      50        F   950   0     0   4365874   250 5/8/0     161 9  20/8   16/6   16 24 16 2xLL SL c3s
+VR60  KTO-C Kintaro                   55        F D 1069  0     0   5251606   275 5/8/0     179 9  26/10  18/8   18 23 10 LL 1xML 2xSRM6(30) LRM5(24) c3s
+DRAG  BHKU-O Black Hawk-KU            60  O X     D 2040  0     0   15550000  300 5/8/5     200 9  30/9   20/8   20 28 14 2xLL+ 2xSSRM6(30) <==CLAN TECH  c3s
+VR60  DRG-C Grand Dragon              60    X     D 1154  0     0   13690880  360 6/9/0     160 9  27/12  16/8   14 18 13 PPC+ ML LRM10(24) ML* () c3s
+3060  HEL-C Helios                    60      E   D 1503  0     0   6104000   240 4/6/4     144 9  22/7   18/5   15 15 10 GR(16) 2xSRM6(15) ML+ c3s ()
+VR60  QKD-C Quickdraw                 60        F D 1124  0     0   6052160   300 5/8/5     143 9  18/8   17/8   13 16 17 4xML SRM4(25) ML* c3s
+VR60  AV1-OD Avatar-D                 70  O X     D 1798  0     0   17755793  280 4/6/0     192 9  30/9   22/8   16 26 12 2xML+ 2xMRM20(24) LGR(16) 2xML c3s ()
+VR60  GHR-C Grasshopper               70            1219  0     0   6672274   280 4/6/4     208 9  30/13  20/10  22 26 22 LL+ 2xML SSRM2(50) ams(12) c3s
+VR60  CGR-C Charger                   80    X   F D 1459  0     0   21678719  400 5/8/5     179 9  27/7   24/7   15 22 12 LRM20(12) 3xMPL () artemis c3s (1 ton under)
+VR60  HTM-C Hatamoto-Hi               80      E     1237  0     0   8553721   320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC 4xMPL c3s
+VR60  VTR-C Victor                    80      E     1601  0     0   8951521   320 4/6/4     200 9  34/15  23/10  18 20 14 GR(16) 2xMPL SRM4(25) () c3s
+NWH   BKW-7R Black Watch              85      E   D 1826  0     0   8918018   255 3/5/3     238 9  37/12  27/9   24 30 10 LGR(16) UAC10(20) MRM40(12) c3s ()
+VR60  CRK-5003-C Katana               85            1321  0     0   8228800   255 3/5/3     200 9  31/12  23/8   19 24 20 LB10(20) 2xLL 2xSRM6(30) c3s
+VR60  MAL-C Mauler                    90    X   F D 1133  0     0   18872700  270 3/5/0     206 9  27/10  26/10  22 22 11 2xLL+ 2xLRM15(32) 4xAC2(45) () c3s
+FMDC  SD1-OC Sunder-C                 90  O X     D 1493  0     0   0         360 4/6/0     264 9  41/12  28/10  30 33 15 MRM40(18) MRM30(16) 2xSSRM4(25) ML c3s
+3050  AS7-C Atlas                     100   X       1650  0     0   22960000  300 3/5/0     304 9  47/14  32/10  34 41 21 GR(16) 2xLL+ LRM20(12) MPL* () ams(12) c3s
+

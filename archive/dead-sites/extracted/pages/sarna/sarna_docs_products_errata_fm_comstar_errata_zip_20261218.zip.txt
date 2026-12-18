@@ -1,0 +1,31 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_comstar_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_comstar_errata_zip_20261218.zip
+TITLE: fm_comstar_errata.zip
+
+ZIP archive with 1 entries:
+  fm_comstar_errata.txt (1060 bytes)
+
+--- Preview: fm_comstar_errata.txt ---
+Field Manual ComStar 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+Rank Equivalency Table (p. 81)
+Under the Lyran Alliance column, the final Enlisted Rank is "Senior Sergeant Major." Eliminate the extra space between "Senior Sergeant" and "Major."
+
+ComStar Weapons Table (p. 151)
+The entire top row of headers-Minimum, Short, Medium, Long, Critical and Ammo-needs to be moved over one column to the right.
+
+ComStar Weapon Costs and Battle Values (p. 151)
+The top row of headers-Cost, Ammo Costs and Battle-needs to be moved over one column to the right.
+
+Dante-Class Frigate (p. 156)
+The second row of headers beginning with the second word-Type, Heat, S, M, L, Extreme and FTR-needs to be moved over one column to the right.
+
+Dante-Class Frigate (p. 157)
+The second row of headers beginning with the second word-Type, Heat, S, M, L, Extreme and FTR-needs to be moved over one column to the right.
+Additionally, all four Aft weapon rows-beginning after the word Aft-needs to be moved over one column to the right. 
+

@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_brchnt4g_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_brchnt4g_20261218.zip
+TITLE: pa_m_brchnt4g_v1.zip
+
+ZIP archive with 2 entries:
+  brchnt4g.dpk (225976 bytes)
+  readme.txt (928 bytes)
+
+--- Preview: readme.txt ---
+  brchnt4g  Multiplayer mission 
+
+Author:  LnWolf666
+
+Email address:  lnwolf666@hotmail.com
+
+Mission title:  brchnt4g 
+
+Mission description:  Each team must capture the
+                      opponents headquarters, and
+                      destroy their 3 industrial
+                      complexes.
+
+Planet:  Port Arthor
+
+Primary Mission objective:  Capture enemy HQ and destroy
+                            3 of their industrial
+                            complexes 
+
+Mission settings:  Multiplayer
+                   RP:  600k
+                   Artillary On.
+
+Author comments:  This map is actually just regular breachnt
+                  from MechCommander.  I set it up after
+                  realizing gold doesn't come with breachnt.
+                  Everything should be the same (although
+                  the drop zones might be off a little).  I
+                  hope you enjoy it ;)

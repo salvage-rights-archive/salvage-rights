@@ -1,0 +1,11 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_3/maps/multimaps.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_3_maps_multimaps_zip_20261218.zip
+TITLE: multimaps.zip
+
+ZIP archive with 5 entries:
+  underground.exe (3568247 bytes)
+  lavapit.exe (1232160 bytes)
+  mechfactory.exe (3593916 bytes)
+  snowfield.exe (1243556 bytes)
+  batchall.exe (1260262 bytes)

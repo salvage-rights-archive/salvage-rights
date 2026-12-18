@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/cl-tc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_cl_tc_zip_20261218.zip
+TITLE: cl-tc.zip
+
+ZIP archive with 1 entries:
+  cl-tc.txt (5157 bytes)
+
+--- Preview: cl-tc.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+OM50  Fire Moth-D             Dasher-D                20  O X E F D 1446  1363  106 4171300   200 10/15/0   38  5  5/2    4/2    3  4  10 5xML+ FL tarcomp masc
+OM60  Fire Moth-H             Dasher-H                20  O X E F D 495   0     0   3971801   200 10/15/0   38  5  5/2    4/2    3  4  11 9xHSL tarcomp masc
+OM58  Fire Falcon-B           Fire Falcon-B           25  O X E F D 1275  1720  0   4550520   200 8/12/0    77  9  11/3   9/2    6  10 10 2xLL+ tarcomp
+OM60  Adder-H                 Puma-H                  35  O X E F D 1158  0     0   7055438   210 6/9/0     115 9  16/6   12/4   12 14 16 2xHLL FL tarcomp
+OM50  Adder-Primary           Puma-Primary            35  O X E F D 1560  2406  157 6960516   210 6/9/0     115 9  16/6   12/4   12 14 11 2xPPC+ FL tarcomp
+WCLN  Phantom-C               Phantom-C               40  O X E F D 1413  2529  437 10551888  360 9/14/0    115 9  12/8   11/7   12 13 12 ML+ 8xSL+ SL+* tarcomp
+WCLN  Pouncer-D               Pouncer-D               40  O X E F D 2182  3004  443 8896388   240 6/9/5     115 9  12/8   11/7   12 13 12 6xML+ 2xSSRM6(30) SL+* tarcomp
+WCLN  Pouncer-Primary         Pouncer-Primary         40  O X E F D 2191  2966  439 8892188   240 6/9/5     115 9  12/8   11/7   12 13 12 2xPPC+ SL+ tarcomp
+2L60  Stalking Spider 2       Stalking Spider 2       50  Q     F D 1367  0     0   5933000   250 5/8/5     154 9  21/6   15/4   20 20 14 HLL 4xHSL tag beagle tarcomp
+OM60  Stooping Hawk-C         Stooping Hawk-C         55  O   E F D 2286  0     0   0         275 5/8/5     173 9  29/7   21/5   18 20 17 2xLL+ 2xML+ tarcomp
+2L55  Vapor Eagle             Goshawk                 55    X E F D 2243  3939  433 12276233  330 6/9/6     182 9  30/5   20/5   18 26 11 LPL 3xMPL 2xSSRM2(50) 4xMG(100) tarcomp
+2L55  Vapor Eagle 2           Goshawk 2               55    X E F D 2016  0     0   12257245  330 6/9/6     182 9  30/5   20/5   18 26 10 UAC10(20) 2xMPL 4xMG(100) tarcomp
+2L55  Glass Spider 2          Galahad 2               60      E F D 1755  0     0   5384800   240 4/6/0     201 9  30/10  20/8   20 28 16 2xLPL 2xMPL 3xSPL tarcomp
+OM50  Hellbringer-Primary     Loki-Primary            65  O X     D 2196  4610  548 18296403  325 5/8/0     128 9  17/8   14/7   11 15 13 2xPPC+ 3xML+ SSRM6(15) MG(100) tarcomp ams(24) ecm beagle 4-apod
+OM60  Nova Cat-A              Nova Cat-A              70  O X E   D 2646  0     0   0         280 4/6/4     216 9  35/8   23/7   22 30 25 4xLL+ tarcomp
+OM60  Nova Cat-D              Nova Cat-D              70  O X E   D 1671  0     0   0         280 4/6/0     216 9  35/8   23/7   22 30 20 LB10(10) 3xHLL tarcomp
+OM50  Summoner-D              Thor-D                  70  O X   F D 2692  5825  579 20527145  350 5/8/5     182 9  27/8   22/7   17 23 20 2xLL+ 2xML+ MG(200) tarcomp ams(48)
+OM60  Summoner-H              Thor-H                  70  O X   F D 2394  0     0   21189082  350 5/8/5     182 9  27/8   22/7   17 23 23 2xHLL 2xML+ ams(12) tarcomp
+2L55  Black Python            Viper                   75    X E F D 2413  5527  625 18974813  375 5/8/5     211 9  30/12  22/10  22 26 13 2xLPL 2xMPL 4xSPL MG(100) tarcomp
+2L55  Black Python 2          Viper 2                 75    X E F D 2131  0     0   19305125  375 5/8/5     211 9  30/12  22/10  22 26 12 2xLL+ UAC2(90) 5xSPL 2xMG(100) tarcomp ecm
+OM58  Night Gyr-C             Night Gyr-C             75  O X E F D 2350  5980  0   20095281  300 4/6/4     221 9  34/10  22/10  24 28 18 3xUAC2(90) 2xLL+ 2xML+ tarcomp
+OM50  Warhawk-A               Masakari-A              85  O X   F D 2167  6829  701 25490495  340 4/6/0     259 9  42/10  26/10  28 35 20 2xLL+ LB10(20) LRM15(8) SSRM6(15) tarcomp
+OM50  Warhawk-B               Masakari-B              85  O X   F D 2063  6717  702 25340183  340 4/6/0     259 9  42/10  26/10  28 35 20 GR(16) 3xML+ 2xSRM6(75) NARC(6) tarcomp
+OM50  Warhawk-C               Masakari-C              85  O X   F D 2522  7493  703 25377182  340 4/6/0     259 9  42/10  26/10  28 35 22 2xPPC+ 2xLPL FL tarcomp
+OM60  Warhawk-H               Masakari-H              85  O X   F D 2185  0     0   25662199  340 4/6/0     259 9  42/10  26/10  28 35 25 2xHLL 2xLPL LRM10(12) tarcomp
+OM50  Warhawk-Primary         Masakari-Primary        85  O X   F D 2632  7107  700 25867432  340 4/6/0     259 9  42/10  26/10  28 35 20 4xPPC+ LRM10(12) tarcomp
+OM60  Blood Asp-A             Blood Asp-A             90  O X E   D 2901  0     0   0         360 4/6/3     256 9  40/13  24/11  28 34 25 2xPPC+ 2xHLL tarcomp ecm
+OM50  Executioner-C           Gladiator-C             95  O X   F D 2531  7402  776 37298291  380 4/6/4     259 9  37/9   20/10  32 40 16 UAC20(15) LRM20(18) SL+ tarcomp masc
+OM58  Turkina-B               Turkina-B               95  O X     D 3043  8779  0   25507219  285 3/5/3     288 9  45/10  30/10  32 40 25 2xLPL 2xMPL 2xLL+ 2xML+ tarcomp
+OM60  Dire Wolf-H             Daishi-H                100 O X     D 2341  8901  778 28942500  300 3/5/0     304 9  47/14  32/10  34 41 20 2xGR(32) 2xHLL MPL FL tarcomp
+

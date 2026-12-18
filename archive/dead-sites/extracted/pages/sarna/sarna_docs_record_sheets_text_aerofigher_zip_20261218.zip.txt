@@ -1,0 +1,49 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/aerofigher.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_aerofigher_zip_20261218.zip
+TITLE: aerofigher.zip
+
+ZIP archive with 1 entries:
+  aerofigher.txt (2028 bytes)
+
+--- Preview: aerofigher.txt ---
+Aerospace Fighter Record Sheet
+Type____________________
+Thrust Rating_____
+Overthrust Rating_____
+Initial Structural Integrity_____ OOOOOOOOOOOOOOO
+Heat Sinks_____ OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+| Pilot Data |
+Name____________________
+Gunnery Skill_____Piloting Skill_____
+Hits Taken 1st [3]  2nd [5]  3rd [7]  4th [11]  5th [Dead]
+| Armor |
+Nose OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Left Wing OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Right Wing OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Engine OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Cockpit OOOOOOOOOOOOOOOOOOOO
+| Weapons |
+Nose       Left Wing  Right Wing Aft
+__________ __________ __________ __________
+__________ __________ __________ __________
+__________ __________ __________ __________
+__________ __________ __________ __________
+| Velocity Record |      Fuel   | Heat |
+Turn Beg. V Thrust End V ____
+____ ______ ______ _____ ____   [15] Rnd. move,no thr. 6+ [30] Shutdown
+____ ______ ______ _____ ____   [14] Shutdown 4+          [29]
+____ ______ ______ _____ ____   [13] +2 To-Hit            [28] Ammo Exp. 8+
+____ ______ ______ _____ ____   [12]                      [27] Pilot Dam. 9+
+____ ______ ______ _____ ____   [11]                      [26] Shutdown 10+
+____ ______ ______ _____ ____   [10] Roung move 6+        [25] R.M.,N.T. 10+
+____ ______ ______ _____ ____   [9]                       [24] +4 To-Hit
+____ ______ ______ _____ ____   [8] +1 To-Hit             [23] Ammo Exp. 6+
+____ ______ ______ _____ ____   [7]                       [22] Shutdown 8+
+____ ______ ______ _____ ____   [6]                       [21] Pilot Dam. 6+
+____ ______ ______ _____ ____   [5] Round move 5+         [20] R.M.,N.T. 6+
+____ ______ ______ _____ ____   [4]                       [19] Ammo Exp. 4+
+____ ______ ______ _____ ____   [3]                       [18] Shutdown 6+
+____ ______ ______ _____ ____   [2]                       [17] +3 To-Hit
+____ ______ ______ _____ ____   [1]                       [16]
+

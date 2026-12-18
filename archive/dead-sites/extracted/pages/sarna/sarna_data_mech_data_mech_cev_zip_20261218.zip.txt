@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mech_cev.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mech_cev_zip_20261218.zip
+TITLE: mech_cev.zip
+
+ZIP archive with 1 entries:
+  mech_cev.txt (48086 bytes)

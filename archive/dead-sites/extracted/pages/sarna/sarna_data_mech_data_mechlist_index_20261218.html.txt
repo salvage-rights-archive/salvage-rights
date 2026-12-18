@@ -1,0 +1,176 @@
+SOURCE: https://www.sarna.net/files/data/mech_data/mechlist/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_index_20261218.html
+TITLE: Sarna.net Downloads: data/mech_data/mechlist index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+mech_data /
+mechlist
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+assault.zip
+|
+6.52 KB |
+737 |
+Mech List - Assault |
+|
+assaultc.zip
+|
+2.93 KB |
+369 |
+Mech List - Assault (Clan) |
+|
+clmaster.zip
+|
+10.86 KB |
+366 |
+Mech List - Clan Master |
+|
+gamemech.zip
+|
+2.55 KB |
+351 |
+Mech List - Game |
+|
+heavy.zip
+|
+7.47 KB |
+415 |
+Mech List - Heavy |
+|
+heavyc.zip
+|
+3.15 KB |
+320 |
+Mech List - Heavy (Clan) |
+|
+is-axe.zip
+|
+1.5 KB |
+288 |
+Mech List - AXE |
+|
+is-c3m.zip
+|
+0.86 KB |
+284 |
+Mech List - C3 Master |
+|
+is-c3s.zip
+|
+2.06 KB |
+381 |
+Mech List - C3 Slave |
+|
+is-masc.zip
+|
+1.33 KB |
+258 |
+Mech List - MASC |
+|
+is-odd.zip
+|
+1.03 KB |
+268 |
+Mech List - Odd |
+|
+is-tsm.zip
+|
+0.69 KB |
+248 |
+Mech List - TSM |
+|
+ismaster.zip
+|
+25.11 KB |
+546 |
+Mech List - Inner Sphere Master |
+|
+light.zip
+|
+5.55 KB |
+342 |
+Mech List - Light |
+|
+lightc.zip
+|
+2.87 KB |
+285 |
+Mech List - Light (Clan) |
+|
+medium.zip
+|
+7.54 KB |
+478 |
+Mech List - Medium |
+|
+mediumc.zip
+|
+3.37 KB |
+272 |
+Mech List - Medium (Clan) |
+|
+mfclan.zip
+|
+5.44 KB |
+248 |
+Mech List - MechForce Clan |
+|
+mfis.zip
+|
+5.65 KB |
+266 |
+Mech List - MechForce Inner Sphere |
+|
+mfmaster.zip
+|
+10.55 KB |
+273 |
+Mech List - MechForce Master |
+|
+ml.zip
+|
+296.99 KB |
+579 |
+Mech List - Master |
+|
+mlnonrs.zip
+|
+4.92 KB |
+248 |
+Mech List - Non RS |
+|
+needs.zip
+|
+1.01 KB |
+241 |
+Mech List - Needed |
+|
+other.zip
+|
+17.17 KB |
+284 |
+Mech List - Other |
+|
+sol7.zip
+|
+1.59 KB |
+323 |
+Mech List - Solaris 7 |

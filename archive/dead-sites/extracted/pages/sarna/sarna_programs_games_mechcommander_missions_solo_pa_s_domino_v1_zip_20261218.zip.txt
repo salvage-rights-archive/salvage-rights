@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_domino_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_domino_v1_zip_20261218.zip
+TITLE: pa_s_domino_v1.zip
+
+ZIP archive with 2 entries:
+  Program Files/MicroProse/MCX/DominoZ.dpk (135112 bytes)
+  Program Files/MicroProse/MCX/Domino.txt (700 bytes)
+
+--- Preview: Program Files/MicroProse/MCX/Domino.txt ---
+Author: WolfCross
+
+Date: 9/7/1999
+
+E-Mail: WolfCross0@hotmail.com
+
+Mission Title: Domino
+
+Description (brief): Take out an enemy held base, while
+defending a recently captured base.
+
+Planet: Port Author
+
+Mission Type: Solo
+
+Small Artillery: 2
+Large Artillery: 1
+Sensor Probes: 3
+Camera Drones: 0
+Time Limit: 40 minutes
+Resource Points: 285,000
+Technology Base: Inner Sphere
+
+Author Comments:  Some people have told me that this mission reminds 
+them of a Football game -- The Offensive Line tangles with the 
+Defensive Line while the Running Backs move through the holes and run
+for a touchdown!   I think this is a very tough mission ... you may 
+or may not agree with me.

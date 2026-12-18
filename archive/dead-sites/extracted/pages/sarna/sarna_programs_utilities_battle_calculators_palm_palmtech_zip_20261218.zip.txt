@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/palm/palmtech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_palm_palmtech_zip_20261218.zip
+TITLE: palmtech.zip
+
+ZIP archive with 16 entries:
+  MISC.H (518 bytes)
+  COMPILE.BAT (806 bytes)
+  PalmTech.c (8990 bytes)
+  CritHit.h (134 bytes)
+  Misc.c (3528 bytes)
+  PalmTech.h (543 bytes)
+  CritHit.c (5874 bytes)
+  Resource.h (1983 bytes)
+  PalmTech.prc (7056 bytes)
+  PalmTech.rcp (3782 bytes)
+  HitLoc.h (1282 bytes)
+  HitLoc.c (8115 bytes)
+  CLEANUP.BAT (56 bytes)
+  PalmTech.bmp (190 bytes)
+  About.h (99 bytes)
+  About.c (777 bytes)

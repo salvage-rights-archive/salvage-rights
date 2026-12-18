@@ -1,0 +1,88 @@
+SOURCE: https://www.sarna.net/files/download/designs/drawing_board/custom/cmcdesigns.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_drawing_board_custom_cmcdesigns_zip_20261218.zip
+TITLE: cmcdesigns.zip
+
+ZIP archive with 3 entries:
+  Daishi-Mod-Garywolf.dbm (3190 bytes)
+  Daishi-Mod-Garywolf.HST (1360 bytes)
+  Daishi-Mod-Garywolf.txt (3119 bytes)
+
+--- Preview: Daishi-Mod-Garywolf.txt ---
+Daishi-Mod Garywolf
+
+Chassis: Arc-Royal KH/9
+Power Plant: Vlar 300
+Cruising Speed: 32.25
+Maximum Speed: 53.75
+Jump Jets: none
+   Jump Capacity: none
+Armor: Royal 7 Standard 
+Armament:
+   4 Ripper Series A1 ER PPCs
+   1 Series 1 ER Small Laser
+Manufacturer: WC Site 2
+   Primary Factory: Arc Royal
+Communications System: Unknown Wolf Clan
+Targeting and Tracking System: Unknown Wolf Clan
+
+Overview:
+       The Garywolf was developed for the Wolves in Exile on Arc Royal 
+   to utilize Innershere manufacturing facilities.  The Dire Wolf chasis 
+   design eliminated the need to design a new mech.  The mech was merely 
+   downgraded from omni-mech status.  Use of standard engine, armor and 
+   interal structure, neutral to Innersphere and Clan systems, allows 
+   the Innershpere facilities on Arc Royal to produce the chasis.  Clan 
+   Wolf in Exile is then able to place its own Clan weopon systems in 
+   it, creating a slow, low tech but deadly assault mech.[HARD 
+   RETURN]Design & Design Concept by CMCoziahr
+
+Capabilities:
+       Long range suppressive fire.  Short range...well if you are in 
+   short range you better be behind it.  Due to slow speed, an escort 
+   mech to guard the rear firing arc is recommended.  The mechs greatest 
+   strength is that in has enough heatsink to handle all four ER-PPC on 
+   a full run without any overheating problems.  The second greatest 
+   strength is that the closer you get the more deady it becomes.  Also, 
+   the simplicity of the weapons system makes it easier for green pilots 
+   to use.  And, with max armor, a green pilot should even bring it back 
+   in one piece.
+
+Deployment:
+       Wolves in Exile and Kell Hounds
+
+Variants:
+       None
+
+
+Daishi-Mod Garywolf
+
+Technology Base: - Clan - Level 2
+Equipment                                                Mass
+Internal Structure:                                       10
+Engine:                300                                19
+    Walking MP:         3
+    Running MP:         5 
+    Jumping MP:         0 
+Heat Sinks:            31(62) - Double                    21
+Gyro:                                                      3
+Cockpit:                                                   3
+Armor Factor:          307                              19.5
+
+                     Internal          Armor
+                    Structure          Value
+Head                    3                9
+Center Torso           31               48
+Center Torso(rear)                      14
+R/L Torso              21               32
+R/L Torso(rear)                         10
+R/L Arm                17               34
+R/L Leg                21               42
+
+Weapons and Ammo                     Location   Critical  Tonnage
+ER Small Laser(Rear)                    H          1      0.5
+ER PPC                                  LA          2        6
+ER PPC                                  LT          2        6
+ER PPC                                  RA          2        6
+ER PPC                                  RT          2        6
+

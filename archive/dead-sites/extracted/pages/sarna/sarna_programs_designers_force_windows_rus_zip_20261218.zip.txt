@@ -1,0 +1,66 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_zip_20261218.zip
+TITLE: rus.zip
+
+ZIP archive with 22 entries:
+  FM-FWL Light Equip Rating A.txt (198 bytes)
+  Default.txt (74 bytes)
+  First Try.txt (167 bytes)
+  FM-FWL Assault Equip Rating A.txt (215 bytes)
+  FM-FWL Heavy Equip Rating A.txt (202 bytes)
+  rus.exe (24576 bytes)
+  FM-FWL Medium Equip Rating A.txt (209 bytes)
+  Front Hit Locations.txt (149 bytes)
+  Left Side Hit Locations.txt (144 bytes)
+  LRM-10 Missile Hits.txt (55 bytes)
+  LRM-15 Missile Hits.txt (57 bytes)
+  LRM-20 Missile Hits.txt (61 bytes)
+  LRM-20 w Artemis Missile Hits.txt (63 bytes)
+  LRM-5 Missile Hits.txt (53 bytes)
+  Punch Front Hit Locations.txt (76 bytes)
+  Punch Left Side Hit Locations.txt (74 bytes)
+  Punch Right Side Hit Locations.txt (78 bytes)
+  readme.txt (3541 bytes)
+  Right Side Hit Locations.txt (147 bytes)
+  SRM-2 Missile Hits.txt (53 bytes)
+  SRM-4 Missile Hits.txt (53 bytes)
+  SRM-6 Missile Hits.txt (53 bytes)
+
+--- Preview: FM-FWL Light Equip Rating A.txt ---
+FS9-0 Firestarter,1
+FNHK-9K Falcon Hawk,2
+ZPH-1A Tarantula,3
+WSP-3M Wasp,4
+LCT-3M Locust,5
+STG-5M Stinger,6
+HER-3S Hermes,5
+HMR-3M Hammer,4
+SDR-7M Spider,3
+JA-KL-1532 Jackal,2
+OW-1 Owens,1
+
+--- Preview: Default.txt ---
+Atlas,25
+Jenner,30
+Flashman,15
+Hatchetman,12
+Crusader,14
+Daishi,1
+
+
+
+--- Preview: First Try.txt ---
+Atlas,25
+Jenner,30
+Flashman,15
+Hatchetman,12
+Rare 'Mech,2
+Semi-Rare 'Mech,5
+Really Rare 'Mech,1
+Really Common 'Mech, 45
+Crusader,14
+Daishi,1
+Centurion,32
+
+

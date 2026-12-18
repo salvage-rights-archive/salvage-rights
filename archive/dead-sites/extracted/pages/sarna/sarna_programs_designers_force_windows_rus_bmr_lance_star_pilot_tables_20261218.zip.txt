@@ -1,0 +1,95 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_bmr_lance_star_pilot_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_bmr_lance_star_pilot_tables_20261218.zip
+TITLE: rus_bmr_lance_star_pilot_tables.zip
+
+ZIP archive with 47 entries:
+  BMR Lance-Star-Pilot Tables/Lance Weight Random +1 modifier.txt (110 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random +2 modifier.txt (112 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random +3 modifier.txt (114 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random +4 modifier.txt (115 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random -1 modifier.txt (106 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random -2 modifier.txt (104 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random -3 modifier.txt (102 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random -4 modifier.txt (102 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Random 0 modifier.txt (108 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Table Assault.txt (49 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Table Heavy.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Table Light.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Lance Weight Table Medium.txt (49 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Elite 1d6+1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Elite 1d6+2.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Elite 1d6-1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Elite 1d6-2.txt (45 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Elite 1d6.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Elite.txt (79 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Green 1d6+1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Green 1d6+2.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Green 1d6-1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Green 1d6-2.txt (45 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Green 1d6.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Green.txt (79 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Regular 1d6+1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Regular 1d6+2.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Regular 1d6-1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Regular 1d6-2.txt (45 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Regular 1d6.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Veteran 1d6+1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Veteran 1d6+2.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Veteran 1d6-1.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Veteran 1d6-2.txt (45 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Veteran 1d6.txt (54 bytes)
+  BMR Lance-Star-Pilot Tables/Pilot Skill Table Veteran.txt (79 bytes)
+  BMR Lance-Star-Pilot Tables/Random Company Table.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Random Experience Table.txt (111 bytes)
+  BMR Lance-Star-Pilot Tables/Random Unit Type.txt (90 bytes)
+  BMR Lance-Star-Pilot Tables/Star Type Random.txt (120 bytes)
+  BMR Lance-Star-Pilot Tables/Star Weight Binary.txt (96 bytes)
+  BMR Lance-Star-Pilot Tables/Star Weight Table Assault.txt (55 bytes)
+  BMR Lance-Star-Pilot Tables/Star Weight Table Heavy.txt (49 bytes)
+  BMR Lance-Star-Pilot Tables/Star Weight Table Light.txt (52 bytes)
+  BMR Lance-Star-Pilot Tables/Star Weight Table Medium.txt (46 bytes)
+  BMR Lance-Star-Pilot Tables/Star Weight Trinary.txt (123 bytes)
+  BMR Lance-Star-Pilot Tables/ (0 bytes)
+
+--- Preview: BMR Lance-Star-Pilot Tables/Lance Weight Random +1 modifier.txt ---
+Light,1
+Light,2
+Medium,3
+Medium,4
+Medium,5
+Heavy,6
+Heavy,5
+Assault,4
+Assault,3
+Assault,2
+Assault,1
+
+
+--- Preview: BMR Lance-Star-Pilot Tables/Lance Weight Random +2 modifier.txt ---
+Light,1
+Medium,2
+Medium,3
+Medium,4
+Heavy,5
+Heavy,6
+Assault,5
+Assault,4
+Assault,3
+Assault,2
+Assault,1
+
+
+--- Preview: BMR Lance-Star-Pilot Tables/Lance Weight Random +3 modifier.txt ---
+Medium,1
+Medium,2
+Medium,3
+Heavy,4
+Heavy,5
+Assault,6
+Assault,5
+Assault,4
+Assault,3
+Assault,2
+Assault,1
+

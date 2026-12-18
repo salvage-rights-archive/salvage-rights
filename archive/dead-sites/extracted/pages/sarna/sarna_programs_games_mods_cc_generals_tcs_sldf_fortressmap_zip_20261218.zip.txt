@@ -1,0 +1,44 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/sldf_fortressmap.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_sldf_fortressmap_zip_20261218.zip
+TITLE: sldf_fortressmap.zip
+
+ZIP archive with 4 entries:
+  SLDFfortressReadme.txt (1967 bytes)
+  StarLeagueFortress/StarLeagueFortress.map (66926 bytes)
+  StarLeagueFortress/StarLeagueFortress.tga (65580 bytes)
+  StarLeagueFortress/ (0 bytes)
+
+--- Preview: SLDFfortressReadme.txt ---
+  Battletech: The Capellan Solution
+ ~-==@ Star League Fortress @==-~ by LynX
+o------------------------------------------o
+
+On planet [#CLASSIFIED 198-0], forces from [#CLASSIFIED 1I40, 57DF, 5T-1V35] are battle for control over an ancient Star League fortress. Though over time, it has been pillaged clean of any valuable equipment on its upper levels, it has an extensive underground complex that was discovered only recently. 
+
+Commander, you are charged with taking this complex. Other forces are also racing to secure it, so be prepared. Geo-scans indicate that the fortress's outer walls still stand, albeit rather weathered and overgrown, but this restricts our approach to one of four corridors.
+
+Good luck commander, Command out.
+
+#$~[TACTICAL UPDATE]~$#
++Commander, our scouts report jumpship drive spikes arriving +in-system. It +would seem your opposition has arrived. Take them out.
++
++Additionally, we have detected activity in the target zone. Some +permanent buildings have been erected around it. Be alert, +commander. These forces are an unknown quantity.
+
+==|End Transmission|==
+
+The first Capellan Solution Skirmish/Multiplayer map, hope you like it! :D 4 players max.
+
+Installation Instructions:
+-----------------------------
+Go to your My Documents folder---> Command and Conquer Generals Data---->Maps and unzip the map folder inside.
+
+Legal bullcrap:
+=============
+*note: this map is exclusively for the Command and Conquer: Generals total conversion, Battletech: The Capellan Solution, and exclusively hosted by Battletech Mod Productions at http://www.battletechmodproductions.com. Please ask permission from there or email me at axx3l88@yahoo.com.sg if you want to host it on your site. Thank you and have a nice day. : )
+
+[WARNING]: 
+This map will not work with normal Generals. Attempting to do so will cause your computer to shoot you with a PPC. You have been warned.
+[/WARNING]  
+
+--==@| £Ýñ× 2öõ4 |@==--

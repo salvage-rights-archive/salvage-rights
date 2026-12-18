@@ -1,0 +1,28 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/c_m_nomnland_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_c_m_nomnland_v_20261218.zip
+TITLE: c_m_nomnland_v1.zip
+
+ZIP archive with 2 entries:
+  nomnland.dpk (201786 bytes)
+  readme.txt (474 bytes)
+
+--- Preview: readme.txt ---
+Author :  Merc_Ranger
+
+Email address : Merc_Ranger@Hotmail.com
+
+Mission title :  No Mans Land
+
+Mission description :  What was once a border crossing between
+ two Nations has become a Fortified Line between you and the
+ enemy Forces in the area.
+
+Planet :  Cermak
+
+Solo or Multiplayer mission :  Multiplayer
+
+Primary Mission objective  : Destroy all Enemy Forces,Capture the Enemy Base.
+
+Mission settings  :  Clan or IS,  900k per team, 990 ton Drop Limit,
+

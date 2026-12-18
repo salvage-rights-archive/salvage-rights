@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_1.2/mech12-d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_1_2_mech12_d_zip_20261218.zip
+TITLE: mech12-d.zip
+
+ZIP archive with 8 entries:
+  BD.DOC (27544 bytes)
+  BD.EXE (114528 bytes)
+  BUILDING.BD (15648 bytes)
+  BUILDING.NDX (4210 bytes)
+  DOCS.ZIP (34914 bytes)
+  FILE_ID.DIZ (635 bytes)
+  EQUIP.DAT (65520 bytes)
+  EQUIP.NDX (4916 bytes)

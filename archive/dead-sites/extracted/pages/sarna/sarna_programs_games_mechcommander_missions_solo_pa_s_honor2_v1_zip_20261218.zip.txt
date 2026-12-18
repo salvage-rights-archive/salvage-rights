@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_honor2_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_honor2_v1_zip_20261218.zip
+TITLE: pa_s_honor2_v1.zip
+
+ZIP archive with 2 entries:
+  avengrb.dpk (318188 bytes)
+  Honor of the Dragon2.txt (1508 bytes)
+
+--- Preview: Honor of the Dragon2.txt ---
+Author:  Medron Pryde
+E-mail:  medron@steelcommand.com
+Title:  Honor of the Dragon Part Two
+Description: The Ghost Bears and Rasalhague Regulars are raiding the
+  base you know hold.  You must destroy them if we are to have any
+  chance of pulling you off planet.
+Planet: Port Arthur
+Mission type:  Solo
+Objectives: Protect both bases from destruction.
+  Destroy all enemy mechs.
+Settings: small arty=3
+  sensor probes=0
+  time limit=0
+  camera drones=0
+  large arty=1
+  RP=600000
+  drop weight=700
+  tech=IS
+Comments: Lots of mechs.  A full Clan Trinary and a Rasalhague Company are
+  attacking battered first battalion's position.  You play as second battalion
+  and must protect the bases first battalion controls.  If you fail, it may be
+  impossible for the dropships to pick you up.
+Battletech History Comments: Some people have asked why the DC defenders have Clan
+  mechs.  The fact is that the 14th Alshain Avengers have one of the highest
+  upgrade rates of any DC battleline unit and in fact have one battalion made
+  up solely of Clan mechs.  For purposes of this story, I assume that battalion
+  is first battalion....and this is the battalion you are supporting in this 
+  mission.  Also, please note that in the first part of Honor of the Dragon, you
+  were using first battalion to maskerade as a Ghost Bear raid.  That is why first
+  battalion's mechs are still painted in GB colors.  It also makes you be very
+  careful about who you target in the main battle.

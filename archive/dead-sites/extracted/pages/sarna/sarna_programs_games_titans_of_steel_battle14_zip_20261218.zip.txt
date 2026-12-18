@@ -1,0 +1,178 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/titans_of_steel/battle14.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_titans_of_steel_battle14_zip_20261218.zip
+TITLE: battle14.zip
+
+ZIP archive with 20 entries:
+  docs/ (0 bytes)
+  docs/attack.html (25323 bytes)
+  docs/battle.html (37862 bytes)
+  docs/tutorial/ (0 bytes)
+  docs/tutorial/tutorialN.html (18230 bytes)
+  docs/factory.html (8080 bytes)
+  docs/FAQ.html (12724 bytes)
+  docs/guide.doc (273920 bytes)
+  docs/hq.html (18152 bytes)
+  docs/move.html (8996 bytes)
+  docs/tables.xls (62464 bytes)
+  docs/changes.txt (25461 bytes)
+  progs/ (0 bytes)
+  progs/battleW.exe (466432 bytes)
+  progs/battleX.exe (459776 bytes)
+  tools/ (0 bytes)
+  tools/language/ (0 bytes)
+  tools/language/english/ (0 bytes)
+  tools/language/english/txt/ (0 bytes)
+  tools/language/english/txt/facthelp.eng (75309 bytes)
+
+--- Preview: docs/attack.html ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html40/loose.dtd">
+<html><head>
+<title>Vicious Byte: Titans of Steel v1.4 -- Attack Modes</title>
+<link rel="STYLESHEET" type="text/css" href="manual.css">
+</head>
+
+<body BGCOLOR="#FFFFFF" TEXT="#000000" LINK="#800090" VLINK="#900080">
+
+
+<img src="images/attack.jpg" width=250 height=125 alt="" border="0">
+
+<h4>Possible choices</h4>
+
+<table cellspacing="0" cellpadding="0" border="1">
+<tr>
+    <td align="center"><a href="#1">1</a></td>
+    <td align="center"><a href="#2">2</a></td>
+    <td align="center"><a href="#3">3</a></td>
+	<td align="center"><a href="#4">4</a></td>
+	<td align="center"><a href="#5">5</a></td>
+	<td align="center"><a href="#6">6</a></td>
+    <td align="center"><a href="#7">7</a></td>
+    <td align="center"><a href="#8">8</a></td>
+    <td align="center">&nbsp;</td>
+</tr>
+<tr>
+    <td><img src="images/a1.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a2.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a3.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a4.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a5.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a6.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a7.jpg" width=24 height=24 alt="" border="0"></td>
+    <td><img src="images/a8.jpg" width=24 height=24 alt="" border="0"></td>
+    <td></td>
+</tr>
+<tr>
+    <td><img src="images/a9.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a10.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a11.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a12.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a13.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a14.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a15.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a16.jpg" width=24 height=24  alt="" border="0"></td>
+    <td><img src="images/a17.jpg" width=24 height=24  alt="" border="0"></td>
+</tr>
+<tr>
+    <td align="center"><a href="#9">9</a></td>
+    <td align="center"><a href="#10">10</a></td>
+	<td align="center"><a href="#11">11</a></td>
+	<td align="center"><a href="#12">12</a></td>
+	<td align="center"><a href="#13">13</a></td>
+	<td align="center"><a href="#14">14</a></td>
+	<td align="center"><a href="#15">15</a></td>
+	<td align="center"><a href="#16">16</a></td>
+	<td align="center"><a href="#17">17</a></td>
+</tr>
+</table>
+
+
+<H4><a name="1">1. Lock Target</a></H4>
+<B>Shortcut key: t</B>
+
+<pre>
+Pressing this button allows the jock to lock a target into the battle computer so he can fire
+his weapons at it. This button will be green if no target is locked and there are any enemy
+titans within the field of vision of the titan, it will be yellow if if there are no targets in sight
+or a target is locked and there are other targets around, and it will be blue if a target is
+locked and there are no other targets in sight.
+Your battle computer needs to lock onto a target before you can fire at or charge (run into 
+the same hex and ram) your opponent. The jock can select any visible enemy titan or hex. 
+The time to complete this action is affected by the quality of the battle computer and the 
+jock's electronic warfare skill.
+
+Locking a target is done by either:
+
+<B>a)</B> Left clicking on a hex on the map.
+A small popup window will appear, displaying any enemy titans in the hex. If there are no
+enemies present, the hex info will appear.
+
+To lock a titan, select it by cycling through all available titans with the small arrows at the
+left and right border of the popup window. Close the window when the titan of your choice
+is displayed. To close, click in the square area in the popup window. The border is green in 
+the image below; if the titan is not in range of any of your weapons, the border will be red.
+</pre>
+
+<img src="images/tinfo.jpg" width=314 height=74 alt="" border="0">
+
+<pre>
+To lock a hex, scroll with the arrows until the hex information with "LOCK HEX?" is displayed, 
+and close the box. You can only lock hexes to which you have a direct line of sight. 
+By selecting a hex, a jock can fire on dense woods with missile racks to reduce them to light
+woods. It is also possible to set fire to woods or create steam in water hexes with energy 
+weapons - burning hexes will produce heat and obscure vision, steam will obscure vision.
+Autocannons allow you to set a smoke screen on any locked hex (except water and swamp),
+which will obscure vision - higher caliber ACs will create longer smoke screens.
+Wind direction will influence the spreading of forest fires, and wind speed modifies the 
+duration of smoke and steam screens.
+
+<B>b)</B> Right clicking on a hex on the map
+If no enemy titan is present on the hex, you will automatically select to lock the hex. If only 
+one enemy titan is in the selected hex, you will automatically select the titan. If there's more
+than one titan in the hex, a popup window as in a) will appear and you have to choose as 
+described above.
+
+Locked titans are displayed with a white/black hex boundary on the map, locked hexes with
+a green/pink hex boundary.
+</pre>
+
+<H4><a name="2">2. Fire Weapon</a></H4>
+<B>Shortcut key: a</B>
+
+<pre>
+Pressing this button allows the jock to select weapons to fire at a locked target or hex.
+This button will be yellow if the titan is moving, meaning you'll fire your weapons with a
+'to hit' penalty - waiting for the current move to end or breaking move will give you better
+'to hit' chances. It will be red if no target is locked into the battle computer.
+
+If the target titan is not valid (not in arc-of-fire or out of range), the action is wasted. If the
+target titan is valid, the jock can select from his weapons systems. These are displayed in
+a popup window. The window can be closed with a click on the 'BACK' field or on the 'OK' 
+button and be moved with drag & drop (right mouse button).
+</pre>
+
+<img src="images/fire.jpg" width=264 height=326 alt="" border="0">
+
+<pre>
+The target's name is displayed in red if already disabled, or in yellow if crippled. 
+The scan status is indicated by the color of the words "LOCK ON TITAN:" - light green for
+a critical scan, green for a normal scan, or yellow for no successful scan on the target.
+
+Weapons valid for firing are displayed in green, along with their remaining ammo and 'to
+hit' probability; weapons which are out of range are displayed in red; reloading weapons 
+are displayed in white; weapons for which the target is not in arc-of-fire are displayed 
+yellow; disabled, destroyed or out of ammo weapons are displayed in black.
+If a titan is in the same hex as its opponent and it remains stationary during the attack, it
+can use its close combat weapons, and its arms and legs for punches and kicks.
+A prone titan can only fire its arm and head mounted weapons.
+
+<B>Attention!</B>
+If the 'to hit' chance for a cannon, energy weapon, or close combat weapon exceeds 80%
+and a successful <A href="#AM6">active scan</A> was performed on the target, the small cross hair at the left 
+border of the popup window will turn green. The jock is now able to call shots with the
+applicable weapon. Clicking on the green cross hair with the left button opens a window 
+which allows you to select a specific body part on your target for which to aim. This allows 
+you fire at the location with the valid weapons at a much reduced 'to hit' probability. 
+Each section has a specific penalty, and there is an additional 2%/hex penalty for cannons
+and 1%/hex for energy weapons for distance to the target. Close combat weapons receive 
+a 10% penalty when makin

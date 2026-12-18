@@ -1,0 +1,68 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/tro_3025_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_tro_3025_errata_zip_20261218.zip
+TITLE: tro_3025_errata.zip
+
+ZIP archive with 1 entries:
+  tro_3025_errata.txt (1013 bytes)
+
+--- Preview: tro_3025_errata.txt ---
+Technical Readout 3025 
+ 
+ERRATA 1.0
+
+Compiled Errata for First, Second and Third Printings
+
+'MECHS
+
+**Page 76, QKD-4G Quickdraw
+Completely cut the following sentence from the first paragraph, second column under Capabilities, "The arm actuators are modified to bend to the rear, meaning that the Quickdraw can fire all four lasers to the rear if the pilot so wishes."
+
+**Page 82, EXT-4A Exterminator
+In the first column, under Armament:, change from '1 Delta Dart Long Range Missile 15-Rack,' to '1 Delta Dart Long Range Missile 10-Rack.'
+
+AEROSPACE FIGHTERS
+
+*Page 147, Seydlitz
+First column, under the BattleSpace stats, the line reads, 
+Arc Type 
+ Heat 
+ S 
+ M 
+ L 
+ Extreme 
+ Mounts 
+ spacer 
+ 
+Nose 
+ Laser 
+ 8 
+ 1 
+ 1 
+ - 
+ 1 
+   
+spacer 
+Change to: 
+spacer 
+Arc 
+ Type 
+ Heat 
+ S 
+ M 
+ L 
+ Extreme 
+ Mounts 
+ 
+Nose 
+ Laser 
+ 8 
+ 1 
+ 1 
+ - 
+   1 
+ 
+* denotes corrections made in the 2nd printing.
+** denotes corrections made in the 3rd printing.
+ 
+

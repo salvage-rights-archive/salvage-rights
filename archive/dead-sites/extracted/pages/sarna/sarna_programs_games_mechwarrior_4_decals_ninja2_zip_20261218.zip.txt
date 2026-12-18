@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/ninja2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_ninja2_zip_20261218.zip
+TITLE: ninja2.zip
+
+ZIP archive with 15 entries:
+  aim_##000a498d.tga (4114 bytes)
+  direct_##0008d997.tga (4114 bytes)
+  ei_##000a3ec5.tga (4114 bytes)
+  folder_##000c9da4.tga (4114 bytes)
+  freecell_##00095ca7.tga (4114 bytes)
+  hearts_##00094509.tga (4114 bytes)
+  hitman_##000316ab.tga (4114 bytes)
+  luigi_##00048f9f.tga (4114 bytes)
+  mario2_##000d14ec.tga (4114 bytes)
+  minesweeper_##0009ae48.tga (4114 bytes)
+  mw3mapmaker_##000a7d63.tga (4114 bytes)
+  pirates_##0008114e.tga (4114 bytes)
+  ship_##0002dc8b.tga (4114 bytes)
+  solitaire_##0009e9c9.tga (4114 bytes)
+  winamp_##000b7436.tga (4114 bytes)

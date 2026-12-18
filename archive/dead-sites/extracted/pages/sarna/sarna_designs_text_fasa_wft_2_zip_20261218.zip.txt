@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/wft-2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_wft_2_zip_20261218.zip
+TITLE: wft-2.zip
+
+ZIP archive with 1 entries:
+  wft-2.txt (1977 bytes)
+
+--- Preview: wft-2.txt ---
+
+
+
+
+
+
+
+                 Type: IS WFT-2 Wolf Trap                    Mass
+
+                 Tonnage:                                   45.00
+
+                 Internal Structure:   Endo Steel II         2.50
+
+                 Engine:               270                  14.50
+                    Walking MP's:      6
+                    Running MP's:      9
+                    Jumping MP's:      6                     3.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+
+                 Gyro & Cockpit                              6.00
+
+                 Heat Sinks:           10                    0.00
+                    Heat Points:       20
+
+                 Armor Factor:         153 Ferro-Fibrous     9.00
+
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      14        20/8
+                    Lt./Rt. Torso:     11        15/7
+                    Lt./Rt. Arm:       7          14
+                    Lt./Rt. Leg:       11         22
+
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 ER PPC                RA         3          7.00
+                 Med. Laser            LT         1          1.00
+                 Med. Laser            LT         1          1.00
+                 Med. Laser            LA         1          1.00
+                 Jump Jet              CT         1          0.00
+                 Jump Jet              CT         1          0.00
+                 Jump Jet              RL         1          0.00
+                 Jump Jet              RL         1          0.00
+                 Jump Jet              LL         1          0.00
+                 Jump Jet              LL         1          0.00
+
+

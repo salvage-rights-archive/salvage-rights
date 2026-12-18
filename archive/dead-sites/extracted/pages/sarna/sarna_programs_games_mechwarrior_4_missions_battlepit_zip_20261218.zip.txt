@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/battlepit.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_battlepit_zip_20261218.zip
+TITLE: battlepit.zip
+
+ZIP archive with 10 entries:
+  resource/maps/ (0 bytes)
+  resource/maps/battlepit.mw4 (1565181 bytes)
+  resource/maps/battlepit.dep (3168 bytes)
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/BattlePit.tga (37650 bytes)
+  resource/UserMissions/battlepit.mw4 (1647315 bytes)
+  resource/UserMissions/BattlePit.nfx (3450 bytes)
+  resource/UserMissions/battlepit.dep (13260 bytes)
+  resource/BattlePit ReadMe!.txt (638 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/BattlePit ReadMe!.txt ---
+BattlePit
+A BlackKnight ONLY Map!!!
+A once prosperous mining town now gone and used as an arena
+for the Steiner Forces.
+Located on a far off moon the warriors come here to earn better ranks and pay.
+Many have fought and even more have died.
+The city is now in ruins and the buildings provide plenty of cover.
+
+Map created by MechTech, email comments to scifiprime@home.com
+
+Map is a 1x1 and has a heatsink efficiency of 1
+
+Attrition, Destruction, Team Att, Team Dest, CTF, KOTH & TKOTH.
+Also Goilaths, Clan vs IS, Absolute Attrition & Team Absolute Attrition.
+
+Just unzip the file directly into you mw4 directory.
+
+Enjoy!

@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/is-axe.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_is_axe_zip_20261218.zip
+TITLE: is-axe.zip
+
+ZIP archive with 1 entries:
+  is-axe.txt (3590 bytes)
+
+--- Preview: is-axe.txt ---
+ORIG  NAME                   TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+SOL7  SA-MN Mantis           30    X E F D 490   1765  0   5683600   270 9/14/0    89  9  14/6   7/4    8  11 12 ML 2xSL claw claw masc
+3055  SCB-9A Scarabus        30    X E F   732   1495  200 5593120   300 10/15/0   99  9  12/6   10/4   9  13 10 2xML 2xSL hatchet ecm tag
+VR55  SCB-9T Scarabus        30    X E F   820   0     0   6033820   300 10/15/0   99  9  12/6   10/4   9  13 10 2xML 2xSL hatchet ecm tag tsm
+FMDC  FS9-OE Firestarter-E   45  O X E   D 922   0     0   9792665   270 6/9/6     136 9  20/7   16/6   12 16 12 MRM20(12) MPL SPL FL FL* sword
+3025  HCT-3F Hatchetman      45            769   2180  342 3129390   180 4/6/4     104 6  14/4   14/4   11 11 11 AC10(20) 2xML hatchet
+3050  HCT-5S Hatchetman      45    X   F   826   2401  344 6169652   180 4/6/4     152 9  21/6   16/6   14 22 10 LB10(10) 3xMPL () hatchet
+VR25  CN9-YLW Yen-Lo-Wang    50            782   2104  0   3454751   200 4/6/0     136 9  18/7   14/6   15 16 10 AC20(15) 2xML hatchet (Kai Allard-Liao)
+3055  NGS-4S Nightsky        50    X     D 1029  3236  426 9507750   300 6/9/6     152 9  23/6   18/5   14 20 11 LPL 2xMPL SPL hatchet
+VR55  NGS-4T Nightsky        50    X     D 1107  0     0   9627375   300 6/9/6     152 9  23/6   18/5   14 20 11 LL+ 2xMPL SPL SL ams(12) hatchet
+VR55  NGS-5S Nightsky        50    X     D 904   0     0   8907000   300 6/9/0     152 9  23/6   18/5   14 20 14 LPL 2xMPL SPL hatchet
+VR55  NGS-5T Nightsky        50    X     D 1175  0     0   9607500   300 6/9/6     152 9  23/6   18/5   14 20 11 PPC+ 2xMPL SPL hatchet
+SOL7  SA-RN Ronin            50    X E F D 903   3002  0   8993750   250 5/8/0     161 8  23/8   17/6   15 23 10 LPL 4xSRM4(50) claw artemis ()
+FOT   BCN-3R Buccaneer       55    X   F D 1092  3285  0   11622520  330 6/9/0     179 9  27/9   19/6   17 25 10 LL+ 4xML MPL SRM6(15) hatchet artemis
+3060  TSG-9H Ti Ts'Ang       60    X E   D 1462  0     0   15368960  360 6/9/6     200 9  30/9   22/6   20 28 13 5xML+ 4xSL+ hatchet tag tsm
+3060  TSG-9J Ti Ts'Ang       60    X E   D 1464  0     0   15307360  360 6/9/6     200 9  30/9   22/6   20 28 12 LL+ 3xML+ 2xSL+ hatchet tsm
+3050  AXM-1N Axman           65    X   F D 1166  4061  530 11926723  260 4/6/4     197 9  30/6   23/6   19 28 10 AC20(10) LPL 3xML () hatchet
+BCRW  AXM-2N Axman           65    X   F D 1238  4094  0   11989010  260 4/6/4     179 9  28/6   21/6   17 24 10 LPL 3xML 2xLRM15(16) () hatchet
+ROYR  Crusader-Crael         65            897   2971  0   5512761   260 4/6/0     184 9  25/8   24/6   20 21 10 2xML 4xSRM6(15) 2xMG(200) claw claw (Crael)
+FMDC  NDA-1K No-Dachi        70    X E   D 1184  0     0   17628888  350 5/8/0     192 9  29/10  22/8   20 22 10 PPC+ SRM2(50) SRM4(25) ML 2xMRM20(12) sword tsm
+TUK   BL9-KNT Black Knight   75    X E   D 1222  5364  0   15438500  300 4/6/0     216 9  35/10  24/8   24 25 15 PPC+ LPL 2xLL 4xMPL hatchet
+SOL7  CDG-1B Cudgel          80    X E   D 1127  5363  0   9616441   400 5/8/0     232 9  35/10  26/8   25 30 16 SRM6(15) 2xSPL 10xMG(200) hatchet masc
+S7MR  GRZ-MC Grizzly         90        F D 1598  5022  0   9248160   270 3/5/3     278 9  42/15  28/10  30 38 10 2xLB10(40) () hatchet hatchet
+3055  BRZ-A3 Berserker       100   X E   D 1666  6944  793 32176333  400 4/6/0     296 9  46/15  31/10  34 38 16 PPC+ 2xLPL FL hatchet ams(12) ecm masc
+VR55  BRZ-B3 Berserker       100   X E   D 1659  0     0   32060334  400 4/6/0     296 9  46/15  31/10  34 38 16 PPC+ 2xLRM10(48) FL hatchet ams(12) ecm masc
+

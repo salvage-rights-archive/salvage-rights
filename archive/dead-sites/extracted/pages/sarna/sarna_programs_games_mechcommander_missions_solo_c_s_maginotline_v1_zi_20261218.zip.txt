@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_maginotline_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_maginotline_v1_zi_20261218.zip
+TITLE: c_s_maginotline_v1.zip
+
+ZIP archive with 2 entries:
+  Maginot Line.dpk (210215 bytes)
+  Maginot Line.txt (1061 bytes)
+
+--- Preview: Maginot Line.txt ---
+
+Title : The Maginot Line (Formerly Known as No Mans Land-Solo)
+
+Author: Merc_Ranger
+Email: Merc_Ranger@hotmail.com
+
+Objectives: Capture enemy HQ & Take out all enemy Mechs.
+
+Description:
+You must cross a heavily defended border zone inorder to locate and
+Capture the Enemy HQ. 
+This is in preperation for future pushes in the area to rid this
+sector of space of Inner Sphere Forces
+
+Intelligence is thin in this area, what we can tell you is to expect
+very heavy resistance in all areas. Sensors show Multiple Patrols
+in the sector. and we assume you will encounter numerous automated
+defenses mainly heavy turrets.
+
+You will drop close to what appears to be an unoccupied enemy field
+base giving you a repair bay to start off with, this may be useful.
+A team of support engineers with vehicles and other equipment will
+drop with you to perform salvage and repair operations after you
+complete the mission.
+
+
+Artillery:  1 small
+Sensor Probes:  3
+Camera Drones:  0
+Time Limit:  None
+RP Level: 600K
+Drop Weight:  600T
+Team:  Clan

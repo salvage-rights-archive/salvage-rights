@@ -1,0 +1,108 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/mw2bat11.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_mw2bat11_zip_20261218.zip
+TITLE: mw2bat11.zip
+
+ZIP archive with 10 entries:
+  INSTALL.EXE (14032 bytes)
+  SHOWMEK.COM (10880 bytes)
+  MW2BATCH.EXE (13808 bytes)
+  SOURCE.ZIP (18163 bytes)
+  MW2START.BAT (20 bytes)
+  MW2DONE.BAT (30 bytes)
+  ANTIZERO.BAT (892 bytes)
+  INSCORE.BAT (3275 bytes)
+  UNBATCH.BAT (1189 bytes)
+  MW2BATCH.TXT (4692 bytes)
+
+--- Preview: MW2BATCH.TXT ---
+------- MW2Batch version 1.1
+        By Alexander "Hyper-Eye" Hvostov
+        Copyright (C) 1997
+        2-24-97
+=========================================
+MW2BATCH MANUAL AND READ ME FILE
+================================
+
+INTRODUCTION
+Thank you for taking your time to download and use MW2Batch.  MW2Batch is a
+powerful but simple utility that adds itself to Mercenaries.  It does this the
+same way NAIS Shell does, by renaming the MW2.EXE file and then running it.
+However, unlike other utilities that add themselves to Mercenaries in this
+way, MW2Batch has no specific purpose in mind.  MW2Batch will call two
+separate DOS batch files before and after the sim runs.  This means that you
+can have a DOS prompt come up just before the sim runs, even after the shell
+thinks the game is playing.  Or, you can implement cheats, though I'll leave
+that to you.  After the game plays, another batch file is called.  I have used
+this to implement a zero mek cleaner which is packaged with MW2Batch.
+
+HOW MW2BATCH WORKS
+MW2Batch calls MW2START.BAT before the sim, and MW2DONE.BAT after it.  These
+are standard DOS batch files.  The command interpreter, COMMAND.COM by
+default, will process these batch files as though they were called from the
+DOS prompt.  This means you are free to do whatever you wish in these batch
+files, with one exception--environment variables you set in these batch files
+will be erased as soon as the batch file terminates.
+
+TO THIRD PARTY ADD ON DEVELOPERS
+For those of you developing third party add-ons which do not need to modify
+parameters passed to the sim, I encourage you to write your software for
+MW2Batch and package MW2Batch with your software.  YOU ARE EXPRESSLY PERMITTED
+TO PACKAGE MW2BATCH WITH THIRD PARTY ADDITIONS TO MERCENARIES OR MERCNET.
+If you do not write your software for MW2Batch, this would most likely cause
+conflicts between your software and MW2Batch's installation program, which
+currently recognizes only NAIS Shell and the PLR MEK Cleaner.
+
+FEATURES
+Additional features of MW2Batch, besides the batch files, are...
+
+        - Automated installation program
+        - Ability to abort the mission after launching
+        - zero mek cleaner
+        - Ability to view other players' 'Mechs on network games
+        - Clears the keyboard buffer when MW2Batch begins operating
+        - You can exit to DOS after the simulation ends
+
+Plans or ideas for the future include...
+
+        - Providing post-sim batch file with sim's return value
+        - External control panel to control whether "press any key" prompts
+          appear, among other things
+
+BUILT IN ZERO MEK CLEANER
+MW2DONE.BAT, the batch file called with the sim terminates, refers to another
+batch file, named ANTIZERO.BAT.  AntiZero is a zero mek cleaner for MercNet
+which will search out and destroy any known causes of zero mek.  The PLR MEK
+Cleaner from MegaGap software has been tested and has failed in some cases,
+thus allowing zero mek to occur even though some causes have been removed.
+AntiZero, being an easy-to-edit batch file, is totally expandable, even by
+the end user.  And, of course, I will send out updates to AntiZero and
+MW2Batch as soon as I can.
+
+SHOWMEK AND MEKINFO: SOMEONE USING A HACKED MECH?
+On MercNet, sometimes someone might come along with a hacked 'Mech and try to
+use it on you.  If you have NAIS Shell, it reports someone is using hacked
+tech, but what kind?  SHOWMEK is the answer.  It runs before the sim, and
+searches for network players' 'Mechs.  If it finds them, it shows them to you.
+That way you know exactly how someone's 'Mech is hacked, if it is at all.  If
+it's not, at least you know what you'll be facing.
+
+HOW TO REACH THE AUTHOR
+You can reach me, Alexander Hvostov, at shvostov@accesscom.com.  Mail me here
+if you want to integrate your software with MW2Batch, or if you want to know
+some more technical information about MW2Batch.  It would actually be
+interesting to see NAIS Shell designed for MW2Batch.  The way NAIS Shell runs
+now, it should function perfectly with MW2Batch.
+
+MW2BATCH SOURCE CODE
+In the ZIP file SOURCE.ZIP you'll find the source code for MW2Batch.  It uses
+PRJ files for Borland C++ 3.1.  It uses a fairly standard C language, but may
+not function without Borland C++ 3.1.  Still, if you like to look around at C
+code or modify it, go ahead and look around.  Send me your changes if you
+think you made a practical one and I'll try to integrate it into my next
+release of MW2Batch.
+
+WHERE YOU CAN FIND MW2BATCH
+I will be sending MW2Batch to MercWorld regularly.  You should be able to find
+it at www.mercworld.com.
+

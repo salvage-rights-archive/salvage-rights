@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_fight_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_fight_v1_zip_20261218.zip
+TITLE: pa_s_fight_v1.zip
+
+ZIP archive with 2 entries:
+  Fi_or_Fl.dpk (167261 bytes)
+  readme.txt (407 bytes)
+
+--- Preview: readme.txt ---
+Author:  Vector_Scan	
+Email:  twong88@yahoo.com
+Mission Name:  Fight or Flight 1
+Description:  Capture and defend base
+Planet:  Port Arthur
+Type:  Solo mission
+Difficulty:  Regular
+Primary Objective:	Capture Headquarter;
+			Defend Headquarter; 
+			Destroy All Units.
+Artillery: 3 small, 1 large
+Sensor Probes: 2
+Camera Drones: 1
+Time Limit: 30 min
+RP Level: 400K
+Drop Weight: 400T
+Team: Clan

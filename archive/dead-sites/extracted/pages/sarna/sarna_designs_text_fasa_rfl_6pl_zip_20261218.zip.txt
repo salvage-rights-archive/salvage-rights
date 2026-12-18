@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/rfl-6pl.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_rfl_6pl_zip_20261218.zip
+TITLE: rfl-6pl.zip
+
+ZIP archive with 1 entries:
+  rfl-6pl.txt (1209 bytes)
+
+--- Preview: rfl-6pl.txt ---
+_____RFL-6PL__________________________RIFLEMAN__________________________
+
+
+
+TONNAGE:							60
+
+INTERNAL STRUCTURE:		endo steel			 3.0
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	5
+	RUNNING MP:	8
+	JUMPING MP:	0
+
+HEAT SINKS:			11(22)				 1.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			188 ff 				10.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		20		27/10	
+	Rt/Lt TORSO		14		20/7
+	Rt/Lt ARM		10		20
+	Rt/Lt LEG		14		24
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Large Pulse			RA		3		 7.0
+4 * Medium Pulse Lasers		RA		2		 5.0 	
+Large Pulse			LA		3		 7.0
+4 * Medium Pulse Lasers		LA		2		 5.0
+
+
+
+						***** ARMS FLIP ****
+
+
+	With the extra speed that the XL engine allows and the extreme
+accuracy of pulse technology the lucky pilot of this mech can not only
+hunt them down but hit those fast fuckers too.  As with the 6AA version
+this mech is vunerable to overheating if all of its weapon systems are
+activated. However, just like the 6AA it will only be down for 1 turn and
+it can and will put ALOT of hurt into whatever is in its sights.  More
+points of damage than it has tonnage, not a bad ratio.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

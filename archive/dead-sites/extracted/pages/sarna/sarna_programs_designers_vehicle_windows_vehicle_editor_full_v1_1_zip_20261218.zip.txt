@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/vehicle/windows/vehicle_editor_full_v1_1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_vehicle_windows_vehicle_editor_full_v1_1_zip_20261218.zip
+TITLE: vehicle_editor_full_v1_1.zip
+
+ZIP archive with 3 entries:
+  setup.exe (140800 bytes)
+  SETUP.LST (5339 bytes)
+  VehicleEditor.CAB (3188664 bytes)

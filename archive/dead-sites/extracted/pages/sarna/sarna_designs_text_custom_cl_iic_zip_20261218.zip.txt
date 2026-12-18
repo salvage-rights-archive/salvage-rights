@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/cl-iic.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_cl_iic_zip_20261218.zip
+TITLE: cl-iic.zip
+
+ZIP archive with 1 entries:
+  cl-iic.txt (3671 bytes)
+
+--- Preview: cl-iic.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+2L60  Commando IIC            Commando IIC            25      E   D 816   1538  0   2372500   150 6/9/0     72  9  10/3   8/2    6  9  10 2xML+ SRM6(15) 3xSRM4(25)
+2L55  Locust IIC              Locust IIC              25      E F D 975   1388  203 2161979   200 8/12/0    77  8  10/3   8/2    8  10 10 MPL 8xSL+
+2L60  UrbanMech IIC           UrbanMech IIC           30            737   0     0   1830725   90  3/5/3     96  9  11/8   8/4    10 12 10 UAC10(20) SL+
+2L55  Jenner IIC              Jenner IIC              35    X E F D 1024  2169  204 7550888   315 9/14/8    67  7  13/7   6/3    3  8  10 SSRM4(25) 2xSRM6(30)
+2L55  Jenner IIC 2            Jenner IIC 2            35    X E F D 1351  0     0   7615350   315 9/14/9    67  7  13/7   6/3    3  8  10 LRM5(24) SPL LL+
+2L55  Jenner IIC 3            Jenner IIC 3            35    X E F D 1024  0     0   7550888   315 9/14/7    67  7  13/7   6/3    3  8  10 4xSPL NARC(12)
+TUK   Wolfhound IIC           Wolfhound IIC           35    X E F D 1473  2659  0   0         210 6/9/0     119 9  16/6   11/5   12 16 14 LL+ 3xMPL ML+* ecm (Phelan Ward)
+2L60  Clint IIC               Clint IIC               40    X E     1176  0     0   6990480   240 6/9/6     112 9  15/4   13/4   9  16 10 LB10(40) 2xML+
+2L55  Griffin IIC             Griffin IIC             40      E F D 1492  2719  430 4291910   240 6/9/6     134 9  17/6   15/5   11 20 10 LL+ SL+ 4xLRM5(48)
+2L55  Griffin IIC NC          Griffin IIC NC          40      E F D 1454  2719  0   4098710   240 6/9/6     134 9  17/6   15/5   11 20 10 LL+ SL+ 4xSSRM2(100)
+2L55  Shadow Hawk IIC         Shadow Hawk IIC         45      E F D 1646  2949  431 4752302   270 6/9/6     144 9  20/7   17/5   12 20 10 2xMPL ML+ SL+ 4xSSRM2(100)
+2L55  Shadow Hawk IIC GB      Shadow Hawk IIC GB      45      E F D 1615  0     0   4817552   270 6/9/6     144 9  20/7   17/5   12 20 10 2xLL+ ML+ SL+ 2xSPL
+2L60  Wyvern IIC              Wyvern IIC              45      E F D 1426  0     0   4060290   180 4/6/4     152 9  21/6   17/5   14 22 12 LRM10(24) SRM6(30) LL+ 2xML+ 2xSL+ FL 2xMG(200)
+BCRW  Hunchback IIC           Hunchback IIC           50    X E   D 1524  3822  0   7939999   200 4/6/4     96  8  18/4   12/3   6  12 12 2xUAC20(10) 2xML+
+2L55  Rifleman IIC            Rifleman IIC            65      E F D 2123  5287  623 5530388   195 3/5/3     211 9  30/12  20/10  20 30 20 4xLPL
+2L55  Rifleman IIC            Rifleman IIC            65      E F D 2123  5287  623 5530388   195 3/5/3     211 9  30/12  20/10  20 30 19 4xLPL SL+ beagle
+2L60  Guillotine IIC          Guillotine IIC          70      E   D 2187  0     0   7353634   280 4/6/4     192 9  27/12  22/8   20 22 16 PPC+ 2xLPL 2xML+ SRM6(15)
+2L60  Orion IIC               Orion IIC               75      E F D 1923  0     0   8267000   300 4/6/0     230 9  34/11  22/10  24 32 12 GR(16) LRM20(18) SRM4(25) 2xLL+
+2L55  Phoenix Hawk IIC        Phoenix Hawk IIC        80    X E F D 1996  5231  797 21638040  400 5/8/5     211 9  27/15  20/10  20 30 10 2xUAC10(60) MG(100)
+2L55  Warhammer IIC           Warhammer IIC           80      E F D 2159  6411  798 9264000   320 4/6/0     230 9  30/15  24/10  24 30 20 2xPPC+ 5xMPL SRM6(15)
+2L55  Marauder IIC            Marauder IIC            85      E F D 2217  6922  799 10043496  340 4/6/0     221 9  30/12  26/8   24 27 21 3xPPC+ 2xMPL 4xSL+
+2L60  Highlander IIC          Highlander IIC          90        F D 2827  0     0   9863280   270 3/5/3     278 9  40/17  28/10  30 38 12 GR(24) LRM20(24) 2xSSRM6(15) 3xMPL artemis
+

@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/slg-3s_slug.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_slg_3s_slug_zip_20261218.zip
+TITLE: slg-3s_slug.zip
+
+ZIP archive with 1 entries:
+  slg-3s_slug.txt (2395 bytes)
+
+--- Preview: slg-3s_slug.txt ---
+                          BattleMech Technical Readout
+
+SLG-3S Slug
+
+Mass: 90 tons
+Chassis: Endo Steel
+Power Plant: GM 270
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #13
+
+Type: SLG-3S Slug
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 90
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.5
+Engine:               270                                14.5
+   Walking MP:          3
+   Running MP:          5 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         280                                17.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            29               48
+   Center Torso (Rear):                      10
+   R/L Torso:               19               30
+   R/L Torso (Rear):                          8
+   R/L Arm:                 15               30
+   R/L Leg:                 19               38
+
+  BV : 1924   Cost : 9291475
+Weapons and Ammo          Location   Critical   Heat     Mass
+Gauss Rifle                   LA         7        1      15.0
+Gauss Rifle                   RA         7        1      15.0
+@Gauss Rifle (16)             RA         2        0       2.0
+@Gauss Rifle (16)             LA         2        0       2.0
+Small Laser                   CT         1        1       0.5
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+ER PPC                        LT         3       15       7.0
+CASE                          RT         1        0       0.5
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA LA 
+*** ES RT1 RT1 RT1 RT1 RT1 RT1 LT1 LT1 LT1 LT1 LT1 LT1 CT1 H1 
+ 
+*** END
+
+

@@ -1,0 +1,81 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_banawe_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_banawe_v1_zip_20261218.zip
+TITLE: pa_s_banawe_v1.zip
+
+ZIP archive with 3 entries:
+  MicroProse/MCX/P_S_BANAWE_v1.dpk (214617 bytes)
+  MicroProse/MCX/data/Missions/P_S_BANAWE_v1.TXT (323 bytes)
+  MicroProse/MCX/HACKTIPS.txt (2346 bytes)
+
+--- Preview: MicroProse/MCX/data/Missions/P_S_BANAWE_v1.TXT ---
+Author : Deutzman
+Title : BANAWE
+Planet : Port Arthur
+Type : Solo
+Alignment : Inner Sphere
+Time Limit : Conditional
+Objectives : 1-Capture Floodgate Controls, 2-Destroy All Clan Mechs
+MaxTonnage = 1000
+Resource Points = 200000
+Large Artillery Strikes = 0
+Small Artillery Strikes = 0 
+Sensors = 0 
+Cameras = 0 
+
+
+--- Preview: MicroProse/MCX/HACKTIPS.txt ---
+MISSION HACKING ADDENDUM
+
+
+Timers are necessary in making missions with objectives of something like this:
+
+1- Capture the structure or Go to this Location.
+2- Move to the extraction point in five minutes or die.
+
+We want the first objective to be completed before trying to accomplish the second.  We also want 
+the timer to start right after we accomplished the first objective.  In making the ABL file we can 
+insert two functions: CHECKOBJECTIVETIMER and SETOBJECTIVETIMER.
+
+Function CheckObjectiveTimer (Objective_Number): Real
+Sample:
+		If CheckObjectiveTimer (0) == 0.0 then
+			//make game over procedures or whatever
+Endif;
+	
+	We used the function to see if there is no time left to finish or accomplish a certain 
+objective or the first objective in this case.  You can set the objective timer at the FIT file. Like 
+this:
+
+[Objective0]
+st Name = "Destroy All Enemies"
+ul Type = 0 //Types are 0=primary, 1=secondary, 2=other, -1=invisible
+f TimeLeft = 30  //Time to accomplish objective.  -1.0 means forever
+ul Status = 0 //Status are 0=incomplete, 1=success, 2=failed
+l Points = 0 
+ 
+In this sample, we changed the Timeleft from –1 to 30 seconds.  When you are in the mission, you 
+will see the countdown in the briefing section of the tactical map.  This method of initializing the 
+objective timer starts counting down after you begin the mission.  If you want the timer to start any 
+other time, you need to use SetObjectiveTimer.
+
+Function SetObjectiveTimer (integer Objective_Number, real TimeLimit<in seconds>):NULL
+Sample :
+ 		SetObjectiveTimer (0,30.0);
+
+	We used the function to set the time limit for Objective 0 into 30 seconds.  This, however, 
+does not work properly.  It only accepts a negative number or a number from another function 
+GETTIMELEFT.
+
+	In my case I used it is way:
+		SetObjectiveTimer (0,getttimeleft/gettimeleft*TimeLimit+gametime);
+
+		GameTime is a variable used by the ABL file.
+GetTimeLeft is a function that returns a real or floating point number and it is also 
+in the ABL file.
+TimeLimit is the desired number of seconds you want before the objective can no 
+longer be accomplished.
+
+	If you want to see more of functions like these, peep through the MCX.EXE using a text 
+editor.  However, how these functions can be used is a guessing game.  
+

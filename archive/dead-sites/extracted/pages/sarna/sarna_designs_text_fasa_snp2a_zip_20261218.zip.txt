@@ -1,0 +1,262 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/snp2a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_snp2a_zip_20261218.zip
+TITLE: snp2a.zip
+
+ZIP archive with 1 entries:
+  snp2a.txt (4923 bytes)
+
+--- Preview: snp2a.txt ---
+
+
+SNP-2A SNIPER
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass:  45 Tons
+
+Chassis: Maltax 40
+
+Power Plant:  270 GM XL
+
+Cruising Speed: 66.7
+
+Maximum Speed:  94.5 [122.0]
+
+Jump Jets: None
+
+ Jump Capacity: None
+
+Armour: Leopard V Ferro-Fibrous with CASE
+
+Armament:
+
+ 1 Dragon's Fire Gauss Rifle
+
+ 2 Martell Model 5 Medium Lasers
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: DuoTeck 65
+
+Targeting and Tracking System: Spar 3c Tight Band
+
+
+
+MECH DATA
+
+
+
+Type:  SNP-2A Sniper                                         Tons
+
+Tonnage:                                                      45
+
+Internal Structure:                                          4.5
+
+Engine: 270 GM XL                                              7
+
+ Walking MPs:  6 [12]
+
+ Running MPs:  9 [12]
+
+ Jumping MPs:  0
+
+Total Heat Sinks:  10
+
+Gyro:                                                          3
+
+Cockpit:                                                       3
+
+Armor Factor:  107                                             6
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          14                16
+
+Rear Center Torso:                            10
+
+      Rt/Lt Torso:          11                13
+
+ Rear Rt/Lt Torso:                             7
+
+        Rt/Lt Arm:           7                10
+
+        Rt/Lt Leg:          11                11
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+
+
+Gauss Rifle       LA    1    15   2   1-7   8-15 16-22     7     15
+
+Ammo (Gauss) 16   LT                                       2      2
+
+CASE              LT                                       1     .5
+
+Med Laser         RT    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         CT    3     5       1-3   4-6   7-9      1      1
+
+MASC              RT                                       2      2
+
+
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 FFA                      3 Cockpit          1  3 Lower Arm Actuator
+
+   4  "                       4                     4 Hand Actuator
+
+   5  "                       5 Sensors             5 FFA
+
+   6 Gauss Rifle              6 Life Support        6  "
+
+
+
+   1   "     "                                      1
+
+   2   "     "                                      2
+
+2  3   "     "                                   2  3
+
+   4   "     "                                      4
+
+   5   "     "                                      5
+
+   6   "     "                                      6
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Ammo (Gauss) 8           1 Engine              1 Med Laser
+
+   2   "     "    "           2 Engine              2 FFA
+
+1  3 CASE                  1  3 Engine           1  3  "
+
+   4                          4 Gyro                4  "
+
+   5                          5 Gyro                5 MASC
+
+   6                          6 Gyro                6  "
+
+
+
+   1 FFA                      1 Gyro                1 FFA
+
+   2  "                       2 Engine              2  "
+
+2  3  "                    2  3 Engine           2  3  "
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 Med Laser           5  "  "
+
+   6  "  "                    6                     6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5                                                5
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Notes:
+
+
+
+The SNP-2A Sniper is basicly "a Gauss Rifle with legs" as one
+
+'MechWarrior put it.
+
+
+
+The SNP-2A was designed to infiltrate behind enemy lines, locate
+
+high priority targets, destroy them and then return to friendly
+
+lines.
+
+
+
+It is also used in long range ambushs and can function in a fire
+
+support role altough it should not wander to far from a supply base
+
+when funtioning in this role.
+
+
+
+Variants:
+
+
+
+Some 'MechWarriors have replaced one of the Medium Lasers with a
+
+Flamer.  A few have removed both Medium Lasers and replaced them with
+
+2 Small Lasers and a Flamer.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

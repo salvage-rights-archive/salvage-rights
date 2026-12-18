@@ -1,0 +1,26 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_winter_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_winter_v2_20261218.zip
+TITLE: pa_m_winter_v2.zip
+
+ZIP archive with 3 entries:
+  winterna.dpk (136089 bytes)
+  winter.DPK (138604 bytes)
+  winter.txt (425 bytes)
+
+--- Preview: winter.txt ---
+Author: Snow_Cheetah
+e-mail: knhauber@hotmail.com
+title: winter wonderland
+
+description: its a mech playground, where the only objective is to kill the other dude, but its not that simple.
+
+planet: port author
+format: multiplayer
+difficulty: ...regular...
+mission objective: kill enemy players
+settings:  600K
+Drop Weight:  900T
+Team:  Inner Sphere or Clan
+
+comments: available in regular and no artillery form!

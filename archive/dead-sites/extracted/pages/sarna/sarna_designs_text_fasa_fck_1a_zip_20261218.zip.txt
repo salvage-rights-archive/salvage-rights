@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/fck-1a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_fck_1a_zip_20261218.zip
+TITLE: fck-1a.zip
+
+ZIP archive with 1 entries:
+  fck-1a.txt (1797 bytes)
+
+--- Preview: fck-1a.txt ---
+ 
+ 
+Type:    FCK-1A Firechicken
+Tons:                         15
+Internal Structure:            1.5
+Engine:            120 GM XL   2
+         Walking:  8
+         Running:  12
+         Jumping:  0
+Total Heat Sinks:  10          0
+Gyro:                          2
+Cockpit:                       3
+Armor Factor:      48          3
+         Head:  3     4
+           CT:  5     6/4
+        R/L T:  4     6/2
+        R/L A:  2     4
+        R/L L:  3     5
+ 
+Weapons & Ammo:
+Flamer           RA       1    1
+SRM2 (Streak)    LA       1    1.5
+Ammo (SRM) 50    CT       1    1
+ 
+ 
+Background:
+  The "Firechicken" was originally designed as a
+non-combat mech, used by local fire-fighting/slash
+burning forces. The SRM launcher can fire regular
+missiles as well as fire-retardent missiles for 
+which it was originally designed. However, this
+mech was only created in small quantities, as it
+is very expensive for its original purpose.
+  This mech has seen occasional combat, the most
+note-worthy case is when a small virtually un-
+protected world was invaded by Periphery bandits
+and this mech managed to ignite three of their
+invading mechs before being destroyed. This is
+the battle in which the unit known as
+O'Keefe's Roadrunners was formed.
+  The Roadrunners' tech was so impressed with how
+it performed, that he is currently designing a
+30 ton/combat version of this mech known as the
+Pyro (alias Pyromaniac). Stats at this time
+however, are unknown.
+ 
+ 
+ 
+  ||\_      Trevor Ryder                      ACME BBS
+  // o\_    tryder@oksun1.okanagan.bc.ca      (604) 765-0785
+ ||  ___\   tryder@okcins.okanagan.bc.ca      Fido: 1:353/200
+ ||   \                  
+ ||____|    BTMUSE 3026: Capt. Rand(olf O'Keefe), 7th Crucis Lancers
+(_______)   BTMUSE 3056: Colonel Grayson Carlyle, Gray Death Legion
+

@@ -1,0 +1,81 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3057_revised/3057r_avatar_heavycruiser_222-223.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3057_revised_3057r_avatar_heavycruiser_22_20261218.pdf
+TITLE: 3057r_avatar_heavycruiser_222-223.pdf
+
+AVATAR (HEAVY CRUISER)
+
+      In 2531, the Terran Hegemony began to phase out its Aegis-class Heavy Cruisers          Cargo                                   4 Doors
+in favor of the larger Avatar. The 830,000-ton Avatar outweighed its predecessor by                  Bay 1: Fighters (12)             4 Doors
+some 85,000 tons, largely because of its heavier armor and weaponry. Despite this                    Bay 2: Fighters (12)             1 Door
+weight increase, the Avatar also proved a quicker vessel than the Aegis, able to                     Bay 3: Cargo (60,886 tons)
+maintain 1.5 Gs of acceleration for sustained periods. While the Aegis's thruster ports
+for maneuvering were small and few in number, limiting how fast the ship responded in         DropShip Capacity: 6
+maneuvers, the Avatar corrected this deficiency by installing large maneuvering               Grav Decks: 2 (185-meters and 145-meters diameter)
+thrusters--attitude thrusters--which increased the ship's agility.                            Escape Pods: 40
+                                                                                              Life Boats: 60
+      The Avatar's strength, though, lay with its weapons system. Utilizing a balanced        Crew: 55 officers, 156 enlisted / non-rated, 96 gunners, 25 marines and 48 bay personnel
+mixture of naval PPCs and autocannons supplemented by Killer Whale launchers and
+naval lasers, the Avatar's broadside was as devastating as it was heavy. One                  Ammunition: 300 Killer Whale missiles (15,000 tons), 480 rounds NAC/20 ammunition (160 tons),
+problem plagued the Avatar-class, however; non-critical and critical electrical systems       120 rounds NAC/30 ammunition (96 tons), 150 rounds LRM 20 ammunition (25 tons)
+alike could short out without warning. The problem was never resolved, which led to
+the class' demise.                                                                            Notes: Mounts 1,259 tons of standard armor, equipped with lithium-fusion battery system.
+
+      In the early twenty-eighth century, the aging Avatar was itself replaced by the Luxor-  Weapons:                                         Capital Attack Values (Standard)
+class cruiser. Many Avatars were placed in reserve fleets or reassigned as training                                                              Medium Long Extreme
+vessels. When troops loyal to Stephan Amaris seized Terra in December of 2766, they           Arc (Heat) Type                         Short                                      Class
+gained control of three Avatar-class vessels undergoing refitting at the orbiting Ian
+Cameron yards. Six Avatars survived until the war's end--five in service with the SLDF        Nose (1,410 Heat)
+and one Rim Worlds vessel captured at Nusakan in 2773. Although the Avatars were
+almost obsolete by the standards of the era, General Kerensky chose to take these                       6 NL55                        33       33      33      33 Capital Laser
+vessels with the Exodus fleet, where their superb cargo and DropShip capacities would
+be of considerable value; they're currently mollballed in naval caches.                                 4 Heavy NPPC                  60       60      60      60                Capital PPC
+
+AVATAR (HEAVY CRUISER)                                                                        FL/FR (804 Heat)
+
+Tech: Star League                                                                                       2 NAC/20 (80 rounds)          40         40      40    --                Capital AC
+Introduced: 2531                                                                                                                                 30      30
+Mass: 830,000 tons                                                                                      2 Heavy NPPC                  30         12      12    30                Capital PPC
+Length: 855 meters                                                                                                                               11      11
+Sail Diameter: 1,250 meters                                                                             3 Killer Whale (50 missiles)  12       5 (48)  5 (48)  12 Capital Missile
+Fuel: 4,500 tons (11,250)
+Tons/Burn-day: 39.52                                                                                    3 NL35                        11                       -- Capital Laser
+Safe Thrust: 3
+Maximum Thrust: 5                                                                                       3 LRM 20+Artemis (30 rounds) 5 (48)                    --                LRM
+Sail Integrity: 5
+KF Drive Integrity: 17                                                                        LBS/RBS (1,472 Heat)
+Heat Sinks: 2,399
+Structural Integrity: 85                                                                                2 NAC/30 (60 rounds)          60       60      60      --                Capital AC
+Battle Value: 83,179
+                                                                                                        4 Heavy NPPC                  60       60      60      60                Capital PPC
+Armor
+       Fore: 103                                                                                        3 Killer Whale (50 missiles)  12       12      12      12 Capital Missile
+       Fore-Sides: 93
+       Aft-Sides: 93                                                                                    6 NL35                        21       21      21      -- Capital Laser
+       Aft: 83
+                                                                                              AL/AR (804 Heat)
+
+                                                                                                        2 NAC/20 (80 rounds)          40         40      40    --                Capital AC
+                                                                                                                                                 30      30
+                                                                                                        2 Heavy NPPC                  30         12      12    30                Capital PPC
+                                                                                                                                                 11      11
+                                                                                                        3 Killer Whale (50 missiles)  12       5 (48)  5 (48)  12 Capital Missile
+
+                                                                                                        3 NL35                        11                       -- Capital Laser
+
+                                                                                                        3 LRM 20+Artemis (30 missiles) 5 (48)                  --                LRM
+
+                                                                                              Aft (450 Heat)
+
+                                                                                                        6 NL35                        21         21      21    -- Capital Laser
+                                                                                                                                                 40      40
+                                                                                                        2 NAC/20 (80 rounds)          40       5 (48)  5 (48)  --                Capital AC
+
+                                                                                                        3 LRM 20+Artemis (30 missiles) 5 (48)                  --                LRM
+
+222
+
+
+AVATAR (HEAVY CRUISER)
+
+                                                                                                                                                                                                        223

@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/faqs/ccg_faq_mechwarrior.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_faqs_ccg_faq_mechwarrior_zip_20261218.zip
+TITLE: ccg_faq_mechwarrior.zip
+
+ZIP archive with 1 entries:
+  ccg_faq_mechwarrior.txt (1808 bytes)
+
+--- Preview: ccg_faq_mechwarrior.txt ---
+MechWarrior Frequently-Asked Questions
+
+Q: Is C3 cumulative? If I have three 'Mechs with C3, do they get +4, +6?
+A: No, if you have two or more 'Mechs in a battle with C3, they each get +2, 
+   but no more.
+
+Q: What is a Faction?
+A: Faction is a keyword. As per the text appearing on these cards, you may 
+   only have one in play at a time.
+
+Q: Where may Terrain cards be played?
+A: You can play Terrain cards on one of your regions: Stockpile, Scrapheap, 
+   Patrol Region, Command Post and the Under Construction Region. They apply 
+   to missions that target any card, 'Mech, or site in the region.
+
+Q: I have a Fog-Shrouded Moors on my Stockpile and Rocky Gorge in my Patrol 
+   region. My opponent attacks my Stockpile and I block with a 'Mech in my 
+   Patrol region. Do I get both regions' bonuses?
+A: No, the only Terrain card that matters is the one where the target of the 
+   mission resides.
+
+Q: With unique cards that count as other unique cards (Kai, Champion of 
+   Solaris, Victor Steiner-Davion, and so on), can you have both versions of 
+   the card in your deck?
+A: Yes, but you may only have one in play at a time.
+
+Q: I have a Puma, a Fenris with a Ristar Mechwarrior on it, a Daishi, a 
+   Training Facility, and a Warrior Caste in play. I play Natasha on the 
+   Daishi. What attack and initiative bonuses do my 'Mechs have?
+A: The issue is whether or not Warrior Caste transfers the Training Facility's
+   effect on Natasha to the other 'Mechs. The ruling is that Warrior Caste 
+   should say "base attack and initiative bonuses," so no, it doesn't transfer
+   the effect. The 'Mechs have the following bonuses: Puma, +3/+3 (Natasha 
+   only); Fenris, +5/+5 (Ristar w/Training Facility + Natasha); Daishi, +4/+4
+   (Natasha w/Training Facility).
+
+

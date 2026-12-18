@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/cm-spiderhills.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_cm_spiderhills_zip_20261218.zip
+TITLE: cm-spiderhills.zip
+
+ZIP archive with 11 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/cm-spiderhills.mw4 (1473564 bytes)
+  resource/UserMissions/cm-spiderhills.dep (14629 bytes)
+  resource/UserMissions/CM-SpiderHills.nfo (1038 bytes)
+  resource/UserMissions/CM-SpiderHills.nfx (1039 bytes)
+  resource/UserMissions/CM-SpiderHills.tga (37650 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/cm-spiderhills.dep (10507 bytes)
+  resource/maps/cm-spiderhills.mw4 (2332396 bytes)
+  resource/ (0 bytes)
+  CM-Spiderhills.txt (1279 bytes)
+
+--- Preview: CM-Spiderhills.txt ---
+This grassy, Mountain terrain is spider shaped on the mini-map. Hence the name. I couldn't 	find culturals that would really fit the terrain color of this map. So I just added 2 Mech Hangers, about 16 barracks,about 32 turrets widspread,12 AI mechs, and 5 or 6 Mechbays.  Just enough to keep the map from being to barren.Deep Water was added to the lower terrain as well. Due to the shape of the mountains, jumpjets are recommended and server bots don't travel this map too well in Team Attrition. Gameplay types supported are Attrition, Team Attrition, King of the Hill, and Team King of the Hill. This map plays well in Attrition and Team Attrition, But its gameplay is best with King of the Hill and Team King of the Hill. We've found no serious flaws with this map (ones we did find have already been corrected). Screenshots can be found at the Cloud's Mercs website at http://home.attbi.com/~windtaz1. So hope you enjoy this  map done by Silver Cloud -Commander of Cloud's Mercs :)  Cloud - out		              	
+Just place the files in the resource/maps folder into your MW4 resource/map folder
+Place the files in the resource/usermissions folder into your MW4 resource/usermissions folder
+Do the above and you'll be all set to play CM-Spiderhills in MW4 and Black Knight

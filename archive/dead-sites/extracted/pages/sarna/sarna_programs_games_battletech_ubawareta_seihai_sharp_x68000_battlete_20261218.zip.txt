@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battletech_ubawareta_seihai/sharp_x68000_battletech_ubawareta_seihai.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battletech_ubawareta_seihai_sharp_x68000_battlete_20261218.zip
+TITLE: sharp_x68000_battletech_ubawareta_seihai.zip
+
+ZIP archive with 3 entries:
+  battletech (1992)(crossmedia)(disk 1 of 3)(disk a).dim (1261824 bytes)
+  battletech (1992)(crossmedia)(disk 2 of 3)(disk b).dim (1261824 bytes)
+  battletech (1992)(crossmedia)(disk 3 of 3)(opening).dim (1261824 bytes)

@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mad-6s.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mad_6s_zip_20261218.zip
+TITLE: mad-6s.zip
+
+ZIP archive with 1 entries:
+  mad-6s.txt (1326 bytes)
+
+--- Preview: mad-6s.txt ---
+______MAD-6S_________________________________MARAUDER____________________
+
+
+
+TONNAGE:							75
+
+INTERNAL STRUCTURE:		endo steel			 3.75
+
+ENGINE:				325 XL				11.25
+
+	WALKING MP:	4
+	RUNNING MP:	6
+	JUMPING MP:	0
+
+HEAT SINKS:			16(32)				 6.0
+
+GYRO:								 4.0
+	
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			224				14.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		23		35/10
+	Rt/Lt TORSO		16		24/8
+	Rt/Lt ARM		12		23
+	Rt/Lt LEG		16		30
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RA		3		 7.0
+ER PPC				LA		3		 7.0
+Medium Laser			RA		1		 1.0
+Medium Laser			LA		1		 1.0	
+Gauss Rifle			RT		7		15.0
+ AMMO (GAUSS) 16		CT		2		 2.0
+CASE				RT		1		 0.5
+
+
+	Those of us who have always liked the Steiner version of the new
+Marauder but really hated loosing that armor and only having 8 reloads
+for that wonderful Gauss are in for some happy days.  Now intrroducing the
+new and IMPROVED Steiner varient.  Walking around with enough armor to
+protect our frail hides and enough ammo to stay in the fight.  It almost
+makes me feel sorry for the next poor fool who just counts to 8 and comes
+running out of the brush.  Almost but not quite... ahhhh the musical
+*whump* of discharging magnetoes.... IF they are not pointed in your
+direction.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

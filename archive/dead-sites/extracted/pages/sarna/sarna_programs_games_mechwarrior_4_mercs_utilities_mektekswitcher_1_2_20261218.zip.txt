@@ -1,0 +1,193 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4_mercs/utilities/mektekswitcher_1.2.2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_mercs_utilities_mektekswitcher_1_2_20261218.zip
+TITLE: mektekswitcher_1.2.2.zip
+
+ZIP archive with 2 entries:
+  MekTekSwitcher.exe (615936 bytes)
+  SwitcherReadme.txt (7759 bytes)
+
+--- Preview: SwitcherReadme.txt ---
+*******************************************************************************
+*** MekTek Expansion Pack Switcher 1.2.2, readme file.                      ***
+*** Author: Giovanni "EvilCow" Di Sirio                                     ***
+***                                                                         ***
+*** E-Mail: evilcow@mektek.net, herpes@ngi.it, ICQ: 1302108                 ***
+*** My Homepage:    http://mw4.ngi.it/evilbot                               ***
+*** MekPak Support: http://www.mektek.net/forums                            ***
+*******************************************************************************
+
+********************************
+*** READ THIS FIRST, YES YOU ***
+********************************
+WE WILL NOT ACCEPT ANY RESPONSIBILITY IF YOU FAIL THE INSTALLATION PROCEDURE AND
+DAMAGE YOUR GAME OR YOUR DATA OR YOUR SYSTEM. Have a nice day :-)
+
+Before you proceed with installation it would be a GOOD idea to copy the whole
+game directory somewhere in your Hard Disk, this way you will be able to restore
+the game if something goes wrong.
+If you are skilled enough to restore single files you may save disk space by
+doing the backup of just the following files:
+
+        MW4Mercs.ICD
+        resource\core.mw4
+        resource\props.mw4
+        resource\textures.mw4.
+
+This 4 files will be enough to restore your game status without have to
+reinstall it. If you dont make a backup you will be alone if something goes
+wrong.
+
+Now read on.
+
+********************************
+*** Purpose                  ***
+********************************
+
+This program will allow you to switch MW4 Mercenaries between the classic game
+and the new MekTek Expansion pack without have to duplicate the game directory
+wasting 1GB of disk space.
+
+********************************
+*** Requirements             ***
+********************************
+
+- MW4 Mercenaries installed and with patch PR1 (both English and German
+  versions).
+- All game files UNMODIFIED.
+- A Backup of your game directory.
+
+********************************
+*** Features                 ***
+********************************
+
+- Self installing.
+- Game switch without have to execute the autoconfig and accept the EULA.
+- Automatic MekPak download and installation.
+- Automatic MekPak updates download and installation.
+
+********************************
+*** Installation             ***
+********************************
+
+1 - Install MW4 Mercenaries (skip this step if you already did it).
+2 - Install Patch PR1 for MW4 Mercenaries (skip this step if you already did
+    it).
+3 - Copy the MekTekSwitcher.exe into your MW4 Mercenaries main directory,
+    it is the same directory containing the file MW4Mercs.exe.
+4 - Execute MekTekSwitcher.exe from within the game directory.
+5 - Press "Install" and follow the download/installation procedure.
+6 - Launch the Switcher using your desktop/startmenu icon, it will give you the
+    option to launch the classic game or the enhanced game.
+7 - Enjoy :-)
+
+********************************
+*** F.A.Q.                   ***
+********************************
+Q - Are the old variants compatible with the expansion pack ?
+A - Yes but can notice problems with ammo in the mechlab for some old weapons:
+    MG, CMG, MRM, SMRM, AC5, RAC5. Workaround: redo the variant or just
+    uninstall and reinstall the weapon on the mech.
+
+Q - Does the switcher keep 2 separate folders for old and new variants ?
+A - Yes it does.
+    When the Classic PR1 is selected you will see the following folders:
+        resource\MercsVariants               (Classic PR1 variants)
+        resource\MercsVariants.MPK           (MekPak variants)
+    When the MekPak is selected you will see the following folders:
+        resource\MercsVariants               (MekPak variants)
+        resource\MercsVariants.PR1           (Classic PR1 variants)
+
+Q - I have a lot of installed maps, is this a problem with the MekPak or the
+    Switcher ?
+A - No, all known maps work perfectly, this include New Battlefiels, old PRO
+    maps and all the usual league maps.
+
+Q - Do I have to launch the game with the Switcher? what about the Zone users?
+A - The normal game icons will launch the latest switched version. Zone users
+    have to select the game with the Switcher then use the normal launch
+    procedure.
+
+********************************
+*** Troubleshooting          ***
+********************************
+P - When in the MekPak game I dont see my old variants.
+S - Copy all the variants files
+    from
+        resource\MercsVariants.PR1
+    to
+        resource\MercsVariants
+    This will make available the PR1 variants to the MekPak too. Make sure to
+    NOT copy your MekPak variants in the Classic PR1 folder.
+
+P - My mercs PR1 crashes when I enter in the mechlab.
+S - You have some MekPak variants into your Classic PR1 variants folder, remove
+    the illegal variants files.
+
+P - The Switcher installer gives me a CRC error and it wont install.
+S - The Switcher requires a clean Mercs Classic PR1 installation, please remove
+    all the programs that can modify the switchable files:
+        MW4Mercs.ICD
+        resource\core.mw4
+        resource\props.mw4
+        resource\textures.mw4.
+    This includes: custom huds, sounds, skins, no CD hacks. Uninstall everything
+    before installing the MekPak and the Switcher.
+    If nothing work then reinstall the game and make sure to install the
+    Switcher just after the MekPak. See the installation procedure.
+    A virus check is a good idea too, some viruses can modify executable files.
+
+P - For some reason the automatic download and installer does not work for me
+    how can I install the pack ?
+S - Download the MekPak patcher executable (MekPak1.exe) and execute it. Make
+    sure to select the option to save the backup files if you want to install
+    the switcher too.
+    To install the switcher copy MekPakSwitcher.exe in the mercs forder after
+    the mekpack installation and execute it from there, then click on "Install".
+
+********************************
+*** Versions History         ***
+********************************
+
+Version 1.2.2
+- BIG FIX: Fixed a bug that generated CRC errors for German versions.
+
+Version 1.2.1
+- NEW FEATURE: CRC on downloaded files to prevent virus propagation. Files with
+  invalid CRC are rejected and deleted.
+- Made the shortcuts checkboxes activated by default, this way it is unlikely
+  somebody will not have the links to launch the switcher.
+
+Version 1.2.0
+- NEW FEATURE: Automatic download of the full installer.
+- BUG FIX: Game execution in window not working when launching the enhanced
+  game.
+- Game path taken from current directory instead of registry. This will allow
+  the installation on multiple game installations.
+- Changed some error messages to make them more user friendly.
+
+Version 1.1.1
+- BUG FIX: Fixed bug that made the switcher fail under some conditions. If your
+  game was locked by the bug just remove the ".pr1" from:
+        MW4Mercs.ICD.pr1
+        resource\core.mw4.pr1
+        resource\props.mw4.pr1
+        resource\textures.mw4.pr1
+
+Version 1.1.0
+- NEW FEATURE: Option to run the game in a window.
+- NEW FEATURE: Auto Update function.
+- NEW FEATURE: Support for German MW4 Mercenaries.
+
+Version 1.0.2
+- NEW FEATURE: Now it is possible to switch without run the game.
+- NEW FEATURE: Now it is possible to run a Win32 Dedicated Server without have
+  to set options.
+
+Version 1.0.1
+- BUG FIX: The switcher window is resizeable, fixed.
+- BUG FIX: The switcher launches the game even after an error, fixed.
+
+Version 1.0.0
+- Initial release.
+

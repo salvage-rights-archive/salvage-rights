@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/media/fonts/btfonts.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_fonts_btfonts_zip_20261218.zip
+TITLE: btfonts.zip
+
+ZIP archive with 3 entries:
+  Hvymtl2.ttf (28376 bytes)
+  Hvymtl1.ttf (71268 bytes)
+  HVYMTL5.TTF (35308 bytes)

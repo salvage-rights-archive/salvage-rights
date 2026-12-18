@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/wlf-3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_wlf_3_zip_20261218.zip
+TITLE: wlf-3.zip
+
+ZIP archive with 1 entries:
+  wlf-3.txt (1779 bytes)
+
+--- Preview: wlf-3.txt ---
+________WLF-3___________________________WOLFHOUND_______________________
+
+
+
+TONNAGE:							35
+
+INTERNAL STRUCTURE:		endo steel			 1.75
+
+ENGINE:				245 XL				 6
+
+	WALKING MP:	 7
+	RUNNING MP:	11
+	JUMPING MP:	 7
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			120 				 7.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		  9
+	CENTER TORSO		11		16/6
+	Rt/Lt TORSO		 8		11/5
+	Rt/Lt ARM		 6		 12
+	Rt/Lt LEG		 8		 16
+B
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RA		2		 5.0	
+Medium Laser			RT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			 H		1		 1.0
+Medium Laser 			CT(R)		1		 1.0
+Small Laser			LA		1		 0.5
+Small Pulse Laser		LA		1		 1.0
+Jump Jet			RT		1		 0.5
+Jump Jet			LT		1		 0.5
+Jump Jet			CT		1		 0.5
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+
+_______________________________________________________________________
+------------------------- OPTIONAL CONFIGURATION ----------------------
+-----------------------------------------------------------------------
+
+Left Arm lasers may be removed in favor of either:
+	-Gaurdian ECM
+	     or
+	-Beagle Active Probe
+-----------------------------------------------------------------------
+
+
+	The Wolf Hound.... designed by House Davian and Wolf's Dragoons to
+be a light mech (especially the panther) hunter/killer.  A role it
+performs almost perfectly.  The basic design has just 1 little flaw: the
+mech can't jump.  With this modification that little problem has been
+eliminated and the weapons systems increased.  The optional configuration
+reduces the offensive weapons available to the pilot but then again, they
+are really not all THAT needed.  The remaining weapons are more than
+enough to deal with most any light mech.
+

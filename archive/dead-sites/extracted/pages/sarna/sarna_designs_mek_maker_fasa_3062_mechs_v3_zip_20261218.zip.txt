@@ -1,0 +1,217 @@
+SOURCE: https://www.sarna.net/files/download/designs/mek_maker/fasa/3062_mechs_v3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_mek_maker_fasa_3062_mechs_v3_zip_20261218.zip
+TITLE: 3062_mechs_v3.zip
+
+ZIP archive with 41 entries:
+  3050 and 3062+ Mechs/ARCAS.MEP (2342 bytes)
+  3050 and 3062+ Mechs/DASIWMKR.MEP (2271 bytes)
+  3050 and 3062+ Mechs/HSN7D.MEP (2266 bytes)
+  3050 and 3062+ Mechs/ICETAPME.MEP (2702 bytes)
+  3050 and 3062+ Mechs/ICHETAA.MEP (2540 bytes)
+  3050 and 3062+ Mechs/ICHETAB.MEP (2261 bytes)
+  3050 and 3062+ Mechs/ICHETAC.MEP (2390 bytes)
+  3050 and 3062+ Mechs/ICHETAD.MEP (2546 bytes)
+  3050 and 3062+ Mechs/MADCAT2.MEP (2300 bytes)
+  3050 and 3062+ Mechs/MCATPRYD.MEP (2332 bytes)
+  3050 and 3062+ Mechs/SCYLLA.MEP (2430 bytes)
+  3050 and 3062+ Mechs/SGT8R.MEP (2224 bytes)
+  3050 and 3062+ Mechs/UZL2S.MEP (2374 bytes)
+  3050 and 3062+ Mechs/READ ME BEFORE USE!!!.txt (2511 bytes)
+  3050 and 3062+ Mechs/ (0 bytes)
+  3050 and 3062+ Mechs/MADR_2_C.MEP (2130 bytes)
+  3050 and 3062+ Mechs/TDR7SE.MEP (2046 bytes)
+  Mep Pak 3050 and 3062+/ARCAS.MEP (2342 bytes)
+  Mep Pak 3050 and 3062+/DASIWMKR.MEP (2271 bytes)
+  Mep Pak 3050 and 3062+/HSN7D.MEP (2266 bytes)
+  Mep Pak 3050 and 3062+/MADR_2_C.MEP (2130 bytes)
+  Mep Pak 3050 and 3062+/TDR7SE.MEP (2046 bytes)
+  Mep Pak 3050 and 3062+/MAD7M.MEP (2248 bytes)
+  Mep Pak 3050 and 3062+/ICETAPME.MEP (2702 bytes)
+  Mep Pak 3050 and 3062+/ICHETAA.MEP (2540 bytes)
+  Mep Pak 3050 and 3062+/ICHETAB.MEP (2261 bytes)
+  Mep Pak 3050 and 3062+/ICHETAC.MEP (2390 bytes)
+  Mep Pak 3050 and 3062+/ICHETAD.MEP (2546 bytes)
+  Mep Pak 3050 and 3062+/MADCAT2.MEP (2300 bytes)
+  Mep Pak 3050 and 3062+/MCATPRYD.MEP (2332 bytes)
+  Mep Pak 3050 and 3062+/SCYLLA.MEP (2430 bytes)
+  Mep Pak 3050 and 3062+/SGT8R.MEP (2224 bytes)
+  Mep Pak 3050 and 3062+/UZL2S.MEP (2374 bytes)
+  Mep Pak 3050 and 3062+/READ ME BEFORE USE!!!.txt (3313 bytes)
+  Mep Pak 3050 and 3062+/ (0 bytes)
+  Mep Pak 3050 and 3062+/BMSTR2C2.MEP (2094 bytes)
+  Mep Pak 3050 and 3062+/KODIAK2.MEP (2020 bytes)
+  Mep Pak 3050 and 3062+/NAPMC.MEP (2164 bytes)
+  Mep Pak 3050 and 3062+/P1WFIRE.MEP (2671 bytes)
+  Mep Pak 3050 and 3062+/PROMTHS.MEP (2684 bytes)
+  Mep Pak 3050 and 3062+/gzilla.mep (2011 bytes)
+
+--- Preview: 3050 and 3062+ Mechs/READ ME BEFORE USE!!!.txt ---
+3050 and 3062+ 'MECHS v.2  8:56 PM 7/9/02
+
+Hello, you may know me as BATTLEMASTER, or Tim Vinni (either name is ok, but I prefer BATTLEMASTER).  The folder you've been sent or downloaded contains BattleMech Designs maded with Mech Engineer Pro.  These designs are 3050 and 3062+ 'mechs used for play in MegaMek.  There are a few notes that I have for these 'mechs (especally for Clan 'Mechs):
+
+-Some 'mechs have design problems (Ex.  Scylla).  This 'mech I have found to be a ton underweight.  I used the extra ton for AP.  If anybody knows what this extra ton is really, used for, contact me.
+
+-These 'mechs will only work with 0.26.0 and above.
+
+<<<<<<INSTALLATION INSTRUCTIONS>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to MegaMek/Data.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/Mep, and paste the .mep files there.
+
+7.  Hop in the cockpit and start the Brawl!!!
+
+<<<<<<UPDATING YOUR 3050 AND 3062+ 'MECHS>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to MegaMek/Data.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/Mep, and paste the .mep files there.
+
+7.  Your PC will ask you if you want to replace the existing files.  Click on "Yes to All".  They will be replaced, and the new ones will be put in.
+
+8.  Hop in the cockpit and start the Brawl!!!
+
+
+<<<<<<'MECHS IN THIS FILE (IN THEIR FILE ORDER)>>>>>>
+
+Arcas
+Daishi Widowmaker (Dire Wolf)
+HS7-D Hellspawn
+Iron Cheetah PRIME
+Iron Cheetah A
+Iron Cheetah B
+Iron Cheetah C
+Iron Cheetah D
+Mad Cat Mk.  II (Timberwolf Mk.  II)
+Marauder II C*
+Mad Cat Pryde (Timberwolf)
+Scylla
+SGT-8R Sagittaire
+TDR-7SE Thunderbolt
+UZL-2S Uziel
+
+*This is the Clan version of the Marauder II.
+
+Any questions or comments?  Contact me at TVBattlemaster@cs.com, or post in the MechWarrior/BattleTech Forums at THE DARK KNIGHT MERCENARY FORUM, at http://battlemaster.proboards.com.  You have to be a member to post.  Sorry!!!
+
+I'd like to thank MaSaKaRi for hosting this download on his site, http://www.battletechmodproductions.com.  Thanks a lot:)
+
+And also, I got the 3062+ Designs off www.chaosmarch.com.  Thanks:)
+
+You could find MegaMek at http://megamek.sourceforge.net.
+
+Thank you for showing your interest for these 'mechs:)
+
+BATTLEAMASTER (ilKhan, Dark Knight Mercenary Corps)
+
+
+
+--- Preview: Mep Pak 3050 and 3062+/READ ME BEFORE USE!!!.txt ---
+Mep Pak 3050 and 3062+ v.3  7:06 PM 7/16/02
+
+Hello, you may know me as BATTLEMASTER, or Tim Vinni (either name is ok, but I prefer BATTLEMASTER).  The folder you've been sent or downloaded contains BattleMech Designs maded with Mech Engineer Pro.  And that's how this file (and a little help from MaSaKaRi) earned this file this new name, the Mep Pak.  These designs are 3050 and 3062+ 'mechs used for play in MegaMek.  There are a few notes that I have for these 'mechs (especally for Clan 'Mechs):
+
+-Some of these 'mechs are FASA designs, but have never been really published or produced (NRP).  'Mechs like these include 'mechs from the MechWarrior Series, Scenario Packs, 'mechs that never made it, and more.  'Mechs that'll fit into these catagories will be labeled NRP.
+
+-Some 'mechs have design problems (Ex.  Scylla).  This 'mech I have found to be a ton underweight.  I used the extra ton for AP.  If anybody knows what this extra ton is really used for, contact me.
+
+-These 'mechs will only work with 0.26.0 and above.
+
+<<<<<<INSTALLATION INSTRUCTIONS>>>>>>
+
+1.  Creat a mep folder in your MegaMek/Data/Mechfiles directory if you don't have one already.
+
+2.  Download the folder to "Program Files".
+
+3.  Unzip the file to the MegaMek directory.
+
+4.  On the toolbar, click on "Edit".
+
+5.  In the Edit Bar, click on "Select All".
+
+6.  Click on "Copy"
+
+7.  Go to MegaMek/Data/Mep, and paste the .mep files there.
+
+8.  Hop in the cockpit and start the Brawl!!!
+
+<<<<<<UPDATING YOUR MEP PAK 3050 AND 3062+>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to the MegaMek directory.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/MechFiles/mep, and paste the .mep files there.
+
+7.  Your PC will ask you if you want to replace the existing files.  Click on "Yes to All".  They will be replaced, and the new ones will be put in.
+
+8.  Hop in the cockpit and start the Brawl!!!
+
+
+<<<<<<'MECHS IN THIS FILE (IN THEIR FILE ORDER)>>>>>>
+
+Arcas
+Battlemaster IIC 2 (NRP)
+Daishi Widowmaker (Dire Wolf)
+Gausszilla (NRP)
+HS7-D Hellspawn
+Iron Cheetah PRIME
+Iron Cheetah A
+Iron Cheetah B
+Iron Cheetah C
+Iron Cheetah D
+Kodiak 2 (NRP)
+Mad Cat Mk.  II (Timberwolf Mk.  II)
+Marauder II C*
+Mad Cat Pryde (Timberwolf)
+NAP-MC Napoleon (NRP)
+P1 Wildfire (NRP)
+Prometheus (NRP)
+Scylla
+SGT-8R Sagittaire
+TDR-7SE Thunderbolt
+UZL-2S Uziel
+MAD-7M Marauder
+
+*This is the Clan version of the Marauder II.
+
+Any questions or comments?  Contact me at TVBattlemaster@cs.com, or post in the MechWarrior/BattleTech Forums at THE DARK KNIGHT MERCENARY FORUM, at http://battlemaster.proboards.com.  You have to be a member to post.  Sorry!!!
+
+I'd like to thank MaSaKaRi for hosting this download on his site, http://www.battletechmodproductions.com.  Thanks a lot:)
+
+And also, I got the 3062+ Designs off www.chaosmarch.com.  Thanks:)
+
+Another thing.  The NRP designs were off of the TRO Legends site.  Here's the link.  
+http://www.geocities.com/timessquare/dome/6058/trl/trlintro.htm
+
+You could find MegaMek at http://megamek.sourceforge.net.
+
+Thank you for showing your interest for these 'mechs:)
+
+BATTLEAMASTER (ilKhan, Dark Knight Mercenary Corps)
+
+

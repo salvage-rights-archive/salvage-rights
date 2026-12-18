@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_kappa_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_kappa_v1_zip_20261218.zip
+TITLE: pa_s_kappa_v1.zip
+
+ZIP archive with 2 entries:
+  Kappa.dpk (107370 bytes)
+  Kappa.txt (1456 bytes)
+
+--- Preview: Kappa.txt ---
+Call Sign - Phantom
+Full Player Name - Thomas Phantom
+Email Address - KingLadon@mailcity.com
+
+The name of the following mission is called Kappa Base Assault.
+
+Your primary objectives are to attack and destroy the main command structures 
+at the center of the map.  These structures are the clan admin. building, the HQ, 
+and Mission Control Center.  Then you are to capture the data processing center and HPG uplink.
+Afterwards, you are to procede to the support base to immediate southeast where you are to 
+destroy the command center there.  Afterwards, your final objective is to escape to the 
+extraction marker in the north to escape the planet.  You are given 2 hours to plan and 
+execute your mission.  I have provided for 3 large AT's, and 1 small.  I have also provided 
+850,000 RP's to arm for the mission.  I allowed 750 tons max drop weight.  Both bases are 
+well defended with turrets and such so you need to prepare well.  Defending mech forces 
+are also fitting for a base this size.  So be cautious in your approach.
+
+Mission Summary
+Primary - Destroy Main Command Structures
+Primary - Destroy Secondary Command Structures
+Primary - Capture Information Centers (HPG and Data Processing)
+Primary - Escape to Extraction Point
+
+Mission Type - Solo
+Time Limit 2 Hour (120 Min)
+Tech Base - Inner Sphere
+Planet Terrain - Port Arthur
+
+For help on this mission feel free to email me.  I will try to respond within a day.

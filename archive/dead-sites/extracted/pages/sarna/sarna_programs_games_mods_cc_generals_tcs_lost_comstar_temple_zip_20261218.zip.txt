@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/lost_comstar_temple.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_lost_comstar_temple_zip_20261218.zip
+TITLE: lost_comstar_temple.zip
+
+ZIP archive with 4 entries:
+  lost comstar temple/Lost comstar temple readme.txt (1705 bytes)
+  lost comstar temple/lost comstar temple.map (192235 bytes)
+  lost comstar temple/lost comstar temple.tga (65580 bytes)
+  lost comstar temple/ (0 bytes)
+
+--- Preview: lost comstar temple/Lost comstar temple readme.txt ---
+  Battletech: The Capellan Solution
+  Lost Comstar temple by Moregan
+
+
+Planetary Analysis
+>Planet: Unknown
+>Climate: Temperate
+>Population: 0
+>Development: H²O and o² preasent
+>Garrison: none
+
+We have discovered an old comstar temple. This lost temple may hold valuable technology. However we have learned that others is trying to gain the technology as well. So time is short. You must eliminate all others so that we may move in with a salvage operation to secure the technology.   
+
+Good luck commander, Command out.
+
+[TACTICAL UPDATE]
++Due to the ruff terrain mech combat could be difficult. Aerospace Fighters is highly recommended.  
++Due to the impotents of this mission you can except heavy resistance from the other factions. 
++Due to the ruff terrain and enemy fire retreat by dropship is impossible. 
++Therefore backup is almost impossible to get. 
++Bevare of the geographical condition. scans reveal small trecherous passes in the hills and traps can occur.
++since its an old Comstar temple that has been lost to comstar. I aspect that you will keep tight about this. If comstar finds out it will surely damage our relationship with them
+
+|End Transmission|
+
+recomended number of players 4 or 2
+
+This map is Designed for 2v2 and 1v1 
+
+Installation Instructions:
+-----------------------------
+Go to your My Documents folder---> Command and Conquer Generals Data---->Maps and unzip the map folder inside.
+
+Legal bullcrap
+
+note: this map is exclusively for the Command and Conquer: Generals total conversion, Battletech: The Capellan Solution, and exclusively hosted by Battletech Mod Productions at http://www.battletechmodproductions.com.
+  
+made by Moregan

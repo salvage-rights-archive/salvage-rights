@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/media/themes/windows/desktop_mech2logo.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_themes_windows_desktop_mech2logo_zip_20261218.zip
+TITLE: desktop_mech2logo.zip
+
+ZIP archive with 3 entries:
+  Logo.sys (129078 bytes)
+  Logos.sys (129078 bytes)
+  Logow.sys (129078 bytes)

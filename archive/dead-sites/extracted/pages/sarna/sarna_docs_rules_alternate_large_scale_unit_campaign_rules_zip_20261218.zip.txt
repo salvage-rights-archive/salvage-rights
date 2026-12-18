@@ -1,0 +1,217 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/large_scale_unit_campaign_rules.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_large_scale_unit_campaign_rules_zip_20261218.zip
+TITLE: large_scale_unit_campaign_rules.zip
+
+ZIP archive with 1 entries:
+  large_scale_unit_campaign_rules.txt (33024 bytes)
+
+--- Preview: large_scale_unit_campaign_rules.txt ---
+From: hamilton_p@kosmos.wcc.govt.nz (Sho-sa Peter Hamilton)
+Newsgroups: rec.games.mecha
+Subject: Large Scale Unit Campaign Rules *PLEASE READ*
+Date: 24 Oct 93 16:34:42 NZST
+
+
+  After all this time it is done...My first request of you is PLEASE PLEASE
+ PLEASE PLEASE, dont just look at the length of this post and skip past it.
+
+  My second request is that if you are capable that you extract this post, and
+ get a hard copy.
+
+  I've been working on these rules for awhile now, and have had most people
+ this side have a look at it, and tear it apart, finding abiguities in the
+ rules and problems and the like...And now I'd like you to do the same. Please
+ have a read, and tell me what problems you find with it....Things you like,
+ things you dont understand, and suggestions for advanced rules, or anything
+ I've left out.
+
+  I'd like to thank the following people who've help with making this document
+ what it is.
+
+  Toni Taia, Paul Parnell, Richard Carson, Margaret Swann, Mike Dooley, Ryan
+ Pike, and all the other play testers of the Wellington Roleplaying and Board
+ Gaming Forum..
+
+  Thanks for everyones help...
+
+  __________________________________________________________________________
+
+
+		LARGE SCALE BATTLETECH CAMPAIGN RULES
+
+	Contents
+
+		Introduction
+		Components
+			Battlemechs
+			Armour/Vehicles
+			Aerospace Fighters
+			Infantry
+			Artillery
+			JumpShip
+			DropShip
+			Units
+			Skill Information
+
+		Playing a Campaign
+			1.0  Setup
+			2.0  Getting there
+			3.0  Going about things
+			4.0  Movement
+				4.1  BattleMech
+				4.2  Armour/Vehicles
+				4.3  Infantry
+				4.4  Artillery
+				4.5  Aerospace
+			5.0  Combat
+				5.1  Battlemech
+				5.2  Armour/Vehicles
+				5.3  Infantry
+				5.4  Artillery
+				5.5  Aerospace
+			6.0  Damage
+			7.0  Repair
+			8.0  Advanced Rules
+				8.1  Fortified Positions
+				8.2  Artillery Against Fortified Positions
+				8.3  Retreat
+				8.4  Suprise Attacks
+				8.5  Unit Speciality
+				8.6  Skill Advancement
+				8.7  Further Simplification
+
+	Introduction
+
+	These rules are ones that I have created to simulate a large scale 
+campaign between units in size from Battalions up. This adds a larger tactical
+side to a Battletech game that I feel is missing. 
+
+	This system is not meant to replace Battletech, but to add that element
+that is missing from the basic game. That is the, 'What happens between the 
+fighting?'.
+
+I have been a player of Battletech for many years now, and have put a lot of 
+time and effort into the following rules. I hope you find them useful and 
+enjoyable.
+
+	Components
+
+	Battlemech - The most powerful war machines ever built. The staple 
+fighting machines of the Successor States, and the battle fields of the 31st 
+century.
+
+	Armour / Vehicles - More traditional fighting units. These include 
+tracked, wheeled and hover tanks, conventional aircraft and VTOLs.
+
+	Aerospace Fighters - Hybrids between a conventional fighter and a
+rocket ship. They are second on the field of battle only to the Battlemech.
+
+	Infantry - The "foot" troops of the armies of the 31st century. Some 
+mount motorcycles or hover sleds, some travel by Armoured Personel Carriers, 
+and some by foot.
+
+	JumpShips - The FTL starships that make travel from one planetary 
+system to another possible, and practical.
+
+	DropShips - The ships that carry both military units and cargo from 
+JumpShips to their destinations.
+
+	Unit - When the word unit is used in the following rules, it refers to
+group of components, Battlemechs, Armour/Vehicles, infantry, aerospace, that 
+work together as a team. Unit sizes relevant to this game and Battletech are 
+listed below.
+
+	Battlemech
+		Lance - A group of four 'Mechs. This is the smallest standard 
+Battlemech unit size.
+		Company - A Company is normally formed by three Lances of 
+Battlemechs, making a total of twelve.
+		Battalion - Battalions contain 36 Battlemechs, plus a command 
+unit, usually a Lance, putting the Battalion size at 40 Battlelemechs.
+		Regiment - The largest standard unit size used by the Succesor
+States in the 31st century, Regiments are made of three Battalions, usually 
+with commanders, plus a Regimental Command numbering from a singe Lance to a 
+Company, totaling up to 132 Battlemechs.
+
+	Armour/Vehicles
+		Platoon - A platoon of Armour or vehicles is made up of four 
+members.
+		Company - Companies of Armour or vehicles are made up of three 
+platoons, putting there size at 12 components.
+		Battalion - A Battalion contains three Companies, numbering 36 
+members total. Battalions of Armour are usually commanded by a Command Platoon,
+putting the number up to 40 components.
+		Regiment - A Regiment of Armour is three Battalions. With a 
+command unit, this puts the total size at 124.
+
+	Aerospace/Conventional Aircraft/VTOLs
+		Air-Lance/Flight - The smallest unit of Aerospace fighters is 
+called an Air-Lance. An Air-Lance numbers two Aerospace fighters, and will 
+usually be assigned to a Company of Battlemechs. A Flight of VTOLs or 
+convenstonal aircraft numbers four components.
+		Squadron - A Squadron of Aerospace Fightes numbers three 
+Air-Lances, or six fighters. A Squadron is usually assigned to a Battalemech 
+Battalion. A Squadron of VTOLS or conventional aircraft, will be 12 members.
+		Wing - A Wing, or Air-Wing usually supports a Battlemech 
+Regiment, and numbers 18 Aerospace fighters plus a Command Air-Lance. A Wing 
+of VTOLs of conventional aircraft would contain 36 components.
+
+	Infantry
+		Squad - A Squad is the smallest standard Infantry unit, and 
+will usually consist of seven to nine troops.
+		Platoon - A Platoon is made up of three Squads, and number from
+21 to 28 troops.
+		Company - Infantry Companies are three Infantry Platoons, and 
+contain 63 to 84 soldiers.
+		Battalion - Battalions are made of three Companies and will be 
+from 189 to 252 troops.
+		Regiment - The largest Infantry unit normally used, a Regiment
+is made up of three Battalions, with a Command Platoon, totalling from 567 to
+784 soldiers.
+
+	Artillery
+		Section - A Section of Artillery numbers two Artillery pieces.
+		Company - Companies of Artillery contain three sections, 
+totaling six guns.
+		Battery - An Artillery Batery will be made up of three 
+Companies, for a total of 18 members. A company will usually Support a Regiment
+in action.
+
+	Skill Information
+
+	A units skills are reflected in the quality of any combat that the unit
+takes part in. There are several skill related terms used in this game. These
+are explained below.
+
+		Skill Rating - A unit or unit member's skill rating, is a 
+way to tell just how good that unit or member is. The ratings are as follows.
+
+		(Elite) The best of the best. These warriors have the skills
+and experience to win against tremendous odds.
+		(Veteran) These are the warriors who have been at it almost
+all theie lives. They are the professional soldier.
+		(Regular) Regulars form the backbone of the fighting forces.
+Enough experience to get by, but hardly the cream of the crop.
+		(Green) Fresh out of the academy or boot camp, these warriors
+think they know everything. They have a long way to go.
+		(Militia) The weekend soldiers, these units have rarely fought
+together, and often don't know whats going on around them.
+		(Unskilled) These people have never seen a gun, let alone 
+fired one.
+
+		Skill Level - This is the total of all the warriors skills
+relivent to the job they do. This is explained better in the Combat rules.
+
+		Skill Modifier - This is the modifier to attacks, based on
+just how good the warrior is.
+
+
+	Playing a Campaign
+
+	1.0	Setup
+
+	The first thing one needs to do when intending to play a campaign, is 
+a target. An enemy planet is the most common place for campaigns to take 
+place. The purpose of these campaigns, or missions, can range from raiding for 
+valuable assets like Battlemech

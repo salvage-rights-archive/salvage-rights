@@ -1,0 +1,28 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_vee/fasa/v-battletechnology.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_vee_fasa_v_battletechnology_zip_20261218.zip
+TITLE: v-battletechnology.zip
+
+ZIP archive with 22 entries:
+  Athena Fire Direction Control Carrier.hmv (471 bytes)
+  Ammo Carrier (SP Sniper).hmv (496 bytes)
+  Beatie Hover Tank.hmv (429 bytes)
+  Behemoth Belfry (tank).hmv (574 bytes)
+  Devastator Heavy Tank Mk III.hmv (573 bytes)
+  Freefall Drop APC.hmv (448 bytes)
+  Goshawk Gunship.hmv (473 bytes)
+  Harrier Hover Tank.hmv (457 bytes)
+  Interloper Urban Scout Tank.hmv (532 bytes)
+  Iroquois Helicopter Transport.hmv (449 bytes)
+  Ki-rin Gunship.hmv (488 bytes)
+  Kruger Combat Car.hmv (429 bytes)
+  Leviathan Belfry (tank).hmv (526 bytes)
+  Lifesaver Medical-Evacuation Helicopter.hmv (428 bytes)
+  Mauler Cititank.hmv (577 bytes)
+  Predator Tank Destroyer.hmv (412 bytes)
+  Prowler Explorer Vehicle.hmv (541 bytes)
+  Self Propelled Sniper.hmv (439 bytes)
+  Viking Hydrofoil.hmv (432 bytes)
+  Whirlwind Hover Tank.hmv (475 bytes)
+  Worker Bee Jump Engineer.hmv (431 bytes)
+  Wyvern Gunship.hmv (511 bytes)

@@ -1,0 +1,49 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/auto_reboot_1.0.1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_auto_reboot_1_0_1_zip_20261218.zip
+TITLE: auto_reboot_1.0.1.zip
+
+ZIP archive with 5 entries:
+  AutoReboot/ (0 bytes)
+  Readme.txt (1380 bytes)
+  PluginsInterface.pas (4931 bytes)
+  AutoReboot.dpr (4779 bytes)
+  AutoReboot.dll (294400 bytes)
+
+--- Preview: Readme.txt ---
+*******************************************************************************
+*** AutoRestart plugin DLL version 1.0.1, readme file.                      ***
+*** Author: Giovanni "EvilCow" Di Sirio                                     ***
+***                                                                         ***
+*** E-Mail: herpes@ngi.it ICQ: 1302108                                      ***
+*** Homepage: http://mw4.ngi.it/evilbot                                     ***
+*******************************************************************************
+
+*** Requirements
+
+- MW4-Monitor version 1.4.6 or later.
+- Key "Restart" set to "True" in Server.ini file.
+
+*** Installation
+
+- Create a .\Plugins subdirectory into your Mercs home directory.
+- Copy AutoRestart.dll into .\Plugins subdirectory.
+- Edit your Server.ini file and append the following section to it:
+    [AutoReboot]
+    Timeout=12
+  The server will reboot at mission end when the following conditions are met:
+    1 - The timeout elapsed.
+    2 - The server is empty (no players).
+- Restart MW4-Monitor.
+
+Versions
+
+*** Versions History
+
+Version 1.0.1
+- Recompiled to work with MW4 Monitor 1.5.6 and newer.
+
+Version 1.0.0
+- Initial release. In the souce code there are unused event handlers but I left
+  the functions there so the code will be a complete DLL template too.
+

@@ -1,0 +1,111 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/solaris_vii_tag_team_rules.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_solaris_vii_tag_team_rules_zip_20261218.zip
+TITLE: solaris_vii_tag_team_rules.zip
+
+ZIP archive with 1 entries:
+  solaris_vii_tag_team_rules.txt (4818 bytes)
+
+--- Preview: solaris_vii_tag_team_rules.txt ---
+                       Solaris VII Tag Team Rules
+                       ==========================
+***
+David J. Low (dlow@physics.adelaide.edu.au), November 1993
+***
+
+1) Background
+   ----------
+
+       Originating from an ancient Terran custom of beating up your enemies
+without an obvious numerical advantage (refer to such classics as
+"WrestleMania", "The Three Stooges", et al.), the "Tag Team" event has 
+undergone a resurgence with the return of the Clans (who appear to use many
+of the same ideas in real battle....there's a social comment in that,
+somewhere....).  Rather than acting in concert or parallel, the member of
+each team must act well in series, or linearly, to achieve their goal.
+
+2) Game Restrictions
+   -----------------
+
+	When played with one player per 'Mech, it is important to follow the
+rules on movement and firing.  In a roleplaying situation, of course,
+anything goes - but be prepared for the consequences....
+
+3) General Rules
+   -------------
+
+	 Use the Solaris VII duelling rules, as expanded from the BattleTech
+Compendium.  All Solaris optional rules should be used, along with whatever
+BattleTech optional rules you care to allow.
+
+	 Decide on a team size for the event, in terms of numbers,
+tonnages, whatever.  I've found that three 'Mechs per side, totalling
+around 150 tons, works well.  Obviously, your imagination (and time
+available) are the only limits.
+
+	 Terrain depends on the number of 'Mechs on each side, but two maps
+for three-a-side works well.  Choose one map each, and arrange as desired.
+You start play on your own map, with your 'Mechs arranged as desired along 
+the back edge.  Both sides secretly designate one of their own 'Mechs as 
+initially "Tagged".
+
+4) Special Rules
+   -------------
+
+	 The essential point is that only one 'Mech on each side at any
+time is allowed to fire, physically attack, move - whatever.  That particular 
+'Mech is also the only target that the opposition may fire at (or physically
+attack).  The game thus becomes a series of one-on-one exchanges between these 
+"Tagged" 'Mechs.  Positioning of the non-Tagged 'Mechs, as well as timing your 
+transfers of the Tag, become important considerations.
+
+	 Transferring the Tag to another friendly 'Mech is a Simple Action,
+and is classified as a weapons firing action (and hence may not be combined
+with any other weapons fire action, including Physical Attacks).  You must 
+have LOS to Tag, the pilot of the Tagging 'Mech must be conscious, and the 
+Tagging 'Mech cannot be Shut Down.  Tagging a shut-down or unconscious 
+teammate is allowed, but is likely to end friendships (especially if you do 
+it just to cool down for a round without getting shot :-) ).  If the Tagged 
+'Mech is destroyed, the Tag transfers automatically to the nearest friendly 
+'Mech.
+
+         The Tag transfers in the End Phase.  Note that this means a 'Mech
+that Tags cannot fire that turn, and neither can the recipient of the Tag.
+However, the Tagging 'Mech is still a legitimate target for the opposition
+(and the newly Tagged 'Mech is not).  Because of this, it can be a distinct
+disadvantage to win the Firing Initiative (since your opponent then knows,
+before he fires, that you have Tagged someone).  The winner of any Firing
+Initiative roll is thus allowed to Pass the Initiative (sort of Seizing the 
+Initiative in reverse - Seizing is still allowed on Movement Initiative) to 
+his opponent if he desires.
+
+          Once the Tag is transferred, the previously Tagged 'Mech may not
+act until it is re-Tagged.
+
+5) Special Equipment Effects
+   -------------------------
+
+  TAG - if on the Tagger, then Tagging does not require a Simple Action (treat
+        it as an Incidental Action), and the Tagger may fire or physically
+	attack in the same round; if on the recipient of a Tag, allows Firing 
+	(but not movement) in the round it is Tagged - the Tagged 'Mech is, 
+	however, a legitimate target if it fires (Firing Initiative is rather 
+	important).  Thus, the the only case where two 'Mechs on the one side 
+	may fire in the same round is if _both_ have TAG;
+
+  Beagle Active Probe - allows Tags to penetrate enemy Guardian ECM shields.  
+			Also, LOS is not required to transfer a Tag provided 
+			the recipient is within the Beagle's range;
+
+  Guardian ECM - blocks the transfer of enemy Tags (except for automatic
+                 transfers due to destruction) through it's area of effect;
+		 nullified by Beagle Active Probes.  
+
+--
+   ___          ~~            | David J. Low, Atmospheric Group, Dept. Physics
+  /  /-----^-/~~~             | Adelaide University, South Australia 
+ /  /-------/~  "I'll be back"| 
+<__/  '            --- Arnie  | E-Mail : dlow@physics.adelaide.edu.au  
+
+
+

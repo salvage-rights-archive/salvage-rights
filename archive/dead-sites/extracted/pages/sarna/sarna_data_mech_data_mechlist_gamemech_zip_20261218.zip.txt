@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/gamemech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_gamemech_zip_20261218.zip
+TITLE: gamemech.zip
+
+ZIP archive with 1 entries:
+  gamemech.txt (10410 bytes)
+
+--- Preview: gamemech.txt ---
+ORIG  NAME                               TON M E S A H ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+----- Crescent Hawk's Inception (PC)     --------------------------- ------------- ------ ----------------
+CHI   LCT-1V Locust Mod 1                20            160 8/12/0    64  8  10/2   8/2    4  8  10 3xML
+CHI   LCT-1V Locust Mod 2                20            140 7/11/0    64  8  10/2   8/2    4  8  10 3xML 2xSL
+CHI   STG-3R Stinger Mod 1               20            120 6/9/6     48  4  6/4    6/2    4  5  10 ML 4xSL
+CHI   STG-3R Stinger Mod 2               20            120 6/9/0     64  8  10/2   8/2    4  8  10 3xML 4xSL
+CHI   WSP-1A Wasp Mod 1                  20            120 6/9/6     64  8  10/2   8/2    4  8  10 2xML
+CHI   WSP-1A Wasp Mod 2                  20            120 6/9/0     64  8  10/2   8/2    4  8  10 5xML
+CHI   COM-2D Commando Mod 1              25            150 6/9/0     80  8  12/4   10/2   6  10 10 3xML SRM6(15)
+CHI   COM-2D Commando-Blazing Inferno    25            150 6/9/0     80  8  12/4   10/2   6  10 10 4xML 6xSL
+----- Crescent Hawk's Revenge (PC)       --------------------------- ------------- ------ ----------------
+CHR   Commando+                          25            150 6/9/0     80  8  10/4   8/3    8  10 10 2xML SRM6(30) ()
+CHR   Blackjack+                         45            795 4/6/4     136 9  18/9   15/6   12 17 11 2xLL+ 2xSRM4(50) ()
+CHR   Griffin*                           55    X     D 275 5/8/5     152 9  20/7   20/6   14 18 14 LPL LRM20(12) SL
+CHR   Shadow Hawk+                       55    X E   D 220 4/6/4     168 9  23/8   19/7   18 20 10 LB10(10) LRM20(6) 3xML SRM2(50) ()
+CHR   Dragon+                            60    X     D 360 6/9/0     160 9  27/12  16/8   14 18 13 PPC+ 3xML LRM10(24) ()
+CHR   Rifleman+                          60    X E   D 240 4/6/0     120 6  22/4   15/2   15 12 10 2xLL 2xML 2xAC10(10) ()
+CHR   Warhammer*                         70          D 280 4/6/0     168 9  22/9   18/8   20 18 19 2xPPC+ 2xMPL SRM4(25) ()
+CHR   Warhammer+                         70          D 280 4/6/0     168 9  22/9   17/8   20 15 20 2xPPC+ 2xMPL SRM6(15)
+CHR   BattleMaster+                      85            340 4/6/0     232 9  40/11  28/8   24 26 18 PPC+ 6xML SRM6(30) beagle ()
+----- MechWarrior 2 Mechs (PC)           --------------------------- ------------- ------ ----------------
+MW2   Elemental                          1     X   F D 10  10/15/5   58  3  20/2   5/1    4  5  10 SL+ MG(200)
+MW2   Fire Moth-A                        20  O X E F D 200 10/15/0   38  5  5/2    4/2    3  4  10 SSRM4(25) 2xSPL masc
+MW2   Fire Moth-B                        20  O X E F D 200 10/15/0   38  5  5/2    4/2    3  4  10 2xMPL 2xMG(400) masc
+MW2   Fire Moth-C                        20  O X E F D 200 10/15/0   38  5  5/2    4/2    3  4  10 2xLRM5(48) SL+ 2xSPL masc
+MW2   Fire Moth-D                        20  O X E F D 200 10/15/0   38  5  5/2    4/2    3  4  10 5xML+ SPL SL+ masc
+MW2   Tarantula                          25      E F D 200 8/12/8    72  6  10/6   7/4    7  7  10 2xML+ SSRM2(50)
+MW2   Kit Fox-C                          30  O X E F D 180 6/9/0     77  9  9/5    8/4    7  8  10 LL+ SPL 2xMG(600)
+MW2   Kit Fox-D                          30  O X E F D 180 6/9/0     77  9  9/5    8/4    7  8  10 2xLRM15(32) LRM5(24)
+MW2   Jenner IIC A                       35    X E F D 315 9/14/5    67  7  13/7   6/3    3  8  10 LRM5(24) LPL SPL
+MW2   Jenner IIC B                       35    X E F D 315 9/14/5    67  7  13/7   6/3    3  8  13 6xSPL
+MW2   Nova-A                             50  O X     D 250 5/8/5     160 9  23/8   16/8   16 20 14 2xPPC+ MPL
+MW2   Nova-B                             50  O X     D 250 5/8/5     160 9  23/8   16/8   16 20 14 LPL SL+ UAC5(20) MG(200) SL+
+MW2   Nova-D                             50  O X     D 250 5/8/5     160 9  23/8   16/8   16 20 14 LB5(20) LRM20(12) SPL
+MW2   Nova-Primary                       50  O X E   D 250 5/8/5     160 9  23/8   16/8   16 20 18 7xML+ 2xMPL SL+
+MW2   Stormcrow-A                        55  O X E F D 330 6/9/0     185 9  25/11  17/9   18 26 10 4xMPL LRM20(12) 2xSSRM6(30) SL+
+MW2   Stormcrow-B                        55  O X E F D 330 6/9/0     185 9  25/11  17/9   18 26 13 UAC20(10) 6xML+ SL+
+MW2   Stormcrow-C                        55  O X E F D 330 6/9/0     185 9  25/11  17/9   18 26 10 LPL 2xMPL LB10(30) SL+
+MW2   Stormcrow-D                        55  O X E F D 330 6/9/0     185 9  25/11  17/9   18 26 12 2xLRM20(42) 2xSRM2(100) SPL SL+
+MW2   Stormcrow-Primary                  55  O X E F D 330 6/9/0     185 9  25/11  17/9   18 26 22 2xLL+ 3xML+ SL+
+MW2   Mad Dog-B                          60  O X   F D 300 5/8/0     163 9  23/7   16/7   16 23 12 2xLL+ 3xMPL LRM20(6) 2xSSRM6(30)
+MW2   Hellbringer-A                      65  O X     D 325 5/8/0     128 9  17/8   14/7   11 15 13 2xLL+ ML+ UAC5(20) 3xMG(600) LRM20(6) 2xSPL
+MW2   Hellbringer-B                      65  O X     D 325 5/8/0     128 9  17/8   14/7   11 15 13 GR(16) LB5(40) 2xSRM6(30) SL+
+MW2   Hellbringer-Primary                65  O X     D 325 5/8/0     128 9  17/8   14/7   11 15 13 2xPPC+ SSRM6(15) MG(400) 3xMPL SL+
+MW2   Rifleman IIC A                     65      E F D 260 4/6/3     208 9  30/11  20/10  20 29 12 4xUAC2(270)
+MW2   Rifleman IIC B                     65    X E F D 260 5/8/3     208 9  30/11  20/10  20 29 20 2xLPL 2xMPL 3xSPL
+MW2   Summoner-B                         70  O X   F D 350 5/8/5     182 9  27/8   22/7   17 23 14 2xLRM20(24) 2xSRM4(50) 4xMPL
+MW2   Summoner-D                         70  O X   F D 350 5/8/5     182 9  27/8   22/7   17 23 20 2xLL+ 2xML+ MG(200) LRM10(36) 3xSPL SL+
+MW2   Timber Wolf-B                      75  O X E F D 375 5/8/0     230 9  36/9   25/7   24 32 15 GR(16) LPL SPL SL+ LRM10(24) SRM4(25)
+MW2   Timber Wolf-C                      75  O X E F D 375 5/8/0     230 9  36/9   25/7   24 32 15 2xLL+ SL+ UAC5(40) 2xLRM15(24) SL+
+MW2   Timber Wolf-D                      75  O X E F D 375 5/8/0     230 9  36/9   25/7   24 32 16 2xPPC+ 4xSSRM6(60)
+MW2   Timber Wolf-Primary                75  O X E F D 375 5/8/0     230 9  36/9   25/7   24 32 16 2xLL+ 2xML+ MPL 2xLRM20(12) 2xMG(400) SL+
+MW2   Gargoyle-B                         80  O X   F D 400 5/8/0     211 9  30/10  24/10  23 24 16 GR(16) LRM10(12) SRM4(25) 2xSPL
+MW2   Gargoyle-C                         80  O X   F D 400 5/8/0     211 9  30/10  24/10  23 24 16 UAC20(15) 6xML+
+MW2   BattleMaster IIC-Primary           85      E F D 340 4/6/0     211 9  40/11  28/8   24 26 18 PPC+ 6xML+ SRM6(30) MG(200)
+MW2   BattleMaster IIC-Secondary         85      E F D 340 4/6/0     211 9  40/11  28/8   24 26 18 10xMPL
+MW2   Marauder IIC A                     85      E F D 340 4/6/0     221 9  30/12  26/8   24 27 21 2xPPC+ 4xMPL LRM10(12) SL+
+MW2   Warhawk-A                          85  O X   F D 340 4/6/0     259 9  42/10  26/10  28 35 20 2xLL+ LB10(20) LRM15(8) SSRM6(15) 2xMPL
+MW2   Warhawk-B                          85  O X   F D 340 4/6/0     259 9  42/10  26/10  28 35 20 GR(16) 3xMPL 2xSRM6(90) SPL SL+
+MW2   Warhawk-C                          85  O X   F D 340 4/6/0     259 9  42/10  26/10  28 35 22 2xPPC+ 2xLPL 3xMPL SL+
+MW2   Warhawk-Primary                    85  O X   F D 340 4/6/0     259 9  42/10  26/10  28 35 20 4xPPC+ 2xLRM10(24) SPL SL+
+MW2   Dire Wolf-A                        100 O X     D 300 3/5/0     304 9  47/14  32/10  34 41 18 GR(24) 3xLPL 2xSSRM6(30) 3xMPL SL+
+MW2   Dire Wolf-B                        100 O X     D 300 3/5/0     304 9  47/14  32/10  34 41 15 2xPPC+ LB10(20) 4xUAC2(180) MPL SL+
+MW2   Dire Wolf-Primary                  100 O X     D 300 3/5/0     304 9  47/14  32/10  34 41 19 4xLPL 4xMPL UAC5(60) LRM10(24)
+----- MW2: Mercenaries Mechs (PC)        --------------------------- ------------- ------ ----------------
+MW2M  Hornet                             20            100 5/8/4     69  9  8/4    8/2    6  8  10 ML SL LRM5(24)
+MW2M  HNT-171 Hornet                     20  

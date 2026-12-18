@@ -1,0 +1,47 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/whm-7k.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_whm_7k_zip_20261218.zip
+TITLE: whm-7k.zip
+
+ZIP archive with 1 entries:
+  whm-7k.txt (1200 bytes)
+
+--- Preview: whm-7k.txt ---
+WHM-7K Warhammer                 70 tons
+
+Equipment                          Mass
+Internal Structure:    Endo        3.5
+Engine:                280          16
+   Walking MP: 4
+   Running MP: 6
+   Jumping MP: 0
+Heat Sinks:          18 [36]        8
+Gyro:                               3
+Cockpit:                            3
+Armor Factor:          216         13.5
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       22        30
+Center Torso (rear)          13
+R/L Torso          15        20
+R/L Torso (rear)             10
+R/L Arm            11        22
+R/L Leg            15        30
+
+Weapons and AmmoLocationCritical  Tonnage
+ER PPC             RA      3        7
+ER PPC             LA      3        7
+SRM-2 Streak       RT      1       1.5
+SRM-2 Streak       RT      1       1.5
+Ammo (SRM) 50      RT      1        1
+Medium Laser       RT      1        1
+Medium Laser       LT      1        1
+Small Pulse Laser  RT      1        1
+Small Pulse Laser  LT      1        1
+TAG                H       1        1
+  
+  Cost & CV
+            Cost:  6,849,583 C-bills
+            Combat Value:  5010
+

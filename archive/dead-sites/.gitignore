@@ -39,6 +39,11 @@ pages/spawningpool/*.png
 pages/spawningpool/*.doc
 pages/spawningpool/*.xls
 pages/spawningpool/*.mobi
+# Sarna.net Downloads: all raw files stay local for now; index pages and text files are tracked.
+pages/sarna/*
+!pages/sarna/*.html
+!pages/sarna/*.txt
+!pages/sarna/*.readme
 pages/jaredblando/*.pdf
 pages/comstar_home_blog/*.pdf
 pages/lostastronaut/*.pdf

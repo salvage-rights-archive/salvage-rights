@@ -1,0 +1,92 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/custlo10.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_custlo10_zip_20261218.zip
+TITLE: custlo10.zip
+
+ZIP archive with 13 entries:
+  CUSTLOGO.EXE (45776 bytes)
+  CUSTLOGO.TXT (2407 bytes)
+  LOGOS/ (0 bytes)
+  FILE_ID.DIZ (279 bytes)
+  INSTALL.BAT (126 bytes)
+  LOGOS/FLOPPY.CEL (4100 bytes)
+  LOGOS/MAC.CEL (4100 bytes)
+  LOGOS/MOUSE.CEL (4100 bytes)
+  LOGOS/TARGET.CEL (4100 bytes)
+  LOGOS/BLANK.BMP (5432 bytes)
+  LOGOS/BMP2CEL.EXE (40784 bytes)
+  LOGOS/CEL2BMP.EXE (41152 bytes)
+  LOGOS/NDR.CEL (4100 bytes)
+
+--- Preview: CUSTLOGO.TXT ---
+
+                        -=- MW2:Mercs CustomLogo 1.0 -=-
+  	   by NdR (ender@annex.com) for NAIS (http://nais.annex.com/)
+
+Whatzit?
+--------
+
+This is a set of utilities to let you design and use your own unit logos
+for Activision's Mechwarrior 2:Mercenaries game.  Want to be Clan
+Target?  Clan Mac?  Clan Floppy?  Now you can!
+
+Installation
+------------
+
+Unzip this ZIP into your MERCS directory using the -D option to create
+the LOGOS subdirectory.  If you didn't do that, just type:
+	MKDIR LOGOS 
+	MOVE *.CEL LOGOS\
+now.  Next you'll need to type:
+	INSTALL.BAT
+to rename your MW2.EXE and our MW2NDR.EXE so that CustomLogo will work.
+Don't worry - all it does is rename a few files.  It doesn't modify or
+delete ANY of your files - it doesn't need to. :)
+
+Usage
+-----
+
+First, use Paintbrush or some other paint program to edit BLANK.BMP to
+be your logo.  You can use any of the colors that are in the row at the
+top of the bitmap.  Anything you leave the cyan color will be
+transparent.
+
+Save your file as an uncompressed 8-bit Windows BMP.  We'll assume you
+called it SLUG.BMP for the rest of this example.
+
+Now run BMP2CEL on that file to create SLUG.CEL:
+	BMP2CEL SLUG.BMP
+	
+Give SLUG.CEL to all of your friends so they can put it in their LOGOS
+subdirectory.
+
+Now, when you enter Mercnet and type your name, start it with your unit
+name in brackets.  For this example, type something like:
+	[SLUG] Salt me!
+
+Just before the mission starts, CustomLogo will update all of the logo
+files with your custom ones.  If someone you play with is missing that
+.CEL file, or isn't using CustomLogo, you can still play with them, but
+they just won't see your spiffy logo.
+
+Files
+-----
+
+	CUSTLOGO.TXT	This file (the one you're reading)
+	CUSTLOGO.EXE	CustomLogo shell
+	LOGOS\		Logos subdirectory
+	   BMP2CEL.EXE	   Windows BMP to Mercs CEL convertor
+	   CEL2BMP.EXE	   Mercs CEL to Windows BMP convertor
+	   BLANK.BMP	   Blank bitmap for making your own logo
+	   NDR.CEL	   Insignia - NdR's Novas
+	   MAC.CEL	   Insignia - Macintosh's Marauders
+	   MOUSE.CEL	   Insignia - Clan Plastic Mouse
+	   TARGET.CEL	   Insignia - Clan MunchkinMech
+			   (you know, the ones who are using homing PPC's)
+
+Feedback
+--------
+
+Do ya like us?  Do ya hate us?  Do ya wanna send us beer?  Come visit
+the NAIS homepage at http://nais.annex.com/ and let us know.
+

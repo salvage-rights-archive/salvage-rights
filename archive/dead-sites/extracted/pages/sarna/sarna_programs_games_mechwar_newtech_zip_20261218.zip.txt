@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/newtech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_newtech_zip_20261218.zip
+TITLE: newtech.zip
+
+ZIP archive with 4 entries:
+  TARGCOMP.EQP (455 bytes)
+  QUADMG.EQP (455 bytes)
+  GRAPPLEA.EQP (455 bytes)
+  GRAPPLE.EQP (455 bytes)

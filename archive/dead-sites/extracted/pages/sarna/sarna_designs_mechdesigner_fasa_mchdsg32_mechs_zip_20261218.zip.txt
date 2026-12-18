@@ -1,0 +1,6 @@
+SOURCE: https://www.sarna.net/files/download/designs/mechdesigner/fasa/mchdsg32.mechs.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_mechdesigner_fasa_mchdsg32_mechs_zip_20261218.zip
+TITLE: mchdsg32.mechs.zip
+
+Extraction error: NotImplementedError: That compression method is not supported

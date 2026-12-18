@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/industrial/components_update_3060.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_industrial_components_update_3060_zip_20261218.zip
+TITLE: components_update_3060.zip
+
+ZIP archive with 1 entries:
+  components_update_3060.doc (2421760 bytes)

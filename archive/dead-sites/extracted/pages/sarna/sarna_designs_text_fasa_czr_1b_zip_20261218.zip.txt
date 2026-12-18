@@ -1,0 +1,82 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/czr-1b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_czr_1b_zip_20261218.zip
+TITLE: czr-1b.zip
+
+ZIP archive with 1 entries:
+  czr-1b.txt (3412 bytes)
+
+--- Preview: czr-1b.txt ---
+CZR-1A Czar
+50 tons
+Manufacturer:  Vengeance Weapons Works (Prelengar)
+Internal Structure:       Endo-Steel        2.5
+Engine:                   200XL             4.5
+     Walking:             4
+     Running:             6
+     Jumping:             0
+Heat Sinks:               (Double)         10(20)
+Gyro:                                       3.0
+Cockpit:	                            3.0
+Armor Factor:            168               10.5
+
+                   Internal           Armor
+Head	               3                 8
+Center Torso          16                26/6
+Right/Left Torso      12                20/4
+Right/Left Arm         8                16
+Right/Left Leg        12                24
+
+Weapons and Ammo:     Location     Critical      Tons
+Gauss Rifle            LT             7           15
+Gauss Ammo (10)        LT             2            2
+SRM 6                  LA             2            3
+SRM 6                  RA             2            3
+SRM 6 Ammo (15)        CT             2            2
+Heavy Laser            RT             2            5
+
+
+ The CZR-1B is a slight variation on the CZR-1A, a medium 'mech
+design which, although nothing short of amazing its first time out,
+failed to be effective thereafter.  The 1A, notable for its use of
+a pair of medium lasers in place of the heavy, and for the fact that
+it carried more ammunition, anti-missile defenses, and a NARC 
+system, though it carried a single SRM 6 and an SRM 2, where the 
+modern version carries a pair of six-racks.  The original design was
+a marvel of new technology when it was introduced, but soon pilots
+began to complain, wanting more punch instead of the high tech
+defenses and tracking.  Finally, when the field independent field
+modifications were becoming widespread, Vengeance Weapon Works 
+switched the production to a new design, based on the most common
+modifications, and issued a standard upgrade kit to those 1A pilots
+who desired it.  The result was the CZR-1B.
+  The 1B has yet to see combat, but the 1A in its first outing 
+managed somehow to down an 80 ton assault 'mech, the Shrike in only
+a few blinding volleys of fire in a skirmish on the Kurita world of
+Kobe.  The 'mech continued on to inflict heavy damage on two of its
+lance-mates, who subsequently retreated off-world.
+  The other battles did not work out quite as well for the 1A, 
+however.  Almost invariably it found itself either outran or out-
+gunned by the enemy 'mechs, and its advanced systems did not seem to
+compensate for this discrepancy.  It was after the first few battles
+such as this that the modifications began.
+
+(This, like the CLS-1A Colossus, is a 'mech designed originally 
+using a heavily modified set of rules, tenatively know as Battle-
+Ground 3000.   It was converted, quite quickly, to make sense with
+the standard BattleTech rules, but there are no doubt a number of
+ways it can be improved.  Feel free to write me for more info on 
+BattleGround 3000, comments on 'mechs, random insults, etc.  My
+e-mail address is:
+
+stewarpj@bigvax.alfred.edu
+
+If any one uses this 'mech successfully, or comes up with a decent
+variant, I'd love to know.  I'm rather fond of it for sentimental
+reasons, but I can't seem to make it as effictive as I like without
+radically changing the configuration, and then it wouldn't be the
+same 'mech anymore.
+
+Philip Stewart--Alfred University
+Sergeant Anaximander--2nd Royal Guards
+

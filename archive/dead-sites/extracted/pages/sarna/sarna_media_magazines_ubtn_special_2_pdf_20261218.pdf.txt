@@ -1,0 +1,1934 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/ubtn_special_2.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_ubtn_special_2_pdf_20261218.pdf
+TITLE: ubtn_special_2.pdf
+
+special Nr. 2  M�rz 2005
+
+New Tech 3065
+
+                                    Seite 1
+
+
+         Impressum
+
+                             Redaktionsleitung
+
+                                              Michael Meeves
+
+                                   Redaktion
+
+                                               Steffen Kobes
+
+                                     Layout
+
+                                       Konzept: Michael Meeves
+                                       Umsetzung: Steffen Kobes
+
+                            Offizieller Kontakt
+
+                                       Eberhard von Massenbach
+                                               Christoph Nick
+
+Die Redaktion ist zu erreichen unter: Redaktion@UBTN.info
+�ber Leserbriefe freuen wir uns unter: Leserbriefe@UBTN.info
+
+Rechtliche Hinweise:
+BattleTech, BattleMech Mech und Mechwarrior sind eingetragene Warenzeichen der Wizkids LLC, WA, USA.
+Copyright � 2001 by WizKids, LLC. All Rights Reserved.
+Alle rechte Vorbehalten, Ausdruck zum privaten Gebrauch und zur kostenlosen Weitergabe sind ausdr�cklich
+erlaubt.
+Sonstige nicht von diesem Copyright abgedeckten Inhalte stehen im geistigen Eigentum der jeweiligen Autoren.
+Auch diese d�rfen nicht ohne vorherige schriftliche Zustimmung durch die Redaktion kopiert, vervielf�ltigt,
+gespeichert oder auf sonstige Weise verbreitet werden.
+
+                                                    Seite 2
+
+
+          Vorwort
+
+Nun haben wir es nach einigen Anstrengungen doch noch geschafft, euch die 2.
+Special Edition der United Battle Tech News zu pr�sentieren.
+Thema der Ausgabe ist ganz und gar das Rollenspiel.
+Neue Waffen, neue Ausr�stung und einige Erl�uterungen und Erkl�rungen.
+Spielzeug was eueren Charakteren irgendwann einmal das Leben retten kann.
+Und denkt immer daran, wer an Ostern mit den Eiern spielt hat an Weihnachten
+Bescherung.
+In diesem Sinne, frohe Ostern von euerem UBTN Team.
+Euer
+Striker
+
+P.S.: Wir w�rden uns �ber weitere Artikel und Kurzgeschichten f�r die UBTN 4
+freuen.
+
+                                                    Seite 3
+
+
+Mechwarrior 3rd Edition
+
+� Steffen Kobes
+
+                         Seite 4
+
+
+Inhaltsverzeichnis
+
+Vorwort des Verfassers .............................................................................................................. 6
+Vorwort .................................................................................................................................... 10
+AMP Technical Services.......................................................................................................... 11
+
+   DSR No2 .............................................................................................................................. 11
+Beretta ...................................................................................................................................... 12
+
+   Beretta 92A3 ........................................................................................................................ 12
+CZ............................................................................................................................................. 13
+
+   CZ Scorpio ........................................................................................................................... 13
+Gibbs ........................................................................................................................................ 14
+
+   Gibbs- Famas....................................................................................................................... 14
+Harris Gunworks Inc. ............................................................................................................... 15
+
+   Federated Classic Rifle......................................................................................................... 15
+Heckler und Koch..................................................................................................................... 16
+
+   G178 K ................................................................................................................................. 16
+   HK G12A1 ........................................................................................................................... 17
+   HK MP5 K54 ....................................................................................................................... 18
+IMI............................................................................................................................................ 19
+   IMI Uzi Micro ...................................................................................................................... 19
+   GALIL.................................................................................................................................. 20
+   Galil SARS........................................................................................................................... 21
+Mauser and Gray ...................................................................................................................... 22
+   Mauser G43 .......................................................................................................................... 22
+Maxell Metals, Incorporated .................................................................................................... 23
+   MaxMtl Blaster .................................................................................................................... 23
+Mosin Nagant ........................................................................................................................... 24
+   Mosin Nagant 3010 .............................................................................................................. 24
+   Mosin Nagant 3021 .............................................................................................................. 25
+   Mosin Nagant 3027 .............................................................................................................. 26
+Smith and Wesson.................................................................................................................... 27
+   Smith&Wesson Racing Hornet ............................................................................................ 27
+   Lucky Gamer........................................................................................................................ 27
+Springfield Armoury ................................................................................................................ 28
+   M6 Scout .............................................................................................................................. 28
+Sterling ..................................................................................................................................... 29
+   No1 ....................................................................................................................................... 29
+Sturm, Ruger Company, inc.................................................................................................... 30
+   M21 A7 ................................................................................................................................ 30
+   22- 1a Bounty Hunter........................................................................................................... 31
+Tangfoglio ................................................................................................................................ 32
+   Racer..................................................................................................................................... 32
+   Silencio................................................................................................................................. 32
+TK Industries............................................................................................................................ 33
+   TK 21.................................................................................................................................... 33
+   TK 21K................................................................................................................................. 34
+   TK 873.................................................................................................................................. 35
+Z-M Firearms ........................................................................................................................... 36
+   Z-M Weapons LR300M ....................................................................................................... 36
+   ZM Stoner 63A2 LMG......................................................................................................... 37
+Schwere Feldwaffen ................................................................................................................. 38
+
+                                                    Seite 5
+
+
+   8,8 cm ................................................................................................................................... 38
+   M2 Howitzer ........................................................................................................................ 39
+   4,2 cm ................................................................................................................................... 40
+   3,1 cm ................................................................................................................................... 41
+Clanwaffen: .............................................................................................................................. 42
+   Lasergewehre: ...................................................................................................................... 42
+
+      ER - Laser Gewehr - Feinwerkbau ................................................................................. 42
+      Clan PulseLaser Rifle....................................................................................................... 43
+   Laser Pistolen ....................................................................................................................... 43
+      ER - Laser Pistole ............................................................................................................ 43
+      Pulse Laser Pistole ........................................................................................................... 44
+   Ballistische Waffen: ............................................................................................................. 44
+      MP Diamant 57321 .......................................................................................................... 44
+      Clan Minigun / MG .......................................................................................................... 45
+      Gauss MP ......................................................................................................................... 45
+      Star Adder Heavy Blaster Rifle........................................................................................ 46
+Munition ................................................................................................................................... 47
+   Kaliber.................................................................................................................................. 47
+   Sondermunition .................................................................................................................... 49
+Compound B�gen..................................................................................................................... 51
+   AR 34 ................................................................................................................................... 51
+
+Vorwort des Verfassers
+
+Nach dem Erfolg des ersten Waffenkataloges stand die Entscheidung schnell fest, es gibt eine
+Erweiterung.
+Die Erweiterung sollte vor allem Fehler des ersten Kataloges beseitigen und auf Waffen eingehen, die
+nicht unbedingt von den Hausarmeen verwendet werden. W�nsche wurden ge�u�ert f�r Clanwaffen
+und Waffen aus der Peripherie.
+Diesmal habe ich den Katalog nicht nach H�usern Aufgespalten sondern nach den Herstellern.
+Ich w�nsche viel Spa� mit den neuen Spielsachen f�r das Rollenspiel
+
+Steffen Kobes
+
+Mitarbeiter:
+Heuberger Michael aka Colonel 23
+Meinhardt Jens aka Canis
+
+Testgruppen:
+Die Mitglieder der 1. Squad, 3. Platoon, Charlie Kompanie der 101. Airborne Lohengrin.
+Das Ulster Space Marine Corps
+Die Blood Panters.
+
+Internet:
+www.battletech.de
+www.borantec.ch
+
+                                                    Seite 6
+
+
+                  Mechs for a better universe
+
+Die Entwickler innovativer Mechtechnologien!
+
+Erlauben Sie mir eine Frage: Was machen Sie mit Ihrem privaten Mech wenn Sie nicht im Dienst sind?
+H�chstwahrscheinlich verstaubt er in einem Hangar oder ziert Ihren Garten. Kurz gesagt: Sie
+benutzen Ihn nicht und finden es eine Schande, eine so wertvolle Maschine nur im Kampf einsetzen
+zu k�nnen. Sie m�chten etwas damit tun, sie zu etwas Konstruktivem verwenden oder einfach nur
+damit durch die Welt ziehen!
+Genau hier kommen wir ins Spiel: Unsere Produktpalette umfasst eine ganze Reihe Module und
+Umr�stpakete, mit denen Sie Ihren Mech problemlos von der Kriegsmaschine zum pers�nlichen
+Fahrzeug umbauen k�nnen. Zum Beispiel zum Wohnwagen f�r "aussichtsreiche" Ferien oder zum
+BauMech oder zum AgroMech oder, oder, oder... Die M�glichkeiten sind nahezu grenzenlos.
+Selbstverst�ndlich bieten wir auch Umbauvorschl�ge f�r den anspruchsvollen Milit�r an. Zu
+Panzertr�gern oder Infanteriemechs umgebaute Maschinen versehen bereits seit einigen Jahren
+zuverl�ssig Ihren Dienst bei den "BorAnTec Beavers", unserer Hauseinheit.
+Neugierig? Dann schauen Sie sich in Ruhe um und entdecken sie die Wunderwelt der
+wiederentdeckten Technologie bei BorAnTec Enterprises!
+Mit freundlichen Gr�ssen
+Boris Andreijew
+Direktor BorAnTec Enterprises
+
+www.borantec.ch
+
+                                                    Seite 7
+
+
+                      I WANT YOU
+For the Armed Forces of the Federated suns
+
+                     ENLIST NOW
+
+                   Call you local recruiting centre
+
+                               Seite 8
+
+
+Ulster Space Marine Corps
+
+         First to go, last to know
+
+                  Call and get this plate for free
+
+                        Seite 9
+
+
+Vorwort
+
+Das Jahr 3065 hat gerade begonnen, die Armeen von Viktor Ian Steiner-Davion und Katrina Morgan
+Steiner-Davion liegen immer noch im B�rgerkrieg. Das letzte Mal stellten wir euch die Waffen der
+gro�en Hausarmeen vor, doch heute sollen es die Waffen sein, die J�ger, Polizisten, Soldaten und
+S�ldner verwenden. Waffen die man sich auch mit kleinem Geldbeutel leisten kann, aber auch welche
+die alle finanzielle Rahmen sprengen werden.
+Von Clan Lasertechnologie, bis hin zum Semiautomatischen Elefantent�ter wollen wir euch heute
+wieder in die Welt der Infanteriewaffen entf�hren.
+New Tech w�nscht allen Schlammspringern da Drau�en ein frohes Osterfest.
+
+      Zeiten vor dem B�rgerkrieg, links die beiden lyranischen Milit�rberater Sergeant Rubrock und
+Oberleutnant Polo im lyranischen Tigertarn, Rechts Sergeant Gore der 6. Syrtis Fusiliere im typischen
+
+                                               ERDL Tarn der Syrtis Fuseliere.
+
+                                                   Seite 10
+
+
+AMP Technical Services
+
+AMP - TS GmbH ist eine sehr junge Firma welche auf Bolan ihren Hauptsitz hat und sich erst k�rzlich
+von Mauser and Gray getrennt hat. Interne Firmenstreitigkeiten waren der Grund, doch genaueres ist
+von beiden Firmen nicht zu h�ren. AMP hat das Patent der DSR No1 mitgenommen. Ein wirklicher
+Verlust f�r Mauser an Gray.
+Die Mitarbeiter der AMP - TS GmbH verstehen sich als Partner Ihrer Kunden. Die breitgef�cherte und
+langj�hrige Berufserfahrung der Mitarbeiter erm�glichen sowohl eine fachspezifische als auch eine
+fach�bergreifende Beratung. Somit hat die kleine Firma den besten Kundenservice den wir von New
+Tech je kennen lernen durften. AMP stellt weiter die DSR No1 unver�ndert her und beliefert damit vor
+allem lyranische Sicherheitskr�fte. Durch die Trennung von Mauser d�rfen sich allerdings alle
+Nichtlyraner freuen, da AMP noch unabh�ngig ist und an alle zahlenden Kunden liefert. Man hat nur
+das Problem des Transportes.
+
+DSR No2
+
+Das DSR No2 ist der Nachfolger des No1. Die Waffe ist etwas k�rzer und leichter, was die Reichweite
+allerdings auch einschr�nkt. Man kann sie in den unterschiedlichsten Tarnfarben bestellen oder in
+Silber wie die No1. Im Grunde ist die No 2 die robustere Milit�r Variante der No1. Und sie ist f�r die
+Neue APFSDS Munition ausgelegt.
+
+        Fertigkeit  Ausr�stungs-  Art Schaden                  Gewicht
+        GEW         klassen                                    3,85 kg
+DSR -2              C / B / D     B  6/5w6
+
+        Schu�zahl                 Reichweite (m)
+                                  N / M / W / E
+        30                        65 / 210 / 550 / 1090
+
+Preis: 1107 C-Noten
+
+Anmerkung:
+
+Montageschiene f�r Zielfernrohre und NGVs
+Zweite Magazinhalterung (Keine Aktion f�r 1.Wechsel )
+Spezielle M�ndungsfeuerbremse (+2 Modifikator auf Wahrnehmung
+
+          Bei Sicht und Ger�usch)
+Einfache Handlung zum Repetieren
+Tarnfarbe (-1 auf Schleichen)
+Erweiterbar mit Schalld�mpfer
+
+                    Seite 11
+
+
+Beretta
+
+Beretta ist eine gro�en Waffenschmiede, die sich auf Extremreichweiten Gewehre mit hohem Kaliber
+und Pistolen spezialisiert haben.
+Beretta ist ein Familienbesitz und derzeitige Firmeninhaber sind Giuseppe und Carlo Beretta.
+Beretta ist eine Internationale Firma, zumindest versucht sie das zu sein, sie hat Firmensitze in der
+Lyranischen Allianz und in der Liga Freier Welten.
+Der Firmensitz und die Hauptfabrik von Beretta sind auf Parma in den Vereinten Sonnen.
+
+Beretta 92A3
+
+V�llige Unzufriedenheit bei den Pr�zisions- und Scharfsch�tzen. Das 92A2 kam wegen zu geringer
+Reichweite nicht an und die Verarbeitung der Waffe lie� zu w�nschen �brig. Beretta konnte das nicht
+auf sich sitzen lassen und um seinen Ruf nicht zu verlieren wurden alle Beretta 92 A2 vom Markt
+genommen und ersetzt durch das A3.
+Gleiches Kaliber nur st�rkere Feldspulen und einen besseren Lauf. Das 92A3 verspricht fiel. Warten
+wir ab ob es seine Versprechen auch h�lt.
+
+      Fertigkeit     Ausr�stungs-                       Art Schaden            Gewicht
+      GEW            klassen                                                   12 kg
+92A3                 D / B / D                          B  7/6w6
+
+                     Schu�zahl                          Reichweite (m)
+                        5 / 3*                          N / M / W / E
+                                                        80 / 250 / 500 / 1400
+
+Preis: 2150 C-Noten
+
+Zubeh�r:
+Zielfernrohr + Nachtsicht
+Keine DK Verringerung
+Einfache Handlung zum repetieren
+HL (30) Zelle im Gewehrschaft zum wechseln integriert.
+
+                                Seite 12
+
+
+CZ
+
+CZ ist die Abk�rzung f�r Ceska Zbrojovka. CZ hat seinen Firmensitz auf Ingress in den Chaos
+Marken.
+Fr�her war die Firma auf Second Try angesiedelt, allerdings wurden die Firmenhallen im 4.
+Nachfolgekrieg total zerst�rt.
+Zavody Skoda siedelte die Firma auf Ingress um und seit der Unabh�ngigkeit liefert CZ an alle
+Staaten und Privatpersonen die zahlen. CZ ist besonders wegen ihres guten Preis-
+Leistungsverh�ltnisses bekannt und hat sich mittlerweile einen Namen gemacht, der in der ganzen
+Inneren Sph�re bekannt ist.
+
+CZ Scorpio
+
+Die Scorpio ist die bekannteste Waffe von CZ, gerade bei Marik eine sehr beliebte Waffe bei
+Sicherheitskr�ften. Klein, schnell und der Bleistrom ist fast sichtbar.
+
+            Fertigkeit         Ausr�stungs- Art  Schaden  Gewicht
+                               Klassen
+
+Scorpio MP          C / B / D        B           3/2w6    1,28 kg
+
+            Schu�zahl                Reichweite (m)       Feuerstoss
+                      12 / 30 / 100  N / M / W / E
+                                     5 / 16 / 35 / 100    30/4
+                                                          (40/3)*
+                                                          (50/2)*
+
+Preis: 450 C-Noten
+
+Anmerkung:
+*Theoretische Feuerkadenz von 750 Schuss pro Minute.
+
+          Ab 31 Schuss 40/2 ab 41 Schuss 50/2
+Sehr klein und unauff�llig.
+Wird wie Pistole behandelt in Gr��e und bei Wahrnehmung (nicht mit 100er Magazin)
+Klemmt bei Patzer
+
+                                     Seite 13
+
+
+Gibbs
+
+Der Waffen Hersteller Gibbs auf Gallatea ist ein absolut unabh�ngiger Waffenhersteller und beliefert
+vor allem S�ldner. Allerdings hat er mit dem Famas seinen Durchbruch geschafft und stellt diese
+Nahverteidigungswaffe nun auch f�r die Armeen der gro�en H�user her, was die Existenz von Gibbs
+f�r die n�chsten Jahre sicherte.
+
+Gibbs- Famas
+
+Dem privaten Hersteller Gibbs, von Gallatea ist ein gewagtes Experiment gelungen.
+Nahbereichsverteidigungswaffe, nennt der Hersteller seine Waffe. Eine Mischung zwischen einer MP
+und einem Sturmgewehr. Erweiterbar ist sie mit den meisten g�ngigen Erweiterungen eines
+Sturmgewehrs. Dank des Bullpup Systems wei�t die Waffe f�r ihre geringe Gr��e auch erstaunliche
+Reichweiten auf.
+Ideal f�r Fahrzeugbesatzungen, oder Fallschirmj�ger, sowie Scouts.
+
+       Fertigkeit    Ausr�stungs-  Art Schaden                                     Gewicht
+       MP/ GEW       klassen                                                       2,0 kg
+FAMAS                C / E / D     B       4/4w6
+
+                     Schusszahl    Reichweite (m)                                  Feuerstoss
+                     40            N / M / W / E                                   15/4
+                                   20 / 60 / 150 / 280
+
+Preis: 800 C- Noten
+
+Zubeh�r:
+Serienm��ig:
+
+          Klappbares Zweibein
+          Befestigungsschienen f�r Zubeh�r, wahlweise nach Herkunft
+
+Erweiterbar mit:                                                                   Preis: +290
+          allen Zielfernrohren
+          Schalld�mpfern f�r Automatikwaffen
+          Nachtsicht
+          Laserlichtmodul, Preis: +200
+          Laserpointer, Preis: +25
+          Unterlaufgranatenwerfer: UNT, (A), 15 / 40 / 90 / 150, 1 Schuss, +1 kg,
+          oder andere
+
+                                 Seite 14
+
+
+Harris Gunworks Inc.
+
+Die VerSon Firma Harris Gunworks Inc. operiert von Victoria aus. Harris stellt diverse sportliche
+Wettkampfgewehre her, sowie Milit�rwaffen f�r Regierungsbeh�rden.
+
+Federated Classic Rifle
+
+Federated Classic Rifle ist das M23 als Zivilversion und Halbautomat. Das Plastik hat einen edlen
+braunen Anstrich, was an Holz erinnert und es wird nur mit einem 20er Magazin verkauft, ist aber mit
+allen Zubeh�rteilen der Milit�rversion erweiterbar, was aber die Legalit�t ver�ndert.
+
+         Fertigkeit  Ausr�stungs- Art                   Schaden   Gewicht
+         GEW                                            4/4w6     4,1kg
+                     klassen
+
+Classic              C / A / D  B
+
+                    Schu�zahl                           Reichweite (m)
+                    20                                  N / M / W / E
+                                                        30 / 80 / 200/ 600
+
+Preis: 210 C-Noten
+
+Anmerkung:
+Erweiterbar mit Zielfernrohren oder anderen Zielhilfen
+
+                     Richard Harris, Gr�nder von Harris Gunworks
+
+                                      Seite 15
+
+
+Heckler und Koch
+
+Die Lyranische Firma Heckler und Koch ist neben Mauser and Gray Firearms und Triesting-Kelang
+Industries die gr��te Firma f�r die Produktion von Handfeuerwaffen.
+H&K stand kurz vor der Pleite, als sie die Lyranische Armee f�r das Sturmgewehr von TK entschied,
+gab aber nicht auf und h�lt an seiner G178 Variante fest.
+Leider ist dieses wirklich gute Gewehr, f�r die meisten Armeen zu teuer um es in Serie einzuf�hren.
+HK hat seinen Sitz auf Tropicana (Thakard) und Kitzingen.
+
+G178 K
+
+Das G178K ist eine kompakte Version des G178 mit einem k�rzeren Lauf und einem verk�rzten
+Handschutz. Es wurde in enger Zusammenarbeit mit milit�rischen Spezialeinheiten der LAAF und
+dem LNC entwickelt. Ziel war es, den taktischen Anforderungen dieser Einheiten nach kompakten
+Abmessungen und geringem Waffengewicht gerecht zu werden.
+Das G36K ist eine �u�erst effiziente Waffe mit allen Eigenschaften eines Sturmgewehres f�r kurze
+und mittlere Kampfentfernungen.
+
+           Fertigkeit  Ausr�stungs- Art     Schaden        Gewicht
+                       klassen
+
+G178K      GEW         D / D / E       B    5/4w6          5,0 kg
+Vibro      KLI                              3/3w6
+                                       N
+Schu�zahl
+                       Reichweite (m)              Feuerstoss
+                       N / M / W / E
+
+40 / 100 Trommel       35 / 95 / 370 / 690         15 / 4
+Preis: 1000+ C-Noten
+
+Zubeh�r:
+Keine DK Verringerung bei Extremreichweite.
+Zielfernrohr mit Nachtsichtvisier und Thermo- Laserpointer mit Fadenkreuz.
+Ladekapazit�t f�r Vibroklinge (15 Angriffe)
+Sehr selten. Meist nur bei SF Einheiten anzufinden.
+Die Magazine des G178 sind wie beim TK, Klippmagazine, sie k�nnen zusammengesteckt werden.
+Klappschaft.
+
+                                  Seite 16
+
+
+HK G12A1
+
+Das G12A1 ist der Logische Nachfolger des G11A4. Die gesch�tzten Eigenschaften des G11 wurden
+hier noch weiter verbessert, es ist nun leichter und handlicher und vor allem, man bekommt in das
+Geh�use des Gewehrs einen Granatenwerfer der gut gesch�tzt vor Staub und Schmutz im Inneren
+des Geh�uses liegt.
+
+          Fertigkeit  Ausr�stungs- Art        Schaden  Gewicht
+                                                       5,25 kg
+          GEW         klassen                 5/4w6
+          UNT                                 ( B )
+G12A1                 D / E / E            B
+
+                                           X
+
+                      Schu�zahl               Reichweite (m)              Feuerstoss
+                                              N / M / W / E               15/5
+                      45 im Lauf              35 / 92 / 440 / 790
+                      4 Magazin im Schaft     20 / 55 / 130 / 200
+
+Preis: 3000+ C-Noten
+
+Anmerkung:
+Zielfernrohr (2)
+Laserpointer
+3er Salve ohne Modefaktionen
+Einzelschuss, 3er Salve, Feuerstoss
+Nicht erweiterbar
+
+                      Soldatinnen einer Airborne - Einheit von Lohengrin
+
+                                         Seite 17
+
+
+HK MP5 K54
+
+Die HK MP5 K54 ist eine kleine und handliche Waffe von Heckler und Koch.
+Doch nicht die Qualit�t der Waffe oder das niedrige Gewicht der Waffe ist �berraschend, sondern der
+Koffer. In diesem Koffer kann die Waffe nicht nur transportiert werden, sonder sie kann davon auch
+abgefeuert werden. Somit wei� man nie, hat man jetzt einen Aktenkoffer oder eine t�dliche Waffe.
+Das fatale, die Waffe ist aus Hartplastik und Keramik, so tun sich selbst Metalldetektoren sehr schwer
+sie zu finden. Kein Wunder das Waffe mit Koffer fast �berall illegal ist, auch wenn man sie legal
+kaufen kann.
+
+            Fertigkeit  Ausr�stungs-      Art  Schaden                    Gewicht
+            MP
+                        klassen
+            Schu�zahl
+MP5         12 / 34     C / B / E         B    3/3w6                      1,1 kg
+                                                                          2,4 kg im Koffer
+
+                        Reichweite (m)                Feuerstoss
+                        N / M / W / E
+                        5 / 12 / 35 / 75              15/4
+
+Preis: 930 C-Noten
+
+Anmerkung:
+Um 2 erschwert zu Treffen wenn die Waffe aus dem Koffer abgefeuert wird.
+Im Koffer nur 12er Magazin
+Der Modifikator f�r Metalldetektoren wird um 9 erschwert.
+
+                                   Seite 18
+
+
+IMI
+
+I.M.I. einst Israel Military Industries, ein Waffenhersteller aus Terras Zeiten, bekannt vor allem f�r
+seine Maschinenpistolen, aber auch f�r Milit�rselbstlader Galil. IMI hat seinen Hauptsitz auf Quincy.
+
+IMI Uzi Micro
+
+IMI hat die Uzi noch verbessert und verkleinert. Nicht viel gr��er als eine Pistole mit einer hohen
+Feuerkadenz.
+
+                    Fertigkeit  Ausr�stungs- Art Schaden  Gewicht
+                    MP                                    1,28 kg
+                                klassen
+
+Mirco Uzi                       C / B / D  B 3/2w6
+
+                    Schu�zahl   Reichweite (m)            Feuerstoss
+                    37 / 52     N / M / W / E             24/4
+                                5 / 15 / 30 / 70
+
+Preis: 350 C-Noten
+
+Anmerkung:
+Sehr klein und unauff�llig.
+Wird wie Pistole behandelt in Gr��e und bei Wahrnehmung
+Kann mit jedem Schalld�mpfer ausgestattet werden.
+Klappbare Schulterst�tze.
+Klemmt bei Patzer
+
+                                Seite 19
+
+
+GALIL
+
+Das Galil ist �hnlich dem FN Skr�lingeater 9001. B�se Zungen behaupten, IMI h�tte die Lizenz
+geklaut, IMI behauptet, FN habe die Lizenz geklaut. Feststellen wird man es nicht mehr k�nnen, doch
+das Galil besitzt eine h�here Reichweite wie das Skr�lingeater.
+
+       Fertigkeit         Ausr�stungs- Art  Schaden        Gewicht
+                          Klassen
+
+Galil  GEW                C / B / D  B 4/4w6               4,6kg
+
+            Schu�zahl                       Reichweite (m)Feuerstoss
+            40
+                                            N / M / W / E
+
+                                            30 / 80 / 200/ 600    10/3
+
+Preis: 210 C-Noten
+
+Anmerkung:
+Erweiterbar
+Serienm��ig mit Zweibein
+Klappschaft
+
+                                     Seite 20
+
+
+Galil SARS (Semi Automatic Sniper Rifle)
+
+Das Galil SARS ist ein umbau des Galil als Sniperwaffe. Der Feuersto� wurde entfernt und das
+Kaliber etwas erh�ht. Es besitzt einen vergr��erten M�ndungsfeuerd�mpfer als das Galil und einen
+R�ckschlagminderer.
+
+       Fertigkeit         Ausr�stungs- Art  Schaden  Gewicht
+                          Klassen
+
+Galil  GEW                C / B / D       B 5/4w6    4,3kg
+
+            Schu�zahl                       Reichweite (m)
+            30                              N / M / W / E
+                                            35 / 95 / 370 / 690
+
+Preis: 210 C-Noten
+
+Anmerkung:
+Zielfernrohr (3)
+Erweiterbar
+Serienm��ig mit Zweibein
+Klappschaft mit Auflage
+
+                                          Seite 21
+
+
+Mauser and Gray
+
+Mauser and Gray wurde 2319 noch vor dem Lyranischem Commonwealth gegr�ndet.
+Gr�nder waren Herschel Gray und Johan Mauser. Die Bl�tephase von MGArms war die Zeit des
+ersten Sternenbunds. Das Mauser 960 ist f�r jedermann noch ein Begriff, doch mit dem
+Zusammenbruch des Sternenbunds wurden auch die meisten Produktionsst�tten von Mauser and
+Gray zerst�rt, nur die Anlage auf Donegal blieb. Jetzt, Jahrzehnte sp�ter, stellt Mauser and Gray
+immer noch Handwaffen her, spezialisiert auf Ballistische und Flechetten Waffen f�r die Lyranische
+Allianz.
+
+Mauser G43
+
+Das Mauser G 43 ist f�r J�ger und Sammler. Es ist eine Repro Produktion einer Waffe aus dem
+20. Jahrhundert. Aus echtem Holz aber moderner Technik. Das Gewicht ist etwas hoch, bedingt durch
+den Baustoff Holz, und der R�cksto� ist heftig. Doch ein idealer Begleiter auf der Jagd nach Aliens
+und anderem. Vor allem begeistert es durch eine l�ngere Reichweite als der ber�hmte Elefantent�ter.
+
+          Fertigkeit  Ausr�stungs-             Art Schaden  Gewicht
+G43 GEW               klassen                               5,5 kg
+                      B / C / C                B  5/5w6
+
+                      Schu�zahl                   Reichweite (m)
+                      4                           N / M / W / E
+                                                  45 / 150 / 340 / 700
+
+Anmerkung:
+Sniper Zielfernrohr im Preis mit inbegriffen.
+Einfache Handlung zum Repetieren.
+Malus von +1 TN bei Treffer
+
+                                               Seite 22
+
+
+Maxell Metals, Incorporated
+
+Maxell Metals stellt Laser f�r alle m�glichen Sparten her. Vom Handlaser bis zum schweren
+Fahrzeuglaser. Neben den Waffenproduktionsst�tten auf Novaya Kiev hat MaxMtl etliche Minen auf
+Chukchi um das dortige Titan abzubauen, was ihnen den �rger der Bewohner von Chukchi
+einbrachte, da Maxell Metals einen rigorosen Raubbau betreibt. Doch Politik soll uns nicht weiter
+besch�ftigen, sonder die Waffen von Maxell Metals.
+
+MaxMtl Blaster
+
+Der Laserwaffen Hersteller Maxwell Metals Incorporated hat einen neuen Blaster auf den Markt
+geworfen.
+Er �berzeugt durch Leistung und Reichweite.
+Sehr beliebt bei den lyranischen Raumfahrern.
+
+            Fertigkeit  Ausr�stungs-          Art Schaden          Gewicht
+            PIS         klassen                                    1,5 kg
+MM Blaster              D / D / E             E         5/4w6
+
+                     Energieverbrauch         Reichweite (m)
+                                              N / M / W / E
+                                          10  20 / 50 / 125 / 250
+Anmerkung:
+Ladungsanzeige
+Zielfernrohr Stufe 2
+
+Preis: 2000 C-Noten
+
+                                              Seite 23
+
+
+Mosin Nagant
+
+Segei Ivanovich Mosin war ein Artillerie Offizier bei der Marik Miliz, der unter anderem auch im Freien
+Waffenarsenal von Tula arbeitete.
+Etwas um 3010 begann Segei Ivanovich Mosin mit der Herstellung von Waffen. Befl�gelt durch die
+neuen schweren FlakSSG wollte auch Mosin Panzerb�chsen herstellen.
+Er verwendete das Kaliber wie es im Elefantent�ter Verwendung findet und baute diesen erst einmal
+nach, sp�ter experimentierte er damit herum. Mosin Nagant hat seinen Sitz derzeit auf Keystone in
+der Liga Freier Welten.
+
+Mosin Nagant 3010
+
+(Elefantent�ter)
+
+Die Mosin Nagant 3010 ist nichts anderes als eine Kopie des ber�hmten Elefantent�ters wie er in der
+Peripherie verwendet wird. Es war die Infanteriewaffe mit dem h�chsten Kaliber, man kann ihn schon
+fast als Panzerb�chse oder Mechb�chse bezeichnen, doch moderne SSGs verwenden heute gleiche,
+moderner Munition mit �hnlichem Kaliber. Auch Mosin modernisierte das Kaliber.
+
+            Fertigkeit  Ausr�stungs-  Art Schaden         Gewicht
+            GEW         klassen                           5 kg
+Mosin 3010              B / C / C     B   6/6w6
+
+                    Schusszahl        Reichweite (m)
+                    2                 N / M / W / E
+                                      20 / 60 / 160/ 400
+
+Preis: 100 C-Noten
+
+Anmerkung:
+Malus von +2 TN bei Treffer durch R�cksto�.
+Bei abfeuern beider L�ufe, +4 TN und 2w6 Nahkampfschaden auf den Arm und KO Probe.
+
+                                Seite 24
+
+
+Mosin Nagant 3021
+
+Weil immer wieder Unf�lle passierten, in dem man bei der Nagant 3010 beide L�ufe abfeuerte wurde
+eine neue Waffe, selbstnachladend entworfen. Gasdruck und Rollenverz�gerung vielen aus dem
+Konzept und man entschied sich f�r einen Trommellademechanismus.
+
+            Fertigkeit  Ausr�stungs-         Art Schaden         Gewicht
+            GEW         klassen                                  6,8 kg
+Mosin 3010              B / C / D            B  6/6w6
+
+                    Schusszahl               Reichweite (m)
+                                             N / M / W / E
+                    8                        20 / 60 / 160/ 400
+
+Preis: 250 C-Noten
+
+Anmerkung:
+Malus von +2 TN bei Treffer durch R�cksto�.
+Erweiterbar mit Bajonett
+
+                        Soldatinnen des Kriegerhauses LuSann
+
+                                        Seite 25
+
+
+Mosin Nagant 3027
+
+Nach dem gro�en Erfolg der Nagant 3021, von der mehr als 2,5 Millionen St�ck verkauft wurden,
+entwickelten die Designer der Firma Mosin ein neues Gewehr um allen zu zeigen, dass sie den
+Elefantent�ter alle Ehre machen und ihm wieder das gr��te Kaliber verpassten was ein Infanterist aus
+einem Gewehr abfeuern kann. Die 3027 ist eine wahre Mechb�chse und eignet sich als kleine
+Artillerie, allerdings muss man doch sehr nah an den gro�en Gegner ran gehen um noch zu treffen.
+
+            Fertigkeit  Ausr�stungs-         Art Schaden           Gewicht
+            GEW         klassen                                    36,8 kg
+Mosin 3010              B / D / D            B         7/7w6
+
+                     Schusszahl              Reichweite (m)
+                                             N / M / W / E
+                     1                       35 / 100 / 370 / 650
+
+Preis: 1750 C-Noten
+
+Anmerkung:
+Malus von +3 TN bei Treffer durch R�cksto�.
+Nachladen = Komplexe Aktion
+Jeder Schuss gibt einen Ersch�pfungspunkt.
+Sperrig
+Muss Aufgelegt werden!
+
+                                             Seite 26
+
+
+Smith and Wesson
+
+Smith and Wesson, eine Firma, deren Gr�ndungsgeschichte weit zur�ck geht in die Terra Zeit.
+In die Gr�ndungszeit der Vereinigten Staaten von Amerika. Horace Smith und Daniel B. Wesson
+waren die ersten die Revolver produzierten, wo man die Trommel von hinten laden konnte.
+Heute kann Smith and Wesson auf eine der l�ngsten Erfahrungen im Handwaffenbau zur�ckgreifen.
+Smith and Wesson stellt alle Arten von Handfeuerwaffen her, doch am beliebtesten sind immer noch
+die Revolver, die auch bei Polizeieinheiten der Vereinten Sonnen einen gro�en Absatzmarkt gefunden
+haben.
+Smith and Wesson hat mehrere Produktionsst�tten, vor allem in den Vereinten Sonnen aber auch in
+all den anderen H�usern haben sie mindestens eine Produktionsst�tte.
+
+Smith&Wesson Racing Hornet
+
+Racing Hornet ist ein schwerer Revolver mit langem Lauf. Sehr beliebt bei J�gern und Farmen.
+Mit einer kleinen Montageschiene am Lauf kann der Revolver mit einem Zielfernrohr erweitert werden.
+Manchmal eine Sinnvolle Erweiterung, wenn man bedenkt wie weit diese Waffe schie�en kann.
+
+                     Fertigkeit  Ausr�stungs- Art   Schaden            Gewicht
+Racing Hornet PIS                                   4/5w6              1 kg
+                                 C / D / D       B
+                                                    Reichweite (m)
+                    Schu�zahl                       N / M / W / E
+                                                    8 / 20 / 50 / 100
+                    6
+
+Preis: 280 C-Noten
+
+Anmerkung:
++1 TN bei Treffer durch harten R�cksto�.
+Komplexe Handlung zum Nachladen
+Erweiterbar mit Zielfernrohr
+
+Lucky Gamer
+
+Der Revolver f�r Traditionale Falschspieler der
+Sich leicht verstecken l�sst.
+
+                    Fertigkeit     Ausr�stungs- Art Schaden            Gewicht
+                    PIS                                                0,4 kg
+Lucky Gamer                        B / A / E          B 4/4w6
+
+                    Schu�zahl                       Reichweite (m)
+                                                    N / M / W / E
+                    6                               3 / 10 / 30 / 60
+
+Preis: 95 C-Noten
+
+Anmerkung:
+Komplexe Handlung zum Nachladen
+Leicht zu verstecken und Handlich
+
+                                            Seite 27
+
+
+Springfield Armoury
+
+Springfield Armoury ist eine Waffenschmiede mit sehr langer Tradition. Gr�ndungsjahr, so sagen
+Historiker ist 18. Jh. Von Terra. Lange Zeit stellte Springfield Waffen her bis im 21Jh. Die Firma von
+der Bildfl�che verschwand.
+2978 erst er�ffnete ein Nachfahre der Springfieldfamilie eine neue Waffenschmiede. Er bruft sich auf
+seine Vorfahren von Terra und kann den Stammbaum angeblich nachweisen.
+Springfield Armoury stellt eine reihe von Sportpistolen her doch uns interessiert hier in diesem Katalog
+eine Waffen von Springfield Armoury besonders.
+
+M6 Scout
+
+Die M6 Scout von Springfield Armoury ist eine kleinkalibrige Bockb�chsflinte die als
+�berlebensgewehr f�r Milit�rpiloten, vor allem aber Mechkrieger konzipiert worden ist.
+Die M6 Scout l�sst sich bequem in einer Tasche unter der Pilotenliege verstauen. Dabei ist die Waffe
+in zwei Teile zerlegt.
+Springfield bietet extra Befestigungshacken an, so dass die Flinte bei einem Ausstieg per
+Schleudersitz mit evakuiert wird. In der Tasche k�nnen einige n�tliche Gegenst�nde verstaut werden,
+wie Kompass, Erste Hilfe Set, Angel und F�hrtenmesser. Mit wenigen Handgriffen ist die Flinte dann
+zusammen gebaut und der gestrandete Pilot hat eine zuverl�ssige Waffe dabei.
+Die M6 hat zwei L�ufe einen Kugellauf
+und einen Flintenlauf. Je nach Situation.
+Die L�ufe werden jeweils einzeln
+geladen, die Munition kann im Schaft
+untergebracht werden. Theoretisch ist
+es m�glich beide L�ufe gleichzeitig
+abzufeuern. Springfield r�t aber davon
+ab. Zwar mu� vor jedem Schu� das
+entsprechende Kaliber geladen werden,
+doch ist der Abzugsb�gel so konstruiert
+das man selbst in Arktischen Regionen
+mit festen Handschuhen den Abzug
+bedienen kann. Nachteil der M6 sind die Exotischen Kaliber die nur von Springfield hergestellt
+werden.
+
+                    Fertigkeit  Ausr�stungs- Art Schaden         Gewicht
+
+M6                  GEW         B / A / D  B 4/4w6               0,4 kg
+
+                    SCH                    B 1/5w6
+
+                    Schu�zahl              Reichweite (m)        Kugel
+                                           N / M / W / E         Schrot
+                    1                      20 / 60 / 160/ 400
+                    1                      3 / 10 / 30 / 60
+
+Preis: 560 C-Noten
+
+Anmerkung:
+
+Zusammenbau dauert 2 Komplexe Aktionen
+Wenn beide L�ufe abgefeuert werden -2 TN und einen
+Ersch�pfungspunkt
+Im Schaft ist Platz f�r 6 Schu� Schrot und 12 Schu� Kugeln.
+Am Schaft Au�en k�nnen noch mal 6 Schu� Schrot befestigt werden
+Nachladen Komplexe Aktion.
+Mit Zielfernrohr erweiterbar.
+
+                                Seite 28
+
+
+Sterling
+
+Sterling ist eine Traditionelle Waffenschmiede in Sky. Ger�chten zufolge unterst�tzt diese
+Organisation die Bewegung Free Sky. Doch Beweise liegen nicht vor.
+Rob Sterling gr�ndete diese Waffenschmiede schon in den Zeiten des Sternenbundes. Er war
+ber�hmt f�r die Produktion seiner Revolver. Mit Kerenskys Auszug verschwand auch Sterlings
+Waffenschmiede. Keiner wusste je ob er mit gezogen war oder was passiert war. Er hinterlie� Frau
+und Kinder. Eine Urenkelin von Rob, Rachel Sterling begann vor wenigen Jahren die Familientradition
+wieder aufleben zu lassen.
+Der Sterling No1 ist der erste Revolver der wieder den Namen Sterling tr�gt.
+
+No1
+
+Der No1 ist ein schwerer Revolver und
+Gro�em Kaliber, ideal f�r echte Sammler
+Von Revolvern und schweren Pistolen.
+
+     Fertigkeit        Ausr�stungs-             Art Schaden        Gewicht
+                                                                   1,3 kg
+No1  PIS               C / D / D                B  5/5w6
+
+                    Schu�zahl                   Reichweite (m)
+                                                N / M / W / E
+                    6                           8 / 20 / 50 / 120
+
+Preis: 260 C-Noten
+
+Anmerkung: Der Revolver ist nicht erweiterbar.
+
+                                  Rachel Sterling
+
+                                    Seite 29
+
+
+Sturm, Ruger Company, inc
+
+Die Firma Sturm, Ruger Company, inc wurde von den beiden Infanteristen William Batterman Ruger
+und Alexander M. Sturm gegr�ndet. Zusammen mieteten die beiden eine kleine Halle auf Senftenberg
+und fingen an eine B�chsenmacherwerkstatt zu gr�nden.
+Ruger wie die Firma heute nur noch genannt wird, spezialisierte sich Anfangs nur auf Pistolen und
+Jagdgewehre. Mit ihrem M21A7 ist ihnen aber der Durchbruch in das Armeegesch�ft gelungen.
+Ruger befindet sich immer noch auf Senftenberg, allerdings haben sie heute ein paar Lagerhallen
+mehr. Die alte Halle ist immer noch vorhanden und dient als Firmenmuseum.
+
+M21 A7
+
+Die M21 von Ruger ist mittlerweile �berall in der Lyranischen Allianz zu finden, egal ob Milit�r oder
+Polizei. Diese Scharfsch�tzenb�chse hat ihre F�higkeit schon l�ngst bewiesen und ist mittlerweile
+Schon in der 7. Auflage.
+
+        Fertigkeit  Ausr�stungs-  Art Schaden                               Gewicht
+        GEW         klassen                                                 4,85 kg
+M 21A7              C / B / D     B      5/5w6
+
+                    Schu�zahl     Reichweite (m)
+                    20            N / M / W / E
+                                  60 / 210 / 470 / 1100
+
+Preis: 780 C-Noten
+
+Anmerkung:
+Halbautomatik Gewehr
+Zweibein serienm��ig
+Mit 14 fach Zielfernrohr auf Monatgeschiene
+Zielfernrohr Entspiegelt und gesichert gegen Beschlagen oder Wassertropfen
+Gegen Aufpreis erweiterbar mit Restlicht oder IR Ger�t
+Extrem wiederstandsf�hig gegen�ber Schmutz, Staub und Wetter.
+Aus echtem Holz
+
+                               Seite 30
+
+
+22- 1a Bounty Hunter
+
+Starke Name f�r eine Waffe, aber als Scharfsch�tzenb�chse bedingt geeignet. Wir stecken die Bounty
+Hunter doch lieber mal in die Sparte der Sportwaffen. Daf�r ist sie hervorragend geeignet. Gute
+Qualit�t zu einem erschwinglichen Preis und g�nstige Munition. Nett ist die komplette Verchromung
+von Lauf und Zielfernrohr, zusammen mit dem schwarzen schlagfesten Kunststoff ein echter
+Hinkgucker.
+
+                  Fertigkeit     Ausr�stungs-  Art Schaden           Gewicht
+                  GEW            klassen                             3,85 kg
+22- 1a                           C / B / C     B  4/4w6
+
+                    Schu�zahl                  Reichweite (m)
+                                               N / M / W / E
+                              5                45 / 150 / 350 / 700
+
+Preis: 380 C-Noten
+
+Anmerkung:
+Zielfernrohr (2)
+Halbautomat
+
+                                 Seite 31
+
+
+Tangfoglio
+
+Tangfoglio, ein Faustwaffen Hersteller
+aus den Chaosmarken ist ber�hmt und
+gefragt f�r Pistolen mit h�chster
+Genauigkeit und Pr�zision. Haupts�chlich
+stellt Tangfoglio Sportpistolen har, doch
+finden sie immer mehr Beliebtheit bei
+Sicherheitskr�ften, S�ldnern und Milit�r.
+
+Racer
+
+Die Racer ist eine Pistole mit ungeheuerer
+Genauigkeit im Nahbereich.
+Die Racer ist eine Pistole aus Ferro Fibrit
+und gibt ihr eine wunderbare Leichtigkeit. Allerdings merkt man das fehlende Gewicht im R�cksto�
+der Waffe und der Preis ist f�r eine Pistole sehr hoch. Doch im Gro�en und Ganze eine wunderbare
+Waffe und die Pr�zision der Waffe macht den Preis wieder zu einem Schn�ppchen.
+
+          Fertigkeit  Ausr�stungs- Art             Schaden            Preis  Gewicht
+          PIS                                      3/4w6              780      600 g
+                      klassen
+
+Racer                 C / B / E                 B
+
+          Schu�zahl                                Reichweite (m)
+          12                                       N / M / W / E
+                                                   7 / 24 / 45 / 100
+
+Zubeh�r:
+Leuchtpunktvisier (-1 TN )
+-1 TN zus�tzlich wegen hoher Pr�zision auf Nah und Mittelbereich.
+Nur erweiterbar mit Zielvisieren, anstatt des Leuchtpunktvisiers.
+
+Silencio
+
+Die Silencio ist der eindeutige Beweis, dass
+ein Schalld�mpfer eine Waffe nicht entstellt.
+Ein sehr schickes Design auf dem Prinzip der
+Racer. Leider musste der Lauf etwas gek�rzt
+werden f�r den Schalld�mpfer und sie verliert
+so ein wenig an der Reichweite. Aber auch hier
+ein wunderbares Qualit�tsst�ck aus dem Hause
+Tangfoglio.
+
+          Fertigkeit  Ausr�stungs- Art             Schaden            Preis  Gewicht
+          PIS                                      3/4w6              980    700 g
+                      klassen
+
+Silencio              C / B / E            B
+
+          Schu�zahl                                Reichweite (m)
+          12                                       N / M / W / E
+                                                   7 / 23 / 42 / 95
+
+Zubeh�r:
+Leuchtpunktvisier (-1 TN )
+-1 TN zus�tzlich wegen hoher Pr�zision auf Nah und Mittelbereich.
+Schalld�mpfer Expert
+Nur erweiterbar mit Zielvisieren, anstatt des Leuchtpunktvisiers.
+
+                                           Seite 32
+
+
+TK Industries (Triesting-Kelang Weapons Industries)
+
+TK, der Hauptproduzent f�r Lyranische Feuerwaffen. Der erfolgreiche Waffenhersteller, der seit dem
+2. Nachfolgekrieg als einziger auf die Logistik von Ersatzteilen und Munition schaute.
+W�hrend andere H�user erst heute anfangen bei ihrer Infanterie gleiche Kalibergr��en einzuf�hren,
+schaute TK bei seinen Gewehren immer genau darauf, dass auch die Logistik stimmt.
+TK ist auch Hauptaktion�r von Scheddar und Gunther Waffen.
+
+TK 21
+
+Die TK 21 und die TK 21k sind eine neue Serie von Gewehren. Sie sollen die Zukunft der
+Sturmgewehre sein.
+Klein handlich und schnell. Inspiriert vom Gibbs Famas mit hochmoderner TK Technologie.
+Sie verwenden das gleiche Kaliber wie alle TK Gewehre, bestehen aus schlagfestem Kunststoff.
+
+       Fertigkeit                   Ausr�stungs-      Art Schaden          Gewicht
+       GEW                          klassen                                2,0 kg
+TK 21                               C / E / D         B  4/4w6             Feuerstoss
+                                                                           15/4
+       Schusszahl                                     Reichweite (m)
+                                                      N / M / W / E
+                                40                    40 / 85 / 230 / 500
+Preis: 1000 C- Noten
+
+Zubeh�r:
+Serienm��ig:
+
+          Klappbares Zweibein
+          Magazine der TKs verwendbar
+Erweiterbar mit:
+          allen Zielfernrohren auf Picatinny Schiene
+          Schalld�mpfern f�r Automatikwaffen
+          Nachtsicht
+          Laserlichtmodul, Preis: +200
+          Laserpointer, Preis: +25
+
+                                    Seite 33
+
+
+TK 21K
+
+Die TK 21k ist die Kurzversion des TK 21, sie ist eine MP und mit integriertem Schalld�mpfer. TK
+entwickelte diese Waffe vor allem f�r Lyranische Polizei vor allem SWAT. Auch sie verwendet die
+gleiche Munition, wie all die TK Gewehre.
+
+        Fertigkeit                  Ausr�stungs-      Art Schaden         Gewicht
+           MP                       klassen                               1,7 kg
+TK 21K                              C / E / D         B  4/4w6            Feuerstoss
+                                                                          15/4
+        Schusszahl                                    Reichweite (m)
+                                                      N / M / W / E
+                                40                    40 / 60 / 200/ 350
+Preis: 1200 C- Noten
+
+Zubeh�r:
+Serienm��ig:
+
+          Schalld�mpfern f�r Automatikwaffen
+          Klappbares Zweibein
+          Magazine der TKs verwendbar
+Erweiterbar mit:
+          allen Zielfernrohren auf Picatinny Schiene
+
+                     Nachtsicht
+          Laserlichtmodul, Preis: +200
+          Laserpointer, Preis: +25
+
+                                    Seite 34
+
+
+TK 873
+
+TK hat endlich eingesehen, dass man nicht alle Waffen mit den gleichen Kalibern ausstatten kann und
+brachte ein MG heraus mit dem gr��eren 7,62x51 Kaliber ist aber nicht viel gr��er als ein
+Sturmgewehr. Das Ergebnis des neuen MGs l�sst sich wirklich sehen. Man merkt doch die Erfahrung
+die TK auf dem Infanteriewaffen Gebiet schon gesammelt hat. Und wie man es von TK gewohnt ist, ist
+das Gewicht sehr gering.
+
+                     Fertigkeit  Ausr�stungs- Art Schaden                 Gewicht
+                     UNT                                                  5,7 kg
+                                 klassen
+
+TK 873                           C / C / D  B 6/6w6
+
+                     Schu�zahl   Reichweite (m)                           Feuerstoss
+                     200 / Gurt  N / M / W / E                            42 / 7
+                                 60 / 200 / 440 / 900
+
+Preis: 1020 C-Noten
+
+Anmerkung:
+Aimpoint (ZF 1)
+Zweibein
+Ris- Montageschiene auf Systemkasten und am Lauf f�r Zubeh�rbefestigung.
+Tragegriff
+
+                                 Seite 35
+
+
+Z-M Firearms
+
+Z-M ist kein Waffenhersteller, Firmengr�nder der sehr jungen Firma, Allan Zitta kauft Waffen oder
+Lizenzen auf und Baut diese um. Teilweise derart, das man das Original nicht wieder erkennt.
+Ein Vorteil wenn es um die Lizenzvergabe
+geht. Z-M Waffen sind sicherlich der oberste
+Standard den es unter Handfeuerwaffen gibt.
+Zitta versteht sein Handwerk und das ist der
+Grund, warum die kleine Einmannfirma
+innerhalb von 10 Jahren zu einem gro�en
+Betrieb herangewachsen ist. Zitta stellt aber
+Nur die f�higsten B�chsenmacher ein und
+die Einstellungstests sind sehr schwer.
+Kein Wunder, denn bei Z-M ist alles
+Handarbeit. Zitta hat seinen Firmensitz auf
+Thakard, was ihn durch die dort stationierten
+Kommandosoldaten viele Auftr�ge einringt.
+Auch wenn Zitta alles zur�ckweist, so hat
+Man doch einige Waffen au�erhalb der
+Lyranischen Allianz gefunden, die aus der
+Zitta Tuning Schmiede kommen.
+
+Z-M Weapons LR300M
+
+Bei der LR300M wird das TK etwas
+verbessert, Z-M baut die Waffen aber
+derart um, dass wenig vom Original-
+zustand �brigbleibt. Das gasdruck-
+unterst�tzte Repetiersystem wird
+gravierend ge�ndert was ein klemmen der Waffe minimiert, das einzige Teil, das noch TK Standart ist,
+ist die Verschlussst�ckverriegelung. Die Montageschiene von TK wurde beibehalten, somit lassen sich
+alle Optischen Zielhilfen die auf ein TK passen auch auf ein Z-M bauen, sowohl auf das Geh�use,
+sowie vor dem Handschutz f�r Ziellampen und auch f�r Unterlaufgranatenwerfer.
+
+                      Fertigkeit           Ausr�stungs- Art Schaden        Gewicht
+                      GEW                                                  3,9kg ohne ZF
+                                           klassen
+
+LR300M                                     C / E / D     B 5*/4w6
+
+                                Schu�zahl  Reichweite (m)            Feuerstoss
+                                           N / M / W / E             10 / 4
+                                40/100     52 / 200 / 445/ 1100
+Preis: ab 2000 C-Noten
+
+Kein Klemmen bei Patzer, auch nicht bei Verschmutzung.
+
+Alle Anbauten des TKs verwendbar.
+
+Alle Waffen mit Schalld�mpfer lieferbar.
+
+100 Doppeltrommelmagazin - 800g 50 C-Noten (Normal Munition)
+
+Magazine des TKs verwendbar.
+
+Zeiss Laserlichtmarkieren Trijicon         100 C-Noten
+
+Zeiss Elcan                                200 C-Noten
+
+Zeiss Sniper 4--16 fach Vergr��erung 500 C-Noten         Polstertasche 10  C-Noten  (Keine
+                                                                           DK 4!
+Zerst�rung bei Fall)
+
++ IR oder Restlichtverst�rkung             +100 C-Noten
+
+Laserlichtmodul                            200 C-Noten
+
+Laserpointer                               50 C-Noten
+
+*DK 5 nur mit spezieller Munition. 100 C-Noten pro Magazin (40) Ansonsten
+
+Bei Feuerstoss und Salve Zielzahlmod. +1.+3 Bei Extremreichweite.
+
+                                           Seite 36
+
+
+ZM Stoner 63A2 LMG
+
+ZM hat sich hier das Stoner LMG
+Vorgenommen und wie
+Immer komplett ge�ndert.
+Z-M verwendete das schon
+bew�hrtem neuem Repetiersystem
+welches Gasdruck unterst�tz wird
+Der Lauf wurde komplett
+Ausgetauscht und es wird hier mit
+neuen Legierungen experimentiert
+welche W�rme schneller ableiten
+k�nnen, au�erdem wurde er etwas
+verl�ngert um die Reichweite zu
+erh�hen.
+Das ZM Stoner ist nun abgestimmt auf die Munition des TK Gewehrs und kann all dessen Magazine
+verwenden. Das Z-M Stoner ist der Konkurrent des lyranischen SAW, wenn es nicht so teuer w�re,
+aber Qualit�t hat seinen Preis.
+
+                 Fertigkeit               Ausr�stungs- Art Schaden  Gewicht
+                 UNT                                                5,0 kg ohne ZF
+                                          klassen
+
+LR300M                                    C / E / D     B 5/4w6
+
+                 Schu�zahl                Reichweite (m)            Feuerstoss
+                 100 / Gurt               N / M / W / E             32 / 6
+                                          45 / 150 / 340 / 700
+
+Preis: ab 2000 C-Noten
+
+Anmerkung:
+
+Kein Klemmen bei Patzer, auch nicht bei Verschmutzung.
+
+Alle Anbauten des TKs verwendbar.
+
+Alle Waffen mit Schalld�mpfer lieferbar.
+
+Magazine des TKs verwendbar.
+
+Zeiss Laserlichtmarkieren Trijicon        100 C-Noten
+
+Zeiss Elcan                               200 C-Noten
+
++ IR oder Restlichtverst�rkung            +100 C-Noten
+
+Laserlichtmodul                           200 C-Noten
+
+Laserpointer                              50 C-Noten
+
+                                          Seite 37
+
+
+Schwere Feldwaffen
+
+In diesen Abschnitt wollen wir von New Tech, euch Grunts da drau�en die Waffen
+vorstellen, mit der ihr euch wirklich eggen gepanzerte Gegner wehren k�nnt.
+Wir wollen es alle nicht hoffen, dennoch werdet ihr es nicht vermeiden k�nnen.
+Deswegen hier die Gesch�tze:
+
+8,8 cm
+
+Eine Waffe aus dem Hause Defiance
+Sie wird nicht nur als Artillerie
+Eingesetzt, sondern auch als
+FLAK und Panzerwaffe.
+Als PAK / Artillerie wird sie auf
+einer fahrbaren Lafette geliefert.
+Zum Beschuss werden die R�der
+nach hinten, bzw. nach vorne ge-
+klappt und die St�tzen an der Seite
+nach unten geklappt.
+Die 8,8 ist eine Schwere Kanone
+Und schie�t auch noch �ber gro�e
+Distanzen vernichtend.
+
+                   Fertigkeit  Ausr�stungs- Art Schaden      Gewicht
+                   Arti
+                   Schu�zahl   Klassen    RPG /          TT
+                   1
+8,8 cm                         D / C / E  B 9/26w6       8   7550 kg
+
+                                   Reichweite (m)        Ladezeit
+                                   N / M / W / E
+                               500/1100/1600/2200        Schuss / in Runden
+                                   (Hex)
+                                   5/11/16/22            1 / 2
+
+Anmerkung:
+
+3 Mann Bedienung
+1 Granate 14,7 kg
+Aufbau 4 Runden
+
+                               Seite 38
+
+
+M2 Howitzer
+
+Der von Federated Gun Works hergestellte M2 Howitzer ist die Artillerie welche man
+immer wieder sieht, wenn Davion Truppen ins Feld ziehen. Sie ist nicht das neueste
+Modell, aber zuverl�ssig und schnell im Einsatz
+
+                  Fertigkeit  Ausr�stungs- Art Schaden      Gewicht
+
+                              Klassen    RPG /          TT
+
+M2                Arti        D / C / E  B 9/31w6       9   6950 kg
+
+                  Schu�zahl       Reichweite (m)        Ladezeit
+                                  N / M / W / E
+                  1           400/1000/1500/2000        Schuss / in Runden
+                                  (Hex)
+                                  4/10/10/20            1 / 2
+
+Anmerkung:
+
+3 Mann Bedienung
+1 Granate 16 kg
+Aufbau 3 Runden
+
+                              Seite 39
+
+
+Folgende Panzerabwehrkanonen sind in allen H�usern der
+                       Inneren Sph�re zu erhalten.
+
+4,2 cm
+
+Typische PAK wie sie auf allen Schlachtfeldern zu finden ist. Nicht nur gegen Panzer
+effektiv, auch gegen Mechs und Gefechtsr�stungen.
+
+                  Fertigkeit  Ausr�stungs- Art Schaden            Gewicht
+                  Arti
+                  Schu�zahl   Klassen    RPG                        1450 kg
+                  1
+4,2 cm                        C / C / E  B 7/12w6       Ladezeit
+
+                              Reichweite (m)            Schuss / in Runden
+                              N / M / W / E
+                              75/250/600/1100           1 / 1
+
+Anmerkung:
+
+2 Mann Bedienung
+1 Granate 2 kg
+Aufbau 1 Runde
+
+                              Seite 40
+
+
+3,1 cm
+
+Leichte PAK, welche auch haupts�chlich von Fallschirmj�gern eingesetzt wird. Sie besteht
+haupts�chlich aus Ferro Fibrid und Aluminium was ihr ein wirklich sehr geringes Gewicht
+gibt. Allerdings schl�gt sich das auf den preis ab. So ist die 3,1cm teuerer als die 4,2cm.
+Aus diesem Grund findet man sie fast nur bei Fallschirmspringern.
+
+                  Fertigkeit  Ausr�stungs- Art Schaden            Gewicht
+                  Arti
+                  Schu�zahl   Klassen    RPG                        350 kg
+                  1
+4,2 cm                        C / C / E  B 7/10w6       Ladezeit
+
+                              Reichweite (m)            Schuss / in Runden
+                              N / M / W / E
+                              60/190/440/1000           1 / 1
+
+Anmerkung:
+
+2 Mann Bedienung
+1 Granate 1 kg
+Aufbau 1 Runde
+
+                              Seite 41
+
+
+Clanwaffen:
+
+Immer mehr Clanwaffen, enthalten Einzug in die Innere Sph�re. So dachten wir am Anfang, dass
+Claner keine Infanterie h�tten, und wenn doch, dann nur schlechte Miliztruppen, schlecht ausger�stet,
+doch wir mussten uns t�uschen.
+Zwar haben wir nicht viel Ahnung �ber den Ausbildungsstand, doch Waffentechnisch, wollen wir euch
+ein paar Modelle der Clans vorstellen.
+Clangewehre haben in Reichweite und Leistung denen der IS einen gro�en Vorteil, doch lassen sie
+sich nur mit gr��ten Umbauten erweitern und man braucht schon einen sehr erfahrenen
+B�chsenmacher und einen gro�en Geldbeutel. Interessant ist das komplette fehlen von
+Zielfernrohren. Auf allen Waffen findet man nur den Aimpoint.
+
+Anmerkung: Clan Waffen haben keinen Preis, da sie Einzelst�cke sind und in der Inneren Sph�re
+selten zu ergattern sind.
+
+Lasergewehre:
+
+ER - Laser Gewehr - Feinwerkbau
+
+Feinwerkbau ist nu ein Hersteller des ER- Gewehrs. Es ist eine der Standardwaffen
+der Claninfanterie. Es besitzt eine wirklich hohe Reichweite und einen vergleichbar
+niedrigen Energieverbrauch. Was uns interessieren w�rde ist, wie sich die Waffe im
+Feld verhalten w�rde, bei Dreck und Staub.
+Sollte jemand Erfahrungsberichte haben. New Tec w�rde sich erkenntlich zeigen.
+
+      Fertigkeit  Ausr�stungs-               Art Schaden             Gewicht
+      GEW         klassen
+CELR              F / D / D                  E         4/4w6         5 kg
+
+      Energieverbrauch                       Reichweite (m)
+                                             N / M / W / E
+                                          6  100 / 300 / 700 / 1600
+Anmerkung:
+Ladungsanzeige
+Zielfernrohr Stufe 1
+Keine An- und Umbauten m�glich
+
+                                             Seite 42
+
+
+Clan PulseLaser Rifle
+
+Vom diesem Gewehr wissen wir noch wenig, weder Hersteller noch ob es alle Clans besitzen,
+anzunehmen ist es aber. Zwar ist hier der Energieverbrauch sehr hoch, daf�r drift jeder Starhl sein
+Ziel. Sehr t�dliche Waffe.
+
+      Fertigkeit       Ausr�stungs-               Art Schaden           Gewicht
+      GEW              klassen                                            5 kg
+CPLR                   F / D / D                  E         3/4w6
+
+                     Energieverbrauch             Reichweite (m)        Feuerstoss
+                                                  N / M / W / E         10 / 10
+                     13                           60 / 190 / 450 / 900
+Anmerkung:
+Ladungsanzeige
+Zielfernrohr Stufe 1
+Keine An- und Umbauten m�glich
+
+Laser Pistolen
+
+ER - Laser Pistole
+
+Eine Pistole, die mittlerweile auch in der IS schon sehr bekannt ist. Eine sch�ne kleine Waffe, mit
+einer sehr hohen Reichweite. Hief�r gibt es mittlerweile schon Montageschienen f�r Zielfernrohre von
+der Firma equate auf Solaris. Pro Schiene 10 C-Noten + Fracht.
+
+      Fertigkeit       Ausr�stungs-               Art Schaden           Gewicht
+      PIS              klassen                                          1 kg
+CELP                   F / C / D                  E         4/3w6
+
+                                Energieverbrauch  Reichweite (m)
+                                                  N / M / W / E
+                                          3       20 / 50 / 150 / 350
+Anmerkung:
+Ladungsanzeige
+Erweiterbar mit Zielfernrohr Stufe 2
+
+                                                  Seite 43
+
+
+Pulse Laser Pistole
+
+Auch die Pulselaser Pistole ist nicht mehr unbekannt. Wer solche Pistolen hat, braucht keine MPs
+mehr.
+
+       Fertigkeit     Ausr�stungs-   Art Schaden              Gewicht
+       MP             klassen                                 1 kg
+CPLP                  D / C / D      E                 3/3w6
+
+                   Energieverbrauch  Reichweite (m)           Feuerstoss
+                             9       20 / 40 / 100 / 250                5 / 5
+
+Anmerkung:
+Ladungsanzeige
+Nicht Erweiterbar
+
+Ballistische Waffen:
+
+MP Diamant 57321
+
+Diese Maschinenpistole ist uns �berliefert �ber den Clan der Diamanthaie. Haupts�chlich wird sie von
+Paramilit�rs wie Polizeieinheiten verwendet. Die Waffe verwendet ein Kaliber der Gr��e 8x18mm,
+welches in der Inneren Sph�re nicht zu bekommen ist. Unfein ist das komplette fehlen eines Schaftes,
+was bei einem Feuersto� nicht gerade zur Treffergenauigkeit beitr�gt.
+
+       Fertigkeit     Ausr�stungs-   Art Schaden              Gewicht
+       MP             klassen                                 2,1 kg
+57321                 D / D / D      B                 3/3w6
+
+                   Schu�zahl         Reichweite (m)           Feuerstoss
+                       20            N / M / W / E            10/3
+                                     5 / 12 / 35 / 75
+
+                                     Seite 44
+
+
+Clan Minigun / MG
+
+Diese Waffe wurde auf einem Schlachtfeld
+Gefunden. Wir wissen kaum etwas dar�ber.
+Im hinteren Teil der Waffe fehlen Abzug und
+Schulterst�tze. Es ist wie ein Modul. Wir
+Tippen es ist ein MG f�r Gefechtsr�stungen,
+vielleicht kann man es aber durch die Modul-
+technik auch auf eine Lafette stecken.
+Das Kaliber ist uns unbekannt, m�sste aber
+�hnlich unseren .308 win sein.
+Die Daten kommen haupts�chlich aus
+Gefechtsroms und nicht von Beschusstests.
+
+          Fertigkeit                       Ausr�stungs- Art Schaden  Gewicht
+                                                                      10,0 kg
+                                           klassen                   Feuerstoss
+                                                                     40 / 5
+Clan MG   UNT                              D / E / D     B 6/5w6
+
+          Schu�zahl                           Reichweite (m)
+                                              N / M / W / E
+          Gurt                                55 / 180 / 420 / 900
+
+Anmerkung:
+Modul MG, man ben�tigt das Modul
+
+Gauss MP
+
+Das wohl seltsamste Produkt aus dem
+Clanraum. Eine Gauss Maschinenpistole.
+Man fand sie bei einem StarAdder
+Krieger. Munition lie�e sich durch die
+Gausstechnologie leicht herstellen.
+
+          Fertigkeit  Ausr�stungs-                    Art Schaden    Gewicht
+          MP          D / D / D                                      5,1 kg
+Gauss MP                                              B  4/5w6
+
+                                Schu�zahl     Reichweite (m)         Feuerstoss
+                                              N / M / W / E          5/2
+                                    30/3*     20 / 50 / 150 / 300
+
+Anmerkung:
+Zielfernrohr (1)
+Micropowerpack im Schaft
+Klemmt bei Patzer
+
+                                              Seite 45
+
+
+Star Adder Heavy Blaster Rifle
+
+Dieses Schmuckst�ck kommt angeblich aus dem tiefen Clanraum. Vom Clan der Sternennattern.
+Es handelt sich um ein schweres Blaster Gewehr mit hoher Durchschlagskraft. Unter dem Lauf tr�gt
+es einen kleinen Raketenwerfer welche kurze Raketen aussto�en kann. Diese haben zwar durch die
+kleine Treibladung nur eine geringe Reichweite, besitzen aber eine �beraus effektive
+Durchschlagskraft, welche sogar Mechpanzerung durchschlagen kann
+
+                                Fertigkeit  Ausr�stungs- Art Schaden         Gewicht
+                                                                             15,0 kg
+Heavy Blaster Rifle UNT                     klassen
+Unterlauf Raketen W. UNT
+                                            D / E / D  E 6/4w6
+
+                                                       B 8/5w6
+
+HBR             Energieverbrauch                       Reichweite (m)
+                14*                                    N / M / W / E
+                                                       55 / 180 / 420 / 900
+
+Raketen Werfer  Schu�
+
+                1                                      20 / 60 / 160/ 400
+
+Anmerkung:
++2 Modifikator bei Abschuss von Raketen.
+Eine Rakete wiegt 1,3 kg - Komplexe Aktion zum nachladen.
+
+                                            Seite 46
+
+
+Munition
+
+Kaliber
+
+Wir von New Tech haben uns einmal die Arbeit gemacht, s�mtliche Kaliber, die vom Milit�r in der
+Inneren Sph�re verwendet wird zusammen geschrieben. Wir erheben keinen Anspruch darauf, dass
+dies Vollst�ndig ist, hoffen aber dennoch, dass diese Auflistung das Wirr - Warr der Kaliber aufzeigt.
+
+5,56x45 mm Sternenbund
+Ehemaliges Standard-Kaliber der Sternenbund Streitkr�fte. Gegen ungesch�tzte menschliche Ziele
+absolut ausreichend hat diese Patrone auf gr��ere Entfernungen Schwierigkeiten mit schwerer
+K�rperpanzerung. Die meisten Armeen besitzen noch dieses Kaliber als Standard Kaliber.
+
+5,56x45 mm TK / .223 rem
+Die TK Variante der normalen 5,56x45 mm Sternenbund, bei der das Projektil durch ein schwereres
+ausgetauscht wurde, was eine bessere Durchschlagskraft gegen gepanzerte Ziele aufweist und
+bessere ballistische Eigenschaften hat. Auch die Produktion wird mit besonderer Sorgfalt durchgef�hrt
+um eine immer gleichbleibende Qualit�t zu gew�hrleisten.
+Diese Munition wird von den beiden H�usern Davion und Steiner verwendet. Wobei sie in den
+Vereinten Sonnen nicht von TK hergestellt wird sondern von Remington
+
+5,45x39 mm Marik
+Die Antwort der Liga Freier Welten auf die 5,56x45 mm AERO. Das Projektil hat keine komplette
+Bleif�llung sondern eine Art Loftloch in der Spitze, dadurch ist die Wahrscheinlichkeit h�her dass die
+Kugel im Ziel schlingert und t�dliche Wunden rei�t. Sie wird vor allem in der Lyranischen Allianz auch
+als Gift Kugel bezeichnet.
+Seit einigen Jahren wurde das 5,45x39 mm Marik auch bei den Gewehren der Konf�deration Kapella
+verwendet und setzt die 7,62x54 mmC ab
+
+4,6x30 mm PDW
+Diese Patrone ist H&K�s Antwort auf die 5,7x28 mm von Marik.
+Die Flaschenhalsh�lse wurde komplett neu entwickelt, die Gesamtl�nge betr�gt 38 mm bei einem
+Gesamtgewicht von 6,3 g. Verwendet werden 1,7 Gramm schwere, 15,3 mm lange Spitzgeschosse
+welche, abgefeuert aus einer HK PDW, eine M�ndungsgeschwindigkeit von 725 m/s haben. Der
+R�ckstossimpuls betr�gt zwei Drittel der einer 9 mm Parabellum. Dieses Geschoss durchschl�gt auf
+50 m 20 Lagen Kevlar und 1,6 mm Titanblech und transferiert anschlie�end noch 220 Joule in einen
+20prozentigen Gelatine-Block. Diese Patrone ist mittlerweile die Standardpatrone f�r die PDW Waffen
+der Lyranischen Allianz.
+
+Federated MARS 5,56x30 mm
+Diese Munition war der nicht erfolgreiche Versuch von Federated auf die Lyranische PDW und die
+5,45x39mm Marik zu reagieren. Sie sollte das M4 und die 9 mm Parabellum Maschinenpistolen
+zumindest in den Davion-Arsenalen ersetzen. Daf�r wurde die H�lse einer .223 Rem ( = 5,56 mm
+Match) um 15 mm gek�rzt, die Patrone sollte aus dem Colt MARS, Mini Assault Rifle System, einem
+verkleinerten M23, verschossen werden. Die Waffe sollte alle .223 Rem Geschosse verwenden
+k�nnen. Allerdings war die Munition zu schwach, hatte einen zu kleinen Wundkanal und damit eine
+schlechte Mannstopp-Wirkung und die Reichweite war nicht den Anforderungen entsprechend.
+Das Projekt wurde fallen gelassen.
+
+4,92x34 mm H&K caseless
+
+Eine Innovation von Heckler&Koch. Die Treibladung wird hier nicht durch einen Mantel
+eingeschlossen sondern das Projektil steckt in einem leicht entz�ndlichen "Block" aus verh�rtetem
+Pulver. Die Treibladung verbrennt ohne R�ckst�nde. Da keine H�lse ausgeworfen werden mu� wird
+auf den Auswurfschlitz verzichtet und Dreck kann somit nicht in das Geh�use eindringen. Die
+ballistischen Eigenschaften entsprechen der russischen 5,45x39 mm, die Durchschlagsleistung ist
+jedoch h�her. Wird vor allem in der G178 und in der G12 Serie verwendet.
+
+                                                   Seite 47
+
+
+5,7x28 mm
+Diese kleine Hochgeschwindigkeitsmunition, welche haupts�chlich vom Marik Milit�r verwendet wird,
+sieht aus wie eine verkleinerte Gewehrpatrone. Durch ihr kleines Kaliber und die hohe
+Geschwindigkeit ist sie der 9 mm Parabellum bei der Durchschlagskraft weit �berlegen und hat dabei
+noch einen geringeren R�cksto�.
+Die Patrone hat ein 23 grain schweres Projektil und durchschl�gt mit einer M�ndungsgeschwindigkeit
+von 850 m/s 48 Lagen Kevlar. Die 5,7x28 mm hat eine Gesamtl�nge von 40,5 mm und verwendet das
+2,02 g schwere SS109 (Surface-Surface 109) Vollmantelgeschoss.
+
+7,62x20 mm
+Eine �u�erst schwache aber dennoch zielgenaue Patrone welche von den Streitkr�ften des Draconis
+Kombinats verwendet wird. Die l�ngst veralterte Patrone zeigt die Wertsch�tzung des Kombinats f�r
+regul�re Infanterie.
+
+9x19 mm (Parabellum/Luger)
+F�r die Lyranische Armee zu Anfang des ersten Sternenbundes entwickelt. Durch ihre gro�e
+Verbreitung war sie die logische Wahl zur Sternenbund Standardpatrone f�r Pistolen und
+Maschinenpistolen. Sie ist schw�cher als die .40 Smith&Wesson hat jedoch leichte Gewichtsvorteile.
+Gegen ungesch�tzte Ziele sehr wirksam hat sie mit K�rperschutz gro�e Probleme. Sie entwickelt eine
+Energie von 518 J.
+Die 9mm wird heut von allen H�usern verwendet und hergestellt.
+
+7,62x51 mm Sternenbund
+Eine weitere Patrone die heute noch von allen H�usern, bis auf das Draconis Kombinat und die Freie
+Republik Rasalhague, benutzt wird.
+Der gr��te Nachteil ist der enorme R�cksto� dieser �u�erst kraftvollen Patrone. Sie durchschl�gt
+spielend 3 l�ngsliegende Sands�cke oder einen mittelgro�en Eichenstamm und penetriert dann noch
+den K�rperschutz des dahinter liegenden Soldaten. Durchsch�sse durch den K�rper waren damit
+keine Seltenheit und ihr Einsatzgebiet ist damit heute weitgehend auf MGs und Sniper beschr�nkt.
+Aber auch Waffen wie das schwere Zeus Gewehr oder die AK 201 verwenden noch dieses Kaliber.
+
+7,62x54 mm / 7,62x54 mm (R)
+Die draconische Antwort auf die 7,62x51 mm. Sie ist allerdings ein wenig schw�cher als die 7,62x51
+mm. Auch die Freie Republik Rasalhague verwendet diese Patrone hat sie allerdings etwas verst�rkt
+und somit ist sie gleich der 7,62x51mm.
+Das "R" steht Freie Republik Rasalhague
+
+9x19 mm (Parabellum/Luger)
+F�r die Lyranische Armee zu Anfang des ersten Sternenbundes entwickelt. Durch ihre gro�e
+Verbreitung war sie die logische Wahl zur Sternenbund Standardpatrone f�r Pistolen und
+Maschinenpistolen. Gegen ungesch�tzte Ziele sehr wirksam hat sie mit K�rperschutz gro�e
+Probleme. Sie entwickelt eine Energie von 518 J.
+Die 9mm wird heut von allen H�usern verwendet und hergestellt.
+
+9x39 mm DEST
+Diese Unterschallpatrone basiert auf der H�lse der 7,62 x 39 mm Patrone. Sie wurde auf 9 mm
+erweitert und bekam ein neues schwereres Geschoss. Die Treibladung ist so auf das Geschoss
+abgestimmt, dass die M�ndungsgeschwindigkeit im Unterschallbereich liegt und die Patrone, als SP-5
+bezeichnet, so aus verschiedenen schallged�mpften Waffen dieses Kalibers abgefeuert werden kann.
+Das 16,3 g schwere Projektil besitzt in der Spitze einen Wolfram oder Hartstahlkern, womit laut
+Herstellerangaben auf 100 m 6 mm Stahl und auf 500 m noch 2 mm Stahl durchschlagen werden
+sollen. Allerdings ist das eher unwahrscheinlich da diese Patrone h�chstens als im Unterschallbereich
+fliegende Kurzstreckenscharfsch�tzenpatrone zu betrachten ist, und bei einer
+M�ndungsgeschwindigkeit von etwa 290 m/s und einer M�ndungsenergie um die 681 Joule wohl
+kaum ausreichende Energiewerte aufbringt um auf einen halben Kilometer noch 2 mm Stahl zu
+durchschlagen. Zumal die ballistischen Eigenschaften dieser Patrone nicht die besten sein sollen, da
+sich die Geschossflugbahn bereits nach etwa 250 m stark zum Boden neigt.
+Doch hat sie sich als Patrone f�r DEST Truppen im Nahbereich als �u�erst wirkungsvoll erwiesen.
+
+                                                   Seite 48
+
+
+12,7x99 mm BMG (.50 BMG)
+Diese neue Patrone wurde entwickelt um die Panzerung von Gefechtsr�stungen zu durchschlagen. Ihr
+wird vor allem eine materialsch�digende Rolle (z.B. im Barrett) bzw. in schweren MGs zuteil. Der
+Einsatz gegen Personen wird als "Overkill" bezeichnet, woraus man erahnen kann was dieses
+Monstrum bei einem Menschen anrichtet.
+Diese Patrone ist in fast allen H�usern zu finden, da sie in den Clankriegen entwickelt wurde und an
+alle ausgeteilt wurde.
+
+14,5 mm AMR
+Schweres Geschoss f�r �berschwere Scharfsch�tzengewehre wie das Parkerhale 34.
+Aus der 207 mm (in der urspr�nglichen Version nur 200 mm) langen Patrone wird ein 21 Gramm
+schwerer Wolframpfeil verschossen, der den Lauf mit 1.450 m/s verl�sst. Auf 1.000 m werden damit
+40 mm Stahl durchschlagen. Dadurch k�nnen auf Distanzen von bis zu 2.000 m leichte gepanzerte
+Fahrzeuge, Flugzeuge- und Hubschrauber, Fernmelde- und Versorgungseinrichtungen bek�mpft
+werden. Au�erdem k�nnen die sogenannten Peripherieger�te an schweren Fahrzeugen und Mechs
+optimal (und pr�zise) besch�digt werden, besonders verheerend w�re ein Treffer in einem Aktivator
+eines Mechs. Das Geschoss h�tte die Energie den Aktivator lahm zu legen.
+Die M�ndungsenergie liegt bei etwa 32.000 Joule.
+
+Dies ist bei weitem nur eine kleine Sammlung der verschiedenen Kaliber, vor allem bei Gausswaffen
+gibt es noch zahlreiche Gr��en und Schrot und Flechetten Munition wurde auch noch nicht aufgef�hrt.
+Doch soll es einmal zeigen, wie viele verschiedene Kaliber verwendet werden.
+
+Sondermunition
+
+Hier wollen wir mal einige Sondermunitionen vorstellen wie sie in der Inneren Sph�re verwendet
+werden.
+
+Lyranische Allianz
+
+Sapot:
+
+        Sapot Munition wird von den Lyranern verwendet, sie erm�glicht den
+        Abschuss eines kleineren Projektils aus einer gr��eren Patrone. Die
+        Geschwindigkeit des Geschosses wird dadurch gesteigert und damit
+        die Durchschlagskraft, allerdings ist das Geschoss sehr anf�llig
+        auf Seitenwinde. Haupts�chlich gibt es Sabot ab dem 7,62mm
+        Kaliber und wird bisher nur von Scharfsch�tzen eingesetzt der
+        LAAF eingesetzt.
+
+        AP +1, Modifikator von +2 bei Treffer.
+        Preis x5
+
+APFSDS
+                                                     Eine Weiterentwicklung der APA (Armor Piercing Ammo).
+                                                     APFSDS steht f�r Armor Piercing Fin stabilized Discarding
+                                                     Sabot. Bisher gibt es diese Munition nur f�r die Gewehre AMP
+                                                     DSR No 2 und Defiance M121. Das Problem an der Munition
+                                                     ist, dass sie nach verlassen des Laufes den Treibspiegel
+                                                     sofort abwirft. Was bei einer normalen Waffe sofort zu einer
+                                                     Besch�digung oder gar Zerst�rung der
+                                                     M�ndungsfeuerbremse f�hren w�rde. Wird ein
+
+Schalld�mpfer verwendet w�rde im Lauf ein Druck entstehen, der den Lauf zum bersten bringen
+w�rde.
+
+AP +2, Schaden bei Personen -1w6, Reichweite erh�ht sich um 50%,
+(Bei gezielten Treffern auf Fahrzeugbauteile, k�nnen Kritische Sch�den an dem Bauteil entstehen. Bei
+8-12 auf 2w6) Wahrnehmungsproben zum Auffinden des Sch�tzen um -2 erleichtert. Diese Munition
+ist sehr schwer zu bekommen, selbst als Lyraner sollte man gute Kontakte zur Armee oder zum
+Geheimdienst haben um an sie zu kommen, nicht Lyraner werden eigentlich keine Chancen haben
+aber das muss der Spielleiter entscheiden ob er eine gute Idee ablehnt.
+Preis x30
+
+                    Seite 49
+
+
+Vereinte Sonnen
+
+APCR
+
+      APCR = Armor Piercing Composite Rigid Gescho�
+      Die ist ein panzerbrechendes Geschoss welches eine Wolframnadel in einem
+      Teflongeschoss birgt. Wie bei allen panzerbrechenden Geschossen durchdringt sei
+      Einen ungepanzerten K�rper wie durch Butter.
+      Das APCR gibt es f�r alle Kaliber aber erst bei dem .50 BMG entfaltet es seine volle
+      Wirkung.
+
+      AP +1, Schaden -1w6
+      Bei .50 BMG nur f�r Beretta: AP +2, keine Schadensreduzierung,
+      (Bei gezielten Treffern auf Fahrzeugbauteile, k�nnen Kritische Sch�den an dem
+      Bauteil entstehen. Bei 8-12 auf 2w6)
+      Preis: x 10
+
+JSP - Jacketed Soft Point
+"Dum Dum"
+
+                     Bei dem JSP ist die Nase des Projektils nicht vom Mantel umschlossen. Man erreichte
+                     damit eine st�rkere Expansion im K�rper. Meist zerf�llt das Projektil im Ziel auch noch
+                     in mehrere Teile und macht damit eine effektive Wundversorgung fast unm�glich. Der
+                     verbleibende Mantel sch�tzt das Rohr der Waffe vor dem weichen Blei. Diese Art von
+                     Geschoss wird international ge�chtet und darf nicht f�r milit�rische Zwecke eingesetzt
+                     werden. Was die AFFS aber dennoch nicht abh�lt sie wegen ihrer enormen Mann-
+                     Stopp-Wirkung einzusetzen.
+
+      AP -1, Schaden +2w6, Wundversorgung einen Malus von -2
+      Geschoss ist ge�chtet
+      Preis x3
+
+Konf�deration Capella
+
+Duplex
+
+                Diese Patrone feuert gleich 2 Projektile mit einem Schuss und war dazu gedacht
+                Sturml�ufe feindlicher Infanterie aufzuhalten.
+
+                AP +1 / Schaden +1w6 (Pro Patrone)
+                Preis: x 6
+
+                 Seite 50
+
+
+Compound B�gen
+
+Sind Sie Bogensch�tze, besitzen einen Compound Bogen und fragen sich aber, warum es den
+nirgends gibt? Oder wollen sie einen kaufen finden aber keinen weil es laut unserer bekannteren
+Konkurrenz keine gibt? Haben sie keine Ahnung von B�gen aber glauben sie, man schie�t immer
+noch nur mit Langbogen und Kurzbogen und der Beste Bogen ist immer noch dieser Veraltete Daikyu
+Bogen, der schon l�ngst in ein Museum geh�rt.
+Gut das es das Team von New Tech gibt, welches immer besser, immer Aktueller und immer
+informativer ist, als seine Konkurrenz.
+Es gibt unz�hlige Anbieter von B�gen, so auch von Compound B�gen, einige werden wir hier
+vorstellen, doch auf Anfragen sind auch Sonderw�nsche m�glich oder andere Hersteller.
+
+Der Compoundbogen
+Das ist der genaueste Bogen, den der Mensch bis jetzt gebaut hat. Mit ihm kann am treffsichersten
+geschossen werden. Durch sein Kabel/R�der-System ist es zudem m�glich mit h�herer Spannkraft zu
+schie�en, ohne den Sch�tzen zu �berlasten. (Reduktion im Anschlag von 40-60 %). Durch die h�here
+Spannkraft werden die Pfeile schneller und die Flugbahn wird flacher. Der Compound-Bogen ist ein
+moderner Bogen, der mit dem Flaschenzugprinzip arbeitet. Er verf�gt �ber je eine Rolle am oberen
+und unteren Wurfarm, �ber die zwei Kabel geleitet werden. Hat man den Bogen �ber einen
+bestimmten Punkt hinweg ausgezogen, wird das Zuggewicht um ca. die H�lfte reduziert. Bei vielen
+Sch�tzen ist der Bogen sehr beliebt. Und glauben sie nicht, dass dieser Bogen nur ein Turnierbogen
+ist. B�gen sind leise Waffen und man kann verschiedene Pfeile verwenden.
+
+AR 34
+
+                       Der AR 34 ist ein Moderner Bogen f�r die Jagd.
+                       Es spielt keine Rolle, was die Beute ist der AR 34 ist die
+                       Perfekte L�sung.
+                       Hohe Zugkraft, hohe Pr�zision. Der AR 34 ist die L�sung
+
+                Fertigkeit  Ausr�st. Art Schaden Gewicht Preis
+                            klassen
+
+                Bogen       A / C / B B 3/2w6              1,2 kg 160 C-Noten
+
+                          Reichweite:
+                          12 / 35 / 90 / 180
+
+                Anmerkung:
+                -1 TN
+                Es k�nnen alle erdenklichen Erweiterungen
+                Angebracht werden, wie Stabilisatoren
+                Zielfernrohre oder Laserpointer.
+
+                            Seite 51
+
+
+        SOLMED
+
+SOLMED Pharmaceuticals envisions a transformation in the way physicians approach the diagnosis,
+
+treatment and monitoring of disease.
+Our team of biologists, chemists, clinicians, physicists, and radiologists are leaders in the emerging
+field of target contrasting for MRI. From identifying appropriate molecular targets to developing
+compounds that maximize technological capabilities, this multidisciplinary team works to enable
+physicians to do more with MRI.
+Novel Technology
+
+SOLMED Pharmaceuticals uses Target Visualization TechnologyTM (TVT) to develop imaging
+
+pharmaceuticals targeted at the molecular level. Targeting will allow physicians to uncover specific
+information about disease. TVT enhances magnetic activity to improve MRI efficiency, producing a
+much brighter signal and sharper images than ever before possible.
+Our pipeline of proprietary MRI imaging pharmaceuticals includes MS-325, with a New Drug
+Application currently under review by the FDA for detection of vascular disease; and EP-2104R, which
+is now in clinical trials to confirm its effectiveness for detecting blood clots throughout the body,
+whether in deep venous thrombosis, pulmonary embolism, or the coronary and carotid arteries.
+
+                                          SOLMED Pharmaceuticals
+
+                                                          161 First Street
+                                                   Thakard, MA 02142-1118
+
+                                                     Phone: (617) 250-6000
+                                                      Fax: (617) 250-6031
+
+                             Comstar: SOLMED Pharmaceuticals 6.254250
+
+                                                   Seite 52

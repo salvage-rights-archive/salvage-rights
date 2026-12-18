@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/bigvalley-full.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_bigvalley_full_zip_20261218.zip
+TITLE: bigvalley-full.zip
+
+ZIP archive with 10 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/BigValley-1.0.tga (37943 bytes)
+  resource/UserMissions/bigvalley-1.0.mw4 (1914989 bytes)
+  resource/UserMissions/BigValley-1.0.nfo (2663 bytes)
+  resource/UserMissions/bigvalley-1.0.dep (15361 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/terrain-bigvalley-v13.dep (38842 bytes)
+  resource/maps/terrain-bigvalley-v13.mw4 (17540518 bytes)
+  resource/ (0 bytes)
+  READ ME Big Valley.txt (1713 bytes)
+
+--- Preview: READ ME Big Valley.txt ---
+Big Valley
+--------------------------------------------------------------------
+Name:			Big Valley
+Mission Version:	1.0
+Terrain Version:	13
+Author:			MechTech and MetalBadger
+
+
+FILES
+--------------------------------------------------------------------
+Please remember to install the files into the correct folders
+
+USERMISSIONS
+\resource\UserMissions\bigvalley-1.0.dep
+\resource\UserMissions\bigvalley-1.0.mw4
+\resource\UserMissions\bigvalley-1.0.nfo
+\resource\UserMissions\bigvalley-1.0.tga
+
+MAPS
+\resource\maps\terrain-bigvalley-v13.mw4
+\resource\maps\terrain-bigvalley-v13.dep
+
+
+MAP
+--------------------------------------------------------------------
+Map Size: 	4x4 5120mx5120m
+Map Heat:	Standard (heat sink efficency 1)
+Game types:	Attrition
+		Team Attrition (4 teams)
+		Destruction
+		Team Destruction (4 teams)
+		King of the Hill
+		Team King of the Hill (4 teams)
+		Capture the Flag (4 teams)
+Description:	The poor defenseless farming community of Big Valley has been overrun by 		pirates.  The villagers banded together and coughed up enough money to hire 		a mercenary unit to protect them.  
+Notes:		Bots are supported and work very well.  No AI.  Extremely long CTF runs 		which will require new tactics to successfully complete.  Teams 1 (Badgers 		Mechanical Monkeys) and Team 2 (Pirates) have a destructible repair bay.  		Teams 3 and 4 do not. Minimap includes a 4x4 overlay grid for team 		coordination.
+
+NOTE:  Due to large tree count in this mission, you will have long load times prior to getting dropped into the game.  Be aware of this and do not think that your computer has locked up.
+
+Visit http://Mektek.net for the best in Mecha related information.

@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/alcatraz_1.0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_alcatraz_1_0_zip_20261218.zip
+TITLE: alcatraz_1.0.zip
+
+ZIP archive with 11 entries:
+  resource/maps/ (0 bytes)
+  resource/maps/alcatraz.mw4 (6027549 bytes)
+  resource/maps/alcatraz.dep (9207 bytes)
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Alcatraz.tga (38283 bytes)
+  resource/UserMissions/alcatraz.mw4 (1414403 bytes)
+  resource/UserMissions/Alcatraz.nfo (2533 bytes)
+  resource/UserMissions/Alcatraz.nfx (4602 bytes)
+  resource/UserMissions/alcatraz.dep (13718 bytes)
+  resource/Alcatraz 1.0 readme.txt (588 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/Alcatraz 1.0 readme.txt ---
+Alcatraz 1.0 Read Me
+Thank you for Downloading Alcatraz from me.
+Comments and suggestions can be left on the MechStorm forum or at the MekTek forums
+or you may contact me (MechTech) by e-mail at scifiprime@home.com
+Map support 4 teams and game types are Single player, Koth, TKoth, CTF, Att, TAtt, Dest & TDest.
+Heat sink efficiency is set to 1.
+map is a 2x2.
+Also is playable in the BlackKnight Expansion pack for the above listed games and Goliaths, Clan vs IS, Absolute Attrition & Team Absolute Attrition.
+Thanks
+
+folders are set up so just unzip file to your mw4 directory.

@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/whk-2a1_warhawk.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_whk_2a1_warhawk_zip_20261218.zip
+TITLE: whk-2a1_warhawk.zip
+
+ZIP archive with 1 entries:
+  whk-2a1_warhawk.txt (2412 bytes)
+
+--- Preview: whk-2a1_warhawk.txt ---
+                          BattleMech Technical Readout
+
+WHK-2A1 Warhawk
+
+Mass: 90 tons
+Chassis: Standard
+Power Plant: Hermes 360 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: 4
+   Jump Capacity: 120 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Future Wars #27
+
+Type: WHK-2A1 Warhawk
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 90
+
+Equipment                                                Mass
+Internal Structure:                                       9.0
+Engine:               360 XL                             16.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          4
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         280                                17.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            29               46
+   Center Torso (Rear):                      12
+   R/L Torso:               19               30
+   R/L Torso (Rear):                          8
+   R/L Arm:                 15               30
+   R/L Leg:                 19               38
+
+  BV : 1807   Cost : 22586060
+Weapons and Ammo          Location   Critical   Heat     Mass
+Jump Jet(s)                   CT         1        0       2.0
+Jump Jet(s)                   CT         1        0       2.0
+Jump Jet(s)                   RT         1        0       2.0
+Jump Jet(s)                   LT         1        0       2.0
+Gauss Rifle                   RA         7        1      15.0
+@Gauss Rifle (16)             RT         2        0       2.0
+SRM-6                         RT         2        4       3.0
+SRM-6                         LT         2        4       3.0
+@SRM-6 (30)                   LT         2        0       2.0
+LRM-5                         LA         1        2       2.0
+LRM-5                         LA         1        2       2.0
+@LRM-5 (48)                   LA         2        0       2.0
+CASE                          RT         1        0       0.5
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

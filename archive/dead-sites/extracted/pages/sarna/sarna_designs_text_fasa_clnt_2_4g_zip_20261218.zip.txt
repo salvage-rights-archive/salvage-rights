@@ -1,0 +1,57 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/clnt-2-4g.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_clnt_2_4g_zip_20261218.zip
+TITLE: clnt-2-4g.zip
+
+ZIP archive with 1 entries:
+  clnt-2-4g.txt (1080 bytes)
+
+--- Preview: clnt-2-4g.txt ---
+_______CLNT-2-4G____________________________CLINT________________________
+
+
+
+TONNAGE:							40
+
+INTERNAL STRUCTURE:		endo steel			 2.0
+
+ENGINE:				240 XL				 5.75
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	6
+
+HEAT SINKS:			10				 2.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			  137 ff			 8
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		12		20/4
+	Rt/Lt TORSO		10		17/3
+	Rt/Lt ARM		 6		12
+	Rt/Lt LEG		10		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			RA		7		15.0
+ Ammo (GAUSS) 16		RT		2		 2.0
+Small laser			 H		1		 0.5
+CASE				RT		1		 0.5
+
+
+	This is a mech to make its namesake proud. Even Dirty Harry would 
+have second thoughts about tackling a mech this manuverable and toting 
+around a cannon this big.  The small laser is sorta like adding insult to 
+injury.  This is the smallest mech I was able to mount a Gauss on and 
+still have a viable fighting unit.  Anything else and it just did not 
+have either the manuverability or the armor to last.
+
+Adam Kroger
+kroger@knuth.mtsu.edu 
+

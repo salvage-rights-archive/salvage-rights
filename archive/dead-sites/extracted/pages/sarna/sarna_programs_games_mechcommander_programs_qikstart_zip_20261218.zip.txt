@@ -1,0 +1,199 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/programs/qikstart.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_programs_qikstart_zip_20261218.zip
+TITLE: qikstart.zip
+
+ZIP archive with 6 entries:
+  WINDOWS/Desktop/MCMPMAK/mcmpmak.doc (52736 bytes)
+  WINDOWS/Desktop/MCMPMAK/mcmpmak.exe (1080832 bytes)
+  WINDOWS/Desktop/MCMPMAK/mcmpmak.xls (20480 bytes)
+  WINDOWS/Desktop/MCMPMAK/mpmak/mech.dat (740 bytes)
+  WINDOWS/Desktop/MCMPMAK/mpmak/pilot.dat (551 bytes)
+  WINDOWS/Desktop/MCMPMAK/mpmak/vehicle.dat (411 bytes)
+
+--- Preview: WINDOWS/Desktop/MCMPMAK/mpmak/mech.dat ---
+(None)
+(NULL)
+(NULL)
+(NULL)
+Commando
+PM100100
+PM100400
+PM100300
+Uller
+PM200100
+PM200400
+PM200300
+Firestarter
+PM101100
+PM101400
+PM101300
+Cougar
+PM201100
+PM201400
+PM201300
+Raven
+PM102100
+PM102400
+PM102300
+Hollander
+PM103100
+PM103400
+PM103300
+Hunchback IIC
+PM203100
+PM203400
+PM203300
+Hunchback
+PM104100
+PM104400
+PM104300
+Centurion
+PM105100
+PM105400
+PM105300
+Vulture
+PM204100
+PM204400
+PM204300
+Loki
+PM205100
+PM205400
+PM205300
+Catapult
+PM106100
+PM106400
+PM106300
+Thor
+PM206100
+PM206400
+PM206300
+Jagermech
+PM107100
+PM107400
+PM107300
+Mad Cat
+PM207100
+PM207400
+PM207300
+Awesome
+PM108100
+PM108400
+PM108300
+Masakari
+PM208100
+PM208400
+PM208300
+Atlas
+PM109100
+PM109400
+PM109300
+
+--- Preview: WINDOWS/Desktop/MCMPMAK/mpmak/pilot.dat ---
+(None)
+(NULL)
+Beast
+pmw00051
+Hawk
+pmw00052
+Siren
+pmw00053
+Rooster
+pmw00054
+Isis
+pmw00055
+Gunman
+pmw00056
+Mystique
+pmw00057
+Skater
+pmw00058
+Spice
+pmw00059
+Baron
+pmw00060
+Fiend
+pmw00061
+Ronin
+pmw00062
+Gator
+pmw00063
+Rebel
+pmw00064
+Hunter
+pmw00065
+Lynx
+pmw00066
+Hitman
+pmw00067
+Countess
+pmw00068
+Scarab
+pmw00069
+Outlaw
+pmw00070
+Falcon
+pmw00071
+Burnout
+pmw00072
+Goblin
+pmw00073
+Mantis
+pmw00074
+Dragon
+pmw00075
+Blaze
+pmw00076
+Thunder
+pmw00077
+Paingod
+pmw00078
+Firestorm
+pmw00079
+Vixen
+pmw00080
+
+
+--- Preview: WINDOWS/Desktop/MCMPMAK/mpmak/vehicle.dat ---
+(None)
+(NULL)
+Savannah Master
+PV31900
+APC
+PV20600
+J. Edgar
+PV21900
+Pegasus
+PV21800
+Saracen
+PV21400
+Striker
+PV21700
+Harasser
+PV20500
+Condor
+PV22100
+SRM Carrier
+PV20900
+Minelayer
+PV22900
+Minesweeper
+PV22800
+Bulldog
+PV20800
+Rommel
+PV20100
+Von Luckner
+PV22000
+LRM Carrier
+PV21000
+Schrek
+PV21300
+Light Transport
+PV22700
+Swiftwind
+PV20000
+Refit Truck
+PV32300
+Mobile HQ
+PV20200

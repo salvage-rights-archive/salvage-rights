@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/mfclan.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_mfclan_zip_20261218.zip
+TITLE: mfclan.zip
+
+ZIP archive with 1 entries:
+  mfclan.txt (23073 bytes)
+
+--- Preview: mfclan.txt ---
+ORIG  NAME                                   TON M E S A H BV    CV    MNA C-BILLS     ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+UK2   RD-1R Roadrunner                       15    X E F D 824   903   0   2692610     210 14/21/0   29  3  3/3    3/1    3  3  10 2xML+
+M11   Dasher-E                               20  O X E F D 391   0     0   3839825     200 10/15/0   38  5  5/2    4/2    3  4  10 LB2(45) SL+ masc
+M11   Dasher-F                               20  O X E F D 457   0     0   3742001     200 10/15/0   38  5  5/2    4/2    3  4  10 2xSPL 10xMG(200) 2xFL masc
+UK2   Whirlwind                              20    X E F D 1028  1388  0   3260840     200 10/15/10  38  5  5/2    4/2    3  4  10 2xML+ MG(100)
+UK2   Bear Cub                               25    X       929   1359  0   3633541     200 8/12/0    72  7  10/3   7/2    7  10 12 2xML+ MG(100) LRM5(24) SRM4(25)
+UK2   Bear Cub LRM                           25    X       963   0     0   3599791     200 8/12/0    72  7  10/3   7/2    7  10 12 2xML+ MG(100) 2xLRM5(48)
+UK2   Bear Cub SRM                           25    X       895   0     0   3604791     200 8/12/0    72  7  10/3   7/2    7  10 12 2xML+ MG(100) 2xSRM4(50)
+M11   Koshi-E                                25  O X E F D 641   0     0   4399870     175 7/11/6    67  9  10/6   7/5    4  5  10 LB5(20) SL+
+M11   Koshi-F                                25  O X E F D 1179  0     0   4551432     175 7/11/6    67  9  10/6   7/5    4  5  10 2xMPL SPL SL+ beagle tarcomp
+UK2   Locust IIC JF                          25      E F D 919   1380  0   2354791     200 8/12/0    77  8  10/3   8/2    8  10 10 2xML+ 2xSSRM2(100)
+UK2   Locust IIC SJ                          25      E F D 498   1386  0   2147291     200 8/12/0    77  8  10/3   8/2    8  10 10 LL+ 2xSPL
+UK2   Shadow                                 25    X E F D 1249  1618  0   4942916     200 8/12/7    77  9  14/2   10/2   7  7  10 LL+ 2xMG(100) apod apod masc tarcomp
+UKI   Ground Hawk-A                          30  O X E F D 1041  0     0   6794938     270 9/14/0    96  9  14/5   8/4    10 12 10 PPC+ 2xSL+ SSRM4(25)
+UKI   Ground Hawk-B                          30  O X E F D 1156  0     0   6636500     270 9/14/0    96  9  14/5   8/4    10 12 10 UAC5(20) 2xML+
+UKI   Ground Hawk-C                          30  O X E F D 1464  0     0   6930625     270 9/14/0    96  9  14/5   8/4    10 12 10 3xML+ 2xLRM10(24)
+UKI   Ground Hawk-D                          30  O X E F D 1734  0     0   6865625     270 9/14/0    96  9  14/5   8/4    10 12 10 4xML+ 2xMPL tarcomp
+UKI   Ground Hawk-Primary                    30  O X E F D 1404  0     0   6693375     270 9/14/0    96  9  14/5   8/4    10 12 10 LPL 2xML+ SSRM2(50)
+UK2   Incubus I                              30    X E F D 1257  2007  0   5334290     270 9/14/0    105 9  15/5   10/4   10 14 10 PPC+ 2xML+ 4xMG(100)
+UK2   Incubus II                             30    X E F D 1148  1919  0   5248490     270 9/14/0    105 9  15/5   10/4   10 14 10 SSRM6(15) 2xMPL 4xMG(100)
+UKI   Tree Frog-A                            30  O X E F D 1661  0     0   6242112     210 7/11/7    96  9  14/5   8/4    10 12 10 PPC+ 2xSL+ SSRM4(25)
+UKI   Tree Frog-B                            30  O X E F D 1354  0     0   5002400     210 7/11/7    96  9  14/5   8/4    10 12 10 UAC5(20) 2xML+
+UKI   Tree Frog-C                            30  O X E F D 1613  0     0   6465875     210 7/11/7    96  9  14/5   8/4    10 12 10 3xML+ 2xLRM10(24)
+UKI   Tree Frog-D                            30  O X E F D 1963  0     0   6400875     210 7/11/7    96  9  14/5   8/4    10 12 10 4xML+ 2xMPL tarcomp
+UKI   Tree Frog-Primary                      30  O X E F D 1561  0     0   6322550     210 7/11/7    96  9  14/5   8/4    10 12 10 LPL 2xML+ SSRM2(50)
+M11   Uller-E                                30  O X E F D 1201  0     0   5198375     180 6/9/0     77  9  9/5    8/4    7  8  10 2xLPL SSRM6(15)
+M11   Uller-F                                30  O X E F D 1469  0     0   5387688     180 6/9/6     77  9  9/5    8/4    7  8  13 4xMPL SPL ecm
+M11   Uller-G                                30  O X E F D 1456  0     0   5518500     180 6/9/6     77  9  9/5    8/4    7  8  10 LPL 3xMPL beagle
+UK2   Horned Owl SJ                          35      E F D 1232  2313  0   3629610     210 6/9/6     96  9  13/6   10/4   9  11 10 6xLRM5(96)
+UK2   Jenner IIC V1                          35    X E F D 824   2146  0   7194150     315 9/14/7    67  7  13/7   6/3    3  8  10 NARC(6) 5xSPL
+UK2   Jenner IIC V2                          35    X E F D 1510  2256  0   7304175     315 9/14/7    67  7  13/7   6/3    3  8  10 LL+ MPL LRM5(24)
+M11   Puma-E                                 35  O X E F D 1315  0     0   6599812     210 6/9/0     115 9  16/6   12/4   12 14 11 2xLPL tarcomp
+M11   Puma-F                                 35  O X E F D 1166  0     0   6815812     210 6/9/0     115 9  16/6   12/4   12 14 10 UAC10(20) 2xMPL
+M11   Puma-G                                 35  O X E F D 1711  0     0   7679812     210 6/9/6     115 9  16/6   12/4   12 14 11 4xML+ 2xSSRM6(30)
+UK2   Wind Coyote A                          35  O X E F D 1390  2148  0   8285343     280 8/12/0    96  9  15/4   10/3   10 11 10 LPL 2xSSRM4(25) tarcomp masc
+UK2   Wind Coyote B                          35  O X E F D 1630  2225  0   8351155     280 8/12/0    96  9  15/4   10/3   10 11 10 2xML+ 10xSSRM2(50) masc
+UK2   Wind Coyote C                          35  O X E F D 1462  2306  0   8860780     280 8/12/0    96  9  15/4   10/3   10 11 10 LL+ 2xLRM10(24) artemis masc
+UK2   Wind Coyote D                          35  O X E F D 1385  2244  0   8246530     280 8/12/0    96  9  15/4   10/3   10 11 10 2xMPL 3xLRM5(24) NARC(6) tarcomp masc
+UK2   Wind Coyote E                          35  O X E F D 1646  2325  0   8216155     280 8/12/0    96  9  15/4   10/3   10 11 13 2xLL+ tarcomp masc
+UK2   Wind Coyote Primary                    35  O X E F D 1517  2243  0   7905655     280 8/12/0    96  9  15/4   10/3   10 11 10 3xMPL 2xSSRM6(15)
+UK8   WLF-3 Wolfhound                        35    X E F D 967   0     0   5615460     210 6/9/0     119 9  16/6   11/5   12 16 13 LL+ 3xMPL ML+* ecm
+UK2   WLF-3A Wolfhound (IIC)                 35    X   F D 1441  2659  0   5522175     210 6/9/0     115 9  16/5   11/4   12 14 10 LPL 3xMPL MPL* ecm (Phelan Ward)
+UKR   Wolfhound-Grinner                      35    X E F D 1452  2585  0   5967675     210 6/9/0     115 9  16/6   11/5   12 14 13 LL+ 3xMPL ML+* ecm lams (Phelan Ward)
+M11   Dragonfly-E                            40  O X E F D 1571  0     0   10668146    320 8/12/8    134 9  16/7   13/7   12 19 10 2xMPL 3xSPL ML+ SL+
+M11   Dragonfly-F                            40  O X E F D 1459  0     0   11201021    320 8/12/8    134 9  16/7   13/7   12 19 10 2xML+ SL+ 4xSRM4(50)
+UK8   Speedy                                 40    X E F D 1816  0     0   7018294     280 7/11/0    137 9  20/4   17/3   21 20 11 6xMPL SL tarcomp
+UKI   Fenris-A1                              45  O X E F D 1064  2813  0   12032735    360 8/12/0    144 9  19/8   14/7   14 19 12 ML+ SL+ LB2(45) LRM5(24)
+M11   Fenris-E                               45  O X E F D 1561  0     0   12281048    360 8/12/0    144 9  19/8   14/7   14 19 12 2xLL+ ML+ SL+
+M11   Fenris-F                               45  O X E F D 1501  0     0   11909485    360 8/12/0    144 9  19/8   14/7   14 19 12 LPL ML+ SL+ tarcomp
+UKI   VND-2C (C) Vindicator                  45    X   F D 2206  0     0   8430590     270 6/9/6     153 9  20/8   15/7   14 22 15 PPC+ MPL 3xML+
+M11   Black Hawk-E                           50  O X     D 2294  0     0   11162499    250 5/8/5     160 9  23/8   16/8   16 20 17 7xML+ 3xMPL
+M11   Black Hawk-F                           50  O X     D 1083  0     0   10781874    250 5/8/5     160 9  23/8   16/8   16 20 14 LB5(20) UAC5(20)
+M11   Black Hawk-G                           50  O X     D 2206  0     0   10517499    250 5/8/5     160 9  23/8   16/8   16 20 16 6xMPL tarcomp
+UK

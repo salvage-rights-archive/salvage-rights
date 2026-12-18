@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/darkmecha.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_darkmecha_zip_20261218.zip
+TITLE: darkmecha.zip
+
+ZIP archive with 3 entries:
+  UNicon_0005d0e0.tga (4649 bytes)
+  NA_BattleDecal_000362c4.tga (4649 bytes)
+  DBZ_0007f2c0.tga (4649 bytes)

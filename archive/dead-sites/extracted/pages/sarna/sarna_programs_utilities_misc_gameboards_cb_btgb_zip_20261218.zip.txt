@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/gameboards/cb_btgb.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_gameboards_cb_btgb_zip_20261218.zip
+TITLE: cb_btgb.zip
+
+ZIP archive with 1 entries:
+  Battletech2.gbx (305582 bytes)

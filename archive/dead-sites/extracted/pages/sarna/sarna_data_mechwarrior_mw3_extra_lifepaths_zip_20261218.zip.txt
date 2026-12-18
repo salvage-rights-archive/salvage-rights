@@ -1,0 +1,147 @@
+SOURCE: https://www.sarna.net/files/download/data/mechwarrior/mw3_extra_lifepaths.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mechwarrior_mw3_extra_lifepaths_zip_20261218.zip
+TITLE: mw3_extra_lifepaths.zip
+
+ZIP archive with 1 entries:
+  mw3_extra_lifepaths.txt (24814 bytes)
+
+--- Preview: mw3_extra_lifepaths.txt ---
+ComStar
+
+Field Manual: ComStar.
+
+MW 3 Material.
+
+
+New Occupational Fields: SLDF, ComStar, Word of Blake Allegiances, Free Rasalhague Republic and Clan Nova Cat.
+
+
+
+SLDF Command (Replaces Officer Candidate School)
+Administration \ Star League.
+Bureaucracy \ Star League.
+Tactics \ Any
+Negotiations
+Leadership
+Academic \ History and Traditions of the Star League.
+Training
+Protocol
+Pistols.
+
+Gunslinger. 
+
+Perception
+Tactics \ Mech
+Strategy.
+Academic \ The Way of the Clans.
+Academic \ Star League History and Traditions
++4 to two skills in the MechWarrior Field, the rest +2 to reflect sim time.
+
+Leadership Training, (Replaces Officer Training for Word of Blake)
+
+Leadership
+Strategy
+Bureaucracy
+Protocol
+Tactics 
+Training
+Pistols
+Academic \ Writings of Jerome Blake.
+
+Focht War College.
+Allegiance: ComStar, Star League and Free Rasalhague Republic. Cannot have glass jaw, or missing limb.
+
+Focht War College will graduate its first class in the summer of 3062. This facility serves the Star League, ComStar and the Free Rasalhague Republic. Its standards are very high. To simulate this all characters are required to have an INT of 5. The controlling player must decide who sponsored him or her. This will determine the units he can serve with after graduation. Note: For Free Rasalhague Republic characters use a Contact 1. He will follow the ComStar Path, and continue his career in the Kungsarmé.
+
+
+ComStar Basic Training:
+Previous Path: Mercenary Brat (2), Mercenary Tour of Duty (4), any House Specific Tour of Duty (4), Military school (2), High School (2).
+Time: 1 Year.
+Attribute Minimums: Int 5, Ref 5, Soc 3
+Attribute Thresholds: Soc +1.
+Traits: Promotion, well equipped, +1 Dex
+Skills: Career Comstar +2, Academic: ComStar History and Traditions +2, Academic IS History +1, Survival +1.
+Field: Basic Training. 
+Events: To Follow
+
+
+Time: 1 Year.
+Attribute Minimums: Int 5, Ref 5, Soc 3
+Attribute Thresholds: Soc +1.
+Traits: Promotion, well equipped, +1 Dex
+Skills: Academic History and Traditions of the Star League +2, Academic \ Military History +1, Survival, Career Star League.
+Field: Basic Training.
+Events:
+
+2. - Horrible training accident! (Lost limb 2, disabled 2, Choose Glass Jaw or Amnesia)
+3. - You are exposed as a spy for Word of Blake ROM. (Stigma \ traitor, Enemy 2, In for Life, Word of Blake ROM, no further military paths in the SLDF or ComStar) 
+4.- You should be glad to be alive after the accident in the SimPods. (Glass Jaw, lost limb 1 and addiction 1)
+5. - That Cadet, you should have known better than to fight the child of an influential Precentor! (Enemy 2, unattractive, poor vision)
+6. - You try very hard and barely make it! (Slow Learner, Timid)
+7. - Camping in the wilderness has revealed a strong pollen allergy! (Allergy, Addiction 1)
+8. - Night exercises prove to you why you have always feared the night. (Quirk \ fear of animals, night blindness)
+9. - There is good news and bad news, you really do not like your classmates but seem to be good at this. (Introvert, Ambidextrous, Blades + 1)
+10. – Good news! Your long lost kid brother was found. (Dependent 2,) 
+11. - Exercises reveal a hidden talent! (Combat Sense, Natural Aptitude Leadership)
+12. - Your gunnery scores ain't bad (Natural Aptitude Gunnery: Specific to AIT. If MechWarrior next Path Gunslinger +2 Gunnery laser, Good Reputation)
+13. - Constant night exercises are not as boring as you expected! (Night Vision, sixth sense)
+14. - If the Training Company needs it, you are the one to find it! (Gregarious, Scrounge +2, wealth, well equipped)
+15. - Drax is your game! (Gambling +3, wealth, seduction +1) 
+16. - The Commandant wants to see you! (Well-connected, promotion, player’s choice: Blake's Wrath or Command School) For Blake’s Wrath see MechWarrior’s Guide to Solaris VII, 18.
+17. - During extensive maneuvers you find your niche! (G-Tolerance, free fall +2, toughness)
+18. - You are among the best Cadets in the class. (Fast Learner, Leadership +2, pistols +1, well connected)
+19. - You graduate in the top 10% of your class. Next path Command School, return and complete this path. (Natural Aptitude Leadership, Contact, commission, fast learner)
+20. - Take one or roll twice and apply both results.
+
+Mandatory Subpaths:
+
+Time: 2 Years.
+Traits: Promotion, Well Equipped.
+Skills: Bureaucracy +2 (Either ComStar or SLDF) Language \ English +2, Perception +1, Leadership +1.
+
+Field: 
+Cavalry (Dex 4, ref 4)
+BattleArmor (Bod 5, Ref 4)
+MechWarrior (Int 5, Ref 5)
+Infantry (Bod 4)
+Command (Int 5, Soc 4)
+Gunslinger (Ref 6, Int 5)
+
+Events: Do not roll for events.
+Next Path: ComStar Service (4), Inner Sphere Tour of Duty (4), Star League Tour of Duty (4) or Covert Ops (4) for Scout of Special Forces Trained Characters only.
+
+Word of Blake.
+
+Word of Blake's conquest of Terra in 3058 secured the Training Triad: Sandhurst Academy, War Academy at Mars and Aphros Academy. These facilities are the finest in the Inner Sphere, and Word of Blake adopted them. Cadets attending these facilities will join the Word of Blake Militia, with the elite of the elite joining Word of Blake ROM. 
+
+This is a general path, and specific requirements for each school should be substituted as needed. Players can also train at Fort Tukayyid or Fort Simms on Gibson pre-3058, using this generic life path. 
+
+Word of Blake Academy (General) 
+Prior to 3058 training took place at Gibson. This is not a complete life path. Replace requirements as needed. Though with appropriate occupational fields, it can serve as a general service academy for Acolytes.
+
+Previous Path: Mercenary Brat, (2) Mercenary Tour of Duty, (4) any House Specific Tour of Duty, (4) Military school, (4) High School. (2)
+Time: 1 Year.
+Attribute Minimums: Int 4, Ref 5, Soc 3
+Attribute Thresholds: Edg +1
+Traits: Promotion, well equipped, +1 Dex, Stigma \ Word of Blake Fanatic.
+Skills: Interest: The Writings of Jerome Blake +3, Academic IS History +1, Tactics +2, Strategy +1.
+Field: Basic Training. 
+Events: 
+
+2. - Blake’s ROM suspects you are a ComStar spy. You barely survive the experience! (-1 Bod, stigma \ traitor, Enemy 2, glass jaw)
+3. - You should know better than to ask questions! (Quirk \ Paranoia, Enemy 2)
+4. - Your unit is forced to face the horrors of jungle warfare (Escape Artist +1, survival +1, Allergy 1) 
+5. - Crowd Control, is this what you signed up for? (Leadership +1, Blades +1, In for Life) 
+6. - Terrasec Personnel put doubts in your mind about the cause (Quirk \ self doubts, contact 1, Bad reputation) 
+7. - You are caught in a fight between two factions! (In for life, Player's choice as to which faction he'll support, Stigma \ Loyalty to specific Word of Blake faction)
+8. - Comstar terrorists planted a bomb! (Demolitions +1, lost limb 1, unattractive)
+9. - Who blew your cover? (1D6 to the years that this path will take, In for Life, Escape artist +2, Enemy 2, Next Path ComStar Service)
+10. - On the way back from Gibson you discovered something you do not like. (Transit Disorientation Syndrome, Zero G Operations +1)
+11. - The Word of Blake gives you purpose. (Interest \ Word of Blake +1, Stigma \ fanatic Word of Blake Toyama Faction)
+12. - Training reveals hidden talents. (Natural Aptitude Rifles, Ambidextrous)
+13. - You help uncover the Comstar spy. (Contact 2, Good Reputation, Perception +2)
+14. - We all need to grow roots sometimes. She is also gainfully employed! (Dependent 1, Wealth 2)
+15. - Your service is unflinching, and your loyalty above par! Off to Special Training you go! (Players choice, next path Covert Operations or Special Forces. For Special Forces see Page 19, MechWarrior’s Guide to Solaris VII)
+16. - Your training scores are high. Leadership is in your future (Next path Leadership, then come back and continue, Commission rank one: Adept)
+17. - In your extra time you learn some secrets. (Comms HPG +2, Good Reputati

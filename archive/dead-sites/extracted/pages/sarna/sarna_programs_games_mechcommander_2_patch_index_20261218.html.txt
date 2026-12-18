@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/programs/games/mechcommander_2/patch/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_2_patch_index_20261218.html
+TITLE: Sarna.net Downloads: programs/games/mechcommander_2/patch index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+programs /
+games /
+mechcommander_2 /
+patch
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+fixabl.exe
+|
+49.15 KB |
+2,122 |
+Fixabl |
+|
+mc2_patch.exe
+|
+2.55 MB |
+4,775 |
+MC2 patch |
+|
+system-new_zoom-out.cfg
+|
+1.82 KB |
+3,126 |
+System-new zoom-out |

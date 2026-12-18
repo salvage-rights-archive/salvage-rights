@@ -1,0 +1,44 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_wretch_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_wretch_v1_zip_20261218.zip
+TITLE: pa_s_wretch_v1.zip
+
+ZIP archive with 2 entries:
+  Wretch.dpk (197326 bytes)
+  Wretch.txt (928 bytes)
+
+--- Preview: Wretch.txt ---
+Author: Timberwolf
+
+Date: 11/1/2000 
+
+E-Mail: timberwolf_0@yahoo.com
+
+Mission Title: Wretch \ Wretch(Test_Unit) \ Retribution
+
+Description (brief): Destroy all enemy units, destroy the command station, destroy city hall,
+	             and destroy the Star Captain's 'Mech.
+
+Planet: Port Arthur
+
+Mission Type: Solo
+
+Small Artillery: 0
+Large Artillery: 0
+Sensor Probes: 0
+Camera Drones: 0
+Time Limit: None
+Resource Points: 1050k 
+Drop Weight:  900T
+Technology Base: Clan
+
+System requirments:
+		Base: 166Mhz, 64MB Ram
+		Rec: 200Mhz, 48MB Ram
+		Optimum: 266Mhz+, 32MB Ram or +
+
+Comments: Some visual hacking was done, but I would just like to say that I never used Swabb's 
+          magical patch, I did it all myself. The upwards requirments are due to the brain power
+          needed for the 75 units in the map.
+          44 'Mechs, 12 Tanks, 19 Elementals
+          3 Full Drop zones          

@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/dec96.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_dec96_zip_20261218.zip
+TITLE: dec96.zip
+
+ZIP archive with 8 entries:
+  GAMES/MERCS/MISSIONS/Srm1.mwm (48128 bytes)
+  GAMES/MERCS/MISSIONS/LEVEL.IDX (754 bytes)
+  GAMES/MERCS/MISSIONS/LED2.MWM (20992 bytes)
+  GAMES/MERCS/MISSIONS/LED3.MWM (39424 bytes)
+  GAMES/MERCS/MISSIONS/BM51.MWM (52224 bytes)
+  GAMES/MERCS/MISSIONS/LED5.MWM (46080 bytes)
+  GAMES/MERCS/MISSIONS/LED4.MWM (51200 bytes)
+  GAMES/MERCS/MISSIONS/Led1.mwm (79360 bytes)

@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_baseassault_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_baseassault_v1_zi_20261218.zip
+TITLE: c_s_baseassault_v1.zip
+
+ZIP archive with 2 entries:
+  BaseAssault.dpk (131142 bytes)
+  BaseAssault README.doc (24064 bytes)

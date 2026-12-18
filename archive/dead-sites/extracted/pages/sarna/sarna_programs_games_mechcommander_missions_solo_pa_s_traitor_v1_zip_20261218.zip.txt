@@ -1,0 +1,20 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_traitor_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_traitor_v1_zip_20261218.zip
+TITLE: pa_s_traitor_v1.zip
+
+ZIP archive with 2 entries:
+  traitor.dpk (171206 bytes)
+  readmeplease.txt (263 bytes)
+
+--- Preview: readmeplease.txt ---
+Mission 3 Operation Salamander
+
+Side: Inner Sphere
+RP: 350,000
+Tonnage: 415
+Objectives:  Destroy Masakari, Destroy Slavage Conovy, Destroy mining Drills, protect Atlas.
+Artillery: 3 Light
+Sensors: 1
+
+Contact mbirdman@micron.net for questiosn or comments.

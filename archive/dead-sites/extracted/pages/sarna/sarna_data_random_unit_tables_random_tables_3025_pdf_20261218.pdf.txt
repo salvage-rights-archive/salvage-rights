@@ -1,0 +1,874 @@
+SOURCE: https://www.sarna.net/files/download/data/random_unit_tables/random_tables_3025.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_random_unit_tables_random_tables_3025_pdf_20261218.pdf
+TITLE: random_tables_3025.pdf
+
+RANDOM 'MECH ASSIGNMENT: 3025
+
+      The following tables can be used to generate random factions and random 'Mech assignments in the
+BattleTech year of 3025.
+
+      All of these tables use 2D10 to generate a result of 1 to 100. Designate 1 die as the `10' digit and the
+other as the `single' digit before rolling the dice. For example, if the first D10 shows a 4 and the second a 2,
+then a result of 42 has been rolled. A result of `0' on both dice indicates `100.'
+
+      If all players agree they may simply choose a faction if they do not want to randomly generate one and
+then move to the corresponding 'Mech assignment table.
+
+RANDOM AFFILIATION: 3025
+
+      If all players agree, randomly roll 2D10 to generate an affiliation. Alternately, simply choose one of the
+affiliations below.
+
+2D10   AFFILIATON
+01-15  Capellan Confederation
+16-30  Draconis Combine
+31-45  Free Worlds League
+46-60  Federated Suns
+61-75  Lyran Commonwealth
+76-79  Magistracy of Canopus
+80-83  Outworlds Alliance
+84-87  Bandit Kingdoms
+88-91  Taurian Concordat
+92-93  Illyrian Palatinate
+       Barony of Strang
+  94   Lothian League
+95-96  Port Krin
+       Elysian Fields
+  97   Mica Majority
+98-99
+
+  00
+
+RANDOM 'MECH ASSIGNMENT TABLES: 3025
+
+      Once an affiliation has been determined, find its corresponding table below and roll 2D10 to determine
+the exact BattleMech assignment. If more then one unit will be used in the scenario, repeat the process until
+the designated number of units in the scenario has been filled.
+
+BANDIT KINGDOMS AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-04  LCT-1V Locust
+05-08  STG-3R Stinger
+09-12  WSP-1A Wasp
+13-16  FS9-H Firestarter
+17-20  JR7-D Jenner
+21-24  OTT-7J Ostscout
+25-28  ASN-21 Assassin
+29-32  CDA-2A Cicada
+33-36  VL-2T Vulcan
+37-40  PXH-1 Phoenix Hawk
+41-44  TBT-5N Trebuchet
+45-48  GRF-1N Griffin
+49-52  SHD-2H Shadow Hawk
+53-56  WVR-6R Wolverine
+57-60  OTL-4D Ostsol
+61-64  RFL-3N Rifleman
+65-68  TDR-5S Thunderbolt
+69-72  ARC-2R Archer
+73-76  WHM-6R Warhammer
+77-79  MAD-3R Marauder
+80-82  ON1-K Orion
+
+
+83-85  GOL-1H Goliath
+86-88  BLR-1G BattleMaster
+89-91  STK-3F Stalker
+92-94  CP-10-Z Cyclops
+95-97  BNC-3E Banshee
+98-00  AS7-D Atlas
+
+BARONY OF STRANG AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-05  LCT-1V Locust
+06-10  STG-3R Stinger
+11-15  WSP-1A Wasp
+16-20  FS9-H Firestarter
+21-24  JR7-D Jenner
+25-28  OTT-7J Ostscout
+29-32  CDA-2A Cicada
+33-36  VL-2T Vulcan
+37-40  PXH-1 Phoenix Hawk
+41-44  TBT-5N Trebuchet
+45-48  GRF-1N Griffin
+49-52  SHD-2H Shadow Hawk
+53-56  WVR-6R Wolverine
+57-60  RFL-3N rifleman
+61-64  TDR-5S thunderbolt
+65-68  ARC-2R Archer
+69-72  WHM-6R Warhammer
+73-76  MAD-3R Marauder
+77-80  ON1-K Orion
+81-84  BLR-1GT BattleMaster
+85-88  STK-3F Stalker
+89-92  CP-10-Z Cyclops
+93-96  BNC-3E Banshee
+97-00  AS7-D Atlas
+
+CAPELLAN CONFEDERATION AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-02  LCT-1V Locust
+       LCT-1S Locust
+  03   STG-3R Stinger
+04-05  WSP-1A Wasp
+06-07  WSP-1L Wasp
+       UM-R60 UrbanMech
+  08   UM-R60L UrbanMech
+09-11  FS9-H Firestarter
+12-13  JR7-D Jenner
+14-15  JR7-F Jenner
+16-17  OTT-7J Ostscout
+       RVN-1X Raven
+  18   CDA-2A Cicada
+19-20  CDA-2B Cicada
+21-23  CDA-3C Cicada
+24-25  CLNT-2-3T Clint
+       CLNT-1-2R Clint
+  26   VL-2T Vulcan
+  27   BJ-1 Blackjack
+28-29  PXH-1 Phoenix Hawk
+  30   VND-1R Vindicator
+31-32  VND-1AA vindicator
+33-34  HBK-4G Hunchback
+35-36
+37-40
+41-42
+43-44
+
+
+    45    HBK-4S Hunchback
+    46
+  47-48   HBK-4P Hunchback
+  49-50
+  51-52   TBT-5N Trebuchet
+  53-54
+  55-56   GRF-1N Griffin
+  57-58
+    59    SHD-2H Shadow Hawk
+  60-61
+  62-63   SCP-1N Scorpion
+    64
+    65    WVR-6R Wolverine
+  66-67
+  68-69   OSR-2C Ostroc
+  70-71
+  72-74   OSR-2L Ostroc
+  75-76
+  77-78   RFL-3N Rifleman
+    79
+  80-81   CPLT-C1 Catapult
+    82
+  83-84   CPLT-C4          Catapult
+    85
+  86-87   CRD-3L Crusader
+    88
+    89    JM6-S JagerMech
+    90
+  91-92   TDR-5S Thunderbolt
+    93
+    94    ARC-2R Charger
+    95
+    96    CTF-1X Cataphract
+ 97-00*
+          GHR-5H Grasshopper
+*Special
+          WHM-6R Warhammer
+  2D10
+  01-08   WHM-6L Warhammer
+  09-16
+  17-24   MAD-3R Marauder
+  25-32
+  33-40   MAD-3L Marauder
+  41-48
+  49-56   ON1-K Orion
+  57-64
+  65-72   ON1-VA Orion
+  73-79
+  80-84   CGR-1A1 Charger
+  85-89
+  90-94   CGR-1L Charger
+  95-97
+  98-00   CGR-5B Charger
+
+          BLR-1G BattleMaster
+
+          STK-3F Stalker
+
+          STK-4P Stalker
+
+          CP-10-Z Cyclops
+
+          BNC-3E Banshee
+
+          AS7-D Atlas
+
+          Special
+
+          BattleMech
+          FFL-4A Firefly
+          FLC-4N Falcon
+          FLE-4 Flea
+          FLE-15 Flea
+          HNT-151 Hornet
+          WLF-1 Wolfhound
+          WSP-1W Wasp
+          TBC-4B Chameleon
+          HP-4C Hoplite
+          LGB-8C Longbow
+          ARC-2W Archer
+          ANH-1A Annihilator
+          SHG-2E Shogun
+          IMP-2E Imp
+          MAD-4A Marauder II
+
+DRACONIS COMBINE AVAILABILITY: 3025
+
+2D10      BATTLEMECH
+01-02     LCT-1V Locust
+          LCT-1E Locust
+  03      STG-3R Stinger
+04-05     WSP-1A Wasp
+06-07
+
+
+    08    WSP-1K Wasp
+    09    SDR-5K Spider
+  10-11   UM-R60 UrbanMech
+  12-13   FS9-H Firestarter
+  14-15   JR7-D Jenner
+  16-17   OTT-7J Ostscout
+  18-20   PNT-9R Panther
+  21-22   SN-21 Assassin
+  23-24   CDA-2A Cicada
+    25    HER-4K Hermes III
+  26-27   VL-2T Vulcan
+  28-29   WTH-1 Whitworth
+    30    WTH-1S Whitworth
+  31-31   PXH-1 Phoenix Hawk
+    33    PXH-1K Phoenix Hawk
+  34-35   HBK-4G Hunchback
+    36    HBK-4H Hunchback
+  37-38   TBT-5N Trebuchet
+    39    TBT-7K Trebuchet
+  40-41   GRF-1N Griffin
+  42-43   SHD-2H Shadow Hawk
+    44    SHD-2K Shadow Hawk
+  45-46   SCP-1N Scorpion
+  47-48   WVR-6R Wolverine
+    49    WVR-6K Wolverine
+  50-52   DRG-1N Dragon
+    53    DRG-1C Dragon
+  54-55   DRG-1G Grand Dragon
+  56-57   OSR-2C Ostroc
+    58    OSR-3C Ostroc
+  59-60   OTL-4D Ostsol
+    61    OTL-4F Ostsol
+  62-63   RFL-3N Rifleman
+    64    CPLT-K2 Catapult
+    65    CRD-3K Crusader
+  66-67   TDR-5S Thunderbolt
+  68-69   ARC-2R Archer
+    70    ARC-2K Archer
+  71-72   GHR-5H Grasshopper
+  73-74   WHM-6R Warhammer
+  75-76   MAD-3R Marauder
+  77-78   ON1-K Orion
+  79-80   AWS-8Q Awesome
+    81    AWS-6R Awesome
+  82-83   CGR-1A1 Charger
+  84-85   GOL-1H Goliath
+  86-87   BLR-1G BattleMaster
+  88-89   LGB-OW Longbow
+  90-91   STK-3F Stalker
+  92-93   CP-10-Z Cyclops
+  94-95   BNC-3E Banshee
+  96-97   AS7-D Atlas
+  98-00   Special*
+
+*Special  BattleMech
+          FFL-4A Firefly
+  2D10    FLC-4N Falcon
+  01-08   FLE-4 Flea
+  09-16   FLE-15 Flea
+  17-24   HNT-151 Hornet
+  25-32
+  33-40
+
+
+41-48  WLF-1 Wolfhound
+49-56  WSP-1A Wasp
+57-64  TBC-4B Chameleon
+65-72  HP-4C Hoplite
+73-79  LGB-8C Longbow
+80-84  ARC-2W Archer
+85-89  ANH-1A Annihilator
+90-94  SHG-2E Shogun
+95-97  IMP-2E Imp
+98-00  MAD-4A Marauder II
+
+ELYSIAN FIELDS AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-05  LCT-1V Locust
+06-10  STG-3R Stinger
+11-15  WSP-1A Wasp
+16-20  FS9-H Firestarter
+21-24  JR7-D Jenner
+25-28  OTT-7J Ostscout
+29-32  CDA-2A Cicada
+33-36  VL-2T Vulcan
+37-40  PXH-1 Phoenix Hawk
+41-44  TBT-5N Trebuchet
+45-48  GRF-1N Griffin
+49-52  SHD-2H Shadow Hawk
+53-56  WVR-6R Wolverine
+57-60  RFL-3N Rifleman
+61-64  TDR-5S Thunderbolt
+65-68  ARC-2R Archer
+69-72  WHM-6R Warhammer
+73-76  MAD-3R Marauder
+77-80  ON1-K Orion
+81-84  BLR-1TG BattleMaster
+85-88  STK-3F Stalker
+89-92  CP-10-Z Cyclops
+93-96  BNC-3E Banshee
+97-00  AT7-D Atlas
+
+FEDERATED SUNS AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-02  LCT-1V Locust
+       LCT-1M Locust
+  03   STG-3R Stinger
+04-05  WSP-1A Wasp
+06-07  WSP-1D Wasp
+       JVN-10N Javelin
+  08   JVN-10F Javelin
+09-11  SDR-5V Spider
+       SDR-5D Spider
+  12   UM-R60 UrbanMech
+13-14  VLK-QA Valkyrie
+       VLK-QF Valkyrie
+  15   FS9-H Firestarter
+  16   JR7-D Jenner
+17-19  OTT-7J Ostscout
+  20   ASN-21 Assassin
+  21   ASN-101 Assassin
+22-23  CDA-2A Cicada
+  24   CLNT-2-3T Clint
+25-26
+  27
+  28
+  29
+
+
+  30-31   VL-2T Vulcan
+    32    VL-5T Vulcan
+    33    WTH-1 Whitworth
+          BJ-1 Blackjack
+  34-35   BJ-1DB Blackjack
+    36    BJ-1DC Blackjack
+    37    HCT-3F Hatchetman
+          HCT-3NM Hatchetman
+  38-39   PXH-1 Phoenix Hawk
+    40    PXH-1D Phoenix Hawk
+          CN9-A Centurion
+  41-42   CN9-A Centurion
+    43    CN9-AH Centurion
+          ENF-4R Enforcer
+  44-45   HBK-4G Hunchback
+    46    TBT-5N Hunchback
+    46    DV-6M Dervish
+          GRF-1N Griffin
+  47-49   SHD-2H Shadow Hawk
+    50    SHD-2D Shadow Hawk
+    51    SCP-1N Scorpion
+    52    WVR-6R Wolverine
+    53    OSR-02C Ostroc
+          OTL-4D Ostsol
+  54-55   RFL-3N Rifleman
+    56    RFL-4D Rifleman
+    57    CPLT-C1 Catapult
+    58    CRD-3R Crusader
+    59    CRD-3D Crusader
+    60    JM6-S JagerMech
+          JM6-A JagerMech
+  61-62   TDR-5S Thunderbolt
+    63    TDR-5SE Thunderbolt
+    64    ARC-2R Archer
+          WHM-6R Warhammer
+  65-66   WHM-6D Warhammer
+    67    WHM-6K Warhammer
+          MAD-3R Warhammer
+  68-69   MAD-3D Marauder
+    70    ON1-K Orion
+          AWS-8Q Awesome
+  71-72   AWS-8V Awesome
+    73    CGR-1A1 Charger
+    74    VTR-9B Victor
+          ZEU-6S Zeus
+  75-76   BLR-1G BattleMaster
+    77    BLR-1D BattleMaster
+    78    STK-3F Stalker
+          CP-10-Z Cyclops
+  79-80   BNC-3E Banshee
+    81    AS7-D Atlas
+    82    Special*
+
+  83-84   BattleMech
+    85    FFL-4A Firefly
+    86    FLC-4N Falcon
+          FLE-4 Flea
+  87-88   FLE-15 Flea
+    89    HNT-151 Hornet
+          WLF-1 Wolfhound
+  90-91
+    92
+
+  93-94
+    95
+    96
+    97
+
+  98-00
+
+*Special
+
+  2D10
+  01-08
+  09-16
+  17-24
+  25-32
+  33-40
+  41-48
+
+
+49-56  WSP-1A Wasp
+57-64  TBC-4B Chameleon
+65-72  HP-4C Hoplite
+73-79  LGB-8C Longbow
+80-84  ARC-2W Archer
+85-89  ANH-1A Annihilator
+90-94  SHG-2E Shogun
+95-97  IMP-2E Imp
+98-00  MAD-4A Marauder II
+
+FREE WORLDS LEAGUE AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-02  LCT-1V Locust
+03-04  STG-3R Stinger
+       STG-3G Stinger
+  05   WSP-1A Wasp
+06-07  SDR-05V Spider
+08-09  UM-R60 UrbanMech
+10-11  FS9-H Firestarter
+12-13  JR7-D Jenner
+14-15  OTT-7J Ostscout
+16-17  ASN-21 Assassin
+18-19  CDA-2A Cicada
+20-21  CLNT-2-3T Clint
+22-23  HER-2S Hermes II
+24-26  HER-2M Hermes II
+2728   VL-2T Vulcan
+29-30  BJ-1 Blackjack
+31-32  PXH-1 Phoenix Hawk
+33-34  HBK-4G Hunchback
+35-36  BHK-4N hunchback
+       HBK-4SP Hunchback
+  37   TBT-5N Trebuchet
+  38   TBT-5J Trebuchet
+39-40  TBT-5T Trebuchet
+  41   DV-6M Dervish
+  52   GRF-1N Griffin
+43-44  SHD-2H Shadow Hawk
+45-46  SCP-1N Scorpion
+47-48  WVR-6R Wolverine
+49-50  WVR-6M Wolverine
+51-52  OSR-2M Ostroc
+  53   QKD-4G Quickdraw
+  54   QKD-5A Quickdraw
+55-56  RFL-3N Rifleman
+  57   RFL-3C Rifleman
+58-59  CRD-3R Crusader
+  60   JM6-S JagerMech
+61-62  TDR-5S Thunderbolt
+63-64  ARC-2R Archer
+65-66  GHR-5H Grasshopper
+67-68  WHM-6R Warhammer
+69-70  MAD-3R Marauder
+71-72  MAD-3M Marauder
+73-74  ON1-K Orion
+  75   AWS-8Q Awesome
+76-77  AWS-8T Awesome
+78-79  GOL-1H Goliath
+  80   VTR-9B Victor
+81-82  VTR-9A1 Victor
+83-84  BLR-1G BattleMaster
+  85
+86-87
+
+
+88-89     STK-3F Stalker
+90-91     CP-10-Z Cyclops
+          CP-10-Q Cyclops
+  92      BNC-3E Banshee
+93-94     BNC-3M Banshee
+          BNC-3Q Banshee
+  95      AS7-D Atlas
+  96      Special*
+  97
+98-00
+
+*Special
+
+2D10      BattleMech
+01-08     FFL-4A Firefly
+09-16     FLC-4N Falcon
+17-24     FLE-4 Flea
+25-32     FLE-15 Flea
+33-40     HNT-151 Hornet
+41-48     WLF-1 Wolfhound
+49-56     WSP-1A Wasp
+57-64     TBC-4B Chameleon
+65-72     HP-4C Hoplite
+73-79     LGB-8C Longbow
+80-84     ARC-2W Archer
+85-89     ANH-1A Annihilator
+90-94     SHG-2E Shogun
+95-97     IMP-2E Imp
+98-00     MAD-4A Marauder II
+
+ILLYRIAN PALATINATE AVAILABILITY: 3025
+
+2D10      BATTLEMECH
+01-05     LCT-1V Locust
+06-10     STG-3R Stinger
+11-15     WSP-1A Wasp
+16-20     FS9-H Firestarter
+21-24     JR7-D Jenner
+25-28     OTT-7J Ostscout
+29-32     CDA-2A Cicada
+33-36     VL-2T Vulcan
+37-40     PXH-1 Phoenix Hawk
+41-44     TBT-5N Trebuchet
+45-48     GRF-1N Griffin
+49-52     SHD-2H Shadow Hawk
+53-56     WVR-6R Wolverine
+57-60     RFL-3N Rifleman
+61-64     TDR-5S Thunderbolt
+65-68     ARC-2R Archer
+69-72     WHM-6R Warhammer
+73-76     MAD-3R Marauder
+77-80     ON1-K Orion
+81-84     BLR-1G BattleMaster
+85-88     STK-3F Stalker
+89-92     CP-10-Z Cyclops
+93-96     BNC-3E Banshee
+97-00     AS7-D Atlas
+
+LOTHIAN LEAGUE AVAILABILITY: 3025
+
+2D10      BATTLEMECH
+01-05     LCT-1V Locust
+06-10     STG-3R Stinger
+
+
+11-15  WSP-1A Wasp
+16-20  FS9-H Firestarter
+21-24  JR7-D Jenner
+25-28  OTT-7J Ostscout
+29-32  CDA-2A Cicada
+33-36  VL-2T Vulcan
+37-40  PXH-1 Phoenix Hawk
+41-44  TBT-5N Trebuchet
+45-48  GRF-1N Griffin
+49-52  SHD-2H Shadow Hawk
+53-56  WVR-6R Wolverine
+57-60  RFL-3N rifleman
+61-64  TDR-5S Thunderbolt
+65-68  ARC-2R Archer
+69-72  WHM-6R Warhammer
+73-76  MAD-3R Marauder
+77-80  ON1-K Orion
+81-84  BLR-1G BattleMaster
+85-88  STK-3F Stalker
+89-92  CP-10-Z Cyclops
+93-96  BNC-3E Banshee
+97-00  AS7-D Atlas
+
+LYRAN COMMONWEALTH AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-02  LCT-1V Locust
+       LCT-3V Locust
+  03   STG-3R Stinger
+04-05  WSP-1A Wasp
+06-07  COM-2D Commando
+08-10  COM-3A Commando
+       FS9-H Firestarter
+  11   FS9-M Firestarter
+12-13  JR7-D Jenner
+       OTT-7J Ostscout
+  14   ASN-2w1 Assassin
+15-16  CDA-2A Cicada
+17-18  CLNT-2-3T Clint
+19-20  CLNT-2-4T Clint
+21-22  VL-2T Vulcan
+23-24  HCT-3F Hatchetman
+       HCT-3NM Hatchetman
+  25   PXH-1 Phoenix Hawk
+26-27  CN9-AL Centurion
+28-29  TBT-5N Trebuchet
+       TBT-5S Trebuchet
+  30   DV-6M Dervish
+31-32  GRF-1N Griffin
+       GRF-1S Griffin
+  33   SHD-2H Shadow Hawk
+34-35  WVR-6R Wolverine
+       QKD-4G Quickdraw
+  36   QKD-4H Quickdraw
+37-38  Merlin
+39-40  RFL-3N rifleman
+       CPLT-C1 Catapult
+  41   CPLT-A1 Catapult
+42-43  CRD-3R Crusader
+44-45  JM6-S JagerMech
+46-47  TDR-5S Thunderbolt
+       TDR-5SS Thunderbolt
+  48
+  49
+50-51
+52-53
+  54
+55-56
+57-58
+59-60
+  61
+
+
+62-63     ARC-2R Archer
+  64      ARC-2S Archer
+          WHM-6R Warhammer
+65-66     MAD-3R Marauder
+67-68     ON1-K Orion
+69-70     ON1-V Orion
+          GOL-1H Goliath
+  71      VTR-9S Victor
+72-73     VTR-9A Victor
+          ZEU-6S Zeus
+  74      ZEU-6T Zeus
+  75      BLR-1G BattleMaster
+76-78     STK-3F Stalker
+79-80     STK-3H Stalker
+81-82     STK-4N Stalker
+83-84     CP-10-Z Cyclops
+  85      CP-10-HQ Cyclops
+  86      BNC-3E Banshee
+87-88     BNC-3S Banshee
+  89      AS7-D Atlas
+90-91     Special*
+92-93
+94-95
+96-00
+
+*Special
+
+2D10      BattleMech
+01-08     FFL-4A Firefly
+09-16     FLC-4N Falcon
+17-24     FLE-4 Flea
+25-32     FLE-15 Flea
+33-40     HNT-151 Hornet
+41-48     WLF-1 Wolfhound
+49-56     WSP-1A Wasp
+57-64     TBC-4B Chameleon
+65-72     HP-4C Hoplite
+73-79     LGB-8C Longbow
+80-84     ARC-2W Archer
+85-89     ANH-1A Annihilator
+90-94     SHG-2E Shogun
+95-97     IMP-2E Imp
+98-00     MAD-4A Marauder II
+
+MAGISTRACY OF CANOPUS AVAILABILITY: 3025
+
+2D10      BATTLEMECH
+01-04     LCT-1V Locust
+05-08     STG-3R Stinger
+09-12     WSP-1A Wasp
+13-15     UM-R60 UrbanMech
+16-18     FS9-H Firestarter
+19-21     JR7-D Jenner
+22-24     OTT-7J Ostscout
+25-27     CDA-2A Cicada
+28-30     CLNT-2-3T Clint
+31-33     VL-2T Vulcan
+34-36     BJ-1 Blackjack
+37-39     PXH-1 Phoenix Hawk
+40-42     HBK-4G Hunchback
+43-45     TBT-5N Trebuchet
+46-48     GRF-1N Griffin
+49-51     SHD-2H Shadow Hawk
+52-54     SCP1N Scorpion
+55-57     WVR-6R Wolverine
+
+
+58-60  OSR-2C Ostroc
+61-63  RFL-3N Rifleman
+64-66  CPLT-C1 Catapult
+67-69  JM6-S JagerMech
+70-72  TDR-5S Thunderbolt
+73-75  ARC-2R Archer
+76-78  WHM-6R Warhammer
+79-81  MAD-3R Marauder
+82-84  ON1-K Orion
+85-87  BLR-1G BattleMaster
+88-90  STK-3F Stalker
+91-93  CP-10-Z Cyclops
+94-97  BNC-3E Banshee
+98-00  AS7-D Atlas
+
+MICA MAJORITY AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-05  LCT-1V Locust
+06-10  STG-3R Stinger
+11-15  WSP-1A Wasp
+16-20  FS9-H Firestarter
+21-24  JR7-D Jenner
+25-28  OTT-7S Ostscout
+29-32  CDA-2A Cicada
+33-36  VL-2T Vulcan
+37-40  PXH-1 Phoenix Hawk
+41-44  TBT-5N Trebuchet
+45-48  GRF-1N Griffin
+49-52  SHD-2H Shadow Hawk
+53-56  WVR-6R Wolverine
+57-60  RFL-Rifleman
+61-64  TDR-5S Thunderbolt
+65-68  ARC-2R Archer
+69-72  WHM-6R Warhammer
+73-76  MAD-3R Marauder
+77-80  ON1-K Orion
+81-84  BLR-1G BattleMaster
+85-88  STK-3F Stalker
+89-92  CP-10-Z Cyclops
+93-96  BNC-3E Banshee
+97-00  AS7-D Atlas
+
+OUTWORLDS ALLIANCE AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-04  LCT-1V Locust
+05-07  STG-3R Stinger
+08-10  WSP-1A Wasp
+11-13  UM-R60 UrbanMech
+14-16  FS9-H Firestarter
+17-19  JR7-D Jenner
+20-22  OTT-7J Ostscout
+23-25  ASN-21 Assassin
+26-28  CDA-2A cicada
+29-31  VL-2T Vulcan
+32-34  WTH-1 Whitworth
+35-37  PXH-1 Phoenix Hawk
+38-40  HBK-4G Hunchback
+41-43  TBT-5N Trebuchet
+44-46  GRF-1N Griffin
+
+
+47-49  SHD-2H Shadow Hawk
+50-52  SCP-1N Scorpion
+53-55  WVR-6R Wolverine
+56-58  OSR-2C Ostroc
+59-61  OTL-4D Ostsol
+62-64  RFL-3N Rifleman
+65-67  TDR-5S Thunderbolt
+68-70  ARC-2R Archer
+71-73  WHM-6R Warhammer
+74-76  MAD-3R Marauder
+77-79  ON1-K Orion
+80-82  AWS-8Q Awesome
+83-85  CGR-1A1 Charger
+86-88  BLR-1GT BattleMaster
+89-91  STK-3F Stalker
+92-94  CP-10-Z Cyclops
+95-97  BNC-3E Banshee
+98-00  AS7-D Atlas
+
+PORT KRIN AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-05  LCT-1V Locust
+06-10  STG-3R Stinger
+11-15  WSP-1A Wasp
+16-20  FS9-H Firestarter
+21-24  JR7-D Jenner
+25-28  OTT-7J Ostscout
+29-32  CDA-2A cicada
+33-36  VL-2T Vulcan
+37-40  PXH-1 Phoenix Hawk
+41-44  TBT-5N trebuchet
+45-48  GRF-1N Griffin
+49-52  SHD-2H Shadow Hawk
+53-56  WVR-6R wolverine
+57-60  RFL-3N rifleman
+61-64  TDR-5S Thunderbolt
+65-68  ARC-2R Archer
+69-72  WHM-6R Warhammer
+73-76  MAD-3R Marauder
+77-80  ON1-K Orion
+81-84  BLR-1G BattleMaster
+85-88  STK-3F Stalker
+89-92  CP-10-Z Cyclops
+93-96  BNC-3E Banshee
+97-00  AS7-D Atlas
+
+TAURIAN CONCORDAT AVAILABILITY: 3025
+
+2D10   BATTLEMECH
+01-03  LCT-1V Locust
+04-16  STG-3R Stinger
+07-09  WSP-1A Wasp
+10-12  SDR-5V Spider
+13-15  UM-R60 UrbanMech
+16-18  FS9-H Firestarter
+19-21  JR7-D Jenner
+22-24  OTT-7J Ostscout
+25-27  ASN-21 Assassin
+28-30  CDA-2A Cicada
+31-33  CLNT-2-3T Clint
+
+
+34-36  VL-2T Vulcan
+37-39  BJ-1 Blackjack
+40-42  PXH-1 Phoenix Hawk
+43-45  HBK-4G Hunchback
+46-48  TBT-5N Trebuchet
+49-51  DV-6M Dervish
+52-54  GRF-1N Griffin
+55-57  SHD-2H Shadow Hawk
+58-60  SCP-1N Scorpion
+61-63  WVR-6R Wolverine
+64-66  OSR-2C Ostroc
+67-69  OTL-4D Ostsol
+70-72  RFL-3N rifleman
+73-75  CPLT-C1 Catapult
+76-78  CRD-3R Crusader
+79-81  JM6-S JagerMech
+82-84  TDR-5S Thunderbolt
+85-87  ARC-2R Archer
+88-90  WHM-6R Warhammer
+91-92  MAD-3R Marauder
+       ON1-K Orion
+  93   AWS-8Q Awesome
+  94   CGR-1A1 Charger
+  95   BLR-1G BattleMaster
+  96   STK-3F Stalker
+  97   CP-10-Z Cyclops
+  98   BNC-3E Banshee
+  99   AS7-D Atlas
+  00

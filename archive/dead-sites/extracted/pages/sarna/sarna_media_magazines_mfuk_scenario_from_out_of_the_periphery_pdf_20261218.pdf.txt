@@ -1,0 +1,778 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/mfuk_scenario_from_out_of_the_periphery.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_mfuk_scenario_from_out_of_the_periphery_pdf_20261218.pdf
+TITLE: mfuk_scenario_from_out_of_the_periphery.pdf
+
+From out of
+the periphery
+
+
+             FROM OUT OF THE PERIPHERY
+
+1: 1.1: Introduction.
+      1.2: Background and Force Composition.
+
+2: Campaign Repair Rules.
+3: Scenarios
+
+      3.1: Mech Factory
+      3.2: Component Warehouse
+      3.3: Foundry
+Repair and Refit Stage
+      3.4: Ambush
+Repair and Refit Stage
+      3.5: Supply Raid
+      3.6: Payback
+Repair and Refit Stage
+      3.7: End Game
+
+               3.7a: Escape
+               3.7b: All or Nothing
+
+                                                            2
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                        1.1: Introduction
+
+Welcome to the first in what is hoped to be an ongoing series of campaign packs that incorporate new
+`Mechs and vehicles. The aim of these packs is to introduce new `Mechs, vehicles and places that are not
+necessarily covered by the regular FASA supplements. It is also intended that each pack will also include
+any HeavyMetal Pro or Vee files for the various `Mechs that are included so that users of this software do not
+have to re-enter the details themselves.
+This pack was written by Simon Howard (Chapter Leader of the Flames Of Vengence MFUK Chapter) with
+assistance from the members of the chapter, especially Ben Musselbrook, and with added assistance from
+the members of The Dragons Tears MFUK Chapter. Their help in producing this was greatly appreciated and
+would have been a harder task without them.
+The Flames Of Vengence Chapter is based in Crawley, West Sussex and you can find out more details
+about them by visiting their website on http://www.flames-of-vengence.co.uk .
+The Dragons Tears Chapter is based in Brighton, East Sussex and details about them and the excellent
+tournaments that they run can be found on their website, http://www.thedragonstears.org .
+MechForce UK is run by Bob Nichols and all of the details about the club are available on the MechForce UK
+website, http://www.mechforceuk.org .
+If there are any questions about this pack please contact Simon Howard on the following e-mail address:
+simon.howard@flames-of-vengence.co.uk
+
+                                                            3
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+       1.2: Background and Force Composition
+
+The Periphery has always had a reputation as a dumping ground for Mercenary units down on their luck and
+in need of some time to refit and repair. Usually such units disintegrate before they can do this or just turn
+pirate to survive. Not all units do this though and the Dragon Slayers have spent a fair amount of time in the
+service of the Magistracy of Canopus. This has led them to refit or replace damaged and destroyed `Mechs
+with ones built locally rather than rely on the chancy supply routes from the various factories in the Inner
+Sphere.
+
+Since the `Grey Death Memory Core' was found on Helm by the Grey Death Legion advances in Inner
+Sphere technology has taken leaps and bounds in recovering to the levels they were at before the
+Succession Wars started. The information has taken slightly longer to reach the various Periphery states but
+with the various trade pacts in operation it was inevitable that this information would get to them in the end.
+
+Since the late 3050's various older designs produced by the Magistracy of Canopus, Taurian Concordat and
+Outworlds Alliance have slowly been refitted and upgraded with new technology. Certain `Mechs no longer
+produced in the Inner Sphere for one reason or another have been given a new lease of life out in the
+Periphery and are now in production. This was done because whilst upgrading an existing `Mech is a fairly
+easy task it is still beyond the capabilities of most Periphery `Mech producers to come up with totally new
+designs, also if it isn't broken why try to fix it? Currently there are no Assault class `Mechs produced in any of
+the Periphery States and it is unlikely that any will be produced in the near future.
+
+The only fly in this ointment is the Word of Blake. This splinter group of ComStar has made several attempts
+to destabilise the area of the periphery near to the Free Worlds League border, including trying to set up
+Sun-Tzu Liao in an elaborate plot to kill the leaders of both the Magistracy of Canopus and the Taurian
+Concordat. This failed due to the intervention of the mercenary unit called Avanti's Angels on Astrokaszy, but
+it has not stopped the Word of Blake trying to disrupt the flow of new ideas to the Periphery States. This is a
+blatant attempt to be the ones that supply the vital data and of course reap the rewards that would bring.
+
+Their latest attempt is to try disrupting the production facilities on Dunianshire by means of a covert assault
+using 2 Level III units of Mechs. This facility is defended by a battalion of the Dragon Slayers `Mech forces in
+conjunction with a reinforced company of vehicles.
+
+                                                           4
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                   http://www.flames-of-vengence.co.uk
+
+
+Each side has 55,000 BPV with which to purchase their forces for the campaign. You must purchase the
+correct number of `Mechs and/or vehicles before using any extra points to improve the crews.
+
+The Word Of Blake forces are limited to 2 Level III units (36 `Mechs)
+
+The Dragon Slayers are limited to 1 Battalion of `Mechs (40 `Mechs) and a reinforced company of vehicles
+(16 vehicles). You may also purchase infantry units as well.
+
+Historically the units involved were as follow:
+
+Dragon Slayers:
+
+Defence Battalion Command Lance (Warhammer, Marauder, 2 x Griffin)
+Defence Lance 1.2 (Vindicator, 3 x Hunchback)
+Defence Lance 2.1 (2 x Jagermech, 2 x Rifleman)
+Defence Lance 3.1 (Axeman, 3 x Hatchetman)
+Recon Lance 1.1 (Phoenix Hawk, Valkyrie, 2 x Stinger, 2 x Wasp)
+Recon Lance 1.2 (Phoenix Hawk, Valkyrie, 2 x Stinger, 2 x Wasp)
+Recon Lance 3.2 (Firestarter, 3 x Commando)
+Fire Support Lance 2.1 (Hitman, Spartan, 2 x Catapult)
+Assault Lance 3.2 (3 x Thunderbolt, Orion)
+
+4 x Maxim Troop transports each with a Platoon of SRM Infantry
+8 x Savannah Masters
+2 x SRM Carriers
+2 x Von Luckner Tanks
+
+The full TO&E of the Dragon Slayers can be seen at the Flames Of Vengence website (http://www.flames-of-
+vengence.co.uk/pictures/pictures_thedragonslayers.html).
+
+Word Of Blake:
+
+Level II - 1:
+Level II - 2:
+Level II - 3:
+Level II - 4:
+Level II - 5:
+Level II - 6:
+
+                                                            5
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                 2: Campaign Repair Rules
+
+To make things easy whilst running this campaign and to save on the tedious paperwork that kills more
+campaigns than anything else I have had to make the repair and recovery rules as simple as possible. To do
+this the level of detail involved is not as high as I (and possibly you) might wish, but it keeps things moving
+along.
+The whole campaign takes place over 5 days and as such there is very little time for either side to do much
+about salvaging large quantities of equipment from the battlefield. To simulate this a `Mech may only be
+salvaged from the battlefield to be repaired and used if the following conditions are met.
+1) You are in control of the battlefield at the end of the game.
+2) The 'Mech in question has been taken out/disabled by one of the following methods.
+
+        a) Pilot killed or unconscious at the end of a game.
+        b) One or more legs blown off due to critical hits.
+        c) The Gyro has taken 2 or more critical hits.
+        d) The `Mech was shut down at the end of the game due to overheating.
+        e) The pilot has ejected.
+3) You have the spare parts to repair the `Mech or choose to scrap the 'Mech for spares.
+4) You have a spare pilot that has lost their `Mech to pilot it.
+
+At all other times a `Mech may not be recovered for use in the campaign (who cares though, your opponent
+hasn't got it either).
+All damage done to any of your units must be kept on their sheets until such time in the campaign as Refit
+and Repair is allowed (this will be in the scenario rules).
+The same goes for damage to pilots/crew. Any damage to them must be left until one of the R&R stages at
+which time each crewman/pilot may remove upto 2 hits against them. Any more than this stays in play until
+the next R&R stage.
+
+LIVING ON THE RUN
+
+The end of Scenario Three will make a fugitive of one side or the other as control of the 'Mech facility
+becomes apparent. One force will have no choice but to flee, and such flight will not allow them time to
+choose the resources they carry with them. However, regardless of what side finds itself on the run, there will
+be time to salvage something beforehand, and the following rules should help keep track of the depleted
+resources the fugitives should have available to them without bogging the game down in details and
+accounting.
+
+At the start of the campaign, each side receives 10 points for each non-infantry element in that side's initial
+forces, which they should allocate as they see fit among six separate supply stores called component pools.
+These pools represent the tonnage of armor, structural components, energy weapons, missile weapons,
+ballistic weapons, and electronics that each side can draw upon in the event they become the fugitive force.
+These tonnages need not be divided among particular components (unless the players involved truly want
+such a level of detail in their campaign), but rather offer enough parts that dedicated technicians can
+fabricate almost anything they need to repair or replace damaged components.
+
+These parts are used on a ton-for-ton basis to replace destroyed components, but only for the component of
+the same type as the pool the parts are drawn from. For example, a damaged fusion reactor cannot be
+
+                                                            6
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+replaced with parts from the energy weapons component pool. Each replaced component costs its full weight
+in tonnage from the appropriate pool (lost limbs or body sections cost the full tonnage of all weaponry,
+components, and armor located therein). Repairing components that still have undamaged critical slots costs
+only 1 ton per damaged slot. Use the standard BattleTech Scavenging and Repair rules (pp. 82--88, BMR)
+when making repairs, and note that any failed attempts to make a repair or replacement costs one ton from
+the appropriate pool per roll, in addition to the standard repair costs. The following defines what each
+component pool includes:
+Armor--All armor types may be repaired with tons from this pool. Armor may be replaced on a ton or half-
+ton basis, using t1 amount of lost armor, and divided by the appropriate modifiers
+Structural Components--Internal Structure, CASE, actuators, gyros, cockpit systems (excluding sensors),
+engine vehicle motive systems, heat sinks and jump jets are all replaced using this pool. Internal structure
+costs 1 ton per 16 points standard and 1 ton per 32 points for Endo Steel. Components such as engine
+shielding points, gyro points and actuators cost 1 ton each per replacement.
+Energy Weapons--All energy weapon systems, including PPCs and TAG systems.
+Ballistic Weapons--All ballistic weapons, including machine guns, anti-missile systems, autocannon,
+Gauss rifles and artillery weapons.
+Missile Weapons--All missile weapons, including SRMs, MRMs, ATMs, LRMs and Narc missile beacons.
+Electronics--Sensor systems and electronic warfare gear including targeting computers, active probes,
+ECM systems Artemis IV FCS and all C3 systems.
+In addition to these resources, the player receives 20 + (1D6 x 10) tons of ammunition, which must be
+divided among the various ammo types used by the player's force before campaign play begins.
+The side that winds up as the fugitive force after Scenario Three may only draw upon these resources to
+repair and rearm, augmented only by whatever salvage they may chance upon the any scenarios. Any
+salvaged element (or element scrapped to add to the pools) will add the tonnages of remaining undamaged
+components to the appropriate pools. Damaged components broken down for scrap in this fashion add only
+half their tonnage to the pools; salvaged actuators and the ten heat sinks built into each fusion engine,
+however, are not counted for salvage.
+Note that while using this rule, the tonnage of components may not always add up to the exact tonnage of
+the element, may in fact exceed the mass of lighter elements while falling short of heavier ones. This is a
+tradeoff for the speed of abstracted system. If players agree, a more detailed system may be devised to
+accurately account for the fugitive unit's parts stockpile.
+
+                                                            7
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+Jeff's force is living on the run and has just suffered a severe pounding in the field. His most damaged
+`Mech is a VND-3L Vindicator. The Vindicator has lost its right torso and arm to an ammunition
+explosion, and has been breached in the center torso, where it has also taken an engine and gyro hit. Its
+armor is damaged in several sections. The breakdown of parts damaged or destroyed follows.
+
+    Component                            Destroyed       Remaining (Salvage)
+
+          Armor                       56 pts (3.5 tons)      88 pts (5.5 tons)
+
+Structural Components                   18 pts (1 ton)        57 pts (4 tons)
+               Internal Structure        1 (0.5 tons)               none
+                              CASE     3 arm (3 tons)
+                          Actuators    1 point (1 ton)   12 arm & leg (10 tons)
+                                Gyro   1 point (1 ton)       3 points (3 tons)
+                             Engine                          5 points (5 tons)
+                        Heat Sinks         none                 15 (5 tons)
+                         Jump Jets           none             4 jets (2 tons)
+                Cockpit Systems              none             3 slots (3 tons)
+
+   Energy Weapons                         1 (6 tons)                none
+                           ER PPC            none                1 (2 tons)
+
+           Medium Pulse Laser                none                1 (2 tons)
+
+    Missile Weapons                          none             2 slots (2 tons)
+          LRM 5                            16 tons               33.5 tons
+
+        Electronics
+         Sensors
+
+           Total:
+
+In addition to the full ton of lost LRM-5 ammunition, Jeff's Vindicator will require 3.5 tons of armor, 6.5 tons of
+structure, and 6 energy weapon tons to restore it. But if he scraps the `Mech, he will receive 5.5 tons in his
+armor pool, 22 tons in structure, 2 tons each to his energy weapon and missile weapon pools, and 2 tons of
+electronics. If Jeff's supplies are drastically low, he may decide to scrap the Vindicator for the sake of his
+other elements.
+
+The side which retains the 'Mech production facilities must still make repair rolls for its 'Mechs but does not
+
+have to keep track of what spares it uses (it has access to the whole facilities stores for this).
+
+                                                 8
+
+From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                         http://www.flames-of-vengence.co.uk
+
+
+                           3: Scenarios
+
+All of the scenarios use maps from a number of different FASA map sets but the one that is most important
+to have is Map Set 6 as this includes the additional sheet of Hexes to modify maps with. If you do not have
+this then please make markers up as needed when a scenario calls for one of these hex counters.
+In all of the diagrams showing how the maps are to be placed the word `Battletech' is always at the bottom,
+or southern, end of the map sheet. This is to allow you to get the maps correctly orientated to each other.
+The scenarios have been designed to be a generic as possible so that they can work with other forces apart
+from the ones that are shown as the historical ones so please feel free to try the games out with your own
+forces.
+Pre game setup:
+Each side should have chosen it's respective forces by now and before the first 3 scenarios are played each
+player must decide which forces are going to be deployed to which site to defend or attack it. You must
+assign at least 25% of your force to each site but how the rest is deployed is up to you.
+Write down in secret which forces you are going to use for each scenario and show this list to your opponent
+when you set up for the respective scenarios.
+Good luck and let the assault begin.
+
+                                                           9
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                   http://www.flames-of-vengence.co.uk
+
+
+                       3.1: Mech Factory
+
+Local flight control has just issued a warning that a previously friendly Dropship has deviated from its flight
+path and is heading into the no-fly zone around the Mech Factory and it's outlying support centres. You have
+just enough time to scramble into your `Mechs and vehicles when it starts raining `Mechs.
+
+Map Layout:
+
+Map1 Map2
+
+BATTLETECH BATTLETECH
+
+Map3 Map4
+
+BATTLETECH BATTLETECH
+
+Map1: Map Set #6 City (Downtown)
+Map2: Map Set #4 Large Lakes #1
+Map3: Map Set #3 Rolling Hills #2
+Map4: Map Set #3 Rolling Hills #1
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+Units from the Defending force that have already been decided on prior to the game defend the Mech
+Factory site. The Defenders may be set up anywhere on the boards, but may not start hidden.
+The Attacking forces (also decided on before the game) are making a combat drop into the site (see page 72
+of the current Battletech Master Rules).
+
+Special Rules:
+
+Any unit may retreat off of any board edge, but if they do so they count as removed from the game and may
+not re-enter it.
+
+Victory Conditions:
+
+The side that destroys their opponents `Mechs entirely or forces them to retreat off the board and leaves
+them in sole possession is the winner.
+
+Repair and Refit:
+
+None allowed until after Scenario 3
+
+                                                           10
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                3.2: Component Warehouse
+
+Local flight controls warning about a possible unfriendly Dropship has been proven correct and now it is up to
+you to stop them.
+
+Map Layout:
+
+Map1 Map2
+
+BATTLETECH BATTLETECH
+
+Map3 Map4
+
+BATTLETECH BATTLETECH
+
+Map1: Basic Map
+Map2: Map Set #6 City (Residential)
+Map3: Map Set #4 Large Lakes #2
+Map4: Map Set #5 Open Terrain #2
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+Units from the Defending force that have already been decided on prior to the game defend the Mech
+Factory site. The Defenders may be set up anywhere on the boards. Due to the quick warning from Flight
+Control upto 25% of the defending units (rounded up) may start the game hidden.
+The Attacking forces (also decided on before the game) are making a combat drop into the site (see page 72
+of the current Battletech Master Rules).
+
+Special Rules:
+
+Any unit may retreat off of any board edge, but if they do so they count as removed from the game and may
+not re-enter it.
+
+Victory Conditions:
+
+The side that destroys their opponents `Mechs entirely or forces them to retreat off the board and leaves
+them in sole possession is the winner.
+
+Repair and Refit:
+
+None allowed until after Scenario 3
+
+                                                           11
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                           3.3: Foundry
+
+With 2 sites already under attack you are in your `Mechs just waiting for the targets to start falling into your
+sights.
+
+Map Layout:
+
+Map1 Map2
+
+BATTLETECH BATTLETECH
+
+Map3 Map4
+
+BATTLETECH BATTLETECH
+
+Map1: Map Set #4 River Delta #2
+Map2: Map Set #6 City (Skyscraper)
+Map3: Map Set #4 River Delta #1
+Map4: Map Set #6 Open Terrain#1
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+Units from the Defending force that have already been decided on prior to the game defend the Mech
+Factory site. The Defenders may be set up anywhere on the boards. Due to the quick warning from Flight
+Control upto 40% of the defending units (rounded up) may start the game hidden.
+The Attacking forces (also decided on before the game) are making a combat drop into the site (see page 72
+of the current Battletech Master Rules).
+
+Special Rules:
+
+Any unit may retreat off of any board edge, but if they do so they count as removed from the game and may
+not re-enter it.
+
+Victory Conditions:
+
+The side that destroys their opponents `Mechs entirely or forces them to retreat off the board and leaves
+them in sole possession is the winner.
+
+Repair and Refit:
+
+Allowed
+
+                                                           12
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                    Repair and Refit Stage
+
+The terms used to describe the 2 forces must now change as well as Attacker and Defender are no longer
+truly accurate.
+The side that holds the most sites after the first 3 games will now be referred to as the `Winners' and the
+other side will be referred to as the `Losers'. This situation may change in the course of the next 4 scenarios,
+they are merely easy labels to use.
+If one side has managed to wipe out the other completely then stop the campaign right here, otherwise
+complete any R&R before continuing onto the next scenario.
+Before the next scenario the Winners side must detach at least one unit per site (there are 3 of them) as a
+guard. This unit must be capable of moving and shooting a weapon that can deal at least 5 points of
+damage. This would also be a good time to detach any badly damaged units that you cannot repair
+sufficiently.
+These units will not be needed until the last scenario.
+
+                                                           13
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                           3.4: Ambush
+
+The `Looser' has sent a coded signal from a previously unknown base that may have been a call for
+reinforcements. With this in mind you must send a scouting unit to investigate and report back on what they
+find.
+
+Map Layout:
+
+Map1 Map2 Map3 Map4
+
+BATTLETECH BATTLETECH
+                                           BATTLETECH BATTLETECH
+
+Map1: Map Set #6 Battleforce 2 Map
+Map2: Map Set #6 Box Canyon
+Map3: Map Set #2 Lake Area
+Map4: Map Set #2 River Valley
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+The `Winner' must send a scout force of no more than 33% of their available units (rounded up) in to check.
+All units chosen must have a minimum running speed of 5.
+The `Looser' must select an ambushing force of no more than 50% (rounded up) of their available units.
+
+Special Rules:
+
+The transmission came from hex 0809 on Map2 and this is where the scouting force is when they detect that
+it is a trap. All of the `Winners' scout force must be set up within 2 hexes of 0809 on Map2. They must try to
+retreat off of the East edge of the board (Map4) to escape.
+The `Looser' ambush force may be set up in hiding anywhere on the board except in Map2. Otherwise they
+enter the board from the West edge (Map1)
+
+Victory Conditions:
+
+If the ambush works and all of the scouts are destroyed/disabled then it is a victory for the `Looser'.
+If the whole scouting force gets off the board then it is a victory for the `Winner'.
+
+Anything else is a draw.
+
+Repair and Refit:
+
+Allowed
+
+                                                           14
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                    Repair and Refit Stage
+
+For each of the depots that the looser raided in Scenario Four you have the following supplies to add to your
+pools:
+Armour: 20
+Structural: 20
+Energy Weapons: 10
+Ballistic Weapons: 10
+Missile Weapons:10
+Electronics: 5
+Ammunition: 5 tons
+If you managed to raid none of the depots, tough.
+
+                                                           15
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                         3.5: Supply Raid
+
+After the ambush everyone is a bit jittery, best time for a supply raid I think.
+There are 4 Supply Depots in the area and they are being guarded quite heavily. The `Looser' has decided
+to launch a supply raid with the intention of either stealing the supplies or destroying them to deny the
+opponent access to them.
+
+Map Layout:
+
+Map1 Map2
+
+BATTLETECH BATTLETECH
+
+Map3 Map4
+
+BATTLETECH BATTLETECH
+
+Map1: Map Set #6 City (Suburbs)
+Map2: Map Set #6 City (Skyscraper)
+Map3: Map Set #6 City (Downtown)
+Map4: Map Set #6 City (Residential)
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+The depots are in 4 areas of a local industrial site and located at the following hexes. Map1 0204, Map2
+1216, Map3 0301 and Map4 0101. Each of these is as represented on the maps with the maximum structure
+points. If you have to use replacement Map Sheets each building should be represented by counters and
+counted as Level 1 Medium building with max structure points (see BMR page 50 for the values)
+
+Deployment:
+
+The `Winner' may allocate upto 8 units to defend this area. They may start the game hidden. Defenders can
+only retreat off of the North edge of the board.
+The `Looser' may assign as many units as they like to the raid but any unit that ends the game with a running
+speed of less than 6 will be unavailable for the next scenario. These units enter the board from the South
+edge during turn 1 of the game. They may also retreat this way if they need to.
+
+Special Rules:
+
+At the end of a turn if there are no defending units closer to a depot than attacking units and there are at
+least 3 attacking units within 2 hexes then that depot is considered to have been raided. Keep track of how
+many depots are raided or kept secure by each side, as you will need to know this in the next R&R stage.
+
+Victory Conditions:
+
+                                                           16
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+The side that destroys their opponents `Mechs entirely or forces them to retreat off the board and leaves
+them in sole possession is the winner; otherwise the game is a draw.
+
+Repair and Refit:
+
+Not allowed until after Scenario 6
+
+                                                           17
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                   http://www.flames-of-vengence.co.uk
+
+
+                           3.6: Payback
+
+By sheer chance the `Looser' base camp has been discovered along with the fact that a supply raid is going
+to happen. Not to tip anyone off the guards have been left where they are and the raid will be allowed to take
+place. Meanwhile the `Winner' is about to stage a raid of their own.
+
+Map Layout:
+
+Map1 Map2 Map3 Map4
+
+BATTLETECH BATTLETECH
+                                           BATTLETECH BATTLETECH
+
+Map1: Map Set #5 Large Mountain #1
+Map2: Map Set #5 Large Mountain #2
+Map3: Map Set #2 Mountain Lake
+Map4: Map Set #2 Scattered Woods
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+The `Looser' has all of the units not sent on the raid in a camp on Map3 and all units must set up within 3
+hexes of 0711. Any unit that went on the raid and that had a running speed of 6 or more is also used and
+will be allowed to make 2 run movements in from the East board edge (Map4) before the game starts.
+The `Winner' may use any units they have except the ones used to guard the depots. These units enter the
+board from the East edge during turn 1 of the game and may only retreat off of this edge.
+
+Victory Conditions:
+
+The `Looser' must get as many units off of the West edge of the board (Map1) as possible.
+If the `Looser' manages to either drive off the `Winners' units or retreats at least 66% (rounded up) of their
+starting units off the board they win.
+If the `Winner' destroys/disables all of the `Loosers' units on the board then they win.
+Anything else is a draw.
+
+Repair and Refit:
+
+Allowed
+
+                                                           18
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                    Repair and Refit Stage
+
+This is the last chance you have to repair and refit before the final battle.
+You must now make a decision, either call it a day and request a Dropship to pull you out (in which case run
+scenario 7a) or do you think that you have enough strength to take out the `Winners' remaining forces (in
+which case run scenario 7b). The choice is yours, and so are the consequences.
+
+                                                           19
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                           3.7a: Escape
+
+The `Looser' has requested a Dropship to evacuate them and is pulling out as fast as they can. The `Winner'
+has discovered this and is trying to hunt down the remaining `Looser' units before they get within the
+covering fire of the Dropship sent to retrieve them.
+
+Map Layout:
+
+Map1
+
+BATTLETECH
+
+Map2
+
+BATTLETECH
+
+Map3
+
+BATTLETECH
+
+Map4
+
+BATTLETECH
+
+Map1: Map Set #3 Desert Mountain #1
+Map2: Map Set #3 Desert Sinkhole #2
+Map3: Map Set #3 Desert Mountain #2
+Map4: Map Set #3 Desert Sinkhole #1
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+The `Looser' must use all remaining units in this game. These units must retreat off the south edge of the
+board (Map4). The `Looser' has 3 turns in which to move their units before the `Winners' units enter the
+game.
+The `Winner' may take as many of their surviving units as they like.
+Both sides enter the board from the North Edge (Map1).
+
+                                                           20
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+Special Rules:
+
+The `Winners' units may not enter Map 4 as this is in range of the DropShips guns.
+
+Victory Conditions:
+
+If the whole retreating force gets off the board then it is a victory for the `Looser'.
+If the whole retreating force is destroyed/disabled then it is a victory for the `Winner'.
+Anything else is a draw.
+
+                                                           21
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk
+
+
+                      3.7b: All or Nothing
+
+This is it. The big push. One massive attack to defeat the enemy.
+
+Map Layout:
+
+Map1 Map2
+
+BATTLETECH BATTLETECH
+
+Map1: Battleforce Map*
+Map2: Battleforce Map*
+* This is one map. If you do not have it then any replacement should be
+If you do not have some or all of these maps then please replace them with ones as close as possible.
+
+Deployment:
+
+The `Winner' must use all the units they have left. The `Winner' may hide any unit.
+The `Looser' may use any of their remaining units they choose to. The `Loosers' units enter the board from
+the South edge (Map1 or Map2)
+
+Victory Conditions:
+
+The last one standing wins.
+
+                                                           22
+
+               From Out Of The Periphery was produced by the Flames Of Vengence Chapter of MechForce UK for MechForce UK.
+
+                                    http://www.flames-of-vengence.co.uk

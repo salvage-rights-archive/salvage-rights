@@ -1,0 +1,296 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/lgs1a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_lgs1a_zip_20261218.zip
+TITLE: lgs1a.zip
+
+ZIP archive with 1 entries:
+  lgs1a.txt (6588 bytes)
+
+--- Preview: lgs1a.txt ---
+
+
+LGS-1A LONG SHOT
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass: 100 Tons
+
+Chassis: HildCo Type V
+
+Power Plant: 300 Vlar XL
+
+Cruising Speed: 32.2 kph
+
+Maximum Speed:  52.5 kph
+
+Jump Jets: None
+
+ Jump Capacity: None
+
+Armour: Kallon Royal Star
+
+Armament:
+
+ 2 Zeus Slingshot Gauss Rifles
+
+ 2 Voelkers Parasol Anti-Missile Systems
+
+ 2 Johnston High Speed Long Range PPC's
+
+ 2 Photech 806c Medium Lasers
+
+ 5 Exostar Small Lasers
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: Opus III High Beam
+
+Targeting and Tracking System: Garret T11b
+
+
+
+MECH DATA
+
+
+
+Type: LGS-1A Long Shot                                       Tons
+
+Tonnage:                                                      100
+
+Internal Structure:                                            10
+
+Engine:  300 Vlar XL                                          9.5
+
+ Walking MPs: 3
+
+ Running MPs: 5
+
+ Jumping MPs: 0
+
+Total Heat Sinks: 14 DHS [28]                                   4
+
+Gyro:                                                           3
+
+Cockpit:                                                        3
+
+Armor Factor: 240                                              15
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          31                28
+
+Rear Center Torso:                            21
+
+      Rt/Lt Torso:          21                22
+
+ Rear Rt/Lt Torso:                            12
+
+        Rt/Lt Arm:          17                26
+
+        Rt/Lt Leg:          21                31
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+
+
+Gauss Rifle       RT    1    15   2   1-7   8-15 16-22     7     15
+
+Ammo (Gauss) 16   RT                                       2      2
+
+Gauss Rifle       LT    1    15   2   1-7   8-15 16-22     7     15
+
+Ammo (Gauss) 16   LT                                       2      2
+
+ER PPC            RA   15    10       1-7   8-15 16-22     3      7
+
+ER PPC            LA   15    10       1-7   8-15 16-22     3      7
+
+Med Laser         CT    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         CT    3     5       1-3   4-6   7-9      1      1
+
+Sm Laser           H    1     3        1     2     3       1     .5
+
+Sm Laser          RL    1     3        1     2     3       1     .5
+
+Sm Laser          RL(R) 1     3        1     2     3       1     .5
+
+Sm Laser          LL    1     3        1     2     3       1     .5
+
+Sm Laser          LL(R) 1     3        1     2     3       1     .5
+
+Anti-Missile Sys  RA    1                                  1     .5
+
+Ammo (AMS) 12     RA                                       1      1
+
+Anti-Missile Sys  LA    1                                  1     .5
+
+Ammo (AMS) 12     LA                                       1      1
+
+
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Actuator
+
+   4 Hand Actuator            4 Sm Laser            4 Hand Actuator
+
+   5 Anti-Missile System      5 Sensors             5 Anti-Missile System
+
+   6 Ammo (AMS) 12            6 Life Support        6 Ammo (AMS) 12
+
+
+
+   1 DHS                                            1 DHS
+
+   2  "                                             2  "
+
+2  3  "                                          2  3  "
+
+   4 ER PPC                                         4 ER PPC
+
+   5  "  "                                          5  "  "
+
+   6  "  "                                          6  "  "
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Gauss Rifle              1 Engine              1 Gauss Rifle
+
+   2   "     "                2 Engine              2   "     "
+
+1  3   "     "             1  3 Engine           1  3   "     "
+
+   4   "     "                4 Gyro                4   "     "
+
+   5   "     "                5 Gyro                5   "     "
+
+   6   "     "                6 Gyro                6   "     "
+
+
+
+   1   "     "                1 Gyro                1   "     "
+
+   2 Ammo (Gauss) 8           2 Engine              2 Ammo (Gauss) 8
+
+2  3 Ammo (Gauss) 8        2  3 Engine           2  3 Ammo (Gauss) 8
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 Med Laser           5  "  "
+
+   6  "  "                    6 Med Laser           6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Sm Laser                                       5 Sm Laser
+
+   6 Sm Laser(R)                                    6 Sm Laser(R)
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO                         OOOO
+
+SENSOR HITS  OO
+
+
+
+The LGS-1A Long Shot was designed to be a heavy Fire Support 'Mech.
+
+To acomplish this mission the LGS-1A mounts two of the awesome Zeus
+
+Slingshot Gauss Rifles and two Johnston High Speed ER PPC's.  For
+
+close in defence, should it become nessesary, the LGS-1A has two
+
+Photech 806c Medium Lasers for Anti-'Mech work and 5 Exostar Small
+
+Lasers, two of which fire into the rear arc, for Anti-Vechilar and
+
+Anti-Infanty work.  To help eliminate the threat of enemy missile
+
+attack 2 Voelkers Parasol Anti-Missile Systems have been placed on
+
+the LGS-1A's shoulders.
+
+
+
+Although only limited field testing has been done with this design
+
+reports have been favorable.  Most complants center around the 'Mech
+
+low speed and the heat problems when firing both ER PPC's at the
+
+same time.
+
+
+
+One of the most liked features has been the relatively large
+
+supply of ammo for the Gauss Rifles, which should be enough to see
+
+a 'MechWarrior through a fairly long battle, although a series of
+
+battles with no resupply may leave the 'MechWarrior in dire straits.
+
+The other most liked feature is the large amount of armor that the
+
+LGS-1A has, especially on the legs and rear.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

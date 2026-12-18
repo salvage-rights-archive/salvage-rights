@@ -1,0 +1,72 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/n4a_nate.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_n4a_nate_zip_20261218.zip
+TITLE: n4a_nate.zip
+
+ZIP archive with 1 entries:
+  n4a_nate.txt (2092 bytes)
+
+--- Preview: n4a_nate.txt ---
+                          BattleMech Technical Readout
+
+N4A Nate
+
+Mass: 30 tons
+Chassis: Standard
+Power Plant: Vlar 300 XL
+Cruising Speed: 108.0 km/h
+Maximum Speed: 162.0 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 6
+Far and Away, April 1990.
+Armless mech (not by Maximum tech Rules); armor 0 on
+arms, illegal by 4 points on each rear side torso. AMS, 2
+tons of AMS ammo, and MPL all fit in CT; perhaps a
+pre-MaxTech Compact Gyro? MASC split between LL and
+RL.
+
+Type: N4A Nate
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 30
+
+Equipment                                                Mass
+Internal Structure:                                       3.0
+Engine:               300 XL                              9.5
+   Walking MP:         10
+   Running MP:         15 [20]
+   Jumping MP:          0
+Heat Sinks:            10                                 0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:          99  FF                             5.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            10               14
+   Center Torso (Rear):                       5
+   R/L Torso:                7               13
+   R/L Torso (Rear):                          5
+   R/L Leg:                  7               13
+
+  BV : 462   Cost : 5955040
+Weapons and Ammo          Location   Critical   Heat     Mass
+MASC                          RL         1        0       1.0
+MASC                          LL         1        0       1.0
+Medium Pulse Laser            CT         1        4       2.0
+Anti-Missile System           CT         1        1       0.5
+@Anti-Missile System (24)     CT         2        0       2.0
+*** ACTUATORS RA RH LA LH 
+*** FF RA1 RA1 RA1 RA1 RA1 RA1 RA1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 
+ 
+*** END
+
+

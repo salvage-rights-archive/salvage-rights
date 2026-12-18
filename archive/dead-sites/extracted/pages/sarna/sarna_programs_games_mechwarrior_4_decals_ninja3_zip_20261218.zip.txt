@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/ninja3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_ninja3_zip_20261218.zip
+TITLE: ninja3.zip
+
+ZIP archive with 15 entries:
+  control_##000b5839.tga (4114 bytes)
+  direct_##0008d997.tga (4114 bytes)
+  mario.tga (4114 bytes)
+  mech33_##00060a7c.tga (4114 bytes)
+  mech34_##0004fe89.tga (4114 bytes)
+  mech35_##00083e60.tga (4114 bytes)
+  mech36_##0004fe89.tga (4114 bytes)
+  mech37_##00060a7c.tga (4114 bytes)
+  mech38_##0004fe89.tga (4114 bytes)
+  pirates1_##0008114e.tga (4114 bytes)
+  pirates2_##0008114e.tga (4114 bytes)
+  pirates3_##0008114e.tga (4114 bytes)
+  pirates4_##0008114e.tga (4114 bytes)
+  pirates5_##0008114e.tga (4114 bytes)
+  sonic.tga (4114 bytes)

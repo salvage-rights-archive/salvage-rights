@@ -1,0 +1,150 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/btech-mw-list.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_btech_mw_list_zip_20261218.zip
+TITLE: btech-mw-list.zip
+
+ZIP archive with 1 entries:
+  btech-mw-list.txt (10629 bytes)
+
+--- Preview: btech-mw-list.txt ---
+==============================================================================
+
+Battletech: Mechwarrior                                               01/26/98
+
+==============================================================================
+
+List by Stephen D'Angelo (dangelo@crystalkeep.com)
+
+Abilities:
+  a#  = Alpha Strike: +# attack
+  c   = C3
+  e   = ECM
+  i   = antI-missile
+  j   = Jump (+1 initiative, -1 attack)
+  m#  = Missile #
+  n   = NARC
+  o## = Overheat #: +# attack
+  p   = Armor Piercing
+  x   = Other ability
+  A   = Artillery
+  U   = Unique
+
+Houses:
+  I_ = Inner Sphere           C_ = Clan
+  ID = Davion                 CB = Ghost Bear
+  II = St. Ives               CF = Jade Falcon
+  IK = Kurita                 CJ = Smoke Jaguar
+  IL = Liao                   CW = Wolf
+  IM = Marik
+  IR = Rasalhague
+  IS = Steiner
+  IW = Wolf's Dragoons
+
+Boosters contain: 10 commons, 4 uncommons, 1 rare.
+
+Rarities:
+    R = Rare          = 36 cards
+    U = Uncommon      = 36 cards
+    C = Common        = 36 cards
+                        --
+                 Total 108 cards
+
+------------------------------------------------------------------------------
+'MECHS
+------------------------------------------------------------------------------
+
+                Name                        Cost        S At/Ar/St Abil  House
+                --------------------------- ----------- - -------- ----- -----
+_____ _____  R  Black Lanner Prime           7+3A+3M+3T F  4/ 1/ 7 eo22  C_
+_____ _____  R  Cauldron-Born A             10+3M       M  4/ 2/ 7 xa2o66 CJ
+_____ _____  R  Falconer (FLC-8R)            7+3M+3T    M  4/ 2/ 8 jxo22 ID
+_____ _____  R  Gallowglas (GAL-1GLS)        5+2M+2T    S  4/ 2/ 8 jxo11 I_
+_____ _____  R  Hitman (HM-1)                2+2A+1T    F  2/ 0/ 4 e     IK
+_____ _____  R  Komodo (KIM-2)               6+3A+3M+3T M  6/ 1/ 5 jie   IK
+_____ _____  R  Night Gyr A                 12+4A+4L+4M S 10/ 2/ 9 ja3   CF/CJ
+_____ _____  R  Owens (OW-1D)                3+2A+2T    F  1/ 0/ 6 jcn   IK
+_____ _____  R  Piranha                      2+2A+2M    F  2/ 0/ 3 xpa1  C_
+_____ _____  R  Prometheus (Dire Wolf)      20          S 10/ 4/11 xUa2o46 IS
+_____ _____  R  Turkina C                   12          S  8/ 3/11 jpxa2 CF
+
+_____ _____  U  Avatar (AV1-OC)              5+1T       S  2/ 2/ 8 cm1o11 IK
+_____ _____  U  Cerberus (MR-V2)             9+3L       S  8/ 3/ 7 ix    I_
+_____ _____  U  Daikyu (DAI-01)              6+2M       M  4/ 2/ 8 xa1   IK
+_____ _____  U  Firestarter (FS9-OD)         4+2A+1T    M  2/ 1/ 6 jecx  I_
+_____ _____  U  Linebacker A                 7+1A+1M+1T M  4/ 2/ 8 m1o32 CW
+_____ _____  U  Naga A                       9          M  6/ 2/ 5 xAo22 CW
+_____ _____  U  Naga D                       8+3A+3L    M  7/ 2/ 5 xA    CW
+_____ _____  U  Naginata (NG-C3A)            7+1A+1T    S  0/ 3/ 9 cm4   IK
+_____ _____  U  Nobori-Nin A                 6+4A+4T    M  6/ 1/ 7 j     C_
+_____ _____  U  Phantom A                    5+2A+3M+3T F  4/ 1/ 5 x     CW
+_____ _____  U  Phantom B                    4+1A+1M+1T F  3/ 1/ 5 x     CW
+_____ _____  U  Pouncer A                    6+3A+2M    M  3/ 1/ 5 jm2o22 CW
+_____ _____  U  Rakshasa (MDG-1A)            7+3M       M  2/ 2/ 9 m2o32 I_
+_____ _____  U  Turkina A                   11+5A+5M    S  5/ 3/11 jxm3  CF
+
+_____ _____  C  Blackjack (BJ2-OB)           4          S  2/ 1/ 7 jcx   I_
+_____ _____  C  Daimyo (DMO-1K)              4+1M       M  4/ 1/ 6 x     IK
+_____ _____  C  Falcon Hawk (FNKH-9K1A)      2+2M       M  3/ 0/ 6       I_
+_____ _____  C  Fireball (ALM-7D)            0+1A+1M    F  1/ 0/ 3 x     ID/IS
+_____ _____  C  Galahad (Glass Spider)       4+1A+2M+1T S  4/ 2/ 8 x     C_
+_____ _____  C  Grendel Prime                7+1A+2M+2T F  5/ 1/ 6 jo22  C_
+_____ _____  C  Hunchback IIC                6+1M       S  5/ 1/ 4 ja5   C_
+_____ _____  C  Jenner IIC                   3+2M       F  3/ 0/ 3 jx    C_
+_____ _____  C  Night Gyr B                  6+3A+2M    S  5/ 2/ 9 jx    CF/CJ
+_____ _____  C  Owens (OW-1)                 2+2A+1T    F  1/ 0/ 6 jc    I_
+_____ _____  C  Peregrine (Horned Owl)       4+1M       M  5/ 0/ 5 j     C_
+_____ _____  C  Pouncer B                    5+1A+2M    M  4/ 1/ 5 jxo22 CW
+_____ _____  C  Sunder (SD1-OB)              6+3A+3M+3T S  3/ 3/10 cm1   IK
+_____ _____  C  Supernova                   10+4A+4M+4T S  7/ 3/ 9 jxo53 C_
+_____ _____  C  Watchman (WTC-4M)            2+1A       M  2/ 1/ 6 j     ID
+_____ _____  C  Wraith (TR1)                 4+3A+2T    F  3/ 1/ 7 j     IL/IM
+
+
+------------------------------------------------------------------------------
+COMMAND
+------------------------------------------------------------------------------
+
+                Name                             Type      Cost    A/S U House
+                -------------------------------- --------- ------- --- - -----
+_____ _____  R  Contract with Hansen's Roughriders   Merc  5+6P    2/4 U I_
+_____ _____  R  Financial Collapse               -         1+5P     -  - __
+_____ _____  R  Headhunter                       Pilot     1+3T     -  - __
+_____ _____  R  Hidden Location                  Enhancmnt 1+2T     -  - __
+_____ _____  R  Kai, Champion of Solaris         Pilot     6+4T     -  U ID/II
+_____ _____  R  Katherine Steiner-Davion         -         3+5P    4/3 U IS
+_____ _____  R  Khan Natasha Kerensky            -         3+4P    3/3 U CW
+_____ _____  R  MedEvac Team                     -         1+2L    3/1 - I_
+_____ _____  R  Phelan Ward                      Pilot     3+4P+4T  -  U CW
+_____ _____  R  Prince Victor Steiner-Davion     Pilot     6+4T     -  U ID
+_____ _____  R  The Remembrance                  -         1+3P+3T  -  - C_
+_____ _____  R  Ristar MechWarrior               Pilot     1+4T     -  - C_
+_____ _____  R  Severed Supply Lines             -         1+5P     -  - __
+_____ _____  R  Shin Yodama                      Pilot     2+3L+3T  -  U IK
+_____ _____  R  Simone Devon                     -         2+3P+2T 4/2 U II
+_____ _____  R  Solaris Games Veteran            Pilot     3+4T     -  U I_
+_____ _____  R  St. Ives Salvage Crew            -         3+3L+3P 4/2 - II
+_____ _____  R  Support from Home                -         4+5P    2/4 - __
+_____ _____  R  Thunder LRMs                     Enhancmnt 1+2M+2T  -  - __
+_____ _____  R  Tyra Miraborg                    -         3+4M+3P 4/1 U IR
+_____ _____  R  Wolfgang Hansen                  Mercenary 2+4T    4/3 U I_
+
+_____ _____  U  Airstrikes Close to Home         -         2+6P     -  - IR
+_____ _____  U  Corridor of Fire                 -         4+3M+5P  -  - I_
+_____ _____  U  Creative Terraforming            -         1+4P     -  - __
+_____ _____  U  Crusader Faction                 Faction   3+4P    3/6 - C_
+_____ _____  U  Defection                        Subtrfuge 0+5P     -  - __
+_____ _____  U  Inferno Missile Retrofit         Enhancmnt 1+3M     -  - __
+_____ _____  U  Loremaster                       -         0+5P    2/5 - C_
+_____ _____  U  Merchant Caste                   Faction   1+4L    3/6 - C_
+_____ _____  U  OmniMech-Pod Cache               -         3+3A+3L 3/3 - __
+_____ _____  U  Scientist Caste                  Faction   1+2M    3/3 - C_
+_____ _____  U  Single Combat                    -         3+5T    1/5 - __
+_____ _____  U  St. Ives Operations Officer      -         0+4P    4/2 - II
+_____ _____  U  Technician Caste                 Faction   0+4A    3/6 - C_
+_____ _____  U  Time Bomb                        -         1+5M    5/3 - __
+_____ _____  U  Unnamed Sources                  Subtrfuge 2+6P     -  - __
+_____ _____  U  Warden Faction                   Faction   4+6P    3/6 - C_
+_____ _____  U  Warrior Caste                    Faction   1+4T    3/6 - C_
+_____ _____  U  Work Stoppage                    -         3+6P    3/2 - II
+
+_____ _____  C  C3 Retrof

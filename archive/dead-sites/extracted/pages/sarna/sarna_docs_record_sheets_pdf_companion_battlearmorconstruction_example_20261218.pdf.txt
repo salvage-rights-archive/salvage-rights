@@ -1,0 +1,83 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/companion_battlearmorconstruction_example.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_companion_battlearmorconstruction_example_20261218.pdf
+TITLE: companion_battlearmorconstruction_example.pdf
+
+BATTLE ARMOR CONSTRUCTION WORKSHEET (Filled Out)
+
+Type:          Elemental                Tech Base: Inner Sphere Clan
+
+                                        Mass Loc Weapon AP STR DEX REF Size Move Cost
+
+                                        (Kg)            Slots                              (C-Bills)
+
+Config:             Humanoid
+
+                    Quad
+
+Chassis Type: PA(L)               Light 250 RA/ 3/3/4          +1 +4             -1    -1  0 200,000
+
+                    Medium Heavy               LA/
+
+                    Assault                    Body
+
+Movement
+
+Ground:        1MP                      0                                                  0
+
+Jump:          3MP                      150                                                Jump 300,000
+
+UMU:           0MP
+
+VTOL:          0MP
+
+Manipulators
+
+RA:            None                     0      RA
+
+LA:            Battle Claw              15 LA                  +1            -1            10,000
+
+Armor
+
+Type:          Standard                 250                                                100,000
+
+Points:        10
+
+M/B/E/X:       9/8/8/8
+
+Clan Technology Modifier (+10%)                                                            6,100
+
+Weapons
+
+Modular Weapon Mount                    10 RA           1
+
+SRM2                                    70 Body         2                                  -1 10,000
+
+Detachable Missile Pack                 10                                       (+1)      (+1) 5,000
+
+Ammo (SRM2) 2                           40 Body         1
+
+Anti-Personnel Weapon Mount             5      LA       1                                  500
+
+Modular Anti-Mech Weapons               200 RA          2
+
+Support Laser (200kg, 1 Slot) or                                                           Var.
+
+Support Machine Gun (100kg, 1 Slot) or
+
+Heavy Flamer (150kg, 1 Slot)
+
+Equipment
+
+Elective Modifiers
+
+Totals     9/8/8/8 (BattleTech 10+1)    1,000  RA/      3/3/1  2 +4          -1 -1(0) -1 -1/-2/-3 687,250
+                                                LA/                                                        (0)
+                                               Body
+                                                                                                         Jump
+
+Mechanized Battle Armor:                Swarm Attacks:         Leg Attacks:
+
+Notes: Movement -1/-2/-3 and REF -1 until SRM2 jettisoned
+
+Permission given to photocopy. �2003 WizKids, LLC. Classic BattleTech and Classic BattleTech RPG are Trademarks and/or Registered Trademarks of WizKids, LLC. All Rights Reserved.

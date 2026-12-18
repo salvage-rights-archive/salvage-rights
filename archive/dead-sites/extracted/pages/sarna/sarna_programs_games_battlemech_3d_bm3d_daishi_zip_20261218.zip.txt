@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battlemech_3d/bm3d_daishi.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battlemech_3d_bm3d_daishi_zip_20261218.zip
+TITLE: bm3d_daishi.zip
+
+ZIP archive with 8 entries:
+  Daishi.max (1376768 bytes)
+  Daishi_walk1.max (1378816 bytes)
+  Daishi_walk3.max (1394688 bytes)
+  CRUISER2.GIF (30850 bytes)
+  ksr2.bmp (3126 bytes)
+  scheibe.bmp (246 bytes)
+  Tarnblau.bmp (3126 bytes)
+  unwegsam.bmp (12342 bytes)

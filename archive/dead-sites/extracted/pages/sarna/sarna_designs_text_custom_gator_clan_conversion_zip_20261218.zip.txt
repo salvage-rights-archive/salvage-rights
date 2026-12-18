@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/gator_clan_conversion.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_gator_clan_conversion_zip_20261218.zip
+TITLE: gator_clan_conversion.zip
+
+ZIP archive with 1 entries:
+  gator_clan_conversion.txt (2302 bytes)
+
+--- Preview: gator_clan_conversion.txt ---
+                          BattleMech Technical Readout
+
+Gator (Clan Conversion)
+
+Mass: 85 tons
+Chassis: Endo Steel
+Power Plant: VOX 340 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #9
+
+Type: Gator (Clan Conversion)
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 85
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.5
+Engine:               340 XL                             13.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            13 [26]                            3
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         264                                16.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            27               46
+   Center Torso (Rear):                       8
+   R/L Torso:               18               30
+   R/L Torso (Rear):                          6
+   R/L Arm:                 14               28
+   R/L Leg:                 18               36
+
+  BV : 2107   Cost : 21316564
+Weapons and Ammo          Location   Critical   Heat     Mass
+Gauss Rifle               *   RA         6        1      12.0
+@Gauss Rifle (16)         *   RA         2        0       2.0
+LRM-15                    *   RT         2        5       3.5
+LRM-15                    *   RT         2        5       3.5
+LRM-15                    *   CT         2        5       3.5
+LRM-15                    *   LT         2        5       3.5
+LRM-15                    *   LT         2        5       3.5
+@LRM-15 (32)              *   LT         4        0       4.0
+@LRM-15 (32)              *   RT         4        0       4.0
+CASE                          RT         1        0       0.5
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA LA LH 
+*** ES H1 RA1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 RL1 RL1 LL1 LL1 
+ 
+*** END
+
+

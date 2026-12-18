@@ -1,0 +1,175 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/muscatech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_muscatech_zip_20261218.zip
+TITLE: muscatech.zip
+
+ZIP archive with 12 entries:
+  muscatech/MuscaTech_-_Gundam_To_Btech_Conversion_Items.txt (10499 bytes)
+  muscatech/MuscaTech_-_Home_Rules.txt (8211 bytes)
+  muscatech/MuscaTech_-_Hover-Tank_Mech_(HTM).txt (5356 bytes)
+  muscatech/MuscaTech_-_Mech_Rifles.txt (7291 bytes)
+  muscatech/MuscaTech_-_MMC_Alternate_Missile_System.txt (5791 bytes)
+  muscatech/MuscaTech_-_MUSCAtech_New_Equipment.txt (3509 bytes)
+  muscatech/MuscaTech_-_New_InnerSphere_Equiptment.txt (10839 bytes)
+  muscatech/MuscaTech_-_New_Weapons_README.txt (1524 bytes)
+  muscatech/MuscaTech_-_Rules_README.txt (1562 bytes)
+  muscatech/MuscaTech_-_Shield_Rules.txt (3584 bytes)
+  muscatech/MuscaTech_-_Submarine_and_Anti-Submarine_Weapons.txt (15910 bytes)
+  muscatech/ (0 bytes)
+
+--- Preview: muscatech/MuscaTech_-_Gundam_To_Btech_Conversion_Items.txt ---
+
+                     Gundam To Btech Conversion Items
+
+
+Beam Sabres:
+
+   Beam sabres are special modifications of MLs that allow 
+them to project a powerful, short cutting beam. A beam sabre 
+is treated as a hatchet-type melee weapon, and does the same 
+damage as a standard hatchet for that mech. However, all beam 
+sabres weigh 1 ton, and take up 1 crit, substantial savings 
+for mechs heavier than 15tons. Beam sabres produce 15pts heat 
+for every round activated, however. Beam sabres may not parry 
+other weapons. Beam sabres must be used in a hand actuator, 
+though they may be carried in another location. A roll of '2' 
+on the to-hit number for a beam sabre attack burns out its 
+sensitive electronics and renders it non-functional for the 
+rest of the game.
+
+Beam Bayonet:
+
+    Mechs utilizing MUSCATech Rifle Rules may mount a Beam 
+Sabre on their rifle. This sabre takes up the same amount of 
+space and tonnage as a standard sabre, and functions exactly 
+the same except that the hand actuator carrying the rifle 
+does not need to remove the rifle before engaging the sabre. 
+Instead, the sabre takes up space and weight in the rifle 
+itself, and may thereby be activated while _attached_ to the 
+rifle. The rifle may not fire while the beam bayonet is 
+active. The beam bayonet functions in all other respects as a 
+beam sabre.
+ 
+  Hover Feet:
+   
+   Designed to help get large, slow mechs out of difficult 
+situations, convey strategic troops across water and/or 
+swamplands, and to deploy medium-sized mechs into combat 
+rapidly, a special modification of hoverjet technology has 
+been refitted for mech use. A mech hover-foot unit is 
+basically a pair of stripped down 2-ton hovercraft that are 
+installed in place of the mech's own feet, taking up the two 
+critical locations in both legs per MUSCATech hidden unit 
+rules. One of these crits in each leg is designated 'engine', 
+and the other is designated 'hoverfan'.
+   Each of these hovercraft are equipped with a 110XL engine, 
+which, along with the hovercraft's own movement bonuses, give 
+it an effective engine rating of 150. A pair of these, 
+therefore, give the mech using them an effective engine 
+rating of 300. Therefore, a 60 ton mech utilizing hover-feet 
+may cruise at a speed of 5 while the jets are in use. 
+   When the jets are not in use, a mech may move normally 
+according to its own engine rating. When the jets are 
+declared engaged at the start of a movement phase, the mech 
+may now move with its newly calculated speeds with some new 
+restrictions. Like the hovercrafts they utilize, mechs in 
+hover mode may not pass through wooded hexes, though they may 
+pass over water unimpeded. Due to the lack of control fans, 
+unfortunately, mechs in hover-mode may make only one facing 
+change without penalty. After that, the mech must make a 
+piloting roll with a modifier of +1 for every facing change 
+made over the first. Failed piloting rolls send the mech into 
+a skid per Battletech skidding rules.
+    A mech with hoverfeet takes external leg hits normally. 
+Internal hits to the hoverfan disable the entire hoverfoot 
+system, while an internal hit to either hoverfoot engine 
+disables the entire system while generating +5 heat into the 
+mech every round, per hover engine hit.
+  Other than by increasing the piloting roll for facing 
+change, destroyed leg actuators do not affect hover feet. A 
+completely destroyed leg, however, disables the entire 
+hoverfoot system. 
+   A mech using hoverfeet produces 3 points of heat, and has 
+a +2 to hit modifier, as if it were running.
+   Due to the nature of hovercraft, a mech with jump jets may 
+use them to boost the speed of the mech while in hoverfoot-
+mode. For example, a 50 ton mech with 5-8-5 movement and with 
+hoverfeet may fire its jump jets during hover-jetting, 
+resulting in a new speed of 6+5=11 hexes. This will produce 
+3(hover) + 5(JJ) = 8pts of heat. 
+    Hoverfeet are incompatible with triple-strength Mynomers 
+or MASC. Mechs with Hoverfeet may not kick other mechs.  
+
+  Core Fighters:
+
+   The core fighter system allows a mech, during critical 
+emergencies, to eject its cockpit sections and engine block 
+in the form of a transformable aerospace fighter. This 
+fighter occupies all the engine locations inside the mech, as 
+well as the cockpit location (which will become the fighter's 
+own cockpit), and therefore, by MUSCATech hidden unit rules, 
+must be at least 7 tons in mass. 
+   To use the Core Fighter, the engine locations of the mech 
+must be undamaged. At the start of a movement phase, the 
+player will announce the ejection of the core fighter, which 
+may use half its MP that turn to escape on the standard AT 
+board. To eject the fighter, the mech separates at the waist 
+and must be returned to a repair/factory site to be re-
+attached to its core fighter.
+   A core fighter must be equipped with fuel to operate, and 
+this fuel is stored in one of the CT locations first, though 
+if more than two tons of fuel are stored, they may be moved 
+to the side torsos. Weapons (but not bombs) may be attached 
+to the fighter, and these are listed and take up space in the 
+mech like any other hidden unit item. Ex., a core fighter 
+carrying a Large Laser must allocate 5 tons and _5_ criticals 
+to it, per MUSCATech hidden unit rules. Armor need not have 
+slots specifically allocated to it. 
+   XL engines are compatible with Core Fighters. Such 
+fighters must, of course, weigh at least 12tons. If a core 
+fighter weighs less than the number of crit spaces allocated 
+to engine/fuel/weapons/cockpit (which can easily happen with 
+XL engines), it still takes up the volume dedicated to its 
+separate items. If the fighter weighs MORE than is allocated 
+slots, it must designate extra slots in the side torsos as 
+Core Fighter equipment locations. In most cases, one of the 
+sensor locations, and both life support locations may be 
+pulled out of the head along with the cockpit if extra crit 
+locations are necessary. This places an upper bound on the 
+weight of a Core Fighter at 36 tons. 
+   A core fighter's speed is calculated as normal for the 
+engine that it is made of. A hit on any core fighter labeled 
+locations automatically disables the entire fighter. A hit on 
+the CF's fuel detonates it, doing as many points of damage as 
+there are fuel points stored in that location. Fuel may be 
+dumped out of the mech per standard Ammunition Dumping rules.
+   When in ASF mode, use a standard ASF sheet for the CFs 
+stats. Weapons may be placed anywhere, though weapons carried 
+in the mech's torso locations usually appear on the CF's 
+wings. For all purposes, treat this ASF as a standard ASF.
+   Do to the variable mass of engines, as well as the 
+different spacial requirements of mechs, a Core Fighter must 
+be designed specifically for the mech it will be inside of. 
+
+
+  Jump Packs:
+
+  Mechs that cannot afford the tonnage and space for jump 
+jets that may only be used to 'bail out' of a situation may 
+instead mount detachable jump-packs on their side torsos. 
+Only one of these packs may be mounted per mech, occupying 
+one ton and taking up a critical in both side torsos. Upon 
+activation, a jump pack provides 300pts of thrust for one 
+turn to the mech. For example, such a jump pack would allow a 
+30ton mech to jump 10 hexes, or a 100ton mech to jump 3.
+  A jump pack must be refueled after a battle before it may 
+be reused. The jump pack is mounted under the mech's armor 
+during standard operations. A critical hit to an unused Jump 
+Pack location results in a 10pt explosion in that section. 
+Jump packs may be jettisoned per ammo dumping rules.  
+   
+   Funnel Drones:
+
+   A funnel drone is nothing more that a hidden, remotely 
+piloted VTOL that a mech may carry for rapid fire support and 
+scouting operations. A standard Funnel is a missile-shap

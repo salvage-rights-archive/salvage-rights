@@ -1,0 +1,368 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/mechworks_file_format.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_mechworks_file_format_zip_20261218.zip
+TITLE: mechworks_file_format.zip
+
+ZIP archive with 1 entries:
+  mechworks file format.txt (9393 bytes)
+
+--- Preview: mechworks file format.txt ---
+Mechworks v1.1 File Format - Decoded by J. Ozubko
+*************************************************
+
+The following file describes the offset's of a mechworks
+mech data file and what type of data is at each location
+
+All value's are in bytes followed by a null byte unless
+otherwise specified
+
+Info
+****
+0x00000000	"BM" - BattleMech?  Identifies File Type
+0x00000002	Start of Name  - char[25] (0x0000001C)
+0x0000001C	Start of Model - char[12] (0x00000028)
+0x00000028	Tech base -	0 - Inner Sphere
+				1 - Clan
+				2 - Omnimech - Base
+				3 - Omnimech - Primary
+				4 - Omnimech - Alpha
+				5 - Omnimech - Beta
+				6 - Omnimech - Charlie
+				7 - Omnimech - Delta
+				8 - Inner Sphere (C)
+0x0000002A	Quad - 0 No, 1 Yes
+0x0000002C	Tonnage
+0x0000002E	Walking Speed
+0x00000030	Jumping Speed
+0x00000032	Number of Heatsinks (True Number)
+
+Armor
+*****
+0x00000034	Head
+0x00000036	Left Arm
+0x00000038	Left Torso
+0x0000003A	Center Torso
+0x0000003C	Right Torso
+0x0000003E	Right Arm
+0x00000040	Left Leg
+0x00000042	Right Left
+0x00000044	Rear Left Torso
+0x00000046	Rear Center Torso
+0x00000048	Rear Right Torso
+
+Criticals
+*********
+The Values of Each Critical Location seem to be merely
+number pointers to a table of actual items.
+
+0x0000004A	Head (6)
+0x00000056	Left Arm (12)
+0x0000006E	Left Torso (12)
+0x00000086	Center Torso (12)
+0x0000009E	Right Torso (12)
+0x000000B6	Right Arm (12)
+0x000000CE	Left Leg (6)
+0x000000DA	Right Leg (6)
+
+Equipment List
+**************
+The equipment list is an ordered list that starts with 1 and
+goes to the number of seperate equipment types the mech carries.
+The criticals section does not actually contain the value for
+a piece of equipment but merely the index number to be used
+in this list to retrieve the equipment.
+
+0x000000E6	Beginning of equipment List
+		The list's format is this
+		0x0000 Equipment (a number identifying the equipment)
+		0xFFFF Location - 0 Head
+				  1 Left Arm
+				  2 Left Torso
+				  3 Center Torso
+				  4 Right Torso
+				  5 Right Arm
+				  6 Left Leg
+				  7 Right Leg
+
+				  65535	Head Rear
+				  65534 Left Arm Rear
+				  65533 Left Torso Rear
+				  65532 Center Torso Rear
+				  65531 Right Torso Rear
+				  65530 Right Arm Rear
+				  65529 Left Leg Rear
+				  65528 Right Leg Rear
+
+0x0000020E	Unknown Format
+0x00000210	Unknown Format
+The last two offsets seem to determine (for displaying purposes only) 
+whether or not the
+mech has endo-steel internal, MASC, double heatsinks, etc. However, the 
+exact format of
+this specification is fairly unkown.  (NOTE: You CAN have a fully 
+functionally mech with
+any of the above mentioned special equipment without changing these values, 
+the only thing
+is the displaying of the mech in MechWorks may be slightly off).
+
+
+Equipment Table
+***************
+0	Nothing
+1	Life Support
+2	Sensors
+3	Cockpit
+4	Shoulder
+5	Upper Arm Actuator
+6	Lower Arm Actuator
+7	Hand Actuator
+8	Hip Actuator
+9	Upper Leg Actuator
+10	Lower Leg Actuator
+11	Foot Actuator
+12	Gyro
+13	Engine
+14	Jump Jet
+15	Arrow IV
+16	Long Tom
+17	Sniper
+18	Thumper
+19	Artemis IV FCS
+20	TAG
+21	Machinegun Ammo (100)
+22	Machinegun Ammo (200)
+23	LRM-5 Ammo (24)
+24	LRM-10 Ammo (12)
+25	LRM-15 Ammo (8)
+26	LRM-20 Ammo (6)
+27	NARC Ammo (6)
+28	SRM-2 Ammo (50)
+29	SRM-4 Ammo (25)
+30	SRM-6 Ammo (15)
+31	Streak SRM-2 Ammo (50)
+32	Streak SRM-4 Ammo (25)
+33	Streak SRM-6 Ammo (15)
+34	Ultra AC/2 Ammo (45)
+35	Ultra AC/5 Ammo (20)
+36	Ultra AC/10 Ammo (10)
+37	Ultra AC/20 Ammo (5)
+38	LB 2-X AC Ammo (45)
+39	LB 5-X AC Ammo (20)
+40	LB 10-X AC Ammo (10)
+41	LB 20-X AC Ammo (5)
+42	Arrow IV Ammo (5)
+43	Long Tom Ammo (5)
+44	Sniper Ammo (10)
+45	Thumper Ammo (20)
+46	Gauss Rifle Ammo (8)
+47	Cargo (1/4 Ton)
+48	Cargo (1/2 Ton)
+49	Cargo (3/4 Ton)
+50	Cargo (1 Ton)
+51	LRM-5 Ammo (12)
+52	LRM-10 Ammo (6)
+53	LRM-15 Ammo (4)
+54	LRM-20 Ammo (3)
+55	SRM-2 Ammo (25)
+56	SRM-4 Ammo (12)
+57	SRM-6 Ammo (7)
+58	Streak SRM-2 Ammo (25)
+59	Streak SRM-4 Ammo (12)
+60	Streak SRM-6 Ammo (7)
+61	Ultra AC/2 Ammo (22)
+62	Ultra AC/5 Ammo (10)
+63	Ultra AC/10 Ammo (5)
+64	Ultra AC/20 Ammo (2)
+65	LB 2-X AC Ammo (22)
+66	LB 5-X AC Ammo (10)
+67	LB 10-X AC Ammo (5)
+68	LB 20-X AC Ammo (2)
+69	Arrow IV Ammo (2)
+70	Long Tom Ammo (2)
+71	Sniper Ammo (5)
+72	Thumper Ammo (10)
+73	Gauss Rifle Ammo (4)
+74	NARC Ammo (3)
+75	Nothing
+76	Heat Sink
+77	Double Heat Sink
+78	XL Engine
+79	EndoSteel Internal
+80	Ferro-Fibrous Armor
+81	Blazer Armor
+82	Glazed Armor
+83	MASC
+84	Triple Strength Myomer
+85	Jump Booster, Class I
+86	Jump Booster, Class II
+87	Coolant System
+88	Command Console
+89	Bloodhound Active Probe
+90	ER Large Laser
+91	ER PPC
+92	Flamer
+93	Large Laser
+94	Medium Laser
+95	Small Laser
+96	PPC
+97	Large Pulse Laser
+98	Medium Pulse Laser
+99	Small Pulse Laser
+100	Anti-Missile System
+101	Laser Anti-Missile System
+102	AC/2
+103	AC/5
+104	AC/10
+105	AC/20
+106	Gauss Rifle
+107	LB 2-X AC
+108	LB 5-X AC
+109	LB 10-X AC
+110	LB 20-X AC
+111	Machinegun
+112	Ultra AC/2
+113	Ultra AC/5
+114	Ultra AC/10
+115	Ultra AC/20
+116	Caseless AC/2
+117	Caseless AC/5
+118	Caseless AC/10
+119	Caseless AC/20
+120	HV AC/2
+121	HV AC/5
+122	HV AC/10
+123	LRM-5
+124	LRM-10
+125	LRM-15
+126	LRM-20
+127	ELRM-5
+128	ELRM-10
+129	ELRM-15
+130	ELRM-20
+131	LR DFM-5
+132	LR DFM-10
+133	LR DFM-15
+134	LR DFM-20
+135	Mortar/1
+136	Mortar/2
+137	Mortar/4
+138	Mortar/8
+139	Thunderbolt-5
+140	Thunderbolt-10
+141	Thunderbolt-15
+142	Thunderbolt-20
+143	NARC Missile Beacon
+144	SRM-2
+145	SRM-4
+146	SRM-6
+147	Streak SRM-2
+148	Streak SRM-4
+149	Streak SRM-6
+150	SR DFM-2
+151	SR DFM-4
+152	SR DFM-6
+153	Beagle Active Probe
+154	CASE
+155	C3 Command Unit
+156	C3 Slave unit
+157	Guardian ECM Suite
+158	Angel ECM Suite
+159	Anti-Missile Ammo (12)
+160	LRM-5 (OS)
+161	LRM-10 (OS)
+162	LRM-15 (OS)
+163	LRM-20 (OS)
+164	ELRM-5 (OS)
+165	ELRM-10 (OS)
+166	ELRM-15 (OS)
+167	ELRM-20 (OS)
+168	LR DFM-5 (OS)
+169	LR DFM-10 (OS)
+170	LR DFM-15 (OS)
+171	LR DFM-20 (OS)
+172	Mortar/1 (OS)
+173	Mortar/2 (OS)
+174	Mortar/4 (OS)
+175	Mortar/8 (OS)
+176	Thunderbolt-5 (OS)
+177	Thunderbolt-10 (OS)
+178	Thunderbolt-15 (OS)
+179	Thunderbolt-20 (OS)
+180	SRM-2 (OS)
+181	SRM-4 (OS)
+182	SRM-6 (OS)
+183	Streak SRM-2 (OS)
+184	Streak SRM-4 (OS)
+185	Streak SRM-6 (OS)
+186	SR DFM-2 (OS)
+187	SR DFM-4 (OS)
+188	SR DFM-6 (OS)
+189	Hatchet
+190	Claws
+191	Mace
+192	AC/2 Ammo (45)
+193	AC/5 Ammo (20)
+194	AC/10 Ammo (10)
+195	AC/20 Ammo (5)
+196	Caseless AC/2 Ammo (67)
+197	Caseless AC/5 Ammo (30)
+198	Caseless AC/10 Ammo (15)
+199	Caseless AC/20 Ammo (7)
+200	HV AC/2 Ammo (30)
+201	HV AC/5 Ammo (15)
+202	HV AC/10 Ammo (8)
+203	Mortar/1 Ammo (24)
+204	Mortar/2 Ammo (12)
+205	Mortar/4 Ammo (6)
+206	Mortar/8 Ammo (4)
+207	ELRM-5 Ammo (18)
+208	ELRM-10 Ammo (9)
+209	ELRM-15 Ammo (6)
+210	ELRM-20 Ammo (4)
+211	LR DFM-5 Ammo (24)
+212	LR DFM-10 Ammo (12)
+213	LR DFM-15 Ammo (8)
+214	LR DFM-20 Ammo (6)
+215	SR DFM-2 Ammo (50)
+216	SR DFM-4 Ammo (25)
+217	SR DFM-6 Ammo (15)
+218	Thunderbolt-5 Ammo (12)
+219	Thunderbolt-10 Ammo (6)
+220	Thunderbolt-15 Ammo (4)
+221	Thunderbolt-20 Ammo (3)
+222	Anti-Missile Ammo (6)
+223	AC/2 Ammo (22)
+224	AC/5 Ammo (10)
+225	AC/10 Ammo (5)
+226	AC/20 Ammo (2)
+227	Caseless AC/2 Ammo (33)
+228	Caseless AC/5 Ammo (15)
+229	Caseless AC/10 Ammo (7)
+230	Caseless AC/20 Ammo (3)
+231	HV Ac/2 Ammo (15)
+232	HV Ac/5 Ammo (7)
+233	HV Ac/10 Ammo (4)
+234	Mortar/1 Ammo (12)
+235	Mortar/2 Ammo (6)
+236	Mortar/4 Ammo (3)
+237	Mortar/8 Ammo (2)
+238	ELRM-5 Ammo (9)
+239	ELRM-10 Ammo (4)
+240	ELRM-15 Ammo (3)
+241	ELRM-20 Ammo (2)
+242	LR DFM-5 Ammo (12)
+243	LR DFM-10 Ammo (6)
+244	LR DFM-15 Ammo (4)
+245	LR DFM-20 Ammo (3)
+246	SR DFM-2 Ammo (25)
+247	SR DFM-4 Ammo (12)
+248	SR DFM-6 Ammo (7)
+249	Thunderbolt-5 Ammo (6)
+250	Thunderbolt-10 Ammo (3)
+251	Thunderbolt-15 Ammo (2)
+252	Thunderbolt-20 Ammo (1)
+253	XL Engine (C)
+254	EndoSteel Internal (C)
+255	Ferro-Fibrous Armor (C)
+256	MASC (C)
+257	CA

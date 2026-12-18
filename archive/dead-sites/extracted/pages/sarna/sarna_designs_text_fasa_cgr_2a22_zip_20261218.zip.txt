@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cgr-2a22.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cgr_2a22_zip_20261218.zip
+TITLE: cgr-2a22.zip
+
+ZIP archive with 1 entries:
+  cgr-2a22.txt (1312 bytes)
+
+--- Preview: cgr-2a22.txt ---
+From hilandr@maico.ksu.ksu.edu Wed Oct 27 21:54:19 PDT 1993
+Subject: Heilo's CGR-2A22 Grand Charger
+
+Dear Friends,
+
+	As promised, here are the stats for the first of Heilo Motors and Mechs
+Inc. battlemechs.  The CGR-2A22 Grand Charger....
+
+Type: CGR-2A22 Grand Charger
+ 
+Equipment							Mass
+Internal Structure:						8.5
+Engine			Heilo 340D XL				13.5
+	Walking MP:	4 (8)
+	Running MP:	6 (8)
+	Jumping MP:	4
+Heat Sinks:		14 (28)					4.0
+Gyro:								4.0
+Cockpit:							3.0
+Armour Factor:		240					15.0
+			Internal	Armour
+			Structure	Value
+	Head		3		9
+	Center Torso	27		40/11
+	R/L Torso	18		30/8
+	Arms		14		25
+	Legs		18		27
+
+Weapons and Ammo:
+			Location	Critical
+Guass Rifle		LA		7			15.0
+Ammo (Guass)24		LT		3			3.0
+Large Pulse Laser	RA		3			7.0
+Medium Laser		RT		1			1.0
+Medium Laser		LT		1			1.0
+Medium Laser		RT		1			1.0
+*ER Small Laser		RT		1			0.5
+*ER Small Laser		H		1			0.5
+MASC			RL		2			2.0
+MASC			LL		2			2.0
+Jump Jets		RT		2			2.0
+Jump Jets		LT		2			2.0
+
+* This ER Small Laser is an experimental design developed by the IS at New
+Avalon. The design is based on the clans` ER Small design, and for gaming
+purposes, the clans' ER Small Laser stats apply...
+
+~ The four extra heat sinks are placed as follows:
+			1 in RT (3 critical spaces)
+			2 in RA	(3 critical spaces)
+			1 in LT (3 critical spaces)
+
+
+

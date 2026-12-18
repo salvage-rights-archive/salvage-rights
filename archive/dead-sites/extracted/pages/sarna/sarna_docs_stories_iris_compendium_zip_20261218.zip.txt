@@ -1,0 +1,143 @@
+SOURCE: https://www.sarna.net/files/download/docs/stories/iris_compendium.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_stories_iris_compendium_zip_20261218.zip
+TITLE: iris_compendium.zip
+
+ZIP archive with 1 entries:
+  iris_compendium.txt (7054 bytes)
+
+--- Preview: iris_compendium.txt ---
+  A little introduction is required for this set of Black Iris characters.  
+   At the beginning of the 4th Succesion War the mercenary unit known as
+Brion's Legion was in the employ of House Kurita and had increased in
+size to 2 battalions.  They were stationed, together with a couple of
+Kuritan House Regiments, in Rasalhague District on the Steiner Border. 
+The planet was invaded by a vastly superior force.  The first battalion,
+under colenol Brion, and the two Kuritan regiments went to meet the
+Elsies in battle, leaving Major John Brion, the son of the commander, to
+defend the capital city with the second battalion.  John knew that any
+attempt to meet with the Commonwealth forces on even terms would meet
+with defeat.  Thus he gave the order for the battalion to scatter and
+conduct a guerilla war "until relieved".  When the Free Rasalhague
+Republic was formed the battered remains of the battalion emerged from
+the wilderness.  There was barely a Company of troops left.  But worse
+was to come.  Kurita no longer employed mercenaries and Brion's Legion,
+as commanded by John's Father, was on the payroll of Comstar.  Major
+John Brion himself was wanted for court martial for "abandoning" his
+post.  Through bribes, hijacking and other less than desirable
+activities the ragged unit found its way to Marik space.  There they
+offered their services to the highest bidder.  
+   At this point Iris Skapatia entered their lives.  Her rationale was
+that one large unit had a better chance of getting employment than two
+smaller ones.  she was right.  The Black Irises were now a Battalion
+
+
+Captain John Brion
+
+John Brion has no use for anything that is superfluous to his survival
+as a mechwarrior and the survival of those under his command.  This
+means that, whilst he is highly skilled in mech-handling, tactics and
+the like, his social skills are less than perfect and he has no hobbies
+to speak of.  It also means that his men look up to him as if he was
+the source of all their good fortune.  He is a thoroughly steady
+individual, able to make snap decisions that a scarcely, if ever wrong. 
+Most of his friends are glad that he's on their side
+
+Attributes      Characteristics     Skills            Level     Target
+BLD  4 (8+)     Athletic 10+        Gunnery/mech        4         3+
+REF  4 (8+)     Physical  7+        Leadership          3         4+
+INT  7 (5+)     Mental    7+        Piloting/mech       4         3+
+LRN  4 (8+)     Social    7+        Small Arms          2         5+
+CHA  4 (8+)                         Strategy            4         3+
+             			    Tactics             4         3+
+Advantages
+
+Exceptional Attribute : INT
+
+Kills:Marauder, Banshee, Orion, Awesome, Stalker, Wolverine, Ostroc, Panther,
+      Assassin, Blackjack, Warhammer
+'mech:Battlemaster, BLR-1G, Death Reaper
+
+
+Lieutenant Richard "The Rash" Courdelon
+
+Richard has a very bad habit of acting on impulse and this has led to
+all sorts of trouble.  His current 'mech was scavenged from the field of
+a skirmish during the guerilla war after he had sacrificed his beloved
+Warhammer to save his commander's life.  
+
+Attributes    Characteristics    Skills            Level   Target
+BLD 5 (7+)    Athletic  9+       Brawling            3       6+
+REF 4 (8+)    Physical  9+       Disguise            1       9+
+INT 5 (7+)    Mental   10+       Gunnery/mech        5       4+
+LRN 3 (9+)    Social    9+       Piloting/mech       4       5+
+CHA 4 (8+)                       Stealth             1       8+
+                                 Survival            3       7+
+
+Kills:Cyclops, Stinger, Wasp, Griffin, Archer, Flea, Longbow, Cicada,
+      Catapult, Enforcer
+'mech:Crusader, CRD-3R
+Notes:This mech was very badly used during the fighting of the Fourth
+      Succesion War and is still in a bad way.  The right arm can only
+      hold 16 points of armour and the right hand has been blown off. 
+      The LRM 15 on that arm is also still damaged as is the SRM 6 on
+      the left leg.  Finally, the Machine gun Ammo feed was destroyed.
+
+
+Sergeant Rhino (Patricia Jameson)
+
+Patricia is a quiet, unassuming woman when not piloting her 'mech and
+has a large collection of antique ornamental dragons.  However, a
+nuerohelmet seems to have some sort of effect on her nervous system and
+once inside the "Unicorn", as she calls her Jenner, she becomes an
+entirely different persnality.  Her combat tactics consist of charging
+an enemy 'mech to knock it down and then pounding away with four medium
+lasers until it is a pile of melted metal.  This has earned her half a
+dozen kills at no loss to herself.  She seems to live a charmed life.
+
+Attributes     Characteristics     Skills             Level     Target
+BLD 3 (9+)     Athletic 10+        Gunnery/mech         4         4+
+REF 5 (7+)     Physical  8+        Leadership           2         8+
+INT 5 (7+)     Mental    8+        Medtech              3         5+
+LRN 5 (7+)     Social   10+        Piloting/mech        5         3+
+CHA 3 (9+)			   Small Arms           1         7+
+                                   Technician/mech      3         5+
+Advantages
+Extra Edge (3 pts)                                   
+
+Kills:Thunderbolt, Panther, Centurion, Crusader, Enforcer, Warhammer
+'Mech:Jenner, Unicorn, JR7-R
+Notes:the Unicorn has been modified slightly.  The SRM 4 was downgraded
+      to an SRM 2.  This left enough space to add a jagged blade
+      projecting from the front of the Jenner's head.  The effect of
+      this is to increase charge damage from the normal 4pts*hexes moved
+      for a 35t 'mech to 6pts*hexes moved
+ 
+
+Corporal William Scarletti
+
+When William heard that Major Brion was considering amalgamating the
+batterd remains of his battalion with the mercenaries the Black Irises
+he was not very pleased.  The fire lance had been virtually wiped out
+and he wanted revenge on House Steiner.  That was until he met Cuervo. 
+The two of them get on like a house on fire and he soon quieted his
+objections.  A couple of the Irises weren't to pleased gy this turn of
+events (Firecracker had had his eye on Cuervo for a time) but everyone
+had to admit that the escape from her teasing was a relief
+
+Attributes     Characteristics     Skills                 Level    Target
+BLD 3 (9+)     Athletic  11+       Gunnery/Mech             4        4+
+REF 4 (8+)     Physical   8+       Piloting/Mech            4        4+
+INT 6 (6+)     Mental     7+       Piloting/Spacecraft      2        6+
+LRN 5 (7+)     Social     9+       Small Arms               3        5+
+CHA 3 (9+)                         Survival                 2        5+
+				   Technician/Mech          5        2+
+				   Zero-G operations        2        9+
+
+Kills:Grasshopper, Dragon, Rifleman, Cicada, Whitworth, Griffin, Wolverine
+'mech:Trebuchet, Survivor, TBT-5N
+Notes:The Survivor is quite badly battered.  The right arm has lost a
+      Medium Laser and can only hold 7 points of armour.  The left Torso
+      can only carry 9 points and the Head 6.  The 'mech is permanently 
+      painted blood red. 
+

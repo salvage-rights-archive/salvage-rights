@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cbr-4m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cbr_4m_zip_20261218.zip
+TITLE: cbr-4m.zip
+
+ZIP archive with 1 entries:
+  cbr-4m.txt (1256 bytes)
+
+--- Preview: cbr-4m.txt ---
+________CBR-4M________________________________CIRCUIT_BREAKER________
+
+
+
+TONNAGE:							80
+
+INTERNAL STRUCTURE:						 8.0
+
+ENGINE:				320 XL				11.25
+
+	WALKING MP:	4(5)
+	RUNNING MP:	6(8)
+	JUMPING MP:	4
+
+HEAT SINKS:			16(32)				 6.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			231				14.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		25		40/10
+	Rt/Lt TORSO		17		25/6
+	Rt/Lt ARM		13		25
+	Rt/Lt LEG		17		30
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RA		3		 7.0
+ER PPC				LA		3		 7.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Small Laser 			CT		1		 0.5
+Small Laser			CT		1		 0.5
+C3 Master Computer		RT		5		 5.0
+C3 Master Computer		LT		5		 5.0
+Jump Jets			RL		2		 2.0
+Jump Jets			LL		2		 2.0
+
+
+	The Circuit Breaker was designed to function as a Command and 
+Control mech in front line C3 equiped companies.  It sacrifices a 
+majority of its tonnage for the two massive C3 Master Computers and with 
+the addition of TS Myomer it posseses surprising quickness for a mech its
+size.  Though it is woefully under-armed for a mech of its size the two
+ER PPCs can inflict enough damage to slow up most opponents
+

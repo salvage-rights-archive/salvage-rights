@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_mt_gun_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_mt_gun_v1_zip_20261218.zip
+TITLE: pa_s_mt_gun_v1.zip
+
+ZIP archive with 2 entries:
+  mountain guns.dpk (177234 bytes)
+  Mountain.txt (1215 bytes)
+
+--- Preview: Mountain.txt ---
+Vanor
+vanor@the-sfa.org
+Planet: Port Author
+Side: Inner Sphere
+Solo Player Mission
+RP: 600,000
+Drop Weight: 780 tons
+Objectives: Destroy all 6 Moble Oribtal Guns.
+Artillery: 3 Light 2 light
+Camera: 0
+Sensors: 3
+
+
+
+Mission goals:
+
+Your objective is to destroy the 6 mobel oribtal guns, located on Mt. Misty.  The MOG's are well defended,
+and you may find difficultys finding your way around to all 6 guns.  But they are possable to get to.
+
+Authors note: This is my first real map, at least the first one I consider worthy to upload.  I've play tested
+it a good bit, and can win with out to much problem, but I know where everything is.  So I think it's is just
+about right.  The RP and drop weight is a bit higher then normal, but there are a large force in this mission
+so you will need them.  Jump jets can be handy but are not nescary... I've tested it to make sure that all
+6 MOG's can be attacked by non jump mechs.
+
+
+If you have any comments about this mission please feel free to post them on the DSC boards, or put in a review
+I will welcome all comments both postive and negitive.
+
+I hope you enjoy(ed) the mission.
+
+Vanor
+
+Lyran Alliance Armed Forces
+StarLance MC league.

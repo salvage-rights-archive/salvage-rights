@@ -1,0 +1,54 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/mw4decals-1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_mw4decals_1_zip_20261218.zip
+TITLE: mw4decals-1.zip
+
+ZIP archive with 41 entries:
+  1-rw.tga (4114 bytes)
+  2-rw.tga (4114 bytes)
+  3-rw.tga (4114 bytes)
+  4-rw.tga (4114 bytes)
+  5-rw.tga (4114 bytes)
+  6-rw.tga (4114 bytes)
+  7-rw.tga (4114 bytes)
+  8-rw.tga (4114 bytes)
+  9-rw.tga (4114 bytes)
+  aim-here.tga (4114 bytes)
+  archer.tga (4114 bytes)
+  b-cutlass.tga (4114 bytes)
+  blue-red1.tga (4114 bytes)
+  bolt.tga (4114 bytes)
+  clawmarks.tga (4114 bytes)
+  demon-skull.tga (4114 bytes)
+  face-combat.tga (4114 bytes)
+  face-dead.tga (4114 bytes)
+  face-pirate.tga (4114 bytes)
+  face-smile.tga (4114 bytes)
+  kill.tga (4114 bytes)
+  penant-blue.tga (4114 bytes)
+  penant-gold.tga (4114 bytes)
+  penant-gray.tga (4114 bytes)
+  penant-green.tga (4114 bytes)
+  penant-purple.tga (4114 bytes)
+  penant-red.tga (4114 bytes)
+  penant-white.tga (4114 bytes)
+  penant-yellow.tga (4114 bytes)
+  pirate.tga (4114 bytes)
+  skull1.tga (4114 bytes)
+  star1-y.tga (4114 bytes)
+  target-g.tga (4114 bytes)
+  target-r.tga (4114 bytes)
+  target-twolf.tga (4114 bytes)
+  threeblades.tga (4114 bytes)
+  die!.tga (4114 bytes)
+  readme.txt (846 bytes)
+  doa.tga (4114 bytes)
+  knife1.tga (4114 bytes)
+  knife2.tga (4114 bytes)
+
+--- Preview: readme.txt ---
+This is a collection of new decals for use with the game Mechwarrior 4: Vengeance. To use them put the decals you wish to use in the following directory. "Mech4/Content/textures/customdecals". The next time you run the game, go into "Options" and select the decal.
+All these decals are original works and have not been copied from another source. Feel free to modify these decals, but you have to send me a copy if you are doing something more than changing a color or two. I may consider doing unique decals, if I find the idea interesting enough. (A bribe of some sort can make thing more interesting :)
+These zip may be freely distributed as long as this text file is included. These decals may not appear in any "pay for" website, CD or collection of any kind without written approval beforehand. 
+I can be reached at Solarmech@aol.com  
+

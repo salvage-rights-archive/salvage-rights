@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/misc/mc_battlemech_data.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_misc_mc_battlemech_data_zip_20261218.zip
+TITLE: mc_battlemech_data.zip
+
+ZIP archive with 1 entries:
+  MCTables.doc (111104 bytes)

@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_escortmitch_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_escortmitch_v1_z_20261218.zip
+TITLE: pa_s_escortmitch_v1.zip
+
+ZIP archive with 2 entries:
+  EscortMitch.dpk (178080 bytes)
+  EscortMitch.txt (1262 bytes)
+
+--- Preview: EscortMitch.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: EscortMitch
+
+Mission Description: Initially a shoot-fest defense then a 
+tactical offense.
+
+
+Planet: Port Arthur (Modified MC Phase 1 - Mission 6 map) 
+(No links are in place on the maps, the builder has to do that) 
+
+Primary objective: Escort Mitch out of the city to Mitch Mansion. 
+Secure and defend Mitch Mansion. Help allies defend the walled
+city of Webster Groves. Destroy all Lizrd Clan forces.
+
+Mission settings: Small artillery: 3
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 500000
+                  Drop limit: 500
+                  Tech. Base: Inner Sphere
+
+Author coments: Mitch, and other MC2 team members are once again
+holding secret meetings at Fasa HQ. The infamous Diminutive Flying 
+Firebreathing Red Lizard Clan (Lizards) are in the process of attacking
+the walled city of Webster Groves.
+
+Our courageous Mitch will flee the city at the slightest hint of trouble.
+Your mission is two-fold... escort Mitch to his mountain retreat. Once 
+there, secure and defend the mansion. At the same time assist our allies
+in the defense of the city. 
+

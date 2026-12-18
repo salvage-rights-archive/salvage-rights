@@ -1,0 +1,24 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/aerotech2_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_aerotech2_errata_zip_20261218.zip
+TITLE: aerotech2_errata.zip
+
+ZIP archive with 1 entries:
+  aerotech2_errata.txt (413 bytes)
+
+--- Preview: aerotech2_errata.txt ---
+AEROTECH 2 
+ 
+ERRATA 1.0 
+Compiled Game Rules Errata for First printing as of 10/1/00
+
+OPTIONAL RULES
+
+Advanced Movement Diagram (p. 33)
+The aerospace fighter on the bottom of the diagram should be in the hex directly below the hex it currently occupies.
+
+BATTLE VALUE TABLES
+
+WarShip Table (Continued) (p. 80)
+In the Technology Base column on the Mjolnir row, change "IS/Level 3" to "IS/Level 2." 
+

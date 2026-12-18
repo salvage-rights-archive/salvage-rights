@@ -1,0 +1,194 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/gameboards/heromachine.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_gameboards_heromachine_zip_20261218.zip
+TITLE: heromachine.zip
+
+ZIP archive with 20 entries:
+  heromachine.swf (94558 bytes)
+  Super-HeroBrickMale.swf (957310 bytes)
+  thankyou.htm (944 bytes)
+  press.htm (2785 bytes)
+  help.htm (19297 bytes)
+  mainnav.gif (20971 bytes)
+  readme.txt (1648 bytes)
+  Super-HeroM-ArtistMale.swf (258941 bytes)
+  Super-HeroM-ArtistFemale.swf (311627 bytes)
+  FantasyHumanFemale.swf (172677 bytes)
+  Super-HeroBlasterMale.swf (630242 bytes)
+  Super-HeroBlasterFemale.swf (662584 bytes)
+  heromachine.html (827 bytes)
+  Super-HeroBlasterMaleItemList.txt (6781 bytes)
+  FantasyHumanMale.swf (199976 bytes)
+  biglogo.gif (25330 bytes)
+  SportsBasketball.swf (103059 bytes)
+  buttonhelp.gif (6514 bytes)
+  Super-HeroBlasterFemaleItemList.txt (7282 bytes)
+  FantasyHumanoidMale.swf (1045032 bytes)
+
+--- Preview: thankyou.htm ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<HTML>
+<HEAD>
+	<TITLE>HeroMachine Contributions</TITLE>
+</HEAD>
+
+<BODY BGCOLOR="#999966">
+<a name="Top"></a>
+<table width=500 align="center"">
+<tr align="CENTER">
+	<td>
+		<img src="biglogo.gif" width=500 height=67 border=2 align="middle">
+	</td>
+</tr>
+<tr align="CENTER">
+	<td>
+		<h1>Thank you for your contribution to the HeroMachine!</h1><HR>
+	</td>
+</tr>
+<tr>
+	<td>
+		Thanks to people like you, the HeroMachine can remain a viable resource for gaming enthusiasts everywhere. All of us at AFD Studios sincerely appreciate your willingness to chip in and help keep this project afloat<P>
+		<a href="http://www.heromachine.com">Return to the HeroMachine main page</a><P>
+		<a href="http://www.heromachine.com/help.htm">Access HeroMachine Help</a><P>
+		<a href="mailto:jhebert@texas.net">E-mail AFD Studios</a>
+		<HR>
+	</td>
+</tr>
+</table>
+</BODY>
+</HTML>
+
+
+--- Preview: press.htm ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<HTML>
+<HEAD>
+	<TITLE>HeroMachine Press Information</TITLE>
+</HEAD>
+
+<BODY BGCOLOR="#999966">
+<a name="Top"></a>
+<table width=500 align="center"">
+<tr align="CENTER">
+	<td>
+		<img src="biglogo.gif" width=500 height=67 border=2 align="middle">
+	</td>
+</tr>
+<tr>
+	<td>
+		Thank you for your interest in the HeroMachine! A number of press interviews have appeared in recent weeks regarding the HeroMachine. The USA Today article of 01/31/01 and the radio TechRanch interview are linked below. A full press kit will be posted to this page soon; please direct all press inquiries to <a href="mailto:leann@bookpros.com">Leann Phenix</a>, <a href="http://www.bookpros.com">Phenix & Phenix Literary Publicists, Inc</a>.<HR>
+	</td>
+</tr>
+<tr>
+	<td>
+		From USA Today, Wednesday, January 31, 2001.<BR><BR>
+		<h2>Site takes heroic stance on cleavage</h2>
+
+<h3>By Leslie Miller, USA TODAY</h3>
+
+In the fantasy world of cartoon superheroines, Jeff Hebert knows that sex sells.<P>
+
+But when he created an online "HeroMachine" that generates made-to-order characters, complete with customized costumes and fighting gear, there's one accessory he didn't count on users asking for: more cleavage.<P>
+
+"Exaggeration is part of the genre, but it's always bugged me," says Hebert, 31, of Georgetown, Texas. "You're supposed to be this athletic figure; how would you do all that if you had these breasts flopping around in the wind?"<P>
+
+So, like a true superhero, Hebert, a former tech support guy for the likes of Dell and 3M, just said no. "I'm not going to have 'Superboobs' here — it's just a personal point of honor."<P>
+
+The request has been the subject of debate on an e-mail list about HeroMachine, where some female fans have facetiously suggested that male characters get codpieces.<P>
+
+Hebert has been working on HeroMachine full time since fall; his wife, an entrepreneur and "active feminist," encouraged him to take some time off for the project after Hebert's dad died last year, leaving him enough money to live on for six or seven months.<P>
+
+The software is still in development but is already popular among kids and devotees of text-based role-playing games, who like to print out pictures of their characters. It's free to users; Hebert hopes to eventually license it to game and movie companies such as Fox, which could entice surfers by letting them make their own X-Men-type mutants, Hebert suggests.
+		<HR>
+	</td>
+</tr>
+<tr>
+	<td>
+		<a href="http://www.heromachine.com/TechRanch.ra">Listen to the TechRanch radio interview</a> on the same subject, courtesy of <a href="http://www.bazzirk.com">Bazzirk</a> (requires a Real Audio player).
+	</td>
+</tr>
+</table>
+</BODY>
+</HTML>
+
+
+--- Preview: help.htm ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+
+<HTML>
+<HEAD>
+	<TITLE>The HeroMachine Help</TITLE>
+</HEAD>
+
+<BODY BGCOLOR="#999966">
+<a name="Top"></a>
+<table width=500 align="center"">
+<tr align="CENTER">
+	<td>
+		<img src="biglogo.gif" width=500 height=67 border=2 align="middle">
+	</td>
+</tr>
+<tr>
+	<td align="center">
+		<a href="#FAQ">FAQ</a> | <a href="#updates">Updates</a> | <a href="#issues">Known Issues</a> | <a href="#NavHelp">Navigation</a> | <a href="mailto:jhebert@texas.net">Feedback</a> | <a href="#Top">Top</a>
+	</td>
+</tr>
+<tr>
+	<td>
+		<BR>Welcome to the HeroMachine! This Flash-based application allows you to create characters or fantasy sports logos you've always imagined, but couldn't draw for yourself. Please <a href="mailto:jhebert@texas.net">drop us a line</a> and let us know what you think of the project so far. And check back at <a href="http://www.heromachine.com">http://www.heromachine.com</a> regularly for updated information about the program.<P>
+	</td>
+</tr>
+<tr>
+	<td>
+		<BR><a name="NavHelp"></a><b>Navigation Help:</b><HR>
+		<i>Main</i>
+		<P>
+		<img src="mainnav.gif" width=337 height=101 border=2><BR>
+		<ol>
+			<li>View sample images.
+			<li>Save the current character.
+			<li>Load a previously saved character.
+			<li>Print the current character.
+			<li>Call up this help document.
+			<li>E-mail your feedback to AFD Studios.
+			<li>Find out how to contribute to the HeroMachine project.
+			<li>Clear the current character and choose a new dimension.
+		</ol>
+		<P><i>Components</i>
+		<P>
+		<img src="buttonhelp.gif" width=249 height=74 border=2><BR>
+		<ol>
+			<li>Go back one item within the currently selected component.
+			<li>Clear the currently selected component.
+			<li>The name of the currently selected component. Clicking here sets the current component without advancing it. Once the component is selected, use the arrow keys to navigate within it, or change your color selection. The name turns red when it is the current component.
+			<li>Have the program select a random item from within the current component.
+			<li>Advance forward one item within the currently selected component.
+		</ol>
+		<P>
+	</td>
+</tr>
+<tr>
+	<td>
+				<a name="FAQ"></a><b>FAQ:</b><HR>
+		<ol>
+			<li><a href="#FAQ1">How can I be informed about updates to the HeroMachine?</a>
+			<li><a href="#FAQ2">When the application comes up, I don't see any text, and nothing happens when I click on what look to be the buttons.</a>
+			<li><a href="#FAQ3">I mailed my character to a friend, but when they try to load it, the application times out and I get an error message asking if I want to cancel the script.</a>
+			<li><a href="#FAQ4">I can't copy the Save Character text.</a>
+			<li><a href="#FAQ5">I loaded a character I'd saved some time ago, and it's not the same. What's up with that?</a>
+			<li><a href="#FAQ6">Are bald men, in fact, better men than the more common hairy variety?</a>
+			<li><a href="#FAQ7">My character is too small, and I can't see it very well. Is there a way to zoom in?</a>			
+			<li><a href="#FAQ8">What do I do?</a>
+			<li><a href="#FAQ9">What do I do with my character when it's done?</a>
+			<li><a href="#FAQ10">Why doesn't anything happen when I click on a color?</a>
+			<li><a href="#FAQ11">Can I export my character as a graphic like a .GIF, .JPG, or .BMP?</a>
+			<li><a href="#FAQ12">What happened to the Female Super-Hero Brick?</a>
+			<li><a href="#FAQ13">Can I have the HeroMachine software sent to me on disc or CD?</a>
+			<li><a href="#FAQ14">Who owns the copyright for the character(s) I create?</a>
+			<li><a href="#FAQ15">What does the HeroMachine cost?</a>
+		</ol>
+		<ol>
+			<li><a name="FAQ1"></a><b>How can I be informed about updates to the HeroMachine?</b><br>You can join the HeroMachine Updates mailing list by sending a message to <a href="mailto:heromachine-updates-subscribe@yahoogroups.com">heromachine-updates-subscribe@yahoogroups.com</a>. You can also join the e-group yourself at <a href="http://www.yahoogroups.com/group/heromachine-updates">http://www.yahoogroups.com/group/heromachine-updates</a>.<P>
+			<li><a name="FAQ2"></a><b>When the application comes up, I don't see any text, and nothing happen

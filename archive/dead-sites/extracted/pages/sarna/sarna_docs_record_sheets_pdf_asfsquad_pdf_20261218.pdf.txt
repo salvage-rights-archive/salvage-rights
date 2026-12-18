@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/asfsquad.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_asfsquad_pdf_20261218.pdf
+TITLE: asfsquad.pdf
+
+Squadron Data
+
+                                                                                                       Type: ____________________ Tonnage:_________
+
+                                                                                                       Name: ____________      Affiliation: __________
+
+         SQUADRON RECORD SHEET                                                                         Thrust:                 Technology Base :
+
+ARMOR DIAGRAM                                                                                          Safe Thrust: ______     Clan
+
+      Capital Scale Armor                                                                              Maximum Thrust: ______  Inner Sphere
+
+                                                                          Nose Armor Value ___         Fighters: ______
+                                                                                                       Fighter #1: ________________________________
+Advanced Movement                                                                                      Fighter #2: ________________________________
+            Vectors                                                                                    Fighter #3: ________________________________
+                                                                                                       Fighter #4: ________________________________
+            A___                                                                                       Fighter #5: ________________________________
+                                                                                                       Fighter #6: _______________________________
+F___                     B___                                                                          Fighter #7: ________________________________
+                                                                                                       Fighter #8: ________________________________
+E___                     C___                                                                          Fighter #9: ________________________________
+                                                                                                       Fighter #10: _______________________________
+       D___
+
+                                                                                                       Total Heat Capacity: ______
+                                                                                                       Heat Generation per Arc:
+                                                                                                       Nose: _____________ Left Wing:____________
+                                                                                                       Right Wing:________ Left Wing (Aft):________
+                                                                                                       Right Wing (Aft):____ Aft:__________________
+
+                                                                                                       Weapons and Equipment Inventory
+
+ Left                                                                                           Right  Bay         Location SRV MRV LRV ERV
+Armor                                                                                           Armor                       (1-6) (7-12) (13-20) (21-25)
+Value                                                                                           Value
+                                                                                                       __________ _________ ____ ____ ____ ____
+  ___                                                                                             ___  __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                               Aft Armor Value ___                                                     __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+BV: _______                                                                                            __________ _________ ____ ____ ____ ____
+Cost: _____                                                                                            __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+  Velocity Record                                                                                      __________ _________ ____ ____ ____ ____
+     Turn #                                                                                            __________ _________ ____ ____ ____ ____
+     Thrust                                                                                            __________ _________ ____ ____ ____ ____
+     Velocity                                                                                          __________ _________ ____ ____ ____ ____
+     Effective Velocity                                                                                __________ _________ ____ ____ ____ ____
+     Altitude                                                                                          __________ _________ ____ ____ ____ ____
+     Fuel                                                                                              __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+                                                                                                       __________ _________ ____ ____ ____ ____
+
+                         1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20                                        Pilot Data
+
+                                                                                                       Gunnery Skill: ____     Piloting Skill: ____
+
+                                                                                                       Hits Taken  123456
+                                                                                                       Modifier    +1 +2 +3 +4 +5 Incp.
+
+                               Version 0.8 - Copyright 2001 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.

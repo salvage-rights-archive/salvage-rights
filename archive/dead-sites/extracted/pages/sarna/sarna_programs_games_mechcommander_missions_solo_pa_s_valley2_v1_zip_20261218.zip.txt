@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_valley2_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_valley2_v1_zip_20261218.zip
+TITLE: pa_s_valley2_v1.zip
+
+ZIP archive with 2 entries:
+  valley2.dpk (192764 bytes)
+  valley2.txt (799 bytes)
+
+--- Preview: valley2.txt ---
+Author: Snow Cheetah
+Email: knhauber@hotmail.com
+Version: 1.0
+Mission Name: "Valley 2_the road to war"
+
+Description: You must move your forces across the map, bypassing fortifications and terrain obsticals.
+		You must also capture the HQ building along the way, insuring that you must at least get into
+		A little combat.
+
+Planet: Port Arthor
+Mission typ: Single Player
+Primary Objective: Move your mechs to the extraction point, so they can be part of a bigger battle
+Difficulty: Veteran...I think
+
+Small Artillery: 2
+Large Artillery: 0
+Sensor Probes:  0
+Camera Drones: 0
+Time Limit: 25:00
+Rp: 250000
+Dropweight: 355T
+Tech Base: IS
+
+Dev notes:  This is the first map in a (hopefully) series of maps, where you end up in a big
+		scuffle. and maybe another mission after that.

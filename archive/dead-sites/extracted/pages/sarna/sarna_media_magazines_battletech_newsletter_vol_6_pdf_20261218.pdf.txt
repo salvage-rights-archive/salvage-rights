@@ -1,0 +1,2628 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/battletech_newsletter_vol.6.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_battletech_newsletter_vol_6_pdf_20261218.pdf
+TITLE: battletech_newsletter_vol.6.pdf
+
+1
+
+
+                                         Editorial
+
+Liebe Abonnenten, liebe Leser!
+
+Und wieder sind drei Monate um, irgendwie hat man es wieder alles verdr�ngt und dann f�llt einem
+pl�tzlich ein, dass ja die n�chste Ausgabe schon zumindest in Arbeit sein sollte. Und dann blickt man
+auf die letzten 3 Monate zur�ck und fragt sich: Was ist da eigentlich passiert?
+
+Nicht viel, irgendwie. Na ja, es gab diese umwerfende Neuigkeit, dass InMediaRes die Lizenzen zum
+Vertreib von Shadowrun und BattleTech zu �bernehmen gedenkt. Und keine Sorge, das haben wir
+nicht vergessen und wir haben Loren Coleman und Randall Bills um Statements dazu gebeten - und
+bekommen. Da die Gespr�che leider immer noch nicht endg�ltig beendet sind, haben sie uns nicht
+allzu viel verraten k�nnen, aber lest ruhig selber.
+
+Was war noch? Also, es wurde dann endlich TRO 3050U ver�ffentlicht, und es versucht wirklich, den
+hohen Erwartungen gerecht zu werden, die die Fans gehegt haben. Ob es das geschafft hat, k�nnt ihr
+in der Rezension nachlesen. Dann gab es einen neuen CBT Roman hier in Deutschland, con Chris
+Hartford und auch den haben wir gelesen und rezensiert.
+
+Nat�rlich gab es einen Haufen Cons und zum Gl�ck haben wir Leute gefunden, die uns �ber ihre
+Erfahrungen auf den verschiedenen Veranstaltungen berichtet haben und so k�nnen wir mit ein paar
+netten Berichten aufweisen. Dank daf�r an Alex/Guyver, an Sebastian/Herforth und Heiko/Joker, an
+Ela/Tortuga Prime und Jan/Korsar.
+
+Dann hatten wir ja in der letzten Ausgabe das gro�e Jubil�ums-Gewinnspiel und haben es auch
+endlich geschafft, die Gewinner auszulosen und k�nnen stolz berichten, dass wir fast alle Preise
+losgeworden sind - leider blieb am Ende der richtigen Antworten noch immer ein Preis �brig - ja, wir
+wissen, die Fragen waren teilweise nicht wirklich einfach. Deswegen verlosen wir auch in dieser
+Ausgabe noch einmal einen kleinen Preis, und diesmal ist die Frage auch wirklich recht einfach zu
+beantworten. Danke an FanPro, dass sie uns so freundlich die Sachpreise zur Verf�gung gestellt
+haben.
+
+Und zum Schluss gibt es dann noch eine Rezension zu der Field Manual Reihe und da vor kurzem auch
+die Neuauflage des BattleTech Rollenspiels erschienen ist, hat sich Jan das als Grund genommen, um
+ein paar Worte dazu und zum CBT Companion zu verlieren.
+
+Ach ja, nat�rlich haben wir Randall nicht nur nach den Lizenzverhandlungen befragt. Insgesamt stand
+er uns f�r geschlagene 30 Fragen Rede und Antwort und wir pr�sentieren euch somit auf gut 10
+Seiten einen Haufen an tollen Informationen �ber den Privatmann, den Line Developer und den
+Spieler Randall - wohl eines der besten Interviews, die wir bis dato haben ver�ffentlichen d�rfen.
+
+Also, viel Spa� beim Lesen und bis in 3 Monaten!
+
+                                                                                       2
+
+
+                           Inhaltsverzeichnis                                      4
+                                                                                  13
+                                                       EXKLUSIV                   17
+Interview mit Randall N. Bills                                                    25
+                                                                                  32
+Randall N. Bills, der CBT Line Developer pers�nlich, stellt sich unseren Fragen.  33
+
+Preview zum Starterbook Sword and Dragon                                          34
+                                                                                  37
+Randall N. Bills lie� dem Battletech Newsletter ein umfangreiches exklusives      39
+Preview des demn�chst erscheinenden Starterbooks zu kommen.                       41
+                                                                                  42
+Im Schatten des Krieges III von Lucas Cunningham                                  46
+                                                                                  48
+Der dritte Teil der vierteiligen Saga, nur im CBT Newsletter.                     49
+                                                                                  51
+MechWarrior Battletech Online                                                     53
+
+Laertes liefert uns einen tiefen Einblick in die Geheimnisse der MBO und verr�t          3
+uns, was es �berhaupt damit auf sich hat.
+
+Gewinnspiel
+Die Ergebnisse unseres Gewinnspieles und des Commando Wettbewerbes
+
+1 Year Update
+Vor einem Jahr haben wir Loren Coleman interviewt, nun verr�t er uns was es
+seitdem neues gibt.
+
+                                                   REZENSIONEN
+Classic Battletech RPG Rezension
+
+Die Rezension des Rollenspielvertreters von CBT, aber lohnt es sich �berhaupt?
+
+Field Manual: Series - Rezension
+Die komplette 14 b�ndige Reihe, wird ausf�hrlicher betrachtet.
+
+Technical Readout 3050
+
+Lang mussten wir darauf warten, jetzt ist es da!
+
+In Ungnade Rezension
+
+Der neue Roman von Chris Hartford, lohnenswert?
+
+                                                       BERICHTE
+Anr�chte Convention
+
+Die Anr�chte Convention ein Vorgeschmack zur kommenden Convention.
+
+Gardeman�ver 12
+
+Das Gardeman�ver geht bereits in die 12. Runde, von uns erfahrt ihr was ihr
+Verpasst habt
+
+RPC 2007
+
+Die RPC in M�nster, was ist alles passiert?
+
+NordCon 2007
+
+Die gro�e NordCon, was wurde hier alles geboten.
+
+UniCon 2007
+Wir beweisen das die UniCon nicht nur ein 40K Con ist
+
+PainterCon 2007
+
+Die zweite Auflage des PainterCon, und wir berichten!
+
+
+                       Interview mit Randall N. Bills
+
+      Diesmal haben wir etwas ganz besonders f�r euch und zwar ein extra ausf�hrliches
+                Interview mit dem BattleTech Line Developer pers�nlich Randall N. Bills.
+
+Leichtes zum Beginn... L�sst Herb Sie mal mit seinen Nukes spielen? Oder m�ssen sie sich
+selbst welche besorgen? ;)
+
+RNB: Ich glaube, die bessere Formulierung ist, ich lasse Herb mit allen Nukes spielen.
+
+Wie kamen Sie zu CBT? Wann hat es Sie gepackt, was hat Sie fasziniert, warum sind Sie
+dabei geblieben?
+
+                                                                         RNB: Wow... das ist sehr lange her. Ich bin, als ich 14
+                                                                         war, im Sommer nach Arizona gezogen. Ich kannte
+                                                                         noch niemanden und so hab ich zu viel Zeit damit
+                                                                         vergeudet, durch die Kan�le zu zappen und fand dann
+                                                                         eine animierte Fernsehserie. Das nannte man damals
+                                                                         noch Cartoon... Hat ein paar Jahre gedauert, bis mir
+                                                                         jemand den anderen Begriff beigebracht hat. Dort
+                                                                         wurden gigantische Roboter gezeigt, die in einem
+                                                                         wundervoll ansprechenden Universum zuhause waren.
+                                                                         Ich hatte vorher nie etwas Vergleichbares gesehen
+                                                                         und war praktisch sofort gefangen, bis zu dem Punkt
+                                                                         hin, dass ich mir alle Folgen aufnahm, die ich finden
+                                                                         konnte und sie mir dann regelm��ig wieder ansah. Als
+                                                                         ich das erste Jahr auf der Highschool war, lernte ich
+                                                                         einige gute, wenn auch verr�ckte, Freunde kennen
+                                                                         (Chad Dean und Tony Liddle) und wir begannen, alle
+                                                                         Sorten von Spielen auszuprobieren. Ende 1986 war
+                                                                         ich dann in einem Gameshop und fand dort das The
+                                                                         Fox's Teeth scenarios pack, mit dem zerst�rten Mech
+                                                                         auf dem Cover. Es sah der Zeichentrickserie sehr
+�hnlich, die ich immer noch regelm��ig sah, und auch wenn das Wort Battletech auf der Vorderseite
+mich doch etwas verwunderte, war ich doch gepackt. Eine Woche sp�ter war ich dann in einem
+anderen Store und fand dort endlich die BattleTech Second Edition Box. Wiederum verwirrte mich das
+Wort BattleTech etwas, aber die gigantischen Roboter auf dem Cover und der coole Mech auf der
+R�ckseite haben mich fast sofort �berzeugt. Allerdings bedeuteten damals 20 Dollar eine Menge
+Autos, die man waschen musste und es dauerte gut einen Monat, bis ich mich �berzeugen konnte,
+das Geld auszugeben. Kurz vor Weihnachten gab ich dann nach, fuhr sofort zu Chad und Tony,
+�ffnete die Box, las die Regeln viel zu schnell und begann mit ihnen das Spiel so derma�en falsch zu
+spielen... aber das war egal. Von den riesigen Robotern �ber die coolen Sidebars, die einen
+richtiggehend ins Universum voller weit reichender Sternenreiche katapultierten, �ber die heroischen
+Charaktere, die doch so voller Fehler waren und f�r tausende verschiedener Fraktionen k�mpften hin
+zum Spiel selbst, wo man die Panzerung auf den Record Sheets abstreichen musste, bis man endlich
+interne Komponenten zerst�ren konnte, oder in dem man endlich den so lange erhofften Kopfschuss
+mit der AC/20 anbringen konnte... Es gab wirklich kein Zur�ck mehr zu dem Zeitpunkt.
+
+Und wie wurden Sie dann CBT Line Developer?
+
+RNB: (lacht) Eine weitere sehr lange Geschichte. �ber die Jahre, seit ich nun zu spielen begonnen
+hatte, war meine Spielgruppe gr��er und gr��er geworden. Ab 1992/93 hatten wir dann auch
+
+                                                                                       4
+
+
+begonnen, die lokalen Conventions zu besuchen. Zu der Zeit fingen wir also dann auch an, Battletech
+zu veranstalten. Dementsprechend mussten wir mit dem FASA Convention-Support in Verbindung
+stehen, was dann wohl das erste Mal war, dass man in den FASA-B�ros meinen Namen h�rte.
+Au�erdem hatte ich damals schon ein oder zwei Artikel in der MechForce ver�ffentlicht.
+
+1994 waren wir das erste Mal auf der GenCon. Wir hatten uns ein eigenes Club-Shirt kreiert, das
+ziemlich einzigartig und ansprechend war und als wir dann am ersten Tag beim FASA Stand
+aufschlugen, bekamen wir eine Menge Komplimente, unter anderem auch vom damaligen Besitzer
+von FASA.
+
+Lassen wir mal eben die Zeit bis in den Sommer 1995 vorlaufen, als Bryan Nystul Battletech Line
+Developer war. In dem Jahr wurde er zur Hexacon - einer lokalen Convention in Arizona - gekarrt,
+als Ehrengast. Ich traf ihn und Mike Stackpole (ich kannte Mike - der auch aus Arizona kommt - seit
+1988, als ich ihn erstmals bei einen Signierstunde f�r Riposte traf) dort und spielte eine Runde
+Battletech mit ihnen.
+
+Zu dem Zeitpunkt hatte meine Spielgruppe den Ruf, an jedem Samstagabend einer beliebigen Con ein
+Succession War Szenario zu spielen, bis wir es am Sonntagmorgen irgendwann beendeten, meistens
+weit nach Sonnenaufgang. In diesem Jahr hatte ich ein 3029er Szenario entwickelt, dass die FRR und
+ComStar beinhaltete. Ich habe eine komplett neue Karte gezeichnet, hatte alle Counter selbst
+gebastelt und so weiter. Im Scherz fragte ich dann Bryan, ob er nicht mitspielen wollte und er
+akzeptierte. Es war ein Desaster... es gab so viele L�cken in den Regeln und wie alles arbeiten sollte.
+Ich war am Boden zerst�rt.
+
+Auch 1995 waren wir auf der GenCon, haben alle wieder getroffen(die meisten erinnerten sich noch
+an das T-Shirt) und durften sogar die FASA B�ros besichtigen. Dort hatten wir nochmals Gelegenheit,
+alle zu treffen; major geek-out.
+
+Im Herbst 1995 also begann FASA, einen Assistant Line Developer zu suchen. Anfangs suchten sie
+nur intern, bis Bryan dann meinen Namen ins Spiel brachte. Irgendwas an dem Fiasko meines ersten
+Game-Designs muss ihn wohl beeindruckt haben. ;-)
+
+Niemand dachte ernsthaft, ich w�rde alles stehen und fallen lassen, 1800 Meilen in eine Stadt ziehen,
+in der ich nie zuvor gewohnt hatte, nur um einen Job zu akzeptieren, der sehr schlecht bezahlt wurde
+(sehr schlecht...)... aber sie haben die Email trotzdem losgeschickt.
+
+Ich muss meiner Frau daf�r meinen Dank aussprechen, an dieser Stelle. Man bot mir meinen
+Traumjob auf einem silbernen Teller an, aber ich musste alles zur�cklassen (meine Familie, meine
+Freunde und eine Spielgruppe, die wir seit Jahren aufgebaut hatten) und in einen Abgrund springen,
+um ihn zu bekommen... und ich hatte echt Angst, wie ich gern zugebe. Aber sie hat mich zu 100%
+unterst�tzt und mir kr�ftig in den Hintern getreten, weil sie genau wusste, ich w�rde mich mein
+Leben lang selber hassen, weil ich diese Chance nicht genutzt h�tte... und was f�r ein Ritt ist es
+gewesen bisher.
+
+Was m�gen Sie am liebsten an Ihrem Job? Und was hassen Sie am meisten an ihm?
+
+RNB: Dass ich mit einem kreativen Team zusammen arbeiten kann, um ein fiktionales Produkt zu
+erstellen, das ein ganzen Universum zum Leben erweckt. Und das reicht �ber das gesamte Bord, von
+der Artwork �ber die Fiction bis hin zu den Regeln. Und auch wenn ich den Prozess genie�e, egal um
+welches Universum es sich handelt, die Tatsache, dass es sich um ein Universum handelt, das ich
+immer noch liebe und mit dem ich so viele wundervolle Erinnerungen �ber die Jahre verbinde - unter
+anderem die meisten meiner Teenagerjahre - macht es um so sch�ner.
+
+                                                                                       5
+
+
+Und um ehrlich zu sein, genau das, was ich liebe, ist auch das, was ich hasse. Die unglaubliche Gr��e
+und Komplexit�t des Universums verlangt einen ungeheuren Arbeitsaufwand. Meistens steht es dann
+auch in keinem Verh�ltnis zu dem, was man am Ende sieht. Und v�llig egal, wie viele Jahre ich
+diesen Job schon mache, es scheint immer schwieriger zu sein als ich bereit bin zuzugeben... und ich
+bin bereit, eine Menge zuzugeben. Die neuen Regelwerke sind ein exzellentes Beispiel. Ich bin so stolz
+darauf, wie Total Warfare und TechManual sich entwickelt haben und wenn ich sie in der Hand halte...
+ich bin au�erordentlich zufrieden, dass ich meine F�higkeiten einsetzen und der Community ein
+solches Produkt bieten konnte und dass ich der Spielecommunity im Allgemeinen zeigen konnte, wie
+genial Classic Battletech ist, auch wenn es schon 20 Jahre alt ist. Aber die Anstrengungen, diese
+Produkte herzustellen, sind fast t�dlich und zwingen einen leider dazu, dass man es verflucht, bis es
+endlich fertig gestellt ist. ;)
+
+Wie w�rden Sie Ihre Arbeit beschreiben? Ist es vor allem Ihre Anstrengung, delegieren Sie
+viel, ist es vor allem Teamwork...?
+
+RNB: Oh, es ist absolut eine Teamarbeit und ich delegiere massenweise Arbeit. Das hei�t aber
+keineswegs, dass ich mir nicht auch den R�cken krumm arbeite. Aber ohne unser fantastisches Team
+an Autoren, Entwicklern, Spieltestern, FactCheckern, Pr�fern, K�nstlern und nat�rlich ohne Herb als
+meinem Assistenten... wir k�nnten niemals auch nur davon tr�umen, die Produkte zu produzieren, die
+wir herausbringen. In den letzten Monaten, als wir drei- bis viermal so viel Arbeit wie sonst in eine
+wesentlich kleineren Zeitrahmen stopfen mussten, habe ich erst zu sch�tzen gelernt, was f�r ein
+fantastisches Team wir doch haben und wie gut sie doch unter meiner Peitsche zusammenarbeiten.
+Ich kann einfach nicht genug Gutes �ber sie sagen.
+
+Und wie viel Zeit k�nnen Sie aufwenden, um selber zu schreiben?
+
+RNB: Nicht ann�hernd so viel wie ich gerne w�rde. Jetzt, wo wir soweit sind, die Sommer-Produkte
+f�r CBT zu ver�ffentlichen und alles im Druck ist, habe ich noch genug andere Projekte, die ich wieder
+in die richtigen Bahnen lenken muss. In gut einem Monat oder so hoffe ich aber, wieder mindestens
+eine Stunde am Tag f�r meine eigene Schreiberei aufzuwenden. Aber das beziehe ich ganz speziell
+auf Fiction, ob nun f�r CBT, meine eigenen Sch�pfungen oder ein anderes Universum ist da v�llig
+egal.
+
+Haben Sie eine Ahnung, wann Teil 3 der Clangr�nder Trilogie ver�ffentlicht werden wird?
+
+RNB: Leider nicht im Moment. Hoffentlich werde ich demn�chst mehr Informationen zu dem Thema
+haben.
+
+Es gibt hier in Deutschland eine Menge Leute, die die Art und Weise, wie Sie Andreij in der
+Trilogie charakterisierten, kritisiert haben. Zu sehr Heulsuse, zu verr�ckt, zu sehr
+Weichei... Also, WARUM haben Sie ihn so dargestellt?
+
+RNB: Ich denke, es war eine sehr bewusste Entscheidung, nicht den leichten und einfachen Pfad zu
+w�hlen. Viel zu h�ufig ist es so, dass die Charaktere im Battletech Universum genau wissen, was sie
+tun, sie sind emotional stabil und so weiter. Nat�rlich gibt es massig Ausnahmen. Ich m�chte nicht
+unterstellen, dass es anders w�re. Aber ich fand, dass es zu einfach gewesen w�re, diese erwartete
+Route zu benutzen. Immerhin ist er Kerenskys Sohn... wie also k�nnte er kein Superheld sein? In
+einer historischen Serie, die auf Informationen basiert, die der Community sehr wohl bekannt sind,
+hatte ich das Gef�hl, dass es die B�cher auch weniger lesenswert machen w�rden; es ist der logische
+Weg und einfach, nur Erwartungen zu erf�llen, resultiert im allgemeinen in langweiligen B�chern.
+Stattdessen habe ich versucht, einen Charakter zu entwickeln, den ich noch nicht sehr h�ufig im CBT
+Universum angetroffen hatte. Nicht einfach nur einen Charakter, der keine Selbstsicherheit hat,
+sondern einen, der von seinen Emotionen dominiert wird; und nicht einfach nur Hass... Hass habe ich
+
+                                                                                       6
+
+
+fr�her oft genug benutzt.
+
+Wenn man also einen von Emotionen angetriebenen, unsicheren Charakter nimmt und ihn neben
+solche Titanen wie Alexander und Nicholas Kerensky - und die anderen, ebenso sehr titanenhaften
+Gr�nderv�ter der Clans, die man aus den ganzen Quellenb�chern kennt - dann bewirkt das noch viel
+mehr, dass diese Charakteristiken hervorgehoben werden. F�r mich entstand da ein sehr realer
+Charakter, der gegen titanenhafte M�chte anzuk�mpfen versucht, die eigentlich weit jenseits des
+Erfahrungshorizonts eines Menschen liegen sollten.
+
+Und au�erdem hatte ich gehofft, dass dieser konstante Zustand des Schocks und der Erregung dem
+Leser die unglaubliche Tragweite der Ereignisse zu verstehen hilft und ihm zeigt, dass diese eigentlich
+jenseits von allem liegt, was bisher im Battletech Universum gezeigt wurde.
+
+Abgesehen von Battletech, haben Sie auch mal etwas anderes geschrieben? B�cher, ob nun
+media tie-in oder was eigenes oder auch Kurzgeschichten?
+
+RNB: Ich habe jede Menge eigenst�ndige Kurzgeschichten geschrieben und an diverse Verlage
+geschickt, bisher wurde aber nichts ver�ffentlicht. Ich habe gemeinsam mit Loren Coleman eine Star
+Trek: S.C.E. (Starfleet Corps of Engineers, A.d.�.), das urspr�nglich als E-Book ver�ffentlicht worden
+ist, aber vor kurzem auch als Taschenbuch herauskam, geschrieben. Und diesen Monat werden
+Adventure Boys ver�ffentlicht, eine Serie f�r Jugendliche, die auch Spiele und vieles andere umfassen
+wird und auf 9-14 Jahre alte Jungen zugeschnitten ist. Ich bin einer der Hauptautoren und beginne
+eine von sechs Serien mit einer Novelle. (f�r mehr Informationen www.adventureboys.com) .
+
+Wir wissen, Sie k�nnen nicht allzu sehr ins Detail gehen, aber WARUM machen Sie den Job?
+Ist es wegen des Geldes? Bekommen Sie hei�e Frauen, schnelle Autos und jede Menge
+Ruhm? Einfach, weil Sie das Spiel so lieben? Oder sind Sie einfach verr�ckt?
+
+RNB: Ich bin v�llig durchgeknallt.
+
+Erz�hlen Sie uns etwas �ber sich selbst. Wie sind Sie im Privatleben?
+
+RNB: Hm, das ist eine schwer zu beantwortende Frage. Ich
+glaube von mir, dass ich ein treuer Freund bin. Ich sehe viele
+meiner langzeitigen Freunde praktisch als Teil meiner Familie an
+und ich bleibe mit ihnen in Kontakt, auch wenn Jahre ins Land
+gehen k�nnen, ohne dass ich sie pers�nlich treffe. Ich bin
+Workaholic; jedes Mal, wenn ich mich mit Freunden treffe, reden
+wir nur �bers Gesch�ft. An Sonntagen arbeite ich zumindest ein
+paar Stunden und wenn ich mal nicht am PC sitze, dann r�ume
+ich halt im Haus auf oder repariere was. Ich liebe es, zu spielen.
+Selbst wenn ich mit meinen Freunden �ber Gesch�ftliches rede,
+spielen wir meist irgendeine Art von Spiel. Genauso liebe ich es,
+zu lesen und neues zu lernen. So sehe ich gerne
+Dokumentationen und fange h�ufig eine Unterhaltung mit
+folgenden Worten an: Also, gestern hab ich eine neue Doku
+gesehen und... Um ehrlich zu sein, ich hab gerade erst eine zur
+Entwicklung der Taschenlampe gesehen, sehr faszinierend. Ich
+bin ein echter Freak mit Spielzeug und Spielen und tolle Filme
+bringen mich dazu, rum zu h�pfen wie Homer Simpson. Und ich
+kann nicht genug von meiner Musik bekommen. Ich habe sie
+eigentlich st�ndig an, und selbst wenn ich Fiction schreibe, pl�rrt
+
+                                                                                       7
+
+
+mir irgendein lautstarkes Gekreische ins Gesicht. Das sollte jetzt f�r ein genug gest�rtes Image
+reichen, oder?
+
+Und erz�hlen Sie uns etwas �ber Ihre Familie?
+
+                                                                RNB: Ich w�re nicht, was ich bin, wenn ich sie nicht h�tte.
+                                                                Naja, das ist nat�rlich offensichtlich und logisch. Niemand
+                                                                ist, was er derzeit ist, ohne die verschiedenen Erfahrungen,
+                                                                die ihn umgeben. Aber ohne die massive Unterst�tzung
+                                                                meiner Familie, vor allem meiner Frau, w�re ich nicht hier,
+                                                                und w�rde nicht das tun, was ich so liebe. Ich tue das ja
+                                                                auch nicht des Geldes wegen und das hat zu einer Menge
+                                                                finanzieller Probleme im Laufe der Jahre gef�hrt und Tara
+                                                                war immer da. Also, falls Ihr die Dinge, die ich im Laufe der
+                                                                letzten Jahre so produziert habe, m�gen solltet, m�sst Ihr
+                                                                meiner Frau daf�r danken, dass sie mir erlaubt hat, dabei
+                                                                zu bleiben und mit Euch allen zu spielen
+
+                                                                Etwas, was Ihr sicher nicht wisst... zwei meiner Kinder sind
+                                                                sehr wahrscheinlich Autisten. Das macht das Leben noch
+                                                                herausfordernder, vor allem, weil zwei von ihnen halt so
+                                                                schlimm wie ein Davion und ein Liao eingesperrt in einem
+                                                                Raum sind... Feuerwerk praktisch alle paar Sekunden. Da
+                                                                ich von daheim arbeite und so viel um mich herum passiert,
+                                                                ist es eine konstante Herausforderung. Aber nat�rlich w�rde
+                                                                ich das gegen nichts eintauschen. Ich liebe meine Kinder
+                                                                von ganzem Herzen.
+
+Beschreiben Sie doch mal einen typischen Tag im Leben von Randall Bills.
+
+RNB: Wisst ihr, das ist fast schon etwas zu ausf�hrlich f�r dieses Interview, wenn man mal bedenkt,
+was hier noch alles drin ist. *lacht* Wir sollten das vielleicht zu einem eigenst�ndigen Interview
+verarbeiten...
+
+Also, was war die wohl gr��te Auswirkung, die CBT auf Ihr Leben hatte?
+
+RNB: Ich w�rde sagen, gut die H�lfte der Freunde, die ich als Teil meiner Familie ansehe, habe ich
+durch CBT kennen gelernt. Daneben habe ich bald zehn Romane ver�ffentlicht und dann hat es mir
+noch die Arbeit mit Adventure Boys eingebracht, was das Potential hat, einen gro�en, gro�en Einfluss
+auf meine Karriere zu haben und das alles weil ich meine F�higkeiten mit Classic Battletech habe
+sch�rfen k�nnen.
+
+Wir alle wissen, CBT ist das beste Spiel der Welt, aber spielen Sie auch noch andere
+Systeme? Und wenn, welches ist ihr Favorit?
+
+RNB: Viel fr�her h�tte ich wohl gesagt, dass ich zwischen Paladium und Earthdawn hin und her
+gerissen w�re in Sachen ,,spielen au�er CBT". Heutzutage habe ich leider einfach nicht die Zeit, die f�r
+eine einzelne Session oder das Game Set Up n�tig ist. Und deswegen bin ich �ber die Jahre ein gro�er
+Fan von deutschen und �hnlich aufgemachten Brettspielen geworden. Es ist einfach so viel einfacher,
+zu Freunden zu gehen nach der Arbeit, alle mit BBQ zu versorgen und sich dann f�r ein oder zwei
+Runden eines ,,Spiel des Jahres" oder jedenfalls eines daf�r nominierten Spiels hinzusetzen.
+
+                                                                                       8
+
+
+Standard Frage... Wer ist Ihr Lieblingscharakter? Welches Ihre Lieblingsfraktion? Ihre
+Lieblingszeitlinie? Und vor allem, warum?
+
+RNB: Theodore Kurita. Ich habe es geliebt, dass er so ein Au�enseiter in seiner eigenen Gesellschaft
+war und diese unglaubliche, episch zu nennende Transformation �ber Jahrzehnte hinweg und der
+monstr�se Einfluss, den er auf das Draconis Combine hatte... vielleicht noch mehr Einfluss, als jeder
+andere Charakter auf sein jeweiliges Reich gehabt hat. Paradoxerweise denke ich, was er dem
+Combine angetan hat war furchtbar, zumindest vom spieltechnischen Standpunkt aus, er hat aus den
+Bewohnern des Kombinats nette Leute gemacht, die gut mit ihren Nachbarn auskommen... in einem
+Spiel, das prim�r von Krieg handelt, ist das nicht besonders gut.
+
+Ich teile meine Zuneigung zwischen drei verschiedene Fraktionen auf: Haus Kurita, Clan Blood Spirit
+und Clan Nova Cat. Nat�rlich habe ich Clan Blood Spirit erschaffen und diverse Romane �ber die Nova
+Cats geschrieben, also k�nnte man vermuten, dass ich da etwas parteiisch bin. Also, wenn ich nur
+eine w�hlen d�rfte, w�re es wohl Haus Kurita... Ich war schon immer fasziniert von japanischer
+Kultur, also muss man ein interstellares Shogunat doch einfach lieben.
+
+In Sachen Zeitlinie habe ich ehrlich keinen Favoriten. Ich finde, jede Periode hat ihre eigenen coolen
+Dinge und einen ganz eigenen Charakter, die sie jeweils auf eine eigene Art und Weise liebenswert
+machen.
+
+Noch eine Standardfrage... Gibt es irgendetwas, irgendein Event, das Sie pers�nlich gerne ge�ndert
+sehen w�rden, wenn Sie die Macht dazu h�tten? Irgendwas, wo sie einfach die Art und Weise nicht
+m�gen, wie es gehandhabt wurde?
+
+RNB: So in Sachen Fiction? Ich denke, was mir am meisten auf den Magen schl�gt ist, wie Natasha
+Kerensky get�tet wurde.
+
+Abgesehen davon, das gr��te was ich wohl �ndern w�rde, sind die Clans. Also nicht, wie sie
+                                                                          dargestellt werden in der Fiction. Nein, ich h�tte die
+                                                                          Art und Weise, wie ihre Waffen im Spiel
+                                                                          funktionieren, radikal ver�ndert. Es gibt f�nf
+                                                                          Basiswerte f�r eine Waffe und wenn man 2 von ihnen
+                                                                          ver�ndert, wird diese wirkungsvoller. Ver�ndert man
+                                                                          drei von ihnen, bek�me man eine enorme
+                                                                          Verbesserung gegen�ber allem, was bisher
+                                                                          ver�ffentlicht wurde. Aber in fast allen F�llen wurden
+                                                                          nicht nur alle f�nf Werte ver�ndert, nein, es waren
+                                                                          monstr�se �nderungen. Ich denke, das f�hrte zu
+                                                                          einer enormen Verstimmung und auch nach 17
+                                                                          Jahren und trotz unz�hliger Anstrengungen, dem
+                                                                          entgegenzuwirken, gibt es immer noch einen riesigen
+                                                                          Spalt in der Community, der wohl auch nie
+                                                                          verschwinden wird.
+
+Tun wir mal so, als ob... Sagen wir, Sie k�nnten w�hlen, ein beliebiges Ereignis im CBT
+Universum real zu durchleben. Welches w�rden Sie w�hlen?
+
+RNB: Uh... Was f�r eine faszinierende Frage. Ich denke, die Clan Invasion und zwar auf Seiten der
+Inneren Sph�re. Ich mag dieses Konzept einer fremden, super m�chtigen und vollkommen
+unbekannten Macht, die von jenseits des vom Menschen besiedelten Raumes kommt... wie es in
+T�dliches Erbe getan wurde, es h�tte definitiv �ngste vor Aliens und vor dem Dunklen
+heraufbeschworen, was mir pers�nlich gut gefallen w�rde.
+
+                                                                                       9
+
+
+Noch eine: Wenn die MWDA Linie Ihnen nicht den Jihad aufgezwungen h�tte, wie h�tten
+SIE pers�nlich die Geschichte fortgef�hrt? Was h�tte Ihrer Meinung nach dem FCCW
+passieren sollen?
+
+RNB: Das ist ein Missverst�ndnis, das ich seit Jahren versuche abzustellen und das sich doch immer
+noch hartn�ckig h�lt.
+
+Wie ich bereits ausf�hrlich in The Developer's Say am Anfang von Dawn of the Jihad schrieb, war es
+schon ewig geplant, den Jihad beginnen zu lassen. Ungef�hr 1992 tauchte die Idee erstmals im
+ComStar SB auf und in mehreren Planungssitzungen der Autoren des CBT Universums in den Jahren
+1994, 1996 und 1998 ergaben sich dann Details, und in vielen Quellenb�chern und Romanen wurden
+erste Hinweise und Storyideen vergraben, die dann auf den Jihad hinf�hren sollten.
+
+Abgesehen davon muss ich aber gestehen, urspr�nglich sollte der Jihad gut 12 Monate dauern. Die
+Kreation des MWDA Universums hat Dinge ver�ndert und verwandelte den Jihad in ein Ereignis, dass
+eine ganze Dekade andauerte. Nun, ich gebe zu, an diesem Punkt f�hle ich mich hin und her gerissen.
+Ich liebe das Neue und Frische am Jihad. Ich liebe, wie es uns erlaubt hat, in Richtungen vorzusto�en,
+wie es uns vorher nie m�glich war, sowohl in der Art der Geschichten, die wir erz�hlen, als auch in
+der reinen Darstellung in den B�chern. Ich glaube, dass das dringend ben�tigtes Leben in das
+Universum gehaucht hat. Ehrlich gesagt bin ich davon �berzeugt, dass die Jihad-B�cher zu den
+besten der gesamten Linie geh�ren. Paradoxerweise ist es aber doch so, dass es herkulischer
+Anstrengungen bedurfte, aus einer Storyline, die urspr�nglich nur auf ein Jahr ausgelegt war, eine zu
+machen, die ganze zehn Jahre �berdauert... und noch immer bedarf es viel, viel Arbeit, bis wir endlich
+das Ende erreicht haben.
+
+Welches ist ihr Favorit unter den Battletech Quellenb�chern?
+
+RNB: Als Fan oder als Entwickler? ;-) Wie viele von den ganz alten Fans muss ich sagen, dass bei mir
+auch die alten Hausb�cher zu meinen absoluten Favoriten geh�ren. Ich habe sie fr�her wieder und
+wieder gelesen, weil sie so ein lebendiges Universum erschufen, in das ich die meisten meiner Spiele
+einweben konnte. Wenn ich aber als Entwickler beurteilen soll, muss ich sagen, dass ich wohl am
+stolzesten auf Total Warfare bin... auch wenn die bald erscheinende Starterbox und die dazugeh�rigen
+Starterbooks nur knapp dahinter folgen.
+
+Ich wei�, dass Sie vor einigen Jahren in Deutschland waren. Haben Sie Pl�ne, uns mal
+wieder besuchen zu kommen? Wenn ja, wann wird das wohl sein?
+
+RNB: Ich hatte schon zweimal das Gl�ck, Essen besuchen zu d�rfen und ich habe es sehr genossen.
+Ich w�rde liebend gerne nochmals r�ber fliegen, aber wer wei�, wann das der Fall sein wird. Daumen
+dr�cken, w�rde ich sagen.
+
+Also, wir alle spielen das Spiel und wir alle wissen, es gibt bestimmte Momente, die man
+nie vergisst. Was ist der Moment, an den sie sich am lebhaftesten in einem CBT Spiel
+erinnern?
+
+RNB: Die Geschichte, die ich wohl h�ufiger als jede weitere erz�hle, hat mit dem Tukayyid Scenario
+Pack zu tun. Dan Flake Grendell und ich spielten ComStar, w�hrend Steve Pitcher und ein anderer
+Spieler die Clan Seite �bernommen hatten. Wir hatten entschieden, einmal das gesamte Buch
+durchzuspielen. Flake und ich waren sonst durchaus in der Lage, unsere Kr�fte beisammen zu halten,
+aber wir hatten da schon zehn Spiele Verluste erlitten. Nicht nur einfache Verluste... schreckliche,
+furchtbare Verluste; Wie z.B. vier Battlemechs in der ersten Runde durch PPK Kopftreffer auf
+maximale Entfernung zu verlieren... und wir hatten nur sieben Mechs auf dem Feld! Wir entschieden,
+
+                                                                                       10
+
+
+weiter zu machen (ein Feigling war ich noch nie) und so begannen wir das n�chste Szenario. Flake
+hatte eine King Crab in einem Level 1 tiefen Wasserhex versteckt. Im ersten Zug also wandert ein
+Clan OmniMech vorbei und Flake, der die ,,aufgesetzter Schuss" Regel f�r versteckte Einheiten
+anwendete, versuchte nun also, aufzustehen und dem Clanner zwei AC/20 ins Gesicht zu halten. Er
+verhaut den Pilotenwurf um aufzustehen, f�llt zur�ck ins Wasser, w�rfelt zwei 12en f�r die zweimal
+f�nf Punkte Schaden, die ein 100 Tonner f�rs Fallen bekommt, Kopf geflutet, tot. Es war praktisch der
+erste Zug im gesamten Spiel. Wir sind alle langsam aufgestanden, guckten uns um, um
+herauszufinden, welch verr�cktes Karma uns da wohl mitspielte und traten dann vorsichtig vom Tisch
+zur�ck und haben nie wieder ein Spiel aus dem Tukayyid Szenarioband gespielt
+
+Das gilt auch f�r Fiction, bestimmte Momente fesseln einen einfach. Also, was ist ihre
+Lieblings-Szene in der CBT Fiction?
+
+RNB: Ich w�rde sagen, beide haben mit Phelan zu tun. Die erste ist die, wo er Conal (Ward) t�tet,
+einen Kreis der Gleichen um ihn zeichnet und dann die Wachen ruft, um ihnen zu sagen, er h�tte
+verloren und sie sollten den K�rper beseitigen. Die zweite ist die, wo Phelan sich Katherine am
+Nacken schnappt und ihr fast den Hals bricht... Als Fan erinnere ich mich noch gut daran, wie ich
+tagelang nicht aufh�ren konnte zu kichern, nachdem ich diese Szene gelesen habe.
+
+Eine letzte - Welches ist die ,,merk"w�rdigste (im Sinne von lustigste) Idee, die man Ihnen
+als Line Developer je pr�sentiert hat?
+
+RNB: Das ist wirklich mal eine schwere Frage... aber ich denke es ist wohl die, wie wir Natasha
+Kerensky zur�ck ins Leben holen k�nnten.
+
+Etwas, was wir vor kurzem hier in Deutschland diskutiert haben. Wie genau ist der Status
+der CBT Romane, die FanPro in Deutschland ver�ffentlicht? Werden sie alle als Canon
+betrachtet? Machen Sie dort Unterschiede? Verwenden Sie diese z.B. auch, um
+Factchecking f�r neue B�cher zu betreiben?
+
+RNB: Ich w�rde sie gerne als Canon annehmen, aber leider hatten wir einfach nicht genug
+Kommunikation, die n�tig w�re, um dieses tats�chlich den Fall sein zu lassen. Mit der neuen Firma
+und Organisation hoffe ich sehr, dass wir zuk�nftig genau dieses Level an n�tiger Kommunikation f�r
+alle fremdsprachigen B�cher gew�hrleisten, f�r genau diesen Zweck.
+
+Also, weiter zu etwas ernsterem und vor allem aktuelleren Thema. Was k�nnen Sie uns
+�ber die aktuellen Gespr�che zwischen IMR und WizKids erz�hlen?
+
+RNB: WizKids hat IMR die Lizenz erteilt, folgende Werke zu ver�ffentlichen: Technical Readout: 3050
+Upgrade, Classic BattleTech Introductory Box Set, Total Warfare korrigierte zweite Auflage,
+TechManual und Starterbook: Sword and Dragon; IMR hat seitdem eine Marke namens Catalyst Game
+Labs gegr�ndet, um diese Werke zu ver�ffentlichen. Catalyst hat vor kurzem bekannt gegeben, dass
+sie eine Absichtserkl�rung mit Alliance unterschrieben haben, um Classic Battletech Produkte in der
+ganzen Welt zu vertreiben. Und IMR steht in finalen Verhandlungen, um endlich die Lizenz
+unterzeichnen zu k�nnen, die es uns erlauben wird, weitere Classic BattleTech Produkte in der
+Zukunft zu ver�ffentlichen. Sobald wir mehr Informationen haben, werden wir sie auf
+catalystgamelabs.com ver�ffentlichen.
+
+Wie sind Ihre Erwartungen? Was erhoffen und ertr�umen Sie sich f�r CBT?
+
+RNB: Endlich einmal zur GenCon zu fahren, ohne dass irgendjemand am Stand vorbeischaut und
+sagt: ,,Wow, ihr macht noch immer Battletech?" Mit Total Warfare und endlich einer aufpolierten
+Startbox, die auch Plastik Minis enth�lt - mal ganz abgesehen von Starterbook Sword and Dragon
+
+                                                                                       11
+
+
+und TechManual - und die in diesem Sommer auch in die L�den kommen wird, ist es also mein Ziel,
+endlich zu einem Punkt zu kommen die Aufmerksamkeit am Spiel so weit zu erh�hen, dass sich Leute
+(und H�ndler) nicht mehr fragen, ob es noch produziert wird und neue Sachen herauskommen,
+sondern dass sie wissen, dass es produziert wird und in den Regalen der H�ndler zu finden sein wird,
+egal, wo man ist.
+Da ja jetzt die Gespr�che um die neue Lizenz so gut wie abgeschlossen sind, denken Sie,
+dass sich Ihre Position in der ,,Firma" �ndern wird?
+RNB: Anfangs nicht, nein. Ich w�rde gerne in eine Position kommen, wo ich dann die Zeit habe, zu
+helfen, weiter zu arbeiten und neue Spiele zu entwickeln, die wir dann ver�ffentlichen werden, aber
+es gibt immer noch so viel zu tun mit dem Rebranding/Relaunching von BattleTech... Tactical
+Operations entwickelt sich zu einer noch gr��eren Angelegenheit in Sachen Entwicklung und
+Fertigstellung als Total Warfare oder TechManual... und das will wirklich was hei�en!
+Ja, wir wissen, dass das schwer zu beantworten ist und vielleicht ist es auch noch zu fr�h
+daf�r. ABER welche Quellenb�cher k�nnen wir 2007 noch erwarten?
+RNB: Also, zum einen gibt es ja die Liste auf www.catalystgamelabs.com . Wahrscheinlich wird es
+noch ein oder auch zwei weitere geben, aber da werdet ihr leider abwarten m�ssen.
+Zum Schluss, k�nnen Sie den Fans vielleicht ein paar Tipps geben, wie sie sich einbringen
+k�nnen? Wie man Spieltester wird oder vielleicht der n�chste Line Developer??
+RNB: Lasst nichts unversucht. Schickt Geschichten und News-Artikel an BattleCorps zur
+Ver�ffentlichung. Wir brauchen immer neue Spieletester, also versucht herauszufinden, ob es da
+M�glichkeiten gibt. Gebt nicht auf. Unsere Sparte ist ziemlich klein und so gibt es immer mehr Leute
+die rein wollen, als es dann tats�chlich schaffen... aber das bedeutet einfach nur, dass ihr hartn�ckig
+sein m�sst. Bleibt dran, auf jede Art und Weise m�glich... irgendwas gibt immer nach... und dann
+hinterher mit Nachdruck. 
+
+Jetzt folgt ein exklusives Preview des kommenden Starterbook Sword & Dragon. Durch den
+Umfang der Datei findet ihr hier nur ein paar Seiten. Das komplette 23 Seite Preview findet
+ihr nur unter www.battletech-newsletter.de
+
+                                                                                       12
+
+
+                                                                                                        WB  WB
+
+   April 3034: McKinnon's Raiders Command Lance on Tukayyid advancing through the Pozoristu Mountains.
+
+ THE RIGHT PATH
+UNSPOKEN TRUTHS
+
+                                Sorenson's Sabres, Command Lance
+
+                                                                                                        WB  WB
+
+                                                                                                                13
+
+
+Mountain Free re Range, Pozoristu Mountains                                    "Ian, look I--"                                                           FICTION
+Tukayyid, Free Rasalhague Republic                                             "Stow it, Mark. We'll talk later. Alpha One, out." He broke contact.
+6 April 3034                                                                   Damn it.                                                                  INTRODUCTION & HISTORY
+                                                                               He was going to have to relieve Mark of duty.
+   The nightmare began with a light in the sky, a diamond chip against         When his father had died, Ian had inherited more than McKinnon's          THE FOX'S TEETH
+the purple of the dying night.                                              Raiders. He'd also inherited responsibility for his brother. And the simple
+                                                                            truth was Ian had failed that responsibility.
+   And Captain Ian McKinnon almost missed it.                                  Failed Mark.
+   Because Mark McKinnon's deep voice came rolling out of his radio.           No matter what he tried, Ian had never been able to convince his
+"What's up?"                                                                brother to take the right path. It broke Ian's heart. Mark was a good man,
+   "You didn't get back last night," said Ian evenly. He'd been up at zero  brave and loyal (if not overly smart) and Ian loved him. But after years of
+dark thirty prepping the ex. Mark's rack hadn't been slept in.              trying he just didn't know how to make Mark see.
+   Mark laughed. "You sound like Mom."                                         He sighed heavily, glanced up. The eastern sky was ablaze with
+   "I'm not your mother, MechWarrior," said Ian coldly, "I'm your           color, but night still reigned in the west: indigo fading to black at
+commanding officer."                                                        the horizon.
+   "C'mon, Ian."                                                               A flicker of motion caught his eyes: a pinpoint of sparkling white
+   "You have an obligation to be well-rested before a mission," Ian         drifted across the purple sky, then dipped. Meteor, he thought. And
+snapped.                                                                    then, No, that was a course change.
+   "A mission," Mark snorted. "Now training KungsArm� recruits is a            Couldn't be a military drop--the recruits were still struggling to
+mission."                                                                   master battalion-level tactics. They were months away from training
+   Ian pressed his lips together in a tight line. "I don't give a damn      a planetary assault. This morning's ex was a simple company versus
+whether you like it or not, this ex is your mission."                       company engagement.
+   "Hey, I've never let anyone down," said Mark hotly.                         And it couldn't be a real attack. What ronin unit would bother with
+   "Are you gambling again?" Ian shot back.                                 Tukayyid? The planet was mostly farmland with a few religious enclaves
+   Sudden silence. There it was. The Question.                              sprinkled in. No targets of any strategic value.
+   A pause. "N-no."
+   Ian closed his eyes. In his experience innocent men didn't pause.
+
+New Renton Wildlands, Just Outside of Clarkston                                Getting orders to train Republic KungsArm� troops hadn't helped.          SORENSON'S SABRES
+Damian, Free Rasalhague Republic                                            And now Damian Aerospace Defense had detected three DropShips,
+22 June 3035                                                                burning in fast and silent. They had to be pirates.                          RULES ANNEX
+
+   The bass rumble shook the earth, reverberating up through the               And all three were 'Mech carriers.
+Marauder's legs and into the command couch. Tai-i Daniel Sorenson felt         Sorenson's Sabres had taken up position in a riparian valley south of
+the coming of battle in his spine.                                          the river and north of Clarkston. His troops were staged in a long skirmish
+                                                                            line south of the river, between the enemy LZ and the city. The twelve
+   His body was clenched tight, eyes glued to the slice of forest visible   KungsArm� 'Mechs were back a couple klicks, staggered off the Sabres'
+through his canopy, right hand poised millimeters from his primary          right flank, well away from the pirates' expected line of advance.
+trigger. A single bead of sweat traced down the back of his neck.              Sorenson leaned forward, selected the Militia frequency. "Militia One,
+                                                                            this is Sabre One. Make sure you hold your troops back." Of course, Major
+   What the hell is wrong with me?                                          Rick Kennsington already had his orders, but these weren't Combine
+   The universe had gone mad.                                               soldiers and so Sorenson felt the need to repeat himself.
+   First the Principality of Rasalhague had declared its independence          The Militia was green and he'd seen too many pointless deaths already.
+from the Combine. Then the warlords Marcus Kurita and Vasily                   "Hai, Sorenson-sama."
+Cherenkoff had disobeyed the Dragon and launched a war to bring the            That simple Japanese courtesy said a lot. Like Sorenson, Kennsington
+wayward province back into the fold. Now DCMS soldiers were fighting        had been a Combine soldier, one of the few members of Damian Militia
+their brothers on behalf of the new nation.                                 with significant combat experience.
+   As bad as all that was, it was worse for those Combine troops who           Only Kennsington had left the Combine, while Sorenson had stayed.
+were also Rasalhagian.                                                         He drew a deep breath, wondering what--
+   Like Sorenson.                                                              The thought was cut off by the sudden whine of laser fire. The
+   He'd made the agonizing choice to remain loyal to the Combine, but       underbrush to Sorenson's left caught fire.
+not all Rasalhagians had. Two of Sorenson's men, Izzy Soderstrom and           A fast, little Locust had appeared at the top of a hill, limned by the
+Cedrick Sveinson, had tried to defect to the Republic and it had fallen to  blue sky. The light 'Mech was painted a lustrous black with crimson
+Sorenson to stop them. He had.                                              highlights. A wicked-looking curved blade marked its cockpit.
+   Only to learn the next day that the Coordinator was allowing                Pirate.
+Rasalhagian soldiers to return to their homeland.
+
+                                                                            14 5
+
+
+WB  RA
+
+                                      The Seventh Crucis Lancers and Fifth Sword of Light clash in Benet III's Aurora Badlands.
+
+IN T R OD UCTIO N Welcome to the rst in a brand new series: the Starterbook. BattleTech tournaments run directly by Catalyst Game Labs at the
+
+Once players have tried their hands at BattleTech, they can jump Origins International Games Expo�, any Gen Con Game Fair�, and
+
+into the further excitement of the Classic BattleTech universe many other conventions all use the rules presented in Total Warfare.
+
+through a Starterbook.                                         Note: The Classic BattleTech Introductory Box Set is the perfect
+
+Starterbook: Sword and Dragon is a companion volume to way to learn how to play Classic BattleTech. However, players
+
+the Classic BattleTech Introductory Box Set, allowing players to may have learned how to play Classic BattleTech through other
+
+participate in the con icts between the ancient enemies of House means (such as another rulebook, like Total Warfare, through
+
+Davion and House Kurita.                                       a friend, and so on). While the Starterbook: Sword and Dragon
+
+And all you need is the box set to use this product!           is speci cally designed to act as a bridge between the Classic
+
+                                                               BattleTech Introductory Box Set and Total Warfare, players can
+
+Introductory vs. Standard Rules                                still use and enjoy this book if they know how to play BattleTech
+
+Currently, BattleTech is roughly set in the year 3071-72. and yet do not own the Classic BattleTech Introductory Box Set.
+
+Though the Inner Sphere at a Glance book found in the Classic However, players will then need to purchase the Classic BattleTech
+
+BattleTech Introductory Box Set brings new players up to the year Map Set Compilation 1 and some type of gures (for example, the
+
+3067, the rules in the box set are speci cally kept at the year miniatures in the Sword and Dragon 'MechPacks) to jump into this
+
+3049, before a major technological innovation introduced many product.
+
+advanced weapons and equipment. As the name implies, since
+
+the box set is introductory, those advanced rules and weaponry Sword and Dragon 'MechPacks
+
+are not covered.                                               While players can feel free to use the miniatures from the Classic
+
+Similarly, while the ction found in Starterbook: Sword and BattleTech Introductory Box Set as proxies for the 'Mechs found in
+
+Dragon covers events up to roughly 3071, the rules section of this book, Iron Wind Metals produces two 'MechPacks in support
+
+this product that allows players to participate in the "in universe" of Starterbook: Sword and Dragon.
+
+events are set between 3048 and 3049, in keeping with the      Sword and Dragon 'MechPack Davion and Sword and Dragon
+
+introductory nature of this product.                           'MechPack Kurita each contain four unique 'Mech variants, to
+
+The more advanced rules and equipment are included in Total be used in conjunction with the corresponding unique 'Mech
+
+Warfare, which is considered the "standard rules" of play. They variants found in this volume.
+
+represent all tournament-appropriate rules: the "big" Classic  Ask your local retailer about the Sword and Dragon 'MechPacks,
+
+                                                               or visit www.ironwindmetals.com.
+
+                                                                                                                                     15
+
+
+HOW TO USE THIS BOOK                                                 RULES ANNEX                                                                    FICTION
+                                                                        The Rules Annex provides a wealth of rules that allow players to take
+   The following provides a quick overview of each section of                                                                                       INTRODUCTION & HISTORY
+Starterbook: Sword and Dragon.                                       the information presented in the previous sections of Starterbook:
+                                                                     Sword and Dragon and apply them to Classic BattleTech games. This              THE FOX'S TEETH
+A BRIEF HISTORY                                                      includes unique MechWarrior abilities and 'Mech quirks, as well
+   This section builds o of the information presented in A Brief     as a Prototype Weapons and Equipment section detailing more                    SORENSON'S SABRES
+                                                                     advanced equipment found on eight of the 'Mechs in this product.
+History of the Inner Sphere in the Inner Sphere at a Glance book
+found in the Classic BattleTech Introductory Box Set (players           Finally, the Rules Annex contains the Sword and Dragon
+without access to this product can download the Inner Sphere at      Campaign: 3048-49, a unique campaign system that allows
+a Glance book for free at www.classicbattletech.com). Focusing       players to directly involve themselves in the battles of these two
+speci cally on the histories between these two factions, A Brief     unique 'Mech commands. The open-ended nature of the system
+History: House Davion and House Kurita provides a foundation for     also means players can revisit the campaign again and again, with
+the rest of the book.                                                each game providing a di erent experience and outcome.
+
+THE FOX'S TEETH                                                      RECORD SHEETS
+   The Fox's Teeth catalogs the most important events in this elite     The nal part of the book includes thirty-two pre-generated
+
+House Davion independent command, and includes several Table         record sheets for the 'Mechs detailed in The Fox's Teeth Personnel
+of Organization and Equipment (TO&Es) that track the company         and Sorenson's Sabres Personnel sections. Any weapons and
+down through history.                                                equipment found on the record sheets that are unfamiliar from
+                                                                     the Equipment section of the Classic BattleTech Rulebook found
+THE FOX'S TEETH PERSONNEL                                            in the Classic BattleTech Introductory Box Set are detailed in the
+   Dossier (and illustrations) of each MechWarrior--along with a     Rules Annex section of this book (see Introductory Vs. Prototype Vs.
+                                                                     Standard below for the exception).
+history of their speci c 'Mechs--convey the unique aspects of
+each warrior and what makes them tick.                                  Illustrations: The illustrations on each record sheet do not
+                                                                     represent the exact variant of the 'Mech detailed. Instead, those
+SORENSON'S SABRES                                                    illustrations are from various Technical Readouts and represent
+   This section conveys the history of this notorious House Kurita   the stock design of the 'Mech in question (i.e., while weapons and
+                                                                     equipment may change, the basic look of a given 'Mech always
+independent command, including TO&Es covering the time               stays the same).
+period from the force's formation until the present.
+                                                                        Note that this also applies to the photos in the Fox's Teeth
+SORENSON'S SABRES PERSONNEL                                          and Sorenson's Sabres Personnel sections. When available, the
+   Extravagant illustrations and informative dossiers convey all     miniature that exactly matches the `Mech stats is used. When a
+                                                                     speci c variant is not available in miniature form, however, a
+the particulars of the MechWarriors--and their 'Mechs--that          "stock variant" miniature is used; as with the illustration, the basic
+constitute this famous combat command.                               look remains the same, even if some weapons may be di erent.
+
+                                                                     Introductory Vs. Prototype Vs. Standard                                        RULES ANNEX
+                                                                        Eighteen of the record sheets mount weapons and equipment
+
+                                                                     found in the Classic BattleTech Introductory Box Set.
+                                                                        Eight of the record sheets (representing the command lance of
+
+                                                                     each company as of the year 3049) include prototype technology;
+                                                                     the word "prototype" appears under the Tech Base in the 'Mech
+                                                                     Data section of those record sheets (rules for the use of that
+
+                                                                                                                    technology is found in the
+                                                                                                                    Rules Annex, p. 50).
+
+                                                                                                                       Finally, Starterbook: Sword
+                                                                                                                    and Dragon also contains
+                                                                                                                    an additional set of record
+                                                                                                                    sheets for those same eight
+                                                                                                                    command 'Mechs, but
+                                                                                                                    mounting standard weapons
+                                                                                                                    and equipment as presented
+                                                                                                                    in Total Warfare (not the
+                                                                                                                    prototype equipment
+                                                                                                                    contained in the Rules Annex).
+                                                                                                                    Players wishing to make use
+                                                                                                                    of those record sheets must
+                                                                                                                    own Total Warfare.
+
+                                                                     16 11
+
+
+                                    Lucas Cunningham
+
+                Im Schatten des Krieges
+
+                                       Teil III
+
+New Montenegro
+San Martin
+
+Der Morgen graute.
+"LEGT AN ... Ziel aufnehmen ... FEUER!" Sieben TK Sturmgewehre bellten einmal auf. Die Wand hinter
+dem ehemaligen Marquis von San Martin f�rbte sich rot. Der tote K�rper landete unter dem von den
+W�nden des Innenhofes zur�ckgeworfenen Schalls ger�uschlos auf dem Granitboden. Ein roter Fleck
+breitete sich aus.
+
+Marquis Ramon Yu blickte auf seinen eben verschiedenen Cousin hinab und nickte huldvoll: "Colonel,
+Sie k�nnen Ihre Leute wegtreten lassen."
+"Sire." Garibaldi blickte seinen Command Sergeant Major kurz an.
+"Freicorps WEGGETRETEN!"
+Die angetretenen Offiziere und Mannschaften der S�ldnertruppe zerstreuten sich.
+"Na endlich, Fr�hst�ck." murrte Steuben.
+"Irgendwie hab ich keinen Hunger mehr." Meinte ein junger Leftenant, was diesem nur einen
+ver�chtlichen Blick von seitens des Majors einbrachte.
+Garibaldi hingegen folgte Yu.
+"Ein wundersch�ner Morgen um mit einer leidigen Angelegenheit abzuschlie�en. Meinen Sie nicht,
+Colonel?" Der Marquis sog die blutgeschw�ngerte Morgenluft ein.
+"Ich bin mir da nicht so sicher." Der S�ldnerkommandant beobachtete die Journalisten, die von den
+pers�nlichen Sicherheitskr�ften des Marquis weggef�hrt wurden.
+"Mein lieber Garibaldi, Sie sind sich nicht nur nicht sicher, Sie sind ganz und gar nicht meiner
+Meinung." stellte Yu fest.
+"Ihre Intention kann ich durchaus verstehen, doch bin ich nicht wirklich mit der Durchf�hrung
+einverstanden, beziehungsweise mit deren Au�enwirkung. Wenn Sie Ricardo unbedingt h�tten tot
+sehen wollen, h�tte Sie ihn einfach verschwinden lassen oder am besten deportiert. Dann h�tten Sie
+einen oder zwei Auftragskiller auf ihn angesetzt und das Problem w�re ebenso erledigt gewesen, ohne
+dass Sie hier an Popularit�t einb��en."
+"Sehen Sie mein lieber Colonel, ich wollte ihn tot sehen, mit eigenen Augen. Au�erdem wird die
+Geschichte gn�dig mit mir sein, ich habe vor, sie selbst zu schreiben."
+Die beiden M�nner blickten sich gegenseitig in die Augen. Garibaldi ein bulliger, Mann mit dem
+typischen Bulldoggen-Gesicht eines Unteroffiziers, die Haare eine vorbildliche B�rste. Yu hoch
+aufgeschossen, etwas mager, perfekter Haarschnitt, weiche gepflegte H�nde. Er hatte eine gewisse
+�hnlichkeit mit Steuben, welcher seinen Cousin wohl h�chstpers�nlich erschossen h�tte, wenn er in
+Yus Lage gewesen w�re.
+"Winston Churchill."
+"Sire?"
+"Der sagte das einst. Ist schon lange her." Yu wandte sich ab und ging in den Palast.
+Garibaldi blickte ihm nach und sch�ttelte den Kopf: "Ich h�tte jetzt auf Amaris getippt." Dann wandte
+auch er sich ab und ging zur Offiziersmesse.
+
+Wie Steuben verdarb Blut ihm ebenfalls nicht den Appetit, schon seit Jahren nicht mehr. R�hrei,
+W�rstchen, Speck und Toast auf dem Teller geh�uft, setzte er sich zu dem Kommandeur seines
+zweiten Mechbataillions.
+
+                                                                                                       17
+
+
+"Und Felix, was halten Sie von unserem kleinen Schauspiel?" wollte der Colonel wissen.
+Steuben, der sich gerade ein St�ck Pfannkuchen mit Ahornsirup in den Mund geschoben hatte, kaute
+gen�sslich zu Ende: "L�stig und diese Unzeit hat mich schon immer gest�rt. Erschie�ung bei
+Morgengrauen. Ich hatte heute noch nicht mal Zeit f�r eine Tasse Kaffee."
+"H�tten Sie nur fr�her aufstehen m�ssen." Marisha Steele blickte von den Resten ihres kargen
+Fr�hst�cks auf.
+Steubens Stellvertreter lachte: "Der und fr�her aufstehen? Vergessen Sie es Risha, da muss schon
+wirklich was Wildes passieren. Gibt es da nicht die Geschichte, wie Sie auf der Akademie den
+�bungsalarm verschlafen haben Major?"
+Der Major verzog das Gesicht.
+"Wer w�rden Sie sagen, hat: `Die Geschichte wird gn�dig mit mir sein, denn ich habe vor, sie selbst
+zu schreiben' gesagt?" wollte Garibaldi wissen.
+"Yorinaga Kurita." meinte George McKenzie.
+Von Steuben kam: "Hanse Davion."
+"Ich h�tte auf Stefan Amaris getippt", meinte der Colonel.
+Steele zog scharf die Luft ein. Wie alle Claner reagierte sie auf den Namen Amaris allergisch.
+"Felix, ich m�chte, dass Sie mir einen Operationsplan ausarbeiten, um unsere Freunde, die Rangers,
+endlich auszur�uchern."
+"Was habe ich zur Verf�gung?"
+Garibaldi �berlegte kurz: "Ihre beiden einsatzf�higsten Kompanien, je eine Kompanie Infanterie und
+Panzer, sowie vier Luft-/Raumj�ger."
+Dem altgedienten S�ldneroffizier war nicht ganz wohl dabei, Steuben soviel Leine zu lassen, doch
+brauchte man bei Kontraguerillaeins�tzen dessen kaltbl�tige Ader.
+"Alles klar. Wie weit ist denn unser Verh�rteam mit unserem Major Kessler?"
+Der S�ldnerkommandant saugte an seiner Unterlippe: "Ich f�rchte, die m�ssen bald die
+Samthandschuhe ausziehen."
+"Samthandschuhe ist gut." Steuben schmunzelte. Dann wandte er sich an seinen Stellvertreter.
+"George, um zwohundert p.m. werden wir die erste Besprechung abhalten. Sie werden mal zusehen,
+was wir an Panzern und Infanterie haben k�nnen. Ich werde mich mit dem ND zusammensetzen."
+Etwas nachdenklich kaute er noch auf einem Bissen Pfannkuchen herum. "Steelee, Sie sorgen f�r
+Feldausr�stung. Zelte, Rationen, Handwaffen etc."
+"Aye Sir." Die Kompaniechefin wollte schon aufstehen.
+"Sie sind schon fertig?" wollte Garibaldi wissen. "Sie werden wohl einige Tage nur noch von
+Feldrationen leben."
+"Das ist vollkommen in Ordnung, Sir."
+
+Major Richard Kessler hockte seit einigen Tagen, er wusste nicht mehr wie lange, mit verbundenen
+Augen in einem feuchten Keller.
+Die H�nde waren auf dem R�cken gefesselt, die Fesseln waren an seinem eigenen G�rtel befestigt.
+Seine Beine hatte man an ein Rohr gekettet, so dass er auf den Knien sitzen musste. Unregelm��ig
+war er von zwei Wachen gef�ttert worden, ohne dass man auch nur ein Wort zu ihm sagte.
+Nun �ffnete sich seine Zellent�r und wieder waren die Schritte zweier Personen zu h�ren. Seine
+Fu�fesseln wurden gel�st und die beiden Wachen halfen ihm auf die Beine.
+"Wohin werde ich gebracht?"
+Sie schwiegen und f�hrten ihn zur Zelle hinaus. All seine Fragen blieben unbeantwortet. Den Weg,
+den sie zur�cklegten, konnte er nicht zur�ckverfolgen. Am Ziel, wo immer das auch war, wurde er auf
+einen Stuhl gesetzt und an diesen fest gekettet. Dann wurde er samt Stuhl an einen Tisch geschoben.
+Geklapper von Besteck erklang. Jemand, den er wegen seiner Augenbinde nicht sehen konnte, sa�
+ihm gegen�ber und a�.
+"Was wollen Sie von mir? Ich bin Kriegsgefangener, ich habe ein Anrecht auf Behandlung nach den
+g�ltigen Kriegskonventionen."
+"Nun Gefangener", sagte sein Gegen�ber zwischen zwei Bissen, "ob und wann Sie die Anrechte auf
+eine Behandlung nach den Konventionen erhalten, h�ngt ganz von Ihnen ab."
+
+                                                                                       18
+
+
+"Richard Kessler, Major, Harbin's Rangers Mercenarie Force, Dienstnummer 2701KR22."
+Die Essger�usche begannen wieder. Sein Gegen�ber a� noch eine ganze Weile, dann h�rte Kessler,
+wie das Besteck auf den Teller gelegt und dieser etwas beiseite geschoben wurde. Sein Stuhl wurde
+etwas vom Tisch gezogen, dann machte sich einer seiner Bewacher an seiner Hose zu schaffen.
+"HEY! WAS SOLL DAS?"
+Ihm wurden Hose und Unterhose heruntergezogen.
+"Ich bin Kriegsgefangener! Sind Sie wahnsinnig? Ich habe ein Anrecht auf Behandlung nach den
+Kriegskonventionen!"
+"Gefangener!" donnerte die Stimme des Verh�rmeisters. "Sie werden mir augenblicklich die
+Codew�rter, Einsatzkan�le und Ausweichfrequenzen mitteilen, dazu die Zusammensetzung der nicht
+an den Gefechten beteiligten Einheiten der Rangers. Ferner will ich Planungen �ber einen
+Untergrundkrieg, Aufmarsch- und R�ckzugsgebiete, eventuell bereitstehende Munitionsdepots und
+wahrscheinliche Camps."
+Der Major der Rangers hatte die letzten S�tze des feindlichen Offiziers nicht mitbekommen, da seine
+Gef�ngnisw�rter ihm Krokodilklammern an den Genitalien anbrachten.
+"Richard Kessler, Major, Harbin's Rangers Mercenarie Force, Dienstnummer 2701KR22." seine Stimme
+�berschlug sich fasst.
+Eine Autobatterie zischte und Kessler erhielt seine erste Stromladung.
+
+Villa Hermoza
+San Martin
+
+Die Bewohner der kleinen Ortschaft hatten nicht schlecht gestaunt, als die zwei Mechkompanien des
+Freicorps Garibaldi zusammen mit Panzern und Infanterie in die kleine Ortschaft einger�ckt waren.
+Der B�rgermeister stand eingesch�chtert vor Steuben und plapperte in einem Kauderwelsch aus
+Russisch und Mandarin auf ihn ein.
+
+Der Major der �ber seinen Overall noch eine Splitterschutzweste trug f�hlte sich klatschnass. Ihm
+rann der Schwei� in Sturzb�chen herunter. Ein junger Corporal der Infanterie versuchte zu
+�bersetzen. Doch trotz capellanischer Herkunft hatte auch dieser seine Probleme mit der Mundart des
+alten Mannes.
+"Also ich glaube, er sagt, dass ein Scouttrupp der Rangers auf einer Ranch vierzig Kilometer s�dlich
+gesichtet worden ist, vor vier oder f�nf Tagen."
+"So, glauben Sie, Marek?" Steuben wandte sich ab und sein Blick viel auf f�nf Kinder zwischen elf und
+f�nfzehn Jahren, die ihn und seinen Mech, welchen er direkt vor dem Rathaus geparkt hatte,
+anstarrten.
+Er ging auf sie zu und der B�rgermeister verstummte. Marek nahm einen flehenden Blick des alten
+Mannes wahr. Der junge Infanterist biss sich auf die Unterlippe.
+"Na Ihr? Spricht einer von Euch englisch? Oder deutsch?" fragte Steuben und l�chelte fr�hlich. Viele,
+die ihn schon l�nger kannten, inklusive Colonel Garibaldi, hatte der New Capetowner schon damit
+�berrascht, dass er sehr gut mit Kindern konnte. Was daran liegen konnte, dass er selbst als
+jugendlicher ein unausstehlicher Rotzl�ffel gewesen war und solche sozial wichtigen Unternehmungen
+wie das Einschmei�en von Scheiben immer an vorderster Front betrieben hatte. Oder, dass er in dem
+Haifischbecken von vier �lteren Br�dern aufgewachsen war und jeden j�ngeren als Verb�ndeten
+angesehen hatte.
+Ein M�dchen nickte mit dem Kopf: "Nat�rlich k�nnen wir englisch."
+"Ich kann auch deutsch!" Behauptete der kleinste Junge stolz.
+"Sehr gut." Steuben zerzauste ihm die Haare. "Aber sagt mal, der B�rgermeister erz�hlt von einigen
+Fremden, die sich auf einer Ranch weit s�dlich herumtreiben sollen."
+"Neee", machte der Junge, dem er eben die Haare zerzaust hatte, "da treiben sich Leute auf der
+Brighton Ranch herum."
+"Ach?" Steuben blickte kurz zum B�rgermeister, der jetzt bleich wurde. "Und wo ist die Brighton
+
+                                                                                       19
+
+
+Ranch?"
+Das �lteste M�dchen deutete die Stra�e herunter: "Etwa eine halbe Stunde au�erhalb der Stadt, an
+der Kreuzung rechts."
+"Danke, vielen Dank." Der Major winkte einen anderen Infanteristen heran. "Sehen Sie mal beim
+Nachschub nach, ob wir etwas Schokolade er�brigen k�nnen."
+"Aye, aye Sir."
+Steuben trat wieder zum B�rgermeister: "Corporal, �bersetzen Sie bitte: Warum hat er uns
+angelogen?"
+"Er brauch nicht zu �bersetzen." antwortete der B�rgermeister in gebrochenem Englisch. "Ich will
+keinen Krieg in dieser Stadt."
+Er packte den alten am Kragen: "T�usch mich nie wieder!"
+Der B�rgermeister nickte. Es waren nicht die Worte oder das Gebaren des Majors, was ihn
+einsch�chterte, es war der eiskalte, seelenlose Blick.
+Dann sprach Steuben den Corporal an: "Marek, wir schlagen unser Hauptquartier im Saloon auf.
+Besprechung mit den Kompanief�hrern in drei�ig Minuten. Captain Falk soll einen Sicherheitskordon
+aufstellen."
+"Aye, aye Sir." Wie im Feld �blich verzichteten die Infanteristen auf jegwelchen Salut.
+Der Major verlie� den B�rgersteig und ging in Richtung Saloon. Er war keine f�nf Schritte gegangen
+da drehte er sich zum B�rgermeister um: "Sie kommen mit."
+Mit h�ngenden Schultern folgte ihm der alte Mann.
+Im Saloon hatten schon einige von Steubens Stabsoffizieren Quartier bezogen.
+"Ich habe vom Wirt eine aktuelle Karte der Gegend erhalten, Sir." Captain McKenzie deutete auf
+mehrere zusammengestellte Tische.
+"Okay, B�rgermeister, wo genau ist die Brighton Ranch?"
+Der alte Mann zeigte ihm die Position auf der Karte.
+Nach und nach trudelten die vier Kompanief�hrer ein.
+"So, Herrschaften: Wie unser werter Herr B�rgermeister mir dann doch nach einigem Herumdrucksen
+erz�hlt hat, treiben sich die Rangers hier in der Gegend herum." Steuben grinste und zog einen Kreis
+um die Brighton Ranch. "Ich m�chte, dass die Ranch untersucht wird. Etwas Infanterie sollte
+normalerweise reichen, doch der ND meint, dass dies hier tats�chlich das Gebiet ist, in das sich die
+Rangers zur�ckgezogen haben und von dem sie mit den anderen S�ldnertruppen einen Gegenschlag
+oder Partisanenkrieg f�hren werden. Steelee, Sie werden eine Mechlanze zur Unterst�tzung abstellen,
+damit unsere Leute da drau�en nicht ungedeckt sind. Aber halten Sie sich zur�ck! Die Infanterie wird
+die Bev�lkerung schon genug in Aufruhr versetzen."
+"Aye Sir." antwortete die Clannerin. "Ich werde das selbst mit meiner Kommandolanze �bernehmen."
+"Gut. Captain Snyder, Sie werden Ihre Infanterie einweisen. Ich m�chte Checkpoints an der
+Hauptstra�e und dem Stadtzentrum. Ich m�chte zwar so wenig bedrohliches Auftreten wie m�glich,
+aber Ihre Leute sollen kein pers�nliches Risiko eingehen."
+Snyder nickte und machte sich Notizen.
+"Wir werden von hier aus weiter ins Gebirge vordringen, wo die Konzerne ihre Minen haben und ein
+Gro�teil der �brigen S�ldnertruppen steht. Colonel Garibaldi hat sie schon mehrfach zur Kapitulation
+aufgefordert. Bisher keine Reaktion. Es ist davon auszugehen, dass sie von ihren Dienstherren den
+Auftrag erhalten haben, zu k�mpfen. Man will wohl eine m�glichst gute Verhandlungsposition mit dem
+neuen Marquis haben."
+"K�nnte es nicht m�glich sein, dass die Lyranischen Konsortien Verst�rkung schicken, um uns wieder
+an die frische Luft zu setzen?" wollte Captain Josephine Nashsmith, Kommandantin der
+Panzerkompanie wissen.
+Steuben setzte sich hin und lehnte sich in den Stuhl zur�ck: "Das ist zwar durchaus m�glich, doch der
+Colonel glaubt nicht daran. Dennoch wollen wir so schnell wie m�glich hier aufr�umen."
+Seine Offiziere wirkten entschlossen.
+"Na dann weggetreten."
+
+Vor dem Haupthaus der Brighton Ranch kamen zwei Jeeps zum Stehen. Der Flecktarn war f�r
+
+                                                                                       20
+
+
+W�stengegenden ausgelegt. Die acht Infanteristen des Freicorps, die den beiden Fahrzeugen
+entstiegen, hatten TK-Sturmgewehre und Imperator Maschinenpistolen im Anschlag.
+Vier Mann schw�rmten auf dem Gel�nde aus und vier gingen die Veranda hinauf.
+Alle diese Soldaten waren in schwere Flakwesten eingepackt.
+Die T�r wurde aufgesto�en und sich gegenseitig sichernd drangen die S�ldner ein.
+"Was wollen Sie?" Eine schlanke Frau trat ihm entgegen.
+Der F�hrende S�ldner legte sofort auf sie an: "H�nde hinter dem Kopf."
+Z�gerlich kam die Frau der Aufforderung nach und trat langsam in die K�che zur�ck. Dort stand ein
+B�r von einem Mann �ber ein paar T�pfe gebeugt. Die beiden hinteren Infanteristen des Freicorps
+blickten sich gegenseitig an. Irgendetwas war falsch an dem Bild was sich ergab.
+"Wir suchen Angeh�rige von Harbins Ranger's, wir haben geh�rt, dass sich einige vor nicht allzu
+langer Zeit hier bei Ihnen eingenistet hatten." Der Corporal und ein weibliches Mitglied des Trupps
+traten in die K�che und auseinander, damit beide freies Schussfeld hatten.
+"Ja." antwortete die Frau. "Ein Aufkl�rungstrupp war tats�chlich hier. Sie erbaten Gastrecht und
+haben was zu essen bekommen, sind dann aber weiter gezogen."
+"Aha", machte der Corporal. "Wo sind denn die Kinder?"
+Die beiden Farmer warfen sich einen Blick zu.
+Erkenntnis.
+Die vermeintliche Farmerin schlug der Infanteristin das Sturmgewehr beiseite und ging in die Knie.
+Sie holte unter einer Sitzbank ein Vibromesser hervor. Mit t�dlichem Summen schnitt das
+Vibromesser durch den schweren Kampfstiefel und den Kn�chel der Infanteristin des Freicorps. Der
+Corporal drehte sich zu den beiden Frauen um und legte seine MP an. Der H�ne war schneller, als
+man glauben konnte und war beim Corporal, packte diesen am Helm und riss ihm den Kopf um.
+W�hrend der Freicorpsler mit angebrochenem Genick zusammenklappte nahm der andere dessen
+Maschinenpistole ab und schoss durch die T�r in den Flur. Die Infanteristin ging schreiend zu Boden
+und hielt sich den Stumpf ihres Kn�chels. Ein schneller Streich mit dem Vibromesser enthauptete sie.
+
+Die beiden Rangers, die sich als Farmerehepaar ausgegeben hatten, hatten Jace Mallory's Buch
+Partisanenkrieg und all seine kleinen Schweinereien gelesen. Der Kopf der Freicorpslerin wurde durch
+die T�r zum Flur geworfen, den anderen beiden Infanteristen vor die Beine. Jace Mallory, der, wie
+K�nig Zufall es wollte, vor einem halben Jahr unter dem Namen Jacob Maroney beim Freicorps
+angeheuert hatte, hob eine Augenbraue, als der Kopf an ihm vorbeikullerte und er zog eine
+Phosphorgranate hervor.
+"Hey, Gallaghar ist immer noch da drin." raunte sein Kamerad.
+"Ja, und er wird sterben, aber die beiden werden ihm Gesellschaft leisten." Er k�sste die Granate als
+eine Art Autogramm und lie� den Ring abspringen, z�hlte bis drei und warf die Granate. Sein Partner
+war schon auf den Beinen und sprintete zur T�r. In der K�che r�hrte die Imperator und auf
+Oberk�rperh�he wurde die d�nne Sperrholzwand durchschlagen.
+Mallory robbte zur T�r.
+Die Phosphorgranate explodierte. Die K�che ging in Flammen auf.
+
+Auf dem Vorhof der Ranch brach die H�lle los. Aus einer vorbereiteten Stellung fuhr ein Patton und
+er�ffnete sofort das Feuer auf die Apocalypso World Rover des Freicorps. Innerhalb weniger Sekunden
+waren die beiden Gel�ndewagen nur noch brennende Tr�mmer.
+Der Sergeant der Gruppe, die vor dem Farmhaus gewartet hatten br�llte noch ein ,,HINTERHALT" ins
+Funkger�t, dann entschied er sich, wie seine M�nner, f�r die bessere H�lfte der Tapferkeit und schlug
+sich in die B�sche.
+In diesem Augenblick erhob sich ein Penetrator auf Flammenzungen hinter einer Anh�he und
+schwebte auf dem Farmhof ein. Die in den Armen montierten schweren Extremreichweiten-Laser
+strichen �ber die Seitenpanzerung des Pattons. Der schwere Kettenpanzer wendete, zeigte dem Mech
+seine Frontpanzerung und erwiderte das Feuer.
+Neben dem Penetrator landete ein von der Zeit gezeichneter Victor. Die anderen beiden Mechs von
+Marisha Steeles Befehlslanze flankierten die Farm. Die beiden AngriffsMechs des Freicorps w�ren der
+
+                                                                                       21
+
+
+Tod f�r den Patton geesen, h�tten sich nicht weitere Panzer in den Kampf eingeschaltet.
+
+Durch die gr��te Scheune brach ein �berschwerer Alacorn MK VI Panzer. Drei Gausskugeln schlugen
+in die Front des Penetrators ein. Wie von der Faust Gottes getroffen kippte Steeles Mech hinten �ber.
+"Black Hat eins-eins-drei f�r Black Hat eins-eins-sechs ich z�hle Mech- und Panzersignaturen, die sich
+von Norden n�hern." meldete sich Cliff Ager, der Pilot des Derwish, der die Farm von rechts
+flankierte.
+"Hier Black Hat eins-eins-vier, bin unter schwerem Beschuss! Ich brauche Hilfe!"
+Steelee wuchtete ihren Penetrator wieder auf die Beine und feuerte erneut auf den Patton, zu dem
+sich noch ein Mantikor gesellt hatte.
+
+Der Victor hatte sich zwischen sie und den Alacorn geschoben und tauschte mit diesem Breitseiten
+aus. Einer der seltenen F�lle, in denen der Mech dem Panzer unterlegen war. Eine Salve aus Sechs
+Impulslasern bohrte sich in den Patton. Dunkles �l quoll aus dem Panzer. Zufrieden sah Steelee, wie
+die Crew den Panzer verlie�.
+"Black Hat eins-eins-sechs an alle; R�ckzug! Alle Mann R�ckzug einleiten!"
+Aus den Augenwinkeln bekam sie mit, wie die komprimierte Dreihundertsechzig-Grad-Sicht ihr zeigte,
+dass der Derwish-Pilot aus seiner zerschossenen Maschine ausstieg und drei gegnerische Mechs auf
+die Farm vorr�ckten. Alle am Hinterhalt beteiligten Maschinen trugen den d�monischen Engel der
+Chevallier de Vernier.
+
+Der Alacorn lie� vom fl�chtenden Victor ab und feuerte wieder auf sie. Zwei der drei
+Nickeleisenkugeln zertr�mmerten Panzerung im Torso des Penetrators. Eine schlug sogar durch die
+Torsomitte.
+Eine R�ckkopplung �ber den Neurohelm sagte ihr, dass das Gyro des Mechs besch�digt worden war.
+Durch pure Willenskraft hielt sie den Mech aufrecht. Ihr Gegenfeuer ging jedoch fehl.
+Klare Wut breitete sich in ihr aus. Im Nahkampf mit zwei Stravag-Panzern und drei Mechs, die sich
+jetzt ebenfalls in Angriffsentfernung befanden. Sie machte zwei Schritte vorw�rts und feuerte erneut
+auf den Alacorn.
+Der �berschwere Panzer absorbierte den Schaden, als w�re nichts. Seine Antwort war jedoch
+vernichtend. Das rechte H�ftgelenk von Steelees' Mech versteifte sich, als eine Gausskugel die
+Beinpanzerung durchschlug.
+Der Penetrator neigte sich wieder der Erde zu. Marisha Steelee wurde hart in die Gurte geschleudert,
+bevor sie in die Dunkelheit eintauchte.
+
+Captain Roger Vernier kletterte aus seinem Black Knight und lie� sich ein Funkger�t geben. Zwei
+Hoover mit Infanteristen der Garde des mittlerweile verstorbenen Marquis fuhren auf den Hof der
+Brighton Ranch. Ein Sergeant-Major trat vor Vernier und salutierte andeutungsweise.
+"Sammeln Sie bitte alle Gegangenen ein, derer Sie habhaft werden." Vernier blickte sich skeptisch
+um. "Wir sollten uns schnellstens zur�ckziehen, bevor das Freicorps mit Verst�rkung zur�ckkommt."
+Der Unteroffizier blickte betroffen auf die vor sich hin lodernde Farm. Der Kommandant der Chevaliers
+wusste genau was in dem San Martino vorging, aber er konnte nichts tun.
+"Los, an die Arbeit."
+Die Gardeinfanteristen schw�rmten aus.
+
+Auf Vernier trat sein Panzerkommandant zu.                                               sie aus dem
+"Also John, wie steht es um den Patton?"                                                 Black Knight
+"Totalverlust, Boss. Und ein Heckensch�tze hat drei der Crewmitglieder erschossen, als
+Panzer gefl�chtet sind."
+Der S�ldnerkommandant verzog das Gesicht: "Und der Idiot hat eben vor mir salutiert."
+"Sind halt Amateure." erwiderte der andere Chevalier.
+Sie zogen sich in den Schatten des Mechs zur�ck. Vernier blickte sich unsicher um.
+Ein Schuss krachte. Die Gewehrkugel wurde als Querschl�ger von der Beinpanzerung des
+
+                                                                                                        22
+
+
+abgeleitet.
+"Heckensch�tze!" schrie Vernier und zog seine Sunbeam Laserpistole, nachdem er sich hingeworfen
+hatte.
+Gardisten und Chevaliers gingen in Deckung. Ein weiterer Schuss peitschte, dann kehrte Ruhe ein.
+Einige Minuten warteten die S�ldner und die Garde des ehemaligen Marquis ab, dann pirschten sie
+sich vorsichtig vor. Der Heckensch�tze hatte sich wohl abgesetzt.
+"Wir haben hier eine �berlebende gefunden!" Zwei Infanteristen zogen die immer noch bewusstlose
+Steelee aus dem liegenden Penetrator.
+"Gut dann ziehen wir uns zur�cken." entschied Vernier.
+Gerade als die Gardisten die bewusstlose Captain in einen APC verfrachten wollten, meldete sich der
+Heckensch�tze wieder zu Wort. Ein Gardist, der neben dem APC stand brach mit Kopfschuss
+zusammen. Die anderen sanmartinesischen Soldaten sahen zu, dass sie in den Truppentransporter
+kamen. S�ldner und Garde zogen sich zur�ck.
+
+Als sp�ter die Feuer- und die Scoutlanze der Deltakompanie des Freicorps auf der Ranch ankamen,
+war diese bis auf die Grundmauern heruntergebrannt. Vor den Tr�mmern sa�en drei Infanteristen des
+Freicorps. Jace Mallory schwenkte sein TK Sturmgewehr. Leftenant Reimer Jung, Steelees'
+Stellvertreter hielt seine Truppe zusammen und erstattete Steuben �ber Funk Bericht: "Die
+�berlebenden melden, dass der Feind Captain Steele gefangen genommen hat."
+"Und der Derwishpilot?"
+"Corporal Ager ist tot. Er hing mit gebrochenem Genick im Baum."
+Steuben schnaufte: "Wie ist der Zustand unserer beiden Maschinen?"
+"Vom Derwish sind, wie es aussieht, nur noch �berreste �brig. Der Penetrator sieht noch recht intakt
+aus, obwohl der wohl auch ne gute Figur als Schweizer K�se machen w�rde. Au�erdem haben die
+Schweine ein paar Granaten in die Kanzel geworfen, nachdem sie Captain Steele daraus gezogen
+haben."
+"In Ordnung. Ich werde Ihnen ein Bergungskommando schicken. Anschlie�end kommen Sie zur Basis
+zur�ck Leftenant."
+"Aber Sir." protestierte Jung. "Wir m�ssen sie verfolgten. Sie haben den Captain."
+"Ich werde Sie nicht in eine Falle stolpern lassen, Leftenant. Kehren Sie nach Abschluss der
+Bergungsarbeiten zur Basis zur�ck."
+"Aye Sir." Jung schaltete die Komverbindung ab und schlug auf die Konsole seines achtzig Tonnen
+schweren Salamander. "Schei�e."
+Der Leftenant saugte an seiner Unterlippe. Er respektierte Steuben als Bataillionsf�hrer und als
+Mechkrieger. Menschlich stand der Major jedoch auf einem anderen Blatt. Auch wenn Jung zu Beginn
+seine Vorbehalte gegen die Clannerin hegte, doch in den letzten zwei Jahren hatte er sie aufgrund der
+von ihr gezeigten F�higkeiten, als Kommandantin sch�tzen gelernt. Er war nicht bereit, hinzunehmen,
+dass die Kompanie und vor allem Captain Steele nun unter Steubens Vorbehalten litt.
+
+Felix Steuben h�rte sich in Villa Hermosa den Bericht der �berlebenden Infanteristen an. Dabei starrte
+er aus dem Fenster des Saloons und regte sich kaum. Ein Mech, der Derwish, war als Totalverlust
+anzusehen. Der Penetrator musste quasi von Grund auf wiederhergestellt werden. Der Victor war
+auch nur noch eine wandelnde Ruine. Was hatte er daf�r auf der Habenseite? Ein zerst�rter Patton,
+eine abgefackelte Ranch und eine Hand voll get�teter Infanteristen.
+An einem Tisch im provisorischen Hauptquartier der Expeditionstruppe des Freicorps waren mehrere
+Offiziere damit besch�ftigt, den An- und Abmarschweg der feindlichen Truppen zur Brighton Ranch
+auszupolieren.
+"Danke f�r Ihren Bericht Gentlemen." entlie� der Major die Infanteristen. Als diese weggetreten
+waren, wandte sich Steuben an Jung. "Gibt es irgendwelche Hinweise zum Verbleib der Brighton-
+Familie?"
+"Nein Sir. Das Haus war ja auch bis auf die Grundmauern niedergebrannt. Maroney hat wirklich gute
+Arbeit mit seiner Phosphorgranate geleistet." Jung klang rechtschaffend ver�rgert.
+"Wann werden wir die Verfolgung aufnehmen? Ich meine, wir k�nnen doch nicht einfach zulassen,
+
+                                                                                       23
+
+
+dass man einen Geruillakrieg gegen uns f�hrt."
+"Ich habe einmal voreilig Truppen da hinausgeschickt, mit bekanntem Ergebnis. Sobald unser
+Feldflugplatz fertig ist und wir unsere Luftaufkl�rung haben, werden wir mit unserer eigentlichen
+offensiven Operation beginnen, nicht vorher."
+
+Das Feldlager der Chevalier de Vernier war voller Betriebsamkeit. Mechs und Panzer wurden so gut es
+die bescheidenen M�glichkeiten der Basis hergaben repariert und aufmunitioniert. Die
+F�hrungsoffiziere der alliierten S�ldnertruppen hatten sich in Captain Verniers Zelt versammelt.
+"Das war schon mal ein guter Anfang." Captain Alice Hansons von Harbins Rangers kreuzte die Arme
+vor der Brust. "Aber wie wollen sie mit der Gefangenen verfahren? Ich meine, gro�artig
+Gefangenenlager k�nnen wir uns wohl nicht leisten."
+"Nun, wir haben die junge Dame nur eingesammelt, weil es sich bei dem Penetrator um einen
+Kommandomech von Garibaldis zwoten Bataillions handelt." antwortete Vernier. "Unseren
+nachrichtendienstlichen Erkenntnissen zufolge handelt es sich bei unserer Gefangenen um Captaine
+Marisha Steelee, eigentlich Marisha vom Clan Steele Viper. Nach guter alter Clansitte haben wir sie als
+Leibeigene genommen. Wenn sie also wieder auf dem Damm ist, werden wir alle Informationen
+bekommen, die wir brauchen."
+"Als Leibeigene?" Alex Harbin stie� sich vom Zeltposten ab. "Und Sie glauben, die wird Ihnen alles
+Verraten, was Sie wissen wollen? Weil sie sie zur Sklavin gemacht haben?"
+Vernier sch�ttelte den Kopf: "Marisha ist keine Sklavin. Die Leibeigenschaft ist eine Clansitte. Ein
+hervorragender aber besiegter Feind wird in den eigenen Clan aufgenommen. Er erh�lt die Chance,
+sich vom Tech hochzudienen, bis in die Reihen der Krieger. Daf�r muss er, soviel ich wei�, drei
+Pr�fungen bestehen." Vernier zeigte seine eigene Leibeigenenkordel am Handgelenk. "H�tte man
+nach der Schlacht von Tukkayid keinen Gefangenenaustausch vereinbart, w�re ich jetzt wohl ein
+Jadefalke."
+Harbin richtete den Zeigefinger auf Vernier: "Ok, sie bekommen Ihre Chance. Wenn das nicht klappt,
+habe ich da noch die eine oder andere Idee, wie wir an unsere Informationen heran kommen."
+Es klang wie eine unheilvolle Prophezeiung.
+
+                                                                                       24
+
+
+              MBO (MechWarrior-Battletech-Online)
+
+Hallo, ich bin Jan P�schk ([Wolf]Laertes /CSJ_Kdt_Nexus). Ich bin 23 Jahre alt, wohne in Berlin und
+studiere momentan noch Physik.
+Wie man eventuell an meinem ersten Nick erkennt, bin ich mit Nico ([Wolf]Maverick) und Micha
+([Wolf]Einstein) sehr gut befreundet, durch die beiden auch zu BT gesto�en und nat�rlich Feuer und
+Flamme seit dem.
+Eine Leidenschaft die meine Kumpels nicht so recht mit mir teilen, ist MechWarrior.
+Seit kurzem spiele auch online, was mich auch dazu bewogen hat im CBT-Newsletter diesen Beitrag
+zu schreiben.
+
+Ich bin da ehr durch Zufall reingerutscht, weil ich in den Semesterferien zu viel Zeit hatte und auf
+die Seite der MBO (Mechwarrior-Battletech-Online) gesto�en bin. Dort habe ich das Forum
+durchgew�hlt und war davon begeistert. Eins folgte dem anderen und mittlerweile f�hle ich mich da
+auch recht heimisch.
+
+Ich spiele seit Mitte M�rz bei Clan Nebelparder in der MBO. Dieses Gef�hl, mit seinem Mech im
+Kampf zu stehen, ist durch den Mechwarrier4 Mercenaries MOD NetMech 4 absolut cool und es
+kommt dem nahe, was man sich im Tabletop so vorstellt. Die Waffen- und Hitzewerte sind recht
+nahe an denen des Tabletops orientiert und die verschiedenen Zeitschienen (3025, 3050, 3067,
+3070) sind ein echter Kn�ller.
+
+Die MBO (Mechwarrior-Battletech-Online)
+
+Entstanden ist die MBO in Zeiten von MW2 und damit wohl die erste und �lteste Battletech/
+Mechwarrior-Liga im deutschsprachigen Raum. Es handelt sich um eine Liga, die das Battletech-
+Universum als Hintergrund des Ligabetriebs nutzt. Jeder kann auf seine Art und Weise an dieser Liga
+teilhaben, sei es als Leiter eines Hauses/Clans oder als Krieger/RPG Charakter oder, oder, oder.
+
+Wie gesagt als Grundlage dient das BTU, was aber nicht bedeuten soll dies auch wirklich sklavisch
+einzuhalten, wie es schon auf der Hauptseite hei�t: ,,Uns geht es in der Hauptsache um den Spa�
+am Spiel...".
+
+Alle Planeten sind in einer Datenbank verzeichnet. Einheiten k�nnen bewegt und produziert werden.
+Dann kann man mit diesen angreifen. Die K�mpfe werden in der Regel mit MechWarrior NetMech4
+abgehandelt (was aber kein Muss ist es wurden auch schon K�mpfe mit z.B. MegaMek abgehandelt;
+Hauptsache beide Parteien einigen sich darauf). Was die Liga in meinen Augen ausmacht, ist die
+Mischung unterschiedlicher Leute: jung und alt, BT-Fanatiker, reine MW-Spieler und dazwischen
+nat�rliche jede Menge Zwischenstufen. Diese unterschiedlichen Interessen alle unter einem Dach zu
+versammeln und dort einen guten Kompromiss zu finden, daf�r steht in meinen Augen heute die
+MBO. Eigentlich ist es ziemlich schwer die MBO kurz zu skizzieren deswegen �berlasse ich es Euch
+selber, dieses Bild zu malen ;) .
+
+                                                                                     25
+
+
+Zu diesem Anlass m�chte ich euch auch mein erstes Interview von einem der Admins der MBO
+pr�sentieren:
+
+Maiki links ich rechts, anl�sslich des Offline Treffen 2007 der MBO bei Sondershausen
+
+BT-NL: Hi Maiki! Vielen Dank, dass Du uns f�r ein paar Fragen zur Verf�gung stehst!
+Wie bist du zu Battletech bzw. MechWarrior gekommen?
+Maiki: Eigentlich fing alles um 1990 mit der Gray Death - Trilogie an, seid dem hat mich das Thema
+einfach nicht mehr losgelassen.
+BT-NL: Zu BT: Welcher der Romane, welche Fraktion und welcher Charakter gefallen dir am besten?
+Maiki: Dadurch, dass ich mit der Gray Death Trilogie angefangen habe, ist Entscheidung am
+Thunder Rift auch mein Lieblingsbuch.
+Mm, welche Fraktion mir am besten gef�llt, dass sind eindeutig die Clans und im besonderen - als
+Nebelparder in der MBO - nat�rlich die Nebelparder schon seit Ewigkeiten. Aber eigentlich generell
+die Clans: Ihre Gesellschaft, das Ehrgef�hl und ihre Ansichten, das fasziniert mich eigentlich am
+meisten.
+Als Charakter w�rde ich als CSJler schon Lincoln Osis nehmen.
+BT-NL: Lincoln Osis ist ja schon ein tragischer Charakter, auch weil er den Untergang der
+Nebelparder miterleben musste...
+Maiki: Na ja, es ist traurig, aber wie man auch an der MBO sieht, muss es nicht sein, dass Clan
+Nebelparder v�llig ausgel�scht wird, und auch au�erhalb der MBO, in den anderen Ligen, existiert
+Clan Nebelparder weiter und hat durchaus Anh�nger. Daran sieht man auch, dass die BT-Fans kein
+Interesse daran haben, so ein Clan mit seinem Wesen und seinen Ehrvorstellungen auszul�schen.
+Vielleicht haben wir ja Gl�ck und einer der CBT-Autoren r�ckt diesen Clan in irgendeiner Weise
+wieder ins Rampenlicht einer Zeitschiene.
+
+                                                                                     26
+
+
+BT-NL: Seid wann spielst du online?
+
+Maiki: In der MBO seit Mechwarrior 3 erschienen ist, vorher eigentlich weniger, da um 1997 die
+ersten ISDN-Flatrates usw. raus kamen. Also richtig angefangen habe ich mit MW3 ca. 1999.
+
+BT-NL: Seit wann bist du Admin in der MBO und wie kam es dazu? Freiwillig oder
+ehr aus Zwang?
+
+Seit 2001 bin ich Admin der MBO. Das hat sich so ergeben. Die MBO war zwischenzeitlich ein Verein,
+und ich bin beim ersten ordentlichen Treffen zum Technikvorstand ernannt worden. Ich f�hrte die
+administrativen Aufgaben aus; d.h. das Forum, die Webseite und die Server usw. Irgendwann hat es
+sich dann so ergeben, dass ich als einziger �brig geblieben bin.
+
+BT-NL: Wie viel Zeit verbraucht so ein Adminleben, damit man sich so was mal vorstellen kann. Ich
+kann mir vorstellen Du kommst gar nicht mehr oder selten zum spielen, oder?
+
+Maiki: Tja Zeit, ja, das ist eine gute Frage. Eigentlich verbringe ich ziemlich viel Zeit damit.
+Durchschnittlich nur f�r das Forum zum Beispiel sind es �ber den Tag 3 bis 4 Stunden, abends zur
+Hauptzeit sogar 6 bis 7 Stunden.
+Dazu erstelle ich f�r den Ligabetrieb die Planetendaten d.h. die einzelnen Z�ge der Einheiten und die
+Verwaltung, die auch noch viel Zeit in Anspruch nimmt.
+
+BT-NL: Was macht dir als Admin am meisten Spa� bzw. welche Aufgaben, wenn es da welche gibt,
+die einem Spa� machen k�nnen? Was hasst du als Admin?
+
+Maiki: Ganz klar, die Leute mit denen man in der MBO Kontakt hat. Sagen wir mal 70% der Arbeit
+machen mir Spa� und die anderen 30% sind es eigentlich nur �rger.
+Aber Spa� macht das eigentlich schon. Die ganze Arbeit mache ich ja gerne und im Allgemeinen
+wird das auch von den Leuten in der MBO gedankt. Es ist ja schlie�lich mein Hobby und au�erdem
+tendiert die MBO immer mehr zu einer Lebensaufgabe.
+
+Was mich �rgert? Falschheit, wenn Leute mit Problemen zu mir kommen und schlicht und einfach
+nicht ehrlich zu mir sind, das �rgert mich am meisten.
+
+BT-NL: Welchen Mod von Mechwarrior 4 magst du eigentlich am meisten?
+
+Maiki: Na ja, ich hoffe, dass ist jetzt keine Pfandfrage, aber von der Simulation her auf jeden Fall
+NetMech4. Ansonsten w�rde ich sagen, ist der NBT Hardcore noch annehmbar, aber das war's auch
+schon.
+
+BT-NL: Was meinst du zur Aussage: " Die Mechwarriorgemeinde ist eine kleine aussterbende
+Gruppe, die auch noch durch die unterschiedlichen Mods so zerstreut wird bzw. durch die
+unterschiedlichen Mods beg�nstigt wird"?
+
+Maiki: Na ja ich sehe das nicht so, dass wir eine aussterbende Art sind. Es ist eher die
+Glaubensrichtung der einzelnen Leute, die gerade die Szene so interessant machen. Generell sind so
+viele Leute in verschiedenen Altersstufen in der Szene aktiv. Das sieht man auch hier am Beispiel
+der MBO: wir haben Leute hier, die sind teilweise �ber 40-50 und dann haben wir hier unsere
+"Zockerkiddis", die so um die 20 sind und die im Allgemeinen nur wissen, wo der Feuerknopf des
+Joysticks ist.
+Es ist keine aussterbende Art, eher eine Konsolidierung der Szene, in der die unterschiedlichen
+Glaubensrichtungen sich gegenseitig erg�nzen.
+
+                                                                                     27
+
+
+                   BT-NL: Was meinst du zur Aussage: "BT-Getreue
+                   und reinen Mercszocker vertragen sich nicht gut"?
+
+                   Maiki: Die vertragen sich schon, zumindest vom
+                   Menschlichen her gesehen. Nur ihre Ansichten
+                   vom Spiel selber sind anders.
+
+                   BT-NL: Abschlie�end liegt mir noch die Frage auf
+                   den Lippen: Was machst du eigentlich sonst,
+                   au�er deinem Beruf nachzugehen, dich mit der
+                   MBO zu besch�ftigen oder NetMech4 zu spielen?
+
+                   Maiki: Was jeder normale Mensch auch tut ...
+                   schlafen.
+
+�ber Netmech
+
+                   Ich kann eigentlich nur das zitieren, was Giskard
+                   (Mitglied von Mechstorm) �ber Net Mech schreibt und
+                   Albert (Mitglied der MBO und mit CSJ`ler)
+                   freundlicherweise schon �bersetzt hat (danke an
+                   dieser Stelle).
+
+                   Netmech ist ein Mod f�r Mechwarrior 4 Mercs, der die
+
+                   klassischen                              Battletech-Regeln  (Classic
+
+                   BattleTech=CBT) mit dem Standard-Mercs Spiel
+
+                   verbindet, so dass Mercs sich wenigstens so verh�lt,
+
+                   wie eine Echtzeit-Version von CBT. Das bedeutet, dass
+
+                   das Arcade-Spiel, was wir als Mercs kennen, sich nun
+
+                   viel mehr nach einer Simulation anf�hlt als die
+
+                   meisten Spieler erwarten w�rden. Wahre Simulations-
+
+                   Fans werden sich �ber meinen Gebrauch des Wortes
+
+                   Simulation hier aufregen und ich muss ihnen recht
+
+                   geben. Das hier ist nicht Falcon 4 oder Microsoft Flight
+
+                   Simulator oder auch nur ann�hernd so komplex wie
+
+                   diese Simulationen. Netmech ist allerdings viel mehr
+
+eine Simulation, als es Mechwarrior 4 je war. Mit einer Menge netter Extras und mehr K�nnen, das
+
+vom Spieler erwartet wird, um diese Extras zu beherrschen.
+
+Wir erwarten, dass Netmech in erster Linie den echten Battletech-Fans gef�llt, die davon mehr
+
+halten als das arkade-m�ssige Gef�hl, welches das Standard-Spiel in den Mechwarrior-Titeln
+
+vermittelt. Seien wir ehrlich: Mechwarrior hat mit wahrem Battletech eigentlich nur die Mechs
+
+gemeinsam - wenn Ihr dar�ber nachdenkt, werdet ihr dem zustimmen. Ich selbst bin wirklich kein
+
+wahrer Battletech-Fan, aber arbeite an verschiedenen Coops, was bedeutet dass ich mich mehr mit
+
+Battletech besch�ftigt habe, als so mancher Fan; ich habe das Gef�hl, dass Netmech das Spiel selbst
+
+verbessert hat und die T�r zu einem einzigartigen Spielstil �ffnet, der jedem Mech-Fan gef�llt, der es
+
+probieren sollte.
+
+                                                                                                        28
+
+
+Das gr��te Problem f�r mich war, dass die Spieler einige Monate nach dem Release von Mechwarrior
+4 sehr schnell in die altbekannte Daishi-Sturmangriff-Routine gefallen sind. Durch diese �ber-Mechs
+im Spiel haben sich die meisten Spieler nur noch mit den st�rksten Mechs auseinander gesetzt, auf
+Kosten all der anderen Mechs und Spieltypen, die verf�gbar sind. Dann mussten wir mit ansehen,
+wie die Karten so gew�hlt wurden, dass sie zu diesen �ber-Mechs passten und damit hat das Spiel
+langsam seine besten Features verloren und den gr��ten Teil seiner Fans.
+Heute gibt es einige �ber-Mechs, in welche die meisten sich bei klarer Sicht mit Sonne setzen und
+dann Team Attrition oder etwas �hnliches spielen. Es ist kein Wunder, dass sich viele Spieler heute
+langweilen und verschwunden sind.
+Netmech hat sich dieses Themas angenommen und das Spiel so ausgerichtet, wie die FASA-Regeln
+es vorsehen. Das Ergebnis �berraschte sogar mich. Das nervige W�rmeproblem bekam eines der
+besten Merkmale, weil die �ber-Mechs pl�tzlich nicht mehr ihre Kill-Orgien veranstalten k�nnen, weil
+sie dann abschalten. Der Abstand zwischen diesen Mechs und den schw�cheren hat sich auf ein
+realistischeres Ma� reduziert, was das Spielerfeld ziemlich angleicht, ohne die Feuerkraft der �ber-
+Mechs einzuschr�nken. Sie sind noch genauso schlagkr�ftig wie vorher, aber brauchen weit mehr
+Erfahrung, um in Netmech benutzt zu werden.
+Also: ein Pilot in einem �ber-Mech, der sich in Netmech gut anstellt, ist ein wahrer Mechkrieger, kein
+Anf�nger.
+
+Die andere Sache, der sich angenommen wurde, ist das Alpha-Strike-Syndrom, das wir alle bis zum
+erbrechen benutzt haben - das ist zwar nicht die Art, wie ein Mech benutzt werden sollte, aber
+trotzdem ein Feature. Gedacht war es zum gelegentlichen Einsatz, aber es wurde die �bliche Taktik.
+Die Netmech W�rmeskala erlaubt nach wie vor Alpha Strikes, aber die Hitze wird Dich in den
+meisten F�llen in die Knie zwingen, was verhindert, dass Du es sofort wieder machst. Somit ist alles
+fair in der Welt der Mech-Waffen, die auf diese Weise balanciert sind.
+
+Ein weiteres Thema waren leichte Mechs; der Spieler musste sozusagen schauspielern, um effektiv
+zu sein weil sie niemals effektiv sein konnten ohne ein Spiel, das die Rolle von Scouts oder
+Kundschaftern erlaubt. Und wenn man es doch gemacht hat, ging das auf Kosten der Punkte f�r das
+Team. Oft wurde nicht mal das von den Teams anerkannt. Die ganze Sache zwang diese Spieler
+geradezu auf die CTF Server, wo sie so spielen konnten, wie sie es wollten.
+
+Netmech beseitigt auch das, ich habe Fl�he gesehen, die einen Assault einfach dadurch auseinander
+genommen haben, dass der Assault in seinem st�ndigen Bem�hen, den Floh zu treffen, st�ndig
+abschaltet. Genaues Zielen ist eine F�higkeit, die der Spieler erst mal lernen muss, weil die Hitze die
+Zahl der Sch�sse beschr�nkt und das gibt dem leichten Mech die Chance, die er braucht - in fast
+jedem Spiel. Jetzt z�hlt Dein eigenes K�nnen und wird entsprechend gesehen.
+
+Ich habe nat�rlich auch gesehen, wie leichte Mechs auf deutlich schwerere zulaufen und mit einem
+Schuss zerst�rt wurden. Einfach deswegen weil der leichte Mech- Spieler so dumm war, ohne
+Deckung vor einen Scharfsch�tzen zu laufen. Manche Dinge �ndern sich einfach nicht. Aber so sollte
+es auch sein - leichte Mechs sollten gef�hrlich aus der N�he sein und ihre Geschwindigkeit sollte
+genutzt werden, um auszuweichen und Feuer zu vermeiden, weil genau das ihre Verteidigung gegen
+schlagkr�ftigere Mechs ist.
+
+Das andere Problem, dass uns auffiel und was wir ansprechen wollten, ist die steigende Zahl von
+halbvollen Servern. Netmech hat bereits w�hrend der Beta-Phase Spieler zur�ck zu Mercs gebracht
+und wir erwarten weitere Spieler nach dem Release. Aber einige Server werden halb leer laufen und
+mit Bots gef�llt sein, was die Spieler normalerweise davon abh�lt zu joinen. Wir haben deswegen die
+Bots menschlicher gemacht und ihnen beigebracht wie echte Spieler zu spielen. Wir haben sie gegen
+jede Variante von Lobby-Bots antreten lassen, die Mercs zur Verf�gung stellt und die neuen
+Netmech Bots haben sie in jedem Test geradezu geschlachtet. Wir haben dann den Testern gesagt,
+sie sollen es mit Ihnen aufnehmen und im gegnerischen Bot-Team mitspielen um das Blatt zu
+
+                                                                                     29
+
+
+wenden. Die Worte ,,sie haben mir den Arsch aufgerissen" wurden daraufhin auch von sehr
+erfahrenen Spielern sehr oft verwendet im Beta-Forum. Dadurch wissen wir zumindest, dass die
+neuen Bots ziemlich gut sind.
+Was nur sehr wenige Menschen w�rdigen, ist, dass diese Bot-Piloten den Mech ,,kennen", in dem sie
+sitzen und deshalb genauso gut in einem Liga-Drop mitspielen k�nnen. Server Admins k�nnen ihre
+eigenen Bot Teams zusammenstellen und gegen die Lobby-Bots spielen lassen. Es ist also in der Tat
+m�glich, Server zu sehen, die ihre ,,All Star Bot Teams" gegen Teams antreten lassen, die Training
+brauchen. Also keine Pr�gel-Drops durch Bots mehr, egal in welchem Mech sie sitzen.
+
+Was ich hier aufz�hle, sind eigentlich keine Features, sondern mehr die Auswirkungen der Features
+auf das Spielverhalten, das Ihr bald beobachten werdet. Es war schon erstaunlich, wie viel mehr
+Mercs nach echtem Kampf aussah, nur indem man die CBT-Regeln anwendet. Ich denke, Ihr werdet
+genauso erstaunt sein, wenn Ihr es mit eigenen Augen seht.
+
+Scrub bei Nacht (glaube ich) auf dem MBO Server; der Cougar wurde in dem Falle von Albert
+gesteuert (ich hatte einen Hellbringer/Loki mit meiner Lieblingskonfig)
+
+Ihr k�nnt es ja mal ausprobieren.
+Die Hauptseite
+http://www.mechwarrior-online.de/index.php
+Das �beraus n�tzliche Wiki mit der guten Installationsanleitung
+http://mechwarrior-online.wik.is/
+http://mechwarrior-online.wik.is/index.php?title=Leitfaden_f%C3%BCr_Neulinge
+Auch an dieser Stelle danke an Wadde, der mit diesem Leitfaden mir damals sehr geholfen hat.
+
+                                                                                                    30
+
+
+Ich m�chte in Zukunft in einigen Artikeln/ Interviews die Mercszenen vorstellen bzw. es versuchen.
+Ich habe bemerkt, dass es viele BT-Spieler gibt, die anf�nglich Mechwarrior 4 gespielt, sich aber
+entt�uscht davon abgewandt und das Geschehen nicht mehr weiter verfolgt haben. Ich m�chte zu
+diesem guten Newsletter meinen bescheiden Teil beitragen und die BT- und Mechwarriorspieler
+zusammenr�cken lassen. Da ich festgestellt hab, dass es des �fteren ein paar Spannungen
+ideologischer Art gibt und ich finde diese sind durchaus unbegr�ndet und k�nnen eigentlich leicht
+beseitigt werden. Beide Seiten k�nnen davon profitieren.
+Ich hoffe, Euch hat dieser Artikel gefallen. Bis zu n�chsten Mal.
+
+                                                                                     31
+
+
+                                      Gewinnspiel
+
+Liebe Leser und Abonnenten.
+
+In der letzten Ausgabe haben wir ja ein kleines Gewinnspiel veranstaltet und ich freue mich sagen zu
+k�nnen, dass es eine rege Teilnahme gab - wenn auch erst nach anf�nglichen Schwierigkeiten. Wir
+haben ebenfalls etwas gelernt und werden das n�chste Mal ein wenig darauf achten, dass man auch
+ohne allzu gro�es Gesuche die L�sungen finden kann. Auf jeden Fall haben wir folgende Gewinner! Zu
+verlosen waren folgende - von FanPro gesponserten, vielen Dank daf�r - Buchpreise:
+
+ 1. Preis 1x Total Warfare - gewonnen von B. Adebahr
+ 2. Preis 1x Brush Wars - D. Maier
+ 3. Preis 1x TRO 3058U - S. Brocks
+ 4. Preis 1x Jihad Hotspots 3070 - S. Fuhrken
+ 5. Preis 1x Mercenaries Supplemental - S. Strobl
+ 6.-7. Preis 1x Katze unter B�ren und Clanw�chter J. R�ther und S. v. d. Heyden
+
+Der achte Platz konnte mangels ausreichender richtiger L�sungen leider nicht vergeben werden. Die
+B�cher werden gesondert verlost, mehr dazu sp�ter. Dann gab es nat�rlich auch noch die 3 Warrior
+Trilogien unter den �brigen Teilnehmern zu verlosen und hier haben sich die W�rfel (auf welche
+andere Weise kann man sonst CBT preise verlosen?) f�r folgende drei Herren entschieden:
+
+         - A. Hoffmann
+         - J. P�schk
+         - A. M. Fiedler
+
+Der Herr Fiedler m�chte sich bitte innerhalb von 4 Wochen bei uns melden, mir fehlt leider noch die
+Postadresse. Wir vom Newsletter-Team bedanken uns f�r eure Teilnahme und begl�ckw�nschen alle
+Gewinner. Wer diesmal teilgenommen und nichts gewonnen hat, der versuche sich doch an folgender
+Frage:
+
+Welche Clans stellten die Invasionsstreitmacht der ersten Angriffswelle gegen die Innere
+Sph�re?
+
+Zu gewinnen gibt es diesmal die B�ren Trilogie von Arous Brocken, bestehend aus Katze unter B�ren,
+Clan W�chter und Mission Kiamba. Die richtige Antwort sendet bitte an Gewinnspiel@battletech-
+newsletter.de
+
+Gebt unbedingt eure Postadresse an, damit wir dem gl�cklichen Gewinner seinen Preis zusenden
+k�nnen. Wie immer gilt, der Rechtsweg ist ausgeschlossen, die Mitglieder der Newsletter Redaktion
+sind von der Teilnahme ausgeschlossen. Der Gewinner wird in der n�chsten Ausgabe bekannt
+gegeben. Einsendeschluss ist der 31. August 2007.
+
+Folgende Personen haben den Commando Szenario- und Kurzgeschichtenwettbewerb
+gewonnen
+
+Steve Terango mit seiner Kurzgeschichte ,,Gefallene G�tter" und
+Dirty Harry beim Szenario-Wettbewerb.
+
+Gewonnen haben beide eine Eintrittskarte zur diesj�hrigen RatCon, auf der dann ein richtiger,
+allerdings momentan noch geheimer Preis auf sie wartet. Weitere Infos und Feedback
+Luigi.Cantarelli@gmx.de
+
+                                                                                       32
+
+
+                                    1 Year Update
+
+Vor einem Jahr haben wir Loren Coleman interviewt, mit diesem kleinen Update m�chte er
+uns berichten was sich seit dem bei ihm ereignet hat.
+
+Gr��e aus Seattle
+
+Man kann sagen, dass ich ein ereignisreiches Jahr hatte. Auch wenn ich nicht so viel mit BattleTech zu
+tun hatte, wie die Jahre davor (zumindest bis vor kurzem), so habe ich es dennoch geschafft, mich
+besch�ftigt zu halten. Ich arbeite f�r eine neue Firma hier in Seattle (www.adventureboys.com), und
+
+                                                                                                    zwar in Sachen Editieren und auch
+                                                                                                    Schreiben. Und ich bin immer noch
+                                                                                                    Jugend-Trainer. Und ich baue ein
+                                                                                                    neues Haus.
+
+                                                                                                    Aber ich denke nicht, dass dies das
+                                                                                                    ist, was Sie und Ihre Leser
+                                                                                                    interessiert.
+
+                                                                                                    Ja, vor gut 4 Monaten begann IMR
+                                                                                                    sich f�r Verhandlungen �ber die
+                                                                                                    Classic BattleTech (und Shadowrun)
+                                                                                                    Vertriebslizenzen aufzustellen. Wir
+                                                                                                    haben seitdem mit WizKids und
+                                                                                                    FanPro daran gearbeitet, den
+                                                                                                    �bergang so sacht und schmerzlos
+                                                                                                    wie nur irgend m�glich �ber die
+                                                                                                    B�hne gehen zu lassen.
+
+                                                                                                    Ich denke, von den Produkten her,
+                                                                                                    hat FanPro einen unglaublich guten
+Job geleistet, nachdem FASA seine Tore geschlossen hatte. IMR hofft, darauf aufbauen zu k�nnen und
+die Spiele auf ein ganz neues Level erheben zu k�nnen.
+
+Ein Teil dieser Erwartungshaltung und auch weitergehende Pl�ne haben uns dazu bewegt, Catalyst
+Game Labs als neue Marke zu gr�nden, mit deren Hilfe alles Spielzubeh�r produziert werden wird.
+Zus�tzlich haben wir uns der neuen Einf�hrungsbox verschrieben, endlich wieder mit Plastik-Minis
+enthalten, sowie mehreren anderen Kernwerken, die derzeit im Planungsstadium sind.
+
+Ich w�nschte, ich k�nnte mehr berichten, aber da die Gespr�che noch laufen gibt es leider nicht viel,
+was ich noch berichten kann. Au�er, dass wir voller Vertrauen und unglaublich aufgeregt sind �ber
+unsere Diskussionen mit WizKids und dass wir uns darauf freuen, noch mehr aufregende Nachrichten
+zu verk�nden - und zwar bald!
+
+Loren Coleman
+
+                                                                                       33
+
+
+Classic BattleTech RPG - Rezension
+
+Da liegen sie also neben mir, die beiden Hauptwerke,
+
+die ben�tigt werden um ein Rollenspiel im Battletech-
+
+Universum aufzuziehen. Zum einen das obligatorische
+
+Grundregelwerk mit allem, was man zu Anfang
+
+ben�tigt, zum anderen das Companion, welches alle
+
+zus�tzlichen  Lifepaths,     eine        alternative
+
+Charaktererstellungsmethode         und  weitere
+
+Hintergrundinformationen enth�lt.
+
+,,Lifepaths?", fragt sich jetzt bestimmt so mancher
+Leser, ,,Was ist das denn?". Keine Sorge, das werde
+ich weiter unten erkl�ren. Doch gehen wir Schritt f�r
+Schritt vor.
+
+                                                                        Das Grundregelwerk
+                                                                        Eingeleitet wird das Grundregelwerk mit einem kurzen
+                                                                        Abriss, was Battletech �berhaupt ist, gefolgt von der
+                                                                        obligatorischen Frage, was Rollenspiel bedeutet. Im
+                                                                        Anschluss gibt es die inzwischen schon typische
+                                                                        Kurzgeschichte, die sich diesmal um einen Einbruch in
+                                                                        einen Mechstall auf Solaris VII dreht. Dann steigt das
+                                                                        Regelwerk direkt in die Spielmechanik ein.
+                                                                        Unter ,,Game Concepts" geht es vor allem darum,
+                                                                        wann und wie die W�rfel geworfen werden m�ssen
+                                                                        und was gew�rfelt werden muss. Im Anschluss folgt
+das, was f�r jedes Rollenspiel wichtig ist: die Charaktererstellung.
+Hierbei gibt das CBT:RPG zwei M�glichkeiten vor. Man kann seinen Charakter so erstellen, wie man
+ihn sich vorstellt, komplett mit selbstausgedachter Hintergrundgeschichte und Werten. Diese Art wird
+den meisten Rollenspielern bekannt vorkommen. Doch wer kennt das Problem nicht, dass man da
+sitzt und es will einem partout kein vern�nftiges Konzept f�r einen Charakter einfallen. F�r diese
+Leute gibt es eine recht originelle L�sung: das Lifepath-System. Hierbei w�hlt man aus verschiedenen
+Lebenswegen immer den aus, der einem zusagt und den man nehmen kann. Jeder
+Weg bringt Vorteile und Nachteile, F�higkeiten und Attribute mit sich, die sorgf�ltig verglichen werden
+wollen. Zus�tzlich gibt es wie im richtigen Leben zuf�llige Ereignisse, welche die Entwicklung des
+Charakters beeinflussen. Wenn man seinen Charakter so baut, hat man am Ende etwas, das schon
+eine gewisse Eigenst�ndigkeit und Hintergrundgeschichte besitzt. Allerdings ist diese Art der
+Charaktererstellung ein wenig un�bersichtlich.
+Das Grundregelwerk bietet hier verst�ndlicherweise nur die grundlegenden Lifepaths. F�r die �brigen
+ben�tigt man entweder das Companion oder den Master Lifepath, der kostenlos unter
+www.classicbattletech.com erh�ltlich ist.
+
+Abschlie�end wird beschrieben, wie der Charakter mit allen seinen Werten vern�nftig abgerundet
+werden kann. An die Charaktergenerierung schlie�en sich zwei Kapitel mit Vorteilen, Nachteilen sowie
+F�higkeiten an. Dabei werden die grundlegenden Charaktermerkmale beschrieben, die einem im
+t�glichen Leben begegnen, sowie ein paar mehr, die typisch f�r das Battletech-Universum sind.
+�hnlich verh�lt es sich mit den F�higkeiten. Man findet hier all die Sachen, die man braucht, um einen
+Charakter zu spielen, der im Universum �berleben will.
+
+Nat�rlich darf auch ein Kapitel dar�ber, wie der Kampf abgehandelt wird, nicht fehlen. Hier wird
+zwischen normalem ,,Combat" und ,,Vehicular Combat" unterschieden. Letzteres bildet die
+
+                                                                                                                                34
+
+
+Schnittstelle zum Tabletop, w�hrend Ersteres Schie�ereien, Schl�gereien und �hnliches beinhaltet.
+
+Der Technische Teil des Rollenspiels wird mit der Equipment-Sektion abgeschlossen, die alle die
+Sachen enth�lt, die einem Charakter das �berleben erm�glichen. Neben Kleidung findet man hier
+Waffen, Bionic und sogar BattleArmour. Dabei ist aber nicht alles normalerweise f�r den Charakter
+erh�ltlich. Vielmehr gibt es ein dem System in Shadowrun nicht un�hnliches, ,,Availability"-System. Es
+legt fest, bis zu welchem Tech-Level ein Charkter etwas erhalten kann und wie weit es verbreitet ist.
+
+Darauf folgen einige zusammenfassende Kapitel �ber die Innere Sphere. Ein kurzer
+Geschichtsabriss, der vor Beginn des FedCom Civil War endet, eine Tour durch die Innere Sph�re,
+Recht und Ordnung sowie Gesellschaft und Kulturen werden knapp, aber pr�gnant beschrieben. Wer
+vorher noch nicht viel �ber das Universum wusste, wird hinterher zumindest eine Ahnung haben, wie
+sich das Leben dort anf�hlt.
+
+Die Clans d�rfen in diesem Teil nat�rlich auch nicht fehlen. Au�erdem gibt es noch einen �berblick
+�ber die Organisation und das Vorgehen des Milit�rs im 31.Jahrhundert.
+Hat man sich durch all dies durchgelesen, wartet die K�nigsdisziplin des Rollenspiels auf einen: das
+Spielleiten. Neben grunds�tzlichen Sachen und Ideen zum Spielleiten findet man in diesem kurzen
+Kapitel auch noch Tipps zum Erstellen von Nichtspielercharakteren sowie zur Verteilung von
+Erfahrungspunkten an die Spieler.
+
+Das Companion
+Wird das Grundregelwerk zum eigentlich Spielen ben�tigt, so bietet das Companion als Begleitbuch
+Erg�nzungen, Verbesserungen und weitere Tipps f�r den Spielleiter.
+Auch hier wird wieder mit einer Kurzgeschichte gestartet, diesmal �ber ein paar Soldaten auf der
+Flucht vor dem Word of Blake. Nach einer Einf�hrung �ber das warum und wie dieses Buches geht
+das Companion erneut zur Charakterergenerierung �ber. Die Lifepaths und eine detaillierte Anleitung,
+wie diese Paths zu benutzen sind, machen vieles klarerer, was im Grundregelwerk noch verwirrend
+war. Zus�tzlich wird dem Spieler ein Werkzeug an die Hand gegeben, mit dem er eigenen Lifepaths
+entwerfen kann.
+Aber auch f�r Leute, die mit diesem System nicht klarkommen, ist gesorgt. So findet man hier die
+Regeln zur Punkt-basierenden Charaktererstellung. Abgeschlossen wird das Kapitel von einer
+Auflistung aller ,,occupational Fields", also die Job und Karriere-Chancen die ein Charakter hat.
+Neue Vorteile, Nachteile und F�higkeiten bieten die M�glichkeit, den eigenen Charakter noch
+individueller zu gestalten.
+
+Ab hier beginnt dann der Teil, den ich pers�nlich als eher f�r Spielleiter gedacht bezeichnen w�rde.
+Ein Kapitel �ber verschiedene Kreaturen, auf welche die Spieler treffen k�nnen, gibt einem etwas in
+die Hand, womit man den Charakteren neben einem Mech durchaus Angst einjagen kann.
+Kleine Nebenbemerkung:
+Neben der Beschreibung der einzelnen Clantotems findet man hier unter anderem auch den
+sogenannten ,,Surat" oder fleischfressende Pflanzen. Neue Terraintypen beeinflussen beide Arten von
+Combat und werden in einem kurzen Kapitel
+erl�utert und zusammengefasst.
+Daran schlie�t sich die Anleitung, wie man eine eigene BattleArmour (z.B. Einen
+Elementarpanzer) entwickeln und bewaffnen kann. Das letzte Kapitel befasst sich wieder extra mit
+dem Spielleiter. Neben Strategien um Konflikte in einer Gruppe aufzul�sen oder mit bestimmten
+Spielertypen zurechtzukommen, werden hier Beispiele gegeben, wie eine Spielergruppe einen
+Planeten verwalten kann. Zus�tzlich gibt es
+weitere Tipps und Tabellen f�r Nichtspielercharaktere sowie einen eigenen Abschnitt (mit Bildern!),
+wie es in einem Mechcockpit aussieht und was man mit den ganzen Hebeln machen kann.
+
+Fazit
+
+                                                                                       35
+
+
+Mit diesen beiden B�chern hat man wirklich fast alles in der Hand, was man ben�tigt, um Rollenspiel
+im Battletech-Universum zu betreiben. Einzig ein wenig Fantasie und Gef�hl f�r das Ganze muss man
+noch mitbringen. Das Lifepath-System zur Charaktergenerierung finde ich pers�nlich sehr interessant,
+gibt es mir doch etwas in die Hand, aus dem ich eine Hintergrundgeschichte ohne allzu lange
+nachdenken zu m�ssen bauen kann. Allerdings ist es nicht ganz einfach zu verstehen und ehe man
+sich versieht, hat man sich mit den ganzen Zahlen, die man sich auf einen Zettel notieren muss,
+verheddert und kommt nicht mehr weiter.
+Der gr��te Nachteil ist aber, dass das System nur auf Englisch erh�ltlich ist. Wer nicht zumindest
+mittlere Abitur-Englischkenntnisse hat, wird aufgeschmissen sein. So sollte in der Gruppe zumindest
+einer vorhanden sein, der die Sprache flie�end spricht und versteht, um einen reibungslosen Ablauf
+gew�hrleisten zu k�nnen. Ansonsten kann ich allen Leuten nur empfehlen, es einmal auszuprobieren.
+Es ist einfach ein komplett anderes Gef�hl einen eigenen Charakter mit Geschichte, Freunden und
+Verwandten auf
+die Platte zu f�hren als einen gesichtslosen, generischen Piloten.
+
+                                                                                       36
+
+
+                    Field Manual: Series - Rezension
+
+                                                         Diesmal wollen wir noch eine Serie von B�cher besprechen, die
+                                                         jeden BattleTech Fan wohl ein Begriff sein d�rfte, die Field
+                                                         Manuals. Vor ab sei hier gesagt, das die Reihe als Ganzes
+                                                         rezensiert werden soll und wir nicht detailliert auf jedes Buch
+                                                         eingehen k�nnen, erstens w�rden wir uns dann laufend
+                                                         wiederholen, da alle Manuals vom Aufbau �hnlich sind, und
+                                                         au�erdem w�rde es den Rahmen dieser Rezension sprengen.
+
+                                                         Die Field Manuals und ihre dazu geh�rigen Erg�nzungen
+                                                         bestehen insgesamt aus 14 B�chern mit �ber 2500 Seiten
+                                                         Lesematerial, viel Stoff f�r den harten Fan. Jedem gro�en
+                                                         Herrscherhaus wurde ein extra Band gewidmet. Dazu gibt es ein
+                                                         Band f�r je die Kreuzritter- und BewahrerClans, ein Band f�r die
+                                                         Peripherie und ein Band f�r ComStar und die kleineren
+                                                         Fraktionen. Den �beraus beliebten S�ldner und ihren Einheiten
+                                                         sind vier B�nde gewidmet. Zus�tzlich gibt es noch ein Update
+                                                         Band, das alle �lteren B�cher auf den Stand von 3067 bringt.
+
+Aufbau:
+Der Gro�teil der Field Manuals ist auf dieselbe Weise aufgebaut, nur die ,,S�ldner" Manuals fallen
+etwas aus dem Rahmen. Nach der Kurzgeschichte, die in jedem Quellenbuch Pflicht ist, beginnt ein
+Field Manual mit einem �berblick �ber die wichtigsten historischen Ereignisse. Der Schwerpunkt liegt
+hier vor allem auf dem milit�rischen Bereich, dieser �berblick ist aber wirklich nur geeignet einen
+ganz groben �berblick �ber die wichtigsten Fakten zu geben, an die Ausf�hrlichkeit der Handbooks
+kommt dieser Teil nat�rlich nicht ran.
+Als n�chstes folgt der �berblick �ber die Funktionsweise und
+den Aufbau der Streitkr�fte. Neben den ausf�hrlichen
+Einheitsaufstellungen, legen die Field Manuals hier vor allem
+den Schwerpunkt. Hier finden sich umfangreiche
+Beschreibungen zur Kommandokette und die Organisation
+der Streitkr�fte. S�mtliche milit�rischen R�nge, ihre
+Aufgaben und den Aufbau der jeweiligen Einheiten werden
+genau erl�utert. Die wichtigen S�ldnereinheiten die quasi
+fest in die Streitkr�fte integriert sind, fehlen nat�rlich auch
+nicht.
+Bei den Field Manuals die sich mit den S�ldnern
+besch�ftigen, finden sich hier zus�tzlich Beschreibungen der
+wichtigsten Kontrakttypen und der �blichen Prozeduren bei
+deren Ausf�hrung und ein Atlas der relevanten S�ldner-
+Systeme.
+Die Field Manuals die sich mit den Gro�en H�usern befassen
+besitzen zus�tzlich eine umfangreiche Beschreibung zu allen
+Akademien und Ausbildungsst�tten in ihren jeweiligen
+Reichen.
+Der Gro�teil der Field Manuals machen die
+Einheitsaufstellungen der jeweiligen Fraktionen aus. Auf
+jeweils einer Din A4 Seite wird immer ein Regiment bzw.
+
+                                                                                       37
+
+
+                                                             Galaxy, RKG, S�ldnereinheit usw. beschrieben und zwar mit
+                                                             den wichtigsten Ereignissen seit der Gr�ndung der jeweiligen
+                                                             Einheit und der Beteiligung an den wichtigsten Schlachten.
+                                                             Zus�tzlich gibt es eine Beschreibung der wichtigsten Offiziere,
+                                                             der Taktik und das jeweilige Einheitenlogo. Eine milit�rische
+                                                             Aufstellung der St�rke der jeweiligen Einheit rundet die
+                                                             Informationen ab.
+                                                             Das Field Manual der Liga Freier Welten bietet hier noch
+                                                             etwas besonderes und zwar eine umfassende Aufstellung und
+                                                             Beschreibung aller Kriegsschiffe der Liga Freier Welten. In
+                                                             den anderen Field Manuals finden sich hier nur Tabellen ohne
+                                                             weitere Ausf�hrungen.
+                                                             Zum Schluss folgt der Teil, der vor allem f�r Spieler wichtig
+                                                             ist, denen umfassende Hintergrundinformationen nicht so
+                                                             relevant sind. Im Regelteil finden sich zuerst Regeln zur
+                                                             Erstellung von Szenarien und Tabellen um eine typische
+                                                             Einheit der jeweiligen Fraktion zusammen zu stellen.
+                                                             Die Field Manuals liefern zus�tzlich f�r jede beschriebene
+                                                             Einheit eigene Sonderregeln, die den Einheiten im Brettspiel
+                                                             besondere Vorteile geben, z.B. Initiative-Boni, Off-Map
+                                                             Movement und noch vieles mehr.
+Dazu gibt es immer neue Ausr�stung die f�r die jeweilige Fraktion typisch ist, sei es nun neue
+Elementarpanzer, Kriegsschiffe oder Mechtypen. Die vier Field Manuals �ber ber�hmte und
+ber�chtigte S�ldnereinheiten, vor allem Mercenaries: Revised bieten eine weit ausf�hrlichen Regelteil.
+Hier finden sich zus�tzlich Regeln um S�ldner im RPG
+Universum von Classic Battletech zu spielen und f�r die
+Erschaffung und den Unterhalt von S�ldnereinheiten, deren
+Kontraktannahmen, Verhandlungen, Reparaturen und noch
+viel mehr.
+
+Fazit:
+Wenn es um milit�rische Informationen geht oder man schnell
+die relevanten Information zu dieser oder jener Einheit und
+den dazu geh�rigen Regeln ben�tigt, sind die Field Manuals
+die erste Wahl. Sie bilden das Standardnachschlagewerk f�r
+alle milit�rischen Belange. Informationen zu dem jeweiligen Fraktionen allgemein sind hier aber nur
+sehr begrenzt vorhanden, hier sei vor allem auf die alten Hausb�cher oder die neuen Handbooks
+verwiesen. Eine Kombination von Field Manuals mit den Handbooks liefert dann alle Informationen,
+die man zu den jeweiligen Fraktionen eigentlich finden kann.
+Die Field Manuals sind eigentlich uneingeschr�nkt zu empfehlen und ein Gro�teil der B�cher kann
+man inzwischen schon f�r sehr geringe Preise erstehen, nur einige Vertreter sind ziemlich rar.
+Trotzdem sollte eine komplette Sammlung aller Field Manuals f�r jeden richtigen BattleTech Fan
+Pflicht sein.
+
+                                                                                       38
+
+
+        Technical Readout 3050 Upgrade - Rezension
+
+                                                                         Ein Klassiker unter den Technical Readouts, angef�llt
+                                                                         mit einigen der bekanntesten Mechs aller Zeiten.
+
+                                                                         Das TRO erscheint in v�llig neuem Gewand mit jeder
+                                                                         Menge neuer Artwork, viel Fluff zu den Designs und
+                                                                         mancher �berraschung. Vorneweg sei gesagt, dieses
+                                                                         Buch ist Geschmackssache! Viel mehr als 3055U und
+                                                                         3058U muss man sich an vieles erst gew�hnen und
+                                                                         nicht jedem wird gefallen, was die Zeichner getan
+                                                                         haben. Dazu sp�ter mehr. Im Detail:
+
+                                                                         Alle, aber wirklich alle Designs, die in diesem TRO
+                                                                         vorgestellt werden, wurden erstmals mit
+                                                                         ausf�hrlichem Fluff ausgestattet und es gibt ebenfalls
+                                                                         zu allen Designs neue Artwork. Zur Erkl�rung, auch
+wenn es im deutschen Hardware Handbuch 3052 durchaus Flufftexte zu den verschiedenen Clan- und
+IS-Maschinen gab, in den englischen B�nden war das nie der Fall. Zudem findet sich hier auch der
+lang ersehnte Hintergrund zu vielen der Record Sheets Upgrade Designs. Viele, viele Informationen
+zum andauernden Jihad finden sich verborgen im Text, vor allem bei den ,,Notable Pilots", die auch
+hier wieder anzutreffen sind, aber auch f�r altgediente Fans findet sich die eine oder andere
+interessante Kleinigkeit in den verschiedenen Texten. Der Daishi z.B. wurde so von Clan Wolf
+entwickelt, aber bevor die Produktion anlaufen konnte, hatten sich die Smoke Jaguars die Pl�ne per
+Trial angeeignet. Erst Star Colonel Ulric war in der Lage, das Recht zum Bau des Mechs f�r Clan Wolf
+zu erstreiten.
+
+Was dem einen oder anderen sauer aufsto�en mag: s�mtliche ReSeen Designs sind wieder einmal
+ausgeklammert. Dies stand bereits im Vorfeld fest, da diese ihre neuen Varianten in den Record
+Sheets: Project Phoenix Upgrades bekommen haben und der zugeh�rige Fluff �ber das BattleCorps
+MilSpec System verbreitet wird. Als Ersatz gibt es die urspr�nglich im TRO 2750 ver�ffentlichten
+Mechs als Star League Designs, dazu noch einige Panzer und ASF. Gerade letztere, die von Doug
+Chaffee gezeichnet wurden, sind ein absolutes Highlight des Buches.
+
+Die Clan-Maschinen werden sehr ausf�hrlich beschrieben, man bekommt, wie bereits oben angef�hrt,
+endlich mehr Hintergrundinformationen. Produktionsst�tten, Entwickler, Kampfgeschichte und Details
+zu den verschiedenen Konfigurationen, plus auch hier wieder ,,Notable Pilots" - wobei man sich
+wirklich fragen darf, ob es n�tig war, Victor Steiner-Davion als NP des Daishi anzuf�hren oder den
+Bounty Hunter als den des Mad Cat. Clan-Fans d�rften zu recht emp�rt sein. Eines von mehreren
+kleinen Dingen, die einen insgesamt aber doch etwas vom Lesespa� nehmen m�gen.
+
+Wie bereits gesagt, dieses TRO ist Geschmackssache. Somit sage ich hier ausdr�cklich meine ganz
+pers�nliche Meinung zu der neuen Artwork. Jeder m�ge sich selber ein Bild machen - am 31. Juli wird
+es auch in Buchform erscheinen und d�rfte somit Mitte August in den deutschen L�den stehen.
+
+Doug Chaffee, der Zeichner der Star League ASF, sticht wie immer durch seine ph�nomenale Arbeit
+hervor. Diese Bilder setzen den Standard f�r moderne TRO Artwork. Punkt. Chris Lewis ist
+verantwortlich f�r die Zeichnungen der Clan Mechs und die Star League Designs. Diese sind... schwer
+gew�hnungsbed�rftig. Seine recht merkw�rdig anmutende Art, die Clan-Maschinen schraffiert
+darzustellen - was m�glicherweise eine Abbildung auf einem Vid-Schirm sein soll, finde ich ganz
+pers�nlich in Ordnung. Aber im Vergleich mit den Zeichnungen von Chaffee und Evans sind sie eine
+Entt�uschung. Gleiches gilt f�r die relativ einfallslose Darstellung der Star League Designs, alle von
+
+                                                                                       39
+
+
+schr�g oben. F�r meinen Geschmack teilweise zu lieblos. Kommen wir also zu Brent Evans... Er spielt
+(noch) nicht in der gleichen Liga wie Plog, der in 3055U einige der sch�nsten Bilder beigesteuert hat,
+die ich pers�nlich je gesehen habe. Aber Evans ist nicht weit davon entfernt. Ja, es sieht etwas
+animehaft aus und die Bewegungen scheinen etwas merkw�rdig. Aber diese Designs haben eine
+lebendige Ausstrahlung. So stelle ich mir pers�nlich BattleMechs vor. Hier k�nnte es erstmals ein
+Zeichner geschafft haben, Aktivatoren realit�tsgetreu darzustellen. Auch wenn ich bei einigen der
+Zeichnungen den Kopf sch�tteln musste- ein Commando, der einen Vogelkopf mit Schnabel hat, eine
+Banshee, die auf mich viel zu schlaksig wirkt, ein Spider, der mehr nach einem Superhelden aussieht,
+der gerade zur n�chsten Mission aufbricht...
+Tja, ein Fazit... Weit besser als 3058U, nicht ganz so gut wie 3055U und wegen der recht hohen
+Erwartungen ganz sicher eine kleine Entt�uschung, weil nicht alle erf�llt wurden. Dennoch finde ich,
+dass dies eines der besten TRO ist, die jemals ver�ffentlicht wurden. Den Designs fehlt vielmals der
+Charme der alten Zeichnungen, aber die neuen machen Lust auf mehr. Ein Klassiker im frischen
+Gewand: f�r Neueinsteiger ein Muss, f�r alte Fans ein Kann. Reingeschaut haben sollte jeder, aber ob
+er dann das Geld daf�r ausgeben will, ist dann doch Geschmackssache.
+
+                                                                                       40
+
+
+                            In Ungnade - Rezension
+
+In Ungnade - von Chris Hartford
+
+                                          Chris Hartford, der auch Handbook House Marik geschrieben hat,
+                                          pr�sentiert im vorliegenden Buch das Leben von Rhean Marik, zwanzigster
+                                          Captain-General der FWL. Gleich zu Beginn sei gesagt, dass man nicht mit
+                                          falschen Vorstellungen an dieses Buch gehen sollte. Es tauchen sehr
+                                          wenige Mechs auf, es gibt wenig Action und das Buch deckt 45 Jahre
+                                          Geschichte ab: Es gibt also viele Zeitspr�nge. Ich erlaube mir aber
+                                          trotzdem, es einmal mit Stachel des Skorpions zu vergleichen, weil es
+                                          viele Gemeinsamkeiten gibt. Beides sind wirklich tolle B�cher, die enorm
+                                          spannend sind, die gro�e Namen parat halten und die sich prim�r auf
+                                          Politik spezialisieren. Insofern ist es ganz sicher etwas f�r diejenigen
+                                          Leser, die mehr die politische Seite von CBT m�gen und die Intrigen und
+                                          Machtspiele mehr interessieren als Kanonendonner und Mech Gefechte.
+
+                                          Aber bevor ich hier das Fazit ziehe, ohne n�her auf das Buch eingegangen
+                                          zu sein, ein paar Worte zum Inhalt. Es beginnt gewisserma�en mit einem
+                                          Paukenschlag, n�mlich der Gr�ndung des ersten Sternenbundes durch die
+                                          F�rsten der Inneren Sph�re. Gleich zu Beginn begegnen wir Alexander
+Davion, Albert Marik und Ian Cameron, illustre Namen, die jeder BattleTech Kenner schon einmal
+geh�rt haben d�rfte. Dies ist dann auch der Grundtenor des gesamten Buches. Gro�e Namen, gro�e
+Politik, wie bereits angesprochen. Wir begleiten nun also Rhean Marik in ihrem Leben. Die erste gro�e
+und wichtige Station ist die Milit�rakademie von Princeton, wo sie inkognito in der Kunst des Krieges
+unterrichtet wird und viel zu leiden hat - weniger unter den Lehrern als vielmehr unter ihren
+Klassenkameraden. Sie k�mpft im Freebooters War und verliert einen wichtigen Menschen. Damit
+endet Teil Eins. In Teil Zwei verbringt sie viel Zeit im Magistrat Canopus, sieht Tanya Kerensky
+sterben und lernt Zane Davion kennen, ein Treffen, das ihr Leben ver�ndern wird. So geht es weiter.
+Sie nimmt Teil an den wichtigsten Geschehnissen ihrer Zeit, ist involviert und kleine Tagebucheintr�ge
+zu jedem Kapitel geben einen �berblick �ber den momentanen Stand der Dinge in der Inneren
+Sph�re. Gegen Ende des Buches �bernimmt sie dann das Amt als Captain-General und mehr wird an
+dieser Stelle nicht verraten.
+
+Wer das Buch als das nimmt, als was es konzipiert ist - als Grundlage f�r weitere Romane, die auf
+diesem aufbauen und bestimmte Teilaspekte ausf�hrlicher beleuchten werden, der wird viel Spa�
+damit haben. Es liest sich sehr gut, ist relativ kurz (leider) und bringt - zumindest f�r mich - einiges
+vom Charme der alten B�cher zur�ck. Man muss sich darauf einlassen, dann wird man allerdings auch
+mitgerissen. Wer wie ich die Geschichte des CBT Universums faszinierend findet, der ist mit diesem
+Buch gut bedient. Wer eher auf Mech Schlachten und Action bis zum Umfallen steht, der greife dann
+lieber zu Mission Kiamba, das wohl demn�chst erscheinen wird.
+
+                                                                                       41
+
+
+                  Anr�chte Convention - Das Projekt
+
+                                                                              Wie schon angek�ndigt, ist es nun soweit: Die
+                                                                              Halle wurde angemietet und jede Menge
+                                                                              motivierter Leute sind in Vorkasse getreten, um
+                                                                              eine Convention wieder ins Leben zu rufen, die
+                                                                              fr�her einmal viele Spieler miteinander verband.
+                                                                              In diesem Jahr soll sie wieder viele Spieler
+                                                                              miteinander verbinden. Der Traum des Teams ist
+                                                                              es, alle Spieler vereins�bergreifend an eine Platte
+                                                                              zu bekommen. Die Werbetrommel wird eifrig
+                                                                              ger�hrt und wer mag, kann sich immer noch
+                                                                              anbieten, mitzuhelfen und wenn es nur darum
+                                                                              geht, Flyer unter die Leute zu bringen. N�here
+                                                                              Infos hierzu und zu allem anderen erhaltet Ihr auf
+                                                                              der Startseite von www.battletech-convention.de
+                                                                              und im dazugeh�rigen Forum.
+
+Ich m�chte Euch durch die Bilder, die diesem Artikel angef�gt sind, zeigen, was ich mit Anr�chte
+verbinde. Leider ist das Bild mit der Zeltstadt nicht allzu ausdrucksstark, aber da wo noch Wiese zu
+sehen ist, war wenige Stunden sp�ter alles voll mit Zelten. Das Bild von der Halle zeigt einen Haufen
+Spieler, aber ich habe mir sagen lassen, dass dies schon ein Jahr war, in dem Anr�chte nicht mehr so
+stark besucht war. Ich kann mir kaum vorstellen, dass so etwas geht, aber ich muss denen glauben,
+die mir das sagen.
+
+Dieser komische Haufen ist mein altes Chapter beim Fahnenappell vor dem B�rgerhaus. Jedes Jahr
+haben wir dort unserer Piratenflagge gehisst und sie vor r�uberischen kleinen Kindern verteidigt.
+
+Der Schlafraum war auch immer stark umworben, denn nicht jeder zeltet gerne :D
+
+Dass auch Frauen dort sind zeigt das Bild mit der Unterschrift: Warum Piraten aussterben. Also
+schnappt Euch Eure Freundinnen, Mechs und den Schlafsack und besucht uns in Anr�chte.
+
+Wir �berlegen derzeit, den Freundinnen der Spieler, sollten sie NOCH NICHT am Spielen interessiert
+sein, freien Eintritt zu gew�hren, damit sie mal ein Wochenende erleben k�nnen, was ihre
+Freunde/Ehem�nner auf solchen ,,Conventions" so treiben. Ich hoffe, das ist f�r einige ein Ansporn,
+sich das Ganze mal anzuschauen.
+
+Ich selber als Frau bin nur durch Zufall nach Anr�chte gekommen. Es war im Jahr 2000 und ich war in
+D�sseldorf bei einem Korn-Konzert gewesen, als mich mein damaliger Mitbewohner ohne Chance auf
+Widerrede nach Anr�chte beorderte. Ich hatte Battletech schon mal gesehen, fand es aber g�hnend
+langweilig und konnte mir ein Wochenende unter lauter solchen Freaks gar nicht vorstellen. So
+machte ich mich also wenig motiviert auf den Weg.
+Ich kam an und war direkt umringt von den Tortuga Pirates, deren CO ich vier Jahre sp�ter wurde.
+Ich habe an diesem Wochenende nicht einmal gespielt und dennoch nie Langeweile gehabt. Ich lernte
+dort so viele interessante Menschen aus ganz Deutschland kennen, die heute teilweise zu meinem
+Freundeskreis z�hlen. Battletech gelernt habe ich erst 2004, kurz vor der vorerst letzten
+Anr�chteconvention. Es hat lange gedauert, bis ich merkte, dass dieses Spiel, das so langweilig f�r
+eine Frau aussieht, einen riesen Spa� macht.
+
+Dies ist meine Geschichte. Die Battletechgeschichte Eurer Freundinnen/Ehefrauen k�nnte dieses Jahr
+in Anr�chte ihren Anfang nehmen. Ich w�rde sogar eine m�nnerfreie Anlernzone finden, wenn sich
+
+                                                                                       42
+
+
+eine der Damen doch immer schon heimlich daf�r interessiert hat, ihr Freund aber nicht erkl�ren kann
+;)
+
+Im Anschluss ein Bericht von Nils Janzen �ber seine ersten Anr�chteconvention.
+
+Hm... nun ich soll von Anr�chte berichten. Ich bin eigentlich kein wirkliches Urgestein dieser Con und
+trotzdem ist es schon ein Jahrzehnt her, dass ich damals noch unter dem Banner des grauen Todes
+dort gespielt habe. F�r mich war es die Zeit, wo ich noch jeden Samstag nach Siegen, damals eine
+Battletech-Metropole mit 3-4 aktiven Chaptern, fahren konnte um im Keller des Bits&Bytes mit knapp
+einem Dutzend anderer Mechkrieger an der Platte zu sitzen!
+Die Zeit wo ich jeden Samstagmorgen vor 7h (wer mich kennt wei� was das bedeutet!) aufstand um
+quer durch meine Heimatstadt zum Busbahnhof zu laufen, meine Miniaturen und Karten im
+Schulranzen, und in den Autobahnbus stieg, um dann eine Stunde f�r eine Strecke zu brauchen, die
+mit dem Auto ca. 20min. in Anspruch nimmt, nur um dann mit weiteren "Zufr�hkommern" manchmal
+im str�menden Regen oder Frost eine halbe Stunde vor dem Laden zu stehen, bevor man dann um 9h
+von der freundlichen Besitzerin eingelassen wurde in ein trockenes, warmes, nach Acrylfarben und
+Druckerschw�rze duftendes Reich titanenhafter Kampfmaschinen.
+Dort spielte ich auch die ersten Chapterfights und fand Gefallen daran, nicht nur in der Lokalrunde zu
+zocken, sondern gemeinsam mit Spielern aus ganz Deutschland Schlachten im Battletech Universum
+nachzuspielen und eigene Geschichte zu schreiben. Einer unserer ersten Besucher im Siegerland
+waren die 36. Division Comstar ,,The Lost Boys". Ich wei� nicht, ob es daran gelegen hat, dass die
+Jungs aus Anr�chte kamen, aber kurz danach schlug Bert, unser CO, vor, auf diese omin�se
+,,Convention" zu fahren. Am Anfang konnte ich mir noch nicht all zu viel Spannendes unter der
+Jahreshauptversammlung vorstellen. Da mir aber bald beigebracht wurde, dass man dort auch das
+ganze Wochenende gegen Chapter aus allen Bundesl�ndern spielen konnte, die man sonst aufgrund
+der Distanzen wahrscheinlich nie zu Gesicht bekommen h�tte, stand ich dem Ganzen vollends
+begeistert gegen�ber!
+Da keiner von uns einen F�hrerschein besa�, hockte das ganze Chapter bald im Zug nach Anr�chte
+und meine erste ConFahrt f�hlte sich an, wie ein Klassenausflug, nur das diesmal das Thema
+Battletech �ber allem hing und die Sch�ler ausnahmslos begeistert dem Klassenziel
+entgegenstrebten! Da wir per Sparticket reisten, dauerte die Fahrt eine kleine Ewigkeit in der wir uns
+mit der Bummelbahn im Zickzackkurs Anr�chte n�herten. Es kam allerdings keine Langeweile auf, da
+zwei Chaptermitglieder, den einen hatten wir liebevoll ,,Dr. Fies" getauft und von dem anderen wei�
+ich nur noch, wie er eines Tages mit einem Katana bei einer Battletechrunde auftauchte und kurze
+Zeit sp�ter mit blutender Hand um den Tisch lief, anfingen im Abteil eine Battletechkarte
+auszubreiten, so gut die Sitzfl�che es eben zulie� und sich dann mit Savannah Mastern, Pathtrack und
+Napfind blutige Rammschlachten lieferten, wof�r sie extra alle Panzerungswerte auswendig gelernt
+hatten...
+W�hrend sich die vornehmlich aus Mitgliedern der Sturm- und Kampflanzen bestehende Meute in �ber
+100km/h schnelle Einzelteile zerlegte ging man in der Kommandolanze nochmals verschiedene
+Aufstellungen durch und diskutierte lebhaft �ber die Vor- und Nachteile.
+Dann nach dem Umsteigen in einen Bus, in dem bald alle Passagiere dachten sie w�ren von einer
+Gruppe militaristischer Gr��enwahnsinniger geentert worden, waren wir endlich in Anr�chte
+angekommen.
+Vor der Halle stand eine ansehnliche Zeltstadt, es lag der Duft von gegrilltem Fleisch in der Luft und
+in zahlreichen Runden wurde �ber das gemeinsame Hobby diskutiert und gelacht. Ich hatte noch nie
+einen so gro�en Haufen Freaks auf einmal gesehen und wir schleppten unsere Sachen eilig in
+Richtung Halle um uns diesen Verr�ckten anzuschlie�en! Auf dem Weg sah ich noch einen Pavillon,
+unter dem auf zwei gro�en Tischen anscheinend ein Chapterfight im Freien gespielt wurde, was mich
+beeindruckte, war man doch sonst immer nur den Keller und die lichtlose Bunkeratmosph�re
+gewohnt. Andere hatten ein-zwei Karten einfach auf dem Boden ausgebreitet und spielten bei einer
+Pulle Bier oder Cola vor sich hin.
+Wir hatten Gl�ck und konnten einen doch recht komfortablen Schlafplatz in dem Ruhesaal ergattern,
+
+                                                                                       43
+
+
+wo wir unsere LuMa's und Figurenkoffer f�rs erste verstauten. Dann ging es in die Spielehalle, wo
+viele der Tische von pr�chtigen Bannern der jeweiligen Chapter geschm�ckt wurden. Unter den vielen
+Leuten war auch das ,,Who is who" der Battletechszene und man traf viele Leute, deren Namen man
+ansonsten nur in den Vereinszeitungen gelesen hatte, oder deren Stimme man vom Neuw�rfeln der
+Ger�te kannte - das erfolgte in Anr�chte vor Ort und man konnte live dabei sein wenn man seine
+neue Wasp-1A ausgew�rfelt bekam!
+Am Rande der Halle, ungef�hr in der Ecke wo auch die Fearless-Spieler ihren Tisch aufgebaut hatten,
+befand sich eine Vitrinenfront in der man bemalte Figuren bestaunen konnte und wo auch ein
+Bemalwettbewerb abgehalten wurde, in dem Figuren der Conbesucher ausgestellt und benotet
+wurden.
+In diesem Zusammenhang erinnere ich mich noch an das Gespr�ch zweier Battletech- Spieler, ob nun
+schwarze oder wei�e Grundierung die richtige Wahl sei, um solche Ergebnisse zu erzielen, bis sich der
+auch w�hrend der Con die ganze Zeit flei�ig malende Mensch hinter den Vitrinen dazugesellte und in
+urgem�tlichen Ton ein ,,Ich benutze eigentlich gar keine Grundierung" worauf ein nebenstehender
+Kollege des Malermeisters sich mit den Worten ,,Das ist ja das kranke an dem Typen!" meldete.
+Auf der den Vitrinen gegen�berliegenden Hallenseite gab es einen gro�en Verkaufsstand, wo es von
+alten Publikationen bis zu sogenannten ,,Kirgisischen Baumst�mmern" alles zu erstehen gab was das
+Battletechherz begehrte. Dort konnten Conbesucher auch ihre �berz�hligen Mechs mit Preisschild in
+einen Mechflohmarkt-Kasten geben, um den teilweise auch eifrig gefeilscht wurde. Nachdem unser CO
+es dann endlich geschafft hatte, alle seine Leute in der Halle einzufangen, kam es dann auch zu
+unserem ersten Chapterfight. Ich kann mich nicht mehr an Details erinnern, wohl wei� ich aber noch
+um zwei Dinge. Das erste war das ,,glorreich sein", dies bezeichnete im Jargon des Grauen Todes
+einen Zug bei dem man seine Waffen in optimale Reichweite bracht, um dem Gegner maximalen
+Schaden zuzuf�gen, wobei man aber mindestens von zwei Gegnern mit ebensolcher Wucht selbst
+beschossen werden konnte. Und dann kamen als zweites die so genannten ,,Fun moves", die sich
+dadurch auszeichneten, dass man mindestens genauso heftig beschossen wurde wie beim ,,glorreich
+sein", aber taktisch gesehen vollkommen unsinnig waren.
+Wir waren sehr glorreich und hatten auch jede Menge ,,Fun"!
+Irgendwann mitten in der Nacht war dann auch der Chapterfight zu Ende, doch da wir ja nie den Hals
+voll bekommen konnten, sahen wir uns in der nun doch etwas leerer werdenden Halle um. Auf den
+Platten befanden sich noch einige andere Chapterfights im Endstadium und einige einzelne
+Mechkrieger, die anscheinend auch keinen Schlaf finden konnten, bummelten von einer Platte zur
+anderen und besch�ftigten sich mit den �blichen taktischen Analysen und Mechkriegerlatein mit den
+im Kampf befindlichen Spielern. Genau diese verlorenen Seelen begannen wir einzusammeln und
+hatten zusammen mit der noch immer wachen H�lfte unseres Chapters ein gutes Dutzend Mann
+beisammen. Diese elit�re Truppe �bern�chtigter, zuvor von der Anreise geschlauchter todesmutiger
+Spieler begann auch sofort, sich in zwei Teams zu formieren und zwei Aufstellungen aus
+Wunschmechs zusammenzustellen.
+Kurz darauf ging das Spiel los und nahm seinen einmaligen Verlauf! Dadurch, das viele Spieler schon
+so m�de waren das sie an der Platte einschliefen, kam es schon beim Aufmarsch dazu das einzelne
+Lanzenmitglieder ohne erkennbare Feindeinwirkung stehen blieben und den Anschluss an den Rest
+der eigenen Truppe verloren. Wir einigten uns darauf, diese offensichtlich bewusstlosen Individuen
+nicht zu beschie�en und spielten weiter. Ich selbst muss auch einige Male eingenickt sein, da ich mich
+wiederholt noch in einem heftigen Feuergefecht w�hnte, nur um im n�chsten Moment mit halb
+zerschossenem Mech irgendwo einsam in der Wallachei stehend oder liegend aufzuwachen. W�hrend
+die Schlacht tobte und �ber das ganze Feld wanderte, wurden so immer wieder einzelne Mechs
+,,liegengelassen" und trotteten, so sie jemals wieder wach wurden, der Front hinterher, was dazu
+f�hrte dass man das Schlachtengl�ck betr�chtlich beeinflussen konnte, wenn es einem gelang die
+Lanzenkameraden aufzuwecken. Es kam aber auch vor, dass sich einige Nachz�gler oder
+Neuzug�nge, die einfach f�r eine Teamseite auf die Karte ziehen durften, auf ihrer Suche nach der
+Hauptkampflinie sich im Abseits trafen und dort eine neue Schlacht er�ffneten.
+Als der Morgen graute, begaben wir uns dann endlich in den Schlafsaal, wo schon oder noch kr�ftig
+ges�gt wurde und schliefen begleitet von dem Gezwitscher Anr�chtes Vogelwelt ein.
+
+                                                                                       44
+
+
+                                                                              Ein weiteres sch�nes Highlight war das
+                                                                              irgendwann gegen Nachmittag stattfindende
+                                                                              Fr�hst�ck mit reichlich Kaffee und
+                                                                              Marmeladenbr�tchen. Dabei sinnierte man immer
+                                                                              noch, wegen der n�chtlichen Strapazen ziemlich
+                                                                              zerknautscht, im Chapter und mit anderen
+                                                                              Spielern �ber die gemeinsamen Schlachten und
+                                                                              freute sich, das, der kommende Tag genau so zu
+                                                                              werden versprach!
+                                                                              An diesem Abend trafen wir auf die Wako Ranger,
+                                                                              von denen mir ein Griffin Pilot im Ged�chtnis
+                                                                              h�ngen geblieben ist. Dieser hatte n�mlich keinen
+                                                                              sonderlichen Gefallen an den Rot/Wei�en
+                                                                              Paradefarben seiner Einheit gefunden und seinen
+                                                                              Griffin knallrosa angemalt, da es ja das gleiche
+war, wie Rot/Wei�. Nur konnte er irgendwie den Rest seiner Einheit nicht davon �berzeugen, dass es
+egal sei, ob man seine Farben nun getrennt oder vermischt auftr�ge...
+Diese Nacht wurde nicht mehr so lang, da wir f�r unsere R�ckreise mit den �ffentlichen
+Verkehrsmitteln fr�h raus mussten. Der n�chste Morgen begann mit �chzen und Packen, wobei wir
+uns noch kurz am Fr�hst�ckstisch st�rkten, bevor wir uns wieder in den Bus warfen, wo nun alle
+Passagiere glaubten von einer stinkenden Gruppe militaristischer Gr��enwahnsinniger geentert
+worden zu sein. Auf der Zugfahrt mangelte es an Energie f�r die Rammspiele und das Chapter hing
+lethargisch in den Sitzb�nken. Nur einige hatten noch genug Antrieb, um ihre Sitznachbarn mit
+schmerzhaften Stechinstrumenten oder gekonnten Papierkugelw�rfen am Einschlafen zu hindern oder
+sie dekorierten die schon eingeschlafenen mit allem, was gerade zur Hand war.
+So kam ich nach einem langen aufregenden Wochenende wieder nach Hause, den Rucksack voll mit
+neuen Mechs und B�chern, total �berm�det aber gl�cklich und mit der Gewissheit, das dies nicht
+meine letzte Con gewesen sein sollte!
+
+An dieser Stelle will ich noch mal den alten Haufen vom grauen Tod ,,Legion Of The Damned" gr��en:
+Beord, Heigo, Paldi, Boris, Schnarch, den Grinch, Dr. Fies, Florian und den Katanamann! Ich hoffe
+man sieht Euch mal wieder an der Platte!
+
+Auch viele Gr��e an alle Mechkrieger, und ich hoffe wir sehen uns in Anr�chte!
+Nils
+CO 24. Lyranische Garde ,,M.A.D.-Mechs"
+
+                                                                                       45
+
+
+                         Gardeman�ver 12 - Bericht
+
+                                                     Das dreckige Dutzend ist voll
+
+Dieses Jahr war es das zw�lfte Mal, dass die Bremer, diesmal als Chapterverbund zum Gardeman�ver
+luden; UND ES WAR ABSOLUT KLASSE! Freitag, der 20.04.2007 war der Auftakt in ein toll
+vorbereitetes Wochenende, mit viel Lachen, �rgern und ,,Wir leben f�r den Schwarm".
+
+                                                                          Am Freitagabend trafen die ersten Besucher ein. F�r
+                                                                          viele war es ein Wiedersehen nach langer Zeit und
+                                                                          manche lernten nun endlich den Haufen kennen, den
+                                                                          sie nur aus den Foren kannten und konnten den
+                                                                          dummen Spr�chen und seltsamen Avataren nun
+                                                                          Gesichter geben. Es war ein nettes Beisammensein in
+                                                                          geselliger Runde, in der viel erz�hlt wurde.
+
+                                                                          Am Samstag begann nach dem Fr�hst�ck das erste
+                                                                          Szenario. Wer in die letzten Ausgaben des Freedonian
+                                                                          Herold der Mechworld verfolgt hatte, war schon
+                                                                          vorgewarnt: es konnte nur krank zugehen. Und so
+                                                                          kam es wie es kommen musste: unsere Gegner
+waren �berdimensionierte K�fer. In einem Labor wurden biologische Lebensformen gez�chtet und
+Experimente mit ihnen gemacht. Das Experiment geriet jedoch au�er Kontrolle und die Wesen
+entflohen. Als unsere Truppen auf dem Planeten eintrafen kam es zu einem Date besonderer Art: wir
+sahen uns diesen Wesen gegen�ber, wo wir weder wussten, wie sie sich bewegen konnten, noch
+womit sie welchen Schaden machten. Das war gerade f�r die erfahrenen Mechkrieger eine seltsame
+Erfahrung, da sie ja sonst immer wussten, womit sie es zu tun hatten.
+
+Es wurden Funksignale aus den Bergen geortet, denen galt es nachzugehen. Inmitten des Gefechts,
+an einer Stelle, wo die Funksignale geortet worden waren, ging auf einmal ein Ei auf Wanderschaft. Es
+w�re gerne unbemerkt geblieben, doch unser Radar sah schnell, was los war und so wurde unser Ziel
+kurzfristig umgelegt. Das Ei wurde nicht zerschossen, doch wir hatten das Szenario ohne Verluste
+�berstanden. Unsere Gegner hei�en Grez, das wussten wir nun.
+
+Gegen Samstagnachmittag begannen wir das zweite
+und auch letzte Szenario. Diesmal befand sich das
+Team, in dem ich mitspielte auf der Seite der Grez. Nein
+besser: WIR WAREN DIE GREZ! Nun begann die lustige
+Zeit, in der wir f�r den Schwarm lebten. Und wir gingen
+in unserer Aufgabe auf, waren wir zun�chst doch
+skeptisch und wollten ,,keine K�fer sein", unsere Zeit
+eines besseren belehrt zu werden war gekommen.
+Aufgrund unseres kollektiven Daseins hatten wir die
+Hilfeschreie unserer verloren gegangenen Geschwister
+in unseren K�pfen und unser Ziel war es, sie zu retten.
+Die Mechkrieger hatten das Ziel hatten, uns und unsere
+kleinen Geschwister zu eliminieren.
+
+Es war ein erbitterter Kampf und wir hatten gro�en Spa�. Am Ende des Szenarios fiel uns mal wieder
+(wie es nun mal so ist) ein, was wir alles h�tten besser machen k�nnen. Aber so ist das nun mal nicht
+nur als Mensch, sondern auch als Bug.
+
+Ich hatte nicht erwartet, dass die Grez so gut ankommen w�rden, denn ich fand die Idee sehr seltsam
+
+                                                                                       46
+
+
+zu Beginn, doch am Ende der Szenarien gab es nur wenige Stimmen, die nicht �berzeugt von den
+Grez war. Und Ausnahmen gibt es ja immer und �berall.
+Am Sonntag dann wurden wiederum Chapterfights ausgetragen und gegen Mittag kamen wir an den
+Punkt der Siegerehrung:
+Letztes Jahr erster und dieses Jahr Lucky Loosers war das Igels Team alpha. Sie teilten sich den Platz
+mit einem Team, dessen Name mir leider nicht mehr bekannt ist. Den dritten Platz belegten die
+Heartbreakers, den zweiten die Harlekins und den ersten Platz, trotz jahrelanger Man�verabstinenz
+und meiner Unterst�tzung, das Team der Davion Assault Guards. Die Lucky Loosers wurden mit
+Gummistiefeln ausgestattet, w�hrend die ersten drei Pl�tze je Teilnehmer eine Urkunde und eine
+Schachtel Grez bekamen.
+
+                                                                                     Diese Grez waren von Martina Alisch in
+                                                                                     m�hevoller Arbeit selbst gegossen. Wie Arnold
+                                                                                     Alisch mir verriet gibt es insgesamt 255
+                                                                                     Grezg�sse, davon achtzig f�r die Gewinner.
+                                                                                     Ein gro�es Lob an Martina!
+                                                                                     Alles in allem bedankte sich das Team ums
+                                                                                     Gardeman�ver bei 36 G�sten, sieben
+                                                                                     Spielleitern und drei K�chenfeen, die auch
+                                                                                     dieses Jahr wieder ganze Arbeit geleistet
+                                                                                     haben.
+                                                                                     Ich m�chte abschlie�end sagen, dass ich, wie
+                                                                                     auch die letzten beiden Jahre, beeindruckt
+                                                                                     war, denn man merkt der Convention die
+                                                                                     M�he wirklich an, die das Vorbereitungsteam
+                                                                                     aufbringt, um den Besuchern ein lustiges
+Wochenende zu bescheren. Ich kann nur jedem empfehlen, der einmal Zeuge besonders verr�ckter
+Szenario-Ideen sein m�chte, das Gardeman�ver im n�chsten Jahr zu besuchen. Er wird nicht
+entt�uscht werden!
+
+                                                                                       47
+
+
+                                RPC 2007 - Bericht
+
+Die RPC 2007 in M�nster fand am 22. und 23. April zum ersten Mal statt. Die RPC ist eine bunt
+gemischte Con, auf der sich sowohl Tabletop. Pen and Paper als auch Online Spiele anzutreffen waren
+und auch die LARPer kamen nicht zu kurz.
+Bis auf ein paar kleinere Unstimmigkeiten mit der Orga, mit denen wir Euch aber nicht weiter
+bel�stigen wollen, war es ein sehr erfolgreiches Wochenende f�r die Pioniere. Nachdem wir am
+Samstag morgen gegen 8 Uhr die heimischen Gefilde in Richtung M�nster verlie�en, f�r unsere
+Verh�ltnisse erstaunlich p�nktlich und geordnet, brachten wir die ca. 2 Stunden Autofahrt gut hinter
+uns und wurde kurz nach unserem Eintreffen an der Halle mit VIP Eintrittskarten empfangen. Wobei
+VIP viel wichtiger klingt als es war, bedenkt man wie viele VIPs es angeblich gegeben hat...
+Schwupps machten wir uns daran ein paar Tische zusammen zuschieben und die Karte in all ihrer
+Sch�nheit aufzubauen. Na ja, fast zumindest. Wie sich herausstellte, hatten wir leider zwei Kartons
+mit Teilen zu Hause gelassen. Ausgerechnet die Wasserfelder und der Mechschrott verstaubten nun
+nahe Hamburg vor sich hin. Das Interesse an unserem Auftritt war dennoch sehr gro�. Es gab nicht
+nur viele `Schaulustige' sonder auch begeisterte Spieler f�r unser Turnier nach Hamburger Art.
+
+Zum Turnier sei gesagt, es hat wieder einen heiden Spa� gemacht! Es gab wieder viel lustiges auf
+und neben der Platte. Da war zum Beispiel der 75 Tonnen schwere Mech, der sich selbstsicher den
+Wehrgagng der Destille hinunter st�rze, nur um direkt vor den wartenden L�ufen eines Rifleman zu
+landen. Das n�chste was wir von ihm sahen, war der grelle Lichtblitz, mit dem er sich aus dem Spiel
+verabschiedete. Oder der ungl�ckliche Shadowhawk, dem erst das rechte Bein abgeschossen wurde
+und dann auch noch einen Aktivatortreffer im anderen kassierte, als er st�rzte.
+Gegen 19 Uhr wurden dann noch die drei Besten im Rahmen einer kleinen und eher unauff�lligen
+Siegerehrung mit Preisen versehen. Der Sieger durfte sich �ber eine limitierte Edition des Total
+Warfare freuen, w�hrend der zweite sich nun die Abende mit den Romanen der MechWarrior Trilogie
+vergn�glicher gestalten kann. Und unser dritter Platz konnte sich immerhin noch �ber ein Technical
+Readout freuen.
+Eines lie� sich jedoch wieder ganz klar sehen: Willst du beim Hamburger Turnier was gewinnen
+brauchst du vor allem zwei Dinge.
+1. Die Bereitschaft deinen Mech zu opfern, er kostet ja nix
+2. Einen Ars** voll Gl�ck ^^
+
+Am Abend gab es noch ein extra f�r die RPC geschriebenes Hold-The-Line Szenario, in dem zwei
+Lanzen der 1st Kittery Borderers hinter den Mauern der Destille dem Ansturm einer schweren
+Kompanie der S�ldnereinheit Harbins Rangers standhalten musste.
+Leider wurden die Missionsziele von den Kontrahenten, gef�hlt, etwas vernachl�ssigt, was zu einem
+recht unspektakul�ren "Unentschieden" f�hrte. Obwohl... Die Destille wurde nicht gest�rmt und somit
+ist es im Grunde ein Sieg f�r die Verteidiger. Aber wir wollen mal nicht strenger sein, als unbedingt
+n�tig. Hauptsache ist, das auch das Szenario unseren Spielern wieder viel Spa� gemacht hat. Und
+darauf kommt es ja an.
+Der Sonntag verlief f�r uns alles in Allem recht ruhig. Es gab noch einmal ein Turnier nach Hamburger
+Art, das aber leider nicht mehr ganz so stark besucht war, wie das vom Vortag. Dennoch gab es auch
+hier wieder Spieler, die �ber die oben bereits erw�hnten Eigenschaften verf�gten und so die Pl�tze
+eins bis drei ergattern konnten.
+Nachdem ich dann selbst noch einmal das Congel�nde unsicher gemacht hatte war es dann f�r uns
+auch an der Zeit unsere Sachen zu packen und uns zur�ck nach Hamburg zu machen. Insgesamt
+kann ich sagen, de RPC hat sich f�r mich auf jeden Fall gelohnt und war Spa߳. Ich werde im
+n�chsten Jahr wohl wieder hinfahren, ob als Gast oder als `Platten-Scherge' wird sich dann zeigen.
+Photos von der RPC findet Ihr in unserem Bilderbereich und die Regeln f�r das Turnier demn�chst im
+Downloadbereich.
+Guyver
+
+                                                                                       48
+
+
+                            NordCon 2007 - Bericht
+
+NordCon 2007 - 02.06. bis 03.06. im Hamburg-Haus in Hamburg-Eimsb�ttel
+
+                                                                         Kaum zwei Wochen nach der UniCon fand dann auch
+                                                                         schon das n�chste Battletech-Event im hohen Norden
+                                                                         Deutschlands statt - die NordCon in Hamburg. Auch
+                                                                         hier war im Vorfeld schon kr�ftig die Werbetrommel
+                                                                         ger�hrt worden. Immerhin galt es, sich gegen
+                                                                         Rollenspieler, LARPer, H�ndler, Workshops und
+                                                                         andere Tabletopper durchzusetzen. Ein Schritt in
+                                                                         diese Richtung war es, die Battletecher endlich aus
+                                                                         dem Keller im hinteren Bereich des Con-Gel�ndes
+                                                                         heraus zu bef�rdern und sie an die vorderste Front zu
+                                                                         versetzen. So war garantiert, dass es einen stetigen
+                                                                         Strom an
+                                                                         Menschen gab, die kurz vorbeikamen und
+                                                                         mitbekamen, dass es Battletech immer noch gibt.
+
+Das Programm das geboten werden sollte, war vielversprechend: zwei Turniere, Szenarien und sogar
+eine Mechwarrior-RPG-Runde hatten es in das Programm geschafft.
+Ein bisschen problematisch hierbei war, dass aufgrund von Verst�ndigungsschwierigkeiten beide
+Turniere nebeneinander am Samstag stattfanden. Zu gerne h�tte ich am Mechforce-Turnier und am
+,,King of the Hill" teilgenommen.
+
+Damit sind wir auch schon bei den Gruppen, die das diesj�hrige Programm anboten: Neben den
+Commandos waren auch die Mechforce sowie die scheinbar allgegenw�rtigen F�seliere, wie in den
+vergangenen Jahren, wieder mit im Boot.
+Wie auch schon auf der UniCon hatten die F�seliere ihre 3D-Karte im Gep�ck. War vor zwei Wochen
+die �berraschung gro� gewesen, als ich feststellte, dass die Karte um ein ganzes St�ck gewachsen
+war, trumpften sie diesmal mit einer kompletten Neuentwicklung auf: dem ,,Affenfelsen". Dabei
+handelte es sich um einen knapp 14 Level hohen Berg, an dessen Spitze eine einsame Palme stand.
+Nach einigen Konstruktionsproblemen (der Berg wollte nicht so stehen, wie
+die Konstrukteure es wollten) konnte dann doch das Turnier begonnen werden.
+Hierbei galt es zum einen, die meisten Mechs abzuschie�en und zum anderen, drei Runden lang an
+der Spitze des Berges auszuhalten, ohne abgeschossen oder anderweitig herunter bef�rdert zu
+werden. Da ausschlie�lich Clan-Maschinen verwendet wurden, versprach es noch um einiges h�rter zu
+
+                                                                            werden als noch vor zwei Wochen. Und richtig, es
+                                                                            vergingen kaum zwei Runden, ohne dass nicht
+                                                                            irgendjemand einen neuen Mech ziehen musste, da
+                                                                            sein alter nur noch Schrott war.
+                                                                            Leider lie� mich dieses Mal mein sonst regelm��ig
+                                                                            vorhandenes W�rfelgl�ck im Stich, so dass mir
+                                                                            gerade mal ein Abschuss gelang. Keiran, der auch
+                                                                            wieder mit angetreten war, erging es nicht besser.
+
+                                                                            F�r viel Gel�chter unter den Newsletter-
+                                                                            Mitarbeitern, die am Turnier teilnahmen, sorgten
+                                                                            die Runden, die er in einem schrottreifen Mandrill
+                                                                            �berlebte. Das Ding wollte einfach nicht sterben,
+                                                                            egal, wie oft man darauf schoss. Schlussendlich fiel
+                                                                            er sich damit zu Tode, nur um einen anderen Mech
+
+                                                                                       49
+
+
+zu bekommen.
+In der Zwischenzeit versuchten verschiedenste Mechs, an die Spitze zu gelangen und dort stehen zu
+bleiben. Zumeist mit eher zweifelhaften Erfolg. Am Ende gelang es einer Nova Cat, sich f�r drei
+Runden oben zu halten. Dies hatte sie unter anderem der schlauen Taktik ihres Spielers zu
+verdanken: er hatte sich auf dem Weg nach oben aus K�mpfen herausgehalten und auch sonst nicht
+auf seinen Plan aufmerksam gemacht. So stand am Ende eine beinahe unbesch�digte Nova Cat auf
+dem Gipfel, die auch nicht mehr durch den selbstm�rderischen Angriff eines Uller dort verdr�ngt
+werden konnte.
+W�hrend sich zeitweise bis zu 12 Leute gleichzeitig am ,,Felsen" vergn�gten, lief im Hintergrund das
+Mechforceturnier unter Hochdampf. Gespielt wurde dabei nach TotalWarfare-Regeln. Leider hatte ich
+keine Zeit, mir das Turnier genauer anzusehen und auch am Sonntag gelang es mir aufgrund von
+famili�ren Verpflichtungen nicht, noch einmal vorbeizuschauen.
+Fazit:
+Was kann man zur NordCon sagen? Sie war, wie
+jedes Jahr, wieder gut besucht, das Gel�nde ist ein
+wahrer Traum (nicht nur f�r Battletech-Spieler) und
+die Angebote an Workshops, Spielrunden und
+�hnlichem sind gigantisch. Mir hat es auch in diesem
+Jahr wieder Spa� gemacht, teilzunehmen, auch wenn
+mich mein W�rfelgl�ck ein wenig im Stich gelassen
+hat.
+
+                                                                                       50
+
+
+UniCon 2007 - Bericht
+
+UniCon 2007 - 19.05. bis 20.05. an der Christian-Albrechts Universit�t zu Kiel
+
+Wenn man in den letzten Jahren auf die UniCon kam,
+konnte man den Eindruck gewinnen, dass es sich dabei
+ausschlie�lich um ein Warhammer 40K-Turnier handelte.
+Nur vereinzelt konnte man anhand von Aush�ngen,
+St�nden und Tafeln erkennen, dass es auch noch andere
+M�glichkeiten gab, sich die zwei Tage lang zu
+besch�ftigen.
+
+                                                                    Doch in diesem Jahr hatte die Battletech-Community in
+                                                                    Kiel und Umgebung beschlossen, zur�ckzuschlagen.
+                                                                    Schon im Vorfeld waren ein Szenariomarathon sowie ein
+                                                                    Turnier angek�ndigt worden.
+                                                                    Neben dem in Kiel ans�ssigem S�ldnerchapter ,,Eiserne
+                                                                    Garde" fanden sich auch eine Abteilung der Mechforce
+sowie ein paar Mitglieder der ,,5ten Syrtis F�seliere" ein, die alles vorbereitet hatten.
+
+Unter dem Motto ,,Tabletopper aller Spiele vereinigt euch" wagten dann auch einige dieser Leute den
+Ausflug in den Warhammer-Bereich, um ganz ungeniert Werbung f�r die Angebote zu machen.
+Die Reaktion war zuerst nur verhalten, doch im Laufe des Tages schauten dann doch ein paar
+Interessierte vorbei.
+
+Was sie dann in einem der gut beleuchteten Verbindungsg�nge des psychologischen Institutes
+pr�sentiert bekamen, begeisterte nicht wenige von ihnen. Nicht nur, dass die Eiserne Garde Szenarios
+entwickelt hatte, in denen man die Geschichte der Battlemechs von Panzerschlachten bis zu den
+Wirren des Jihads nachspielen konnte, nein, die F�seliere hatten auch ihre 3D-Karte wieder
+mitgebracht.
+Im Vergleich zur Kittery-Con 2006 ist die Karte dabei noch ein bisschen gewachsen. Gab es beim
+letzten Mal nur einen Felsen, kann man jetzt zwei auf der Karte finden. Da konnte man auch �ber das
+Fehlen der B�ume hinwegsehen. Sie waren schlichtweg in Hamburg vergessen worden.
+
+Da ich selber ja, wie regelm��ige Leser wissen, einen
+Faible f�r Turniere besitze, beschloss ich an dem
+Free-For-All, das auf der Karte angeboten wurde,
+teilzunehmen. Mit mir zusammen starteten mein
+Bruder, der aus Interesse mitgekommen war, Keiran,
+als inoffizieller Verfechter der Newsletter-Ehre, ein
+paar Pioniere der 5ten Syrtis, die nat�rlich nicht
+zulassen konnten, dass der Newsletter die Oberhand
+auf ihrer Karte gewann, sowie Ben, ein Spieler, der
+von sich selber behauptete seit knapp sechs Jahren
+kein Battletech mehr gespielt zu haben.
+
+Was folgte war das reinste Chaos; nat�rlich nur auf                          bewiesen die Level 2-
+dem Schlachtfeld. Neben der Karte wurde gescherzt,                           So jagte ein Abschuss
+gelacht und gew�rfelt, was das Zeug hielt, w�hrend                           ergaben sich zeitliche
+auf der Karte ein Mech nach dem anderen in Rauch aufging. Wieder einmal
+Maschinen, die verwendet wurden, dass sie einfach viel zu wenig aushielten.
+den n�chsten und eine Zeitlang sah es echt gut f�r mich aus. Doch dann
+
+                                                                                                                           51
+
+
+Probleme, da ich noch einen anderen
+Termin an dem Tag hatte und abbrechen musste. Schlussendlich lief das Turnier ohne mich noch bis
+20:00 weiter. Sieger wurde zur allgemeinen �berraschung Ben, der mit einem unglaublichen
+W�rfelgl�ck satte f�nf gegnerische Mechs ins Jenseits bef�rdert hatte, vor Keiran, dem es somit
+gelang, die Ehre des Newsletters unter Beweis zu stellen, und Dallas, einem der F�seliere, die damit
+auf ihrer eigenen Karte geschlagen worden waren.
+
+                                           Im Hintergrund war die ganze Zeit mit
+                                           Hochdruck der Szenariomarathon gelaufen,
+                                           immerhin galt es, acht Szenarien zu spielen.
+                                           Auch diese waren gut besucht und trotz der
+                                           Tatsache, das ich es nicht geschafft habe, am
+                                           Sonntag noch mal vorbeizuschauen, glaube ich,
+                                           dass es der Eisernen Garde gelungen ist, alle
+                                           Szenarien durchzuspielen.
+
+den Battletech-Bereich sorgten f�r einen                    Fazit zur UniCon:
+wurde auch in Kiel unter Beweis gestellt,                   Auch in diesem Jahr wieder ein kleines Highlight
+zuvor.                                                      auf dem Conkalender. Das Gel�nde (das
+                                                            psychologische/p�dagogische Institut der
+                                                            Christian-Albrechts Universit�t in Kiel) ist super
+                                                            f�r diese Art von Veranstaltung geeignet. Das
+                                                            sch�ne Wetter und ein gut gelegener Platz f�r
+                                           steten Strom an Leuten, der an den Tischen vorbeizog. So
+                                           das Kiel mitnichten tot ist, sondern so lebendig wie niemals
+
+                                                                                                                52
+
+
+                   PainterCon 2007 - Bericht
+
+2. PainterCon in Langenfeld wieder ein voller Erfolg
+
+                                Am Wochenende vom 02. bis 03.06.2007 fand in
+                                Langenfeld (Rheinland) die zweite Auflage der
+                                Painter- und TabletopCon statt. Wie bereits im
+                                Vorjahr war die (gew�nscht) kleine Con mit 40
+                                G�sten sehr gut besucht und bot gerade CBT
+                                Spielern als auch ,,reinen" Paintern eine
+                                gro�artige Plattform zum Meinungs- und
+                                Erfahrungsaustausch. Commandos aus 3
+                                L�ndern (Deutschland, �sterreich und USA)
+                                waren auch vor Ort.
+
+                                                                               Als am Samstagmorgen die ersten Teilnehmer
+                                                                               eintrafen, konnten viele Gesichter ersp�ht
+                                                                               werden, die bereits die erste Con 2006 besucht
+hatten und so gab es ein recht gro�es Hallo. Erster Blickfang war das bereits vom Orgateam um
+Joker herum am Abend zuvor aufgebaute Hexfeld 3D Gel�nde auf dem am Abend das CBT
+Conszenario ausgespielt werden sollte.
+
+Kurz nachdem die ersten ihre Sachen abgeladen hatten, wurde bereits an vorbereiteten Tischen
+angefangen zu bemalen und auch auf dem 3D Tisch wurden fix die ersten Minis geschoben. Zwei
+Top Painter (Ghostpainter und Gunji No Kanrai) gaben Workshops und halfen Anf�ngern sowie alten
+Hasen mit Tipps und Tricks aus.
+Auch ein Aerotech 2 wurde an einem der Nebentische
+ausgespielt. Nach dem Mittagessen - es gab Chili (was
+sich im Laufe des Abends noch als fatal erweisen sollte...)-
+wurde bis zur Grillveranstaltung viel gemalt, gelacht und
+gespielt.
+
+Nach dem Abendessen in Form immenser Mengen an
+
+Grillgut, Salaten und Beilagen  in verschiedenen
+
+Variationen wurde gegen 19:30 auf dem 3D-Gel�nde zum
+
+Angriff geblasen.
+
+Das ausgearbeitete Szenario spielte in der 3025er
+Timeline und befasste sich mit dem Versuch der 36.
+Lyranischen Garde der 8. Marik Miliz auf dem Planeten
+Oliver einen Griffin Mechprototypen aus einem
+Fabrikkomplex der Brigadier Corporation abzunehmen und
+zu sichern. Starke lyranische Kr�fte landeten und sahen
+sich schnell den Verteidigern gegen�ber, die verzweifelt
+versuchten, aus der Fabrik die wichtigen G�ter mit LKWs
+in ein Leopard Landungsschiff zu evakuieren. Der Kampf
+um Brigadier nahm seinen Lauf...
+
+Das Szenario wurde erst in den fr�hen Morgenstunden
+beendet und wurde als ,,knapper Steinersieg" gewertet -
+diejenigen, welche dabei waren, wissen, wie knapp es war
+*grins*
+
+                                                                                                                               53
+
+
+                                                Nach wenigen Stunden Schlaf in dem daf�r zur Verf�gung gestellten
+                                                Raum im Untergeschoss wurde zusammen gefr�hst�ckt und flink die
+                                                Arbeit an den diversen Projekten wieder aufgenommen. Parallel
+                                                wurde nat�rlich weiter gezockt. Nachdem so der Morgen verging,
+                                                wurde Mittagessen gereicht und dann der mit Spannung erwartete
+                                                Speedpaint-contest ausgetragen. Aufgabe war es, innerhalb von
+                                                EINER Stunde eine Mini soweit und so gut zu bemalen, wie m�glich.
+                                                Bei der Mini handelte es sich um einen bereits zusammen gebauten
+                                                und grundierten Hoplit, der von der Orga �ber den Sponsor
+                                                IronWindMetals freundlicherweise zur Verf�gung gestellt wurde.
+                                                Es ist erstaunlich was trotz des Zeitdrucks innerhalb so kurzer Zeit
+                                                von den zehn Teilnehmern an tollen Ergebnissen heraus gekommen
+                                                war und so der mehrk�pfigen Jury ein Urteil nicht leicht machte.
+                                                Nach einiger Bedenkzeit wurde nat�rlich ein Sieger gek�rt - in
+                                                diesem Fall Mike/Fullback, dessen Arbeit dann an den anderen
+                                                vorbeizog und so den obersten Treppenplatz erklomm und als ersten
+                                                Preis ein Vallejo Farbset gewinnen konnte. Eine Painter-DVD (2.
+Platz Nils/Kotare) mit Bemaltricks sowie Farben, Pinsel, und Watereffects (3. Platz Tim/FawcettE)
+wurden von den weiteren Sponsoren Drachental, Fantasy-In und Feldherr zur verf�gung gestellt.
+Nach der feierlichen Siegerehrung am fr�hen Nachmittag- wobei es bei der Qualit�t der
+pr�sentierten Hopliten eigentlich nur Gewinner gab - wurde auf dem Hof noch ein Gruppenbild
+gemacht bevor sich die ersten, insbesondere die weit gereisten (die zum
+Teil aus den tiefsten Bereichen Bayerns und �sterreichs angereist
+waren), langsam zum Aufbruch Richtung Heimat fertig machten.
+
+Fazit:
+Die 2. PainterCon war ein genauso gro�er Erfolg wie ihre Vorg�ngerin.
+Die gute Organisation und das gewollt �bersichtliche Teilnehmerfeld
+erlaubten ein Wochenende voll Gespr�ch, Gefecht, gutem Essen und
+konzentrierten Bemalens.
+Bei der Abreise haben schon viele nach dem Termin f�r n�chstes Jahr zur
+PC 3 gefragt...
+
+geschrieben Herforth 21.06.2007
+
+Links:
+
+http://www.germancamospecs.de
+
+                                                                                     54

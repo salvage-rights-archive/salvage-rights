@@ -1,0 +1,707 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/dark_reign/mech_reign.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_dark_reign_mech_reign_zip_20261218.zip
+TITLE: mech_reign.zip
+
+ZIP archive with 317 entries:
+  Mech_Reign/ANET2.DLL (45056 bytes)
+  Mech_Reign/dark/ (0 bytes)
+  Mech_Reign/dark/aip/ (0 bytes)
+  Mech_Reign/dark/aip/AIPDEF.H (3479 bytes)
+  Mech_Reign/dark/aip/clan.aip (4525 bytes)
+  Mech_Reign/dark/aip/Def_00_0.fsm (632 bytes)
+  Mech_Reign/dark/aip/DEF_01_0.FSM (638 bytes)
+  Mech_Reign/dark/aip/DEF_02_0.FSM (638 bytes)
+  Mech_Reign/dark/aip/DEF_03_0.FSM (638 bytes)
+  Mech_Reign/dark/aip/is.aip (4717 bytes)
+  Mech_Reign/dark/aip/merc.aip (3737 bytes)
+  Mech_Reign/dark/deftxt/ (0 bytes)
+  Mech_Reign/dark/deftxt/ANIMATE.TXT (16617 bytes)
+  Mech_Reign/dark/deftxt/Build.txt (27449 bytes)
+  Mech_Reign/dark/deftxt/DAMAGE.TXT (7779 bytes)
+  Mech_Reign/dark/deftxt/GENERAL.TXT (620 bytes)
+  Mech_Reign/dark/deftxt/OVERLAY.TXT (6018 bytes)
+  Mech_Reign/dark/deftxt/OVLEFF.TXT (7069 bytes)
+  Mech_Reign/dark/deftxt/TRNEFF.TXT (3213 bytes)
+  Mech_Reign/dark/deftxt/Units.txt (31480 bytes)
+  Mech_Reign/dark/deftxt/WEAPON.TXT (14534 bytes)
+  Mech_Reign/dark/graphics/ (0 bytes)
+  Mech_Reign/dark/graphics/aust/ (0 bytes)
+  Mech_Reign/dark/graphics/aust/AUST.FTG (655136 bytes)
+  Mech_Reign/dark/graphics/aust/PACKMAN.CFG (26 bytes)
+  Mech_Reign/dark/graphics/BARREN/ (0 bytes)
+  Mech_Reign/dark/graphics/BARREN/BARREN.PAL (247560 bytes)
+  Mech_Reign/dark/graphics/BARREN/BARREN.TIL (297680 bytes)
+  Mech_Reign/dark/graphics/BARREN/PACKMAN.CFG (31 bytes)
+  Mech_Reign/dark/graphics/BARREN/SPRITES.FTG (1336838 bytes)
+  Mech_Reign/dark/graphics/BARREN.PAL (247560 bytes)
+  Mech_Reign/dark/graphics/BARREN.TIL (297680 bytes)
+  Mech_Reign/dark/graphics/EDITOR/ (0 bytes)
+  Mech_Reign/dark/graphics/EDITOR/ACCOUNTS.PCX (34660 bytes)
+  Mech_Reign/dark/graphics/EDITOR/KNOBART.PCX (3004 bytes)
+  Mech_Reign/dark/graphics/EDITOR/SCREEN.PCX (24460 bytes)
+  Mech_Reign/dark/graphics/EDITOR/UNITS.PCX (12168 bytes)
+  Mech_Reign/dark/graphics/FOGTILE.FOG (5812 bytes)
+  Mech_Reign/dark/graphics/Intface/ (0 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/ (0 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/BASADV.BMP (12984 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/BUBLDBIT.BMP (6072 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Buisobox.bmp (10296 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Buscrldn.bmp (2192 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Buscrlup.bmp (2192 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/COALIANC.BMP (4678 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/COGIVBOX.BMP (9436 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/COMSGBOX.BMP (1870 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Copyrnm1.bmp (5880 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Copyrnm2.bmp (5880 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/COSIDBIT.BMP (5904 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/FONT12T.PCX (18831 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/FONT12W.PCX (18803 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/FONT16.PCX (21089 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MEICON.BMP (5758 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MESLIDE.BMP (5376 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MFDBAC1.BMP (54072 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Mfdbtns.bmp (37942 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MINIMAP.BMP (20398 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MMDOWN.BMP (1238 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MMLEFT.BMP (1270 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MMRIGH.BMP (1270 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/MMUP.BMP (1238 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/ORLMH.BMP (6680 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/PT.BMP (2932 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Resobars.bmp (11894 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/SBTNS.BMP (29854 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/TEAMPIC.BMP (7768 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/TEXTBRDR.BMP (6456 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/TOPBITS.BMP (5688 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/Topbtns.bmp (28984 bytes)
+  Mech_Reign/dark/graphics/Intface/Igi/TRAILMDE.BMP (5448 bytes)
+  Mech_Reign/dark/graphics/Intface/LOADBAR.BMP (11078 bytes)
+  Mech_Reign/dark/graphics/Intface/Loaddark.pcx (11457 bytes)
+  Mech_Reign/dark/graphics/Intface/Loadedit.pcx (11457 bytes)
+  Mech_Reign/dark/graphics/Intface/Loaded~1.pcx (11457 bytes)
+  Mech_Reign/dark/graphics/Intface/Loadgame.pcx (193472 bytes)
+  Mech_Reign/dark/graphics/Intface/LOAD_B.PCX (7411 bytes)
+  Mech_Reign/dark/graphics/Intface/Lose.pcx (11457 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ (0 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ARTWORK.DOC (277 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUTR_77.BMP (5256 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_121.BMP (8146 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_167.BMP (10654 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_20.BMP (2398 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_27.BMP (2674 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_29.BMP (2520 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_32.BMP (2902 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_33.BMP (3130 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_36.BMP (2748 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_58.BMP (4498 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_68.BMP (4572 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_77.BMP (5638 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_86.BMP (6094 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/BUT_97.BMP (6778 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/COALIANC.BMP (4294 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/COMSGBOX.BMP (1488 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/DN.BMP (1598 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/DOWN.BMP (1846 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/END.BMP (26772 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FILE.BMP (14136 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT256A.PCX (17678 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT256B.PCX (17740 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8.BMP (9294 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8.PCX (5956 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8A.BMP (7694 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8A.PCX (10577 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8A1.BMP (7694 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8A1.PCX (5617 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8B.BMP (7694 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8B.PCX (10577 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8B1.BMP (7694 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FONT8B1.PCX (5617 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/FRAMES.BMP (10078 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/GET.BTM (61 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ME_BACK.BMP (307894 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ME_BUTNS.BMP (257078 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ME_BUTNS.PSD (108302 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ME_OBJBO.BMP (10296 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/MINIMAP.BMP (20014 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/OBJECT.BMP (20164 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/ORDERS.BMP (10616 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/PAL.ACT (768 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/PANEL2.BMP (9178 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/PANELS.BMP (421078 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/PATHS.BMP (2976 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/PLAYER.BMP (5028 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/RESBARS.BMP (6102 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/STATUS.BMP (14376 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/TEAM.BMP (7766 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/TERRAIN.BMP (257078 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/TOPBITS.BMP (5686 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/TRAILMDE.BMP (5446 bytes)
+  Mech_Reign/dark/graphics/Intface/MAPEDIT/UP.BMP (1598 bytes)
+  Mech_Reign/dark/graphics/Intface/MOUSE.CRS (300472 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/ (0 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/ALLIANCE.BMP (5828 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/BUTTON.BMP (12034 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/CHECKBOX.BMP (1870 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/COLOUR.BMP (13846 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/CROWN.BMP (1334 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/DOWN.BMP (1846 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/DROP.BMP (8566 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/DROP2.BMP (7606 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/DROP3.BMP (9178 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F12BLUEG.PCX (23058 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F12BLUEN.PCX (23531 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F12BLUEO.PCX (23387 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F12GOLD.PCX (22605 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F12TEAM.PCX (18791 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F14BLUE.PCX (29456 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F14BLUEG.PCX (29440 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F14BLUEO.PCX (29493 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/F16BLUE.PCX (31408 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/LAUNCH.BMP (12034 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/LIGHTS.BMP (1856 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/LOCKGAME.BMP (12418 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_asvr.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/MM_DROP.BMP (8566 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/MM_DROP2.BMP (7606 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/MM_DROP3.BMP (9178 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_ia.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_lan.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_main.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_manu.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_moda.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_modb.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_sele.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_ser.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/Mm_setu.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/PADLOCK.BMP (1334 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/PING.BMP (1590 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_1PIC.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_2PIC.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_CRE2.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_CREA.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_ED1.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_ED2.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_FSM.BMP (104678 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_LI1.BMP (80262 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_MAP.BMP (104678 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_MOD.BMP (104678 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/POP_MSG.BMP (55958 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/PRIVATE.BMP (1334 bytes)
+  Mech_Reign/dark/graphics/Intface/Multmenu/UP.BMP (1846 bytes)
+  Mech_Reign/dark/graphics/Intface/Win.pcx (11457 bytes)
+  Mech_Reign/dark/graphics/JUNGLE/ (0 bytes)
+  Mech_Reign/dark/graphics/JUNGLE/JUNGLE.PAL (247560 bytes)
+  Mech_Reign/dark/graphics/JUNGLE/JUNGLE.TIL (297680 bytes)
+  Mech_Reign/dark/graphics/JUNGLE/PACKMAN.CFG (31 bytes)
+  Mech_Reign/dark/graphics/JUNGLE/SPRITES.FTG (1368827 bytes)
+  Mech_Reign/dark/graphics/JUNGLE.PAL (247560 bytes)
+  Mech_Reign/dark/graphics/JUNGLE.TIL (297680 bytes)
+  Mech_Reign/dark/graphics/LOADBAR.BMP (10918 bytes)
+  Mech_Reign/dark/graphics/Perfpal.bmp (308278 bytes)
+  Mech_Reign/dark/graphics/Perfpal.pcx (7065 bytes)
+  Mech_Reign/dark/graphics/SLENSE.PCX (2399 bytes)
+  Mech_Reign/dark/graphics/SLENSE2.PCX (6654 bytes)
+  Mech_Reign/dark/graphics/SLENSE2A.PCX (1910 bytes)
+  Mech_Reign/dark/graphics/SLENSE2B.PCX (1919 bytes)
+  Mech_Reign/dark/graphics/SLENSE2C.PCX (1889 bytes)
+  Mech_Reign/dark/graphics/SLENSE2D.PCX (1862 bytes)
+  Mech_Reign/dark/graphics/SLENSE2E.PCX (1911 bytes)
+  Mech_Reign/dark/graphics/SLENSE2F.PCX (1911 bytes)
+  Mech_Reign/dark/graphics/SLENSE2G.PCX (1903 bytes)
+  Mech_Reign/dark/graphics/SLENSE2H.PCX (1899 bytes)
+  Mech_Reign/dark/graphics/SLENSE2I.PCX (1882 bytes)
+  Mech_Reign/dark/graphics/SLENSE2J.PCX (1891 bytes)
+  Mech_Reign/dark/graphics/SLENSE2K.PCX (1884 bytes)
+  Mech_Reign/dark/graphics/SLENSE2L.PCX (1876 bytes)
+  Mech_Reign/dark/graphics/SLENSE2M.PCX (1869 bytes)
+  Mech_Reign/dark/graphics/SLENSE2N.PCX (1877 bytes)
+  Mech_Reign/dark/graphics/SLENSE2O.PCX (1859 bytes)
+  Mech_Reign/dark/graphics/SLENSE2P.PCX (1839 bytes)
+  Mech_Reign/dark/graphics/SLENSE3.PCX (2742 bytes)
+  Mech_Reign/dark/graphics/SNOW/ (0 bytes)
+  Mech_Reign/dark/graphics/SNOW/PACKMAN.CFG (31 bytes)
+  Mech_Reign/dark/graphics/SNOW/SNOW.PAL (247560 bytes)
+  Mech_Reign/dark/graphics/SNOW/SNOW.TIL (297680 bytes)
+  Mech_Reign/dark/graphics/SNOW/SPRITES.FTG (1361725 bytes)
+  Mech_Reign/dark/graphics/SNOW.PAL (247560 bytes)
+  Mech_Reign/dark/graphics/SNOW.TIL (297680 bytes)
+  Mech_Reign/dark/graphics/SPHASEB.PCX (4381 bytes)
+  Mech_Reign/dark/graphics/SPHASES.PCX (1885 bytes)
+  Mech_Reign/dark/graphics/sprites.ftg (1087369 bytes)
+  Mech_Reign/dark/graphics/volcanic/ (0 bytes)
+  Mech_Reign/dark/graphics/volcanic/PACKMAN.CFG (64 bytes)
+  Mech_Reign/dark/graphics/volcanic/VOLCANIC.FTG (727446 bytes)
+  Mech_Reign/dark/graphics/VORT.PCX (32035 bytes)
+  Mech_Reign/dark/graphics/VORTEX.PCX (32035 bytes)
+  Mech_Reign/dark/local/ (0 bytes)
+  Mech_Reign/dark/local/CK_LICEN.TXT (108 bytes)
+  Mech_Reign/dark/local/CK_WARN.TXT (213 bytes)
+  Mech_Reign/dark/local/DISCLAIM.TXT (460 bytes)
+  Mech_Reign/dark/local/GAMEMSG.TXT (15167 bytes)
+  Mech_Reign/dark/local/HELP.TXT (1396 bytes)
+  Mech_Reign/dark/local/Mlstring.cfg (105021 bytes)
+  Mech_Reign/dark/movies/ (0 bytes)
+  Mech_Reign/dark/movies/Hello.smk (1284 bytes)
+  Mech_Reign/dark/movies/INTRO.SMK (1284 bytes)
+  Mech_Reign/dark/movies/OUTRO.SMK (1284 bytes)
+  Mech_Reign/dark/movies/SEGUE.SMK (1284 bytes)
+  Mech_Reign/dark/Packman.cfg (245 bytes)
+  Mech_Reign/dark/scenario/ (0 bytes)
+  Mech_Reign/dark/scenario/CAMPAIGN/ (0 bytes)
+  Mech_Reign/dark/scenario/FIXED/ (0 bytes)
+  Mech_Reign/dark/scenario/MULTI/ (0 bytes)
+  Mech_Reign/dark/scenario/MULTI/Default/ (0 bytes)
+  Mech_Reign/dark/scenario/MULTI/Default/Default.map (72932 bytes)
+  Mech_Reign/dark/scenario/MULTI/Default/Default.scn (30517 bytes)
+  Mech_Reign/dark/scenario/MULTI/Default/tactics.mm (16968 bytes)
+  Mech_Reign/dark/scenario/SINGLE/ (0 bytes)
+  Mech_Reign/dark/scenario/SINGLE/Default/ (0 bytes)
+  Mech_Reign/dark/scenario/SINGLE/Default/Default.map (72932 bytes)
+  Mech_Reign/dark/scenario/SINGLE/Default/Default.scn (30518 bytes)
+  Mech_Reign/dark/scenario/SINGLE/Default/tactics.mm (16968 bytes)
+  Mech_Reign/dark/shell/ (0 bytes)
+  Mech_Reign/dark/shell/ARCHIVE.TXT (0 bytes)
+  Mech_Reign/dark/shell/AUSCREDT.TXT (0 bytes)
+  Mech_Reign/dark/shell/BRIEF_F.SMK (1284 bytes)
+  Mech_Reign/dark/shell/BRIEF_I.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CREDITS.TXT (250 bytes)
+  Mech_Reign/dark/shell/CUBE00.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE01.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE02.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE03.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE04.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE05.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE_DN2.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE_IN.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE_OUT.SMK (1284 bytes)
+  Mech_Reign/dark/shell/CUBE_UP2.SMK (1284 bytes)
+  Mech_Reign/dark/shell/FONT12.PCX (26937 bytes)
+  Mech_Reign/dark/shell/FONT14R.PCX (36704 bytes)
+  Mech_Reign/dark/shell/M_RING00.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING01.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING02.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING03.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING04.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING05.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING06.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING07.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING08.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING09.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING10.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING11.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING12.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_RING13.SMK (1284 bytes)
+  Mech_Reign/dark/shell/M_TOGRAN.SMK (1284 bytes)
+  Mech_Reign/dark/shell/PACKMAN.CFG (27 bytes)
+  Mech_Reign/dark/shell/SHELL.RLD (2261198 bytes)
+  Mech_Reign/dark/shell/SHELL.RLI (1836 bytes)
+  Mech_Reign/dark/shell/SHELLCFG.H (4941 bytes)
+  Mech_Reign/dark/shell/Sounds.ftg (1610 bytes)
+  Mech_Reign/dark/shell/USACREDT.TXT (0 bytes)
+  Mech_Reign/dark/sndfx/ (0 bytes)
+  Mech_Reign/dark/sndfx/Sounds.ftg (2594569 bytes)
+  Mech_Reign/IMAGEHLP.DLL (104208 bytes)
+  Mech_Reign/LAYOUT.CFG (6435 bytes)
+  Mech_Reign/mechreign.doc (27136 bytes)
+  Mech_Reign/MechReign.exe (2472960 bytes)
+  Mech_Reign/mr.ico (16478 bytes)
+  Mech_Reign/mr1.ico (766 bytes)
+  Mech_Reign/mr2.ico (766 bytes)
+  Mech_Reign/mr3.ico (3262 bytes)
+  Mech_Reign/MSS16.DLL (112128 bytes)
+  Mech_Reign/MSS32.DLL (159744 bytes)
+  Mech_Reign/MSSB16.TSK (4640 bytes)
+  Mech_Reign/MSVCRT.DLL (266240 bytes)
+  Mech_Reign/save/ (0 bytes)
+  Mech_Reign/SMACKW32.DLL (83456 bytes)
+  Mech_Reign/TACTICS.CFG (1913 bytes)
+  Mech_Reign/tactics.log (1451 bytes)
+  Mech_Reign/Uninst.isu (192335 bytes)
+  Mech_Reign/WINET2.DLL (9216 bytes)
+  Mech_Reign/ (0 bytes)
+
+--- Preview: Mech_Reign/dark/deftxt/ANIMATE.TXT ---
+;9999999999999999999999999999999999999999999999999  Special Animations     99999999999999999999999999999999999
+DefineAnimationType(repricon_animation)
+{
+  SetSprite(repricon.spr)
+  Frames(0 7 2)
+  Link(repricon_animation)
+}
+DefineAnimationType(wal_animation)
+{
+  SetSprite(aowal000.spr)
+  Frame(0 10000)
+  Link(wal_animation)
+}
+;999999999999999999999999999999999999999999999999999999  CRATERS 999999999999999999999999999999
+; Small Crater
+DefineAnimationType(smcrater_animation)
+{
+  SetSprite(aoctr000.spr)
+  Frame(0 10000)
+  Link(smcrater_animation)
+}
+; Medium Crater
+DefineAnimationType(medcrater_animation)
+{
+  SetSprite(aoctr001.spr)
+  Frame(0 10000)
+  Link(medcrater_animation)
+}
+DefineAnimationType(medcrater_shadow_animation)
+{
+  SetSprite(aoctr1sh.spr)
+  Frame(0 10000)
+  Link(medcrater_shadow_animation)
+}
+; Large Crater
+DefineAnimationType(largecrater_animation)
+{
+  SetSprite(aoctr002.spr)
+  Frame(0 10000)
+  Link(largecrater_animation)
+}
+DefineAnimationType(largercrater_animation)
+{
+  SetSprite(aoctr003.spr)
+  Frame(0 10000)
+  Link(largercrater_animation)
+}
+DefineAnimationType(hugecrater1_animation)
+{
+  SetSprite(aoctr004.spr)
+  Frame(0 10000)
+  Link(hugecrater1_animation)
+}
+;999999999999999999999999999999999999999999999999999999  Overlay animations 999999999999999999999999999999
+DefineAnimationType(clif1_animation)
+{
+  SetSprite(aoclf000.spr)
+  Frame(0 10000)
+  Link(clif1_animation)
+}
+DefineAnimationType(clif1_shadow_animation)
+{
+  SetSprite(aoclf0sh.spr)
+  Frame(0 10000)
+  Link(clif1_shadow_animation)
+}
+DefineAnimationType(clif2_animation)
+{
+  SetSprite(aoclf001.spr)
+  Frame(0 10000)
+  Link(clif2_animation)
+}
+DefineAnimationType(clif2_shadow_animation)
+{
+  SetSprite(aoclf1sh.spr)
+  Frame(0 10000)
+  Link(clif2_shadow_animation)
+}
+DefineAnimationType(clif3_animation)
+{
+  SetSprite(aoclf002.spr)
+  Frame(0 10000)
+  Link(clif3_animation)
+}
+DefineAnimationType(clif3_shadow_animation)
+{
+  SetSprite(aoclf2sh.spr)
+  Frame(0 10000)
+  Link(clif3_shadow_animation)
+}
+DefineAnimationType(clif4_animation)
+{
+  SetSprite(aoclf003.spr)
+  Frame(0 10000)
+  Link(clif4_animation)
+}
+DefineAnimationType(clif4_shadow_animation)
+{
+  SetSprite(aoclf3sh.spr)
+  Frame(0 10000)
+  Link(clif4_shadow_animation)
+}
+DefineAnimationType(clif5_animation)
+{
+  SetSprite(aoclf004.spr)
+  Frame(0 10000)
+  Link(clif5_animation)
+}
+DefineAnimationType(clif5_shadow_animation)
+{
+  SetSprite(aoclf4sh.spr)
+  Frame(0 10000)
+  Link(clif5_shadow_animation)
+}
+DefineAnimationType(clif6_animation)
+{
+  SetSprite(aoclf005.spr)
+  Frame(0 10000)
+  Link(clif6_animation)
+}
+DefineAnimationType(clif6_shadow_animation)
+{
+  SetSprite(aoclf5sh.spr)
+  Frame(0 10000)
+  Link(clif6_shadow_animation)
+}
+DefineAnimationType(plnt1_animation)
+{
+  SetSprite(aopln000.spr)
+  Frame(0 10000)
+  Link(plnt1_animation)
+}
+DefineAnimationType(plnt1_shadow_animation)
+{
+  SetSprite(aopln0sh.spr)
+  Frame(0 10000)
+  Link(plnt1_shadow_animation)
+}
+DefineAnimationType(plnt2_animation)
+{
+  SetSprite(aopln001.spr)
+  Frame(0 10000)
+  Link(plnt2_animation)
+}
+DefineAnimationType(plnt2_shadow_animation)
+{
+  SetSprite(aopln1sh.spr)
+  Frame(0 10000)
+  Link(plnt2_shadow_animation)
+}
+DefineAnimationType(plnt3_animation)
+{
+  SetSprite(aopln002.spr)
+  Frame(0 10000)
+  Link(plnt3_animation)
+}
+DefineAnimationType(plnt3_shadow_animation)
+{
+  SetSprite(aopln2sh.spr)
+  Frame(0 10000)
+  Link(plnt3_shadow_animation)
+}
+DefineAnimationType(rock1_animation)
+{
+  SetSprite(aoroc000.spr)
+  Frame(0 10000)
+  Link(rock1_animation)
+}
+DefineAnimationType(rock1_shadow_animation)
+{
+  SetSprite(aoroc0sh.spr)
+  Frame(0 10000)
+  Link(rock1_shadow_animation)
+}
+DefineAnimationType(rock2_animation)
+{
+  SetSprite(aoroc001.spr)
+  Frame(0 10000)
+  Link(rock2_animation)
+}
+DefineAnimationType(rock2_shadow_animation)
+{
+  SetSprite(aoroc1sh.spr)
+  Frame(0 10000)
+  Link(rock2_shadow_animation)
+}
+DefineAnimationType(rock3_animation)
+{
+  SetSprite(aoroc002.spr)
+  Frame(0 10000)
+  Link(rock3_animation)
+}
+DefineAnimationType(rock3_shadow_animation)
+{
+  SetSprite(aoroc2sh.spr)
+  Frame(0 10000)
+  Link(rock3_shadow_animation)
+}
+DefineAnimationType(rock4_animation)
+{
+  SetSprite(aoroc003.spr)
+  Frame(0 10000)
+  Link(rock4_animation)
+}
+DefineAnimationType(rock4_shadow_animation)
+{
+  SetSprite(aoroc3sh.spr)
+  Frame(0 10000)
+  Link(rock4_shadow_animation)
+}
+DefineAnimationType(rock5_animation)
+{
+  SetSprite(aoroc004.spr)
+  Frame(0 10000)
+  Link(rock5_animation)
+}
+DefineAnimationType(rock5_shadow_animation)
+{
+  SetSprite(aoroc4sh.spr)
+  Frame(0 10000)
+  Link(rock5_shadow_animation)
+}
+DefineAnimationType(rock6_animation)
+{
+  SetSprite(aoroc005.spr)
+  Frame(0 10000)
+  Link(rock6_animation)
+}
+DefineAnimationType(rock6_shadow_animation)
+{
+  SetSprite(aoroc5sh.spr)
+  Frame(0 10000)
+  Link(rock6_shadow_animation)
+}
+DefineAnimationType(tree1_animation)
+{
+  SetSprite(aotre000.spr)
+  Frame(0 10000)
+  Link(tree1_animation)
+}
+DefineAnimationType(tree1_shadow_animation)
+{
+  SetSprite(aotre0sh.spr)
+  Frame(0 10000)
+  Link(tree1_shadow_animation)
+}
+DefineAnimationType(tree2_animation)
+{
+  SetSprite(aotre001.spr)
+  Frame(0 10000)
+  Link(tree2_animation)
+}
+DefineAnimationType(tree2_shadow_animation)
+{
+  SetSprite(aotre1sh.spr)
+  Frame(0 10000)
+  Link(tree2_shadow_animation)
+}
+DefineAnimationType(tree3_animation)
+{
+  SetSprite(aotre002.spr)
+  Frame(0 10000)
+  Link(tree3_animation)
+}
+DefineAnimationType(tree3_shadow_animation)
+{
+  SetSprite(aotre2sh.spr)
+  Frame(0 10000)
+  Link(tree3_shadow_animation)
+}
+DefineAnimationType(tree4_animation)
+{
+  SetSprite(aotre003.spr)
+  Frame(0 10000)
+  Link(tree4_animation)
+}
+DefineAnimationType(tree4_shadow_animation)
+{
+  SetSprite(aotre3sh.spr)
+  Frame(0 10000)
+  Link(tree4_shadow_animation)
+}
+DefineAnimationType(tree5_animation)
+{
+  SetSprite(aotre004.spr)
+  Frame(0 10000)
+  Link(tree5_animation)
+}
+DefineAnimationType(tree5_shadow_animation)
+{
+  SetSprite(aotre4sh.spr)
+  Frame(0 10000)
+  Link(tree5_shadow_animation)
+}
+DefineAnimationType(tree6_animation)
+{
+  SetSprite(aotre005.spr)
+  Frame(0 10000)
+  Link(tree6_animation)
+}
+DefineAnimationType(tree6_shadow_animation)
+{
+  SetSprite(aotre5sh.spr)
+  Frame(0 10000)
+  Link(tree6_shadow_animation)
+}
+DefineAnimationType(wreck1_animation)
+{
+  SetSprite(aowrk000.spr)
+  Frame(0 10000)
+  Link(wreck1_animation)
+}
+DefineAnimationType(wreck1_shadow_animation)
+{
+  SetSprite(aowrk0sh.spr)
+  Frame(0 10000)
+  Link(wreck1_shadow_animation)
+}
+DefineAnimationType(wreck2_animation)
+{
+  SetSprite(aowrk001.spr)
+  Frame(0 10000)
+  Link(wreck2_animation)
+}
+DefineAnimationType(wreck2_shadow_animation)
+{
+  SetSprite(aowrk1sh.spr)
+  Frame(0 10000)
+  Link(wreck2_shadow_animation)
+}
+DefineAnimationType(wreck3_animation)
+{
+  SetSprite(aowrk002.spr)
+  Frame(0 10000)
+  Link(wreck3_animation)
+}
+DefineAnimationType(wreck3_shadow_animation)
+{
+  SetSprite(aowrk2sh.spr)
+  Frame(0 10000)
+  Link(wreck3_shadow_animation)
+}
+DefineAnimationType(rubble1_animation)
+{
+  SetSprite(aorub000.spr)
+  Frame(0 10000)
+  Link(rubble1_animation)
+}
+DefineAnimationType(rubble1_shadow_animation)
+{
+  SetSprite(aorub0sh.spr)
+  Frame(0 10000)
+  Link(rubble1_shadow_animation)
+}
+DefineAnimationType(rubble2_animation)
+{
+  SetSprite(aorub001.spr)
+  Frame(0 10000)
+  Link(rubble2_animation)
+}
+DefineAnimationType(rubble2_shadow_animation)
+{
+  SetSprite(aorub1sh.spr)
+  Frame(0 10000)
+  Link(rubble2_shadow_animation)
+}
+DefineAnimationType(rubble3_animation)
+{
+  SetSprite(aorub002.spr)
+  Frame(0 10000)
+  Link(rubble3_animation)
+}
+DefineAnimationType(rubble3_shadow_animation)
+{
+  SetSprite(aorub2sh.spr)
+  Frame(0 10000)
+  Link(rubble3_shadow_animation)
+}
+DefineAnimationType(special1_animation)
+{
+  SetSprite(aospc000.spr)
+  Fram

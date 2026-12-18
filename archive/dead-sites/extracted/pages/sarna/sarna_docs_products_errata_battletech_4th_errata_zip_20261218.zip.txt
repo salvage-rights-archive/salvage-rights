@@ -1,0 +1,117 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/battletech_4th_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_battletech_4th_errata_zip_20261218.zip
+TITLE: battletech_4th_errata.zip
+
+ZIP archive with 1 entries:
+  battletech_4th_errata.txt (3923 bytes)
+
+--- Preview: battletech_4th_errata.txt ---
+BATTLETECH FOURTH EDITION 
+ 
+spacer 
+Compiled Errata for First, Second and Third printings as of 10/1/01
+
+INTRODUCTION TO BATTLETECH
+
+*Page 24, Hermes II
+Under the HER-2S Hermes II header, there is a line which reads "Power Plant: Hermes 240."
+Change to "Power Plant: Pitban 240."
+
+**Page 26, Enforcer
+The header reads, "ENF-ENFORCER"
+Change to, "ENF-4R ENFORCER."
+
+*Page 26, Hunchback
+Under the HBK-4G Hunchback header, there is a line which reads "Cruising Speed: 43.9 kph" and under that line, "Maximum Speed: 63.5 kph."
+Change to "Cruising Speed: 43.2 kph" and under that line, "Maximum Speed: 64.8 kph."
+
+*Page 28, Quickdraw
+Under the QKD-4G Quickdraw header, there is a line which reads "Power Plant: VOX 280" under that line, "Cruising Speed: 42.1 kph" and under that line, "Maximum Speed: 66.7 kph."
+Change to "Power Plant: VLAR 300" under that line, "Cruising Speed: 54.0 kph" and under that line, "Maximum Speed: 86.4 kph."
+
+*Page 30, Awesome
+Under the AWS-8Q Awesome header, there is a line which reads "Cruising Speed: 35.4 kph" and under that line, "Maximum Speed: 51.2 kph."
+Additionally, there is a sentence under Commentary: which reads, "...the Awesome can strike with a torso-mounted..."
+Change to "Cruising Speed: 32.4 kph" and under that line, "Maximum Speed: 43.2 kph."
+Additionally, "...the Awesome can strike with a head-mounted..."
+
+*Page 31, Cyclops
+The header reads, "CP 10-Z CYCLOPS"
+Change to, "CP-10-Z CYCLOPS."
+Additionally, under the CP 10-Z Cyclops header, there is a line which reads "Cruising Speed: 42.1 kph" and under that line, "Maximum Speed: 61.8 kph."
+Change to "Cruising Speed: 43.2 kph" and under that line, "Maximum Speed: 64.8 kph."
+
+BATTLETECH RULEBOOK
+*Page 2, Contents   
+Warrior Data 5 
+ 
+Critical Hit Table 5 
+ 
+Running 11 
+ 
+Falling 15 
+ 
+Falling Damage to the MechWarrior 16 
+ 
+spacer 
+Change to, 
+Warrior Data 6 
+ 
+Critical Hit Table 6 
+ 
+Running 12 
+ 
+Falling 14 
+ 
+Falling Damage to the MechWarrior 15 
+ 
+    
+*Page 9, Random MechWarrior Skills Table.
+Delete the last line in the Random MechWarrior Skills Table, 
+"7-8 3 7-8 2."
+
+*Page 12, Movement Cost Table
+Delete the 9th entry under the MP Cost Per Hex column; "+2/level."
+Delete the Superscript 1 from the "1/hexside1," entry under the MP Cost Per Hex column.
+Add the Superscript 1 to the "2/attempt" entry under the MP Cost Per Hex column.
+
+*Page 12, Example
+The last sentence of the first paragraph of the example reads, "To reach Hex B by walking or running, the BattleMech would have had to spend at least 12 MP."
+Change to, "To reach Hex B by walking or running, with the facing indicated in the diagram, the BattleMech would have had to spend at least 13 MP."
+
+*Page 22, Example
+The sentence reads, "...the target's center torso and right arm. The remaining 2-point group strikes the target's left leg."
+Change to, "...the target's center torso and left arm. The remaining 2-point group strikes the target's right leg."
+
+*Page 30, Damage to Attacker
+The sentence reads, "...divide the attacker's weight by 10, rounding up. Divide the result..."
+Change to, "...divide the attacker's weight by 10, rounding up. Multiply this by 2. Divide the result..."
+
+**Finally, the hex numbering on both BattleTech maps are slighty off-both the front and the back. I do not know whether it is worth the time required to fix this or not. If you feel we can and should fix this, please let me know so I can get you a list of the exact changes needed.
+
+**BATTLETECH MAP
+The numbering on both sides of the map are slightly wrong. The following is a list of what the numbers should be and what they currently are.
+
+0901 0101 
+ 
+1101 0101 
+ 
+1301 0101 
+ 
+0417 0117 
+ 
+0617 0117 
+ 
+0817 0117 
+ 
+1017 0117 
+ 
+1217 0117 
+ 
+
+
+* denotes corrections made in the 2nd printing.
+** denotes corrections made in the 3rd printing. 
+ 
+

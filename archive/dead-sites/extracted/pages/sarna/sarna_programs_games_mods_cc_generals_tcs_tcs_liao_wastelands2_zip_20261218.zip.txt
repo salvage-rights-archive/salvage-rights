@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/tcs_liao_wastelands2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_tcs_liao_wastelands2_zip_20261218.zip
+TITLE: tcs_liao_wastelands2.zip
+
+ZIP archive with 6 entries:
+  Liao Wastelands2/Liao Wastelands.map (214257 bytes)
+  Liao Wastelands2/Liao Wastelands.tga (65580 bytes)
+  Liao Wastelands2/Liao Wastelands2.map (217088 bytes)
+  Liao Wastelands2/Liao Wastelands2.tga (65580 bytes)
+  Liao Wastelands2/ (0 bytes)
+  readme.txt (158 bytes)
+
+--- Preview: readme.txt ---
+Map : - Liao Wastelands V2.0
+
+Four player map designed soley for TCS conversion.
+
+Author Richard Cobden (RichC, Rashnu)
+
+Email r.cobden@btinternet.com
+

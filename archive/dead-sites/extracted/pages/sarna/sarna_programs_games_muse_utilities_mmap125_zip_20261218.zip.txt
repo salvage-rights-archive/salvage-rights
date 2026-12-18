@@ -1,0 +1,191 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/utilities/mmap125.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_utilities_mmap125_zip_20261218.zip
+TITLE: mmap125.zip
+
+ZIP archive with 3 entries:
+  MUSEMAP.EXE (59892 bytes)
+  MUSEMAP.TXT (10692 bytes)
+  MUSEMAP.MAP (80409 bytes)
+
+--- Preview: MUSEMAP.TXT ---
+MUSEMAP v1.25
+
+Changes since last version:
+  Took the screen update routine to handmade assembly. It is just too
+    fast now! :)
+  The code has been recompiled for 8086s so that those of you who have
+    8086s with VGA cards can now play with the program.
+
+
+MUSEMAP v1.20
+
+Changes since last version:
+  Switched the way Undo data is stored, allowing for multiple undo's.
+  Added bookmarks. (F1-F10 and ALT-F1 to ALT-F10)
+  Added range function. (R = distance between cursor and F10 location)
+  Optimized screen drawing; difference might or might not be noticeable
+  The program now requires an 80286 or better to run. (Yes, you could
+    run v1.10 on an 8086 with VGA, but it might be dog slow.)
+
+
+To run:
+MUSEMAP
+  Run MUSE Map using MUSEMAP.MAP as the mapfile
+
+MUSEMAP <filename>
+  Run MUSE Map using specified file as the mapfile
+
+MUSEMAP <cols> <rows>
+  Run MUSE Map using a blank map of the specified dimensions
+
+MUSEMAP ?
+  Instructions on running MUSE Map
+
+On Quitting, MUSE Map will automatically save the working map to
+MUSEMAP.MAP (the same file that is used as the default mapfile
+to read upon startup). If the user exits using the X key, the map
+is not saved.
+
+
+MUSE Map should be able to handle maps of up to 450x450. The size is
+limited by how much memory DOS will give the program. If the program
+can't get enough memory, it'll tell you and exit nicely (hopefully).
+
+Main features:
+  Variable brush size (from 1-hex to 7-hex to 19-hex)
+  Random terrain area generation. Select terrain type/elevation and
+    let the program cover a random area for you.
+  Undo (multi-step)
+  Bookmarks for easier navigation of the map
+  Range function for those who are concerned about those things :)
+    (Range is calculated as the distance between the cursor's current
+    location and bookmark #10's (F10) location)
+
+Commands:
+    ARROW     Move the cursor around by 1 hex
+  CTRL-ARROW  Move the cursor around by 10 hexes
+   ALT-ARROW  Move the cursor around by 50 hexes
+
+  CTRL-E Toggle Elev(ation) setting
+  CTRL-S Toggle Smooth(ing) setting
+  CTRL-R Toggle Random setting
+
+   a,A   Change size of brush Area
+   0-9   Change hex elevation
+           If Smooth is ON, surrounding hexes (depending on brush size)
+             will have intermediary elevations.
+           If Smooth and Random are ON, surrounding hexes will have
+             intermediary elevations, but the elevations will be set
+             more randomly.
+           The Elev setting has no effect.
+   +,-   Incrementally change hex elevation
+           Effects of variables are the same as for using 0-9.
+    C    Copy the map hex(es) under the cursor into the brush
+  SPACE  Paste the hex(es) in the brush onto the map
+           If Elev is OFF, the elevation of map hexes is unchanged.
+           If Elev is ON, the elevation of map hexes is set to the
+             corresponding brush hex's elevation
+           The Smooth and Random settings have no effect.
+  F1-F10 Goto the corresponding bookmark
+  ALT-Fn Set the corresponding bookmark
+           F10 (bookmark #10) is special in that all range calculations
+             use this point as one of its endpoints (and the cursor's
+             current location as the other endpoint).
+  ALT-#  Cover a random area with the terrain type under the cursor.
+           The # used specifies the size of the desired area.
+           Areas with Heavy Woods will automatically have light woods
+             on the outskirts.
+           If Elev is ON, the area will have gradually decreasing
+             elevation, with the highest elevation specified by the
+             elevation of the hex under the cursor. (Try covering an
+             with a level 9 mountain as the 'seed'.)
+           Mountainous areas will have slightly less gradual elevation
+             changes than other terrain types.
+           If Elev is OFF, terrain is just painted over the area,
+             leaving the original elevations unchanged.
+           If Elev and Smooth are ON, the program will try to smooth
+             out the elevations at the outskirts of the area. (Try
+             placing a small Mountain area in the middle of a large,
+             deep lake.)
+           The Random setting has no effect.
+    U    Undo one change
+           The program reserves a limited amount of memory for undo's,
+             and the larger the change made in one step, the fewer steps
+             you can undo. For example, you can only undo a few ALT-0's,
+             since that command makes a lot of changes to the map, but
+             you can undo quite a few elevation settings.
+           The program will sound a beep when no more undo's are
+             available.
+    Q    Quit and save map to MUSEMAP.MAP
+    X    Exit without saving
+
+  To set the terrain, press the corresponding letter listed under
+    "Brushes" on the right side of the display shown in the program.
+    Zap area will set the map area (size dependant on brush size) under
+      the cursor to Open terrain with 0 elevation. Elev, Smooth, and
+      Random settings have no effect on this routine.
+
+  NOTE: Elevation setting, Incremental elevation setting, and
+    Terrain setting have two versions. Pressing the corresponding
+    key without SHIFT changes the map's hexes accordingly. Pressing
+    the key with SHIFT changes the hexes in your brush only. (For the
+    +/- keys, -/= change the map hexes and _/+ change the brush hex.)
+
+There is no fee associated with the use of this program. This program
+and its associated files may be distributed freely, but the files must
+be kept together in the distribution. No fee may be associated with the
+redistribution of this program.
+
+DISCLAIMER: This program is distributed as is. Use it at your own risk.
+The programmer will not be responsible for any ill effects the program
+may cause.
+
+- Toan Pham
+toan_pham@brown.edu
+3/24/98
+
+
+The map contained in this distribution is a slightly modified (I added
+some bridges) version of Brian Cranton's excellent LAKE.MAP (supplied
+in his distribution of PCMAP13.ZIP [yet another MU* map maker/editor]).
+
+
+**** OLD README (May be obsolete) (Saved for the hell of it) ****
+
+To run:
+MUSEMAP
+
+The map file must be named MAP.MAP and reside in the current directory.
+When you quit MUSEMAP, your working map will automatically be saved to
+the file MAP2.MAP. (Yes, it's clunky, and it will be changed later.)
+
+Use the arrow keys to move about. Ctrl-Arrow lets you jump around by
+10 hexes in the respective direction. Some folks had problems with
+Ctrl-Up and Ctrl-Down not being recognized, so PgUp and PgDn also act
+like CTRL-Up/CTRL-Dn, respectively.
+
+There are 3 variables that you can toggle (do so by typing Ctrl-Letter
+where Letter = the highlighted letter of the variable).
+
+Elev (elevation) determines whether the elevation of the map hexes will
+be changed in certain operations. Here's an example that will give you
+an idea of what I mean:
+
+  Set the brush size to the largest possible (use 'S' or 's').
+  Type '%' (that's Shift-5). Notice the elevations in your brush change.
+  Type 'H' (capital H). Notice your brush changes into heavy woods.
+  Now, toggle Elev OFF (type Ctrl-E until it goes OFF).
+  Move the cursor over a flat piece of open ground.
+  Press the spacebar to brush over the area. Notice only the terrain
+    changes.
+  Now toggle Elev ON (again, Ctrl-E).
+  Press the spacebar again to brush over the area. The elevations
+    have been changed to the brush's elevations too.
+
+Smooth concerns elevation changes. Go to the largest brush, turn Smooth
+OFF, and type '9'. You get a big plateau of level 9 hexes. Now turn
+Smooth ON and Random OFF. Type '0'. Notice the levels change with a
+gradient. Also notice that the gradient is symmetric. Now try turning
+Random ON, and move the cursor to a flat piece of ground. Type '5' and
+watch the 

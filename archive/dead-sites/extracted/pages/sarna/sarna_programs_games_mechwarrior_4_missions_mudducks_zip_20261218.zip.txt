@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/mudducks.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_mudducks_zip_20261218.zip
+TITLE: mudducks.zip
+
+ZIP archive with 11 entries:
+  resource/maps/ (0 bytes)
+  resource/maps/mud_duck.mw4 (5168853 bytes)
+  resource/maps/mud_duck.dep (8900 bytes)
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Mud Ducks.nfx (3525 bytes)
+  resource/UserMissions/mud ducks.mw4 (1566237 bytes)
+  resource/UserMissions/Mud Ducks.nfo (2109 bytes)
+  resource/UserMissions/mud ducks.dep (13334 bytes)
+  resource/UserMissions/Mud Ducks.tga (37676 bytes)
+  resource/Mud Ducks ReadMe!.txt (856 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/Mud Ducks ReadMe!.txt ---
+Mud Ducks
+A deserted Word Of Blake Monastery.
+Located on the far reaches of a flooded tidal mudswamp.
+Many have dared to enter the monastery to try and claim some lost artifacts but
+none have returned.
+The Swamp surrounding the monastery were once the training grounds of the finest 
+warriors the Word of Blake had to offer. Now just a old and forgotten
+reminance of a time long ago.
+The legions who now cross these swamps are considered mud ducks due to 
+the heavy mud build up in the legs and lower torsos of thier mechs.
+
+Map created by MechTech, email comments to scifiprime@home.com
+
+Map is a 2x2 and has a heatsink efficiency of 1
+
+Attrition, Destruction, Team Att, Team Dest, CTF, KOTH & TKOTH.
+Also Goilaths, Clan vs IS, Absolute Attrition & Team Absolute Attrition.
+
+Just unzip the file directly into you mw4 directory.
+
+Enjoy!

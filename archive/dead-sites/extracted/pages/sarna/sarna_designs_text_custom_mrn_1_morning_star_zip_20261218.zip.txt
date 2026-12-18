@@ -1,0 +1,70 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/mrn-1_morning_star.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_mrn_1_morning_star_zip_20261218.zip
+TITLE: mrn-1_morning_star.zip
+
+ZIP archive with 1 entries:
+  mrn-1_morning_star.txt (1999 bytes)
+
+--- Preview: mrn-1_morning_star.txt ---
+                          BattleMech Technical Readout
+
+MRN-1 Morning Star
+
+Mass: 70 tons
+Chassis: Standard
+Power Plant: VOX 280
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+Future Wars #26, by Herb Barents
+Armor factor exceeds armor tonnage by 1 point.
+1 ton underweight.
+
+Type: MRN-1 Morning Star
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 70
+
+Equipment                                                Mass
+Internal Structure:                                       7.0
+Engine:               280                                16.0
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            11                                 1
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         208                                13.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            22               34
+   Center Torso (Rear):                      10
+   R/L Torso:               15               24
+   R/L Torso (Rear):                          6
+   R/L Arm:                 11               22
+   R/L Leg:                 15               26
+
+  BV : 1035   Cost : 5953174
+Weapons and Ammo          Location   Critical   Heat     Mass
+LRM-15                        LT         3        5       7.0
+@LRM-15 (8)                   LT         1        0       1.0
+Autocannon/10                 RA         7        3      12.0
+@Autocannon/10 (20)           RT         2        0       2.0
+SRM-6                         RT         2        4       3.0
+@SRM-6 (15)                   RT         1        0       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

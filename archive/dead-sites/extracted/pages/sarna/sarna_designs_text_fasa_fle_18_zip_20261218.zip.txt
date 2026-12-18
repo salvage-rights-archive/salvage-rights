@@ -1,0 +1,53 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/fle-18.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_fle_18_zip_20261218.zip
+TITLE: fle-18.zip
+
+ZIP archive with 1 entries:
+  fle-18.txt (912 bytes)
+
+--- Preview: fle-18.txt ---
+________FLE-18_______________________________FLEA________________________
+
+
+
+TONNAGE:							20
+
+INTERNAL STRUCTURE:		endo steel			 1.0
+
+ENGINE:				200 XL				 4.25
+
+	WALKING MP:	10(20)
+	RUNNING MP:	15(20)
+	JUMPING MP:	 0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			63 ff				 3.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			3		 9
+	CENTER TORSO		6		10/2
+	Rt/Lt TORSO		5		8/1
+	Rt/Lt ARM		3		 5
+	Rt/Lt LEG		4		 7
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			CT		2		 5.0
+MASC				 H		1		 1.0
+
+
+	Once again, with only 63 points of armor, and that being damn 
+near max, It is inadviseable to get too close to an enemy.  The range of 
+the ER Large eliminates that necessity.  If the combat gets too hot, the 
+MASC allows the pilot to leave the battle quickly (216 KPH), very quickly.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/demo/sw00.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_demo_sw00_zip_20261218.zip
+TITLE: sw00.zip
+
+ZIP archive with 2 entries:
+  start0.pkk (69913 bytes)
+  readme.txt (1805 bytes)
+
+--- Preview: readme.txt ---
+This is an update to the Mech Commander demo that'll allow you to use any of the weapons or mechs included with the demo release.
+
+Vehicles didn't seem to work, and you will notice quite a few mechs have no animated icons and you can only see their footprints.  There is a way around this, but you need to assign an existing chassis to the mech in order to see it.
+
+The limit for the resource points (RP) is 99,999.  Any higher and it would crash, so sell off that IS tech to get more points <g>
+
+Later I might include all of the vehicles (damn, there are a LOT of them too) so you all can at least see what they are and have an idea of what to expect, but that could take awhile haha.  I didn't take count, but there are probably at least 60+ vehicles.
+
+
+Installation Procedures
+-----------------------
+Pretty simple really.  Just extract the start0.pkk file into your MC demo's savegame directory.  I'd advise backing up or renaming your current start0.pkk file to something like start0.pkk.OLD so you can change back later if you want without reinstalling.
+
+
+
+So far I haven't run into any problems aside from invisible mechs, or in the Timber Wolf's case, only the lower torso.  The animated files aren't in the sprite libraries so there's not much we can do there.
+From the layout of the files and mechs though, customization for adding new mechs, missions, etc will be VERY easy (provided the release isn't too much different that is, heh.)
+
+
+Anyways I hope you all enjoy.  Go out and get Mech Commander when it's on the shelves.  This one definitely looks like it'll be well worth it.  Microprose did an excellent job from what I've seen so far.
+
+
+
+This modification was brought to you by the dedicated engineers of the SLDF's Burnt Mud Assault Squad.
+
+
+=SLDF=ShadowWolf
+

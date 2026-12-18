@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_thedamned_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_thedamned_v1_zip_20261218.zip
+TITLE: c_s_thedamned_v1.zip
+
+ZIP archive with 2 entries:
+  TheDamn_descrption.txt (721 bytes)
+  TheDamn.dpk (164455 bytes)
+
+--- Preview: TheDamn_descrption.txt ---
+Author: Mattius XIV
+Contact: jundice@net-gate.com
+
+Mission Title: The Damned
+
+Mission Description:
+
+A contingent of clan mechs has dropped in behind our lines and has taken out the Horlin Heights dam and hydroelectric power station. We must survey the damage to the town and offer assistance to the survivors, if any. Recon the dam and town, then link up with the aid vehicles.
+
+Planet: Cermak
+
+Solo Mission
+
+Difficulty level: Open to suggestion ;)
+
+Primary Mission objective: Recon
+
+Mission settings: 
+
+1 Large Artillery
+65 ton limit
+50,000 RP
+
+Author comments: 
+
+"Made a map. Hope ya like it. Here it go."
+Occasionally, you'll find a water tile which is "walkable" for some strange reason.
+
+

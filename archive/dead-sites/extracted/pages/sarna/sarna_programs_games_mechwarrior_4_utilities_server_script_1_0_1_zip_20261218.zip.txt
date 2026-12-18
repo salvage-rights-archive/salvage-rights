@@ -1,0 +1,144 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/server_script_1.0.1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_server_script_1_0_1_zip_20261218.zip
+TITLE: server_script_1.0.1.zip
+
+ZIP archive with 4 entries:
+  Template.js (1324 bytes)
+  ServerScript.dll (396288 bytes)
+  AutoReboot.js (1674 bytes)
+  Readme.txt (7013 bytes)
+
+--- Preview: Readme.txt ---
+*******************************************************************************
+*** ServerScript plugin DLL version 1.0.1, readme file.                     ***
+*** Author: Giovanni "EvilCow" Di Sirio                                     ***
+***                                                                         ***
+*** E-Mail: herpes@ngi.it ICQ: 1302108                                      ***
+*** Homepage: http://mw4.ngi.it/evilbot                                     ***
+*******************************************************************************
+
+*** Purpose
+
+Create a scripting environment into the MW4-Monitor to help server admins to
+implement custom requirements without have to write a DLL with Delphi/C or
+wait a stupid cow to implement stuff.
+Scripting is really easy to use and less error prone than writing a DLL.
+The ServerScript DLL wraps the Windows standard scripting engine so you can use
+all the scripting languages supported in Windows, usually VBScript and JScript.
+
+*** Requirements
+
+- MW4-Monitor version 1.5.6 or newer.
+- Some basic scripting capabilities, if you do not have that ask help to your
+  cat.
+
+*** Installation
+
+- Create a .\Plugins subdirectory into your Mercs home directory.
+- Copy ServerScript.dll into .\Plugins subdirectory.
+- Edit your Server.ini file and append the following section to it:
+    [ServerScript]
+    Language=JScript        (or VBScript if you like it more)
+    Script=YourScript.js    (or YourScript.vbs if you are using VBScript)
+    ShowErrors=False        (set it to true if you are debugging a script)
+
+*** Programming notes
+
+The supported script languages are well known, you can find the documentation
+on Microsoft MSDN online: ##### http://msdn.microsoft.com/scripting #####
+A simple JScript test script is included, AutoReboot.js that makes the same
+thing of the AutoReboot DLL, reboots the server after some time.
+
+*** Monitor specific script-level objects and events.
+
+The monitor calls script functions (event handlers) in response to common
+server events. The list of event handlers is:
+
+  function OnInit()                         - Invoked once after monitor
+                                              starts.
+  function OnExit()                         - Invoked once before the monitor
+                                              stops.
+  function OnServerStart(ServerData)        - Invoked when the server starts.
+  function OnServerStop()                   - Invoked when the server stops.
+  function OnMissionStart(MissionData)      - When a mission starts.
+  function OnMissionStop()                  - When a mission ends.
+  function OnConnect(Player)                - When a player connect.
+  function OnDisconnect(Player)             - When a player disconnect.
+  function OnJoin(Player)                   - When a player joins the game.
+  function OnLeave(Player)                  - When a player leaves the game.
+  function OnDestroy(Player1, Player2)      - When a player destroyes an enemy.
+  function OnTeamKill(Player1, Player2)     - When a teamkill happen.
+  function OnSuicide(Player)                - When somebody suicides.
+  function OnChat(Player, Msg)              - When somebody writes in public
+                                              chat.
+  function OnTimer()                        - Every second while the server is
+                                              active.
+
+Into the test.js example file there are the description of all the functions.
+Most event handlers have as parameter an object. There are 3 types of objects:
+PlayerData, MissionData and ServerData, each object has a list of accessible
+properties:
+
+  ServerData.Name                           - Server name.
+  ServerData.Password                       - Server password.
+  ServerData.MaxPlayers                     - Maximum players.
+
+  MissionData.Name                          - Mission name.
+  MissionData.Mission                       - Mission type.
+  MissionData.IsTeamMission                 - True if team mission type.
+
+  PlayerData.Id                             - Player Id (assigned on connect).
+  PlayerDara.Name                           - Nickname.
+  PlayerData.Playing                        - True if playing.
+  PlayerData.IsAdmin                        - True if admin status.
+  PlayerData.MechName                       - Mech chassis name.
+  PlayerData.MechTonnage                    - Mech tonnage (not chassis tonnage).
+  PlayerData.MechValue                      - Mech value in C-Bills.
+  PlayerData.Kills                          - Kills count.
+  PlayerData.Deaths                         - Deaths count.
+  PlayerData.TeamKills                      - Team Kills count.
+  PlayerData.Suicides                       - Suicides count.
+  PlayerData.StreakKills                    - Current kill streak.
+  PlayerData.StreakDeaths                   - Current death streak.
+  PlayerData.Joins                          - Number of joins in current
+                                              mission.
+
+NOTE: Those object holds data only during the execution of current event
+handler, after event handler return the object properties are undefined.
+If you need to hold the value of some properties copy them to global script
+variables/arrays/objects. This behavior might change in future versions.
+
+The Monitor exposes to the scripting engines some APIs as methods of a global
+ServerAPI object, the methods are the following:
+
+  ServerAPI.GetConfigString(section, name); - Returns a string from Server.ini.
+  ServerAPI.Print(message);		              - Prints a message on the server
+                                              chat.
+  ServerAPI.Kick(name);	                    - Kicks a player by name.
+  ServerAPI.Ban(name);                      - Bans a player by name.
+  ServerAPI.ChangeMap(mapname);             - Makes the monitor change map.
+  ServerAPI.StopMap();			                - Stops current map.
+  ServerAPI.StartMap();                     - Starts current map.
+  ServerAPI.IsMissionRunning();             - Returns true if so.
+  ServerAPI.IsMissionForming();             - Returns true if so.
+  ServerAPI.Reboot();                       - Kills and restarts the server.
+  ServerAPI.GetPlayersCount();              - Returns the number of players.
+  ServerAPI.GetPlayerData(Index);           - Returns the PlayerData object
+                                              for player indeex by "Index".
+
+Note that most objects and APIs are meaningful ONLY while the server is
+running, this means DON'T try to use those things before the "OnServerStart"
+event and after "OnServerStop" event.
+The only possible exception is the GetConfigString(), you can use this API
+everywhere and everytime.
+
+*** Versions History
+
+Version 1.0.1
+- Recompiled with the new PluginsInterface.pas for compatibility with Monitor
+  1.5.6 or newer.
+
+Version 1.0.0
+- Initial release.
+

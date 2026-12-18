@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/mech4_stat.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_mech4_stat_zip_20261218.zip
+TITLE: mech4_stat.zip
+
+ZIP archive with 3 entries:
+  readme.txt (1421 bytes)
+  Msvbvm60.dll (1384448 bytes)
+  Mech4 Stats.exe (2072576 bytes)
+
+--- Preview: readme.txt ---
+Mech 4 Stats Console was designed and built by Sean "HeavyGun" McDaniel.
+
+Version 1.005.E
+
+The Mech Drop Calculaor drop down boxes now have a "No Mech Sel." item that you can select
+if you selected to many mechs, this way you do not have to restart program and it will 
+rezero boxes to 0 tons.
+
+By clicking on any of the drop down list you can select mechs,Maps,Weapons & and Drop 
+tonnage Weight.
+
+The mech Stats themselves are of all stock mechs and have boxes listing if certain options 
+are available for that Mech. It would be to much work to list a variant List at this time 
+but thought about it.
+
+Their are Mechs, Maps, and Weapons for both Mechwarrior4 Vengence and BlackKnight. I hope 
+you will enjoy it and that it may be useful to you for matches and such. If you have any 
+ideas that you would like to see in a future version let me know at:
+
+cmo_heavygun@hotmail.com
+
+Also you may need the Msvbvm60.dll file installed into your C:\Windows\System folder or not, 
+I found that some people needed it and some didn't. If for any reason you have problems or
+are missing a file let me know and I will do my best to remedy the problem.
+
+Also I ask that you do not seperate this winzip or its files. This program is free for all
+to use. Just send me an email telling me what you think.
+
+Thanks and God Bless...oh and have fun
+Sean McDaniel
+7212 E. Third Ave.
+Spokane, Washington 99212

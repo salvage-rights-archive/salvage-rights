@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/nap-mc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_nap_mc_zip_20261218.zip
+TITLE: nap-mc.zip
+
+ZIP archive with 1 entries:
+  nap-mc.txt (1296 bytes)
+
+--- Preview: nap-mc.txt ---
+NAP-MC Napoleon            [Solaris VII]     35 tons
+
+Equipment                          Mass
+Internal Structure:    Endo        1.75
+Engine:                245          12
+   Walking MP: 7
+   Running MP: 11
+   Jumping MP: 0
+Heat Sinks:          10 [20]        0
+Gyro:                               3
+Cockpit:                            3
+Armor Factor:         90 FF         5
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       11        14
+Center Torso (rear)          5
+R/L Torso          8         11
+R/L Torso (rear)             4
+R/L Arm            6         7
+R/L Leg            8         9
+
+Weapons and AmmoLocationCritical  Tonnage
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+Ammo (MG) 200      LT      1        1
+CASE               LT      1       0.5
+SRM 2 Streak       RT      1       1.5
+SRM 2 Streak       RT      1       1.5
+Ammo (SRM) 100     RT      2        2
+CASE               RT      1       0.5
+
+  
+  Cost & CV
+            Cost:  3,059,122 C-bills
+            Combat Value:  1883
+

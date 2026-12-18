@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/designs/vehicle_factory/fasa/vf_bm_periphery.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_vehicle_factory_fasa_vf_bm_periphery_zip_20261218.zip
+TITLE: vf_bm_periphery.zip
+
+ZIP archive with 2 entries:
+  periphery/vfp_periphery.vfd (1348 bytes)
+  periphery/ (0 bytes)

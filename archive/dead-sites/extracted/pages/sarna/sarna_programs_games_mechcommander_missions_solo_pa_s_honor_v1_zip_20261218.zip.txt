@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_honor_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_honor_v1_zip_20261218.zip
+TITLE: pa_s_honor_v1.zip
+
+ZIP archive with 2 entries:
+  Honor of the Dragon.txt (1389 bytes)
+  avengera.dpk (318456 bytes)
+
+--- Preview: Honor of the Dragon.txt ---
+Author:  Medron Pryde
+E-mail:  medron@steelcommand.com
+Title:  Honor of the Dragon
+Description: Teach the Hell's Horses and some former Kurita nobles a lesson
+  about honor and the response to lack of such.
+Planet: Port Arthur
+Mission type:  Solo
+Objectives: Capture the Hell's Horses' base
+  Destroy the Noble's estates
+  Destroy the Noble's fuel pumping stations
+Settings: small arty=0
+  sensor probes=1
+  time limit=0
+  camera drones=0
+  large arty=2
+  RP=700000
+  drop weight=600
+  tech=Clan
+Comments: Lots of mechs and vehicles....and they DON'T sit around while
+  their buddies standing right beside them get shot up...expect them to
+  say howdie with their class 20 autocannons and other big guns...;-)
+Battletech History Comments: Some people have asked why the DC unit has Clan
+  mechs.  The fact is that the 14th Alshain Avengers have one of the highest
+  upgrade rates of any DC battleline unit and in fact have one battalion made
+  up solely of Clan mechs.  For purposes of this story, I assume that battalion
+  is first battalion....and this is the battalion you play in this mission.
+  Another question has been about my heavy use of vehicles in this mission
+  where light mechs would have been a more interesting choice.  The Clan Hell's
+  Horses uses heavy vehicle assets in front line warfare so I wanted to get this
+  idea and feeling across.

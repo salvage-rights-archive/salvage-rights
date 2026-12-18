@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/alpineattack_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_alpineattack_v2_zip_20261218.zip
+TITLE: alpineattack_v2.zip
+
+ZIP archive with 3 entries:
+  AlpineAttack.tga (65580 bytes)
+  AlpineAttack.map (100957 bytes)
+  map.str (294 bytes)

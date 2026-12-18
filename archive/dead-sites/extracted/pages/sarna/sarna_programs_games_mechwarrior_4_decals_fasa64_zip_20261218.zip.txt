@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/fasa64.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_fasa64_zip_20261218.zip
+TITLE: fasa64.zip
+
+ZIP archive with 5 entries:
+  ccnew64.tga (4774 bytes)
+  blackdragon.tga (3949 bytes)
+  wob64.tga (3566 bytes)
+  MarianHeg64a.tga (3855 bytes)
+  readme.txt (1656 bytes)
+
+--- Preview: readme.txt ---
+This is a collection of new decals for use with the game Mechwarrior 4: Vengeance. To use them put the decals you wish to use in the following directory. "Mech4/Content/textures/customdecals". The next time you run the game, go into "Options" and select the decal.
+These decals are based on or are original artwork created by Fasa. I make no claim as to ownership of the designs. 
+These zip may be freely distributed as long as this text file is included. These decals may not appear in any "pay for" website, CD or collection of any kind without written approval beforehand by myself AND Fasa. 
+
+I can be reached at Solarmech@aol.com  
+
+This is a VERY small batch of decals, with only 4 included. But they ARE 64 DPI, which is a level of detail that was not supposed to be attainable. 
+The Black Dragon decal is my version of the insignia of the outlawed Black Dragon society from the Draconis Combine. It does not match the descriptions I have read, but I think it looks good. 
+
+On an important note. Do NOT request me to create any 64 DPI decals. It is difficult to do and most images cannot be made into working 64 DPI decals. And the ones that DO work are very hard to produce. I will continue to produce 32 DPI decals, but 64 DPI decals will be very rarely created, if at all.
+Also do not request of me on how it is done. It is complex and the results many times are inconsistent. Only people with a good amount of computer graphics knowledge should even attempt a 64 DPI decal and these people should be able to figure out what I did by studying the decals. I may in the future create a small information guide, but not at this time.
+
+
+

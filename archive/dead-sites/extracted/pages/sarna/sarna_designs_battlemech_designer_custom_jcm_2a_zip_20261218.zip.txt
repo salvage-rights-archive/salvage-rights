@@ -1,0 +1,234 @@
+SOURCE: https://www.sarna.net/files/download/designs/battlemech_designer/custom/jcm-2a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_battlemech_designer_custom_jcm_2a_zip_20261218.zip
+TITLE: jcm-2a.zip
+
+ZIP archive with 1 entries:
+  jcm-2a.htm (13201 bytes)
+
+--- Preview: jcm-2a.htm ---
+<HTML>
+
+<HEADER>
+
+<META NAME="GENERATOR" CONTENT="BattleMech Designer Version 9.7">
+
+<TITLE></TITLE>
+
+</HEADER>
+
+<!-- BattleMech Designer is sensitive to modifications of the HTML -->
+
+<!-- format.  To ensure that BattleMech Designer can properly load -->
+
+<!-- from HTML, it is advisable that you heed the following -->
+
+<!-- warnings: -->
+
+<!--  * Do NOT remove ANY information or comments from this file -->
+
+<!--  * Do NOT modify the tables in this file. -->
+
+<!--  * Do NOT add text to any line that contains design information -->
+
+<!--  * HTML editors my reformat the file, making it unreadable -->
+
+<!-- You may however add some items such as horizontal rules, -->
+
+<!-- links, or other HTML code, provided that these modifications -->
+
+<!-- are included on their own lines.  Such addidtional information -->
+
+<!-- sould not effect the loading of the design. -->
+
+<!-- Even more information may be added as a header or footer -->
+
+<!-- Using the head & foot .TXT files found in the program -->
+
+<!-- directory.  For more information, refer to the HTML sections in -->
+
+<!-- the online help. -->
+
+<BODY TEXT="000000" BGCOLOR="FFFFFF">
+
+<!-- VER 0907 -->
+
+<CENTER>BattleMech Technical Readout</CENTER><BR>
+
+<STRONG></STRONG><BR>
+
+<DL>
+
+<DT><STRONG>Mass:</STRONG> 100 tons</DT>
+
+<DT><STRONG>Chassis:</STRONG> Standard</DT>
+
+<DT><STRONG>Power Plant:</STRONG> 300 XL</DT>
+
+<DT><STRONG>Cruising Speed:</STRONG> 32.4 km/h</DT>
+
+<DT><STRONG>Maximum Speed:</STRONG> 54.0 km/h</DT>
+
+<DT><STRONG>Jump Jets:</STRONG> None</DT>
+
+<DD><STRONG>Jump Capacity:</STRONG> 0 meters</DT>
+
+<DT><STRONG>Armor:</STRONG> Standard</DT>
+
+<DT><STRONG>Armament:</STRONG></DT>
+
+<!-- 1 -->
+
+<DD>Unknown</DD>
+
+<DT><STRONG>Manufacturer(s):</STRONG></DT>
+
+<!-- 1 -->
+
+<DD>Unknown</DD>
+
+<DT><STRONG>Communications System:</STRONG> Unknown</DT>
+
+<DT><STRONG>Targeting & Tracking System:</STRONG> Unknown</DT>
+
+<BR><BR>
+
+<DT><STRONG>Overview:</STRONG></DT>
+
+<!-- 0 -->
+
+<DIR><PRE>
+
+</PRE></DIR>
+
+<DT><STRONG>Type:</STRONG> </DT>
+
+<DT><STRONG>Technology Base:</STRONG> Clan 3058</DT>
+
+<DT><STRONG>Tonnage:</STRONG> 100</DT>
+
+</DL><BR>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH="100%">
+
+<!-- Equipment -->
+
+<TR><TH ALIGN=LEFT WIDTH="5%"></TH><TH ALIGN=LEFT WIDTH="35%"></TH><TH ALIGN=CENTER WIDTH="15%"></TH><TH ALIGN=CENTER WIDTH="15%"></TH><TH ALIGN=CENTER WIDTH="15%"></TH><TH ALIGN=RIGHT WIDTH="15%"></TH></TR>
+
+<TR><TD COLSPAN=2><STRONG><U>Equipment</U></STRONG></TD><TD COLSPAN=3> </TD><TD ALIGN=RIGHT><STRONG><U>Mass</U></STRONG></TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Internal Structure:</STRONG></TD><TD></TD><TD></TD><TD></TD><TD ALIGN=RIGHT>10.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Engine:</STRONG></TD><TD ALIGN=CENTER>300 XL</TD><TD></TD><TD></TD><TD ALIGN=RIGHT> 9.5</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Walking MP:</STRONG></TD><TD ALIGN=CENTER>3</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Running MP:</STRONG></TD><TD ALIGN=CENTER>5 </TD></TR>
+
+<TR><TD></TD><TD><STRONG>Jumping MP:</STRONG></TD><TD ALIGN=CENTER>0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Heat Sinks:</STRONG></TD><TD ALIGN=CENTER>18 [36]</TD><TD></TD><TD></TD><TD ALIGN=RIGHT>8.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Gyro:</STRONG></TD><TD></TD><TD></TD><TD></TD><TD ALIGN=RIGHT>3.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Cockpit:</STRONG></TD><TD></TD><TD></TD><TD></TD><TD ALIGN=RIGHT>3.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Armor Factor:</STRONG></TD><TD ALIGN=CENTER>256 </TD><TD></TD><TD></TD><TD ALIGN=RIGHT>16.0</TD></TR>
+
+<TR><TD></TD><TD></TD><TD ALIGN=CENTER><STRONG>Internal</STRONG></TD><TD ALIGN=CENTER><STRONG>Armor</STRONG></TD></TR>
+
+<TR><TD></TD><TD></TD><TD ALIGN=CENTER><STRONG><U>Structure</U></STRONG></TD><TD ALIGN=CENTER><STRONG><U>Value</U></STRONG></TD></TR>
+
+<TR><TD></TD><TD><STRONG>Head:</STRONG></TD><TD ALIGN=CENTER>3</TD><TD ALIGN=CENTER>9</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Center Torso:</STRONG></TD><TD ALIGN=CENTER>31</TD><TD ALIGN=CENTER>38</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Center Torso (Rear):</STRONG></TD><TD></TD><TD ALIGN=CENTER>13</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Torso:</STRONG></TD><TD ALIGN=CENTER>21</TD><TD ALIGN=CENTER>26</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Torso (Rear):</STRONG></TD><TD></TD><TD ALIGN=CENTER>9</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Arm:</STRONG></TD><TD ALIGN=CENTER>17</TD><TD ALIGN=CENTER>28</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Leg:</STRONG></TD><TD ALIGN=CENTER>21</TD><TD ALIGN=CENTER>35</TD></TR>
+
+</TABLE><BR>
+
+Fixed Configuration<BR>
+
+ BV : 940 Cost : 24935000<BR>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH="100%">
+
+<!-- Fixed -->
+
+<TR><TH ALIGN=LEFT WIDTH="38%">Weapons and Ammo</TH><TH ALIGN=CENTER WIDTH="2%"></TH><TH ALIGN=CENTER WIDTH="15%">Location</TH><TH ALIGN=CENTER WIDTH="15%">Critical</TH><TH ALIGN=CENTER WIDTH="15%">Heat</TH><TH ALIGN=RIGHT WIDTH="15%">Mass</TH></TR>
+
+<!-- ACTUATORS RA RH LA LH -->
+
+<!-- HS RL1 LL1 CT1 LT1 LA1 RA1 -->
+
+<!-- H 0005 0004 0001 0000 0004 0005 -->
+
+<!-- CT 0006 0006 0006 0007 0007 0007 0007 0006 0006 0006 02EF 02EF -->
+
+<!-- RT 0006 0006 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 -->
+
+<!-- LT 0006 0006 0000 0000 0000 0000 0000 0000 0000 02EF 02EF 0000 -->
+
+<!-- RA 0008 0009 000A 000B 02EF 02EF 0000 0000 0000 0000 0000 0000 -->
+
+<!-- LA 0008 0009 000A 000B 02EF 02EF 0000 0000 0000 0000 0000 0000 -->
+
+<!-- RL 000C 000D 000E 000F 02EF 02EF -->
+
+<!-- LL 000C 000D 000E 000F 02EF 02EF -->
+
+</TABLE><BR>
+
+Primary Configuration<BR>
+
+ BV : 2414 Cost : 29407500<BR>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH="100%">
+
+<!-- Prime -->
+
+<TR><TH ALIGN=LEFT WIDTH="38%">Weapons and Ammo</TH><TH ALIGN=CENTER WIDTH="2%"></TH><TH ALIGN=CENTER WIDTH="15%">Location</TH><TH ALIGN=CENTER WIDTH="15%">Critical</TH><TH ALIGN=CENTER WIDTH="15%">Heat</TH><TH ALIGN=RIGHT WIDTH="15%">Mass</TH></TR>
+
+<TR><TD>ER PPC</TD><TD> </TD><TD ALIGN=CENTER>LA</TD><TD ALIGN=CENTER>2</TD><TD ALIGN=CENTER>15</TD><TD ALIGN=RIGHT> 6.0</TD></TR>
+
+<TR><TD>Gauss Rifle</TD><TD> </TD><TD ALIGN=CENTER>LA</TD><TD ALIGN=CENTER>6</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=RIGHT>12.0</TD></TR>
+
+<TR><TD>@Gauss Rifle (8)</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>Ultra AC/10</TD><TD> </TD><TD ALIGN=CENTER>RA</TD><TD ALIGN=CENTER>4</TD><TD ALIGN=CENTER>3</TD><TD ALIGN=RIGHT>10.0</TD></TR>
+
+<TR><TD>@Ultra AC/10 (20)</TD><TD> </TD><TD ALIGN=CENTER>RA</TD><TD ALIGN=CENTER>2</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 2.0</TD></TR>
+
+<TR><TD>Ultra AC/10</TD><TD> </TD><TD ALIGN=CENTER>LT</TD><TD ALIGN=CENTER>4</TD><TD ALIGN=CENTER>3</TD><TD ALIGN=RIGHT>10.0</TD></TR>
+
+<TR><TD>@Ultra AC/10 (10)</TD><TD> </TD><TD ALIGN=CENTER>LT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>@Ultra AC/10 (10)</TD><TD> </TD><TD ALIGN=CENTER>LT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>SRM-4</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>3</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>@SRM-4 (25)</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>ER Medium Laser</TD><TD> </TD><TD ALIGN=CENTER>RA</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>5</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>ER Medium Laser</TD><TD> </TD><TD ALIGN=CENTER>RA</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>5</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>@Gauss Rifle (24)</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>3</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 3.0</TD></TR>
+
+<!-- H 0005 0004 0001 0000 0004 0005 -->
+
+<!-- CT 0006 0006 0006 0007 0007 0007 0007 0006 0006 0006 02EF 02EF -->
+
+<!-- RT 0006 0006 0000 0000 0000 0000 035E 035E 035E 01C3 041B 035E -->
+
+<!-- LT 0006 0006 0000 0000 0100 0100 0100 0100 035C 02EF 02EF 035C -->
+
+<!-- RA 0008 0009 035C 035C 02EF 02EF 

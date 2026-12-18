@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_rodan2_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_rodan2_v1_zip_20261218.zip
+TITLE: pa_s_rodan2_v1.zip
+
+ZIP archive with 2 entries:
+  Program Files/MicroProse/MCX/DPK/rodan.txt (853 bytes)
+  Program Files/MicroProse/MCX/DPK/PA_S_Rodan.dpk (213571 bytes)
+
+--- Preview: Program Files/MicroProse/MCX/DPK/rodan.txt ---
+Author: MaddMaxx	
+
+E-mail:MaddMaxx@istar.ca
+
+Mission Title:Rodan II (Phase 3)
+
+Date: April 11, 2000
+
+Mission Description: The enemy has control of this sector but due to traitorous
+acts HQ has decided to set an example.  Your job is to capture all resources found
+and then destroy the local landmarks and deny the enemy their fuel production facilities
+as well as the local HyperPulse Station.
+
+Planet: Port Author
+
+Solo or MP: Solo
+
+Primary Mission Objectives: Capture the enemies Command Station, destroy their Fuel Production Facilities and then send a message to the locals by destroying the local 
+Landmarks and the local HyperPulse Station.
+
+
+Mission Settings:
+
+Small artillery strikes = 0
+Large artillery strikes = 0
+Sensor probe = 0
+Camera drone = 0
+Drop Weight = 285 tons
+RP = 285000
+Technology Base = InnerSphere
+

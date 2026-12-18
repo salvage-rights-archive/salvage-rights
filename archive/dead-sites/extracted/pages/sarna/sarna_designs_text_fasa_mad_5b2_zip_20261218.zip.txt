@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mad-5b2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mad_5b2_zip_20261218.zip
+TITLE: mad-5b2.zip
+
+ZIP archive with 1 entries:
+  mad-5b2.txt (1024 bytes)
+
+--- Preview: mad-5b2.txt ---
+MAD-5B Marauder II              100 tons
+
+Equipment                          Mass
+Internal Structure:                 10
+Engine:                300          19
+   Walking MP: 3
+   Running MP: 5
+   Jumping MP: 3
+Heat Sinks:          16 [32]        6
+Gyro:                               3
+Cockpit:                            3
+Armor Factor:          304          19
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       31        45
+Center Torso (rear)          16
+R/L Torso          21        31
+R/L Torso (rear)             11
+R/L Arm            17        34
+R/L Leg            21        41
+
+Weapons and AmmoLocationCritical  Tonnage
+ER PPC             RA      3        7
+ER PPC             LA      3        7
+Medium Laser       RA      1        1
+Medium Laser       LA      1        1
+Gauss Rifle        RT      7        15
+Ammo (Gauss) 24    RT      3        3
+
+  
+  Cost & CV
+  Cost:12,322,000 C-bills
+  Combat Value:     6818

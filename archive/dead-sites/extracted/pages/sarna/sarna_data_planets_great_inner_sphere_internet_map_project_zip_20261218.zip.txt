@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/data/planets/great_inner_sphere_internet_map_project.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_planets_great_inner_sphere_internet_map_project_zip_20261218.zip
+TITLE: great_inner_sphere_internet_map_project.zip
+
+ZIP archive with 4 entries:
+  planets.ps (310682 bytes)
+  planets.readme (3487 bytes)
+  planets.awk (3989 bytes)
+  planets.dat (81570 bytes)

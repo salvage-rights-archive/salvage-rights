@@ -1,0 +1,129 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/mechwarrior_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_mechwarrior_checklist_zip_20261218.zip
+TITLE: mechwarrior_checklist.zip
+
+ZIP archive with 1 entries:
+  mechwarrior_checklist.txt (8202 bytes)
+
+--- Preview: mechwarrior_checklist.txt ---
+Mechwarrior(TM) Card List
+An expansion for BattleTech(TM)
+
+Wizards of the Coast, Inc.
+(Released November 10th, 1997)
+
+108 Cards Total (36 Common, 36 Uncommon, 36 Rares)
+
+Title                                     Artist                    Rarity
+Accidental Collision                      Ted Naifeh                U
+Airstrikes Close to Home                  Thomas Milliorn           U
+Avatar (AV1-OC)                           Franz Vohwinkle           U
+Black Lanner Prime                        Sam Wood                  R
+Blackjack (BJ2-OB)                        Jock                      C
+Brutal Punch                              Franz Vohwinkel           C
+C3 Retrofit                               Chris Trevas              C
+Cauldron-Born A                           Patrick Beel              R
+Cerberus (MR-V2)                          Christina Wald            U
+Charge!                                   Hannibal King             R
+Civilian Settlement                       Doug Chaffee              C
+Contract with Hansen's Roughriders        Thomas Milliorn           R
+Corridor of Fire                          Cliff Upp                 U
+Creative Terraforming                     Simon Harrison            U
+Crusader Faction                          David Seeley              U
+Daikyu (DAI-01)                           Mike Jackson              U
+Daimyo (DMO-1K)                           Dom!                      C
+Deep Lake                                 Janine Johnston           C
+Defection                                 Pat Morrissey             U
+DropShip Intercept                        Zak Plucinski             U
+ECM Retrofit                              Audrey Corman             C
+Evasive Maneuvers                         Hannibal King             R
+Expert Timing                             Mike Jackson              U
+Falcon Hawk (FNKH-9K1A)                   Simon Gurr                C
+Falconer (FLC-8R)                         Chippy                    R
+Financial Collapse                        Christina Wald            R
+Fireball (ALM-7D)                         Mark Tedin                C
+Firestarter (FS9-OD)                      Richard Kane Ferguson     U
+Fog-Shrouded Moors                        Dom!                      C
+Fortunes of War                           Dermot Power              R
+Galahad (Glass Spider)                    Ted Naifeh                C
+Gallowglas (GAL-1GLS)                     Simon Harrison            R
+Gearhead                                  Douglas Shuler            C
+Grendel Prime                             Andrew J. Hepworth        C
+Headhunter                                Kevin McCann              R
+Heavy Woods                               Kelly D. Krantz           C
+Hidden Location                           Zak Plucinski             R
+Hitman (HM-1)                             Dermot Power              R
+Hunchback IIC                             Clint Langley             C
+Inferno Missile Retrofit                  Mike Raabe                U
+Jenner IIC                                Jock                      C
+Jump Jet Retrofit                         David Deitrick            C
+Kai, Champion of Solaris                  Paolo Parente             R
+Katherine Steiner-Davion                  David A. Roach            R
+Khan Natasha Kerensky                     William Simpson           R
+Komodo (KIM-2)                            Franz Vohwinkel           R
+Linebacker A                              Kevin McCann              U
+Loremaster                                Janine Johnston           U
+MedEvac Team                              Pat Morrissey             R
+Merchant Caste                            Liz Danforth              U
+Naga A                                    Randy Asplund-Faith       U
+Naga D                                    Randy Asplund-Faith       U
+Naginata (NG-C3A)                         Clint Langley             U
+NARC Retrofit                             Mark Poole                C
+Narrow Valley                             Randy Gallegos            C
+Night Gyr A                               Colin MacNeil             R
+Night Gyr B                               Colin MacNeil             C
+Nobori-nin A (Huntsman)                   Lee M. Fields             U
+OmniMech-Pod Cache                        Thomas Milliorn           U
+Owens (OW-1)                              Charles Gillespie         C
+Owens (OW-1D)                             Charles Gillespie         R
+Peregrine (Horned Owl)                    Dermot Power              C
+Phantom A                                 Zak Plucinski             U
+Phantom B                                 Zak Plucinski             U
+Phelan Ward                               Zina Saunders             R
+Piranha                                   Tom Kyffin                R
+Pouncer A                                 Doug Chaffee              U
+Pouncer B                                 Doug Chaffee              C
+Prince Victor Steiner-Davion              Zina Saunders             R
+Prometheus (Dire Wolf)                    Tom Kyffin                R
+Rakshasa (MDG-1A)                         Mark Poole                U
+Redline Pilot                             Clint Langley             C
+Ristar MechWarrior                        Colin McNeil              R
+Rocky Gorge                               Clint Langley             C
+Rolling Hills                             Kelly D. Krantz           C
+Salvage Yard                              Patrick Beel              C
+Scientist Caste                           Chippy                    U
+Severed Supply Lines                      Sam Wood                  R
+Sharpshooter                              Tony Roberts              C
+Shin Yodama                               Jock                      R
+Sibko Allegiance                          Ted Naifeh                R
+Simone Devon                              David A. Roach            R
+Single Combat                             Paolo Parente             U
+Solaris Contacts                          Christina Wald            C
+Solaris Games Veteran                     Audrey Corman             R
+St. Ives Operations Officer               Jock                      U
+St. Ives Salvage Crew                     Tom Kyffin                R
+Staging Ground                            Doug Chaffee              U
+Sunder (SD1-OB)                           Tony Roberts              C
+Supernova                                 Colin MacNeil             C
+Support from Home                         William Simpson           R
+Tactical Superiority                      Sam Wood                  C
+Targeting Computer Retrofit               Mike Raabe                C
+Technician Caste                          Mark Poole                U
+The Remembrance                           Sam Wood                  R
+Thunder LRMs                              Ted Naifeh                R
+Time Bomb                                 John Matson               U
+Training Facility                         Kevin McCann              C
+Turkina A                                 Franz Vohwinkel           U
+Turkina C                                 Franz Vohwinkel           R
+Tyra Miraborg                             D. Alexander Gregory      R
+Unnamed Sources                           Chippy                    U
+Warden Faction                            Liz Danforth              U
+Warrior Caste                             Janine Johnston           U
+Watchman (WTC-4M)                         Franz Vohwinkel           C
+Wolfgang Hansen                           D. Alexander Gregory      R
+Work Stoppage                             Janet Hamlin              U
+Wraith (TR1)                              Doug Chaffee              C
+
+Copyright 1997 Wizards of the Coast, Inc.
+Battletech and Battlemech are reg

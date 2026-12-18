@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/windows/gmcalc32.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_windows_gmcalc32_zip_20261218.zip
+TITLE: gmcalc32.zip
+
+ZIP archive with 17 entries:
+  GMCALC.VBZ (1552 bytes)
+  ST4UNST.EX_ (32997 bytes)
+  SETUP132.EX_ (68972 bytes)
+  STKIT432.DL_ (12439 bytes)
+  VB40032.DL_ (471576 bytes)
+  VEN2232.OL_ (23598 bytes)
+  OLEPRO32.DL_ (44555 bytes)
+  MSVCRT20.DL_ (154559 bytes)
+  MSVCRT40.DL_ (183994 bytes)
+  CTL3D32.DL_ (15385 bytes)
+  COMDLG32.OC_ (47239 bytes)
+  MFC40.DL_ (544830 bytes)
+  COMCTL32.OC_ (164534 bytes)
+  GMCALC32.EX_ (15727 bytes)
+  GMCLC32.DO_ (157284 bytes)
+  SETUP.LST (6962 bytes)
+  SETUP.EXE (58880 bytes)

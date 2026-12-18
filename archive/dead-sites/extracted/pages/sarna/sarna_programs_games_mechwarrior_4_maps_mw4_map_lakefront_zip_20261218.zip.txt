@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/maps/mw4_map_lakefront.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_maps_mw4_map_lakefront_zip_20261218.zip
+TITLE: mw4_map_lakefront.zip
+
+ZIP archive with 4 entries:
+  Lakefront.tga (37676 bytes)
+  lakefront.mw4 (1555690 bytes)
+  lakefront.nfo (1287 bytes)
+  lakefront.dep (15241 bytes)

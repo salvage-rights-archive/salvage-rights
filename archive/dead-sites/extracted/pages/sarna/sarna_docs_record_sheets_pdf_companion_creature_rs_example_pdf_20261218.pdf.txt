@@ -1,0 +1,101 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/companion_creature_rs_example.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_companion_creature_rs_example_pdf_20261218.pdf
+TITLE: companion_creature_rs_example.pdf
+
+Species: Toorima (Project X-233234898 A/13)                                                                                                                           TM
+
+Homeworld: Solaris VII, Freedom Theater, LA
+
+Environment: Abandoned city areas near waterfront
+
+Type: Introduced, genetically altered                            Creature Record Sheet
+Body Shape: Six-legged
+
+Coloring: Gleamy, slippery black skin
+
+Length 230 cm Height: 100 cm                     Weight: 200 kg
+
+ATTRIBUTES                        Value                TRAITS                                                             HIT LOCATION DIAGRAM
+                                    12                 Night Vision                                                            Fill in Armor Type (A, B)
+         Strength                    8                 Quirk/Fear of open fire
+              Body                   3                 Terror                                                                 and Wounds per Location
+                                     6
+         Dexterity                   4                 COMBAT INFORMATION
+         Reflexes                    6                 Armor
+     Intelligence                    2
+       Willpower                    +1
+
+              Edge
+       Size Level
+
+                                                       Type A: Thick Hide AV (M/B/E/X) 2 1 0 1
+
+SKILLS                                                 Type B:                   AV (M/B/E/X)                                     20
+
+Name                                                                                                                              Head
+Acrobatics
+Climbing                          Bonus
+Perception
+Stealth                           +1                   Fatigue                                                                                      7-8
+Swimming                                                                                                                                           L. Arm
+Tracking                                 *                      Fatigue WIL                                     14-15
+AniMelee
+                                                                                                                R. Arm            9-11
+
+                                  +2                   +1 TN per Fatigue> WIL                                                     Chest
+
+                                  +2 Unconscious if Fatigue > (2 x WIL)
+
+                                  +4
+
+                                         *             Wounds                                                                       12-13
+                                                                                                                                  Abdomen
+                                  +4
+                                                       Grazing Wounds (WV 2):
+
+                                                       Minor Wounds (WV 4):                          +1 TN ea.
+                                                       Serious Wounds (WV 8):
+                                                       Critical Wounds (WV 16):                      +2 TN ea.     16     17-18             4-5       6
+                                                                                                                R. Hand   R. Leg           L. Leg  L. Hand
+
+                                                                                                     +3 TN ea.
+
+                                                       Deadly Wounds (WV 32):                        Knockout
+
+                                                       Total Wound Value of all Wounds:           *                       19             3
+
+                                                                                                                          R. Foot L. Foot
+
+* Untrained Skill Check Possible                       * If total Wound Value > (BOD+WIL), Dying
+
+                                                                                                                          Hit Location roll of 2 = Critical Hit AV-1
+
+ Four-Legged                        Six-Legged                   Eight Legged                          Winged                      Fishlike
+
+      20 � Head                         20 � Head                     20 � Head                          20 � Head                19-20 � Head
+17-19 � R. Hind Leg               18-19 � R. Hind Leg           18-19 � R. Hind Leg                     19 � R. Leg               10-18 � Body
+15-16 � R. Foreleg                16-17 � R. Mid leg                                              18 � R. Wing Critical*
+                                                                   17 � R. 3rd leg                   14-17 � W. Wing                 9 � Fins
+   10-14 � Body                    15 � R. Foreleg                16 � R. 2nd leg                      9-13 � Body                3-8 � Tail-Fin
+      8-9 � Tail                     10-14 � Body                 15 � R. Foreleg                     5-8 � L. Wing
+                                        8-9 � Tail                 10-14 � Body                   4 � L. Wing Critical*           Snakelike
+  6-7 � L. Foreleg                  7 � L. Foreleg                                                       3 � L. Leg
+ 3-5 � L. Hind Leg                                                    8-9 � Tail                                                    20 � Head
+                                    5-6 � L. Mid Leg               7 � L. Foreleg                 * Incapable of flying           10-19 � Body
+      Plant                        3-4 � L. Hind Leg               6 � L. 2nd Leg                                                 3-9 � Tail-Fin
+                                                                   5 � L. 3rd Leg
+                                                                 3-4 � L. Hind Leg                                                Notes
+
+MOVEMENT                          Tail Body            ATTACKS                   AP�Dmg #                Range
+                                                         Bite, tentacles         1�3D6 M             -- --
+Ground               Water            Air
+                                     --
+6 12 22        8 16
+
+Sprinting: 5t  Diving: 15t        Burrowing: --        Poison Damage Effect Vector Speed                                          Doses spent
+Jumping: 5m
+
+    NOTES The Toorima can stand up on its legs, resembling a humanoid shape, but usually runs on all fours. Does not apply.
+
+Permission given to photocopy. �2003 WizKids, LLC. Classic BattleTech and Classic BattleTech RPG are Trademarks and/or Registered Trademarks of WizKids, LLC. All Rights Reserved.

@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/designs/pdf/custom/pike.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_pdf_custom_pike_pdf_20261218.pdf
+TITLE: pike.pdf
+
+�
+
+TRACKED VEHICLE RECORD SHEET                                                                              Front Armor
+
+Unit Type: Pike (RAC Variant)                             Weapons Inventory                               Turret Armor
+
+Movement Type: Tracked  Cruising         Flank   #  Type  Loc. Dam. Min. S M L
+Tonnage: 60               MP:            MP:
+                                                 3 Rotary AC/2 T 2 -- 1-6 7-12 13-18
+                            3              5
+                                                 1 Small Laser F 3 -- 1 2 3
+Driving Skill:          Technology Base:
+
+Gunnery Skill:          Inner Sphere
+                                     3062
+
+Cost: 2,497,200       Battle Value: 557                                               Left Side Armor                   Right Side Armor
+
+Ammo Type           Ammo                 Rounds
+
+                 Rounds Ammo Type
+
+Rotary AC/2      180
+
+                Critical Damage                           Body Inventory
+
+Drive Damaged           Turret Locked                                                                                       Rear Armor
+                                                                          Permission granted to photocopy for personal use. Copyright � 2000 FASA Corporation.
+Track Destroyed         Engine Hit

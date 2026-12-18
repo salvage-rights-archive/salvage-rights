@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_salamander_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_salamander_v2_zi_20261218.zip
+TITLE: pa_s_salamander_v2.zip
+
+ZIP archive with 2 entries:
+  Sal1.dpk (198721 bytes)
+  Salamander.txt (442 bytes)
+
+--- Preview: Salamander.txt ---
+Operation Salamander!
+
+I am making a series of missions which are a non-conected campaign.
+
+Mission 1
+145 tons drop weight
+135,000 RP
+Light Artillery: 2
+Inner Sphere
+No Time Limit
+Objectives:
+Destroy Processing Plants
+Destroy Field HPG Station
+Escape to Extraction Point
+
+Changes in Version 2
+1.) Changed objectives, so they had to be completed in order.
+2.) Added a freeway with cars
+
+Author:  Marc S. Birdsell aka Birdman

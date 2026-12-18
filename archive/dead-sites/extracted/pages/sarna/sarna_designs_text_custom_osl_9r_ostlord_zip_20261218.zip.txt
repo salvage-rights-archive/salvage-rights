@@ -1,0 +1,70 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/osl-9r_ostlord.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_osl_9r_ostlord_zip_20261218.zip
+TITLE: osl-9r_ostlord.zip
+
+ZIP archive with 1 entries:
+  osl-9r_ostlord.txt (1993 bytes)
+
+--- Preview: osl-9r_ostlord.txt ---
+                          BattleMech Technical Readout
+
+OSL-9R OstLord
+
+Mass: 80 tons
+Chassis: Standard
+Power Plant: Pitban 320
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Future Wars #27
+
+Type: OSL-9R OstLord
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 80
+
+Equipment                                                Mass
+Internal Structure:                                       8.0
+Engine:               320                                22.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            15                                 5
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         232                                14.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                8
+   Center Torso:            25               38
+   Center Torso (Rear):                      10
+   R/L Torso:               17               24
+   R/L Torso (Rear):                          8
+   R/L Arm:                 13               24
+   R/L Leg:                 17               32
+
+  BV : 1238   Cost : 7823641
+Weapons and Ammo          Location   Critical   Heat     Mass
+Large Laser                   CT         2        8       5.0
+Medium Laser                   H         1        3       1.0
+LRM-15                        RT         3        5       7.0
+@LRM-15 (8)                   RT         1        0       1.0
+LRM-15                        LT         3        5       7.0
+@LRM-15 (8)                   LT         1        0       1.0
+Medium Laser                 LTR         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS LL1 RL1 RT1 
+ 
+*** END
+
+

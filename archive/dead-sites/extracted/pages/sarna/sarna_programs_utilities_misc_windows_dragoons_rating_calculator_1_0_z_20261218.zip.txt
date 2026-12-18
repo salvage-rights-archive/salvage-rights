@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/windows/dragoons_rating_calculator_1_0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_windows_dragoons_rating_calculator_1_0_z_20261218.zip
+TITLE: dragoons_rating_calculator_1_0.zip
+
+ZIP archive with 2 entries:
+  Readme.txt (425 bytes)
+  DRating.exe (543232 bytes)
+
+--- Preview: Readme.txt ---
+Dragoon's Rating Calculator
+Version 1.0
+Jonathan Warrington
+ggsoftwerks@iname.com
+http://come.to/ggsoftwerks
+
+This calculator uses the rules found in Field Manual: Mercenaries
+which are almost identical to the previous rules for calculating 
+a unit's Dragoon Rating.  Most of the rules are here, but I 
+recomend having the source book handy.
+
+If there are any bugs/comments about thi software, please let
+me know.

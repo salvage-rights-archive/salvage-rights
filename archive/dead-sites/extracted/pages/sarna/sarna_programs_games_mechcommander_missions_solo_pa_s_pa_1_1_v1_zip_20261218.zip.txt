@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_pa_1_1_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_pa_1_1_v1_zip_20261218.zip
+TITLE: pa_s_pa_1_1_v1.zip
+
+ZIP archive with 2 entries:
+  PA-1-1.dpk (173504 bytes)
+  PA1-1.txt (2334 bytes)
+
+--- Preview: PA1-1.txt ---
+Author: Bravo6
+
+E-mail: edpearce@dropshipcommand.com
+
+Title: PA 1-1
+
+Mission Description: Assist Zulu Company in it's first mission. The Smoke Jaguars have
+established additional bases and sent in more forces.
+
+
+Planet: Port Arthur  
+ 
+
+Primary objectives:  
+
+Complete the original objectives and defend Zulu Company.
+
+1- Destroy Camp "Alpha HQ and Natural Gas Tower.
+2-Destroy all three Garrison Buildings at the Garrison Base.
+3-Assis Zulu Company with destruction of Camp "Beta" HQ and it'd defenders.
+4-Eliminate all resistance in sector.  
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 0
+                  Drop limit: 170
+                  Tech. Base: IS
+		  Hacks: Timberwolf patch/ WolfCross utility
+		  Difficulty level: Regular - Veteran  
+
+
+Briefing:
+
+ A short stack lance of Zulu Company has the mission to destroy Camp "Beta" HQ and guarding 
+units. We have received updated information on the area and find that the Smoke Jaguars have 
+committed additional units to the area and have established additional bases. Battalion is 
+sending your force to augment Zulu Company. 
+
+Your mission is to protect the lance if possible. If you are unable to assist them then your fall
+-back objective is revenge. We need to secure this area so it can be used to stage future 
+missions therefor you must eliminate all resistance.
+
+A mixture of clan mech and armored vehicles are operating in the area.
+
+You have the choice of three Drop Zones.
+Four of our top pilots and the best available components are at your disposal.
+A repair bay is reportedly in your area of operations.
+
+Author comments: 
+
+This mission is an attempt to break new ground by providing the player with multiple and 
+dispaersed drop zones from which to choose. I tried to recreate the first Zulu Company 
+mission but with added challenges. I had to alter the fringe elements of the map to add 
+options or bases but the center area is untouched. I hope to continue this concept if it 
+is well received.
+
+I used the WolfCross utility to provide components and pilots. I gave the best pilots and 
+some of the better components.
+
+Nuff said. Have fun! 

@@ -1,0 +1,125 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cbx-4jd.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cbx_4jd_zip_20261218.zip
+TITLE: cbx-4jd.zip
+
+ZIP archive with 1 entries:
+  cbx-4jd.txt (5632 bytes)
+
+--- Preview: cbx-4jd.txt ---
+CBX-4JD Crossbow
+Tonnage:        75 tons
+Engine: 295 XL                           4 tons
+	Walking:  4
+	Running:  6
+	Jumping:  4
+Gyro:                                    3 tons
+Cockpit:                                 3 tons
+Internal Structure:(Endo-Steel)          4 tons
+Jumpjets:                                4 tons
+Heatsinks:      12(Double)               2 tons
+Armor:          224                     14 tons
+
+Location         Internal                External
+Head                3                       9
+Center Torso       23                      36/9
+Right/Left Torso   16                      26/7
+Right/Left Arm     12                       24
+Right/Left Leg     16                       28
+
+Weight and Space Allocation
+Location         Fixed                   Spaces Remaining
+Head             Endo Steel                 0
+Center Torso     2 HeatSinks                0
+Right Torso      2 Engine
+		 2 Heatsinks                8
+Left Torso       2 Engine
+		 6 Endo Steel               4
+Right Arm                                   9
+Left Arm                                    9
+Right Leg        2 Jump Jets                0
+Left Leg         2 Jump Jets                0
+
+Primary Weapons Configuration
+Weapons:             Location            Crits           Tons
+Gauss Rifle             RA                 6              12
+Ammo(Gauss)16           RA                 2               2
+Large Pulse Laser       LA                 2               6
+Medium Pulse Laser      RT                 1               2 
+Medium Pulse Laser      RT                 1               2        
+Medium Pulse Laser      LT                 1               2        
+Medium Pulse Laser      LT                 1               2        
+Medium Pulse Laser      LT                 1               2        
+Targeting Computer      RT                 6               6
+
+Alternate Configuration A
+Large Pulse Laser       RA                 2               6
+Large Pulse Laser       RA                 2               6    
+Large Pulse Laser       RA                 2               6    
+Double Heat Sink(1)     RA                 2               1
+Medium Pulse Laser      LA                 1               2     
+Medium Pulse Laser      LA                 1               2     
+Medium Pulse Laser      LA                 1               2     
+Double Heat Sink(3)     LA                 6               3    
+Targeting Computer      RT                 5               5
+Double Heat Sink(1)     RT                 2               1
+Double Heat Sink(2)     LT                 4               2
+
+Alternate Configuration B
+Ultra AC/20             RA                 8               12
+Ammo(AC/20)             RA                 1               1
+Streak SRM-6            LA                 2               3
+Ammo(SRM-6)             LA                 1               1
+Ammo(AC/20)             RT                 3               2
+MASC                    RT                 2               2
+Medium Pulse Laser      LA                 1               2
+Medium Pulse Laser      LA                 1               2
+ER-Small Laser          LA                 1               0.5
+Streak SRM-6            LT                 2               3
+Ammo(SRM-6)             LT                 1               1
+MASC                    LT                 1               1
+
+Alternate Configuration C
+LRM-20                  RA                 4               5
+Artemis IV FCS          RA                 1               1
+Ammo(LRM-20)            RA                 2               2
+LRM-20                  LA                 4               5
+Artemis IV FCS          LA                 1               1
+Ammo(LRM-20)            LA                 2               2
+Ultra AC/5              RT                 3               7
+Ammo(AC/5)              RT                 2               2
+Targeting Computer      RT                 3               3
+Ultra AC/5              LT                 3               7
+Ammo(AC/5)              LT                 1               1
+
+The Crossbow is a continuation of Clan Wolfs push towards jump capable mechs.
+While only having average speed the jump jets give the mech the edge in
+combat.  With near maximum armour the Crossbow is perfectally capable of
+combat survival.
+All variants except B have a targeting computer to ensure accuracy.
+
+The primary weapons configuration is a balanced mix of weapons featuring the 
+massive Gauss rifle as its primary weapons backed up by a Large Pulse laser,
+any mech that closes faces the firepower of 5 Medium pulse lasers which
+swifts strip armour.
+
+Alternate configuration A is an energy based platform designed to operate for
+extended periods away from supply lines and carrying enought heat sinks to
+use all its weapons at once without having to worry about heat.
+
+Alternate coniguration B is designed for close brutal fighting especially in
+citys.  The Massive Ultra AC/20 can quickly cripple any mech and with enough
+ammunition for standard combat.  Streak SRM-6`s packs a punch to weaken the 
+armour before an AC/20 hit.  MASC allows the mech to leave combat when 
+ammo begins to run low and two medium pulse lasers to sting any persuers.
+
+Alternate configuration C is the fire support platform with enough ammo
+and artemis to make more missles count.  The ultra AC/5 matches the LRM`s
+for range and have extra accuracy with the targeting compter.
+
+** The design is still in the testing stage **
+** Any comments or mistakes to J.Dawson@iti.salford.ac.uk **
+
+
+
+

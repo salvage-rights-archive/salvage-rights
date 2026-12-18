@@ -1,0 +1,110 @@
+SOURCE: https://www.sarna.net/files/download/media/themes/windows/mech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_themes_windows_mech_zip_20261218.zip
+TITLE: mech.zip
+
+ZIP archive with 54 entries:
+  direwolf.ico (5694 bytes)
+  timberwolf.ico (5694 bytes)
+  summoner.ico (5694 bytes)
+  stormcrow.ico (5694 bytes)
+  nova.ico (5694 bytes)
+  Mw3start.wav (33828 bytes)
+  Mw3exit.wav (37786 bytes)
+  Mw2start.wav (101868 bytes)
+  Mw2exit.wav (50948 bytes)
+  Mw1start.wav (199356 bytes)
+  Mw1exit.wav (71324 bytes)
+  MechwarriorWorking.ani (23416 bytes)
+  MechwarriorWolfhall.jpg (58791 bytes)
+  MechwarriorTraining.jpg (80087 bytes)
+  MechwarriorRecycleFull.ico (766 bytes)
+  MechwarriorRecycleEmpty.ico (766 bytes)
+  MechwarriorReadMe.txt (5151 bytes)
+  MechwarriorQuestion.wav (71918 bytes)
+  MechwarriorNethood.ico (5694 bytes)
+  MechwarriorMyComputer.ico (5694 bytes)
+  MechwarriorMin.wav (2102 bytes)
+  MechwarriorMax.wav (1046 bytes)
+  Mechwarriorlogow.sys (129078 bytes)
+  Mechwarriorlogos.sys (129078 bytes)
+  Mechwarriorlogo.sys (129078 bytes)
+  MechwarriorExclamation.wav (24436 bytes)
+  MechwarriorError.wav (15034 bytes)
+  MechwarriorDefaultbeep.wav (6052 bytes)
+  MechwarriorCstop.wav (11044 bytes)
+  MechwarriorClose!.jpg (43050 bytes)
+  MechwarriorBusy.ani (5678 bytes)
+  Mechwarrior(high color).theme (4651 bytes)
+  Mechwarrior Windows Start.wav (164604 bytes)
+  Mechwarrior Windows Exit.wav (209272 bytes)
+  Mechwarrior vert.ani (2522 bytes)
+  Mechwarrior pen.ani (3314 bytes)
+  Mechwarrior no.ani (5654 bytes)
+  Mechwarrior move.ani (2526 bytes)
+  Mechwarrior hor.ani (2534 bytes)
+  Mechwarrior help.ani (3308 bytes)
+  Mechwarrior diagr.ani (3278 bytes)
+  Mechwarrior diagl.ani (2528 bytes)
+  Mechwarrior cross.cur (766 bytes)
+  Mechwarrior beam.cur (766 bytes)
+  Mechwarrior arrow.cur (766 bytes)
+  Mechwarrior alt.ani (2524 bytes)
+  MechWallpaper.jpg (63477 bytes)
+  maddog.ico (5694 bytes)
+  kitfox.ico (5694 bytes)
+  jenner.ico (5694 bytes)
+  hellbringer.ico (5694 bytes)
+  gargoyle.ico (5694 bytes)
+  firemoth.ico (6454 bytes)
+  warhawk.ico (5694 bytes)
+
+--- Preview: MechwarriorReadMe.txt ---
+                         MECHWARRIOR2 THEME FOR WINDOWS 95
+----------------------------------------------------------------------------------------
+ Hello, and welcome to the 31st century. I have taken some timeout from the battle to put together some of my impressions of Mechwarrior2 for you to enjoy in the comfort and security of your homeport. I hope that the sounds and images I have gathered from my missions will please you. If you wish to contact me in regards to my efforts, either positive or negitive, please do so. My current earthstation address is:twolf1@erols.com. Please be advised that if I do not respond to your message I probably did not return from my last mission.........
+----------------------------------------------------------------------------------------
+----------------------------------------------------------------------------------------
+
+ To utilize the files contained in 'Mech.zip' please extract them to your PLUS/THEMES directory or to the directory where you keep your theme files.
+
+ I have included startup and shutdown logos to enhance the theme. To utilize them you must first rename your LOGO.SYS in your root directory and also your LOGOS.SYS and LOGOW.SYS in your WINDOWS directory. An extra letter or number will do the trick. [I.E. LOGO.SYS could become LOGO2.SYS]. Doing this will allow you to retain your startup and shutdown files if you deside to not use the ones that I have included with the theme.
+
+ Once you have renamed the three files you can move MECHWARRIORLOGO.SYS from your themes directory to your root directory after dropping off the 'MECHWARRIOR' part of the name. Do the same with MECHWARRIORLOGOS.SYS and MECHWARRIORLOGOW.SYS. Then move them [ logos.sys & logow.sys] to your WINDOWS directory. Please be sure that you have renamed your original logo files before moving the files that I have included with the theme. Please note, you will have to restart WIN95 before the new startup and shutdown screens will take effect.
+
+ If it was done correctly, when you start up Windows instead of the clouds you should see the DROP PROCEDURE INITIATED screen and when you 'restart your computer' you should see the EJECT screen. 'Shutting down' the computer should bring up the EJECT and then the MISSION FAILED screens. Note: Desktop will install the screens for you once you have selected them after going to the "screens" tab. It will also backup your old logos and let you reinstall them!
+
+  I have supplied four different "wallpapers" with the theme. The default install will use "Battle In The Canyon". If you would rather utilize one of the other images, just change it from the jpeg format to the bitmap format and save it in your Windows folder. Then, right click on the desktop and when the menu comes up choose "properties" to bring up the display interface. Choose the "background" tab and then choose the image that you want displayed on your desktop, either "Twolf...up close and personal", "Wolf Clan Hall" or "Cadet Training". If the CENTER wallpaper box is not selected, do so as it is not necessary to tile a wallpaper of this size. Click ok and your done.
+
+ You may also select from four different "Exit Windows.Wavs". You may use the default sound or open Desktop or Plus! and select "mw1exit.wav",mw2exit.wav" or "mw3exit.wav" as the "Exit Windows Sound". Or go to control panel and select the "sounds" icon and double click on "exit windows sound". Find the "mw1exit.wav",mw2exit.wav" or "mw3exit.wav" on your harddrive and select that for the "exit windows sound". Do the same for the alternate "start windows sounds" that have been included in the theme. The file names for them are, "mw1start.wav","mw2start.wav" and "mw3start.wav" You should see them after you unzip the theme.
+
+Please note: Set up the theme using the default settings and then change the wallpaper or sounds if you wish.
+
+ If you have ANY questions about configuring the alternate wallpaper or the sounds, please do not hesitate to contact me. For that matter, any questions you have about the theme I would be more than willing to answear.
+
+                                                      THANK YOU AND ENJOY!
+                                                              TWOLF
+
+        More "Mechwarrior" at my wbesite: http://www.erols.com/twolf1/
+----------------------------------------------------------------------------------------
+         A special thanks to CHRIS JONES who did my beta testing for me.
+                Thanks also to ACTIVISION for an exellant game.
+          And to Microsoft for without them none of this would not be possible!
+----------------------------------------------------------------------------------------
+                  PROGRAMS USED TO CREATE MECHWARRIOR THEME
+----------------------------------------------------------------------------------------
+MECHWARRIOR2
+MECHWARRIOR2 EXPANSION PACK
+MICROSOFT PLUS
+LVIEWPRO 1.7
+MICROANGELO
+PAINT
+ANIEDIT
+IMAGEDIT
+DOS EDITOR
+WORDPAD
+PAINT SHOP PRO 4.1
+ACDSEE95
+DESKTOP
+----------------------------------------------------------------------------------------
+

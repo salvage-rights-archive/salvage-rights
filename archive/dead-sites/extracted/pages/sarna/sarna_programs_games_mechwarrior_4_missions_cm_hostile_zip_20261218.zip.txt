@@ -1,0 +1,31 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/cm-hostile.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_cm_hostile_zip_20261218.zip
+TITLE: cm-hostile.zip
+
+ZIP archive with 11 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/cm-hostile.dep (13533 bytes)
+  resource/UserMissions/cm-hostile.mw4 (819012 bytes)
+  resource/UserMissions/CM-Hostile.nfo (606 bytes)
+  resource/UserMissions/CM-Hostile.nfx (607 bytes)
+  resource/UserMissions/CM-Hostile.tga (37650 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/cm-hostile.dep (8839 bytes)
+  resource/maps/cm-hostile.mw4 (3056547 bytes)
+  resource/ (0 bytes)
+  CM-Hostile.txt (1109 bytes)
+
+--- Preview: CM-Hostile.txt ---
+Welcome to Mars colony, this area has been in hostile fighting for years. Your Alies are not to be trusted as they could be rebels in hiding. Rebel raids have been known to happen in this colony from time to time. So be on your guard. Also keep an eye out for other agressers as well. This is still a newly establish colony and this fighting has already destoryed a few buildings. But we are still trying to make this Mars Colony are home away from home. Try to keep destruction down to a minumum, and carefull of shooting buildings and fuel tanks!! Building materials and Fuel are in short supply here. You have your orders now move out, Mechwarrior !!
+Commander Karver, Star League Mars division , out
+
+
+
+To install this map:
+This is a standard zip map file and contains subfolders within the zip.
+Unzip this file to a seperate directroy. The Copy files from the subfolders
+Copy files located in CM-Hostile/resource/maps into your MW4 resource/maps folder
+Copy files located in CM-Hostile/resource/usermissions to your MW4 resource/usermissions
+An Nfx file is also included for Black Knight play
+

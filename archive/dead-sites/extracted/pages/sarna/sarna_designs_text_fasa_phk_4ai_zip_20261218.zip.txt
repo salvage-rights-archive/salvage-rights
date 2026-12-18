@@ -1,0 +1,69 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/phk-4ai.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_phk_4ai_zip_20261218.zip
+TITLE: phk-4ai.zip
+
+ZIP archive with 1 entries:
+  phk-4ai.txt (1547 bytes)
+
+--- Preview: phk-4ai.txt ---
+___PHK-4AI___________________________PHEONIX_HAWK_______________________
+
+
+
+TONNAGE:							45
+
+INTERNAL STRUCTURE:		endo steel			 2.25
+
+ENGINE:				270 XL				 7.25
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	6
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			152 				 9.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		14		21/6
+	Rt/Lt TORSO		11		17/5
+	Rt/Lt ARM		 7		14
+	Rt/Lt LEG		11		22
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RA		2		 5.0
+ER Large Laser			RA		2		 5.0
+9 * Machine Guns		RT		7		 3.5
+9 * Machine Guns		LT		7		 3.5
+AMMO (MG) 200			 H		1		 1.0
+Jump Jets			CT		2		 1.0
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+
+						*No Left Hand Actuator*
+
+
+	Perhaps the pinnicle of "can opener" or "vulture" technology.  
+Orriginally called the AI version for Anti-Infantry because of the 
+incredible number of poor mud pounders it could turn into hamburger in 
+a single salvo.  Entire companies can vanish in seconds.  This mech also 
+has the ability to close at will and anyone who doesn't shiver at the 
+thought of 18 Machine Guns on its rear quarter lacks an imagination.  
+Those ER Large Lasers have the potential to cut huge holes into the rear 
+armor of most mechs and then the lead slugs will play havok with a mech's 
+iternals.  It is rather depressing when your mech is killed because a 
+critical transfers all the way from the arm and destroys your gyro.  It
+has happened.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

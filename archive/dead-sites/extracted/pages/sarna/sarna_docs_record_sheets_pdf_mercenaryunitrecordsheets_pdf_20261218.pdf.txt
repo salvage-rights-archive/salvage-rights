@@ -1,0 +1,563 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/mercenaryunitrecordsheets.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_mercenaryunitrecordsheets_pdf_20261218.pdf
+TITLE: mercenaryunitrecordsheets.pdf
+
+MERCENARY FORCE
+                       CREATION SHEET
+
+STEP 1: CREATE A LEADER
+
+Check all that apply and add the listed bonuses. Tour of Duty repeat multipliers (CBT:RPG Life Path/Fast Generation Experience Bonuses) apply to all mod-
+ifiers gained per Tour of Duty repeat (to a maximum of three passes). Rows that show an asterisk (*) in a modifier column add +1 to any modifier column
+where the asterisk appears for that Life Path, Origin, Experience, Attribute, Skill or Trait only. The player chooses the column that receives this bonus.
+
+LIFE PATH/ORIGIN BONUSES               (CBT:RPG  COMMANDERS                        ONLY )
+                                                                                              Personnel
+       Life Path/Origin                                          Same                                    Modifiers                          Point Pool Modifiers
+       Clan Origins                                                -1                                      Sup
+       Inner Sphere Origins                                         0              Comp Dist                -1      Med  Admin          Exp Tech Mass Cash
+       Periphery Origins                                           +1                                        0       -1     0
+       Nobility                                                   +1*              -1  -1                   +1        0     0           +1  +2  0                 -3
+       Academy Path (Incomplete)                                   -1                                        *       +1     0
+       Academy Path (Complete)                                      0              0   0                     0        *     +1          0   0   0                 0
+       Officer Candidate School                                    +1                                        0        0     0
+       Paramilitary Service                                         0              +1  +1                    0        0     0           0   -2  0                 -2
+       Training Battalion                                          +1                                        0        0     0
+       Tour of Duty (x 1) (x 2) (x 3)                              +1              *   *                     0        0     +1          0   0   0                 +2
+       Covert Ops (1st pass)                                        *                                       +1        0     0
+       Covert Ops (2nd pass)                                        *              0   +1                    *        0     0           -1  0   0                 -1
+                                                                                                             *        *     0
+                                                                                   +1  0                              *     0           0   0   0                 0
+
+                                                                                   0   0                                                0   0   0                 0
+
+                                                                                   +1  0                                                +1  0   0                 0
+
+                                                                                   0   0                                                +1  0   +1                0
+
+                                                                                   0   0                                                +1  +1  0                 0
+
+                                                                                   *   *                                                +2  +1  -2                0
+
+                                                                                   *   *                                                +2  +1  -2                0
+
+TOTAL
+
+TRAINING/ORIGIN/EXPERIENCE BONUSES (FAST GENERATION COMMANDERS ONLY)
+
+                                       Base Age                                        Personnel Modifiers                                  Point Pool Modifiers
+
+Highest Training                       (and P/G TNs)   Same Comp Dist Sup Med                                            Admin          Exp Tech Mass Cash
+                                                                                                                            +1
+Family Trained (Nobility)              18 (7/6)        +1*                         *   *                 *          *       0           0   0   0                 +2
+                                                                                                                            0
+Academy/Clan Dropout                   18 (6/5)        -1                          0   +1                0          0       0           -1  0   0                 0
+                                                                                                                            0
+Academy/Clan Graduate                  20 (5/4)        0                           +1  0                 0          0                   0   0   0                 0
+
+Academy Honors Graduate                22 (4/4)        +1                          +1  0                 0          0                   +1  0   0                 0
+
+Clan Graduate w/ 2+ Kills              20 (4/3)        0                           0   0                 0          0                   0   +1  0                 0
+
+Origins/Experience                             Age     Same Comp Dist Sup Med Admin                                                     Exp Tech Mass Cash
+Clan Origins                           (and P/G Mods)
+Periphery Origins                                      -1                          -1  -1                -1         -1   -1             +1  +2  0                 -3
+Covert Ops (1st pass)                      -2 (-1/-1)
+Covert Ops (2nd pass)                      +1 (+1/+0)  +1                          +1  +1                +1         +1   0              0   -2  0                 -1
+Training Battalion                         +4 (-1/-1)
+Tour of Duty (x 1) (x 2) (x 3)             +4 (-1/-1)  *                           *   *                 *          *    0              +2  +1  -2                0
+                                           +2 (+0/+0)
+                                           +2 (-1/-1)  *                           *   *                 *          *    0              +2  +1  -2                0
+
+                                                       +1                          0   0                 0          0    0              +1  0   +1                0
+
+                                                       +1                          0   0                 +1         0    0              +1  +1  0                 0
+
+TOTAL
+
+ATTRIBUTE/TRAIT/SKILL BONUSES              (ALL  COMMANDERS)
+
+      Attribute/Trait/Skill                                                            Personnel         Modifiers                          Point Pool Modifiers
+      Bad Reputation                                                                                       Sup
+      Brave                                            Same Comp Dist                                       -1      Med  Admin          Exp Tech Mass Cash
+      Combat Paralysis                                                                                       0       -1     -1
+      Combat Sense                                     -1                          -1  -1                    0       +1     0           0   0   0                 0
+      Contact                                                                                                0        0     0
+      Enemy                                            +1                          0   0                     *        0     0           +1  0   0                 0
+      Good Reputation                                                                                       -1        *      *
+      Land Grant                                       0                           0   0                     *       -1     -1          -2  0   0                 0
+      Madness                                                                                               +1        *      *
+      Property                                         0                           0   0                    -2        0     +1          +2  0   0                 0
+      Timid                                                                                                 +1       -2     -2
+      Title                                            0                           0   0                     0        0     +1          0   +1  +1                +1
+      Unlucky                                                                                               +1        0     0
+      Wealth                                           0                           0   0                    -1        0     0           0   0   0                 0
+      Well-Connected                                                                                        +1       -1     -1
+      CHA 3 or less                                    *                           *   *                     *        0     +1          0   0   0                 0
+      SOC 3 or less                                                                                         -1        *      *
+      CHA 7 or more                                    0                           0   0                    -1       -1     -1          0   +1  +2                +1
+      SOC 7 or more                                                                                         +1       -1     -1
+      Administration Skill (+3 or higher)              -1                          -1  -1                   +1       +1     +1          0   0   0                 0
+      Leadership Skill (+3 or higher)                                                                       +1       +1     +1
+      Negotiation Skill (+3 or higher)                 0                           0   0                     0        0     +1          0   +1  +2                +1
+      Scrounge Skill (+3 or higher)                                                                          *        0     0
+                                                       0                           0   0                    +1        *      *          -1  0   0                 0
+                                                                                                                      0     0
+                                                       0                           0   0                                                0   0   +1                +1
+
+                                                       -1                          -1  -1                                               -2  -1  0                 -1
+
+                                                       0                           0   0                                                0   +1  +2                +1
+
+                                                       0                           0   0                                                0   +1  +1                +1
+
+                                                       0                           0   0                                                -1  0   0                 0
+
+                                                       0                           0   0                                                -1  0   0                 0
+
+                                                       0                           0   0                                                +1  0   0                 0
+
+                                                       0                           0   0                                                +1  0   0                 0
+
+                                                       0                           0   0                                                0   0   0                 +1
+
+                                                       *                           *   *                                                +1  0   0                 0
+
+                                                       0                           0   0                                                0   0   0                 +1
+
+                                                       0                           0   0                                                0   +1  0                 +1
+
+FINAL TOTALS
+COMMANDER'S INFORMATION
+
+RANK/NAME:                 years                   Tactics: +                                       ROLE:           Administration: +
+CMDR'S FINAL AGE:             /                  Strategy: +                           Leadership: +                    Negotiation: +
+CMDR'S CBT P/G SCORES:
+                                                                                        Scrounge: +
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.
+
+
+                    MERCENARY FORCE
+                     CREATION SHEET 2
+
+STEP 2: RUNNING THE PATHS
+
+Check the appropriate hiring hall(s) used (if any). If more than one hall is used during the creation process, subtract 2 points from
+Cash per switch and reduce all modifiers awarded by the second and subsequent halls to half (rounding down). Note the total of all
+modifiers on the Total line.
+
+HIRING HALL                                                                            Personnel  Modifiers                  Point Pool Modifiers
+                                                                                                    Sup
+       Hiring Hall World (Location)                Same                            Comp Dist         -1      Med  Admin  Exp Tech Mass Cash
+       Antallos/Port Krin (Periphery)                 0                                              +1        0     0
+       Arc-Royal (Lyran Alliance)                    +1                            +1  +2            +1       +1     0   -2  -2  +1                0
+       Astrokaszy (Periphery)                         0                                              +1        0     0
+       Fletcher (Chaos March)                        +1                            +1  0              0        0     0   +2  +1  -2                -1
+       Galatea (Lyran Alliance)                      +2                                              +1        0     0
+       Heroditus (Periphery)                          0                            +2  +3            +2       +2     0   -1  -1  -1                0
+       Northwind (Chaos March)                       +1                                              +1        0     0
+       Outreach (Chaos March)                        +2                            +1  0             +2        0     0   -1  -1  +2                0
+       Solaris VII (Lyran Alliance)                  +2                                               0       +1     0
+       Westerhand (Capellan Confederation)           +1                            +1  0                       0     0   0   -1  +1                -1
+
+TOTAL                                                                              +2  +2                                0   -1  +1                -1
+
+                                                                                   +2  0                                 +1  +1  0                 -1
+
+                                                                                   +2  +1                                +2  +2  0                 -3
+
+                                                                                   +1  0                                 +1  -1  -1                -2
+
+                                                                                   +1  0                                 -1  -1  -1                0
+
+PATHS RUN
+List path names, event rolls and all applicable modifiers based on the rules for Running the Paths (beginning on p. 141). Use addition-
+al sheets as necessary. The Recruiting Path may only be run twice consecutively at any time (though it can be repeated after taking a
+Combat Experience path). Combat Experience event rolls subtract 1 for every two repeats taken. Note the total of all modifiers on the
+Total line. Account for any events where Cash Points were burned on a reroll by subtracting 1 from the Cash Pool modifiers.
+
+                                            Event                                      Personnel Modifiers                   Point Pool Modifiers
+                                                                                                                         Exp Tech Mass Cash
+Path Name                                   Roll Same Comp Dist Sup Med Admin
+
+TOTAL TIME:        TOTAL MODS:
+
+IDENTIFYING FORCES AND OBTAINING TRANSPORT
+Use the Form SR 3070 (Mercenary Force Roster) to keep track of the names, types, tech and experience levels of all units generated,
+as well as maintenance costs and type. Note rules for exchanged unit types, including warriors and non-combat personnel (p. 145).
+Also note all Pool points used to modify roll results on the Total line below, whether from normal modifications or by burning cash. For
+attempts to obtain transport, add the Cash Points used to the total.
+
+                                                   Same Comp Dist Sup Med Admin                                          Exp Tech Mass Cash
+
+Total Points Used
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.
+
+
+                 FORM SR 3070
+(MERCENARY FORCE ROSTER)
+
+MERCENARY COMMAND (OR SUBCOMMAND) NAME:
+
+COMBAT ASSETS
+
+List all combat assets and applicable ratings, maintenance costs and support staff here. Use additional forms for larger forces.
+
+Unit Designation               Rank, Name      Unit                                 Exp.   Skill   Tech           Maintenance          Tech/Mechanic
+                          (Warrior/Unit Cmdr)  Type                                Rating  TNs    Rating    Cost/Man-Hours/Type         (Man-Hours)
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+                                                                                           /                /             /                    (      )
+
+Mercenary Statistics:                   Dragoons Points                            Additional Information:
+                                      =
+Completed Missions:                   =                                            Total Force Support Costs (C-bills):
+                                      =
+Tech Support Generated:            %  =                                            Total Tech Support Required/Provided:                    /
+                                      =
+Med. Support Generated:            %  =                                            Total Med. Support Required/Provided:                    /
+                                      =
+Admin. Support Generated:          %  =                                            Total Admin. Support Required/Provided:                  /
+                                      =
+Transport Capacity:                %  =                                            DropShips (note auxiliaries with an asterisk [*]):
+                                      =
+JumpShip Capable? [ Y ] / [ N ]       =
+                                      =
+Commander Rating:
+
+Force Experience (Avg.):                                                           JumpShips(note auxiliaries with an asterisk [*]):
+
+Level 2/Clan Tech Level:           %
+
+Missions Failed:
+
+Contracts Breached:                                                                Commander's Leadership/Tactics/Negotiation/Scrounge Skills:
+
+Command is in debt? [ Y ] / [ N ]                                                  +              / +              / +                 / +
+
+MRBC registered? [ Y ] / [ N ]                                                     Mercenary Command Hiring Hall:
+
+TOTAL MERCENARY RATING:                                                            Mercenary Command Base World:
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.
+
+
+FORM SR 3070 (EQUIPMENT AND
+             SALVAGE INVENTORY)
+
+MERCENARY COMMAND/SUBCOMMAND:                                                                                    DATE:
+
+Weaponry/Equipment       Quantity    Weaponry/Equipment                              Quantity                 Weaponry/Equipment       Quantity
+ER Large Laser          [IS] [Clan]  Micro Pulse Laser                             [IS] [Clan]                Improved C3 Computer   [IS] [Clan]
+ER Medium Laser                      Flamer                                                                   ECM Suite (Guardian)
+ER Small Laser                       Heavy Large Laser                                                        TAG
+ER Micro Laser                       Heavy Medium Laser                                                       Light TAG
+ER PPC                               Heavy Small Laser
+Large Laser                          Anti-Personnel Pod
+Medium Laser                         Artemis IV FCS
+Small Laser                          Active Probe (Beagle)
+PPC                                  Light Active Probe
+Large Pulse Laser                    CASE
+Medium Pulse Laser                   C3 Computer (Master)
+Small Pulse Laser                    C3 Slave
+
+Weaponry or Equipment    Quantity       Ammo                                       Weaponry or Equipment                 Quantity       Ammo
+Anti-Missile System     [IS] [Clan]  (shots/type)                                  Streak SRM 4                        [IS] [Clan]   (shots/type)
+Autocannon/2                                                                       Streak SRM 6
+Autocannon/5                                                                       Arrow IV System                 Quantity/Tonnage      Notes
+Autocannon/10                                                                      Sniper Artillery Piece              [IS] [Clan]
+Autocannon/20                                                                      Thumper Artillery Piece
+Flamer (Vehicle)                                                                   Long Tom Artillery Piece
+Heavy Gauss Rifle
+Gauss Rifle                                                                        Components
+Light Gauss Rifle                                                                  Cockpit
+LB 2-X Autocannon                                                                  Life Support System
+LB 5-X Autocannon                                                                  Sensors
+LB 10-X Autocannon                                                                 Upper Arm ('Mech only)
+LB 20-X Autocannon                                                                 Lower Arm ('Mech only)
+Light Machine Gun                                                                  Hand ('Mech only)
+Machine Gun                                                                        Upper Leg ('Mech only)
+Heavy Machine Gun                                                                  Lower Leg ('Mech only)
+Rotary Autocannon/2                                                                Foot ('Mech only)
+Rotary Autocannon/5                                                                Jump Jets
+Ultra Autocannon/2                                                                 Heat Sink (Single)
+Ultra Autocannon/5                                                                 Heat Sink (Double)
+Ultra Autocannon/10
+Ultra Autocannon/20                                                                Components                      Total Points      Notes
+Improved Narc Launcher
+Narc Missile Beacon                                                                Standard Armor (points)
+ATM 3
+ATM 6                                                                              F.F. Armor (IS, points)
+ATM 9
+ATM 12                                                                             F.F. Armor (Clan, points)
+LRM 5
+LRM 10                                                                             Stealth Armor (IS, points)
+LRM 15
+LRM 20                                                                             Standard Int. Struct. (points)
+MRM 10
+MRM 20                                                                             Endo Steel Int. Struct. (IS)
+MRM 30
+MRM 40                                                                             Endo Steel Int. Struct. (Clan)
+Rocket Launcher 10
+Rocket Launcher 15                                                                                                 Number and
+Rocket Launcher 20
+SRM 2                                                                              Other Weapons/Equipment Tech Base                 Notes
+SRM 4
+SRM 6                                                                              (Including Engines, Gyros, Targeting Computers, Hatchets, Swords,
+Streak SRM 2
+                                                                                   MASC,Vechicle Lift/Drive and Control Equipment, and so on)
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.
+
+
+     FORM SR 3070 (MERCENARY
+PERSONNEL AND SALARY SHEET)
+
+MERCENARY COMMAND/SUBCOMMAND:                                                                  DATE:
+
+List all staff, including warriors, support members and vessel crews for DropShips and JumpShips owned by the mercenary com-
+mand, and compute salaries based on the rules found in Force Creation (p. 148). Use additional sheets as needed, or combine
+infantry squads/vehicle crews to save space (adjusting salaries accordingly).
+
+      COMBAT PERSONNEL                                                                   NON-COMBAT PERSONNEL
+
+Name  Role              Salary                                                     Name  Role  Salary          Man-Hours
+
+TOTAL FORCE SALARY (Base Monthly Contract):
+
+BASE OVERHEAD (Total Force Salary x 0.05):
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.
+
+
+MERCENARY CONTRACT WORKSHEET
+
+GENERAL INFORMATION                                                                            Hiring Hall, World:
+                                                                                               Employer:
+Contract Date:                                                                             ) Employer Negotiator (TN):
+
+Mercenary Command Name:
+
+Mercenary Negotiator (TN):                                                         (+                                                               (+  )
+
+Freelance Negotiator Fee:                     C-bills
+
+Mercenary Rating (Value):          (          )                                                                                           Base BP:
+
+Negotiator Skill TN Modifier: [(Mercenary)       - (Employer)                              ] (x 10% BP)                           BP Modifier:
+
+Galatea or Outreach (MRBC) Hiring Hall                                                     Other Hiring Hall (-5% BP)             BP Modifier:
+
+Mercenary Command not in debt (War Chest > 0 C-bills)                                      Command in debt (-10% BP)              BP Modifier:
+
+Two-player negotiation (gamemastered)                                                      One-player negotiation (-10% BP) BP Modifier:
+
+                                                                                                                            Final BP Pool:
+
+CONTRACT NEGOTIATION
+
+                               Starting                Mercenary                           Employer        Final                          BP Cost/
+                                                                                            Counter      Position                           Value
+                               Position                Negotiation
+
+Contract Type:                                                                         --  --                           --                    --
+(non-negotiable)
+
+Base Contract Length:
+
+Mercenary seizes agenda (-               BP)     Mercenary: -5 BP per month increased/decreased, max +/- 3 months
+                                                       +10 BP to delete emergency escape clause.
+Employer seizes agenda (+             BP)
+                                                 Employer: +10 BP per month increased/decreased, max +/- 3 months
+      Contract extensions (3 standard)           -10 BP per extension clause deleted (if mercenary seeks shorter term), max -3.
+                                                 -10 BP per extension clause added (if mercenary seeks longer term), max +3.
+
+Base Pay Multiplier:
+
+Veteran (or better) Mercenary Human Resources Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-               BP)     Mercenary: -5 BP per +0.1 multiplier, +2 BP per -0.1 multiplier (max +/- 1.0)
+
+Employer seizes agenda (+             BP)        Employer: -5 BP per +0.2 multiplier, +4 BP per -0.1 multiplier (max +/- 1.0)
+
+Command Rights:
+
+Veteran (or better) Mercenary Command Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-               BP)
+
+                  Employer Offers                                                          Mercenary Counter (BP)
+
+                  Independent                                                                            Liaison (+10)
+
+                      Liaison                                                              Independent (-20)
+
+                      House                                                                Independent (-30), Liaison (-10), Integrated (+5)
+
+                      Integrated                                                           Independent (-40), Liaison (-20), House (-10)
+
+Employer seizes agenda (+             BP) Employer: -10 BP to decrease level (one-level drop, House/Liaison Command only)
+
+                                                 +8 BP to increase level (one-level increase, Independent/House Command only)
+
+Overhead Compensation:                 BP)       Mercenary: -5 BP per level from none, to half, to full
+       Mercenary seizes agenda (-     BP)        +2 BP per level from full, to half, to none
+                                                 Employer: -2 BP per level from none, to half, to full
+       Employer seizes agenda (+
+
+Salvage Rights:
+
+Veteran (or better) Mercenary Logistical Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-               BP)     Mercenary: Add BP as shown below for changing salvage rights type.
+
+                                                 -5 BP to increase Exchange/Shared by 5%, +3 to decrease by 5%
+
+Employer Offers                    Mercenary Counter (BP)                                                Employer Take-Back (BP)
+
+Full                   Exchange (+40), Shared (+45), None (+70)                            Exchange (+30), Shared (+34), None (+53)
+
+Shared                      Exchange (-5), Full (-45), None (+25)                                        None (+19)
+
+Exchange                    Shared (+5), Full (-40), None (+30)                                          Shared (+3), None (+23)
+
+None                       Exchange (-30), Shared (-25), Full (-70)                                                     --
+
+Employer seizes agenda (+             BP) Employer: Subtract half BP (round normally) above for changing salvage rights type.
+
+                                                 -3 BP to increase Exchange/Shared by 5%, +2 BP to decrease by 5%
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.
+
+
+MERCENARY CONTRACT WORKSHEET
+                             CONTINUED
+
+                   Starting                  Mercenary                             Employer    Final                    BP Cost/
+                   Position                  Negotiation                            Counter  Position                     Value
+
+Support Rights:
+
+Veteran (or better) Mercenary Administrator (any type not employed elsewhere, +5 BP for this item only)
+
+Mercenary seizes agenda (-        BP)        Mercenary: Add BP as shown below for changing support rights type.
+
+                                             -5 BP to increase Straight/Battle Loss by 5%, -3 BP to increase both by 5%
+
+                                             +3 BP to decrease Straight/Battle Loss by 5%, +3 BP to decrease both by 5%
+
+Employer Offers             Mercenary Counter (BP)                                           Employer Take-Back (BP)
+
+Both               Battle Loss (+25), Straight (+35), None (+45)                   Battle Loss (+19), Straight (+26), None (+34)
+
+Battle Loss        Both (-25), Straight (+10), None (+20)                                    Straight (+8), None (+15)
+
+Straight           Both (-35), Battle Loss (-10), None (+10)                                 None (+8)
+
+None               Both (-45), Battle Loss (-20), Straight (-10)                             --
+
+Employer seizes agenda (+         BP)        Employer: Subtract half BP above for changing support rights type.
+
+                                             -3 BP to increase Straight/Battle Loss by 5%, -2 BP to increase both by 5%
+
+                                             +2 BP to decrease Straight/Battle Loss by 5%, +1 BP to decrease both by 5%
+
+Transport Rights:
+
+Veteran (or better) Mercenary Transport Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-        BP)        Mercenary: Add BP as shown below for changing transport rights type.
+
+                                             -5 BP to increase Partial by 3%, -2 BP to decrease by 3%
+
+Employer Offers             Mercenary Counter (BP)                                 Employer Take-Back (BP)
+
+Full                        Partial (+30), None (+50)                              Partial (+23), None (+38)
+
+Partial                    Full (-30 BP), None (+20 BP)                                      None (+15)
+
+None               Full (-50 BP), Partial (-20 BP)                                           --
+
+Employer seizes agenda (+         BP)        Employer: Subtract half BP above for changing support rights type.
+
+                                             -3 BP to increase Partial by 3%, +2 BP to decrease by 3%
+
+Renegotiations :
+       Renegotiations. (Note that renegotiating any point doubles the BP costs, but not the value of any concessions.)
+       No renegotiations. Contract terms accepted as currently negotiated.
+
+FINAL CONTRACT TERMS:
+
+Contract Payment (Base Monthly Salary x Base Pay Multiplier x Contract Length)               =                                    C-bills
+                                                                                                                                  C-bills
+Contract Support Payment (Monthly Support Cost x Straight Support % x Contract Length)       =                                    C-bills
+                                                                                                                                  C-bills
+Contract Transport Payment ([Owned Vessel Costs, p. 170] x Transport %)                      =
+
+                                                                                   Total payment due from employer:
+
+MRBC Handling Fee (Contracts negotiated through Outreach or Galatea only)                    =                                    C-bills
+                                                                                                                                  C-bills
+Contract Overhead (Contract Monthly Payment x 0.05, x 0.025 if half-paid, or x 0 if fully paid) =                                 C-bills
+
+                                                                                   Total Pre-Mission Costs:                       C-bills
+
+Sign-on Bonus (Total Payment Due x [BP/2]%)                                                  =                                    C-bills
+
+Final Total Contract Payment Due                                                                                                  C-bills
+
+(Total Payment Due - Total Pre-Mission Costs + Sign-on Bonus)                                =                                    C-bills
+
+Advance: Up to 25% of Final Total Contract Payment (MRBC-handled contracts only)             =
+
+Estimated Transport Fees (Sum of owned and chartered transports, plus jumps and "hazard pay")=
+
+�2003 WizKids, LLC. All rights reserved. Permission to photocpy for personal use.

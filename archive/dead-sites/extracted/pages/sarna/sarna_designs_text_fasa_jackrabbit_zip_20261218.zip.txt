@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/jackrabbit.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_jackrabbit_zip_20261218.zip
+TITLE: jackrabbit.zip
+
+ZIP archive with 1 entries:
+  jackrabbit.txt (365 bytes)
+
+--- Preview: jackrabbit.txt ---
+Jackrabbit
+
+JRB-X
+25 tons
+6/9/0
+
+armor fact:  40
+H:	4
+CT:	6/4
+R/LT:	5/2
+R/LA:	3
+R/LL:	4
+Ht. Sinks:	10
+
+AC/2 (RT)
+ ammo (RT)
+Streak SRM-2 (LT)
+ ammo (LT)
+
+This is a design built 2 years before the Amaris coup.  500 were built,
+but few survive.  The Comstar Nexus (25 tons, ML MPL MPL SL SL) was based
+on this design.  See the Comstar book for dxetails under Nexus.
+
+

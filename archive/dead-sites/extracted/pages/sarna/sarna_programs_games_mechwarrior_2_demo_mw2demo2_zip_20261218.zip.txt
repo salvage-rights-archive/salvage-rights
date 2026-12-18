@@ -1,0 +1,361 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2/demo/mw2demo2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_demo_mw2demo2_zip_20261218.zip
+TITLE: mw2demo2.zip
+
+ZIP archive with 12 entries:
+  INSTALL.EXE (93639 bytes)
+  DRIVERS.RED (94015 bytes)
+  ITXT.ENG (8208 bytes)
+  INSTALL.DAT (15754 bytes)
+  DISK.ID (48 bytes)
+  READ.ME (12729 bytes)
+  MW2DEMO.RED (1125756 bytes)
+  CONFIG.MW2 (312 bytes)
+  AUTOEXEC.MW2 (374 bytes)
+  MWCONFIG.BAT (1089 bytes)
+  MWCON.BAT (580 bytes)
+  mw2demo2.txt (13165 bytes)
+
+--- Preview: INSTALL.DAT ---
+@DefineProject
+	@Name="Mechwarrior 2: Demo Disk Ver 2"
+	@Version="2.00"
+	@OutDrive=C
+	@Subdir="\\MW2DEMO"
+	@InDiskBell=1
+@EndProject
+
+@ChDrive @InDrive
+// @ChDir "@InDir"
+
+@DefineVars
+	@Integer @Pass =((!@Exists("@InDrive:\\DISK.ID"))*2)
+@EndVars
+
+@SetOption(1)   
+@TextFile="ITXT.eng"
+
+@DefineVars
+	@Integer @ExtraMem =(@EMMTotal)
+	@QString @MADECmd ="MADE"
+	@QString @FileBase ="DRIVERS"
+	@QString @MW2Base ="MW2DEMO"
+	@Integer @PRJM =3 //3MEG for demo
+	@Integer @OtherM =0
+	@QString @Args =""
+	@Drive   @CDDrive =@InDrive     // CD-ROM drive, if any
+	@Integer @CDDriveI =@Eval(@CDDrive-A)   // (0=A, ..., 26=Z)
+	@QString @OutDir =""
+	@QString @ST0  =@Text("None")
+	@QString @SF0  ="NUL"
+	@QString @ST1  ="Creative Labs SoundBlaster"
+	@QString @SF1  ="SBLASTER"
+	@QString @ST2  ="@ST1 Pro"
+	@QString @SF2  ="SBPRO"
+	@QString @ST3  =@Text("SBclone")
+	@QString @SF3  ="SBCLONE"
+	@QString @ST4  ="Disney SoundSource"
+	@QString @SF4  ="SOURCE"
+	@QString @ST5  ="Tandy SL/TL & Sensation"
+	@QString @SF5  ="TANSLTL"
+	@QString @ST6  ="ProAudio Spectrum"
+	@QString @SF6  ="PAUDIO"
+	@QString @ST7  ="@ST6 16"
+	@QString @SF7  ="PAS16"
+	@QString @ST8  ="Covox Speech Thing"
+	@QString @SF8  ="CVXSND"
+	@QString @ST9  ="Windows Sound System" 
+	@QString @SF9  ="SNDSYS"
+	@QString @ST10 ="@ST1 16"
+	@QString @SF10 =@SF2
+	@QString @ST11 ="Logitech SoundMan"
+	@QString @SF11 =@SF7
+	@QString @ST12 ="Advanced Gravis UltraSound"
+	@QString @SF12 ="GF166"
+	@QString @ST13 =@Text("AdLibG")
+	@QString @SF13 ="ADLIBG"
+	@QString @ST14  ="LifeSize Enhancer"
+	@QString @SF14  ="LSIZE"
+	@QString @SndDrvs ="@SF0=@ST0:@SF1=@ST1:@SF2=@ST2:@SF3=@ST3:@SF4=@ST4:@SF5=@ST5:@SF6=@ST6:@SF7=@ST7:@SF8=@ST8:@SF9=@ST9:@SF10=@ST10:@SF11=@ST11:@SF12=@ST12:@SF13=@ST13:@SF14=@ST14"
+	@QString @SndDrv =""
+	@Integer @SndDrvI =0
+	@QString @MT0 =@Text("None")
+	@QString @MF0 ="NUL"
+	@QString @MT1 =@Text("AdLib")
+	@QString @MF1 ="ADLIB"
+	@QString @MT2 =@ST13
+	@QString @MF2 =@SF13
+	@QString @MT3 =@ST1
+	@QString @MF3 =@MF1
+	@QString @MT4 =@ST2
+	@QString @MF4 =@MF1
+	@QString @MT5 =@Text("PCspkr")
+	@QString @MF5 ="PCSPKR"
+	@QString @MT6 ="Roland LAPC-I synthesizer"
+	@QString @MF6 ="MT32MPU"
+	@QString @MT7 ="Roland MPU-401 MIDI"
+	@QString @MF7 =@MF6
+	@QString @MT8 ="Roland MT-32 synthesizer"
+	@QString @MF8 =@MF6
+	@QString @MT9 =@ST10
+	@QString @MF9 =@MF1
+	@QString @MT10 =@ST12
+	@QString @MF10 ="GF1MIDI"
+	@QString @MT11 =@ST6
+	@QString @MF11 =@MF1
+	@QString @MT12 =@ST3
+	@QString @MF12 =@MF1
+	@QString @MT13 =@ST11
+	@QString @MF13 =@MF1
+	@QString @MT14 ="@ST10 MIDI"
+	@QString @MF14 ="SB16MPU"
+	@QString @MusDrvs ="@MF0=@MT0:@MF1=@MT1:@MF2=@MT2:@MF3=@MT3:@MF4=@MT4:@MF5=@MT5:@MF6=@MT6:@MF7=@MT7:@MF8=@MT8:@MF9=@MT9:@MF10=@MT10:@MF11=@MT11:@MF12=@MT12:@MF13=@MT13:@MF14=@MT14"
+	@QString @MusDrv =""
+	@Integer @MusDrvI =0
+	@Integer @IOAddr =0
+	@QString @IOAddrQS =""
+	@Integer @IRQ =0
+	@QString @IRQQS =""
+	@Integer @DMA =0
+	@QString @DMAQS =""
+	@QString @LH =""
+	@Integer @TmpI1 =0
+	@Integer @TmpI2 =0
+	@Integer @TmpI3 =0
+	@QString @TmpQS =""
+	@QString @tmpQX =""
+	@Drive   @TmpDr =A
+	@Dir     @TmpDi ="\\"
+	@QString @HexDig ="0123456789ABCDEF0123456789abcdef"
+	@Integer @JustIn =1
+	@Integer @AutoDetect =0
+	@Integer @Joystick
+	@Integer @Mouse
+	@Integer @Cyberman
+	@Integer @FCS
+	@Integer @WCS
+	@Integer @Rudders
+	@Integer @CfgWord
+@EndVars
+
+@Display
+	@MoveCStr(0,54,126,"ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»")
+	@MoveCStr(1,54,126,"º   ACTIVISION   º")
+	@MoveCStr(2,54,126,"ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼")
+	@MoveCStr(3,56,  0,"                  ")
+	@MoveCStr(1,72,0,"  ")
+	@MoveCStr(2,72,0,"  ")
+	@MoveCStr(4,20,95,"ÉÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ»")
+	@MoveCStr(5,20,95,"º  MECHWARRIOR 2  º")
+	@MoveCStr(6,20,95,"ÈÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍÍ¼")
+	@MoveCStr(7,22, 0,"                   ")
+	@MoveCStr(5,39,0,"  ")
+	@MoveCStr(6,39,0,"  ")
+	@Move(8,0)
+	@If (!@Pass) 
+	@Text("HiNew", @Name)
+	@Text("EscCmd")        
+	@Else
+	@Text("HiOld", @Name)
+	@EndIf
+
+	@Pause
+@EndDisplay
+
+@If (@Pass)
+	@OutDrive=@InDrive
+	@Subdir="@GetCWD(@InDrive)"
+	@OutDir="@OutDrive:\\@Subdir"
+	@Goto ChooseConfig
+@EndIf
+
+
+ChooseDest:
+
+@FlushOptions()
+
+@TmpI1=@OtherM 
+@SetOption(61)
+@TmpI1=(@TmpI1+@PRJM) 
+
+@GetOutDrive @LocalWindow(15,40)
+	// @Suppress @InDrive // INSTALL only accepts A-Z after @Suppress
+	@If (!@DirExists("A:")) @Suppress A @EndIf
+	@If (!@DirExists("B:")) @Suppress B @EndIf
+	@Cls
+
+ @Text("ProdDrv?1", @Name)
+
+ @Text("ProdDrv?2", "@TmpI1")
+
+ @Text("ProdDrv?3")
+ @Move(22,0)@Text("SelectCmds")@Move(0,0)
+@EndOutDrive
+
+@GetSubdir @Cls @LocalWindow(9,40)
+	@Prompt=" @Text("Dir?") "
+
+ @Text("ProdDir?", @Name)
+
+ @Text("CreDir")
+@EndSubdir
+
+@OutDir="@OutDrive:\\@Subdir"
+@If (@DirExists(@OutDir))
+	@GetOption @Cls @LocalWindow(11,40)
+ @Text("DirExist", @OutDir) 
+
+ @Text("NowWhat?")
+		@If (@DirExists("@OutDir\\DRIVERS"))
+			@Option 11="@Text("NewCfg")"
+		@EndIf
+		@Option 12="@Text("NewDrvOrDir")"
+		@Option 13="@Text("Overwrite")" 
+		@Option 14="@Text("Abort")" 
+	@EndOption
+	@If     (11[=@Option) @Goto ChooseConfig
+	@ElseIf (12[=@Option) @Goto ChooseDest
+	@ElseIf (14[=@Option) @Exit
+	@EndIf
+@EndIf
+
+@TmpI2=(@DiskFree(@OutDrive)/1000000) 
+@If (@TmpI2<@TmpI1)
+	@GetOption @Cls @LocalWindow(13,40)
+	@Text("NotEnufDisk", @Name, "@TmpI1", "@OutDrive", "@Eval(@TmpI2+1)")
+
+	@Text("NowWhat?")
+	@Option 12="@Text("NewDrv")"
+	@Option 13="@Text("TryToInstall")"
+	@Option 14="@Text("Abort")" 
+	@EndOption
+	
+	@If     (12[=@Option) @Goto ChooseDest
+	@ElseIf (14[=@Option) @Exit
+	@EndIf
+@EndIf
+
+@MkDir(@OutDir)
+
+@DefineDisk @Label="Disk #1"
+	@File INSTALL.EXE
+	@File INSTALL.DAT
+	@File @TextFile
+	@BeginLib @FileBase.RED 
+		@File *.* @Out DRIVERS\*.*
+	@EndLib
+	@BeginLib @MW2Base.RED 
+		@File *.* @Out *.*
+	@EndLib
+	
+	@If (1 && @Exists("@InDrive:.\\READ.ME"))
+		@File READ.ME
+	@EndIf
+@EndDisk
+
+@Commit
+
+@ChDrive @OutDrive
+@ChDir "@Subdir"
+
+ChooseConfig:
+
+@FlushOptions
+@FlushGroups
+
+@TmpQS="@OutDir\\MW2.CFG"
+@Write(@TmpQS, "ab", "")
+@If (@Exists(@TmpQS) && @PeekF(@TmpQS, 0, 2)<2) 
+	//@PeekF(@TmpQS, 32, 1)
+	//@CDDriveI=@PeekF(,, 1)
+	@SetOption(20+@PeekF(,4, 2))
+	@SetOption(40+@PeekF(,2, 2))
+	//@If (@PeekF(,, 1)) @SetGroup(S) @EndIf
+	//@If (@PeekF(,, 1)) @SetGroup(X) @EndIf
+	@IOAddr=@PeekF(,10, 2)
+	@IRQ=@PeekF(,12, 2)
+	@DMA=@PeekF(,14, 2)
+	//@If (@PeekF(,, 1)) @SetGroup(H) @EndIf
+	@TmpQX="@OutDir\\MW2CTRL.CFG"
+	@If (@Exists(@TmpQX)) 
+		@Delete(@TmpQX)
+	@EndIf
+@Else
+	@SetOption(65)
+	@SetGroup(S)
+	@If (@ExtraMem)
+		@SetGroup(X)
+		@SetGroup(H)
+	@EndIf
+@EndIf
+
+
+InputConfig:
+
+@If (!@JustIn)
+	@FlushOptions
+	@GetOption @Cls @LocalWindow(11,40)
+ @Text("Snd?"):
+		@Option 20="@ST0"
+//              @Option 65="@Text("AutoDet")"
+		@Option 21="@ST1"
+		@Option 22="@ST2"
+		@Option 30="@ST10"
+		@Option 23="@ST3"
+//              @Option 20="@ST0"
+//              @Option 33="@ST13"
+//              @Option 34="@ST14"
+	      //@Option 28="@ST8"
+//              @Option 24="@ST4"
+//              @Option 32="@ST12"
+//              @Option 31="@ST11"
+		@Option 26="@ST6"
+		@Option 27="@ST7"
+//              @Option 25="@ST5"
+	@EndOption
+@EndIf
+
+
+@If (65[=@Option)
+	@If (@DetectSoundCard(0))
+		@SetOption(21)
+		@IOAddr=@DetectSoundCard(1)
+		@IRQ=@DetectSoundCard(2)
+		@DMA=@DetectSoundCard(3)
+		@SetOption(43)
+	@Else   // Assume LifeSize
+		@SetOption(20)
+		@ClearOption(65)
+		@SetOption(66)
+	@EndIf
+	@Pass=(@Pass& -2)
+	@AutoDetect = 1
+@EndIf
+
+
+@SndDrvI=0
+L2:
+@If (@SndDrvI+20[!@Option)
+	@SndDrvI =(@SndDrvI+1)
+	@Goto L2
+@EndIf
+
+
+@SndDrv=@StrToken(@SndDrvs, @SndDrvI*2, ":=")
+@SndDrv="DRIVERS\\@SndDrv"
+
+@If (65[!@Option)
+	@IOAddr=@PeekF("@OutDir\\@SndDrv.COM", 262, 2)
+	@IRQ=@PeekF(,, 2)
+	@DMA=@PeekF(,, 2)
+@EndIf
+
+@TmpI1=@IOAddr
+@IOAddrQS=""
+@If (!@TmpI1) @IOAddrQS="0" @EndIf
+IOAD2H:
+	@TmpI2=(@TmpI1 & 15)
+	@TmpI1=(@TmpI1 / 16)
+	@If (@TmpI1 + @TmpI2)
+		@IOAddrQS="@StrMid(@HexDig, @

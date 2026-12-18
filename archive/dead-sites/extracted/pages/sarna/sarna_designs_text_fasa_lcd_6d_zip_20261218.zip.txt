@@ -1,0 +1,65 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/lcd-6d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_lcd_6d_zip_20261218.zip
+TITLE: lcd-6d.zip
+
+ZIP archive with 1 entries:
+  lcd-6d.txt (1708 bytes)
+
+--- Preview: lcd-6d.txt ---
+____________LCT-6D____________________LOCUST_________________________
+
+
+
+TONNAGE:							20
+
+INTERNAL STRUCTURE:		endo steel			 1.0
+
+ENGINE:				160 XL				 3.0
+
+	WALKING MP:	 8(16)
+	RUNNING MP:	12(16)
+	JUMPING MP:	 0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			54 ff				 3.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			3		 9
+	CENTER TORSO		6		9/2
+	Rt/Lt TORSO		5		6/2
+	Rt/Lt ARM		3		 4
+	Rt/Lt LEG		4		 6
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RT		3		 7.0
+MASC				CT		1		 1.0
+
+
+	"Oh Look! There goes another locust... Beware of his POWERFUL
+medium Laser HAW HAW HAW..... Ummmmm where did my arm go and how did that
+Locust hit me from 500 meters?"
+	This conversation actually occured at a game I was in.  Yet
+another sterling example of why long range weapons need to be on light
+mechs.  How many times have you ranted and raved because that warhammer is
+too slow to get its PPCs where you need them?  Well now for less tonnage
+you can have more PPCs and the speed to put them where they will do the
+most good.  For the weight of 1 Awsome you can get 4 Locusts each with a
+PPC and over twice as fast!  They also make great additions to fire lances
+that you are trying to keep the weight down.  This little dear can react
+and outflank almost any enemy and though its armor is light, at the speed
+these things move and the range they operate at, they are some of the most
+difficult targets.  In all reality an opponent would have to stand still
+to fight them and if that occurs the rest of your forces should CLEAN ITS
+CLOCK.  It is a good mech but never leave it unprotected.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

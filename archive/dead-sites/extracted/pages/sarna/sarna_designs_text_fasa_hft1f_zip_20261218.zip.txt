@@ -1,0 +1,290 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hft1f.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hft1f_zip_20261218.zip
+TITLE: hft1f.zip
+
+ZIP archive with 1 entries:
+  hft1f.txt (6156 bytes)
+
+--- Preview: hft1f.txt ---
+
+
+HFT-1F HOTFOOT (Quad)
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass: 75 tons
+
+Chassis: Brigadier 1000F
+
+Power Plant: 300 Vlar XL
+
+Cruising Speed: 40.3 kph
+
+Maximum Speed:  61.4 kph
+
+Jump Jets: None
+
+ Jump Capacity: None
+
+Armour: Durallex Nova with CASE
+
+Armament:
+
+ 1 Defiance Disintegrator LB 10-X Autocannon
+
+ 1 Hovertec Streak SRM-2 Pod
+
+ 1 Magna Fire Star Extended Range Particle Projection Cannon
+
+ 4 Firestorm Flamers
+
+ 2 Magna 400P Medium Pulse Laser
+
+ 4 Magna Mk I Light Lasers
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: Irian Telstar with ECM
+
+Targeting and Tracking System: Federated Hunter Mk II
+
+
+
+MECH DATA
+
+
+
+Type: HFT-1F Hotfoot                                         Tons
+
+Tonnage:                                                      75
+
+Internal Structure:                                          7.5
+
+Engine: 300 Vlar XL                                          9.5
+
+ Walking MPs: 4
+
+ Running MPs: 6
+
+ Jumping MPs: 0
+
+Total Heat Sinks: 12 DHS [24]                                  2
+
+Gyro:                                                          3
+
+Cockpit:                                                       3
+
+Armor Factor:     240                                         15
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          23                35
+
+Rear Center Torso:                            10
+
+      Rt/Lt Torso:          16                22
+
+ Rear Rt/Lt Torso:                             9
+
+  Front Rt/Lt Leg:          16                31
+
+   Rear Rt/Lt Leg:          16                31
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+
+
+LB-X 10/AC        RT    2    10       1-6   7-12 13-18     6     11
+
+Ammo (AC) 20      RT                                       2      2
+
+CASE              RT                                       1     .5
+
+ER PPC            LT   15    10       1-7   8-14 15-23     3      7
+
+Med Pulse Laser    H    4     6       1-2   3-4   5-6      1      2
+
+Med Pulse Laser   LT    4     6       1-2   3-4   5-6      1      2
+
+Guardian ECM      CT                               6       2    1.5
+
+SRM-2 Streak      LT    2   2/m       1-3   4-6   7-9      1    1.5
+
+Ammo (Streak) 50  LT                                       1      1
+
+CASE              LT                                       1     .5
+
+Flamer           FRL    3     2        1     2     3       1      1
+
+Flamer           FLL    3     2        1     2     3       1      1
+
+Flamer           RRL(R) 3     2        1     2     3       1      1
+
+Flamer           RLL(R) 3     2        1     2     3       1      1
+
+Sm Laser         FRL    1     3        1     2     3       1     .5
+
+Sm Laser         FLL    1     3        1     2     3       1     .5
+
+Sm Laser         RRL(R) 1     3        1     2     3       1     .5
+
+Sm Laser         RLL(R) 1     3        1     2     3       1     .5
+
+
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   FRONT LEFT LEG             HEAD                  FRONT RIGHT LEG
+
+
+
+   1 Hip                      1 Life Support        1 Hip
+
+   2 Upper Leg Actuator       2 Sensors             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator       3 Cockpit             3 Lower Leg Actuator
+
+   4 Foot Actuator            4 Med Pulse Laser     4 Foot Actuator
+
+   5 Sm Laser                 5 Sensors             5 Sm Laser
+
+   6 Flamer                   6 Life Support        6 Flamer
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 ER PPC                   1 Engine              1 Ammo (AC) 10
+
+   2  "  "                    2 Engine              2 Ammo (AC) 10
+
+1  3  "  "                 1  3 Engine           1  3 CASE
+
+   4 XL Engine                4 Gyro                4 XL Engine
+
+   5  "   "                   5 Gyro                5  "   "
+
+   6  "   "                   6 Gyro                6  "   "
+
+
+
+   1 SRM-2 Streak             1 Gyro                1 LB 10-X AC
+
+   2 Ammo (SRM-2 Streak) 50   2 Engine              2  "   "   "
+
+2  3 CASE                  2  3 Engine           2  3  "   "   "
+
+   4 Med Pulse Laser          4 Engine              4  "   "   "
+
+   5                          5 Guardian ECM        5  "   "   "
+
+   6                          6    "      "         6  "   "   "
+
+
+
+   REAR LEFT LEG                                    REAR RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Sm Laser                                       5 Sm Laser
+
+   6 Flamer                                         6 Flamer
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO                         OO
+
+SENSOR HITS  OO
+
+
+
+Using the experiance gained with their Goliath Quad 'Mech, Brigadier
+
+Corp. contracted out to have this 100 ton Assualt/Fire Support 'Mech
+
+built and tested.
+
+
+
+Mounting the Defiance Disintegrator LB 10-X AC and a Magna Fire Star
+
+ER PPC for long range work the HFT-1F Hotfoot can cause a lot of
+
+damage to an opposing 'Mech before it can fire a shot in return.  And
+
+with the Guadian ECM suite it means this 'Mech is harder to hit when
+
+the opposing 'Mech does get into range.
+
+
+
+For close-in 'Mech-to-'Mech battles the HFT-1F is armed with the
+
+reilible Hovertec Streak SRM-2 and 2 Magna 400P Medium Pulse Lasers.
+
+For anti-infanty and anti-vechiular work the HFT-1F mounts
+
+4 Firestorm Flamers and 4 Magna Mk I Light Lasers, 2 of each firing
+
+into the rear arc.
+
+
+
+As yet this design has not been field tested but computer simulations
+
+have been promising.
+
+
+
+Variants:
+
+
+
+Non-oficial but there have been rumors of one that drops the ECM in
+
+favor of an Anti-Missile System.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

@@ -1,0 +1,66 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/killer_rabbit.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_killer_rabbit_zip_20261218.zip
+TITLE: killer_rabbit.zip
+
+ZIP archive with 1 entries:
+  killer_rabbit.txt (1759 bytes)
+
+--- Preview: killer_rabbit.txt ---
+                          BattleMech Technical Readout
+
+Killer Rabbit
+
+Mass: 25 tons
+Chassis: Standard
+Power Plant: DAV 50
+Cruising Speed: 21.6 km/h
+Maximum Speed: 32.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #26, by J. Don Lail
+5 points of armor unused, 1.5 tons overweight.
+
+Type: Killer Rabbit
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 25
+
+Equipment                                                Mass
+Internal Structure:                                       2.5
+Engine:                50                                 1.5
+   Walking MP:          2
+   Running MP:          3 
+   Jumping MP:          0
+Heat Sinks:            10                                 0
+Gyro:                                                     1
+Cockpit:                                                  3
+Armor Factor:          35                                 2.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                3
+   Center Torso:             8                5
+   Center Torso (Rear):                       3
+   R/L Torso:                6                4
+   R/L Torso (Rear):                          1
+   R/L Arm:                  4                2
+   R/L Leg:                  6                5
+
+  BV : 162   Cost : 1002918
+Weapons and Ammo          Location   Critical   Heat     Mass
+Autocannon/20               RA/T       8/-8       7      14.0
+@Autocannon/20 (5)            RT         2        0       2.0
+*** ACTUATORS RA RH LA LH 
+*** HS RL1 RL1 LL1 LL1 CT1 CT1 LT1 LT1 
+ 
+*** END
+
+

@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/mekinf13.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_mekinf13_zip_20261218.zip
+TITLE: mekinf13.zip
+
+ZIP archive with 3 entries:
+  MEKINFO.EXE (63456 bytes)
+  MEKINFO.TXT (1517 bytes)
+  FILE_ID.DIZ (262 bytes)
+
+--- Preview: MEKINFO.TXT ---
+
+                         -=- MW2:Mercs MekInfo 1.3 -=-
+             by NdR (ender@annex.com) and Piper (piper@annex.com) 
+                       for NAIS (http://nais.annex.com/)
+
+Whatzit?
+--------
+
+MekInfo prints information on a Mechwarrior 2:Mercenaries .MEK file. 
+Now you can keep track of the mechs in your MEK directory without having
+to use a hex editor to look at them.
+
+HELPFUL TIP:
+
+	Think someone's been using a hacked mech?  Look for .MEK files 
+	that end in ?????PLR.MEK and see if one of them is screwy.  If
+	so, that's likely the hacked mech they were using.
+
+Usage
+-----
+
+Just specify a .MEK file on the command line:
+	MEKINFO ANI00USR.MEK
+
+For a detailed list of criticals and armor, use -C:
+	MEKINFO -C ANI00USR.MEK
+
+(To make that pause every page, use:)
+	MEKINFO -C ANI00USR.MEK | MORE
+
+Files
+-----
+
+	MEKINFO.TXT	This file (the one you're reading)
+	MEKINFO.EXE	MekInfo executable
+
+Feedback
+--------
+
+Do ya like us?  Do ya hate us?  Do ya wanna send us beer?  Come visit
+the NAIS homepage at http://nais.annex.com/ and let us know.
+
+Version History
+---------------
+
+version 1.3 - 2/03/97
+*	Fixed another problem displaying CASE
+
+version 1.2 - 1/03/97
+*	Fixed a problem displaying CASE
+
+version 1.1 - 12/28/96
+*	Added a printout which shows the weight breakdown of the mech
+*	Changed default type of printout to weight breakdown
+*	Criticals printout now shows a mech's walking and running speeds
+
+version 1.0 - 12/14/96
+*	Initial release
+
+

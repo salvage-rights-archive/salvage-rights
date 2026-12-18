@@ -1,0 +1,77 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/as-scoutrun-v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_as_scoutrun_v2_zip_20261218.zip
+TITLE: as-scoutrun-v2.zip
+
+ZIP archive with 6 entries:
+  customrecon.txt (612 bytes)
+  AS-ScoutRun.nfx (1069 bytes)
+  as-scoutrun.mw4 (1925443 bytes)
+  as-scoutrun.dep (13638 bytes)
+  AS-ScoutRun.tga (37650 bytes)
+  README-AS-ScoutRun-v2.txt (1583 bytes)
+
+--- Preview: customrecon.txt ---
+RECON
+Team 1 must scan four navpoints, recon_alpha, recon_bravo, recon_charlie and recon_delta and then reach either extraction_alpha or extraction_beta. Team 2 must prevent the scans and the extraction.
+
+A scan takes one minute, and extraction takes two minutes. At least one 'mech from team 1 must remain within 300m of a navpoint to scan it.
+
+Every minute team 1 is still on the planet, team 2 scores 1000 points plus 1000 points per unscanned navpoint. Team 2 scores 10,000 points for scanning a navpoint and 10,000 points for getting extracted.
+
+The game will end if team 1 is successfully extracted.
+
+--- Preview: README-AS-ScoutRun-v2.txt ---
+Map: AS-ScoutRun
+Author: Ash
+Contact details: ash@alpha-strike.net
+
+Version: 2.0
+
+Date packed: 1st April 2002
+
+Compatibility: Black Knight ONLY
+
+Custom terrain required? NO - Uses MS terrain.
+
+Custom terrain included? NO
+
+Other maps required:
+None
+
+Size: 4x4
+
+Heat Sink Efficiency: 1.0
+
+Gametypes:
+Team Attrition, Team Destruction, Team Abs Attrition. RECON has been integrated with all three - see description below.
+
+Custom Gametypes:
+None.
+
+Supports bots? YES - Note bots will not attempt to complete objectives.
+
+AI included: None.
+
+Installation instructions:
+Unzip all files to \resource\UserMissions of your MW4 installation.
+
+Files installed:
+as-scoutrun.dep
+as-scoutrun.mw4
+AS-ScoutRun.nfx
+AS-ScoutRun.tga
+customrecon.txt
+
+Description:
+Team 1 must scan four navpoints, recon_alpha, recon_bravo, recon_charlie and recon_delta and then reach either extraction_alpha or extraction_beta. Team 2 must prevent the scans and the extraction.
+
+A scan takes one minute, and extraction takes two minutes. At least one 'mech from team 1 must remain within 300m of a navpoint to scan it.
+
+Every minute team 1 is still on the planet, team 2 scores 1000 points plus 1000 points per unscanned navpoint. Team 2 scores 10,000 points for scanning a navpoint and 10,000 points for getting extracted.
+
+The game will end if team 1 is successfully extracted.
+
+-------------------------------------------------------
+
+The author confirms that the files have been checked for viruses before and after packing, and that no viruses were detected: YES

@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3026_revised/3026r_manatee_dropship.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3026_revised_3026r_manatee_dropship_pdf_20261218.pdf
+TITLE: 3026r_manatee_dropship.pdf
+
+MANATEE                                                                             Fuel: 135 tons (5,400)
+                                                                                      Tons/Burn-day: 1.84
+      With the invention of the BattleMech, the face of warfare changed forever. As   Safe Thrust: 4
+effective as this new weapon system was, however, it was only good if you could       Maximum Thrust: 6
+get it to the intended battlefield. The limiting factor for the military planners of  Heat Sinks: 129
+the time was not how many BattleMechs they could build, but how to transport          Structural Integrity: 10
+them from the jump point to the planet's soil. Since they did not have any
+specialized ships, they really had no transportation. This was the first item to be   Armor
+remedied.                                                                                Nose: 80
+                                                                                         Sides: 70
+      The Terran Hegemony Naval Department came up with an idea to take a                Aft: 60
+cargo ship and convert it to a 'Mech hauler. They selected the Manatee for its
+compact size and robust systems. This ship was originally designed to drop on         Cargo                              1 Door
+planets whose atmospheres were less then hospitable. Needless to say, the                Bay 1: Cargo (332 tons)         1 Door
+ships would suit the needs of the ground forces in delivering the 'Mech troops to        Bay 2: 'Mech (1)                1 Door
+the target.                                                                              Bay 3: 'Mech (1)                1 Door
+                                                                                         Bay 4: 'Mech (1)                1 Door
+      Originally, the Manatee was capable of carrying up to 1,000 tons of cargo.         Bay 5: 'Mech (1)
+The ship's cargo bays were all open and located on the same deck. This made it
+easier for the 'Mechs to be serviced and allowed for the massive 'Mech gantries       Life Boats: 0
+that would hold the BattleMechs in transit. The bays were redesigned so that          Escape Pods: 2
+each 'Mech bay had its own bay door. The ship was then armed with energy-             Crew: 2 officers, 2 enlisted / non-rated, 6 gunners, and 6 bay personnel
+based weapons as a way to save on space for 'Mech spare parts and supplies.
+                                                                                      Ammunition: None.
+      The Manatee's first deployment was against Davion forces on Kentares in
+2449. Hegemony 'Mech forces faced the Fourth Avalon Hussars contesting                Notes: Mounts 15 tons of standard armor.
+Davion ownership. Initially the battle went well against the Hussars, with the
+'Mech technology proving its worth. As time went on, however, the delivery            Weapons:                                   Capital Attack Values (Standard)
+vessels were found to be too lightly armed and armored, thus vulnerable to            Arc (Heat) Type                            Short Medium Long Extreme Class
+attack. The Hussars exploited this by shooting down some of the DropShips. Due        Nose (22 Heat)
+to this flaw, the Manatee was discontinued, though it would be the inspiration for                                               3 (26) 1 (8) --  -- Laser
+the Confederate later used by the Star League.                                                       1 Large Laser,
+                                                                                                        2 Medium Lasers          4 (41) 1 (8) --  -- Laser
+MANATEE CLASS DROPSHIP
+                                                                                      FL/FR (62 Heat)                            4 (41) 1 (8) --  -- Laser
+Type: Military Spheroid                                                                              1 Large Laser,
+Use: 'Mech carrier                                                                                      2 Medium Lasers          3 (26) 1 (8) --  -- Laser
+Tech: Inner Sphere
+Introduced: 2449                                                                      AL/AR (62 Heat)
+Mass: 1,900 tons                                                                                     1 Large Laser,
+Battle Value: 2,508                                                                                     2 Medium Lasers
+
+Dimensions                                                                            Aft (22 Heat)
+   Length: 37 meters                                                                                 1 Large Laser,
+   Width: 35 meters                                                                                     2 Medium Lasers
+   Height: 31 meters
+
+108
+
+
+MANATEE
+
+                                                                                                                                                                                                        109

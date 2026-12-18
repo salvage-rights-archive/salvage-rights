@@ -1,0 +1,79 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_thegreatwall_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_thegreatwall_v1_20261218.zip
+TITLE: pa_s_thegreatwall_v1.zip
+
+ZIP archive with 2 entries:
+  GreatWall.dpk (191541 bytes)
+  The Great Wall.txt (2673 bytes)
+
+--- Preview: The Great Wall.txt ---
+Author: Bravo6
+
+E-mail: edpearce@dropshipcommand.com
+
+Title: The Great Wall
+
+Mission Description: This mission combines scouting and coordinated movement to objectives and 
+intense, coordinated combat. There are many ways to find defeat but only a few paths to 
+victory. You must think out each move then act decisively.
+
+
+Planet: Port Arthur  
+ 
+
+Primary objectives:  
+
+1- Destroy the Command Station
+2- Capture Resource Bunkers
+3- Destroy all Enemies in Sector   
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 500000
+                  Drop limit: 625
+                  Tech. Base: IS
+		  Hacks: Timberwolf patch
+		  Difficulty level: Elite / Ace  
+
+
+Briefing:
+
+ This entire sector is dominated by a border defense wall or "The Great Wall" as the locals 
+call it. This wall was originally built thousands of years ago by the indiginous population 
+to prevent roaming barbarians from entering the ancient kingdom. It has a significant place 
+in the history and traditions of the local populace.
+
+Although the original structures had fallen to ruin the Lizard Clan built it's defenses on the 
+sacred ground. This was a calculated move to destroy the morale of the local populace.
+
+Your mission is to send a message of a different sort to the locals and to the Clan. You will 
+eliminate the clan presence in this sector and win the hearts and minds of the people. The local 
+government in exile has given us permission to keep the contents of the resource bunkers.
+
+We will have a small window of opportunity to land a group behind the wall. The majority of 
+your force will have to face the business end of the wall.
+
+ There are two Clan trinaries and assorted armored vehicle patrols. Repair Bays are located in 
+the barracks area, but you may want to bring a refit vehicle.
+
+The Lance inserted behind the lines must have jump jets.
+
+Salvage may provide the ability to obtain artillery or air strikes.
+
+
+
+Author comments: 
+
+Once again I explore the use of separated units. The units will impact on each other's success 
+even when they cannot provide direct supporting fire. This is the most difficult mission 
+I have yet to create. It is possible to win but you must coordinate the movements of all teams 
+to do so. No single group will succede alone.
+
+Timing is very important. In one strategy, the location of patrolling mechs at the time of the 
+initial assault on the wall will heavily impact on the success of the mission.
+
+Nuff said. Have fun! 

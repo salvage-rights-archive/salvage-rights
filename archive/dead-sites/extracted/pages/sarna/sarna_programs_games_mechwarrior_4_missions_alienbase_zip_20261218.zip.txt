@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/alienbase.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_alienbase_zip_20261218.zip
+TITLE: alienbase.zip
+
+ZIP archive with 11 entries:
+  resource/maps/ (0 bytes)
+  resource/maps/alien_base.mw4 (5509812 bytes)
+  resource/maps/alien_base.dep (8787 bytes)
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/alien base.dep (13596 bytes)
+  resource/UserMissions/alien base.mw4 (1189540 bytes)
+  resource/UserMissions/Alien Base.nfo (2399 bytes)
+  resource/UserMissions/Alien Base.nfx (3506 bytes)
+  resource/UserMissions/Alien Base.tga (37650 bytes)
+  resource/Alien Base ReadMe!.txt (358 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/Alien Base ReadMe!.txt ---
+Alien Base
+A map made just for fun.
+Map created by MechTech, email comments to scifiprime@home.com
+Map is a 2x2 and has a heatsink efficiency of 1.2
+
+Attrition, Destruction, Team Att, Team Dest, CTF, KOTH & TKOTH.
+Also Goilaths, Clan vs IS, Absolute Attrition & Team Absolute Attrition.
+
+Just unzip the file directly into you mw4 directory.
+
+Enjoy!

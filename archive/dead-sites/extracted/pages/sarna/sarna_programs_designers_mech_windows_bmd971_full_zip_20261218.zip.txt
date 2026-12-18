@@ -1,0 +1,17 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/bmd971-full.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_bmd971_full_zip_20261218.zip
+TITLE: bmd971-full.zip
+
+ZIP archive with 11 entries:
+  SETUP.ISS (467 bytes)
+  _SETUP.LIB (188155 bytes)
+  _INST32I.EX_ (306666 bytes)
+  _ISDEL.EXE (8192 bytes)
+  SETUP.EXE (47616 bytes)
+  SETUP.INS (145368 bytes)
+  _SETUP.DLL (10752 bytes)
+  SETUP.INI (40 bytes)
+  SETUP.PKG (178 bytes)
+  _SETUP.1 (502715 bytes)
+  DISK1.ID (5 bytes)

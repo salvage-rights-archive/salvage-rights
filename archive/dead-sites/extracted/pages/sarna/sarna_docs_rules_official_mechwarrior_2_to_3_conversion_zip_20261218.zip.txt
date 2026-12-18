@@ -1,0 +1,141 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/official/mechwarrior_2_to_3_conversion.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_official_mechwarrior_2_to_3_conversion_zip_20261218.zip
+TITLE: mechwarrior_2_to_3_conversion.zip
+
+ZIP archive with 1 entries:
+  mechwarrior_2_to_3_conversion.txt (15259 bytes)
+
+--- Preview: mechwarrior_2_to_3_conversion.txt ---
+Guidelines for converting your MechWarrior, Second Edition player characters to MechWarrior, Third Edition 
+Spacer 
+There are two ways to make MechWarrior, Third Edition (MW3) versions of your favorite MechWarrior, Second Edition (MWII) characters. The best way is described in Using the Life Path, while a less fun method (but perhaps quicker and more "accurate") is to make a Direct Conversion. Regardless of the system used, equipment is easy enough to convert. Simply use the MW3 rules for the same equipment, rather than the MWII rules. If there are no rules yet for a particular piece of gear, the gamemaster can base its abilities on a similar item from the Equipment section (MW3, pp. 129 to 157).
+
+We assume that by this point you have already read the new Game Concepts and Character Creation rules (MW3, pp. 13 to 61), so you should have a pretty good idea how the new system works and know what the Attributes, Skills and Traits represent. (If you haven't read that yet, go back and read it now; we'll wait.)
+
+Gamemasters should note that this conversion material is intended to provide guidelines only, not hard-and-fast rules. The goal of converting your players' characters into the new game should be to preserve their abilities and flavor as they make the transition into the new edition. Please feel free to alter these guidelines as you see fit in order to accomplish these goals for your players.
+
+USING THE LIFE PATH
+
+The recommended way to bring your MWII characters into the new edition is to use the MW3 system as it was intended, using the Life Path to create Attributes, Traits and Skills appropriate to the character's background and previous gaming experience.
+
+Starting with the appropriate Affiliation, run each character through the standard character generation system, with the following exceptions.
+
+PATH LIMITS
+
+Unlike the usual starting character, you can continue to choose Paths beyond the normal limit of eight in order to duplicate as closely as possible the character's actual gaming experience during MWII play. Continue to choose Paths that match the character's career until the gamemaster and player agree that the Life Path and ending age match (as closely as possible) the character's history.
+
+Note that the abilities generated in this way will replace advances gained through AP and Skill Point expenditure.
+
+EVENTS
+
+Because an existing character has a pre-defined background story, it doesn't make sense to generate Events randomly. Instead, the player may simply choose an appropriate Event for each Path (with the gamemaster's permission, of course).
+
+TRAITS AND SKILLS
+
+Using the Life Path may not grant the character all the Traits and Skills that he needs to match his abilities from MWII. During the Finishing Touches stage of the process, you may add additional Skills in excess of the usual limits (with the gamemaster's permission).
+
+DIRECT CONVERSION
+
+A less "organic" method than using the Life Path system is to directly convert Attributes, Skills and so on from MWII terms to MW3 terms. The MW3 game system is significantly different from its predecessor. As such, an exacting mathematical conversion between them is not possible. However, using the following guidelines and the gamemaster's judgment, you can update your MWII characters to MW3 terms.
+
+AFFILIATION
+
+Every character in MW3 must choose an Affiliation. It should be a relatively simple matter to choose an appropriate one for each character based on his background. Make a note of any Bonus Traits or other factors related to the chosen Affiliation (MW3, pp. 26 to 32).
+
+ATTRIBUTES
+
+The range of normal human Attributes changed from 1 to 6 in MWII to 1 to 9 in MW3. In addition, the number of Attributes increased from five to nine, and there are no longer any Characteristics.
+
+First, find the MWII Attribute used as the source for the new Attribute on the Attribute Equivalency Table (use the average of RFL and ITN, rounded up, to find the source for Reflexes). Then, cross-reference the MWII Attribute rating to find the MW3 Attribute value on the Attribute Value Conversion Table. For exceptions to this procedure, see the following two sections.
+
+ATTRIBUTE EQUIVALENCY TABLE 
+ 
+MW3 Attribute 
+ MWII Source 
+ 
+Strength 
+ BLD* 
+ 
+Body 
+ BLD* 
+ 
+Dexterity 
+ RFL 
+ 
+Reflexes 
+ (RFL + ITN) ÷ 2 
+ 
+Intelligence 
+ LRN 
+ 
+Willpower 
+ ITN 
+ 
+Charisma 
+ CHA 
+ 
+Edge 
+ * 
+ 
+Social Standing 
+ * 
+ 
+* See special rules 
+ 
+spacer 
+ATTRIBUTE VALUE CONVERSION TABLE 
+ 
+MWII Rating 
+ MW3 Value 
+ 
+1 
+ 2 
+ 
+2 
+ 3 
+ 
+3 
+ 5 
+ 
+4 
+ 6 
+ 
+5 
+ 7 
+ 
+6 
+ 8 
+ 
+7 
+ 9 
+ 
+8 
+ 10 
+ 
+spacer 
+Strength and Body
+
+Both these Attributes are derived from the MWII Build Attribute, but not using the same direct conversion as other Attributes. You can choose to take both Attributes at 1 point lower than listed on the Attribute Value Conversion Table, or one at the listed value and one at 2 points lower than listed. For example, a character with BLD 5 (which converts to 7 in MW3) could choose to have both Strength and Body of 6, or could choose to have one at 7 and the other at 5.
+
+Edge and Social Standing
+
+Neither of these Attributes have direct equivalents in MWII. The gamemaster will have to use the Attribute Table (MW3, p. 55) and his best judgment to arrive at reasonable levels for these. In the case of Edge, the character's MWII Edge can be used at least in part to determine the Edge Attribute; because there is no upper limit to MWII Edge, a direct conversion is not possible. Compare all the characters' Edges in the group, and give the characters with the most Edge higher Edge Attributes.
+
+TRAITS
+
+All of the Advantages in MWII can be converted directly into positive Traits from MW3, though the gamemaster will have to determine the exact level of each Trait (note that MWII Reputation converts to Good Reputation).
+
+There are far more Traits in MW3 than there were Advantages in MWII. The player and gamemaster will have to work together to decide if the character should have any of the new Traits (positive or negative) based on his background and experiences.
+
+SKILLS
+
+Converting your character's skills is probably the most difficult part of this process, and will require a healthy dose of judgment on the part of the gamemaster and plenty of cooperation from the player. It is unlikely you will feel your character's skill list is precisely the same after the conversion process. MechWarrior, Third Edition is a different game, so this discrepancy is only natural. The point here is to get the two versions of the character as close as possible without worrying too much about making an exact replica. Because the game works differently, you probably don't need an exact replica anyway.
+
+The first step is to determine into which MW3 skill (or skills) each of your MWII skills will convert. The Skill Equivalency Table lists skills that have changed from MWII and their equivalents in MW3. Note that if a skill has the identical name and function in both games, it has not been included on the table.
+
+Many skills now have integral subskills, which did not exist before, including Bureaucracy, Protocol, Streetwise and Tactics. Choose appropriate subskills based on the character's background and experience.
+
+There are several new skills that have no equivalent in MWII. These include Animal Handling, Fast Talk, Free Fall, Intimidation and Sensor Operation. In these cases, the gamemaster should decide if a character should continue to have these skills or not. (See the Sensor Operation Skill, below).
+
+Once you have determined the skill to which an existing skill will convert, you then determine the MW3 Skill Bonus for the skill. Adding 10 to the Skill Target, and then subtracting the Skill Level do this. Find the result on the Skill Bonus Conversion Table to find the MW3 Skill Bonus. If the character had Natural Aptitude with the s

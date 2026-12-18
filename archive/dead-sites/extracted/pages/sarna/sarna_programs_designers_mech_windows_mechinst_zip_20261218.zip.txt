@@ -1,0 +1,80 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/mechinst.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_mechinst_zip_20261218.zip
+TITLE: mechinst.zip
+
+ZIP archive with 12 entries:
+  NewUser.txt (2217 bytes)
+  SETUP.ISS (467 bytes)
+  _SETUP.LIB (188156 bytes)
+  _INST32I.EX_ (306666 bytes)
+  _ISDEL.EXE (8192 bytes)
+  SETUP.EXE (47616 bytes)
+  SETUP.INS (145368 bytes)
+  _SETUP.DLL (10752 bytes)
+  SETUP.INI (40 bytes)
+  SETUP.PKG (178 bytes)
+  _SETUP.1 (499930 bytes)
+  DISK1.ID (5 bytes)
+
+--- Preview: NewUser.txt ---
+While BattleMech Designer provides an easy, intuitive
+interface for designing 'Mechs, there may be a few
+features or procedures that could cause new users some
+confusion.  The following paragraphs attempt to
+alleviate some of this potential "fogginess."  Please
+refer to the online help for additional information.
+
+
+Allocating Armor:
+
+There are two methods of allocating armor.  The first
+method involves specifying a certain tonnage of armor
+and allocating the resulting armor factor.  The second
+method involves specifying a certain armor factor, with
+the armor tonnage being automatically calculated for
+you.  To change the default method to suit your
+preference, use the appropriate armor option in the "Set
+Default Values" dialog box.
+
+
+Allocating Weapons:
+
+BMD does not use the "drag and drop" method of
+allocating weapons and equipment.  There are, however,
+several different ways in which you can assign a weapon
+to a specific location.
+
+The easiest method is to select the weapon itself, then
+"double-click" the critical slot that it is intended to
+occupy.  Another method works in the reverse, with the
+critical slot located first, then the weapon is selected
+with a "double-click."  If you are not concerned with
+mounting a weapon in a specific slot, then simply choose
+the general location (arm, head, etc.) and double click
+on the weapon itself.
+
+
+File Types:
+
+BMD works with the following file types:
+
+.BMI/.BMC - These are the standard BMD file types.  The
+            .BMI extenison is for Inner Sphere 'Mechs,
+            while the .BMC extension is for Clan 'Mechs.
+
+.HTM      - This is for the technical-readout style HTML
+            web pages.
+
+.TXT      - This is for the technical-readout style ASCII
+            standard text files.
+
+.MEK      - BMD can load (but not save) MechWorks 1.1
+            files.
+
+To open or save a file in a specific format, be sure to
+use the "Files of type:" drop down box.  For instance,
+if you want to save your design as a web page, then
+select "HTML Files (*.HTM)" file type.  If you want to
+load a standard Inner Sphere design, then select the
+"I.S. Mech Files (*.BMI)" or "All Mech Files (*.BM?)."

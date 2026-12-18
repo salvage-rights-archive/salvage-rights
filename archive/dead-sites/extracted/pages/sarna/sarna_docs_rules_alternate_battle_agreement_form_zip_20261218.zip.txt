@@ -1,0 +1,107 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/battle_agreement_form.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_battle_agreement_form_zip_20261218.zip
+TITLE: battle_agreement_form.zip
+
+ZIP archive with 1 entries:
+  battle_agreement_form.txt (2297 bytes)
+
+--- Preview: battle_agreement_form.txt ---
+Battle Agreement Form (BAF) v.1
+_______________
+
+This form shows the consent of the parties participating in a
+battle to the conditions herein.  See "BAF Procedure" at
+<URL here> for information on completing on this form.
+
+Description of game scenario/setting:
+
+
+Number of Sides:
+
+__________
+Side One:
+Team Leader:
+# of players:
+Names of players and (a)lternates:
+
+
+
+Victory conditions:
+RoE level:
+Special considerations:
+Force composition: (include type if non-Mech allowed)
+tech level, type, and restrictions:
+min/max # of units:
+min/max mass of a unit:
+min/max mass for side:
+min/max skill level levels for side (P/G):
+	breakdown:  
+__________
+Side Two:
+Team Leader:
+# of players:
+Names of players and (a)lternates:
+
+
+
+Victory conditions:
+RoE level:
+Special considerations:
+Force composition: (include type if non-Mech allowed)
+tech level, type, and restrictions:
+min/max # of units:
+min/max mass of a unit:
+min/max mass for side:
+min/max skill level levels for side (P/G):
+	breakdown: 
+
+
+Rules level:
+Special Case Rules in use (L2):
+_ Aerospace Support
+_ Anti-BattleMech Infantry
+_ Artillery (required if any units are equiped with arty)
+_ Basements 
+_ BattleMech Lifting Capabilities
+_ Cargo Carriers
+_ Clearing Woods
+_ Dropping Troops
+x Dumping Ammunition
+_ Ejecting
+_ Fire (required for inferno ammo)
+_ Flak
+_ Four-Legged BattleMechs (required if any units are Quads)
+_ Gun Emplacements
+_ Hidden Units
+_ Hostile Environments
+_ Improved Positions
+_ LRM Indirect Fire
+_ Minefields (required if Thunder or FASCAM are equiped)
+_ Night Combat
+x Reversing Arms
+_ Scaventging and Repair
+_ Underwater Operations
+
+BattleForce/BattleChat Specific Special Case Rules (setup only):
+_ Thunder Alternate Ammo
+_ Swarm Alternate Ammo
+x Cluster Alternate Ammo
+_ Inferno Alternate Ammo
+_ FASCAM Alternate Ammo
+_ Initial Ammunition Load specification
+_ Initial Heat specified
+_ Initial Damage
+_ Initial "Toggle" Status (auto-eject, ECM, Heat sinks, probes, etc)
+_ Retreat
+_ Offboard unit placement (Arty)
+
+Map or selection method and choices:
+Placement/Edge: 
+GM special notes (GMed games only):
+Other rules notes (specification for special rules):
+Victory conditions (general):
+
+Acceptance:
+Side One:
+Side Two:

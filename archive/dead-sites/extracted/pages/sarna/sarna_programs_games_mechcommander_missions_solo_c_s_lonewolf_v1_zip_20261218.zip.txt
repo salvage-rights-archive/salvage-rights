@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_lonewolf_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_lonewolf_v1_zip_20261218.zip
+TITLE: c_s_lonewolf_v1.zip
+
+ZIP archive with 3 entries:
+  Program Files/MicroProse/MCX/data/LoneWolf.txt (603 bytes)
+  Program Files/MicroProse/MCX/data/LoneWolf.dpk (182241 bytes)
+  Program Files/MicroProse/MCX/data/elim6.bmp (86894 bytes)
+
+--- Preview: Program Files/MicroProse/MCX/data/LoneWolf.txt ---
+Author: WolfCross
+
+Date: 9/16/1999
+
+E-Mail: WolfCross0@hotmail.com
+
+Mission Title: Lone Wolf
+
+Description (brief): Destroy Fuel Storage, Destroy Elemental
+Barracks and Air Control Tower, Lastly move to Extraction Point 
+
+Planet: Cermak
+
+Mission Type: Solo
+
+Small Artillery: 1
+Large Artillery: 1
+Sensor Probes: 0
+Camera Drones: 0
+Time Limit: None
+Resource Points: 0
+Technology Base: Inner Sphere
+Tonnage Load: 70
+
+Author Comments:  The elementals were a pain in the ass!  Enjoy! 
+Included in the .zip package is a pic with elementals in it, just
+in case the mission bombs on ya!

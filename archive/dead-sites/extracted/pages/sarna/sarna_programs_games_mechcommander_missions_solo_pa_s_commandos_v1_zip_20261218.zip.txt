@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_commandos_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_commandos_v1_zip_20261218.zip
+TITLE: pa_s_commandos_v1.zip
+
+ZIP archive with 2 entries:
+  Program Files/MicroProse/MCX/DPK/Commandos.txt (1289 bytes)
+  Program Files/MicroProse/MCX/DPK/CommanV2.dpk (434105 bytes)
+
+--- Preview: Program Files/MicroProse/MCX/DPK/Commandos.txt ---
+Author: MaddMaxx	 
+  
+E-mail address: MaddMaxx@istar.ca
+  
+Mission Title: Commando Raid
+  
+Mission Description: The Commandos have been sent in ahead of your light scout/attack
+force. Help the Commandos only if needed. We need these officials and we need them bad.  The Commandos could do well or could do badly, the intel on enemy units and thier movements is sketchy.  They will do their very best and capture and destroy as much as possible to assist you. But in the end you will be held responsible for any failures.
+Find and capture the three officials and extract them to site Bravo.  
+  
+Planet: Port Arthur(retread-heavy mods)
+  
+Mission Type: Solo
+  
+Primary Mission Objective: Destroy the Clan HQ building as a gesture for our underground friends. Find and Capture three local officials wanted for interrogation by Battalion HQ.
+Then extract your cargo to pick up Point Bravo.
+
+Mission Settings:
+
+  Small Artillery: 0         Large Artillery: 0 
+  Sensor Drones: 3           Resource Points: 150000
+  Time Limit: None           Drop Weight: 105
+  Camera Drones: 0           Technology Base: Inner Sphere
+
+Author Comments: A combination of visual treat plus a mission requirement.
+I hope this adds some spice to the usual KILL KILL or be KILLED scenarios.

@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/deckbuilder/counterstrike.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_deckbuilder_counterstrike_zip_20261218.zip
+TITLE: counterstrike.zip
+
+ZIP archive with 12 entries:
+  _INST32I.EX_ (316789 bytes)
+  _ISDEL.EXE (8192 bytes)
+  _SETUP.1 (813844 bytes)
+  _SETUP.DLL (5984 bytes)
+  _SETUP.LIB (193536 bytes)
+  DISK1.ID (5 bytes)
+  SETUP.EXE (44608 bytes)
+  SETUP.INI (38 bytes)
+  SETUP.INS (66760 bytes)
+  SETUP.PKG (1847 bytes)
+  _SETUP.2 (190596 bytes)
+  DISK2.ID (5 bytes)

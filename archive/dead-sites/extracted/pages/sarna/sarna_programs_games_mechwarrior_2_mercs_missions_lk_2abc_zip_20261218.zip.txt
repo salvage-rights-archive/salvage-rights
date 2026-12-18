@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/lk-2abc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_lk_2abc_zip_20261218.zip
+TITLE: lk-2abc.zip
+
+ZIP archive with 4 entries:
+  lk-2.txt (250 bytes)
+  Lk-2.mwm (132608 bytes)
+  Lk-2c.mwm (131072 bytes)
+  Lk-2b.mwm (131072 bytes)
+
+--- Preview: lk-2.txt ---
+Do NOT place all three lk-2 missions in the .\mercs\mission
+directory at the same time. The briefings will not display properly.
+
+Also, LK-2B.MWM and LK-2C.MWM MUST be renamed to LK-2.MWM in order for the Mercs
+Shell to find them and not crash.
+

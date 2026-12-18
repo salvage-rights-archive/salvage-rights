@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/jm8-g.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_jm8_g_zip_20261218.zip
+TITLE: jm8-g.zip
+
+ZIP archive with 1 entries:
+  jm8-g.txt (1260 bytes)
+
+--- Preview: jm8-g.txt ---
+_________JM8-G______________________________JAGERMECH__________________
+
+
+
+TONNAGE:							65
+
+INTERNAL STRUCTURE:		endo steel			 3.25
+
+ENGINE:				260 XL				 6.75
+
+	WALKING MP:	4
+	RUNNING MP:	6
+	JUMPING MP:	0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			176				11.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		21		28/5
+	Rt/Lt TORSO		15		22/5
+	Rt/Lt ARM		10		20
+	Rt/Lt LEG		15		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			RA		7		15.0
+ AMMO (GAUSS) 16		RA		2		 2.0
+Gauss Rifle			LA		7		15.0
+ AMMO (GAUSS) 16		LA		2		 2.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium laser			LT		1		 1.0
+Medium laser			LT		1		 1.0
+
+
+	Everyone has always laughed at this mech. short ugly thing with
+stubby arms, pathetic weapons and no armor.  At least it didn't overheat. 
+Well not anymore.  Now with not one but 2 Gauss rifles palced on this
+stable gun platform It has become a force to be reckoned with.  The next
+person who cracks a grin at the silly, pathetic Jagermech, or heaven
+forbid mispronounces the name, just might be starring at a pair of
+nickle-plated Volks Wagons arcing in for their head.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

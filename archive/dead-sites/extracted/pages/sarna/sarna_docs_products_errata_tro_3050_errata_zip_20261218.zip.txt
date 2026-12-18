@@ -1,0 +1,102 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/tro_3050_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_tro_3050_errata_zip_20261218.zip
+TITLE: tro_3050_errata.zip
+
+ZIP archive with 1 entries:
+  tro_3050_errata.txt (3658 bytes)
+
+--- Preview: tro_3050_errata.txt ---
+Technical Readout 3050 
+ 
+ERRATA 1.0
+
+Compiled Errata for First, Second and Third Printings
+
+*Page 3, 'Legal Stuff'
+The line reads, "BattleTech Technical Readout: 3055 is trademark of FASA Corporation."
+
+Change to, "BattleTech Technical Readout: 3050 is trademark of FASA Corporation."
+
+*Page 10, Dasher
+Second column, second paragraph, the line reads, "Its medium pulse lasers and machine gun..."
+
+Change to, "Its medium pulse lasers and machine guns..."
+
+*Page 12, Koshi
+First column, first paragraph, the line reads, "Combined with its excellent reconnaissance abilities, it has long-range striking power, a potent short-range weapon, and a machine gun to deal with infantry."
+
+Change to "Combined with its excellent reconnaissance abilities, it has long-range striking power, a potent short-range weapon, and two machine guns to deal with infantry."
+
+*Page 18, Dragonfly
+Second column, first paragraph, the line reads, "The paired machine guns in the left torso are linked to the triple mount..."
+
+Change to, "The paired machine guns in the left torso are linked to the double mount..."
+
+*Page 28, Loki
+Second column, first paragraph, the line reads, "One of the most unusual features of this design is the triple pintle-mounted..."
+
+Change to, "One of the most unusual features of this design is the double pintle-mounted..."
+
+*Page 34, Man O' War
+In Weight and Space Allocation, Change the following rows as shown below:
+
+Right Arm 1 Ferro-Fibrous 7
+Left Arm 1 Ferro-Fibrous 7
+Right Leg 2
+Left Leg 2
+
+In addition, second column, second paragraph, the sentence reads, "For defense, this model has an A-pod on each leg and an anti-missile system in the left torso."
+Change to, "For defense, this model has an A-pod on each leg."
+
+**Page 34, Man O' War
+Cut the entire last sentence of the first paragraph under OVERVIEW which reads, "A standard Man O' War resembles a Warhammer chassis with Marauder arms."
+
+**Page 36, Masakari
+Under the Weight and Space Allocation section, change the Right Torso stats from
+
+Right Torso 2 XL Engine 8 
+  2 Ferro-Fibrous 
+
+to
+Right Torso 2 XL Engine 6 
+  Double Heat Sink 
+  2 Ferro-Fibrous 
+
+*Page 38, Gladiator
+First column, last paragraph, the line reads, "The Gladiator's sixteen double heat sinks allow it..."
+
+Change to, "The Gladiator A's nineteen double heat sinks allow it..."
+
+Second column, last paragraph, the sentence reads, "The right arm is a triangular pod with a large pulse laser at the top, a row of three medium pulse lasers below it, and a row of five small pulse lasers at the bottom."
+
+Change to, "The right arm is a triangular pod with a large pulse laser at the top, a row of three medium pulse lasers below it, and a row of three small pulse lasers at the bottom."
+
+*Page 40, Daishi
+First column, fourth paragraph, the line reads, "Configuration B has a turret-like assembly on the left shoulder instead of the missile launcher."
+
+Change to, "Configuration B has a turret-like assembly on both the left and right shoulders instead of the lone missile launcher."
+
+**Page 65, Hussar
+Change the title bar from "HSR 200-D Hussar" to "HSR-200-D Hussar."
+
+*Page 105, Wyvern
+In the far upper, right hand corner, the line, 
+CASE RT 1 .5
+should be UNDER
+Weapons and Ammo Location Critical Tonnage
+not above it.
+
+**Page 105, Wyvern
+Change the following line from
+
+Armor: Kilosh Ferro-Fibrous 1000 with CASE
+to
+Armor: Kilosh 1000 with CASE
+
+*Cover
+Add the word "Revised Edition" to the cover under the "3050" logo.
+
+* denotes corrections made in the 2nd printing.
+** denotes corrections made in the 3rd printing. 
+

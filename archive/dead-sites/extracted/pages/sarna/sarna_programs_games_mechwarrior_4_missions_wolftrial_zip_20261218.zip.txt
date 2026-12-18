@@ -1,0 +1,123 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/wolftrial.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_wolftrial_zip_20261218.zip
+TITLE: wolftrial.zip
+
+ZIP archive with 15 entries:
+  resource/usermissions/wolftrial normal.tga (37650 bytes)
+  resource/usermissions/wolftrial normal.nfx (1602 bytes)
+  resource/usermissions/wolftrial normal.mw4 (1324946 bytes)
+  resource/usermissions/wolftrial normal.dep (15389 bytes)
+  resource/usermissions/wolftrial hot.tga (37650 bytes)
+  resource/usermissions/wolftrial hot.nfx (1599 bytes)
+  resource/usermissions/wolftrial hot.mw4 (1325421 bytes)
+  resource/usermissions/wolftrial hot.dep (14577 bytes)
+  resource/usermissions/wolftrial cold.tga (37650 bytes)
+  resource/usermissions/wolftrial cold.nfx (1600 bytes)
+  resource/usermissions/wolftrial cold.mw4 (1263837 bytes)
+  resource/usermissions/wolftrial cold.dep (14839 bytes)
+  WolfTrialReadme.txt (3228 bytes)
+  resource/maps/wolftrialv1.3.mw4 (1440301 bytes)
+  resource/maps/wolftrialv1.3.dep (3517 bytes)
+
+--- Preview: WolfTrialReadme.txt ---
+Installation Settings  : Below is a list of what files should be where
+
+			 Resource/Maps
+			 WolfTrialv1.3.mw4
+			 WolfTrialv1.3.dep
+
+			 Resource/UserMissions
+			 WolfTrial hot.nfx
+			 WolfTrial hot.tga
+			 WolfTrial hot.mw4
+			 WolfTrial hot.dep
+			 WolfTrial normal.nfx
+			 WolfTrial normal.tga
+			 WolfTrial normal.mw4
+			 WolfTrial normal.dep
+			 WolfTrial cold.nfx
+			 WolfTrial cold.tga
+			 WolfTrial cold.mw4
+			 WolfTrial cold.dep
+
+Date Completed         : February 21, 2002
+Title                  : Wolf Trial
+Filename               : WolfTrial.zip
+Other Works            : None at this time
+Author                 : Landros "DarkWolf" Radick
+
+Email Address          : LandrosRadick@hotmail.com
+
+Description            : There weren't that many cool Arena maps released for MW4 or BK
+			 for our clan to use, so I decided to make our own. I wanted to 
+			 go back to the clans roots as a MW2 clan so I decided to remake
+ 			 something from the past. 
+                         This follows a series of remakes from netmech/mw2 maps.
+			 Maps in the making or made:
+			 Kufstein(Maze)   - Destroy
+			 Ramsau(City)     - Destroy
+			 Hainfield(Bases) - Defend/Destroy
+			 Carse(Town)      - Capture the Flag
+			 Galuzza(Forest)  - Destroy/Siege
+			 Alshain(Canyons) - Destroy/Siege
+			 Avon(Canyons)    - King of the Hill
+
+			  
+
+Additional Credits to  : DropShipCommand (www.dropshipcommand) 
+			 Kanajana's MW2 Page (www.geocities.com/k_lupinsky) overhead maps
+			 OutofIdeas (www.outofideas.com) for webspace and sweetness 
+			 Clan Wolf (www.clanwolf.org) for testing
+			 MW4 and MW4:BK DevTeams (www.mechwarrior4.com) making MW4 & BK
+			 MekTek (www.MekTek.net) for MW4 & BK Editor Resources
+			 tutorial_detailmap.tga Whoever made it!
+			 Whoever came up with this Readme format from the Doom days 
+			 Anyone else I might have forgotten!
+			 
+      ===============================================================
+
+* Play Information *
+
+Game                    : Mechwarrior 4: Black Knight
+Player Support          : 2-16 Players
+Team Support            : 6 Teams
+Single Player           : No 
+Cooperative             : No
+Destruction             : Yes
+TeamDestruction		: Yes
+Attrition               : Yes
+TeamAttrition		: Yes
+AbsoluteAttrition       : Yes 
+TeamAbsoluteAttrition   : Yes 
+Goliaths		: Yes
+SiegeAssault		: No
+Capture the Flag	: No
+Clan vs IS		: Yes
+Bot Support		: No
+
+* Construction *
+
+Base                    : New level from scratch based off of MW2's Clan Wolf Trial Arena.
+Editor(s) used          : MW4xEd.exe (MW4:BK Map Editor)
+Build time              : 6 Hours of actual Terrain Building/Testing. 2 Days of testing and
+ 			  tweaking.
+Known Bugs              : Bots don't work. Might get a "input BK CD" sometimes.
+
+ * Copyright / Permissions *
+
+Authors may NOT use this level as a base to build additional
+levels without permission.   
+
+You may distrubute this file in any format (CD ROM, FTP/WWW, whatever) provided
+that you include all files included in your distribution (as in, this text file).  
+
+If you do modify this map with permission, please give proper credit to the author!
+
+
+
+
+
+
+
+

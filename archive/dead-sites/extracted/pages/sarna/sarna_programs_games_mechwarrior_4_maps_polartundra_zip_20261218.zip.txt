@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/maps/polartundra.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_maps_polartundra_zip_20261218.zip
+TITLE: polartundra.zip
+
+ZIP archive with 4 entries:
+  PolarTundra.tga (37676 bytes)
+  polartundra.mw4 (214272 bytes)
+  PolarTundra.nfo (1116 bytes)
+  polartundra.dep (4916 bytes)

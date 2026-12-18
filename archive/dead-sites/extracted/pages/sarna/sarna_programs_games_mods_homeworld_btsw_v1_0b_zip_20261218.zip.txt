@@ -1,0 +1,587 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/homeworld/btsw_v1_0b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_homeworld_btsw_v1_0b_zip_20261218.zip
+TITLE: btsw_v1_0b.zip
+
+ZIP archive with 417 entries:
+  tweak.script (40587 bytes)
+  NIS/n03r1.script (1316 bytes)
+  NIS/n03r2.script (1344 bytes)
+  NIS/n05r1.script (9797 bytes)
+  NIS/n05r2.script (9796 bytes)
+  NIS/ (0 bytes)
+  R1/AttackBomber/ (0 bytes)
+  R1/AttackBomber/rl0/ (0 bytes)
+  R1/AttackBomber/rl0/lod0/ (0 bytes)
+  R1/AttackBomber/rl0/lod0/bot.LiF (9776 bytes)
+  R1/AttackBomber/rl0/lod0/canard.LiF (5680 bytes)
+  R1/AttackBomber/rl0/lod0/cckpit.LiF (3632 bytes)
+  R1/AttackBomber/rl0/lod0/eng.LiF (2608 bytes)
+  R1/AttackBomber/rl0/lod0/glow.LiF (2608 bytes)
+  R1/AttackBomber/rl0/lod0/gray.LiF (1648 bytes)
+  R1/AttackBomber/rl0/lod0/lrm.LiF (2096 bytes)
+  R1/AttackBomber/rl0/lod0/noseb.LiF (2608 bytes)
+  R1/AttackBomber/rl0/lod0/noses.LiF (2096 bytes)
+  R1/AttackBomber/rl0/lod0/pylon.LiF (9776 bytes)
+  R1/AttackBomber/rl0/lod0/side.LiF (9776 bytes)
+  R1/AttackBomber/rl0/lod0/srm.LiF (1840 bytes)
+  R1/AttackBomber/rl0/lod0/top.LiF (9776 bytes)
+  R1/AttackBomber/rl0/lod0/white.LiF (2096 bytes)
+  R1/AttackBomber/rl0/lod0/wings.LiF (17968 bytes)
+  R1/AttackBomber/rl0/lod0/AttackBomber.mex (572 bytes)
+  R1/AttackBomber/rl0/lod0/AttackBomber.peo (42745 bytes)
+  R1/heavydefender/ (0 bytes)
+  R1/heavydefender/rl0/ (0 bytes)
+  R1/heavydefender/rl0/lod0/ (0 bytes)
+  R1/heavydefender/rl0/lod0/main.LiF (17968 bytes)
+  R1/heavydefender/rl0/lod0/wings.LiF (17968 bytes)
+  R1/heavydefender/rl0/lod0/wings2.LiF (9776 bytes)
+  R1/heavydefender/rl0/lod0/wings3.LiF (9776 bytes)
+  R1/heavydefender/rl0/lod0/heavydefender.mex (380 bytes)
+  R1/heavydefender/rl0/lod0/heavydefender.peo (25701 bytes)
+  R1/heavydefender/rl0/lod1/ (0 bytes)
+  R1/heavydefender/rl0/lod1/main.LiF (17968 bytes)
+  R1/heavydefender/rl0/lod1/wings.LiF (17968 bytes)
+  R1/heavydefender/rl0/lod1/wings2.LiF (9776 bytes)
+  R1/heavydefender/rl0/lod1/heavydefender.peo (5601 bytes)
+  R1/heavydefender/rl0/lod2/ (0 bytes)
+  R1/heavydefender/rl0/lod2/main.LiF (5680 bytes)
+  R1/heavydefender/rl0/lod2/wings.LiF (5680 bytes)
+  R1/heavydefender/rl0/lod2/wings2.LiF (2096 bytes)
+  R1/heavydefender/rl0/lod2/heavydefender.peo (2775 bytes)
+  R1/heavyinterceptor/ (0 bytes)
+  R1/heavyinterceptor/rl0/ (0 bytes)
+  R1/heavyinterceptor/rl0/lod0/ (0 bytes)
+  R1/heavyinterceptor/rl0/lod0/cckpit.LiF (3632 bytes)
+  R1/heavyinterceptor/rl0/lod0/eng.LiF (5680 bytes)
+  R1/heavyinterceptor/rl0/lod0/fin.LiF (9776 bytes)
+  R1/heavyinterceptor/rl0/lod0/main.LiF (17968 bytes)
+  R1/heavyinterceptor/rl0/lod0/swings.LiF (9776 bytes)
+  R1/heavyinterceptor/rl0/lod0/wingl.LiF (17968 bytes)
+  R1/heavyinterceptor/rl0/lod0/HeavyInterceptor.mex (380 bytes)
+  R1/heavyinterceptor/rl0/lod0/HeavyInterceptor.peo (19942 bytes)
+  R1/heavyinterceptor/rl0/lod1/ (0 bytes)
+  R1/heavyinterceptor/rl0/lod1/cckpit.LiF (2096 bytes)
+  R1/heavyinterceptor/rl0/lod1/eng.LiF (1840 bytes)
+  R1/heavyinterceptor/rl0/lod1/fin.LiF (3632 bytes)
+  R1/heavyinterceptor/rl0/lod1/main.LiF (17968 bytes)
+  R1/heavyinterceptor/rl0/lod1/swings.LiF (3632 bytes)
+  R1/heavyinterceptor/rl0/lod1/wingl.LiF (17968 bytes)
+  R1/heavyinterceptor/rl0/lod1/HeavyInterceptor.peo (7752 bytes)
+  R1/heavyinterceptor/rl0/lod2/ (0 bytes)
+  R1/heavyinterceptor/rl0/lod2/cckpit.LiF (1712 bytes)
+  R1/heavyinterceptor/rl0/lod2/eng.LiF (1648 bytes)
+  R1/heavyinterceptor/rl0/lod2/fin.LiF (2096 bytes)
+  R1/heavyinterceptor/rl0/lod2/main.LiF (2608 bytes)
+  R1/heavyinterceptor/rl0/lod2/swings.LiF (1712 bytes)
+  R1/heavyinterceptor/rl0/lod2/wingl.LiF (2608 bytes)
+  R1/heavyinterceptor/rl0/lod2/HeavyInterceptor.peo (4808 bytes)
+  R1/IonCannonFrigate/ (0 bytes)
+  R1/IonCannonFrigate/rl0/ (0 bytes)
+  R1/IonCannonFrigate/rl0/lod0/ (0 bytes)
+  R1/IonCannonFrigate/rl0/lod0/back01.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/back02.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/hangar.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/is_dark.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/is_hull.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main01.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main02.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main03.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main04.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main5tp1.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main5tp2.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/main5tp3.LiF (17968 bytes)
+  R1/IonCannonFrigate/rl0/lod0/IonCannonFrigate.mex (5508 bytes)
+  R1/IonCannonFrigate/rl0/lod0/IonCannonFrigate.peo (262775 bytes)
+  R1/lightinterceptor/ (0 bytes)
+  R1/lightinterceptor/rl0/ (0 bytes)
+  R1/lightinterceptor/rl0/lod0/ (0 bytes)
+  R1/lightinterceptor/rl0/lod0/eng.LiF (3632 bytes)
+  R1/lightinterceptor/rl0/lod0/main1.LiF (17968 bytes)
+  R1/lightinterceptor/rl0/lod0/main2.LiF (17968 bytes)
+  R1/lightinterceptor/rl0/lod0/main3.LiF (17968 bytes)
+  R1/lightinterceptor/rl0/lod0/LightInterceptor.mex (188 bytes)
+  R1/lightinterceptor/rl0/lod0/LightInterceptor.peo (19539 bytes)
+  R1/lightinterceptor/rl0/lod1/ (0 bytes)
+  R1/lightinterceptor/rl0/lod1/eng.LiF (1712 bytes)
+  R1/lightinterceptor/rl0/lod1/main1.LiF (17968 bytes)
+  R1/lightinterceptor/rl0/lod1/main2.LiF (17968 bytes)
+  R1/lightinterceptor/rl0/lod1/main3.LiF (5680 bytes)
+  R1/lightinterceptor/rl0/lod1/LightInterceptor.peo (8819 bytes)
+  R1/lightinterceptor/rl0/lod2/ (0 bytes)
+  R1/lightinterceptor/rl0/lod2/eng.LiF (1616 bytes)
+  R1/lightinterceptor/rl0/lod2/main1.LiF (2608 bytes)
+  R1/lightinterceptor/rl0/lod2/main2.LiF (2608 bytes)
+  R1/lightinterceptor/rl0/lod2/main3.LiF (1840 bytes)
+  R1/lightinterceptor/rl0/lod2/LightInterceptor.peo (5827 bytes)
+  R1/missiledestroyer/ (0 bytes)
+  R1/missiledestroyer/rl0/ (0 bytes)
+  R1/missiledestroyer/rl0/lod0/ (0 bytes)
+  R1/missiledestroyer/rl0/lod0/back.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/cannon.LiF (3632 bytes)
+  R1/missiledestroyer/rl0/lod0/main2.LiF (3632 bytes)
+  R1/missiledestroyer/rl0/lod0/main3.LiF (5680 bytes)
+  R1/missiledestroyer/rl0/lod0/mainbot.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/maintop.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/normal.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/pattern.LiF (2608 bytes)
+  R1/missiledestroyer/rl0/lod0/side1.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/sidef1.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/sidef2.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/sword1.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/sword2.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/twrbck.LiF (17968 bytes)
+  R1/missiledestroyer/rl0/lod0/twrtop.LiF (1840 bytes)
+  R1/missiledestroyer/rl0/lod0/MissileDestroyer.mex (5532 bytes)
+  R1/missiledestroyer/rl0/lod0/MissileDestroyer.peo (67776 bytes)
+  R1/MultiGunCorvette/ (0 bytes)
+  R1/MultiGunCorvette/Rl0/ (0 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/ (0 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/frer.LiF (17968 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/front.LiF (17968 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/main.LiF (17968 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/main1.LiF (9776 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/sl_dark.LiF (17968 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/MultiGunCorvette.mex (3156 bytes)
+  R1/MultiGunCorvette/Rl0/LOD0/MultiGunCorvette.peo (51094 bytes)
+  R1/AttackBomber.lod (306 bytes)
+  R1/heavydefender.lod (800 bytes)
+  R1/heavyinterceptor.lod (816 bytes)
+  R1/IonCannonFrigate.lod (316 bytes)
+  R1/lightinterceptor.lod (818 bytes)
+  R1/missiledestroyer.lod (373 bytes)
+  R1/MultiGunCorvette.lod (316 bytes)
+  R1/AttackBomber.shp (52793 bytes)
+  R1/heavydefender.shp (51003 bytes)
+  R1/HeavyInterceptor.shp (50965 bytes)
+  R1/IonCannonFrigate.shp (59708 bytes)
+  R1/lightinterceptor.shp (48839 bytes)
+  R1/mine.shp (3946 bytes)
+  R1/missile.shp (3460 bytes)
+  R1/MissileDestroyer.shp (69385 bytes)
+  R1/mothership.shp (17205 bytes)
+  R1/MultiGunCorvette.shp (32549 bytes)
+  R1/proximitysensor.shp (7370 bytes)
+  R1/probe.shp (3596 bytes)
+  R1/ (0 bytes)
+  R2/attackbomber/ (0 bytes)
+  R2/attackbomber/rl0/ (0 bytes)
+  R2/attackbomber/rl0/lod0/ (0 bytes)
+  R2/attackbomber/rl0/lod0/canopy.LiF (2096 bytes)
+  R2/attackbomber/rl0/lod0/darkgrey.LiF (17968 bytes)
+  R2/attackbomber/rl0/lod0/eng.LiF (3632 bytes)
+  R2/attackbomber/rl0/lod0/gun.LiF (2096 bytes)
+  R2/attackbomber/rl0/lod0/main.LiF (17968 bytes)
+  R2/attackbomber/rl0/lod0/main2.LiF (17968 bytes)
+  R2/attackbomber/rl0/lod0/AttackBomber.mex (620 bytes)
+  R2/attackbomber/rl0/lod0/AttackBomber.peo (55175 bytes)
+  R2/attackbomber/rl0/lod1/ (0 bytes)
+  R2/attackbomber/rl0/lod1/bot.LiF (17968 bytes)
+  R2/attackbomber/rl0/lod1/eng.LiF (1712 bytes)
+  R2/attackbomber/rl0/lod1/top.LiF (17968 bytes)
+  R2/attackbomber/rl0/lod1/AttackBomber.peo (5672 bytes)
+  R2/attackbomber/rl0/lod2/ (0 bytes)
+  R2/attackbomber/rl0/lod2/bot.LiF (2608 bytes)
+  R2/attackbomber/rl0/lod2/eng.LiF (1712 bytes)
+  R2/attackbomber/rl0/lod2/top.LiF (2608 bytes)
+  R2/attackbomber/rl0/lod2/AttackBomber.peo (3736 bytes)
+  R2/DefenseFighter/ (0 bytes)
+  R2/DefenseFighter/rl0/ (0 bytes)
+  R2/DefenseFighter/rl0/lod0/ (0 bytes)
+  R2/DefenseFighter/rl0/lod0/main.LiF (17968 bytes)
+  R2/DefenseFighter/rl0/lod0/DefenseFighter.mex (236 bytes)
+  R2/DefenseFighter/rl0/lod0/DefenseFighter.peo (37616 bytes)
+  R2/DefenseFighter/rl0/lod1/ (0 bytes)
+  R2/DefenseFighter/rl0/lod1/main.LiF (5680 bytes)
+  R2/DefenseFighter/rl0/lod1/DefenseFighter.peo (16339 bytes)
+  R2/DefenseFighter/rl0/lod2/ (0 bytes)
+  R2/DefenseFighter/rl0/lod2/main.LiF (2608 bytes)
+  R2/DefenseFighter/rl0/lod2/DefenseFighter.peo (5976 bytes)
+  R2/DFGFrigate/ (0 bytes)
+  R2/DFGFrigate/rl0/ (0 bytes)
+  R2/DFGFrigate/rl0/lod0/ (0 bytes)
+  R2/DFGFrigate/rl0/lod0/antenna.LiF (1588 bytes)
+  R2/DFGFrigate/rl0/lod0/bay_fronts.LiF (5680 bytes)
+  R2/DFGFrigate/rl0/lod0/bay_roof.LiF (5680 bytes)
+  R2/DFGFrigate/rl0/lod0/bay_side_right.LiF (5680 bytes)
+  R2/DFGFrigate/rl0/lod0/black.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/cover.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/darkgrey.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/dock.LiF (5680 bytes)
+  R2/DFGFrigate/rl0/lod0/end.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/end2.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/eng.LiF (3632 bytes)
+  R2/DFGFrigate/rl0/lod0/face1bot.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/face1top.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/main1.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main10.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main12.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main13.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main14.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/main2.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main3.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main4.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/main5.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main6.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main7.LiF (9776 bytes)
+  R2/DFGFrigate/rl0/lod0/main8.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main9.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main9bot1.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/main9bot2.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/red.LiF (17968 bytes)
+  R2/DFGFrigate/rl0/lod0/DFGFrigate.mex (3080 bytes)
+  R2/DFGFrigate/rl0/lod0/DFGFrigate.peo (129586 bytes)
+  R2/HeavyCorvette/ (0 bytes)
+  R2/HeavyCorvette/rl0/ (0 bytes)
+  R2/HeavyCorvette/rl0/lod0/ (0 bytes)
+  R2/HeavyCorvette/rl0/lod0/darkgrey.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/main1bot.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/main1top.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/main2bot.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/main3top.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/main4.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/main5.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/side.LiF (17968 bytes)
+  R2/HeavyCorvette/rl0/lod0/HeavyCorvette.mex (3156 bytes)
+  R2/HeavyCorvette/rl0/lod0/HeavyCorvette.peo (56991 bytes)
+  R2/heavycruiser/ (0 bytes)
+  R2/heavycruiser/rl0/ (0 bytes)
+  R2/heavycruiser/rl0/lod0/ (0 bytes)
+  R2/heavycruiser/rl0/lod0/black.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/darkgrey.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/eng01_1.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/main01.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/main01head.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/main04.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/main04_1.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/main1.LiF (9776 bytes)
+  R2/heavycruiser/rl0/lod0/rear.LiF (17968 bytes)
+  R2/heavycruiser/rl0/lod0/HeavyCruiser.mex (5712 bytes)
+  R2/heavycruiser/rl0/lod0/heavycruiser.peo (146144 bytes)
+  R2/HeavyInterceptor/ (0 bytes)
+  R2/HeavyInterceptor/rl0/ (0 bytes)
+  R2/HeavyInterceptor/rl0/lod0/ (0 bytes)
+  R2/HeavyInterceptor/rl0/lod0/bot.LiF (17968 bytes)
+  R2/HeavyInterceptor/rl0/lod0/canard.LiF (2608 bytes)
+  R2/HeavyInterceptor/rl0/lod0/canopy.LiF (2096 bytes)
+  R2/HeavyInterceptor/rl0/lod0/eng.LiF (2608 bytes)
+  R2/HeavyInterceptor/rl0/lod0/gun.LiF (2096 bytes)
+  R2/HeavyInterceptor/rl0/lod0/intake.LiF (3632 bytes)
+  R2/HeavyInterceptor/rl0/lod0/minitail.LiF (1840 bytes)
+  R2/HeavyInterceptor/rl0/lod0/pod.LiF (2608 bytes)
+  R2/HeavyInterceptor/rl0/lod0/side.LiF (9776 bytes)
+  R2/HeavyInterceptor/rl0/lod0/tail.LiF (5680 bytes)
+  R2/HeavyInterceptor/rl0/lod0/top.LiF (17968 bytes)
+  R2/HeavyInterceptor/rl0/lod0/wing.LiF (9776 bytes)
+  R2/HeavyInterceptor/rl0/lod0/HeavyInterceptor.mex (524 bytes)
+  R2/HeavyInterceptor/rl0/lod0/HeavyInterceptor.peo (52670 bytes)
+  R2/LightInterceptor/ (0 bytes)
+  R2/LightInterceptor/rl0/ (0 bytes)
+  R2/LightInterceptor/rl0/lod0/ (0 bytes)
+  R2/LightInterceptor/rl0/lod0/canopy.LiF (2096 bytes)
+  R2/LightInterceptor/rl0/lod0/eng.LiF (3632 bytes)
+  R2/LightInterceptor/rl0/lod0/gun.LiF (2096 bytes)
+  R2/LightInterceptor/rl0/lod0/main.LiF (9776 bytes)
+  R2/LightInterceptor/rl0/lod0/main2.LiF (17968 bytes)
+  R2/LightInterceptor/rl0/lod0/LightInterceptor.mex (332 bytes)
+  R2/LightInterceptor/rl0/lod0/LightInterceptor.peo (44588 bytes)
+  R2/LightInterceptor/rl0/lod1/ (0 bytes)
+  R2/LightInterceptor/rl0/lod1/sulla.LiF (17968 bytes)
+  R2/LightInterceptor/rl0/lod1/LightInterceptor.peo (13728 bytes)
+  R2/LightInterceptor/rl0/lod2/ (0 bytes)
+  R2/LightInterceptor/rl0/lod2/sulla.LiF (2608 bytes)
+  R2/LightInterceptor/rl0/lod2/LightInterceptor.peo (5366 bytes)
+  R2/MissileDestroyer/ (0 bytes)
+  R2/MissileDestroyer/rl0/ (0 bytes)
+  R2/MissileDestroyer/rl0/lod0/ (0 bytes)
+  R2/MissileDestroyer/rl0/lod0/bottom.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/dome.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/main1.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/rear.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/sector5.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/sl_hull.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/top.LiF (17968 bytes)
+  R2/MissileDestroyer/rl0/lod0/MissileDestroyer.mex (4376 bytes)
+  R2/MissileDestroyer/rl0/lod0/MissileDestroyer.peo (39433 bytes)
+  R2/attackbomber.lod (792 bytes)
+  R2/DefenseFighter.lod (806 bytes)
+  R2/dfgfrigate.lod (353 bytes)
+  R2/HeavyCorvette.lod (352 bytes)
+  R2/heavycruiser.lod (1123 bytes)
+  R2/heavyinterceptor.lod (312 bytes)
+  R2/LightInterceptor.lod (816 bytes)
+  R2/MissileDestroyer.lod (316 bytes)
+  R2/attackbomber.shp (53556 bytes)
+  R2/defensefighter.shp (51459 bytes)
+  R2/dfgfrigate.shp (24653 bytes)
+  R2/HeavyCorvette.shp (28591 bytes)
+  R2/heavycruiser.shp (51073 bytes)
+  R2/HeavyInterceptor.shp (53530 bytes)
+  R2/LightInterceptor.shp (50021 bytes)
+  R2/mine.shp (3948 bytes)
+  R2/missile.shp (3460 bytes)
+  R2/missiledestroyer.shp (45123 bytes)
+  R2/mothership.shp (13968 bytes)
+  R2/proximitysensor.shp (6690 bytes)
+  R2/probe.shp (5237 bytes)
+  R2/ (0 bytes)
+  aiship.script (9533 bytes)
+  aitrack.script (867 bytes)
+  camera.script (2009 bytes)
+  english.script (49686 bytes)
+  plug.tga (4140 bytes)
+  Readme.txt (7449 bytes)
+  shipview.script (4393 bytes)
+  tactics.script (26184 bytes)
+  Textures.ll (787039 bytes)
+  trail.script (2024 bytes)
+  ETG/textures/ (0 bytes)
+  ETG/textures/bullets/ (0 bytes)
+  ETG/textures/bullets/bluelas.LiF (16432 bytes)
+  ETG/textures/bullets/bluemagentabeam0.LiF (16432 bytes)
+  ETG/textures/bullets/bluemagentabeam1.LiF (16432 bytes)
+  ETG/textures/bullets/bluemagentabeam2.LiF (16432 bytes)
+  ETG/textures/bullets/cyanbeam0.LiF (16432 bytes)
+  ETG/textures/bullets/cyanbeam1.LiF (16432 bytes)
+  ETG/textures/bullets/cyanbeam2.LiF (16432 bytes)
+  ETG/textures/bullets/cyanbluebeam0.LiF (16432 bytes)
+  ETG/textures/bullets/cyanbluebeam1.LiF (16432 bytes)
+  ETG/textures/bullets/cyanbluebeam2.LiF (16432 bytes)
+  ETG/textures/bullets/greenbeam0.LiF (16432 bytes)
+  ETG/textures/bullets/greenbeam1.LiF (16432 bytes)
+  ETG/textures/bullets/greenbeam2.LiF (16432 bytes)
+  ETG/textures/bullets/greencyanbeam0.LiF (16432 bytes)
+  ETG/textures/bullets/greencyanbeam1.LiF (16432 bytes)
+  ETG/textures/bullets/greencyanbeam2.LiF (16432 bytes)
+  ETG/textures/bullets/greenlas.LiF (16432 bytes)
+  ETG/textures/bullets/magentabeam0.LiF (16432 bytes)
+  ETG/textures/bullets/magentabeam1.LiF (16432 bytes)
+  ETG/textures/bullets/magentabeam2.LiF (16432 bytes)
+  ETG/textures/bullets/magentaredbeam0.LiF (16432 bytes)
+  ETG/textures/bullets/magentaredbeam1.LiF (16432 bytes)
+  ETG/textures/bullets/magentaredbeam2.LiF (16432 bytes)
+  ETG/textures/bullets/orangebeam0.LiF (16432 bytes)
+  ETG/textures/bullets/orangebeam1.LiF (16432 bytes)
+  ETG/textures/bullets/orangebeam2.LiF (16432 bytes)
+  ETG/textures/bullets/redlas.LiF (16432 bytes)
+  ETG/textures/bullets/turqlas.LiF (16432 bytes)
+  ETG/textures/bullets/violetlas.LiF (16432 bytes)
+  ETG/textures/bullets/yellowbeam0.LiF (16432 bytes)
+  ETG/textures/bullets/yellowbeam1.LiF (16432 bytes)
+  ETG/textures/bullets/yellowbeam2.LiF (16432 bytes)
+  ETG/textures/bullets/yellowgreenbeam0.LiF (16432 bytes)
+  ETG/textures/bullets/yellowgreenbeam1.LiF (16432 bytes)
+  ETG/textures/bullets/yellowgreenbeam2.LiF (16432 bytes)
+  ETG/textures/bullets/yellowlas.LiF (16432 bytes)
+  ETG/textures/bullets/yellowplasma.LiF (8240 bytes)
+  ETG/meshes/ (0 bytes)
+  ETG/meshes/ships/ (0 bytes)
+  ETG/meshes/ships/missile/ (0 bytes)
+  ETG/meshes/ships/missile/engine.LiF (2608 bytes)
+  ETG/meshes/ships/missile/missileback.LiF (3632 bytes)
+  ETG/meshes/ships/missile/missilefront.LiF (5680 bytes)
+  ETG/meshes/ships/missile/missile.peo (5935 bytes)
+  ETG/bulletBlueLas.ebg (774 bytes)
+  ETG/bulletDumbfire.ebg (985 bytes)
+  ETG/bulletDumbfire02.ebg (985 bytes)
+  ETG/bulletDumbfire03.ebg (985 bytes)
+  ETG/bulletDumbfire04.ebg (985 bytes)
+  ETG/bulletGreenLas.ebg (776 bytes)
+  ETG/bulletGWdumbfireMissile.ebg (944 bytes)
+  ETG/bulletionblue.ebg (1032 bytes)
+  ETG/bulletioncyanblue.ebg (1058 bytes)
+  ETG/bulletRedLas.ebg (772 bytes)
+  ETG/bulletTurqLas.ebg (777 bytes)
+  ETG/bulletVioletLas.ebg (780 bytes)
+  ETG/bulletYellowLas.ebg (777 bytes)
+  ETG/firebigbluebeam.ebg (969 bytes)
+  ETG/fireBlueLas.ebg (888 bytes)
+  ETG/fireenergy.ebg (3017 bytes)
+  ETG/fireGreenLas.ebg (895 bytes)
+  ETG/fireionblue.ebg (968 bytes)
+  ETG/fireioncyanblue.ebg (948 bytes)
+  ETG/fireRedLas.ebg (893 bytes)
+  ETG/fireTurqLas.ebg (897 bytes)
+  ETG/fireVioletLas.ebg (900 bytes)
+  ETG/fireYellowLas.ebg (895 bytes)
+
+--- Preview: Readme.txt ---
+TITLE            : Battletech: Space Wars v1.0 BETA
+WEBSITE          : http://www.battletechmodproductions.com/btsw/main.htm
+FILENAME         : btsw_v1_0b.zip
+VERSION          : 1.0b
+DATE             : 05/02/2003
+AUTHOR           : Battletech Mod Productions - BTSW Team
+CONTACT          : masakari@battletechmodproductions.com
+                   ICQ: 111850407
+                   mIRC server: irc.maxgaming.net, port 6667, #btsw
+
+
+This is the seventh overall release, and the first Beta one!
+
+Post any and all thoughts/flames/rants/suggestions/ideas about this release of BTSW at the forums (that's the whole point, right?) ;)
+I also encourage you guys to try duking it out in multiplayer, so you can have the feel of the game against another human being. Also, for the purposes of this test, don't go building regular HW ships, at least not while actively testing it, especially online. Build BTSW ships only, after all, it's what this is about!
+
+PS: REMEMBER, BETA RELEASES TEST GAME MECHANICS, SCRIPTS, AND ALSO BALANCE ISSUES!!
+
+Ships in this version (19):
++ SYD-Z1 Seydlitz (R1 Scout)
++ F-90 Stingray (R1 Interceptor)
++ SL-17 Shilone (R1 Defender)
++ STU-K5 Stuka (R1 Attack Bomber)
++ Fox class Corvette (R1 Multigun Corvette)
++ Kyushu class Frigate (R1 Ion Cannon Frigate)
++ Avalon class Cruiser (R1 Missile Destroyer)
++ Automated Beagle Active Probe (R1 Probe)
++ NPS-II Proximity Sensor (R1 Proximity Sensor)
++ Sulla Prime (R2 Scout)
++ Visigoth C (R2 Interceptor)
++ Vandal Prime (R2 Defense Fighter)
++ Kirghiz A (R2 Attack bomber)
++ Lola III class Destroyer (R2 Heavy Corvette)
++ Sovetskii Soyuz class Heavy Cruiser (R2 Defense Field Frigate)
++ Black Lion class Battlecruiser (R2 Missile Destroyer)
++ McKenna class Battleship (R2 Heavy Cruiser)
++ Automated Beagle Active Probe (R2 Probe)
++ NPS-IIC Proximity Sensor (R2 Proximity Sensor)
+
+
+
+CHANGES
+-------
+v1.0 Beta, ?/01/2003
++ Removed HMR-HD Hammerhead from R1
++ Removed Vincent MK42 from R2
++ Reassigned Black Lion to R2
++ Added STU-K5 Stuka and Kyushu to R1
++ Added Visigoth C and Lola III to R2
++ Renamed Probes and Proximity Sensors
++ Sovetskii Soyuz firing bug fixed
++ Added Textures.ll file
++ Texture corruption bug fixed
++ *.SHP file tweaks
++ Various *.script tweaks and changes
++ New Nis scripts
++ New *.EBG weapons fx
+
+Alpha v0.90, 25/09/2002
++ Rotation stats calculated and redone for all ships
++ Engine glows and trails rescaled and properly sized
++ Fighter wings double-facing (HWSE fix)
++ SHP file tweaks
+
+Alpha v0.85, 24/09/2002 (internal release only)
++ Black Lion double-sized (forgot that in 0.8 lol)
++ EBGs rescaled and fixed
++ Tweaked Mothership armor values (to the ones that will probably be in the Beta, to avoid fighter rushes)
++ Fighters smoothed
++ Doubled MinimumZoomDistance (to account for the double-sized ships)
++ McKenna weight entry corrected
+
+Alpha v0.80, 14/09/2002
++ custom pause symbol
++ added LODs for all fighters.
++ McKenna added
++ N-LIPS turned off for warships and edited for fighters
++ all ships doubled in size
++ various slot changes
++ EBG tweaks for better-sized beams
+
+Alpha v0.71, 30/07/2002
++ fixed Clan fighters causing slow-down
+
+Alpha v0.7, 30/07/2002
++ added SL-17 Shilone and Black Lion class Battlecruiser to R1
++ fixed clan fighters not firing their weapons
++ changed Kirghiz version from Prime to Alpha
++ fixed Fox damage points
++ changed/added TriggerHappy values
++ doubled build costs
++ doubled build times
++ N-LIPS scaling is on by default (want to test this before doubling their sizes)
++ fixed Soyuz weapons problems
++ fixed R1 fighters ramming into warships all the time
+
+
+NOTES
+-----
+v1.0 Beta, ?/01/2003
++ Vandal Prime doesn't shoot, that's on purpose. Use it for scouting (thus making the scout slot - Sulla - useful)
++ Some ships like ramming and kamikaze attacks - nothing we can do about that, we have already tweaked the AI as far as we could, it's a Homeworld thing...
+
+Alpha v0.7, 30/07/2002
++ some ships may be scalled incorrectly
++ some ships have not changed slots yet, as per the Ships list overhaul
++ Black Lion: White Shark missiles currently are obsolete, will be fixed later - don't put BLs on broad formation, or you'll regret it :D
+
+Alpha v0.6, 23/07/2002
++ some ships may be scalled incorrectly
+
+
+Battletech Mod Productions - BTSW Team
+--------------------------------------
+MaSaKaRi   - Team Leader, Founder, Models, Textures, Scripts, Webmaster
+NathanKell - Physics expert, Scripts, Mex, Models, Textures
+Sardok     - Models
+Ghost_Bear - Webdesign, Modeller, Animator
+Machina21  - Modeller, Coder, EBG Fx
+WARRAVEN   - Coder
+Silent Bob - Modeller
+Buzz NL    - Modeller
+Aphenicus  - Cataclysm port
+* verybad    - Models, Textures (former and honorary member)
+
+Special Thanks
+--------------
+WMCoolmon        - for the support, help, ideas, and work he also put in for BTSW and BMP
+Red Kerensky     - for the wackiness, suggestions, and overall interest
+Mr_Bungle        - for guidance when i needed it
+Delphi           - for writing such kickass appz for us to use :)
+Crook            - for the Wavefront converter, and the texture corruption fix!
+SjetvsKerrigan   - for the use, advice, guidance and tips on the .EBG files
+FASA             - for creating such a wonderful universe
+FanPro           - for continuing their work, and improving it
+Relic and Sierra - for creating Homeworld, an awesome game
+rollin           - for creating and donating the Black Lion model and textures
+DSC_Timberwolf   - for suggestions and corrections
+MechWar 3D       - for letting us crash on their forums when we had server difficulties
+skyx             - for the help and understanding, and also for solving our server troubles whenever i asked
+João Grácio      - for help with the initial scripting
+MechWarrior      - for his support in all things BMP
+X-WARRIOR        - for creating and donating the Nightlord model, and overall help
+verybad          - former teammate, honorary member, and forever friend! Good luck!
+AdmVolkov        - for the Soyuz firing fix
+Bob Richter      - for all the wonderful feedback you have given us
+Maddog3060       - for helping test the Beta release candidate
+To all testers who helped us, thus shaping the Mod to it's current state!
+All the gang at DSC, ClassicBattletech.com, Relic forums, the BTSW forums, and all those that have supported us so far, thanks for sticking with us these past 15 months!
+
+
+Installing the MOD
+--------------------
+Copy the contents of the zip to your Homeworld directory, with "use folder names" on, and run homeworld.exe
+
+- Make sure ALL other MOD's have been deleted FIRST!
+- You must have version 1.05 of the Homeworld installed first for this MOD to work.
+
+
+Uninstalling the MOD
+--------------------
+To remove the BTSW MOD from your computer delete the following files from your 
+Homeworld directory:
+
+- All .Script files from your homeworld directory
+- plug.tga from your homeworld directory
+- textures.ll from your homeworld directory
+- This readme.txt file
+- Folders: etg, R1, R2, Nis
+
+
+Copyright and Distribution Permissions
+--------------------------------------
+THIS MOD IS NOT MADE, DISTRIBUTED, OR SUPPORTED BY FANPRO, RELIC, OR SIERRA.
+
+These files are only for personal use. 
+
+Copyright notices: 
+Battletech, and any logos or images are copyright FanPro/Wizkids LLC.

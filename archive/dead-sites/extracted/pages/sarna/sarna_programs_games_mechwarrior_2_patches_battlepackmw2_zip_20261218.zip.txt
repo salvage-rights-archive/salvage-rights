@@ -1,0 +1,6 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2/patches/battlepackmw2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_patches_battlepackmw2_zip_20261218.zip
+TITLE: battlepackmw2.zip
+
+Extraction error: BadZipFile: File is not a zip file

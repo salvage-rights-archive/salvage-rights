@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/erebus-tex2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_erebus_tex2_zip_20261218.zip
+TITLE: erebus-tex2.zip
+
+ZIP archive with 2 entries:
+  erebustex.dep (17290 bytes)
+  erebustex.mw4 (7968257 bytes)

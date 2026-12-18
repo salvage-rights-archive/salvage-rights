@@ -1,0 +1,66 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/tro_3055_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_tro_3055_errata_zip_20261218.zip
+TITLE: tro_3055_errata.zip
+
+ZIP archive with 1 entries:
+  tro_3055_errata.txt (1927 bytes)
+
+--- Preview: tro_3055_errata.txt ---
+Technical Readout 3055 
+ 
+ERRATA 1.0
+
+Compiled Errata for First, Second and Third Printings
+
+*Page 38, Snake
+Third column, line reads, "Tonnage: 40"
+Change to, "Tonnage: 45"
+
+*Page 58, Daikyu
+Second column, second paragraph, the line reads, "The right arm of the Daikyu mounts two Imperator Ultra-5 autocannon."
+Change to "Each arm of the Daikyu mounts an Imperator Ultra-5 autocannon."
+Second column, fourth paragraph, the line reads, "Its lack of short-range weapons or hands makes it a..."
+Change to "Its lack of short-range weapons makes it a..."
+
+**Page 66, Bandersnatch
+Second column, second full paragraph, the line reads, "Three Holly LRM-15 racks give the 'Mech additional long-range firepower."
+Change to ""Three Holly LRM-5 racks give the 'Mech additional long-range firepower."
+
+*Page 80, Gunslinger
+Third column, line reads, "Tonnage: 80"
+Change to, "Tonnage: 85"
+
+*Page 81, Gunslinger
+Insert the following two items between the 
+Weapons and Ammo Location Critical Tonnage
+line and the 'Guardian ECM Suite' line.
+Beagle Active Probe CT 
+ 2 
+ 1.5 
+ 
+Small Laser H 
+ 1 
+ .5 
+ 
+
+*Page 100, Jenner IIC
+Second column, third paragraph, the line reads, "The second, and considerably less popular, variant switches out the Streak SRM launcher for an LRM-5 rack and replaces an ER large pulse laser and a small pulse laser."
+Change to "The second, and considerably less popular, variant switches out the Streak SRM launcher for an LRM-5 rack and replaces the rest of the weapon systems with an ER large laser and a small pulse laser."
+
+*Page 111, Viper
+The line reads, 
+"Targeting Computer RT 4 4"
+Change to,
+"Targeting Computer RA 4 4"
+
+**Page 150, Kirghiz
+The fourth line under 'Primary Weapons Configuration' reads, 
+"Ammo (Gauss) 12"
+Change to,
+"Ammo (Gauss) 16"
+
+
+* denotes corrections made in the 2nd printing.
+** denotes corrections made in the 3rd printing. 
+

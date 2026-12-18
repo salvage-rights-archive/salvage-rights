@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/pcm-4_peacemaker.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_pcm_4_peacemaker_zip_20261218.zip
+TITLE: pcm-4_peacemaker.zip
+
+ZIP archive with 1 entries:
+  pcm-4_peacemaker.txt (2261 bytes)
+
+--- Preview: pcm-4_peacemaker.txt ---
+                          BattleMech Technical Readout
+
+PCM-4 Peacemaker
+
+Mass: 80 tons
+Chassis: Endo Steel
+Power Plant: Pitban 320 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #13
+
+Type: PCM-4 Peacemaker
+Technology Base: Inner Sphere Level 3 Custom
+Tonnage: 80
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.0
+Engine:               320 XL                             11.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         248                                15.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            25               40
+   Center Torso (Rear):                      10
+   R/L Torso:               17               27
+   R/L Torso (Rear):                          7
+   R/L Arm:                 13               26
+   R/L Leg:                 17               34
+
+  BV : 1846   Cost : 17985001
+Weapons and Ammo          Location   Critical   Heat     Mass
+Gauss Rifle                   LA         7        1      15.0
+Gauss Rifle                   RA         7        1      15.0
+@Gauss Rifle (16)             RA         2        0       2.0
+@Gauss Rifle (16)             LA         2        0       2.0
+Medium X-Pulse Laser           H         1        4       2.0
+Medium X=Pulse Laser          CT         1        4       2.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+CASE II                       RT         1        0       1.0
+CASE II                       LT         1        0       1.0
+*** NULL SIGNATIRE SYSTEM LA1 RA1 LT1 RT1 CT1 LL1 RL1
+*** ES RL1 LL1 RT1 RT1 RT1 RT1 RT1 RT1 LT1 LT1 LT1 LT1 LT1 LT1 
+ 
+*** END
+
+

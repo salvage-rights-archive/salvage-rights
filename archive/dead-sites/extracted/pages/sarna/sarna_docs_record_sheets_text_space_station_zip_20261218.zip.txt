@@ -1,0 +1,44 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/space_station.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_space_station_zip_20261218.zip
+TITLE: space_station.zip
+
+ZIP archive with 1 entries:
+  space_station.txt (1776 bytes)
+
+--- Preview: space_station.txt ---
+Space Station Record Sheet
+Unit Designation____________________  Class___________________________________
+Affilitaion_________________________  Name____________________________________
+| Armor |
+Nose  Total _____   Left _____
+Aft  Total _____   Left _____
+Fore-Left  Total _____   Left _____
+Fore-Right  Total _____   Left _____
+Aft-Left  Total _____   Left _____
+Aft-Right  Total _____   Left _____
+| Cap. Weap. | Heat Arc SH MD LG EXT                Heat Arc SH MD LG EXT 
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+______________ ____ ___ __ __ __ __  ______________ ____ ___ __ __ __ __
+| Weapons | Heat Arc SH MD LG EXT | Bay Contents |
+___________ ____ ___ __ __ __ __  1
+___________ ____ ___ __ __ __ __  
+___________ ____ ___ __ __ __ __  2
+___________ ____ ___ __ __ __ __  
+___________ ____ ___ __ __ __ __  3
+___________ ____ ___ __ __ __ __  | Craft Information |              
+___________ ____ ___ __ __ __ __  Heat Sinks_____
+___________ ____ ___ __ __ __ __  Initial Fuel_____
+___________ ____ ___ __ __ __ __  Current Fuel_____
+___________ ____ ___ __ __ __ __  Fighter_____
+Sail Integrity [][][][][][][][][][]
+
+

@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/slr-8f_solar_flare.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_slr_8f_solar_flare_zip_20261218.zip
+TITLE: slr-8f_solar_flare.zip
+
+ZIP archive with 1 entries:
+  slr-8f_solar_flare.txt (2198 bytes)
+
+--- Preview: slr-8f_solar_flare.txt ---
+                          BattleMech Technical Readout
+
+SLR-8F Solar Flare
+
+Mass: 60 tons
+Chassis: Standard
+Power Plant: Vlar 300
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #24, by Herb Barents
+Armor factor exceeds armor tonnage by 1 point.
+
+Type: SLR-8F Solar Flare
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 60
+
+Equipment                                                Mass
+Internal Structure:                                       6.0
+Engine:               300                                19.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            18                                 8
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         200                                12.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            20               32
+   Center Torso (Rear):                       8
+   R/L Torso:               14               20
+   R/L Torso (Rear):                          8
+   R/L Arm:                 10               20
+   R/L Leg:                 14               28
+
+  BV : 919   Cost : 4752160
+Weapons and Ammo          Location   Critical   Heat     Mass
+Flamer                         H         1        3       1.0
+Flamer                        RT         1        3       1.0
+Flamer                        LT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Machine Gun                   LT         1        0       0.5
+@Machine Gun (200)            RT         1        0       1.0
+SRM-2                         CT         1        2       1.0
+@SRM-2 (50)                   CT         1        0       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS RL1 RL1 LL1 LL1 RT1 LT1 
+ 
+*** END
+
+

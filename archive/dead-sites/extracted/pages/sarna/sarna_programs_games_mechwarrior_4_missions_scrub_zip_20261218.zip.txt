@@ -1,0 +1,6 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/scrub.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_scrub_zip_20261218.zip
+TITLE: scrub.zip
+
+Extraction error: BadZipFile: File is not a zip file

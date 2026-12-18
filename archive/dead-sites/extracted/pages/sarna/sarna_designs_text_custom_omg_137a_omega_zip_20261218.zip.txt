@@ -1,0 +1,83 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/omg-137a_omega.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_omg_137a_omega_zip_20261218.zip
+TITLE: omg-137a_omega.zip
+
+ZIP archive with 1 entries:
+  omg-137a_omega.txt (2855 bytes)
+
+--- Preview: omg-137a_omega.txt ---
+                          BattleMech Technical Readout
+
+OMG-137A Omega
+
+Mass: 100 tons
+Chassis: OMA/HT X
+Power Plant: Vlar 300
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: Pitban LFT-100
+   Jump Capacity: 90 meters
+Armor: Kemplar X9000
+Armament: 2
+   4 Selitex Radionic Large Lasers
+   12 Ichiba 3000 Medium Lasers
+Manufacturer(s): 1
+   Renault-Prime Industries
+Communications System: Duoteck 200XT
+Targeting & Tracking System: Faust/Shinji AT/TS
+
+Overview: 1
+BattleTechnology #14
+
+Type: OMG-137A Omega
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 100
+
+Equipment                                                Mass
+Internal Structure:                                      10.0
+Engine:               300                                19.0
+   Walking MP:          3
+   Running MP:          5 
+   Jumping MP:          3
+Heat Sinks:            18 [36]                            8
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         304                                19.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            31               47
+   Center Torso (Rear):                      14
+   R/L Torso:               21               32
+   R/L Torso (Rear):                         10
+   R/L Arm:                 17               34
+   R/L Leg:                 21               41
+
+  BV : 1995   Cost : 10096000
+Weapons and Ammo          Location   Critical   Heat     Mass
+Large Laser                   LT         2        8       5.0
+Jump Jet(s)                   LL         1        0       2.0
+Jump Jet(s)                   CT         1        0       2.0
+Jump Jet(s)                   RL         1        0       2.0
+Large Laser                   LT         2        8       5.0
+Large Laser                   RT         2        8       5.0
+Large Laser                   RT         2        8       5.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+*** ACTUATORS RA LA 
+*** HS LA1 RA1 RT1 RT1 LT1 LT1 
+ 
+*** END
+
+

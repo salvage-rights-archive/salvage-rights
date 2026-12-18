@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/is-c3m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_is_c3m_zip_20261218.zip
+TITLE: is-c3m.zip
+
+ZIP archive with 1 entries:
+  is-c3m.txt (1645 bytes)
+
+--- Preview: is-c3m.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3060  BSN-4K Bishamon                 45  Q X E   D 997   0     0   10725215  315 7/11/0    168 9  21/6   17/5   22 22 10 MRM10(12) 2xSL+ 2xMPL c3m
+3058  AV1-OC Avatar-C                 70  O X     D 1094  4061  0   19635291  280 4/6/0     192 9  30/9   22/8   16 26 10 PPC UAC5(20) 2xLRM10(24) 2xML c3m ()
+3060  SJA-7D Shugenja                 75    X   F D 1500  0     0   17745000  300 4/6/0     231 9  35/11  24/8   24 32 15 PPC+ MRM30(16) 2xLL c3m
+VR60  HTM-CM Hatamoto-Hi              80      E     1395  0     0   10587721  320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC 2xMPL c3m
+VR60  CRK-5003-CM Katana              85            1490  0     0   10343350  255 3/5/3     200 9  31/12  23/8   19 24 20 LB10(20) 2xLL SRM6(15) c3m
+3060  TSH-7S Tai-Sho                  85        F D 1518  0     0   13738100  255 3/5/0     269 9  41/13  27/9   28 36 13 2xPPC+ UAC10(20) 2xc3m ()
+VR50  CP-11-C Cyclops                 90            1364  0     0   11858660  360 4/6/0     188 9  30/11  24/8   15 22 12 GR(16) 2xML SRM4(25) c3m
+3058  SD1-OB Sunder-B                 90  O X     D 1362  5881  0   34339075  360 4/6/0     264 9  41/12  28/10  30 33 15 LRM20(18) LRM10(24) 2xMPL 2xML c3m c3m
+3055  NG-C3A Naginata                 95          D 1734  6417  792 12104333  285 3/5/0     240 9  35/14  26/8   25 32 15 PPC+ 3xLRM15(48) () artemis c3m
+VR60  AS7-CM Atlas                    100   X       1975  0     0   25176000  300 3/5/0     304 9  47/14  32/10  34 41 20 GR(16) LL+ LRM20(12) 2xMPL* () ams(12) c3m
+

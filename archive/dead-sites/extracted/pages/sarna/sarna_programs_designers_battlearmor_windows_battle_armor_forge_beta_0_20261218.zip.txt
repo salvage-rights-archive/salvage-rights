@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/battlearmor/windows/battle_armor_forge_beta_01.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_battlearmor_windows_battle_armor_forge_beta_0_20261218.zip
+TITLE: battle_armor_forge_beta_01.zip
+
+ZIP archive with 3 entries:
+  stuff.plb (23176 bytes)
+  BattleArmorForge.RES (815948 bytes)
+  BattleArmorForge.exe (1155072 bytes)

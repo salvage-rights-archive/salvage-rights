@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_comminterrupt_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_comminterrupt_v2_20261218.zip
+TITLE: pa_s_comminterrupt_v2.zip
+
+ZIP archive with 2 entries:
+  Comm_Interrupt.dpk (188100 bytes)
+  Comm_Interrupt Notes.txt (2342 bytes)
+
+--- Preview: Comm_Interrupt Notes.txt ---
+Author's Notes:
+
+Author:  Mark Hejtmanek
+
+e-mail:  mark.hejtmanek@gte.net
+
+Mission Title:  Comm_Interrupt
+
+Mission Description:  Operation Beachhead is continuing, though not without challenges.  Resistance fighters, sympathetic to the Clan, have been feeding information to Clan forces in our operations area.  We tracked them via Mil Sat flying into an airbase North of your position.  We believe Clan intelligence operatives are working out of an HQ building on a heavily defended island and are presumably transmitting information about our invasion to off-world Smoke Jaguar forces via a newly established hyperpulse generator.  Your mission is to interrupt the flow of information by destroying the hyperpulse generator on the island. In addition, you must capture the intelligence staff at the headquarters and return them to us for interrogation.  You might also consider whether your drop has the firepower to take out the facilities at the airbase; destroying it will disrupt Clan courier and supply movements which will make future missions in this sector much easier.  It's your call Mech Commander.
+
+Planet:  Port Arthur
+
+Solo or MP:  Solo
+
+Primary Mission Objectives:  Destroy hyperpulse generator, capture HQ building, return to extraction point.
+
+Secondary Objective:  Destroy Airbase Facilities
+
+Mission Settings:
+2 small artillery strikes
+0 large artillery strikes
+1 sensor probe
+1 camera drone
+Drop Weight - 220 tons
+RP - 200,000
+Technology Base - Inner Sphere
+
+Author's Comments:
+
+The invasion continues...  In our sector, the Smokers have fought us to a standstill.  We believe they're being fed information from a small resistance group.  Colonel Reese is all over me to do something to get our momentum back.  We've got to interrupt those transmissions and get back on track!  I need you to capture the spies on the island, destroy their HPG uplink, and in your spare time take out the airbase to the North.  Let's get this done Mech Warriors, and be careful of Star Commander Sheba and the Night Warriors - they're out there and itching for some payback.
+
+Side Note:  Many thanks to the Playtesters who provided feeback for this mission.  Their input was invaluable to me, and I hope has made this an enjoyable mission for all who play it.  As for further feedback?  Bring it on!  
+
+
+

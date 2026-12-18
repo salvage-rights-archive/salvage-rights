@@ -1,0 +1,81 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/windows/btech_map_editor.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_windows_btech_map_editor_zip_20261218.zip
+TITLE: btech_map_editor.zip
+
+ZIP archive with 34 entries:
+  bme/BMEtiles.inf (454 bytes)
+  bme/MAPED.EXE (352360 bytes)
+  bme/graphics/Masks/ (0 bytes)
+  bme/graphics/Masks/HWoods.bmp (4138 bytes)
+  bme/graphics/Masks/LWoods.bmp (4138 bytes)
+  bme/graphics/Masks/Rubble.bmp (4138 bytes)
+  bme/graphics/Masks/hex.bmp (4138 bytes)
+  bme/graphics/Masks/Hills.bmp (73294 bytes)
+  bme/graphics/Masks/C_edge.bmp (54318 bytes)
+  bme/graphics/Masks/Roads.bmp (2714 bytes)
+  bme/graphics/Masks/rivers.bmp (2714 bytes)
+  bme/graphics/Masks/conchill.bmp (216702 bytes)
+  bme/graphics/Masks/H_Build.bmp (9234 bytes)
+  bme/graphics/Masks/R_Build.bmp (9234 bytes)
+  bme/graphics/Masks/M_Build.bmp (9234 bytes)
+  bme/graphics/Masks/L_Build.bmp (9234 bytes)
+  bme/graphics/Sprites/ (0 bytes)
+  bme/graphics/Sprites/HWoods.bmp (4138 bytes)
+  bme/graphics/Sprites/Ground.bmp (4138 bytes)
+  bme/graphics/Sprites/LWoods.bmp (4138 bytes)
+  bme/graphics/Sprites/Rubble.bmp (4138 bytes)
+  bme/graphics/Sprites/Water.bmp (4138 bytes)
+  bme/graphics/Sprites/Hills.bmp (73294 bytes)
+  bme/graphics/Sprites/C_edge.bmp (54318 bytes)
+  bme/graphics/Sprites/Roads.bmp (22294 bytes)
+  bme/graphics/Sprites/rivers.bmp (63294 bytes)
+  bme/graphics/Sprites/M_Build.bmp (9234 bytes)
+  bme/graphics/Sprites/L_Build.bmp (9234 bytes)
+  bme/graphics/Sprites/R_Build.bmp (9234 bytes)
+  bme/graphics/Sprites/Concrete.bmp (9234 bytes)
+  bme/graphics/Sprites/H_Build.bmp (9234 bytes)
+  bme/graphics/Sprites/conchill.bmp (216702 bytes)
+  bme/graphics/Sprites/hex.bmp (4138 bytes)
+  Features.txt (1290 bytes)
+
+--- Preview: Features.txt ---
+                                 ***BattleMech Map Editor***
+
+
+**Features***
+
+This application allows users to create their own maps for the BattleTech board games.  These
+maps can be printed off on A4 or in the larger FASA style.  When printing off in A4 several maps
+may be combined to form a larger play surface.
+
+This application allows users to include the following components on their custom maps:
+
+	Ground levels from -9 to 9,
+	Light and Heavy Woods,
+	Rubble,
+	Concrete,
+	Roads,
+	Rivers,
+	Light, Medium, Heavy and Reinforced Buildings.
+
+
+**Other Features**
+
+1) Level Tags that can be turned ON or OFF as you wish
+2) Export to BMP function
+3) Support for multiple Tilesets
+4) 'Show Current Hex' Option (Thinking of removing - cannot see any purpose it serves
+5) 'Hex Painting' - Drag mouse over several hexes to 'paint' them all with the same tool - whatever 
+   it is.
+6) A Better File format. (This is the last release that you can use old files with, so convert 
+   any that you have by loading them as Pre V0.6 files and saving them as normal.)
+
+**Installing**
+
+Simply unzip the files to a directory of your choice and run the .EXE file to start.
+
+Obtain other BattleTech applications from:
+
+http://members.tripod.com/~Mechcommander/gaz.htm
+

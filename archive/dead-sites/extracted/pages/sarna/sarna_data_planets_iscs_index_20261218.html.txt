@@ -1,0 +1,356 @@
+SOURCE: https://www.sarna.net/files/data/planets/iscs/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_planets_iscs_index_20261218.html
+TITLE: Sarna.net Downloads: data/planets/iscs index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+planets /
+iscs
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+ch_3062.pdf
+|
+4.84 KB |
+765 |
+3062 |
+|
+ch_jp_3062.pdf
+|
+4.84 KB |
+844 |
+3062 Jump points |
+|
+faction_key.zip
+|
+0.74 KB |
+327 |
+Faction key |
+|
+is3025_19970611.jpg
+|
+117.87 KB |
+495 |
+3025 |
+|
+is3025_19970817.jpg
+|
+202.98 KB |
+373 |
+3025 |
+|
+is3025_19971114.jpg
+|
+202.98 KB |
+304 |
+3025 |
+|
+is3025_19980310.jpg
+|
+305.52 KB |
+287 |
+3025 |
+|
+is3025_19980311.jpg
+|
+219.37 KB |
+297 |
+3025 |
+|
+is3025_19980316.jpg
+|
+315.86 KB |
+316 |
+3025 |
+|
+is3025_19980320.jpg
+|
+250.51 KB |
+320 |
+3025 |
+|
+is3025_19980417.jpg
+|
+246.33 KB |
+462 |
+3025 |
+|
+is3025_19980510.jpg
+|
+305.52 KB |
+337 |
+3025 |
+|
+iscs_20000328_fs.zip
+|
+34.81 KB |
+284 |
+ISCS Data |
+|
+iscs_20000328_tab.zip
+|
+29.79 KB |
+263 |
+ISCS Data |
+|
+iscs_2575.20020918.jpg
+|
+240.34 KB |
+2,377 |
+2575 planet map |
+|
+iscs_2575.pdf
+|
+181.85 KB |
+665 |
+2575 planet map (pdf) |
+|
+iscs_2750.20020918.jpg
+|
+241.45 KB |
+1,462 |
+2750 planet map |
+|
+iscs_2750.pdf
+|
+181.42 KB |
+592 |
+2750 planet map (pdf) |
+|
+iscs_3025.20000715.jpg
+|
+228.6 KB |
+352 |
+3025 planet map |
+|
+iscs_3025.20020918.jpg
+|
+251.27 KB |
+1,720 |
+3025 planet map |
+|
+iscs_3025.pdf
+|
+194.06 KB |
+622 |
+3025 planet map (pdf) |
+|
+iscs_3025.tar.gz
+|
+55.51 KB |
+308 |
+3025 data |
+|
+iscs_3030.20020918.jpg
+|
+252.67 KB |
+1,351 |
+3030 planet map |
+|
+iscs_3030.pdf
+|
+194.64 KB |
+560 |
+3030 planet map (pdf) |
+|
+iscs_3040.20020918.jpg
+|
+267.97 KB |
+1,429 |
+3040 planet map |
+|
+iscs_3040.pdf
+|
+193.93 KB |
+542 |
+3040 planet map (pdf) |
+|
+iscs_3052.20020918.jpg
+|
+265.66 KB |
+1,534 |
+3052 planet map |
+|
+iscs_3052.pdf
+|
+196.57 KB |
+548 |
+3052 planet map (pdf) |
+|
+iscs_3057.20020918.jpg
+|
+251.91 KB |
+1,659 |
+3057 planet map |
+|
+iscs_3057.pdf
+|
+198.04 KB |
+593 |
+3057 planet map (pdf) |
+|
+iscs_3058.tar.gz
+|
+55.97 KB |
+290 |
+3058 data |
+|
+iscs_3062.20020918.jpg
+|
+252.01 KB |
+3,801 |
+3062 planet map |
+|
+iscs_3062.pdf
+|
+197.02 KB |
+645 |
+3062 planet map (pdf) |
+|
+iscs_borders_2750.pdf
+|
+183.41 KB |
+630 |
+ISCS borders 2750 |
+|
+iscs_borders_3025.pdf
+|
+198.06 KB |
+602 |
+ISCS borders 3025 |
+|
+iscs_borders_3030.pdf
+|
+197.96 KB |
+538 |
+ISCS borders 3030 |
+|
+iscs_borders_3040.pdf
+|
+196.65 KB |
+510 |
+ISCS borders 3040 |
+|
+iscs_borders_3052.pdf
+|
+198.19 KB |
+515 |
+ISCS borders 3052 |
+|
+iscs_borders_3057.pdf
+|
+199.38 KB |
+552 |
+ISCS borders 3057 |
+|
+iscs_borders_3062.pdf
+|
+199.1 KB |
+609 |
+ISCS borders 3062 |
+|
+iscs_inc.tar.gz
+|
+1.69 KB |
+286 |
+ISCS includes |
+|
+iscs_jp_2575.pdf
+|
+241.76 KB |
+2,168 |
+ISCS Jump Points 2575 |
+|
+iscs_jp_2750.pdf
+|
+241.33 KB |
+1,688 |
+ISCS Jump Points 2750 |
+|
+iscs_jp_3025.pdf
+|
+255.24 KB |
+2,141 |
+ISCS Jump Points 3025 |
+|
+iscs_jp_3030.pdf
+|
+255.82 KB |
+1,535 |
+ISCS Jump Points 3030 |
+|
+iscs_jp_3040.pdf
+|
+255.19 KB |
+1,619 |
+ISCS Jump Points 3040 |
+|
+iscs_jp_3052.pdf
+|
+257.88 KB |
+1,721 |
+ISCS Jump Points 3052 |
+|
+iscs_jp_3057.pdf
+|
+259.29 KB |
+1,594 |
+ISCS Jump Points 3057 |
+|
+iscs_jp_3062.pdf
+|
+258.29 KB |
+3,876 |
+ISCS Jump Points 3062 |
+|
+plan3025.zip
+|
+27.1 KB |
+352 |
+3025 planet data |
+|
+plan3030.zip
+|
+26.99 KB |
+238 |
+3030 planet data |
+|
+plan3039.zip
+|
+27.03 KB |
+249 |
+3039 planet data |
+|
+plan3056.zip
+|
+26.54 KB |
+310 |
+3056 planet data |
+|
+planall.zip
+|
+33.77 KB |
+506 |
+Planet data (all years) |
+|
+prsc_datafiles.zip
+|
+907.83 KB |
+412 |
+PRSC datafiles |

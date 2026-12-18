@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_workersrev_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_workersrev_v1_zi_20261218.zip
+TITLE: pa_s_workersrev_v1.zip
+
+ZIP archive with 2 entries:
+  Workrevg.dpk (158780 bytes)
+  Workers Revenge.txt (1308 bytes)
+
+--- Preview: Workers Revenge.txt ---
+Author: Vereth
+
+Email: Avalon@onramp.net
+Date: 10/18/99
+mission title: Workers Revenge
+
+
+Description: Your boss has called into the high command. He needs to be exstracted from a cross fire between a mercinary unit and a Gost Bear advanced guard. We do not want your boss to bother us again please take care of him <wink> <wink>. 
+
+
+Oh yea. Take out the mercinarys and the gost bear they are interfearing with our work. We have been monitering a skirmish and have droped a camera drone in so you can watch. Take out who ever wins first.
+
+To conceal your landing you will be droped in three different spots. oh yea we did that to make it harder to.  :)
+
+Primary Objectives: 1. Destroy the Boss.
+secondary (also important) Capture Merc Base eliminate the mercs.
+                                                     Take back the Bost Bear held city eliminate the                                                      Gost bear presence.
+                                                     Watch an interesting battle between the                                                                   mercinarys and the gost bear.
+
+Small Artillery: 5
+Large Artillery: 
+Sensor Probes:
+Camera Drones: 2
+Time Limit: 0:00
+Resource Points:275000
+Drop Weight:  480
+Technology Base: Inner Sphere
+

@@ -1,0 +1,184 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/map_pack_solaris_7/solaris_game_world_45-47_small.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_map_pack_solaris_7_solaris_game_world_45_20261218.pdf
+TITLE: solaris_game_world_45-47_small.pdf
+
+SOLARIS ARENAS                                                                           DEVELOPER'S SAY:
+                                                                                         A BRIEF WORD ON SCALE
+      This map pack includes ten of Solaris VII's most popular arena maps, each of
+which has unique features that affect Classic BattleTech game play. The following              As many of you no doubt remember,
+rules simulate these features and are intended as Level 3 supplements for existing       the five Great House arenas featured in this
+BattleTech and CBT: RPG rules. Many are optional rules, indicating features that         map pack originally appeared as part of the
+may be used or discarded for any given scenario.                                         Solaris VII Boxed Set (published in 1991 by
+                                                                                         FASA). That same set included game rules
+      Unless otherwise specified, all of these arenas are fully enclosed, save for a     for BattleMech duels that set the scale of
+few entry points large enough to accommodate BattleMechs (see Arena Entry                combat at a quarter of the standard Classic
+Points in Creating Scenarios, p. 36). This means that the map edges represent            BattleTech scale of 'Mech combat, with
+walls or other barriers impassable to BattleMechs, which theoretically protect           each hex representing a distance of about
+spectators from the giant machines. No unit in any of these enclosed venues may          7.5 meters and each turn representing
+fall or be pushed off a map edge. Instead, units are displaced to one side of their      about 2.5 seconds of combat time.
+current position along the arena wall, and remain in play but suffer damage equal        Expanded rules for weapon recharge/reload
+to their tonnage divided by 10. Divide this damage into 5-point clusters and             times, as well as a host of new movement
+resolve it as if the unit had fallen on the side that faced the wall at the time it was  modes and other special rules, were added
+displaced. If the unit remains standing, the controlling player must make an imme-       to enhance duels with an eye toward a
+diate Piloting Skill Roll to avoid falling in the new hex. This rule replaces the stan-  more detailed roleplaying experience.
+dard scenario rules for Movement and Retreat found on page 103 of the BMR.
+                                                                                              Since that time, the BattleTech game
+
+NON-BATTLEMECH MATCHES                                                                   system and the old MechWarrior roleplaying
+      Players interested in exotic arena battles may use non-BattleMech units in         game have undergone significant changes.
+                                                                                         A majority of the roleplaying rules and spe-
+these arenas, though many feature terrain that such units may find difficult to han-     cial abilities once used in the original
+dle. ProtoMechs and battle armor in CBT games, in particular, may find such terrain      Solaris Boxed Set now appear in the appro-
+features a disadvantage because such units lack piloting skill ratings. Players using    priate products, including the BattleTech
+such units may substitute the unit's Gunnery Skill for any required Piloting Skill       Master Rules, Revised (BMR), Maximum
+Rolls. (Players of CBT: RPG games may use the character's relevant Piloting Skill.)      Tech, Revised (MT) and the MechWarrior's
+
+SURRENDER                                                                                Guide to Solaris VII (S7). The original rules
+      Most arena battles continue until one unit or team is destroyed or crippled, at    are not reprinted here, and the scale of the
+                                                                                         maps and game turns is now the standard
+which point the judges declare victory for the last unit or team still standing.         scale used by Classic BattleTech. This
+However, some stables and MechWarriors, eager to avoid the total loss of their           choice enables players to use these maps
+machines, surrender once they absorb enough damage. A surrender is broadcast             in their roleplaying campaigns and their
+on a general arena frequency that can be picked up by the opponent's machines,           Classic BattleTech scenarios with the same
+and is accompanied by the firing of a "surrender flare" for the benefit of the audi-     depth of play, but without any need for
+ence (and in case of communications damage).                                             scale conversion.
+
+      Unless otherwise specified, BattleMech units will surrender if they have suf-
+
+fered at least the following damage: two engine hits, two gyro hits, one engine hit
+
+and one gyro hit, two sensor hits, the loss of one leg, the loss of a side torso, the
+
+loss of all ranged weapons with a damage capacity of more than 3 points, or if the
+
+pilot suffers four or more hits.
+
+Vehicles in an arena fight will surrender if they lose any mobility by any means (lift fans hit, engine hit and so on), when they
+
+lose all ranged weapons with a damage capacity of more than 3 points, or when all armor in any location is destroyed.
+
+Aerospace units in an arena fight will typically surrender if they suffer two Avionics hits, two FCS hits, a fuel tank hit, two sen-
+
+sor hits, the loss of all weapons (or at least all with a damage capacity of more than 3 points), landing gear damage, or if the pilot
+
+suffers three or more hits.
+
+                                  45
+
+
+BOREAL REACH                                                          Ice
+(DAVION ARENA)                                                              Except for the hexes marked as Rough and the base of
+
+      The Boreal Reach arena (also known as the Davion arena)         the crevasse, the arctic environment is entirely covered in ice.
+is a technological marvel that uses advanced holography,              Rules for ice that affect movement, skidding, Piloting Skill
+sophisticated environmental controls and portable, prefabricat-       Rolls and the like appear on pp. 83-84 of the BMR.
+ed constructs to simulate a wide range of environments rang-
+ing from an arctic wasteland to a tropical forest to a post-          The Crevasse
+apocalyptic urban battleground. The map featured in this map                The crevasse is the arctic map's most prominent feature.
+pack shows one of the Reach's more popular venues--a polar
+glacier--and the rules given below cover that map and setting.        Six levels deep, its floor consists entirely of rough terrain. For
+However, the capabilities of the Boreal Reach are such that           most battles the crevasse is filled four levels deep with water
+virtually any Classic BattleTech terrain or environmental condi-      that has frozen over per the normal rules for ice. Gamemasters
+tions may be simulated instead, including those of the other          and players, however, may opt to keep the crevasse empty,
+arena maps.                                                           creating a real hazard for most MechWarriors to avoid, or may
+                                                                      decide whether the ice is frozen solid or whether units can
+MAP SET-UP                                                            break through it, and under what conditions the ice will break.
+      Unless holding the matches in simulated terrain other
+                                                                      Rock Outcroppings
+than that shown on the Boreal Reach map, no special set-up is               In several areas marked on the map, rock penetrates the
+required. If using standard Classic BattleTech map sheets to
+simulate different terrain types, note that the Davion arena          ice. Irregular and treacherous, these outcroppings produce
+area is the size of two map sheets placed side by side.               effects identical to standard rough terrain and are marked as
+                                                                      such on the map.
+      All four corners of the map designate the Davion Arena's
+entry points. These points do not change, regardless of the           THE FACTORY (MARIK ARENA)
+terrain being simulated. At the beginning of any scenario,
+unless stated otherwise, place opposing units within two                    The Factory arena is exactly that: an old shuttle manufac-
+hexes of these entry points.                                          turing plant (scaled for work using IndustrialMechs) converted
+                                                                      for use as a BattleMech dueling ground. Much of the structure
+SPECIAL FEATURES (ARCTIC MAP)                                         has been allowed to decay with age, creating all sorts of
+      The arctic environment remains one of the most popular          unique hazards ranging from unstable floors and pit traps to
+                                                                      lots of sensor-scattering scrap metal. The factory grounds are
+venues used by the Boreal Reach Arena, where the extreme              dominated by two large, multi-floored structures that are fea-
+cold and ice present unique challenges to the combatants.             tured on the map in a cut-away format. The main map appears
+The following rules outline these challenges and features.            on the left and represents the ground floor, while additional
+                                                                      levels appear on the right side.
+Extreme Cold
+      The standard temperature used for the Boreal Reach's            MAP SET-UP
+                                                                            The Factory features two entry points, with the primary
+arctic environment is -40 degrees Centigrade, but if the
+gamemaster or players so desire, temperatures in this setting         located on the lower right corner of the ground floor and the
+can range from a low of -60 Centigrade to a high of -20               secondary located in the upper right corner. Unlike the Boreal
+degrees. The rules for how these temperatures affect                  Reach, where units begin near the entry points, the Factory
+BattleMech heat dissipation appear on p. 83 of the BMR.               features a number of pre-designated starting points, marked
+                                                                      on the map as a set of paired letters. To determine in which of
+
+                                                                  46
+
+
+these hexes the combatants are placed at the start of a sce-              levels high, but none can support more than 10 tons in weight.
+nario, both players roll 2D6. The player who rolls the highest            The larger tank is hollow, has no roof and is riddled with holes
+result may choose a starting hex marked by one of these let-              on various sides that can permit a unit to move or shoot
+ters. The opposing player must then place his unit on the other           through it with ease.
+map hex that bears the same letter.
+                                                                                The smaller tanks may, at the gamemaster's or players'
+SPECIAL FEATURES                                                          discretion, contain chemicals that can explode when fired
+      The Factory's multi-level map has a number of special fea-          upon. Players or the gamemaster should determine this before
+                                                                          play begins. For combat purposes, treat these smaller tanks as
+tures described in the rules below.                                       if they have a CF of 15. If either tank has its CF reduced to 0
+                                                                          from weapons fire, roll 2D6. On a result of 6 or higher, the tank
+The Bridge                                                                explodes, causing 10 points of damage to all units standing in
+      A bridge, located on the second floor of each building,             adjacent hexes (applied as LRM damage, using Front Location
+                                                                          Table). The tank hex itself is on fire once a tank explodes, and
+joins the two structures on the map. Originally designed with a           remains so until the end of the scenario. Smoke from these
+maximum weight limit of 50 tons, this bridge has been rein-               fires behaves per the rules on p. 80 of the BMR.
+forced in recent years, and now is strong enough to support
+100 tons. Each hex of the bridge has a CF of 110, and the                       Full tanks are a recent change made to the Factory after
+entire span (from hex 0610 to hex 0909) will collapse if two              3063. Matches fought before this time feature harmless, empty
+or more hexes are destroyed.                                              tanks. Tanks destroyed by physical attacks--either intentional-
+                                                                          ly or accidentally--cause no damage and do not explode.
+Elevators
+      Each of the buildings features an elevator with a 125-ton           Walls
+                                                                                Thick, solid lines denote walls in all the structures in the
+capacity. One is located in the upper right corner of the left-
+hand structure, while the other is in the lower right corner of           Factory. These walls are heavily reinforced and have an effective
+the right-hand structure. These elevators are controlled by spe-          CF of 160; for simplicity's sake, no matter how many wall hex
+cial comm units rigged into machines used during a duel here,             sections are destroyed, the entire wall never collapses. Players
+and may go up or down one level per turn. Their operation                 should indicate a rubbled wall with a marker on the map. Units
+costs 1 MP per level (reflecting the time spent in transit) for           may not pass through these walls until the walls are destroyed.
+any units riding in them; provided there is sufficient MP avail-
+able, a unit can move into an elevator on the same level, ride            Sensor Interference (Optional Rule)
+up or down and move out of it in the same Movement Phase.                       Heavy amounts of scrap metal and other features scram-
+
+      Units outside an elevator may call an elevator that is on           ble all sensors used in the Factory. To reflect this, any use of
+another floor if the controlling player declares such an action dur-      the Sensor Operations skill (CBT: RPG) suffers a +2 TN penal-
+ing the Movement or End phases of any turn, while the unit is             ty. In BattleTech games, this effect renders active probes use-
+standing adjacent to the elevator's hex. The elevator will arrive a       less, doubles the range of ECM "bubbles" and reduces rolls on
+number of turns later equal to the distance between the elevator's        the Missile Hits table by 2.
+current floor and the one to which it has been called. If two units
+on different levels call for the same elevator, the elevator moves        ISHIYAMA (KURITA ARENA)
+from its present location toward the unit that won Initiative.
+                                                                                The Ishiyama arena (also known as Stone Mountain) is a
+Pits                                                                      maze of caves that runs through a craggy, artificial mountain
+      A number of the floors in the upper floors have collapsed
+
+over the years, creating pits through which opposing 'Mechs may
+see and fire upon one another, or may simply drop through. These
+pits appear on the map with solid lines on the levels where they
+exist, while the level immediately below features a dotted outline
+of the same hole in a corresponding hex. Use all standard terrain
+movement and LOS combat rules from the BMR.
+
+Ramp
+      The ramp inside the right-hand building allows a unit to
+
+move up or down as if on level ground, meaning that changing
+levels does not create an additional movement cost.
+
+Tanks
+      The tanks located in the upper right corner of the map
+
+present an interesting challenge. All three tanks stand two
+
+                                                                      47

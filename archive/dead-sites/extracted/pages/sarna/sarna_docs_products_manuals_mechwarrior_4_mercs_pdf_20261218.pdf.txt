@@ -1,0 +1,730 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/manuals/mechwarrior_4_mercs.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_manuals_mechwarrior_4_mercs_pdf_20261218.pdf
+TITLE: mechwarrior_4_mercs.pdf
+
+SAFETY WARNING                                                                                CONTENTS
+
+ABOUT PHOTOSENSITIVE SEIZURES                                                                 INCOMING MESSAGE                   2
+
+A very small percentage of people may experience a seizure when exposed to                    PREBATTLE CHECKLIST                3
+certain visual images, including flashing lights or patterns that may appear
+in video games. Even people who have no history of seizures or epilepsy may                   INSTALLING AND LAUNCHING THE GAME  3
+have an undiagnosed condition that can cause these "photosensitive epileptic
+seizures" while watching video games.                                                         GETTING HELP                       3
+
+These seizures may have a variety of symptoms, including lightheadedness,                     OPERATIONAL SCREENS                4
+altered vision, eye or face twitching, jerking or shaking of arms or legs, disori-
+entation, confusion, or momentary loss of awareness. Seizures may also cause                  ROSTER                             4
+loss of consciousness or convulsions that can lead to injury from falling down
+or striking nearby objects.                                                                   MAIN MENU                          5
+
+Immediately stop playing and consult a doctor if you experience any of these                  COMMAND CENTER                     6
+symptoms. Parents should watch for or ask their children about the above
+symptoms--children and teenagers are more likely than adults to experience                    STAR SYSTEMS                       7
+these seizures.
+                                                                                              ORBITAL VIEW                       8
+The risk of photosensitive epileptic seizures may be reduced by taking the fol-
+lowing precautions:                                                                           MISSION VIEW                       9
+
+� Play in a well-lit room.                                                                    FREE MARKET                        10
+
+� Do not play when you are drowsy or fatigued.                                                SOLARIS VII ORBITAL VIEW           11
+
+If you or any of your relatives have a history of seizures or epilepsy, consult a             SOLARIS VII MISSION VIEW           12
+doctor before playing.
+                                                                                              UNDERSTANDING THE COCKPIT          13
+Information in this document, including URL and other Internet Web site references, is
+subject to change without notice. Unless otherwise noted, the example companies, orga-        FINDING SOME ACTION                16
+nizations, products, domain names, e-mail addresses, logos, people, places, and events
+depicted herein are fictitious, and no association with any real company, organization,       CAMPAIGN                           16
+product, domain name, e-mail address, logo, person, place or event is intended or should
+be inferred. Complying with all applicable copyright laws is the responsibility of the user.  INSTANT ACTION                     17
+Without limiting the rights under copyright, no part of this document may be reproduced,
+stored in or introduced into a retrieval system, or transmitted in any form or by any means   MULTIPLAYER                        17
+(electronic, mechanical, photocopying, recording, or otherwise), or for any purpose, with-
+out the express written permission of Microsoft Corporation.                                  MULTIPLAYER GAME TYPES             19
+
+Microsoft may have patents, patent applications, trademarks, copyrights, or other intel-      BATTLE STRATEGIES                  20
+lectual property rights covering subject matter in this document. Except as expressly
+provided in any written license agreement from Microsoft, the furnishing of this document     BATTLEMECH SPECIFICATIONS          23
+does not give you any license to these patents, trademarks, copyrights, or other intel-
+lectual property.                                                                             WORKING IN THE MECHLAB             32
+
+� & p 1998-2002 Microsoft Corp. All rights reserved.
+
+BattleTech material � 2002 WizKids LLC. BattleMech, BattleTech, 'Mech, and
+MechWarrior are trademarks or registered trademarks of WizKids LLC and/or Microsoft
+Corporation in the United States and/or other countries. Microsoft, Direct3D, DirectX,
+FASA Studio, MSN, and Windows are either registered trademarks or trademarks of
+Microsoft Corporation in the United States and/or other countries.
+
+The names of actual companies and products mentioned herein may be the trademarks of
+their respective owners.
+
+                                                                                                                                     1
+
+
+   INCOMING MESSAGE                                                         PREBATTLE CHECKLIST
+
+   DATE:  17 DECEMBER 3064                                                  INSTALLING AND LAUNCHING THE GAME
+   TO:    MERCENARY COMMAND APPLICANT NO. 7912
+   FROM:  MERCENARY REVIEW AND BONDING COMMISSION (MRBC)                    Insert Microsoft� MechWarrior� 4: Mercenaries video game
+   SUBJ:  APPLICATION FOR MEMBERSHIP                                        Disc 1 into your CD-ROM drive. When the Setup screen appears,
+                                                                            click Install, and then follow the instructions on the screen. You'll be
+   CONGRATULATIONS, your application for membership in the MRBC is          given the option to place an icon on your desktop. For subsequent
+   approved. You are hereby granted an interim license to do business       play, double-click the icon to start the game.
+   as a MechWarrior mercenary company with the same privileges              If Setup does not begin automatically, or for other pertinent
+   afforded a full member. You are authorized to proceed under the          information, refer to the Readme file on MechWarrior 4:
+   following condition(s):                                                  Mercenaries Disc 2.
+   1. (A) You must find a sponsor to underwrite your company and
+                                                                            GETTING HELP
+       provide guidance during your initial year.
+       (B) As a courtesy, we provide you with the following names of        ROLLOVER TEXT Help is provided for most user interface screens
+       mercenary regiments that have expressed interest in sponsoring       in the form of rollover text. As you pass the mouse pointer over any
+       you. Please make contact at your earliest convenience.               screen feature, Help text is displayed in the ComStar Information
+                                                                            Network box in the lower part of the screen.
+        WOLF'S DRAGOONS                                                     TUTORIAL To learn how to play MechWarrior 4: Mercenaries, click
+                                                                            Training on the Main Menu.
+        NORTHWIND HIGHLANDERS                                               INFO ON THE WEB To learn more about MechWarrior 4:
+                                                                            Mercenaries or other games developed by FASA StudioTM, visit
+        KELL HOUNDS                                                         http://www.fasastudio.com.
+                                                                            EQUIPMENT SPECIFICATIONS For further details on BattleMechs,
+        GRAY DEATH LEGION                                                   weapons, vehicles, and terrains included in this game, see the
+                                                                            Specs.pdf file in the Goodies folder on MechWarrior 4: Mercenaries
+   POSTSCRIPT:                                                              Disc 2.
+
+   Given recent events (to wit, the Federated Commonwealth Civil War),                                                                               3
+   the need for experienced BattleMech� pilots will likely increase in the
+   Lyran sector.
+
+          TRANSMISSION OVER...
+
+2
+
+
+OPERATIONAL SCREENS
+
+      ROSTER                                                                    MAIN MENU
+
+        On the Roster screen, you create new pilot profiles and company         TRAINING Learn how to play MechWarrior 4: Mercenaries.
+        names or edit existing ones. When creating a new profile, you           INSTANT ACTION Play individual scenarios. Victory and defeat have
+        must choose from one of four sponsors: Wolf's Dragoons,                 no effect on other scenarios.
+        Northwind Highlanders, Kell Hounds, or Gray Death Legion. A brief       CAMPAIGN Become part of the MechWarrior 4: Mercenaries story.
+        description of each is provided, so you can compare the benefits and    What happens to you on the battlefield affects future missions.
+        consequences of selecting one over another. Once you have aligned       MULTIPLAYER Engage others in online combat.
+        a pilot with a sponsor, that pilot maintains the association with that  MECHLAB Customize your 'Mech�.
+        sponsor for the duration of the game.                                   ROSTER Create a pilot profile and select a mercenary sponsor for
+                                                                                your unit.
+4                                                                               OPTIONS Edit game settings for graphics, audio, controller, and
+                                                                                multiplayer play.
+
+                                                                                                                                                         5
+
+
+   OPERATIONAL SCREENS
+
+   COMMAND CENTER                                                   STAR SYSTEMS
+
+   The Command Center shows your account balance and the status of  Seek work as a mercenary in various planetary systems. Each
+   your reputation.                                                 system has its own campaign--problems that could use talent like
+                                                                    yours. One system in particular offers you the chance to earn money
+   MRBC RATING Check your rating in the MRBC's system, which ranks  by entertaining the masses. For more on that opportunity, see
+   mercenary units' capabilities and professionalism.               "Solaris VII Orbital View," page 11.
+
+   NEWS Read up on current events. You never know what you          Before you commit to action, check the readout on the left side for an
+   might learn.                                                     overview of each campaign. If you need to travel to a different system
+                                                                    than you're in, you'll have to pay a jump fee. The fee is automatically
+   UNIT STATS Track your statistics, such as 'Mech kills, C-Bills   deducted from your account when you launch the campaign.
+   earned, and so on.
+
+6                                                                                                                                            7
+
+
+OPERATIONAL SCREENS
+
+      ORBITAL VIEW                                                           MISSION VIEW
+
+        Each planetary system has its own set of troubles. The Orbital       The Mission View screen provides mission briefings and lets you
+        View screen provides summaries of the missions within a given        select pilots for your primary and secondary lances. A lance is a unit
+        star system.                                                         of up to four 'Mechs.
+        Before jumping in, read up on mission particulars. Check the
+        ComStar Information Network box at lower left for details. To learn  MISSION BRIEFING Mission goals and objectives are displayed in
+        about current events, check the news feed at upper left.             the ComStar Information Network box, and the Mission Map shows
+                                                                             key locations such as drop points and navigation (or nav) points.
+8
+                                                                             PILOT SELECTION It is your task to select pilots from the duty
+                                                                             roster and assign each a 'Mech. Most missions let you deploy a
+                                                                             primary lance. In some, you can also deploy a secondary lance; to do
+                                                                             so, you'll need a pilot who is qualified as a lance commander.
+
+                                                                             DROP WEIGHT The combined tonnage of your lances cannot exceed
+                                                                             the total weight of the drop.
+
+                                                                             DROP FEE You pay a drop fee for each mission undertaken.
+
+                                                                                                                                                      9
+
+
+OPERATIONAL SCREENS
+
+       FREE MARKET                                                                SOLARIS VII ORBITAL VIEW
+
+         In the Free Market, you can hire and fire personnel and buy and sell     Solaris VII is not a mission so much as an opportunity--an
+         'Mech chassis and weapons. Get rid of a deadweight pilot, or make a      opportunity for you to make some serious C-Bills fast. Ever thought
+         few quick C-Bills by selling materiel. When a transaction is finalized,  of yourself as the gladiator type? If you're in need of cash, or if you
+         your account is credited or debited accordingly.                         just like fighting for the sake of fighting and don't mind thousands of
+                                                                                  rabid fans cheering you--or jeering you--you're going to like Solaris
+         PERSONNEL To acquire the services of a pilot, drag that pilot's icon     VII. Choose among three arenas: the Factory, the Jungle, and the
+         from the Market Items personnel list to the Transaction window at        most prestigious of them all, the Coliseum.
+         center, and then click Buy/Hire. To dismiss a pilot, drag that pilot's   Competition begins with the light 'Mech class. You'll have to work
+         icon from your Current Inventory personnel list to the Transaction       your way up to the assault class. Prize money is based on weight
+         window, and then click Sell/Fire.                                        class. The heavier the competition, the more C-Bills you can earn.
+         EQUIPMENT To acquire new chassis or weapons, drag items from the
+         Market Items list to the Transaction window, and then click Buy/Hire.                                                                            11
+         To sell off your chassis or weapons, drag items from your Current
+         Inventory list to the Transaction window, and then click Sell/Fire.
+
+10
+
+
+OPERATIONAL SCREENS                                                            UNDERSTANDING THE COCKPIT
+
+                                                                                      1      2                      3       4      5
+
+                                                                               6                                                                       9
+
+                                                                               7                                                                       10
+
+                                                                               8                                                                       11
+
+       SOLARIS VII MISSION VIEW                                                   12     13     14                  15  16     17     18
+
+         When you've chosen an arena on Solaris VII, you're transported to     The heads-up display (HUD) is the most important feature of your
+         that arena. Here you'll find information posted, such as the prize    'Mech cockpit. The HUD provides real-time combat information
+         money the upcoming game pays and the game entry fee. Your             superimposed over your windshield so you can read it without taking
+         personal stats for a particular venue and for your Solaris games so   your eyes off the battlefield.
+         far are also listed.
+         Also--and perhaps most important to a fledgling mercenary                1 Lancemate damage indicator          10 Target direction indicator
+         struggling for acclaim--you can use the Victory Dedicated To list        2 Mission objectives                  11 Torso twist indicator
+         to dedicate your victories to either House Steiner, House Davion, or     3 Compass                             12 Target damage indicator
+         nobody. Dedicating victories can boost your approval rating in the       4 Nav point indicator                 13 Heat gauge
+         eyes of your chosen group.                                               5 Weapon/weapon group status          14 Coolant gauge
+                                                                                  6 Enemy fire direction indicator      15 Radar
+12                                                                                7 Pitch indicator                     16 Speed indicator
+                                                                                  8 Targeting reticle                   17 Field of vision
+                                                                                  9 Weapon in range indicator           18 Your damage indicator
+
+                                                                                                                                                           13
+
+
+    UNDER STANDING THE COCKPIT                                          Or control your 'Mech using the following keyboard commands.
+
+                                                        1
+
+                                                                        MOVEMENT                             WEAPONS AND TARGETING
+
+                                                                        Throttle up               =          Fire weapon/group          ENTER
+
+                                          2                             Throttle down             MINUS (-)  Toggle single/group fire   \
+
+                                                   3                    Turn left                 Keypad 4   Switch to next weapon      ] or P
+                                    4
+                                                                        Turn right                Keypad 6   Switch to previous weapon  [
+                                                 5
+                                          10                            Pitch up                  Keypad 2   Weapon group 1             INSERT
+
+                                                                        Pitch down                Keypad 8   Weapon group 2             HOME
+
+     67                         13      11                              Twist torso left          Keypad 7   Weapon group 3             PAGE UP
+    89
+                                                                        Twist torso right         Keypad 9   Weapon group 4             DELETE
+
+                                    12                                  Toggle                 BACKSPACE     Weapon group 5             END
+
+                                                      17                forward/reverse                      Weapon group 6 PAGE DOWN
+
+         16                                                             Reverse                   MINUS (-)  Target next enemy
+
+                                                                                                                                        E
+
+                                                                        Use Jump Jets             J          Target nearest enemy SHIFT+E
+
+                                                                        Switch to next nav point  N          Target previous enemy CTRL+E
+
+    14                                                                  Center legs to torso SPACEBAR        Select unit in reticle     Q
+              15
+                                                                        Center torso SHIFT+SPACEBAR          Select next friendly       W
+
+                                                                        Throttle 0-100%           1-0        Select nearest friendly SHIFT+W
+
+                                                                        LANCEMATE CONTROL                    Select previous friendly CTRL+W
+                                                                        Call up lancemates 1-3
+                                                                        Call up primary lance     F1-F3      Select previous nav point CTRL+N
+                                                                        Call up lancemates 4-7        F4
+    You can control a 'Mech by joystick. For information on basic game  Call up secondary lance              Set damage diagram PERIOD (.)
+    commands, see the back cover.                                       Call up both lances       F5-F8
+                                                                                                      F9     to bar format
+
+                                                                                                     F10     Set enemy damage COMMA (,)
+
+                                                                                                             diagram to bars
+
+    1 Fire group 1 weapons              10 Pitch torso down                                                  Activate mouse             CTRL+\
+    2 Hat button (change view)          11 Turn right
+    3 Fire group 2 weapons              12 Pitch torso up               LANCEMATES CALLED UP
+    4 Zoom reticle window               13 Turn left
+    5 Fire group 3 weapons              14 Forward/reverse throttle     Attack my target          F1
+    6 Use Jump Jets                     15 Use SHIFT functionality
+    7 Switch to next nav point          16 Twist torso left             Defend my target          F2
+    8 Target enemy in reticle           17 Twist torso right
+    9 Target next enemy                                                 Form up on me             F3
+
+                                                                        Hold fire                 F4
+
+                                                                        Go to my nav point        F5
+
+                                                                        Stop                      F6
+
+                                                                        Shut down                 F7
+
+                                                                        Attack nearest threat     F8
+
+                                                                        Repair at nearest bay     F9
+
+14                                                                                                                                               15
+
+
+    FINDING SOME ACTION                                                     INSTANT ACTION
+
+    CAMPAIGN                                                                Click Instant Action on the Main Menu and then choose one of the
+                                                                            following three action types.
+    The year is now 3066, and the political backdrop is the civil war
+    between the Federated Commonwealth and the Lyran Alliance.              MISSION PLAY Play any individual mission of the campaign. Victory
+    The strife began with Victor Davion's call to arms against his sister,  or defeat has no impact on other missions.
+    Lyran Archon Katrina Steiner, following the assassination of their
+    brother Arthur.                                                         TRAINING Take a refresher course in basic combat skills.
+
+    In this struggle, talented MechWarriors like yourself are in hot        WAVE Fend off waves of attackers. You determine the map and the
+    demand. The MRBC has just authorized your new company for               'Mechs to engage.
+    mercenary work. After securing the required sponsorship from
+    a full-fledged mercenary regiment--Wolf's Dragoons, Northwind           MULTIPLAYER
+    Highlanders, Kell Hounds, or Gray Death Legion--your company
+    has ample opportunity to make a name for itself.                        Up to 16 players can engage in one-on-one or team combat.
+                                                                            Join an existing game or host one of your own. To connect to a
+    There are numerous planetary systems where battles rage. And            multiplayer game, go to the Microsoft� MSN� Games site at
+    there's Solaris VII, the entertainment capital of the universe, where   www.zone.msn.com or click Multiplayer on the Main Menu. For
+    'Mechs slug it out for fame and fortune in front of throngs of rabid    details, refer to the following.
+    fans. But whatever prizes a Solaris jock wins, you itch for real-world
+    fighting. Surely there's a walk-on part in this war for a budding       CONNECTION TYPES
+    mercenary entrepreneur like you.
+                                                                            Before you can join or host a game, you must establish a connection.
+                                                                            The following types are available.
+
+                                                                            MODEM Games are played among computers using modems.
+
+                                                                            ISDN Games are played over an Integrated Services Digital
+                                                                            Network (ISDN).
+
+                                                                            XDSL Games are played over a Digital Subscriber Line (DSL).
+
+                                                                            CABLE Games are played over a cable Internet service connection.
+
+                                                                            LAN Games are played over a Local Area Network (LAN).
+
+16                                                                                                                                                17
+
+
+    FINDING SOME ACTION                                                   MULTIPLAYER GAME TYPES
+
+    TO HOST YOUR OWN GAME                                                 The following describes the multiplayer games available and the
+    1 In the Multiplayer screen, select a connection from the list, and   scoring for each.
+
+        then click Host.                                                  BATTLE (TEAM AND INDIVIDUAL) Kill or be killed. You get points for
+    2 In the Host Setup screen, set game options, and then click Start.   killing the enemy and destroying enemy weapons and components.
+                                                                          You get penalized for shooting your lancemates. The size of your
+        Your game is then advertised online (unless you choose            'Mech determines your bonus--lighter chassis score more points
+        otherwise).                                                       per kill and damage inflicted than heavier chassis.
+    3 In the Game Lobby, choose your 'Mech, mission, and so on.
+        You can also add computer players (or bots) by clicking Add Bot.  DESTRUCTION (TEAM AND INDIVIDUAL) Kill your opponent as many
+    4 When all players are ready to play, click Launch.                   times as you can in a given time frame. You get points for kills.
+        If you need to remove a player from the game, click his or her
+        status button, and then click Kick Out.                           MISSION PLAY (TEAM) Each of two teams in a structured conflict
+                                                                          receives a set of mission objectives. Play continues until a team
+    TO JOIN AN EXISTING GAME                                              meets its objectives, a time limit elapses, or all players from one
+    1 In the Multiplayer screen, select a connection from the list, and   team are destroyed.
+
+        then click Connect.
+    2 In the Server Browser screen, select an available game from the
+
+        list, and then click Join.
+        If you want to chat with other online players before joining a
+        game, click Zone Chat and then follow the instructions on the
+        screen. Note that a chat room must be selected before you can
+        converse.
+    3 In the Game Lobby, choose your 'Mech and (if required) a team.
+        When you're ready, click Ready or click the status box next to
+        your 'Mech to change status from standby to ready. When all
+        players who have joined are ready, the game starts.
+
+18                                                                                                                                             19
+
+
+    BATTLE STRATEGIES                                                      STAY COOL If your 'Mech overheats, it shuts down and you lose
+                                                                           movement, the HUD, radar, and so on, until you've cooled off. To
+    KNOW YOUR ENEMY Study "BattleMech Specifications," page 23, or         prevent overheating, stop firing your weapons, jump into a lake or
+    the Specs.pdf file to compare your 'Mech to those of your opponents.   river, or perform a coolant flush (press F). If you have persistent heat
+    Note your enemy's armor, weapons, and weapon ranges, and then          problems, consider adding more heat sinks. If your 'Mech becomes
+    choose a 'Mech that counters well. The Specs.pdf file is in the        hot enough to begin shutting down, you'll have a few seconds to
+    Goodies folder on MechWarrior 4: Mercenaries Disc 2.                   override shutdown (SHIFT+O).
+
+    USE YOUR SENSORS All 'Mechs carry battle awareness sensors             KEEP MOVING When you slow down or stop, you become an easier
+    that detect 'Mech power signatures and radar signals. To lessen an     target. Also, avoid attacking straight on. Always pivot to fire, and try
+    enemy's ability to see you, power down (press S to shut down and       circular sweeps around your opponent.
+    power up). Or switch your radar to passive so it receives signals but
+    does not transmit (press CTRL+R to toggle radar between active         CROUCH OR HIDE If you must stop, consider crouching (press C to
+    and passive).                                                          crouch and again to stand). Crouching makes you a smaller target
+                                                                           and harder to hit. Or use the terrain to hide. Although you are
+    ASSESS ENEMY VULNERABILITY When you place your HUD reticle             still visible on an enemy's HUD, many missiles require line-of-sight
+    over a targeted 'Mech (press E to cycle through targets), you see      targeting to lock onto you.
+    an assessment of its damage. For example, a seriously damaged
+    limb flashes red, and a destroyed limb is blackened out. Seize upon    USE YOUR LANCEMATES You're in command--let your subordinates
+    any vulnerability. You can also evaluate damage visually. A 'Mech      take the brunt of an assault. Call up your lancemates individually
+    with serious leg damage limps, and its speed drops. Smoke or fire      (F1-F3, F5-F8), your primary or secondary lance as a whole (F4 or
+    pouring from a 'Mech chassis indicates serious damage.                 F9), or both lances at once (F10). Then use keys F1-F9 to order
+                                                                           them to attack, fall back, move on, and so on.
+
+                                                                           PERFORM FIELD REPAIRS You can perform field repairs on your
+                                                                           'Mech by simply entering the nearest repair bay. When repairs are
+                                                                           complete, your 'Mech powers up on its own. Note that any item that
+                                                                           has been completely destroyed cannot be repaired.
+
+20                                                                                                                                                   21
+
+
+    BATTLE STRATEGIES                                                         BATTLEMECH SPECIFICATIONS
+
+    CHANGE VIEWS At times, a different viewpoint can improve your             Following are default equipment specifications for the 'Mechs
+    chances on the battlefield. For example, it can be difficult to maintain  available in the game, including weapon configurations, armor types,
+    a visual lock on air vehicles from inside your cockpit. Press V to        maximum speeds, and so on. For additional details on 'Mechs and
+    toggle views between the cockpit (default) and outside your 'Mech.        specifications on weapons, vehicles, and terrains, see the Specs.pdf
+                                                                              file in the Goodies folder on MechWarrior 4: Mercenaries Disc 2.
+    RAMMING If you're out of ammo or your weapons have failed, you
+    can always try ramming your enemy. The amount of damage inflicted         ABBREVIATIONS USED IN THE FOLLOWING TABLES
+    increases with the velocity of the impact.
+                                                                              AC     Autocannon
+    DEATH FROM ABOVE If your 'Mech has Jump Jets, try jumping                 BAP    Beagle Active Probe
+    into the air and landing on your opponent. Although this is a difficult   CSMRM  Clan Streak Medium-Range Missile
+    maneuver to execute, it can inflict tremendous damage.                    CSTRK  Clan Streak Short-Range Missile
+                                                                              ECM    Electronic Countermeasures
+    CIRCLE OF DEATH The "Circle of Death," as it's commonly referred          ER     Extended Range
+    to by MechWarriors, is an offensive maneuver where you and your           FF     Ferro Fibrous (armor)
+    lancemates encircle an enemy to attack while blocking its escape.         IFF    Identification of Friend or Foe
+    Be careful, though, not to shoot a friendly 'Mech on the other side of    IS     Inner Sphere
+    the enemy.                                                                KPH    Kilometers per Hour
+                                                                              LAMS   Laser Anti-Missile System
+    SELF-DESTRUCT If the situation has become completely hopeless--           LBX    Luxor Ballistic (ballistic weapon)
+    your weapons are gone, you have no hope of winning--there's always        Lg     Large
+    the coward's way out. Press CTRL+Z to self-destruct.                      LRM    Long-Range Missile
+                                                                              Med    Medium
+                                                                              MG     Machine Gun
+                                                                              MRM    Medium-Range Missile
+                                                                              Narc   Narc Beacon (targeting beacon)
+                                                                              PPC    Particle Projection Cannon
+                                                                              R      Reactive (armor)
+                                                                              RAC    Rotary Autocannon
+                                                                              Ref    Laser Reflective (armor)
+                                                                              Sm     Small
+                                                                              SRM    Short-Range Missile
+
+22                                                                                                                                                  23
+
+
+BATTLEMECH SPECIFICATIONS
+
+NAME       CLASS            ARMOR  MAX                        GROSS  JUMP  COMPONENTS WEAPONS
+                            TYPE,  SPEED                      TONS   JETS
+                            TONS   (KPH)
+
+LIGHT 'MECHS (25-35 TONS)
+
+COUGAR     Clan FF4.5 97 35 Yes                                            BAP       ER Lg Laser, ER Med Laser,
+                                                                           None      ER Sm Laser, Clan LRM 10 (2)
+FLEA       Inner FF Sphere 4.5 132 20 No                                   None      Sm Laser (2), MG Array (3)
+                                                                           None      Med Laser (5), SRM 6, MG Array
+OSIRIS     Inner FF Sphere 5.0 130 30 Yes                                  None      Med X-Pulse Laser, Sm X-Pulse Laser (2), LRM 10 (2)
+                                                                           ECM, BAP  ER PPC (2)
+OWENS      Inner FF Sphere 6.5 102 35 No                                   ECM       Sm Laser, Sm Pulse Laser (2), LRM 15, Narc
+                                                                           None      ER Lg Laser, ER Med Laser, Clan LRM 10 (2)
+PUMA       Clan FF7.0 83 35 No                                                       Med Pulse Laser (2), Lg X-Pulse Laser
+
+RAVEN      Inner FF Sphere 6.5 100 35 No
+
+ULLER      Clan FF4.5 125 30 No
+
+WOLFHOUND  Inner Ref Sphere 10.0 100 35 No
+
+MEDIUM 'MECHS (40-55 TONS)
+
+ARCTIC WOLF* Clan FF8.0 97 40 No                                           None      CSTRK 6 (4)
+
+BUSHWACKER Sphere 8.5 Inner FF 85 55 No                                    None      Med Pulse Laser (2), LRM 5, LRM 10, AC 10
+
+CHIMERA    Inner Ref Sphere 9.0 102 40 Yes                                 None      Lg Laser, Med Laser, MRM 20, MG Array
+
+        * Microsoft� MechWarrior� 4: Clan `Mech Pak required                                                                              25
+24
+
+
+BATTLEMECH SPECIFICATIONS
+
+NAME         CLASS         ARMOR  MAX    GROSS                         JUMP  COMPONENTS WEAPONS
+                           TYPE,  SPEED  TONS                          JETS
+                           TONS   (KPH)
+
+Medium 'Mechs continued
+
+HELLHOUND    Clan          FF8.5 98 50 No                                    None        ER Lg Laser (2), CSTRK 6, Clan LBX AC 10
+                           FF8.0 106 45 Yes
+HELLSPAWN    Inner         FF9.5 98 50 No                                    ECM         Med Pulse Laser (3), SRM 6 (2)
+HUNCHBACK**  Sphere        FF8.5 85 55 No                                    ECM,
+                           FF9.0 102 45 Yes                                  IFF Jammer  Med Laser (2), SRM 6, LBX AC 20
+             Inner         FF8.0 95 50 Yes                                   BAP
+             Sphere                                                                      ER Lg Laser (2), ER Med Laser (2), Clan LRM 15 (2)
+                                                                             None        ER Lg Laser, ER Sm Laser, ER Med Pulse Laser (3),
+RYOKEN       Clan                                                                        CSTRK 6, Clan MG Array (2)
+                                                                             None        PPC (2), SRM 6, MG Array (2)
+SHADOW CAT   Clan
+UZIEL
+             Inner
+             Sphere
+
+HEAVY 'MECHS (60-75 TONS)
+
+ARGUS        Inner Ref Sphere 12.0 81 60 No                                  None        Med Laser (2), LRM 10, Ultra AC 5 (2), MG Array
+
+BLACK KNIGHT Sphere 13.0 Inner FF 75 75 No                                   None        Lg Laser (2), Med Laser, PPC (2)
+
+CATAPULT     Inner R Sphere 12.5 76 65 Yes                                   BAP         Lg Laser, Sm Pulse Laser, LRM 20 (2)
+                                                                             Enhanced    ER Med Laser (2), Clan LRM 15 (2),
+CAULDRON-BORN* Clan FF12.5 86 65 No                                          Optics      Clan LBX AC 10 (2)
+                                                                             None        Med Laser, LRM 10, AC 5, Heavy Gauss Rifle
+DRAGON**     Inner FF Sphere 8.5 85 60 No
+
+        ** Microsoft� MechWarrior� 4: Inner Sphere `Mech Pak required        * Clan `Mech Pak required
+26                                                                                                                                                     27
+
+
+    BATTLEMECH SPECIFICATIONS
+
+    NAME                    CLASS   ARMOR  MAX    GROSS  JUMP  COMPONENTS WEAPONS
+                                    TYPE,  SPEED  TONS   JETS
+                                    TONS   (KPH)
+
+    Heavy 'Mechs continued
+
+    LOKI                    Clan    FF9.5 83 65 No             ECM, LAMS   ER Med Laser (4), CSTRK 6, Clan LBX AC 10 (2)
+                                    FF11.5 80 75 No            None        ER Lg Laser (2), ER Med Pulse Laser (2),
+    MAD CAT                 Clan    Ref 14.0 73 70 No          None        Clan LRM 20 (2), Clan MG Array (2)
+                                    FF13.0 75 75 Yes           ECM         ER Lg Laser (3), ER Sm Pulse Laser, ER PPC (2)
+    NOVA CAT                Clan    FF10.5 85 70 Yes           None
+    THANATOS                        R12.0 80 60 No             None        Med Pulse Laser (3), MRM 20, LBX AC 20
+    THOR                    Inner
+                            Sphere                                         ER Med Laser (4), Clan LRM 15, Clan Ultra AC 5 (2)
+
+                            Clan                                           ER Med Pulse Laser (4), Clan LRM 20 (2)
+
+    VULTURE                 Clan
+
+    ASSAULT 'MECHS (80+ TONS)
+
+    ATLAS                   Inner   FF18.0 51     100 No       ECM, LAMS,  Sm Laser (3), PPC (2), LRM 15, Gauss Rifle
+                            Sphere  FF15.0 70                  IFF Jammer
+                                    FF14.5 51                  None        Med Laser (2), PPC (3), SRM 4
+    AWESOME                 Inner   FF18.0 53     80     No
+                            Sphere  FF18.0 57                  None        ER Lg Laser (4), ER Med Pulse Laser (4), Clan LRM
+                                                                           10, Clan Ultra AC 5 (2), Clan MG Array (2)
+    DAISHI                  Clan                  100 No       None
+                                                                           Lg Laser (2), Med Laser (3), Heavy Gauss Rifle (2)
+    FAFNIR                  Inner                 100 No       ECM
+                            Sphere                                         ER Lg Laser, ER Med Laser (2), ER PPC,
+                                                                           Clan Ultra AC 20
+    GLADIATOR               Clan                  95     Yes
+
+28                                                                                                                             29
+
+
+    BATTLEMECH SPECIFICATIONS
+
+    NAME          CLASS       ARMOR  MAX                GROSS  JUMP  COMPONENTS WEAPONS
+                              TYPE,  SPEED              TONS   JETS
+                              TONS   (KPH)
+
+    Assault 'Mechs continued
+
+    HAUPTMANN     Inner       FF18.0 58                 95     No    LAMS       Lg Laser (2), Sm Laser, Med Pulse Laser (2),
+                  Sphere      FF16.0 62                              LAMS       LRM 15, LBX AC 20
+                              FF18.0 52                              None       Lg Laser (2), Gauss Rifle, Heavy Gauss Rifle
+    HIGHLANDER**  Inner       FF16.0 69                 90     Yes   BAP, LAMS
+                  Sphere      FF13.5 68                              None       ER Med Laser (4), CSMRM 40 (2), Clan LBX AC 20
+                              FF13.5 77                              Enhanced
+    KODIAK*       Clan        R13.0 65                  100 Yes      Optics     Med Laser (3), LRM 10, LRM 15, LRM 20 (2)
+                              FF16.5 69                              None
+    LONGBOW       Inner       FF13.0 69                 85     No    None       ER Med Laser (4), Clan LRM 10 (2),
+                  Sphere      FF15.5 72                              LAMS       Clan Gauss Rifle (2)
+    MAD CAT                   FF15.5 70                 90     Yes   LAMS       ER PPC (2), Clan LRM 15, Clan LRM 20,
+    MARK II       Clan                                               BAP, LAMS  Clan Ultra AC 5
+                                                                                Med Laser (4), LRM 10 (2), Ultra AC 2 (4)
+    MASAKARI*     Clan                                  85     No
+                                                                                Lg Laser (4), Med Laser (2), LBX AC 20
+    MAULER        Inner                                 90     No
+    SUNDER        Sphere                                                        Lg X-Pulse Laser (2), Light Gauss Rifle (2)
+    TEMPLAR                                             90     No               Med Pulse Laser (2), SRM 4, Gauss Rifle,
+    VICTOR        Inner                                                         Heavy Gauss Rifle
+    ZEUS**        Sphere                                85     No               Lg Laser, LRM 15 (2), Heavy Gauss Rifle
+
+                  Inner                                 80     No
+                  Sphere
+                                                        80     No
+                  Inner
+                  Sphere
+
+                  Inner
+                  Sphere
+
+    ** IS `Mech Pak required * Clan `Mech Pak required
+
+30                                                                                                                              31
+
+
+    WORKING IN THE MECHLAB                                                  MODIFYING CHASSIS Modify your 'Mechs by swapping out weapons,
+                                                                            armor, components, and so on. Default configurations have been
+    In the MechLab, you repair and modify your 'Mechs.                      tested for the kinds of missions you'll be sent on, but if you think you
+    REPAIRING CHASSIS After each successful mission, damaged                can do a better job, customize. Also, 'Mechs you salvage in the field
+    'Mechs, including those you salvaged from the battlefield, must         that have no armaments must be rearmed in the MechLab.
+    undergo repair before they can be used. To repair a 'Mech, select it
+    from the chassis list, and then click Repair. A repair fee is deducted  CHASSIS To create a custom chassis, click New, select an existing
+    from your account. After your next successful mission, damaged          chassis, and create a variant by naming your new 'Mech type in the
+    chassis are ready to use, and crippled chassis are upgraded to          Name box and clicking Create. Then customize the variant. The follow-
+    damaged status.                                                         ing explanations should help you make the right equipment choices.
+    NOTE In the chassis listing, the names of 'Mechs that are ready for
+    use are displayed in white. Damaged 'Mechs appear as yellow, and        WEAPONS Your 'Mechs can carry the following types of weapons.
+    crippled `Mechs are red.                                                (Not all weapons fit onto all chassis.)
+
+                                                                            � Missile systems launch self-propelled, often self-guided
+                                                                                explosive projectiles.
+
+                                                                            � Energy weapons emit highly amplified beams of
+                                                                                electromagnetic radiation.
+
+                                                                            � Ballistic weapons shoot free-falling shells, usually explosive.
+
+                                                                            Each 'Mech chassis has hardpoints on its torso, arms, and head
+                                                                            where weapons are mounted. Each hardpoint is color-coded to
+                                                                            indicate the weapon type it accepts: Green indicates missiles, red is
+                                                                            energy weapons, yellow is ballistic weapons, and white means it is an
+                                                                            Omni hardpoint (capable of holding any weapon type).
+
+32                                                                                                                                                    33
+
+
+     WORKING IN THE MECHLAB                                                        CREDITS
+
+         ARMOR Protect your 'Mech with the following chassis platings.             CYBERLORE                   MIS SUPPORT                 TEST TEAM
+         � Ferro Fibrous: The standard armor, which provides good                  STUDIOS, INC.               Jonathan Wonson             (CONTINUED)
+                                                                                                                                           Pete "Walking_Target"
+             general protection.                                                   PROJECT LEAD AND            CYBERLORE                   Stephens �
+         � Reactive: Most effective against ballistic weapons.                     LEAD DESIGNER               MANAGEMENT TEAM             Bruce "Wiley" Carr, Jr. �
+         � Reflective: Most effective against energy weapons.                      David "Praetorian" Fifield                              Adam "azero" Maloy �
+         COMPONENTS Augment 'Mech chassis with the following                                                   HUMAN RESOURCES AND         Howie "Lance Commander
+         components. (Not all components fit on all chassis.)                      LEAD PROGRAMMER             OFFICE MANAGER              Howie" Catlin �
+         � ECM decreases enemy sensor range and effectiveness.                     Chris "Buzzcut" Tohline     Clarinda Merripen
+         � BAP, a targeting system, increases your sensor range and                                                                        MANUAL
+                                                                                   LEAD ARTIST                 ART DEPT. DIRECTOR          Ginny Baldwin �
+             effectiveness.                                                        Seth "Smokin' Wreck"        Seth Spaulding              Melanie Henry �
+         � Jump Jets let a 'Mech achieve flight for brief periods of time. Use     Spaulding                                               Robert Sillence �
+                                                                                                               PROGRAMMING DEPT.
+             this ability to traverse difficult terrain or evade enemy targeting.  PRODUCER                    DIRECTOR                    USER TESTING
+         � LAMS automatically shoots down a percentage of incoming                 Jon "Morphius" Clark        Matt Kimmel                 Bill Fulton
+                                                                                                                                           Eric Schuh
+             enemy missiles.                                                       EXECUTIVE PRODUCER          DESIGN DEPT. DIRECTOR       Ben Babcock �
+         � Enhanced Optics augment the HUD zoom reticle by increasing the          Joe "Excalibur" Minton      Tom Henderson
+                                                                                                                                           PRODUCT SUPPORT
+             zoom window size.                                                     PROGRAMMERS                 VICE PRESIDENT              Steve Kastner
+         � IFF Jammer makes your 'Mech appear as a neutral unit in an              Adam Saunders               Ken Grey
+                                                                                   Aaron "Pogoli" Horne                                    PRODUCT PLANNERS
+             enemy's HUD.                                                                                      CEO                         Michael Ahn
+         � Advanced Gyro dampens the concussive effects of enemy weapons.          ADDITIONAL                  Joe Minton                  Jon Kimmich
+         HEAT SINKS Add heat sinks to help dissipate heat generated from           PROGRAMMER
+         your weapons, enemy weapons, or other sources.                            John "Vice Monger" Scully   CHAIRMAN                    MARKETING
+         ENGINE UPGRADE Upgrading your engine increases the top speed                                          Lester Humphreys            Darren Trencher
+         of your 'Mech.                                                            ARTISTS                                                 Lisa Krost
+                                                                                   Bryant Johnson              FASA STUDIO,                Michelle Jacob
+34                                                                                 David "Darktoad" Silverman  MICROSOFT
+                                                                                   David White                 CORPORATION                 LEGAL
+                                                                                   Michael "Loki" Richard                                  Hubert Cheng
+                                                                                   Sean Wang                   STUDIO MANAGER              Jeff Koontz
+                                                                                                               Dave Luehmann
+                                                                                   DESIGNERS                                               LOCALIZATION
+                                                                                   Corey "Freeze" Navage       EXECUTIVE PRODUCER,         Marco D'Amico
+                                                                                   Ferret "Ferret" Baudoin     BATTLETECH� LINE            Lief Thompson
+                                                                                                               tj wagner (PAINGOD)         Greg Ward
+                                                                                   SOUND ENGINEER                                          Michael "Mickster" Ivory
+                                                                                   Jack "SaucyJack" Cameron    PROGRAM MANAGER             Travis Penglase
+                                                                                                               Andrew Brown                Jason Shirley
+                                                                                   CONTENT MANAGER                                         Julien Chergui
+                                                                                   Charles "Walrus" Lane       ART DIRECTOR                Kevin Young
+                                                                                                               Heinz Schuller              Eilis O'Hagan
+                                                                                   ADDITIONAL CONTENT                                      Ji Young Kim
+                                                                                   MANAGER                     DEVELOPMENT MANAGER         Kyoung Ho Han
+                                                                                   Cara "Clever Trousers"      John "Undead" Yovin
+                                                                                   McCormick                                               ASSOCIATE PROGRAM
+                                                                                                               DEVELOPMENT                 MANAGER
+                                                                                   MARKETING                   Jacky Chan                  Michael Turner �
+                                                                                   Jay "Dr. Lucky" Adan        Jerry "Splotch" Edsall
+                                                                                                                                           BATTLETECH GURU
+                                                                                   PLAYTESTING                 TEST MANAGER                Prodipto "Death Sheep" Roy
+                                                                                   Erik "Who's Your Daddy"     James Mayo
+                                                                                   Hawley
+                                                                                                               TEST TEAM
+                                                                                   ADDITIONAL PLAYTESTING      Tim Duzmal (Test Lead)
+                                                                                   Eric Marcoullier            Prodipto "Death Sheep" Roy
+                                                                                   Michael "Michelangelo"      Jeffrey "DryHeaves" Kafer
+                                                                                   Pohoreski                   Todd "phoxx" Cody �
+                                                                                                               Nathan "Mars" Edson �
+
+                                                                                   A special thanks to all FASA Studio for creating the original MechWarrior 4: Vengeance and
+                                                                                   assisting with MechWarrior 4: Mercenaries, and to Pete "Von" Mayberry for all his help.
+
+                                                                                   � Volt � ArtSource � Modis � Siemens Business Services
+
+                                                                                                                                                                               35
+
+
+     TECHNICAL SUPPORT OPTIONS                                                       HEAT                                       MECH WARRIOR: DARKAGE PLACES YOU IN COMMAND OF
+                                                                                     DIAL                                      MORE THAN 116 DIFFERENT INFANTRY -- POWERED ARMOR,
+         For all of our support offerings, visit http://microsoft.com/support/.                                              COMBAT VEHICLES AND 'MECHS. EACH UNIT IS HIGHLY DETAILED,
+         In Canada, visit http://microsoft.ca/support/.                               PRIMARY                            ASSEMBLED, PAINTED AND READY TO PLAY RIGHT OUT OF THE BOX!
+         To get started, try the following:                                           DAMAGE
+         � For articles targeted at specific issues, visit the Microsoft             SECONDARY                        THE FIRST SCIENCE FICTION COLLECTABLE MINIATURES GAME,
+                                                                                      DAMAGE                          MECHWARRIOR: DARKAGE CAPTURES THE DEPTH OF THE BATTLETECH
+             Knowledge Base at http://microsoft.com/support/.                                                         UNIVERSE IN A SOPHISTICATED FAST-PLAYING GAME SYSTEM THAT
+         � To work with a Microsoft Support Professional over the Internet,                                           EMPHASIZES ARMY DESIGN AND COMBINED ARMS TACTICS.
+
+             submit your issue at http://support.microsoft.com/directory/                                        RANGE
+             onlinesr.asp.
+         � For your product's general support policy, visit http://                  SPEED              DEFENSE
+             support.microsoft.com/directory/productsupportoption.asp.
+         PHONE SUPPORT: For support in the U.S., call (425) 637-9308.                           ATTACK
+         In Canada, call (905) 568-3503 (toll charges may apply). These
+         numbers are for technical issues only--do not use them to request            �2002 WIZKIDS, LLC. ALL RIGHTS RESERVED. MECHWARRIOR, MECHWARRIOR: DARK AGE, BATTLETECH, BATTLEMECH, 'MECH, THE MECHWARRIOR LOGO,
+         game hints, codes, or cheats.                                               AND THE WIZKIDS LOGO ARE TRADEMARKS AND/OR REGISTERED TRADEMARKS OF WIZKIDS, LLC IN THE UNITED STATES AND/OR OTHER COUNTRIES. PATENT PENDING.
+         TTY USERS: Microsoft text telephone (TTY/TDD) services are available
+         at (425) 635-4948 in Washington State, (800) 892-5234 in the
+         U.S., and (905) 568-9641 in Canada.
+         WORLDWIDE: Support outside the U.S. and Canada may vary. For
+         regional contact details, visit http://microsoft.com/support/.
+         CONDITIONS: Microsoft support services are subject to then-current
+         prices, terms, and conditions, which are subject to change without notice.
+
+36

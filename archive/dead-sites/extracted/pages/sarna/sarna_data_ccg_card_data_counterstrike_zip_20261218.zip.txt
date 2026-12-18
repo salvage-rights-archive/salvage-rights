@@ -1,0 +1,341 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/card_data/counterstrike.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_card_data_counterstrike_zip_20261218.zip
+TITLE: counterstrike.zip
+
+ZIP archive with 1 entries:
+  counterstrike.txt (33058 bytes)
+
+--- Preview: counterstrike.txt ---
+Counterstrike(TM) Card List
+Wizards of the Coast, Inc.
+(Released April 15th, 1997)
+
+Also available: BattleTech(TM) Unlimited Edition card list
+		BattleTech Limited Edition card list
+
+99 Cards Total (39 'Mechs, 37 Command, 23 Mission; 1 Vital, 
+37 Common, 30 Uncommon, 31 Rare)
+
+Key: 	{R} - Resource
+	{T} - Tap
+
+Note: n/a means "not applicable"
+
+**'Mech Cards - 39 Cards**
+
+Card Title:	Annihilator (ANH-2A)
+Card Type:	'Mech-Inner Sphere-Wolf's Dragoons
+Speed:		Slow
+Cost:		7+3M+1L
+Att./Arm./Str.:	5/3/7
+Card Text:	Alpha Strike: +4 attack
+		Annihilator cannot block unless guarding.
+Mass:		100 tons
+Armaments:	4 AC/10, 4 Med Lasers
+Artist:		Clint Langley
+Rarity:		Rare
+
+Card Title:	Assassin (ASN-23)
+Card Type:	'Mech-Inner Sphere
+Speed:		Fast
+Cost:		1
+Att./Arm./Str.:	1/1/3
+Card Text:	Jump (-1 attack: +1 initiative)
+Mass:		40 tons
+Armaments:	5 LRMs, Med Laser
+Artist:		Doug Chaffee
+Rarity:		Uncommon
+
+Card Title:	Black Hawk C (Nova)
+Card Type:	'Mech-Clan-Omni
+Speed:		Moderate
+Cost:		3+1A+1M+1T
+Att./Arm./Str.:	3/1/7
+Card Text:	If Black Hawk C attacks and is blocked, it may deal 
+		1 of its damage to its target.
+Mass:		50 tons
+Armaments:	Gauss Rifle, 4 SRMs
+Artist:		Clint Langley
+Rarity:		Uncommon
+
+Card Title:	Blackjack (BJ-1)
+Card Type:	'Mech-Inner Sphere-Davion
+Speed:		Slow
+Cost:		2+1A
+Att./Arm./Str.:	2/1/6
+Card Text:	Overheat 1: +1 attack
+		Jump (-1 attack: +1 initiative)
+Mass:		45 tons
+Armaments:	2 AC/2, 4 Med Lasers
+Artist:		Tom Baxa
+Rarity:		Common
+
+Card Title:	Bombardier (BMB-12D)
+Card Type:	'Mech-Inner Sphere
+Speed:		Moderate
+Cost:		3+2A+3L
+Att./Arm./Str.:	0/2/8
+Card Text:	Missile 2
+		Anti-Missile (Each missile assigned to a 'Mech in a 
+		group that includes Bombardier deals -1 damage.)
+Mass:		65 tons
+Armaments:	40 LRMs, 4 SRMs
+Artist:		Ted Naifeh
+Rarity:		Rare
+
+Card Title:	Catapult (CPLT-C1)
+Card Type:	'Mech-Inner Sphere-Liao
+Speed:		Slow
+Cost:		4
+Att./Arm./Str.:	1/2/6
+Card Text:	Missile 2
+		Overheat 1: +1 attack
+		Jump (-1 attack: +1 initiative)
+Mass:		65 tons
+Armaments:	30 LRMs, 4 Med Lasers
+Artist:		Kevin McCann
+Rarity:		Uncommon
+
+Card Title:	Champion (CHP-1N)
+Card Type:	'Mech-Inner Sphere
+Speed:		Moderate
+Cost:		4+2M
+Att./Arm./Str.:	3/2/5
+Card Text:	Alpha Strike: +2 attack
+Mass:		60 tons
+Armaments:	AC/10, 6 SRMs
+Artist:		Randy Gallegos
+Rarity:		Uncommon
+
+Card Title:	Charger (CGR-3K)
+Card Type:	'Mech-Inner Sphere-Kurita
+Speed:		Moderate
+Cost:		4+1A+2P
+Att./Arm./Str.:	2/3/6
+Card Text:	Missile 1
+		Jump (-1 attack: +1 initiative)
+Mass:		80 tons
+Armaments:	20 LRMs, 4 Med Lasers
+Artist:		Charles Gillespie
+Rarity:		Rare
+
+Card Title:	Commando (COM-5S)
+Card Type:	'Mech-Inner Sphere-Steiner
+Speed:		Moderate
+Cost:		0+1M
+Att./Arm./Str.:	2/1/2
+Card Text:	n/a
+Mass:		55 tons
+Armaments:	8 SRMs
+Artist:		David Seeley
+Rarity:		Common
+
+Card Title:	Crab (CRB-27)
+Card Type:	'Mech-Inner Sphere-Kurita
+Speed:		Moderate
+Cost:		4
+Att./Arm./Str.:	2/1/7
+Card Text:	Overheat 2: +2 attack
+Mass:		50 tons
+Armaments:	2 Lg Lasers, Med Laser
+Artist:		Kevin McCann
+Rarity:		Common
+
+Card Title:	Cyclops (CP 10-Z)
+Card Type:	'Mech-Inner Sphere
+Speed:		Slow
+Cost:		3+2L
+Att./Arm./Str.:	2/2/6
+Card Text:	Overheat 4: +3 attack
+Mass:		90 tons
+Armaments:	AC/20, 10 LRMs, 2 Med Lasers
+Artist:		Colin MacNeil
+Rarity:		Uncommon
+
+Card Title:	Daishi B (Dire Wolf)
+Card Type:	'Mech-Clan-Omni-Smoke Jaguar
+Speed:		Slow
+Cost:		12+3A+3L
+Att./Arm./Str.:	7/4/11
+Card Text:	Overheat 6: +4 attack
+Mass:		100 tons
+Armaments:	2 PPCs, 4 AC/2, AC/10
+Artist:		Joel Biske
+Rarity:		Rare
+
+Card Title:	Daishi Prime (Dire Wolf)
+Card Type:	'Mech-Clan-Omni
+Speed:		Slow
+Cost:		19+3A+3M+3L
+Att./Arm./Str.:	11/4/11
+Card Text:	Overheat 6: +6 attack
+		Alpha Strike: +2 attack
+Mass:		100 tons
+Armaments:	4 Lg Lasers, 4 Med Lasers, 2 AC/5
+Artist:		Joel Biske
+Rarity:		Rare
+
+Card Title:	Dasher A (Firemoth)
+Card Type:	'Mech-Clan-Omni-Ghost Bear
+Speed:		Fast
+Cost:		0+1T
+Att./Arm./Str.:	1/0/2
+Card Text:	Anti-Missile (Each missile assigned to a 'Mech in a 
+		group that includes Dasher A deals -1 damage.)
+		If Dasher A is fully constructed when you activate it, 
+		you may immediately place it in your Patrol region.
+Mass:		20 tons
+Armaments:	4 SRMs
+Artist:		Kelly Krantz
+Rarity:		Rare
+
+Card Title:	Dasher B (Firemoth)
+Card Type:	'Mech-Clan-Omni-Ghost Bear
+Speed:		Fast
+Cost:		4+2T
+Att./Arm./Str.:	3/0/2
+Card Text:	ECM (Each 'Mech in a group that includes at least one 
+		'Mech with ECM gets +1 armor.)
+		AP (Dasher B deals +1 damage to any target other 
+		than a 'Mech.)
+		If Dasher B is fully constructed when you activate it, 
+		you may immediately place it in your Patrol region.
+Mass:		20 tons 
+Armaments:	2 Med Lasers
+Artist:		Kelly Krantz
+Rarity:		Rare
+
+Card Title:	Fenris B (Ice Ferret)
+Card Type:	'Mech-Clan-Omni-Wolf
+Speed:		Fast
+Cost:		5+1A
+Att./Arm./Str.:	4/1/6
+Card Text:	n/a
+Mass:		45 tons
+Armaments:	Lg Laser, 10 SRMs
+Artist:		Chippy
+Rarity:		Common
+
+Card Title:	Firefly (FFL-4B)
+Card Type:	'Mech- Inner Sphere-Wolf's Dragoons
+Speed:		Moderate
+Cost:		1+2A
+Att./Arm./Str.:	2/0/5
+Card Text:	Jump (-1 attack: +1 initiative)
+Mass:		30 tons
+Armaments:	3 Med Lasers
+Artist:		Jeff Laubenstein
+Rarity:		Uncommon
+
+Card Title:	Gladiator D (Executioner)
+Card Type:	'Mech- Clan-Omni-Ghost Bear
+Speed:		Slow
+Cost:		11
+Att./Arm./Str.:	9/3/10
+Card Text:	Jump (-1 attack: +1 initiative)
+Mass:		95 tons
+Armaments:	3 Med Lasers, 5 Sm Lasers, 12 SRMs
+Artist:		Doug Chaffee
+Rarity:		Uncommon
+
+Card Title:	Grasshopper (GHR-5J)
+Card Type:	'Mech- Inner Sphere
+Speed:		Slow
+Cost:		4
+Att./Arm./Str.:	3/2/8
+Card Text:	Jump (-1 attack: +1 initiative)
+Mass:		70 tons
+Armaments:	Lg Laser, 2 Med Lasers
+Artist:		Sam Wood
+Rarity:		Common
+
+Card Title:	Guillotine (GLT-3M)
+Card Type:	'Mech- Inner Sphere-Marik
+Speed:		Slow
+Cost:		4+2A
+Att./Arm./Str.:	4/2/7
+Card Text:	Jump (-1 attack: +1 initiative)
+Mass:		70 tons
+Armaments:	Lg Laser, 4 Med Lasers
+Artist:		Sam Wood
+Rarity:		Common
+
+Card Title:	Hermes (HER-3S)
+Card Type:	'Mech-Inner Sphere-Marik
+Speed:		Fast
+Cost:		0+1A
+Att./Arm./Str.:	1/0/2
+Card Text:	If Hermes is fully constructed when you activate it, 
+		you may immediately place it in your Patrol region.
+Mass:		30 tons
+Armaments:	2 Med Lasers
+Artist:		David Seeley
+Rarity:		Common
+
+Card Title:	Hermes (HER-1S)
+Card Type:	'Mech- Inner Sphere
+Speed:		Fast
+Cost:		1+1A
+Att./Arm./Str.:	1/0/4
+Card Text:	If Hermes is fully constructed when you activate it, 
+		you may immediately place it in your Patrol region.
+Mass:		30 tons
+Armaments:	2 Med Lasers, Flamer
+Artist:		David Seeley
+Rarity:		Common
+
+Card Title:	Hunchback (HBK-5M)
+Card Type:	'Mech-Inner Sphere
+Speed:		Slow
+Cost:		2
+Att./Arm./Str.:	2/1/7
+Card Text:	Alpha Strike: +1 attack
+Mass:		50 tons
+Armaments:	AC/20, 2 Med Lasers
+Artist:		Kevin McCann
+Rarity:		Common
+
+Card Title:	Jenner (JR7-K)
+Card Type:	'Mech-Inner Sphere-Kurita
+Speed:		Fast
+Cost:		2+1A+1M
+Att./Arm./Str.:	2/1/2
+Card Text:	Overheat 1: +1 attack
+Mass:		35 tons
+Armaments:	4 Med Lasers
+Artist:		Jock
+Rarity:		Uncommon
+
+Card Title:	King Crab (KGC-000)
+Card Type:	'Mech-Inner Sphere
+Speed:		Slow
+Cost:		7+4M+4L
+Att./Arm./Str.:	3/3/11
+Card Text:	Alpha Strike: +4 attack
+Mass:		100 tons
+Armaments:	2 AC/20, Lg Laser
+Artist:		Randy Gallegos
+Rarity:		Rare
+
+Card Title:	Kintaro (KTO-20)
+Card Type:	'Mech-Inner Sphere
+Speed:		Moderate
+Cost:		4+3A+2M
+Att./Arm./Str.:	3/1/8
+Card Text:	Overheat 1: +1 attack
+Mass:		55 tons
+Armaments:	Lg. Laser, 12 SRMs, 2 Med Lasers
+Artist:		Jock
+Rarity:		Common
+
+Card Title:	Kintaro (KTO-19)
+Card Type:	'Mech-Inner Sphere
+Speed:		Moderate
+Cost:		5+1T
+Att./Arm./Str.:	2/1/8
+Card Text:	Overheat 2: +1 attack
+		NARC (You may subtract 1 from each of your missile 
+		rolls if the missiles are assigned by a 'Mech in a group 
+		that includes at least one NARC 'Mech)
+M

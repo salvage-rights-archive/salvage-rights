@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/misc/mc_weapon_data.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_misc_mc_weapon_data_zip_20261218.zip
+TITLE: mc_weapon_data.zip
+
+ZIP archive with 1 entries:
+  MechWpns.xls (28160 bytes)

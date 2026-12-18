@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_draconis_combine_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_draconis_combine_errata_zip_20261218.zip
+TITLE: fm_draconis_combine_errata.zip
+
+ZIP archive with 1 entries:
+  fm_draconis_combine_errata.txt (1007 bytes)
+
+--- Preview: fm_draconis_combine_errata.txt ---
+Field Manual Draconis Combine 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+(p. 12)
+In the second sentence of the second paragraph, first column, there is a break in the word flow after 'Minoru's son, Jinjiro Kurita..." 
+
+(p. 64)
+In the second paragraph, last sentence, there is a break in the flow of words, "...Third Battalion evacuated Tai-sa Lee..."
+
+(p. 70)
+In the third paragraph, third sentence, cut the 't' from the word 'tProcurement.'
+
+In the small paragraph under the 4th Pesht Regulars, it states, "...including a few the heavy and assault Omnis." Change that to, "including a few of the heavy and assault Omnis."
+
+(p. 122)
+The logo for the 53rd Vegan Lancers should be a 'vehicle,' not an 'aerospace fighter.'
+
+RTX1-OE Raptor Record Sheet (p. 167)
+Under Mech Data, replace Total Heat Sinks: 10 (26) with Total Heat Sinks: 10 (20).
+
+Color section 
+On the sixth and seventh pages of the color section, replace "(Grasshopper)" with "(Quickdraw)." 
+

@@ -1,0 +1,124 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/comm_v071.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_comm_v071_zip_20261218.zip
+TITLE: comm_v071.zip
+
+ZIP archive with 2 entries:
+  comm_v071.exe (77824 bytes)
+  CommFAQ.txt (5192 bytes)
+
+--- Preview: CommFAQ.txt ---
+**********************************************************************
+*	FAQ	for Comm                                      Jan 24, 2001
+*		
+*	Program by (SRM)Rondeau
+**********************************************************************
+
+v070 -> v071 ---------------------------------------------------------
+Added support for official maps Lakefront and Scrub.
+
+----------------------------------------------------------------------
+
+I neglected to mention that one copy of this program must be run on the
+MW4 server (as a server itself) and one copy on the computer you wish
+to control the server with (as a controller)
+
+
+Also, Thanks to Microsoft for the DX7 SDK and for the many program examples
+they gave there.  I relied heavily upon the SDK for the netcode and
+they deserve the credit for that.
+
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+This program is FREEWARE.
+it is Beta.
+
+Note to Hackers.. plz don't. thanks :)
+
+Use this program to control a MW4 standalone server, preferably while you
+are in the game yourself so you can see what your actions are doing. You
+may need to press ALT-Return to minimize your MW4 (if you are running it)
+to get to the comm program.  It is not even necessary to have MW4 installed
+on the Controller computer.  You can freely start and quit the comm program
+before or during a MW4 game on both the server and the controller.  Just be
+sure to put the Server back to Fullscreen mode once Comm is running.
+
+It does not alter the MW4.exe files in any way, nor does it change
+anything in the memory allocated to MW4.  Comm.exe can be run from
+any directory you want to put it in.
+
+This program was made to conrol a remote MW4 standalone server.
+It does this by sending mouseclicks and keystrokes to your computer
+as if you had entered them yourself.  Unfortunately it gets no
+feedback about what it is doing.
+
+It is a "Blind" macro player.
+that is why MW4 *MUST* run in FULLSCREEN mode.
+
+Theoretically it can do anything you can do without looking at your screen.
+The buttons on the Comm program are (for the most part) little macro's
+of keystrokes and mouseclicks that do the right thing on the MW4 server screen.
+For mouseclicks everything has to be in the right position or it
+will not work.  Keystrokes are safer in this respect so I use them
+more often even though they are a bit slower to execute.  Also I have
+introduced some timing delays.  These delays are long enough for my p400,
+if you are hosting a slower MW4 server (why would you?) it is possible 
+you may have some problems with mouseclicks not registering.
+
+Since the program is "Blind" it is possible for Comm to get out of sync
+with the MW4 server.  I have tried to minimize this occurance by the
+use of extra mouseclicks that will clear the occational popup menu from
+the MW4 server screen.
+
+More than one Controller can connect to the server at a time.  But if
+more than one person is issuing commands at a time (including someone sitting
+at the server itself) the server will get out of sync.
+
+If you suspect it is out of sync first simply try pressing the same button
+a second time. If that does not seem to have any effect try pressing "STOP GAME"
+then "START GAME" then "STOP GAME" again giving the server a moment to catchup
+between button presses. This should force the server to end up in an expected mode.
+If it is still non responsive switch Gametype to CTF then back to attrition, 
+that will clear all bots.
+This should not happen often! ;)
+
+The "fraglimit" and "# of Lives" buttons will only work every other press - I
+made it that way.  If it does not enter your number the first time just click it
+again.
+
+Occationally some of the buttons on the Comm program will grey out or the Bot
+popup will go away - they are supposed to, this is to match the situation on
+the server.
+
+You can run a cycle server and use Comm, just set the lobbytime to be enought time
+for you to make your settings or it will relaunch on you before you are ready. LOL
+
+If you set a maplist you will not be able to make changes to Gametype or Maptype.
+
+Keep passwords to 15 characters, no spaces.  Case matters and you can use symbols.
+
+"Lock server" works but there is no indication in the Lobby  (on connected computers)
+if it is locked or unlocked.  Use with care.
+
+If you need it to do something specific let me know, I'd be glad to try to help you
+out.  Although I would like to avoid having multiple custom versions out there.
+
+
+Finally the Big Ugly...
+
+For all the macro keys to match the server, the server can not have any custom .nfo
+files or maps (not even lakefront for now).
+
+Same goes for custom mechs if you want to have the bot mech assignments match.  I did leave
+some xtra slots in there to cover these things, but remember that the names on the
+menu's will not match what you get.
+
+
+Remember, what you see on the Comm program buttons is just there to help you in selecting
+what you want.  The info displayed in the buttonfields does not necessarily reflect the
+current state of the server.
+
+
+
+Enjoy, and let me know if it is useful!
+Rondeau
+

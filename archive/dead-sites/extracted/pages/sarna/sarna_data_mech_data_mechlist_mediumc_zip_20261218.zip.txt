@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/mediumc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_mediumc_zip_20261218.zip
+TITLE: mediumc.zip
+
+ZIP archive with 1 entries:
+  mediumc.txt (13024 bytes)
+
+--- Preview: mediumc.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+2L60  Arctic Wolf             Arctic Wolf             40    X E   D 1044  2574  0   7617494   280 7/11/0    96  9  13/4   14/3   8  10 10 6xSRM6(45) 2xSRM4(25) NARC(6)
+2L60  Arctic Wolf 2           Arctic Wolf 2           40    X E   D 1207  2581  0   7362694   280 7/11/0    96  9  13/4   14/3   8  10 10 LPL 4xSRM6(45) NARC(6)
+BLRT  Battle Cobra-A          Battle Cobra-A          40  O   E F D 1178  2451  0   3854200   240 6/9/0     125 9  17/5   14/5   11 17 10 4xMPL 6xSPL
+BLRT  Battle Cobra-B          Battle Cobra-B          40  O   E F D 1421  2387  0   4354000   240 6/9/0     125 9  17/5   14/5   11 17 10 2xPPC+ 2xSPL
+BLRT  Battle Cobra-Primary    Battle Cobra-Primary    40  O   E F D 1236  2445  0   3934700   240 6/9/0     125 9  17/5   14/5   11 17 10 2xLPL 2xSPL
+2L60  Clint IIC               Clint IIC               40    X E     1176  2231  0   6990480   240 6/9/6     112 9  15/4   13/4   9  16 10 LB10(40) 2xML+
+2L60  Corvis                  Corvis                  40      E F D 1366  2623  0   3625814   160 4/6/4     134 8  18/6   16/4   12 19 10 UAC10(40) 2xMPL
+2L55  Griffin IIC             Griffin IIC             40      E F D 1492  2719  430 4291910   240 6/9/6     134 9  17/6   15/5   11 20 10 LL+ SL+ 4xLRM5(48)
+2L55  Griffin IIC NC          Griffin IIC NC          40      E F D 1454  2719  0   4098710   240 6/9/6     134 9  17/6   15/5   11 20 10 LL+ SL+ 4xSSRM2(100)
+WCLN  Phantom-A               Phantom-A               40  O X E F D 1271  2597  435 10648138  360 9/14/0    115 9  12/8   11/7   12 13 12 ML+ 4xSL+ 2xLRM5(24) SL+*
+WCLN  Phantom-B               Phantom-B               40  O X E F D 966   2559  436 11111888  360 9/14/0    115 9  12/8   11/7   12 13 12 ML+ 2xSRM4(50) SL+* beagle
+WCLN  Phantom-C               Phantom-C               40  O X E F D 1413  2529  437 10551888  360 9/14/0    115 9  12/8   11/7   12 13 12 ML+ 8xSL+ SL+* tarcomp
+WCLN  Phantom-D               Phantom-D               40  O X E F D 1443  2572  438 10901888  360 9/14/0    115 9  12/8   11/7   12 13 12 3xML+ SL+ SSRM4(25)
+WCLN  Phantom-Primary         Phantom-Primary         40  O X E F D 1029  2627  434 11304388  360 9/14/0    115 9  12/8   11/7   12 13 12 ML+ SL+ LRM5(24) ecm beagle tag
+WCLN  Pouncer-A               Pouncer-A               40  O X E F D 1942  3068  440 9169388   240 6/9/5     115 9  12/8   11/7   12 13 12 2xLRM15(32) 4xML+ SL+*
+WCLN  Pouncer-B               Pouncer-B               40  O X E F D 1588  3110  441 9149700   240 6/9/5     115 9  12/8   11/7   12 13 12 2xLL+ LRM10(12) 2xSRM4(50)
+WCLN  Pouncer-C               Pouncer-C               40  O X E F D 1596  2921  442 8772663   240 6/9/5     115 9  12/8   11/7   12 13 12 UAC10(20) 2xML+ 3xSL+
+WCLN  Pouncer-D               Pouncer-D               40  O X E F D 2182  3004  443 8896388   240 6/9/5     115 9  12/8   11/7   12 13 12 6xML+ 2xSSRM6(30) SL+* tarcomp
+WCLN  Pouncer-Primary         Pouncer-Primary         40  O X E F D 2191  2966  439 8892188   240 6/9/5     115 9  12/8   11/7   12 13 12 2xPPC+ SL+ tarcomp
+OM50  Viper-A                 Dragonfly-A             40  O X E F D 1845  2894  322 11002533  320 8/12/8    134 9  16/7   13/7   12 19 10 5xML+ SRM6(15) artemis
+OM50  Viper-B                 Dragonfly-B             40  O X E F D 1632  2732  323 10159033  320 8/12/8    134 9  16/7   13/7   12 19 10 PPC+ 2xSPL FL
+OM50  Viper-C                 Dragonfly-C             40  O X E F D 1190  2722  324 10811784  320 8/12/8    134 9  16/7   13/7   12 19 10 2xML+ 3xFL 5xMG(600) beagle
+OM50  Viper-D                 Dragonfly-D             40  O X E F D 1727  2791  325 10545783  320 8/12/8    134 9  16/7   13/7   12 19 10 2xML+ SL+ SSRM6(15) LRM5(24)
+OM60  Viper-H                 Dragonfly-H             40  O X E F D 1544  0     0   11369282  320 8/12/8    134 9  16/7   13/7   12 19 11 2xMHL 2xSPL 2xML+ ams(12)
+OM50  Viper-Primary           Dragonfly-Primary       40  O X E F D 1484  2792  326 10696284  320 8/12/8    134 9  16/7   13/7   12 19 10 2xMPL SRM4(25) MG(100) ams(24)
+2L60  Great Wyrm              Great Wyrm              45          D 1139  2595  0   4068845   225 5/8/0     112 7  16/5   12/4   10 16 10 2xUAC2(45) LRM10(12) 2xML+ 2xSL+
+BLTH  Grendel-A               Grendel-A               45  O X E F D 1972  3138  399 12082191  315 7/11/7    144 9  18/9   16/6   12 20 10 2xLRM15(32) MPL SL+
+BLTH  Grendel-B               Grendel-B               45  O X E F D 1800  3043  400 11954463  315 7/11/7    144 9  18/9   16/6   12 20 10 UAC5(20) 2xMPL ML+ SL+
+BLTH  Grendel-C               Grendel-C               45  O X E F D 1450  2893  401 12265323  315 7/11/7    144 9  18/9   16/6   12 20 10 LB10(10) ML+ ams(24)
+BLTH  Grendel-D               Grendel-D               45  O X E F D 1991  3189  402 12236175  315 7/11/7    144 9  18/9   16/6   12 20 10 PPC+ SRM6(30) ML+ MPL SPL
+BLTH  Grendel-Primary         Grendel-Primary         45  O X E F D 2124  3363  398 12321816  315 7/11/7    144 9  18/9   16/6   12 20 12 LL+ 3xML+ SL+ SSRM6(15)
+OM50  Ice Ferret-A            Fenris-A                45  O X E F D 1210  2813  327 12297540  360 8/12/0    144 9  19/8   14/7   14 19 12 2xML+ LB2(45) ams(24)
+OM50  Ice Ferret-B            Fenris-B                45  O X E F D 1308  2941  328 12157979  360 8/12/0    144 9  19/8   14/7   14 19 12 LL+ SPL SRM6(15) SRM4(25)
+OM50  Ice Ferret-C            Fenris-C                45  O X E F D 1057  3033  329 12389978  360 8/12/0    144 9  19/8   14/7   14 19 12 3xLRM5(72) SL+ artemis
+OM50  Ice Ferret-D            Fenris-D                45  O X E F D 745   2990  330 12210540  360 8/12/0    144 9  19/8   14/7   14 19 12 4xMPL ams(24)
+OM60  Ice Ferret-H            Fenris-H                45  O X E F D 1523  0     0   12543588  360 8/12/0    144 9  19/8   14/7   14 19 13 LL+ SRM6(15) 2xHML
+OM50  Ice Ferret-Primary      Fenris-Primary          45  O X E F D 1281  2933  331 12399041  360 8/12/0    144 9  19/8   14/7   14 19 12 PPC+ SL+ SSRM2(50) beagle
+BLTH  Shadow Cat-A            Shadow Cat-A            45  O X E F D 1972  3486  415 11882363  270 6/9/6     134 8  20/6   18/4   10 18 13 2xLL+ SSRM6(30) beagle masc
+BLTH  Shadow Cat-B            Shadow Cat-B            45  O X E F D 2123  3366  416 12688613  270 6/9/6     134 8  20/6   18/4   10 18 10 2xLRM15(32) 2xML+ artemis beagle ecm masc
+BLTH  Shadow Cat-Primary      Shadow Cat-Primary      45  O X E F D 2057  3050  414 11662385  270 6/9/6     134 8  20/6   18/4   10 18 10 GR(16) 2xML+ beagle masc
+2L55  Shadow Hawk IIC         Shadow Hawk IIC         45      E F D 1646  2949  431 4752302   270 6/9/6     144 9  20/7   17/5   12 20 10 2xMPL ML+ SL+ 4xSSRM2(100)
+2L55  Shadow Hawk IIC GB      Shadow Hawk IIC GB      45      E F D 1615  3567  0   4817552   270 6/9/6     144 9  20/7   17/5   12 20 10 2xLL+ ML+ SL+ 2xSPL
+2L60  Wyvern IIC              Wyvern IIC              45      E F D 1426  3147  0   4060290   180 4/6/4     152 9  21/6   17/5   14 22 12 LRM10(24) SRM6(30) LL+ 2xML+ 2xSL+ FL 2xMG(200)
+JFAL  Conjuror                Hellhound               50      E F D 1714  3228  432 5363250   300 6/9/6     163 9  23/7   19/5   14 24 10 LPL 2xML+ 2xSSRM2(50)
+BCRW  Hunchback IIC           Hunchback IIC           50    X E   D 1524  3822  0   7939999   200 4/6/4     96  8  18/4   12/3   6  12 12 2xUAC20(10) 2xML+
+LUTH  Huntsman-A              Nobori-nin-A            50  O X E F D 1870  3572  0   11123062  250 5/8/5     169 9  25/7   18/6   16 24 12 LB2(45) LRM10(12) 2xLPL
+LUTH  Huntsman-B              Nobori-nin-B            50  O X E F D 1960  3288  0   11515624  250 5/8/5     169 9  25/7   18/6   16 24 10 LB10(20) PPC+ 2xMPL 2xMG(200)
+LUTH  Huntsman-C              Nobori-nin-C            50  O X E F D 1927  3474  0   11589344  250 5/8/5     169 9  25/7   18/6   16 24 10 UAC5(20) LRM20(6) LRM15(8) SSRM4(25) ML+ SL+ FL
+LUTH  Huntsman-Primary        Nobori-nin-Primary      50  O

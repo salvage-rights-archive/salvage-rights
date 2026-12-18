@@ -1,0 +1,44 @@
+SOURCE: https://www.sarna.net/files/data/factions/clans/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_factions_clans_index_20261218.html
+TITLE: Sarna.net Downloads: data/factions/clans index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+factions /
+clans
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+bloodnames.zip
+|
+1.15 KB |
+605 |
+Clan bloodnames |
+|
+bloodnames_2.zip
+|
+1.35 KB |
+531 |
+Clan bloodnames |
+|
+clan_terms.zip
+|
+8.42 KB |
+510 |
+Clan terminology |

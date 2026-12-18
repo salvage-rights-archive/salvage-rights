@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_capbase2_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_capbase2_20261218.zip
+TITLE: pa_m_capbase2_v2.zip
+
+ZIP archive with 2 entries:
+  CAPBASE2.txt (565 bytes)
+  CAPBASE2.dpk (176825 bytes)
+
+--- Preview: CAPBASE2.txt ---
+Author Alias: 		Raven The Monk
+
+E-mail: 		vulcan@raven2000.freeserve.co.uk
+
+Mission Tital:		Capture Base 2
+
+Mission description: 	You objective is to capture the opponents HQ while defending your own HQ.
+
+Planet:			Port Arthur
+
+Mission Type: 		Multiplayer Map
+
+Difficulty Lever:	Regular
+
+Primary Objective:	Capture opponents HQ
+
+Mission Settings:	Max small arty = 5
+			Max large arty = 5
+			Max sensor probes = 5
+			RP = 600000 is changable
+			Drop Weight = 990 default
+
+Authors Comments: This is for all those who liked capture base. Enjoy :)

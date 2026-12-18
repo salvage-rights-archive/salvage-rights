@@ -1,0 +1,2318 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/the_tech_factory_issure_10.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_the_tech_factory_issure_10_pdf_20261218.pdf
+TITLE: the_tech_factory_issure_10.pdf
+
+ISSUE #10
+
+$4.25
+
+       a �aming (Journal
+
+
+      - __ :_ ��. Tfie T~cli :factory                      �
+      .
+-  '          -  '
+
+      Page          TABLE OF CONTENTS
+
+      1:      Article
+      2-7:    Table of Contents, Publishing Information.
+      8-10:   Star Fleet Battles- The Paravians.
+              Legions of Steel - XenoMorphs and Corporate
+      11-12:  Militia Rules.
+              LOS Scenario- XenoMorphs!
+      13:     Uncle Alvin: C3 Computers.
+              'Mech Descriptions.
+      15:     'Mech Descriptions
+      16:     Artwork by John Furland
+      17:     'Mech Descriptions
+      18:     Review 30S8
+      20:     'Mech Sheets.
+      21-28:  BattleTech Scenario- Bear Hunt.
+      29-30:  The Computer Corner -
+      31:     MechWarrior 2, Ghost Bear Legacy
+              Editors Notes, Submission Guidelines.
+      32:
+
+                       Tech Factory Staff: Gregg Dieckhaus: Editor, Kent Logsdon, Jay Clendenny, Allen Phelps
+                                                          Special Assistance: Dick Herbert
+                                                               Cover Art- Jason Kunkel
+                                                              Interior Art- John Furland
+
+                                 'Mech Displays: Kent Logsdon. Drawn on a Mac Ilcx, using Canvas 3.0 l.
+
+The Tech Factory is published three times a year and can be ordered by mail or found in better game stores throughout the country.
+Subscription rates: A one year subscription (3 issues) is $12.00. (U.S. Funds). Please state which issue number you would like
+your subscription to start with. Subscriptions are only available to an address in the U.S. or Canada. Due to circumstances
+beyond our control, we are unable to take subscriptions to addresses in the State of Missouri.
+All subscription payments should be sent to: The Tech Factory, Care of Gregg Dieckhaus, 1223 Dunloe, St.Louis, MO. 63021.
+Please make checks payable to Gregg Dieckhaus, we cannot accept checks made to Tech Factory
+The Tech Factory, Issue #1 0: Published August, 1996. All material published in The Tech Factory becomes the exclusive
+property of the publisher, and may not be republished without permission.
+We welcome submissions of material and artwork. Items used will be paid for by our standard rates.
+BATTLETECH is a registered trademark owned by FASA and is used without their permission.
+STAR FLEET BATTLES material is owned by Amarillo Design Bureau and is used with their permission.
+LEGIONS OF STEEL is a registered trademark owned by Global Games and is used with their permission.
+DISCLAIMER: All Battletech material in the Tech Factory has been written exclusively by Tech Factory Staff or has been
+submitted by our readers. No 'Mech, article, or rule discussed in this magazine is official. Any questions about material in the
+Tech Factory should be sent to us and not FASA or Global Games.
+
+                                                                              I
+
+
+(R106.0) PARAVIAN MARAUDERS  �
+
+     The Paravians are a birdlike race from a planet located              The conflict rapidly escalated when warp-capable ships
+between the Gorn homeworlds and the Galactic Core. Their             of the .Early.Years replaced the sub-light ships starting in Y66.
+ships fought a savage war with the Gorns during the Early            Parav1an ra1ders were now able to reach far into Gorn space,
+Years period, and the race is now thought to be extinct.             and the Gorns were now able to seed more and more
+                                                                     colonies around their homeworld. The Paravian War lasted for
+   . Paravians are bipedal. While they have wings, their             nearly 10 years until, in Y75, the Gorns succeeded in
+ab1lity to fly is limited. Most individuals can at least glide from  blockading the Paravian homeworld and, over the next few
+a height or running start; some athletic individuals can             years, hunting down all of the surviving raiders and forcing
+actually fly for several dozen meters. Some non-athletic             them home (or destroying them).
+individuals cannot fly at all. The feet have three forward and
+one reverse toes and while they can grasp things, they have               The Gorns then decided on a radical solution that was to
+almost no dexterity. Their hands have a thumb and two                bring their ra~e a deep and abiding shame. Rather than wipe
+grasping fingers while other fingers form the structure of the       out the P_ar~v1ans (who refused to hold any negotiations), the
+wing itself.                                                         Go~~~ ehmmated all of their orbital facilities and any ground
+                                                                     fac1htles related to space travel. A small garrison of warships
+      The Gorns and Paravians first met in Y24, at the very          could then keep the Paravians neatly trapped on their home
+start of the space exploration period for both races. It was, for    world without excessive effort. This plan worked for a dozen
+both of them, their first contact with a new race of beings.         years, until Y87 when a Sun Snake dove into the Paravian
+Their first contacts were peaceful, not least because the early      Star and it went nova. The Gorn garrison ships were unable
+exploration ships were anything but the heavily-armed                to even attempt a rescue, and the Paravians would not have
+warships seen in later times.                                        accepted their help (and did not believe that their star would
+                                                                     actually explode).
+      Early discussions quickly exposed that both shared a
+great mystery: they were NOT native to their home worlds.                  When the Gorns found themselves in a position to force
+The fo~sil_ record, not to mention an evaluation of existing         the Romulans back to their own homeworld (during the long
+fauna, 1nd1cated that both the Gorns and Paravians had been          period when the Gorns had tactical warp technology and the
+transplanted to their planets by forces or beings unknown            Romulans did not), the bitter memory of what they had done
+about 13,400 years earlier.                                          to the Paravians stayed their hand.
+
+      Further explorations provided an even greater surprise:              There were occasional reports of Paravians surviving for
+!he ~aravians were desc:ended from a species virtually               decades after the nova incident, the descendants of raiders
+1dent1cal to the Gorns which had become extinct after an             who had escaped the Gorn hunters, even into the General
+asteroid impact on their homeworld 12,600 years earlier.             War era. None were ever confirmed.
+
+      The news swept through both cultures like an electrical
+shock. For the Grey Scale Gorns of Ghdar-1 and the Brown
+Stripe Gorns of Geydar-11, the fact was an interesting footnote
+of ancient history and nothing more. For the Green Scale
+Gorns of Gihdahr-111, the reaction was unfortunately racist,
+and the local media somehow managed to blame the
+Paravians for the extinction of "the fourth Gorn race". After a
+few weeks of media attention, this reaction also passed and
+the more reasonable view took hold.
+
+      For the Paravians, however, the extremist Gihdahr view
+was only one factor in fueling a racial hatred that would have
+caught fire without any help. The Paravian reaction to the
+paleontological evidence was a fanatical hatred for the Gorns,
+as the fossil Gorns of their own world had for centuries held
+the position of demons and devils. The Paravians declared
+war and launched a campaign of hatred such as the known
+galaxy had never seen before and has only rarely seen since.
+
+      At the time, however, both races had relatively few ships,
+and those that existed were not designed for warfare. The
+Goms, unaware of the Paravian reaction until the first attacks
+began, were slow to react and their Confederation Congress
+took weeks to fund weapons and warship development. The
+Paravians, however, were all of a single hate-filled mind and
+immediately began production of weapons and warships.
+
+      The conflict lasted for decades at a relatively low level
+due to the distances involved. In effect, the Paravians of this
+period were little more than pirates and raiders, and the
+Gorns were involved in a major war with the second race they
+had met, the Romulans.
+
+      In some regards, the lack of actual fighting was due to
+the lack of targets. The Gorns were slow to plant colonies due
+to their inability to provide ships to protect them, while the
+Paravians had little interest in colonies beyond what materials
+they could loot from the worlds they could find. This was
+based in part on the mentality of the Paravians, who had
+descended from hunting birds that flew over wide territories
+taking what they wanted, but concentrated their civilization in
+relatively small areas (i.e., their home planet).
+
+THE TECH FACTORY - Copyright � 1996 Amarillo Design Bureau           Page3
+
+
+R106- PARAVIAN MARAUDERS  -                                          .        � STAR FLEET BA1"TLE$
+
+(FQ93.0) QUANTUM WAVE TORPEDOES                                      (FQ93.32} SPLASH EFFECT: The impact of the weapon is
+                                                                     spread over three shields. This is not an optional use of the
+      Quantum Wave Torpedoes (QWTs) are continually                  weapon; it is the way that the weapon always operates.
+expanding waves of energy which seek their target. Due to            Players cannot voluntarily operate the weapon "without
+the large size of the waves, the damage from a Quantum               splash" under any circumstances.
+Wave Torpedo tends to slightly envelop the target.                   (FQ93.321} The main (center damage element) is scored
+                                                                     against the facing shield of the target struck by the QWT,
+(FQ93.1} LAUNCHERS                                                   while the splash elements damage the two adjacent shields.
+                                                                     (FQ93.322} In the case of size class six and size class seven
+(FQ93.11} SSD: Each "QUA" box on the SSD represents one              units (and monsters, planets, small or medium ground bases,
+quantum torpedo tube and can arm and fire one quantum                or other targets which do not have or never had shields) apply
+torpedo at a time.                                                   the full damage directly to the unit.
+                                                                     (FQ93.323) Note that because of the splash effect, it is
+(FQ93.12} ARMING: Two points of power are allocated to               possible that phasers that do not directly face the QWT may
+arm each Quantum Wave Torpedo which is to be launched on             be damaged. If one or both splash elements penetrate
+a given turn. This power may come from any source.                   shields, with or without the main element, the internal damage
+(FQ93.121} A Quantum Wave Torpedo must be launched or                from the splash elements are determined last, but as part of
+discharged on the turn it is armed, it may not be held. If it is
+discharged, this fact must be announced.                             the same volley, with the left splash element resolved before
+(FQ93.122} A QWT launcher may launch a torpedo once                  the right splash element.
+every turn, but a single launcher may not launch two torpe-          (FQ93.324} In the case of Andromedan ships with two groups
+does within 1/4 turn (eight impulses) on consecutive turns.          of PA panels (and Interceptors with two groups of shields):
+(FQ93.123) QWTs may be armed with reserve power and
+launched immediately, or at any later point in the turn after the          If the Quantum Wave Torpedo strikes the position of the
+reserve power has been applied (H7.52). It is legal to allocate      #1 shield, all damage is scored on the forward panels.
+one point of power to a given quantum torpedo launcher, and
+then finish it later in the turn with reserve power. If the reserve        If the Quantum Wave Torpedo strikes the position of the
+power is not applied, the allocated point of power will have to      #4 shield, all damage is scored on the rear panels.
+be discharged at the end of the tum, and be reported as such.
+                                                                           If the Quantum Wave Torpedo strikes the position of the
+(FQ93.13} FIRE CONTROL: To launch a Quantum Wave                     #2 or #6 shield, one splash element is scored against the rear
+Torpedo, the launching unit must have active fire control.           panels, while the main element and the other splash element
+Quantum Wave Torpedoes cannot be launched by ships with              are scored against the forward panels.
+Low Power (06.7) or Passive (019.0) Fire Control. A ship with
+disrupted fire control (06.68) cannot launch QWTs.                         If the Quantum Wave Torpedo strikes the position of the
+                                                                     #3 or #5 shield, one splash element is scored against the
+(FQ93.14) LAUNCHING: QWTs are launched in the Launch                 forward panels, while the main element and the other splash
+Plasma Torpedoes Step in the Seeking Weapons Stage (686)             element are scored against the rear panels.
+of the Sequence of Play Annex #2.
+                                                                           In the case of units with six groups of panels (e.g.,
+(FQ93.15} OTHER DATA: Repair cost 6. Orion Option Mount              Starbase, BATS), these are treated as shields would be.
+cost 0. HOW Option Mount Cost 4. Not distracted by chaff.
+                                                                           NOTE: There were no QWT-armed units at the time of
+I(FQ93.2} MOVEMENT                                                   the Andromedan invasion, nor were any Interceptors
+                                                                     developed in this period. This rule is provided for those who
+(FQ93.21} SEEKING WEAPON: Quantum Wave Torpedoes                     wish to experiment with the weapon versus either foe.
+are seeking weapons and move under all the procedures of
+(F2.0) except as provided here.                                      (FQ93.33} SEQUENCE: Damage is applied and combined
+                                                                     with all other damage resolved during the Resolve Damage
+      Quantum Wave Torpedoes are Self-Guiding Seeking                From Seeking Weapons Not Resolved Above Step of the
+Weapons (F3.42), and operate under those rules. While they           Damage During Movement Stage (6A3), see the Annex #2:
+could be launched on a ballistic trajectory (F4.0) into empty        Sequence of Play. Splash elements are resolved last {left,
+space, the only targets they could hit by that method are            then right) but as part of the same volley.
+planets or moons for general destruction purposes (P2.311 ).
+                                                                     FQ93.34) QUANTUM WAVE TORPEDO TABLE
+(FQ93.22} ENDURANCE: Quantum Wave Torpedoes have
+an endurance of 20 impulses and are removed thereafter.                 RANGE 0-5 6-10 11-15 16-18 19          20
+
+(FQ93.23} SPEED: Quantum Wave Torpedoes move at a                    MM~E  7  6  5  4  3                        1
+speed of 32 only.
+                                                                        SPLASH 1-5-1 1-4-1 1-3-1 1-2-1 1-1-1  0-1-0
+I(FQ93.3} WARHEAD
+                                                                     I(FQ93.4} FIRING AT QUANTUM WAVE TORPEDOES I
+(FQ93.31) STRENGTH CALCULATION: The warhead
+strength of a Quantum Wave Torpedo is determined at the              (FQ93.41) DAMAGING QUANTUM WAVE TORPEDOES:
+instant of impact, based on two factors: the distance the            Quantum Wave Torpedoes may be weakened by phaser fire,
+torpedo has moved and the damage done to it by phasers               asteroid damage, nebulae damage or dust damage. Asteroid
+and/or terrain. See the table in (FQ93.34).                          (P3.24), Nebulae {P6.73), Pulsar (P5.33), and dust (P13.3)
+                                                                     damage is computed exactly as for plasma torpedoes.
+                                                                     (FQ93.411) Four points of phaser, asteroid, or dust damage
+                                                                     will remove the "splash" elements from the torpedo. If the
+                                                                     QWT has moved 20 hexes, and the splash element has
+                                                                     dissipated to zero, then the main element is reduced to zero.
+                                                                     (FQ93.412} An additional seven points of phaser, asteroid, or
+                                                                     dust damage [for a total of 11 when combined with
+                                                                     (FQ93.411) above] will completely reduce the main element
+                                                                     to zero damage.
+
+Page4                            Copynght � 1996 Amanllo Des1gn Bureau- THE TECH FACTORY
+
+
+{FQ93.413) All damage versus a given QWT is cumulative,         (FQ93.53) MINES: Phaser-captors fire at QWTs as any other
+e.g., one point of dust damage combined with five points of     phaser would. PA mines (M10.22) reduce a QWT by 25
+asteroid damage and two points of phaser damage would           points, which (at least in the Early Years) eliminates it entirely.
+leave a Quantum wave torpedo with no splash elements and        Other mines cannot accept QWTs as targets or damage
+full warhead strength (but only three more damage points will   them.
+totally eliminate the warhead).
+{FQ93.414) Note that unlike plasma torpedoes, QWTs only         (FQ93.54} OTHER: QWTs cannot be overloaded, down-
+have two levels of reduced damage. Any damage less than         loaded, enveloped, or bolted. Any loaded torpedoes are lost if
+the required levels does no damage to the torpedo, but the      the launcher is destroyed before they are launched, i.e., there
+torpedo will be totally destroyed by 11 points of damage        is no eight impulse grace period. There are no pseudo QWTs.
+regardless of its warhead strength. In this sense, the
+Quantum Wave Torpedo acts very much like a drone.               (FQ93.55) FEEDBACK: If a QWT is launched and impacts in
+                                                                the same hex as the launching ship, the launching ship will
+(FQ93.42) OTHER WEAPONS: Warp-Augmented Railguns                receive one point of feedback damage to each of its three
+[(E18.432), (E18.54), (E18.61), and (E18.7}] affect QWTs.       facing shields, for a total of three points of damage. This
+Convert the damage to "phaser" damage and apply that within     damage is in addition to the damage to the target unit and
+the QWT rules.                                                  does not reduce the warhead of the QWT in any way.
+
+      No other weapon in the game system can affect a QWT       (FQ93.56} ELECTRONIC WARFARE: Electronic Warfare
+at the current time. If a new weapon is able to damage QWTs,    cannot stop a QWT from being launched, but can reduce its
+it will be noted in its rules.                                  effect when it reaches the target, see Table (06.361 }.
+                                                                {FQ93.561) If the chart indicates that the shift has allowed
+      A displacement device, while it will not damage a QWT,    only 50% damage, then all splash elements are lost.
+can relocate it as if it were a plasma torpedo. This may cause  {FQ93.562) If the chart indicates that the shift has allowed
+the Quantum Wave Torpedo to lose tracking and be removed        only 25% damage, then the main element is reduced by 50%
+from play in the same manner as a plasma torpedo (G1ll.71).     (round fractions up}, in addition to all splash elements being
+                                                                lost.
+      A QWT cannot accept another Quantum Wave Torpedo          (FQ93.563) Despite being a self-guiding seeking weapon, the
+or a plasma torpedo as a target. QWTs cannot be fired           QWT has no built-in electronic warfare capabilities.
+through webs, but can fire through ESG fields.                  (FQ93.564) The Quantum Wave Torpedo benefits from the
+                                                                EW status of its guiding unit as per (F3.33).
+(FQ93.43) OTHER TERRAIN: Each hex of atmosphere
+(P2.85) or gravity wave (P9.312) traversed by a Quantum         I(FQ93.X) DESIGNER'S NOTES
+Wave Torpedo reduces its strength as if it were a plasma
+torpedo. Quantum Wave Torpedoes are affected by Black                 The Quantum Wave Torpedo was designed by Gregg
+Holes as per (P4.11} and (P4.22). QWTs are affected by          Dieckhaus for use in the Early Years period.
+gravity waves as plasma torpedoes are (P9.312} If other
+terrain is added that affects Quantum Wave Torpedoes, the             The concept that the "co reward race" would be destroyed
+effect will be defined in the rules of that terrain.            by a Sun Snake was developed by Stephen V Cole with the
+                                                                help of dozens of players in an active discussion on GEnie.
+I(FQ93.5) OTHER SPECIAL CASES                                   The Paravian history was developed from this concept.
+
+(FQ93.51) DISTRACTION: Quantum Wave Torpedoes may               I PARAVIAN WARSHIPS
+be distracted by "wild weasel" shuttlecraft (J3.0) or by wild
+SWAGS (J9.2). They may accept planets as their targets          (R106.901) RAPTOR EARLY LIGHT CRUISER (YCL): The
+under some conditions, see (P2.33}.                             Paravian YCL was typical of the early cruisers operated by
+                                                                most races. One noticeable difference was a tendency for its
+(FQ93.52) SYSTEMS: Some systems can affect Quantum              impulse engines to be damaged in combat more readily than
+Wave Torpedoes, others cannot.                                  those operated by other races. Because of this feature, the
+{FQ93.521) Quantum Wave Torpedoes can be placed in              ship is shown with only aft hull boxes. This means that rolls of
+stasis (G16.0}, and are affected by Webs as if they were        "6" on the DAC will not be scored on any hull boxes, but will
+plasma torpedoes (G10.52}. Quantum Wave Torpedoes can           instead be scored on the impulse engines. By the same
+be displaced, and might lose lock-on as a result (G18.71}.      token, the cargo boxes, included nominally to allow the ship to
+(FQ93.522) Quantum Wave Torpedoes cannot be tractored           conduct raids, provide padding for the center warp engine of
+(G7.0) transported by transporters (GB.O}, and are unaffected   the ship in lieu of forward hull boxes. Damage to the left and
+by ESGs (G23.0).                                                right engines of the ship has a deleterious effect on its turn
+(FQ93.523) Quantum Wave Torpedoes are affected by crew          mode as noted on the SSD (Paravian-only rule).
+quality [(G21.114} and (G21.214}] and legendary officers        OTHER DATA: Spare Shuttle 0; Year in Service Y165;
+(G22.711) in the same manner as a plasma torpedo.               Docking Points 6; Explosion Strength 10; Command Rating 6.
+{FQ93.524} Quantum Wave Torpedoes are affected by
+cloaking devices as any other self-guiding seeking weapon       (R106.902) PEREGRINE EARLY DESTROYER (YDD): The
+(G13.334) and (G13.35}. Any reduction in warhead under          Paravian YDD destroyer, like the YCL, was susceptible to
+(G13.37) is applied first to the splash elements, which can be  damage to its impulse deck and its maneuver capabilities are
+reduced to zero as a result, and then to the main element.      degraded by damage to its left and right warp engines. It
+{FQ93.525) For purposes of lab identifications, including by    packed much of the phaser firepower of the YCL had virtually
+probe or aegis, the Quantum Wave Torpedo is treated as any      identical firing arcs, and was more maneuverable.
+other seeking weapon (G4.2).                                    OTHER DATA: Spare Shuttle 0; Year in Service Y165;
+{FQ93.526) QWTs cannot be attracted (G24.23) or have their      Docking Points 4; Explosion Strength 7; Command Rating 4.
+lock-ons broken (G24.22) by special sensors. The launching
+of a QWT will blind an operating special sensor on a ship
+equipped with both systems (G24.13).
+
+THE TECH FACTORY- Copyright� 1996 Amarillo Design Bureau        PageS
+
+
+R106- PARAVIAN MARAUDERS                                                                       STAR FLEET BATTLES
+
+WILL THE PARAVIANS RETURN?                                       STEVE COLE RETIRES
+      We certainly left the door wide open for anything from a         Stephen V Cole, the man who designed SFB and F&E
+
+few raiders to a lost colony to turn up just about any time we   and most of the expansions and supplements, officially retired
+need to liven up the universe. Just how and when they'll         from active design of new SFB products as of 30 June 1996.
+return has not been decided, and it could fairly be said that    (Steve still owns the game system and is involved in negotia-
+until they actually show up, we haven't officially decided that  ting some development contracts.)
+they will return at all!
+                                                                       When Steve Cole left, he put Bruce Graw (editor of Star
+      There are several possibilities. Maybe they met up with    Fleet Times and designer of Star Fleet Warlord and the
+some Orions? (Then again, Orions are notoriously bad about       Triaxians) with Steven P Petrick (co-designer of most of the
+keeping secrets when there is a profit in selling them.) Maybe   recent SFB products and the head of the tactics, tournament,
+they developed new technology, and maybe they just               and rules question departments) in charge. They have formed
+perfected the QWT. About the only thing that's impossible is     Dayton Design Bureau to develop new products. It will be
+that they got over their hate for the Gorns.                     DDB that decides if the QWT gets a pseudo or not. (Note that
+                                                                 Steve Petrick and Bruce Graw have had a major role in
+      How might the QWT have been improved? Hard to say.         running the universe for years and while they're going to take
+One improvement for "normal years" fighting might well have      the game in some new directions, most policies and rules will
+been the range, reaching the "normal" range of 30:               remain unchanged.) Steve Cole owns SFB and cannot be
+                                                                 fired or forced out, his decision was his own and took every-
+FQ93.34) QUANTUM WAVE TORPEDO TABLE                              one (including Bruce, Petrick, Leanna, and TFG) by surprise.
+
+RANGE 0-5 6-10 11-15 16-20 21-25 26-28 29-30                           Steve Cole felt that he had "no worlds left to conquer'' in
+                                                                 wargaming, having produced a series of mega-blockbusters
+DAMAGE 8  7  6  5  4  3              1                           and more new ideas than virtually any other designer. He has,
+                                                                 however, reserved a role in Star Fleet Assault (the ground
+SPLASH 1-6-1 1-5-1 1-4-1 1-3-1 1-2-1 1-1-1 0-1-0                 combat system) and Empire of Steel (the Prime Directive
+                                                                 Klingon sourcebook). There are also rumors he plans to finish
+      The phaser damage to reduce the main element would         the Star Fleet novels he wrote before designing SFB. Steve
+probably incr-ease from the 7 points provided by (FQ93.4) to 8   Cole is active in the Texas State Guard (which recently
+or perhaps even 10.                                              decorated him ''for valor" in saving lives at risk to his own) and
+                                                                 is now the editor of the paleontological journal Dinosaur
+      The QWT would probably acquire two points of built-in      Discoveries and the military intelligence journal FYEO.
+ECCM (FQ93.563).
+
+      It is doubtful that there would have been a pseudo QWT,
+but that decision remains unmade.
+
+PageS                   Paravian Raptor Early Light Cruiser
+                      (Computer Simulation by Sandy Ramirez)
+
+                                         Copyright� 1996 Amarillo Design Bureau- THE TECH FACTORY
+
+
+      n1111 ~:1 FC_,R.:;;.EW;;-;.Ur,:N::;I..:.T.;:S""'T'""'T"""T"""~  ADMINISTRATIVE SHUTTLES                                       PARAUIAN RAPTOR
+                                                                                                                                        LIGHT I:RUISER
+      111                                                              IDENT HIT POINTS NOTES
+                                                                                                                            SHIELD �5
+      BOARDING PARTIES                                                           I I I I I
+                                                                                 I I I I I                                                                                   SHIELD "'4
+      I I I I I I I I I l1ol
+                                                                         TRANSPORTER BOMBS                     PROBES                                I I I I I
+                                                                         OJ
+                                                                                    [ill]                      I I I I lsi                                           FA= LF + RF
+                                                                                                                                                                     LS = LF + L + LR
+      TYPE II PHASER TABLE                                                                  SHIP DATA TABLE                                                          RS = RF + R + RR
+                                                                                                                                                                     RA = LR + RR
+      DIE RRHGE  4-9-16-31-                                                         TYPE                       = YCL                                             FH
+
+      ROLL 0 1 2 3 8 15 30 50                                                                                                  0
+
+      1 6 554 3 2 1 1                                                               POINT VALUE = 70
+      2 6 54 4 2 1 1 0
+      3 6444 1 10 0                                                                 BREAKDOWN = 6
+      4 544 3 1 0 0 0                                                               SHIELDCOST = 1+1
+      5 54330 0 0 0                                                                 Ll FE SUPPORT = 1
+      6 5 333 0 0 0 0                                                               SIZE CLASS = 3
+                                                                                    REFERENCE = R 106_90 1
+
+      TYPE Ill DEFENSE PHASER
+
+      DIE RRHGE     4- 9-                                                                      TURN MODE       SPEED
+
+      ROLL 0 1 2 3 8 15                                                                        B  1             2-5
+                                                                                                                6-10
+      14443 11                                                                                    2            11-15
+      2 4442 10                                                                                                16-21
+      3 444 1 00                                                                               HET 3           22-26
+      4 4430 00                                                                                            4
+      5 4320 00                                                                                                   29+
+      6 3 3 10 00                                                                                 5
+
+                                                                                                  6
+
+      QUANTUM WAVE TORPEDO TABLE                                                               TURN MODE       SPEED
+
+      RRNGE 0-5 6-10 11-15 16-18                                               19     20       D  1            2-4
+                                                                               3       1                        5-6
+      DAMAGE 7   6                                                    5  4   1-1-1  0-1-0         2             g -12
+                                                                                                               13-17
+                                                                                                  3            16-24
+                                                                                                                 25+
+      SPLASH 1-5-1 1-4-1 1-3-1 1-2-1                                                                        4
+
+      THIS SHIP NORMALLY HAS A TURN MODE OF "B".                                               m 65
+      IF ALL OF THE LEFT WARP ENGINE BOXES ARE DESTROYED, THE
+      TURN MODE WHEN TURNING TO THE RIGHT BECOMES "D".
+      IF ALL OF THE RIGHT WARP ENGINE BOXES ARE DESTROYED, THE
+      TURN MODE WHEN TURNING TO THE LEFT BECOMES "D".
+      THE ORIGINAL TURN MODE IS RESTORED IF AT LEAST ONE BOX ON
+      THE DESTROYED ENGINE IS SUBSEQUENTLY REPAIRED.
+      THE HET BONUS IS LOST IF ANY ONE ENGINE IS DESTROYED AND
+      CANNOT BE REGAINED BY REPAIRING THAT ENGINE.
+
+      WARP ENERGY MOVEMENT COST = 2/3 ENERGY POINT PER HEX                                                     ~ = HET COST  @=ERRATIC MANEUVER WARP COST
+
+      SPEED      2 3 4 ~ � 7 6 9 10 11 12 13 14 15 16 17 16 19 20 21 22 23 24 25 26 27 26 29 30
+
+"'0   Stemde~rd 1 2 2 3 4 4 5 6 6 7 8 8 9 10 10 11 12 12 13 14 14 15 16 16 17 18 18 19 20 20
+Ill
+cc
+(D    Fre~ct. % 17'3 2 2% 37'3 4 4% 57'3 6 6% 77'3 8 8% 97'3 10 10%11% 12 12% 137'3 14 14%15% 16 16% 177'3 18 18% 197'3 20
+....
+
+
+   "tt
+I�
+Ul         CREW UNITS             ADMINISTRATIVE SHUTTLES
+00 CD IDENT HIT POINTS NOTES                                                                                                  fNiil PARAUIAN PEREGRINE
+           1111*111 I I 1::1             I I I I I
+                                         I I I I I                                                                            LJ         DESTROYER
+
+                                                                                                                              SHIELD �6                       SHIELD �1  SHIELD �2
+
+           BOARDING PARTIES       TRANSPORTER BOMBS
+                                  D                             [[]
+           I I I I I I I Is I
+
+           TYPE II PHASER TABLE               SHIP DATA TABLE
+
+           DIE RANGE   4- 9- 16-31-         TYPE                                                        = YDD
+
+           ROLL 0 1 2 3 8 15 30 50
+
+           1 6 554 3 2 1 1                    POINT VALUE = 55
+           2 6 544 2 1 10
+           3 6444 1 1 0 0                     BREAKDOWN =                                                6
+           4 544 3 1 0 0 0
+           5 5433 0 0 0 0                     SHIELD COST = 1/2+1/2
+           6 5 333 0 0 0 0
+                                            l l FE SUPPORT = 1/2                                                                                         LAB
+
+                                              SIZE CLASS =                                               4                                 mLS D
+
+                                              REFERENCE = R 106.902                                                                         PH-2 D
+
+           TYPE Ill DEFENSE PHASER                                                                                                                      TRAN
+
+           DIE RANGE              4- 9-  TURN MODE SPEED TURN MODE SPEED                                                                 L WARP D
+                                                                                                                                         I I I I� D
+
+           ROLL 0 1 2 3 8 15 A                1 2-6 c                                                          1       2-4
+
+     ~     14443 11                      HET  2                                                    7-12        2       5-9
+
+"C         2 4442 10                          3 13-19
+'<   ...                                                                                                       3 10-14
+           3444 1 00                                                                                     HET
+cE"-@                                         4 20-26                                                                  15-20
+                                                                                                                    4
+   ... 6 3 3 1 0 0 0
+     :::r  4 4430 00                          5                                                    27+         5 21-27
+
+           5 4320 00                                                                                           6       26+
+
+     18
+     Q)                                                                                                                FH
+
+     )>    QUANTUM WAVE TORPEDO TABLE
+     R f * 0
+   3       RANGE 0-5 6-10 11-15 16-18 19 20
+
+   I�
+   RR :&' SPLASH 1-5-1 1-4-1 1-3-1 1-2-1 1-1-1 0-1-0~
+           DAMAGE 7            6    5    4        3                                                1           R f
+
+   Ul      THIS SHIP HAS A TURN MODE OF "A" UNLESS IT HAS LOST ALL OF
+cE"
+   :::J    THE BOXES OF EITHER ITS LEFT OR RIGHT WARP ENGINE. IF ALL OF                                     FA= LF + RF
+
+   I:D     THE BOXES OF ONE OF THESE ENGINES HAS BEEN DESTROYED AND                                         LS = LF + L + LR
+
+     c     NONE OFTHEM ARE CURRENTLY IN A REPAIRED STATE, THE SHIP'S �                                      RS = RF + R + RR
+
+   iR      TURN MODE CHANGES TO "C" AND ITS HET BONUS IS LOST. THE                                          RA = LR + RR
+
+     c     HET BONUS IS LOST WHEN ALL BOXES Of ONE EfiGINE ARE
+
+   I DESTROYED IF IT HAS NOT PREVIOUSLY BEEN USED, AND IT CANNOT BE REGAINED DURING THE SCENARIO.
+
+   -1
+   :I:
+
+   m
+
+     -1
+   m
+0
+   :I:     WARP ENERGY MOVEMENT COST= 1/2 ENERGY POINT PER HEX                                                         ~ = HET COST
+                                                                                                                                         @=ERRATIC MANEUVER WARP COST
+
+a'11 )>    SPEED 1 2 3 4 ~ @ 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+
+     0     Stemdard 1  2 2 3 3 4 4 5 5 6 6 7 7 8 8 9 9 10 10 1 1 11 12 12 13 13 14 14 15 15
+
+   ::rJ    Freet. Y2   1Y2 2 21'2 3 3'l'2 4 41'2 5 5% 6 61'2 7 11'2 8 81'2 9 91'2 1o 1oY2 11 11 1'2 12 121'2 13 131'2 14 14'l'z 15
+     -<
+
+
+                     Legions Of Stee[: Xeno:Morylis!
+
+Rules for XENOMORPHS in Legions of Steel                        figure immediately receives one kill. Xenomorphs are
+(copyright 1996 Tech Factory and Tony Lin)                      unaffected by acid sprays.
+
+1.0 Basic Rules                                                 2.0 OPTIONAL RULES
+
+1.1 Movement                                                    2.1. "Hissing."
+  Xenomorphs have a+ 1 general modifier, 1 kill, and a            Xenomorphs locate prey by "hissing", during which they
+
+walking speed of 6"; Xenomorphs are sprint capable (move        emit and detect pheromones. This process is done fairly
+3 times walking, no leadership allowed for movement, same       quickly, but it does take time -- time during which a Marine
+as running except maneuvers cost 3). Xenomorphs may             can save himself by firing off a quick shot. As soon as a
+move through each other with no penalty, and up to two          Xenomorph is activated, rollld6. On a 1, the Xenomorph
+Xenomorphs may occupy a single square, ifboth have the          loses all movement points and is immediately considered
+same facing.                                                    "FIRED"; it may still move using hero points or leadership.
+                                                                (If using this rule, it is recommended that the Xenomorphs
+1.2 Weapons                                                     have a general modifier of 0 instead of+ 1.)
+  All Xenomorphs have a grab-and-bite attack; this is a
+                                                                2.2. "Grabbing."
+hand-to-hand weapon, ROF 2, that kills PI on a 4+.              2.2.1. How "grabbing" occurs
+
+1.3 Figures                                                        Xenomorphs do not kill helpless victims. If any roll for a
+  Note: all Xenomorphs are morphologically identical, so        grab-and-bite attack on a one-kill figure is 8+, the
+                                                                Xenomorph has completely overpowered the victim, and the
+that there is no way of distinguishing, for example,            victim is considered to be "grabbed".
+"Warriors" from "Sentients".
+                                                                2.2.2. Effect of "grabs" on one-kill figures
+DRONES are basic Xenomorphs and cost 25 UPV's each.                "Grabbed" figures automatically receives a wound, as per
+
+WARRIORS are Xenomorphs with one hero point and cost            wounding rules; this may result in the figure being killed
+33 UPV's each.                                                  (through no fault of the Xenomorph). If the victim survives
+                                                                the grab attack, then further special rules apply:
+SENTIENTS are the brood leaders of the Xenomorph
+                                                                * the victim loses all movement, fire action, heroism, and
+Warriors; they have
+                                                                leadership
+one hero point and one leadership. Sentients cost 45 UPV's
+                                                                * the victim may NOT be attacked by any Xenomorph while
+each.  �,-
+                                                                grabbed
+A WARRIOR BROOD consists of 5 Warriors and one
+Sentient and costs 210 UPV's. (Three broods cost 630            * the grabbing Xenomorph may NOT attack other figures
+UPV's, or two more UPV's than one UNE Commando
+section.)                                                       * the Xenomorph MAY drag the helpless victim off the
+
+1.4 Special Rule: "Acid splash."                                board
+  When a Xenomorph is killed, it sprays acid. (Exception:
+                                                                2.2.3. Rescuing "grabbed" victims
+Xenomorphs killed with flame-throwers do not spray acid.)          Shots fired at a Xenomorph that has "grabbed" a one-kill
+Treat the acid as a separate grenade attack; the "impact
+square" is the location of the Xenomorph.                       figure may hit the grabbed victim. When shooting the
+                                                                Xenomorph, both figures (the Xenomorph and the victim)
+  General modifiers apply, and two kill figures receive an      are attacked; roll separately. The shooter may use a hero
+additional -1 modifier. If exactly the kill number or the kill  point or leadership to add 1 to the attack dice against the
+number+ 1 is rolled, the acid "disrupts" (as per a disruptor    Xenomorph; the shooter may also use an additional hero
+grenade); when the disruption actually takes effect, one kill   point or leadership to subtract 1 from the attack dice against
+is inflicted. If the kill number +2 or higher is rolled, the    the victim. If the Xenomorph survives and the victim dies,
+                                                                the Xenomorph loses all movement points and is considered
+                                                                "FIRED"; it may resume moving and attacking
+                                                                normally next turn.
+
+                                                                   If the Xenomorph is killed and the figure survives, there is
+                                                                a chance of acid splash; note that the "grabbed" figure is
+                                                                attacked at 4+. (On the other hand, if there is a leader
+                                                                within line of sight of the grabbed victim, leadership MAY
+                                                                be used to move the figure before resolving acid effects.) If
+
+
+       -:._:- <J;egio.ns -.Of Ste.e{: _-Xeno:Morp/js!_ - -_ -::~~-~!,
+                           . -
+.                               ':.                                .  .
+
+the figure survives, place it in the appropriate square; it loses  and leadership. At the beginning of the Xenomorph player's
+all movement points and is considered "FIRED"; it may              next turn, the victim may move and fire as a normal
+move and attack normally next turn.                                figure (but still does not have any heroism or leadership).
+                                                                   Control lasts as long as the victim starts the turn within the
+3.0 New Figures: Psychers                                          controlling Xenomorph's line of sight. If, at the start of the
+                                                                   Xenomorph player's turn. the controlled figure is not within
+3.1 Basic rules                                                    line of sight of the controlling Xenomorph, the victim
+  PSYCHERS are Xenomorphs that psionic abilities.                  immediately becomes "stunned".
+
+Psychers have a+ l general modifier, 1 kill, and a walking         3.3 UPV Value
+speed of 6"; Psychers are sprint capable. Psychers may move        PSYCHERS cost 41 UPV's.
+through other Xenomorphs with no penalty.
+Psychers are weaker in HTH combat than their Warrior               4.0 Xenomorph Queen
+brethren; Psychers claw attacks are ROF 2 and kill power
+infantry on a 5+. Psychers do not have hero points or              4.1 Basic Rules
+leadership, nor may leadership be assigned to them.                  The Xenomorph Queen has a -1 general modifier, 3 kills,
+Psychers each have one psionic attack; see below.
+                                                                   and a walking speed of 3"; the Queen is sprint capable.
+3.2 Psionic attacks                                                   The Queen has 2 fire actions: claws (HTH ROF 2, 2+),
+  The intended victim(s) must be in the forward arc of the
+                                                                   and a tail (HTH ROF 1, 2+, out to range 2) In addition, the
+attacking Xenomoroph. Psionic attacks require                      queen has 2 leadership points.
+concentration, so movement modifiers apply. Also,
+psionic abilities decrease with distance, so range modifiers       4.2 Special Rules: regeneration
+apply. Finally, intervening figures can dampen or disrupt a           Each time the Queen receives a "kill", place a "one kill"
+psionic attack, so there is the usual penalty for firing
+through other figures. On the other hand, psionics are not a       marker next to the Queen, and immediately roll for acid
+function of armor penetration, so LOS and general modifiers        splash. If the Queen has taken three or more kills, she
+do not                                                             immediately loses all movement points and her fire action.
+apply, and there is no penalty for "firing" through comers.        While down, she may still be_ subjected to further "kills".
+Psionic attacks may use spreadfire and may be made as a            During the initial phase, determine the status of the Queen
+covering action; psionic attacks may never autofire, and           as follows. For each "kill" the Queen has taken, roll ld6.
+only "Shock" and "Terror" psionic attacks may be used to           For each die that comes up "1" or "2", one kill is removed.
+suppress.                                                          If the Queen then starts the turn with three or more kills,
+                                                                   remove her from the board -- her wounds have overwhelmed
+   Targets affected by psionic attacks are more susceptible to     her. On the other hand, if the Queen starts the turn with
+psionic attacks, as per the EMP rules.                             three or fewer "kills", she may move and attack normally.
+
+       ROF PB+ PB s M L Notes                                      4.3 UPV value
+                                                                      The Queen is worth 550 UPV's (or so).
+Blast  1                        15 30 1*
+                                                                   5.0 Reinforcements
+Shock 2                         6 12 2*
+
+Terror 2                        3 6  3*
+
+1* adjacent figures are also attacked, at -1                       5.1 Method
+2* all figures in front arc are attacked                             There is an "Alien Reinforcements" Track, as follows:
+3* treat "burnout" as "controlled"
+                                                                     [OJ [1] [2] [3] [4] [5] [6] [7]
+  Rolling exactly the kill number means the target is
+"dazed", and rolling the kill number+ 1 means the figure is          Alien reinforcements start somewhere within the Track.
+"stunned". In the case of "Blast", "Shock". and "Terror",          At the beginning of the Alien player's tum, move all
+rolling the kill number+2 or higher means the figure is            reinforcements down by one: Aliens in Box 6 get moved to
+catatonic (mental "burnout"). In the case of"Control",             Box 5, Aliens in Box 5 get moved to Box 4, etc.
+rolling the kill number+2 or higher means the figure will be       When Xenomorphs move from Box 2 to Box 1, place a
+under the mental control of a Xenomorph.                           Bogey counter next to a reinforcement point; this is where
+                                                                   the Aliens will arrive.
+  As soon as a victim is "controlled", it is immediately
+considered "FIRED" and immediately loses all hero points             If the Alien reinforcement box is empty (i.e., the Alien(s)
+                                                                   for that track have just deployed on-board), first roll to
+
+
+determine WHAT the reinforcements are; then roll to                                    M40 Frag AOE 6 - - 15 30
+determine WHEN the reinforcements arrive, and place the
+reinforcements on the appropriate square along the track.                              Grenade
+
+                                                                                       Hexachlor. AOE 1 - - 15 30
+
+                                                                                       Smoke
+
+5.2 Possible Xenomorph Reinforcement Schedule                                          HEAP         DF 1 - - - 30
+
+It is suggested that the Xenomorphs arrive in "swarms" of                              M240         DF 2 3 5 10 15 0 10
+
+two or three; one possible reinforcement schedule is as                                Flame-                                                      H
+
+follows:                                                                               Thrower
+
+Roll1d6:         1: 3 Warriors                                                         M56 Smart DF 2 - 30 45 60 -3 20
+
+          2: 2 Warriors + 1 Sentient                                                   Gun wilTS                                                   E
+
+          3: 1 Warrior + 1 Sentient
+
+          4: 2 Warriors                                                                Notes:
+
+          5: 2 Warriors
+
+          6: 1 Warrior+ 1 Psycher (or 2 Warriors)                                      * The grenade launcher may not autofire or suppress.
+                                                                                       * M40 frag grenades have ROF 6 in the impact square, -1
+This works out to an average of82 (or 81) UPV's per die                                die per square from the impact square. The base kill number
+roll.                                                                                  is 8+; general modifiers apply.
+                                                                                       * Hexachlorine smoke grenades affect the impact square and
+5.3 Xenomorph Reinforcement Rate Multipliers                                           8 surrounding squares, last two turns, and impose a -1 LOS
+                                                                                       modifier to fire through.
+Depending on how often Xenomorphs arrive, the UPV                                      * HEAP grenades ignore general modifiers; a successful hit
+                                                                                       with a HEAP grenade has 1 overkill die at 6+.
+value of the reinforcements may be decreased -- after all,
+
+troops arriving late are worth less than troops arriving on
+
+time. The left column tells where to place reinforcements                              **An M240 flame-thrower may not fire through another
+                                                                                       figure.
+along the Reinforcement Trace (see 5.1); the right column
+
+tells the appropriate multiplier.
+
+          ld6            0.41                                                          ***A smartgun has two fire actions, a primary fire action
+                                                                                       and a "smart" tracking system. The primary fire action is
+          1d6+1          0.27                                                          made as normal; the secondary fire action may be used to
+                                                                                       either fire at a -1 penalty, or to cover at no penalty. If
+          min(2d6)       0.55                                                          suppressing, the smartgun has ROF 2 and the ITS is
+                                                                                       covering 0; if the covering shot is taken, the suppression
+          min(2d6+ 1) 0.33                                                             ends. It takes a fire action for a srnartgunner to change
+                                                                                       weapons.
+  !fusing the.optional "hissing" rule (and if the general
+modifier is left at+ 1 instead of 0), multiply the UPV value
+of the Xenomorphs by 2/3.
+
+Rules for CORPORATE MILITIA in Legions of Steel:                                       1.3 Figures
+
+1.0 Basic Rules                                                                        Pulse Rifle Militia: Pulse Rifle w/ 5 grenades, pistol: 24
+                                                                                            UPV's
+
+1.1 Movement                                                                           Flame-thrower Militia: flame-thrower, pistol24 UPV's
+  All Corporate Militia units walk 4, have 1 kill, and a +2                            Smartgun Militia: smartgun, pistol: 47 UPV's
+                                                                                       Corporate Militia Corporal: Pulse Rifle w/ 5 grenades, 1
+general modifier.
+                                                                                            leadership. 41 UPV's
+
+1.2 Wea ons                                                                            Corporate Militia Sergeant: Pulse Rifle w/ 5 grenades, 1
+                                                                                            leadership, 1 hero point. 68 UPV's
+Weapon           Type    ROF s M L X c Am
+                                                        c                              1.4 Units
+                                                                                         A "Standard" Corporate Militia squad has 8 figures: 2
+Pistol           DF      2            10 20 0 5o
+                                                                                       pulse rifle Militia, 2 flame-thrower Militia, 2 smartgun
+M41A Pulse                                                                             Militia, 1 Sergeant, and 1 Corporal. A standard squad costs
+                                                                                       299UPV's.
+Rifle            DF                15 25 35 45 -1 10
+                                                                                         A platoon of two squads and one Lieutenant (armed with
+Grenade                                                                             0
+Launcher
+                                                              -1 5o
+
+                                                                                       a pistol, rulebook, and one command point) costs 627 UPV's,
+
+l;;;::::;::;:::;;;::;;;:::::::::::;~;=;::::::::ir:::::::~:::;~z;;mri:TII~Emmrrzm;:;only one point less than one Commando section.
+
+
+,.,'� LegiOns Dj SteefSce-JtariO: Xeno:MoryiisT'� -_
+
+"Forty-five meters and closing ..."
+The welding torch hissed to life and bit into the door's seal. Hull turned his head, trying not to look at the blue arc, wrinkling his
+nose at the bitter smell of melting steel.
+"Forty meters."
+Security clearance 'green' not detected. Access denied ...
+Underneath the hiss of the torch and the beeps of the motion sensor was the gentle tapping of Ridley's fingers over the computer
+terminal's keyboard...
+'Thirty-five meters."
+"Get that door sealed Hull!"
+"I'm workin' on it Sarge..." Hull wiped the sweat out of his eyes as he leaned in closer to the torch.
+"Thirty meters."
+Security clearance 'blue' not valid. Access denied ... initiating automatic power shutdown ... alerting security sensors o.fpotential
+break-in ...
+The gentle tapping stopped as Ridley gave voice to her frustration, slamming the computer terminal with her fists and cursing
+epithets. "We're not getting anything outa this one Sarge ..." she admitted ...
+"Twenty-five meters..." The sound of the motion sensor's beeps were growing into a louder and faster cadence.
+"All right Marines look sharp, we're evac-ing ... Ho,w's that door Hull?"
+"Twenty meters."
+Hull flipped the switch on the torch and stood up, clipping it to his shoulder..." Good enough for Government work..."
+"but we're not working for the Government we're working for the Corporation...keep that door covered Hull..."
+"Fifteen meters."
+Hull backed away from the door and grasped his pulse rifle. He caressed the trigger and then pumped a frag grenade into the over-
+under's breach for good measure.
+"Fifteen meters."
+The squad was already moving down the hall, looking for another terminal, abandoning Hull to the job of covering their butts.
+SLAM!!! SLAM!!! SLAM!!! And then a hiss ... the bastards had killed one of their brethren and were burning through the door
+with it's acid.
+Hull sighted the rifle on the dissolving steel. Well, he knew they'd get through sooner or later, just like they'd get through him
+and his pulse rifle. But if the rest of his squad could hack past the safety over-rides and send the fission reactor core into a
+meltdown it would all be worth it...
+
+FORCES                                                        6   Xenomorphs:
+                                                              5   1 Blip,
+Colonial Marines:                                              4  Unlimited Reinforcements
+
+1 Colonial Marine Squad    Corporate Marines                      Entry: Enter 1 blip from
+1 Assault Marine                                                  entry point 1-6 (determine
+1 Lieutenant, Pistol Only                                         randomly) on turn 1.
+                                                                  Starting on turn 2, roll
+Entry:                                                            ld6 and place a blip on
+Enter all forces through                                          the corresponding number
+entry Marine entry points                                         of the reinforcement track.
+on turn 1                                                         When that blip reaches
+                                                                  "1" on the reinforcement
+                                                                  track, place it at a
+                                                                  randomly determined
+                                                                  entry point and roll a d6
+                                                                  to determine where the
+                                                                  next blip is to be placed
+                                                                  on the reinforcement
+                                                                  track.
+
+                                                                                                                                        .I
+
+
+� LegionsOf SteersCeJ1<ario: Xe!JQ:MR~[A#S:t~'fl
+
+                                                                                                                                                              -     -  ....... _"'\.:4'J'.c.....
+
+Objective:
+
+Colonial Marines: The Colonial Marines are attempting to bypass the computer's safety over-rides and purposely send the fission
+reactor core into a meltdown.
+
+Xenomorphs: prevent Colonial Marine objectives
+
+Special Rules
+
+Terminals are denoted on the map as small grey filled boxes, and have a general modifier of+1 to kill. Xenomorphs can not kill
+computer terminals directly, but they may destroy them with Acid Splash.
+
+Place the blue and red "Bogie" counters numbered 1-7 in a cup. Every time a Marine remains stationary in front of an active
+computer terminal and spends a fire action, the Marine player draws one counter. Once two counters have been drawn from a
+single computer terminal, that terminal becomes inactivated.
+
+When the Marine player draws to identical chits of diffe!ent colors (e.g. the red 2 and blue 2) the safety-overrides have been
+bypassed and the Colonial Marines have achieved their objective.
+
+CORPORATE MILITIA RULES                                            On a roll of a 5, the fuel tank explodes as per a K-pulse
+CONTINUED                                                        grenade:
+
+                                                                  Weapon    Type ROF s M L X
+
+2.0 Optional Rules                                               M240 fuel  DF     1                                                                    0 12     3
+                                                                   rupture
+
+2.1 Welding Doors                                                2.3 Limited Ammo
+   Militia carry portable welding torches that may be used to      The Militia have "limited ammo" as per the basic rules:
+
+seal doors. It takes a fire action to weld a door shut. The      Militia can not suppress without risking running out of
+welding figure. must be adjacent to. or 1" away and facing, the  ammunition. At the start of the turn after a Militia
+door being welded. Each fire action spent on the door            suppresses. rollld6 and cross-reference the weapon type on
+decreases a door's general modifier by 1. Up to a total of two   the table below: rolling the indicated number or higher
+fire actions may be spent on any one door. (Thus, an             means the weapon is out of ammo:
+ordinary door could have a -3 general modifier.)
+
+2.2 Flame-thrower misfire.                                       pistol     2+
+  Whenever a flame-thrower Militia is killed, there is the
+                                                                 pulse rifle 4+
+chance of accidental misfrre.Rollld6 to determine the
+direction of misfire: 1 means "North", 2 means "East", 3         flame-thrower 5+
+means "South", 4 means "West", 5 means "Rupture", and
+6 means "No effect." On a 1-4, all figures within 5" and in      smartgun   5+
+the appropriate fire arc are attacked:
+                                                                 If a weapon is out of ammo, no further fire actions may be
+
+                                                                 made with that weapon. It takes a stationary fire action to
+
+                                                                 reload a weapon; normally only pulse rifles can be reloaded.
+
+                                                                 (For a smartgunner, it takes a fire action to switch weapons;
+
+   Weapon           ROF s M                                      for other Militia, a backup weapon -- usually a pistol-- may
+M240 Misfire
+                                                                 be switched to at no penalty.)
+
+                    �������������� r >i������������r���wh~ w~�hfi~~~t.tw ������������t$$~��.~�~�9 ����� ~a,8@ r~����������������� /������<�����������.              .. ���������������������������� :�1
+
+
+.Tfie Tecfi :factory - 'Unc[eJl[vin'S ~oc{y sliOP
+
+           The newly released Battletech 3058 book has          line of sight of the rest of your force, you can continue to
+introduced several units with C3 computer systems as            take advantage of the network.
+standard equipment. This issue, we will discuss the
+implications and possible tactics of the C3 system and we                  It can be argued that vehicles can use a C3 network
+have included a some sample custom designs.                     even better than 'Mechs. Just imagine a couple LRM carriers
+                                                                along with a fast hover or vtol spotter. How about a PPC
+           C3 was introduced with the release of 3050, but has  carrier or an Alacorn Gauss carrier in the group? C3 is also
+not been given a lot of support from FASA with the              one of the few systems that it is possible to combine with an
+Naginata being the only 'Mech published as having C3            advanced missile fire control sytem with. Artemis controlled
+installed until the release of 3058. Because of this, many      launchers still work. allowing you to plaster your opponent
+players did not use the C3 system. Proper use of the C3         with extra missiles everytirne you hit.
+system can have a devastating impact on a battle due to the
+benefits it bestows on friendly units. (Basically. you may                 There are some alternate C3 tactics that can be
+shoot your weapons of the lance at the range the closest unit   devastating, but are also much riskier. We have discussed
+of the lance is away from the target).                          using C3 to keep the range long and take advantage of our
+                                                                better to hit numbers. C3 can also be used in conjunction
+           In order to use C3, you must have one C3 master      with short range weapons (AC20 especially), giving an
+unit and up to 3 slave units for your lance. The master         aggressive attacker the chance to keep an opponent from
+weighs in at a heavy 5 tons and occupies 5 critical slots.      opening the range up. Of course, this means that you have to
+meaning the 'Mech it is installed on will be short some         get close and will be getting hit quite a bit, but you hope
+firepower. The slaves are much easier to employ, as they        your heavier hitting short range weapons will carry the day.
+only weight 1 ton and occupy 1 critical slot (usually a         (The SRM carrier at range 9 shooting as if it was at range 3
+medium laser can be replaced).                                  is a much larger threat and would make the most veteran
+                                                                warrior have some pause for concern).
+           In general wisdom. you will want the master
+heavily protected as its demise will mean the loss of C3                   Getting tired of your friends telling you how tough
+capability among your lance. Keeping an eye on enemy            the Clans are; suprise them with a C3 force and find out who
+equipped Guardian ECM units is also important as Guardian       is tougher than who. (Just hope they don't have Guardian
+will interrupt the network if it is in range. The master        and it should be a long day for them).
+equipped 'Mech should then have long range combat in
+mind when equipping it with weapons. (The Naginata does
+this along with the Sunder-B). The master 'Mech is usually
+going to be the target of choice for the enemy in an attempt
+to disable the network. It goes without saying that the master
+should have the heaviest armor possible. Good mobility
+would be helpful to keep the enemy from slugging your
+brains out in a couple rounds. The longer you can keep your
+network intact, the longer you will have the advantage to hit
+something.
+
+           Your lancemates should include two heavy hitting
+range types. (excellent examples would a Salamander and a
+Awesome) and a fast. highly maneuverable spotter. (A
+Wraith would work well). The long range weapons of the
+group should have range 7 still be short range for them.
+(LRM's, ERPPC, ERLL, Gauss). The object for the spotter is
+not necessarily do a lot of shooting, but to hang a big
+modifier on itself and achieve range 7 to the target 'Mech of
+choice so the other 3 members can blast it from long range
+shooting as if they were at short range. The other reason for
+range 7 is the Clan Guardian only has a range of 6 and as
+long as you maintain your spotter at range 7 and keep it in
+
+
+SOLARIS VII
+
+.�. with GEO-HEX�, the revolutionary,               At
+
+patented, tabletop terrain simulation                  Your
+
+system. Unlike a series of boring                       fingertips � � �
+
+rectangles or one off hills that limit your     . . 2126 NORTH LfWII PORTLAND, OR 97227
+
+possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+
+comprised of seven shapes engineered to                                                       BATTLETECH STRUCTURES
+
+simulate any portion ofthe earth's surface                                                                   Made under license from FASA, this new line will
+                                                                                                              have buildings and structures based on the Bat-
+you wish to duplicate. Whether you play                                                                       tletech universe. Our first offering, the Somerset
+                                                                                                              University Mech Facility is shown above on our
+historical, fantasy role-play, or Sci-Fi this                                                                City Blox Set 02, Downtown Blocks. Our current
+                                                                                                              release, The Comstar FTL Message Center, a five
+system is designed for you. If you                                                                            building set, will be complete by Christmas '95!
+                                                                                                             Future planned releases include a farm and a spce-
+campaign, GEO-HEX� is the key to                                                                              port. Check your local hobby store!!
+
+simulating those battlefield maps you've
+
+studied for hours. If you just like to
+
+game, the GEO-HEX� system will
+
+provide beautiful, challenging terrain for
+
+you to explore. Tum your entire tabletop
+
+into a single hillside; run streams or
+
+waterfalls downhill to a river below; �fight
+
+a battle on the beaches of some far away
+
+ancient sea; assault an enemy in
+
+mountainous terrain... All this and much
+
+more can be done with the unique shapes
+
+in the GEO-HEX� system. All our
+
+systems come finished and ready to tise in
+
+your choice of green or desert flocking in
+
+two formats: Gamescape� our award
+
+winning original terrain;                  and
+
+Batt/escape�, a revolution in gameboard
+
+- design with a I ~:� hex grid printed on the
+
+surface, a 1991 GAMA Origins award
+
+winner pictured here. Available at your
+
+local store, or contact us for a catalog.
+
+
+-::/ ' ,-  '~ -  ~;;,  .
+
+           The Tech :factory - :New Eatt[emechs
+
+                          ,;..:.:� Type: 3058
+
+           LllflD--:lt~'MFieJdJ~~~5~1Mi: � � � Name: CMD-lG General    Tons
+
+                          Tonnage:             75 Tons                 75
+
+                          Internal Structure: Endo Steel 3.75
+
+                                               375 XL                  19.25
+
+                          Walking MP's:                         5
+
+                          Running MP's:                         8
+
+                          Jumping MP's:                         5
+
+       ~�~tS.~~~~~! \> :.ill,l~t~l~:�B)\.� ;ITotal Heat Sinks:  10 (20) 0
+
+rcgc:~~r                                                                   3
+                                                                           4
+
+                                               231 14.5
+
+                                               Internal         Armor
+                                               Structure        Value
+
+                          Head:                3                9
+
+                          Center Torso: 23                      36/10
+
+                          Rt./Lt. Torso: 16                     25/7
+
+                          Rt./Lf. Arm: 12                       24
+
+                          Rt./Lt. Leg: 16                       32
+
+                          Weapons and Ammo:
+
+                          Type                 Loc Critical Tons
+
+                          Computer LT 5                                5
+
+                                               RT 5                    10
+
+                                 IV RT 1                               1
+
+                                      ECM LT 2                         1.5
+
+                                               LT               1      1
+
+                                               LT               1      1
+
+                                               RT 1                    1
+
+                                               CT 1                    1
+
+                          Medium Laser H                        1      1
+
+                          Jump Jet             CT 1                    1
+
+                          Jump Jets            LL 2                    2
+
+                                Jets           RL 2                    2
+
+                                 LRM20 RA 3                            3
+
+                                                          aco Inc. acting upon the realization that  r�~tltrtvli"!rtln'  j;oo�rtt~i��1$,  1J!i�{1:J,~J:b/
+~~~mil~al)~(;prtl:l:Q:~n(lety~uct~ri~V~(.).~fl..0::�::.\0 lthe two C3 master 'Mechs currently in
+
+rneeu(~d l:cfti~e rllll�a.W~~~~ta1i~::~>tt~.�.G$.L./Iservice were slow and immobile,
+
+                                                         embarked on an the development of a new
+                                                         type of C3 master Mech. Existing
+
+                                                         'Mechs, they reasoned, did not cope well
+
+                                                         with the ebb and flow of a fast moving
+                              :CQlnp1~t~Jr._:se;y~!~bf/lbattlefield now required when facing the
+
+                                                         Clan. The General was developed with
+
+                             us;dJ:Qtta~fg�~~ /I mobility in mind. If the opponent tried to
+
+                  me:dittmlas:('ln;ttQUll.i~QUfl~�>1c:on,certtra.te his attack on the General, it
+                                  wuat~1atl~...,.,~Y~.����"'auenough mobility to play keep away
+
+        rernainsro 1~~P Sl~it~~iJ#Yi:::: )lfwllile the rest of the network dealt with
+
+I
+
+
+Tlie Tech :factory - New 15att{emeclis
+
+����� Tricky Dick
+
+  ' By Richard Herbert
+
+.��. \ Type: CLAN
+
+.  . Loki TD Primary                 Tons
+
+                   65 Tons           65
+                                     3.25
+                                     11.75
+
+                                     8
+
+                                     3
+
+                                     4
+
+                   211        11
+
+                   Internal   Armor
+
+                   Structure  Value
+
+   Head:           3          9
+
+   Center Torso: 21           30/12
+
+   Rt./Lt. Torso: 15          23/7
+
+   Rt./Lt. Arm: 10            20
+
+   Rt./Lt. Leg: 15            30
+
+                  and Ammo:
+
+/::::::.: ER PPC   ~          Critical Tons
+
+                              2      6
+
+'ERPPC             RA         2      6
+
+   Streak SRM-6 RT            1      1
+
+   Targeting CPU LT           3      3
+   ER Med. Laser LT
+                              1      1
+
+   ER Med. Laser LT           1      1
+
+   Med. Laser LT              1      1
+
+   Juardilm ECM LT            1      1
+
+                   LT         1      l
+
+                   RT         1      1
+
+                    N:
+
+ .,, '� ,, Gregg Dieckhaus
+ ;:: This issue of the Tech Factory, Dick takes
+� ,:::::: his first stab at reworking a Clan 'Mech.
+/ ;:;: As most of you know, Tricky Dick is a
+  /(. column in which Dick takes an official
+
+      'Mech and working within the framework
+      of providing the same "look and feel" sets
+
+           to make improvements. When we
+  .�.: started looking at the Clan 'Mechs.
+'F>:Inoth.i'rlll stood at more as needing
+
+      improvement, than the Loki.The most
+      significant improvement on both varients
+      is the dramatic increase in armor.
+      Perhaps the official Loki's most deficiant
+    . area is its' reletively paper-thin
+
+
+    The Tech :factory
+
+���.�����.�.�.��.�.��� ����������������.�������"Pijg'f'��~f'~~tt:#x>���������x~~9~~t�9 �?~&e��t&������������������������� ��H����>����������������������������<������������������������ u������������������������������������������������������l
+
+
+,:,>�� �.::�'�'�'�������:�:�:��:�:�:�:�'I Movement Type: Tracked
+
+NCii543~GJ{~)lg.~l#:r9~~3*''��r Type: 3055
+
+Name: Rommel II                                                       Tons
+                                                                      65
+Tonnage:                                    65 Tons                   6.5
+                                                                      17.63
+�:l.tLm:aua� Structure:
+                                                                      3.25
+Plant: 325 XL                                                         1.9
+                                                                      0.0
+            Speed:5                                                   11.5
+
+�Flank Speed: 8
+
+' Control:
+
+: Turret Weight:
+
+Total Heat Sinks: 10
+
+                                            206 (Ferro Fibrous)
+
+                                            Internal   Annor
+
+                                            Structure Value
+
+                                            7          44
+
+                                            7                     41
+
+                                            7                     36
+
+                                            7                     44
+
+                                               Turret                 15
+
+                                               Turret                 2.0
+
+                                               Turret                 2.0
+
+                                               �Back                  1.0
+
+                                               Body                   3.0
+
+                                               Body                   1.0
+
+                                                        Taking advantage of rediscovered Star
+Fnfijitq~jl�@:1~mi�.t{gt~�~9W~ll~f~t�t~i~Jj(fJILeague Technology, Defiance Industries
+
+                                                    updated thier workhorse armor units. The lrifiOdtlb
+                                                              such unit to be upgraded was the
+
+                                                     ;ti:P'-UJJLUH''-'' Taitk. A new more powerful 325 '
+                                                             engine replaced the old 260 Fusion I#I)~t�.4
+
+ are: Ui.�,L.B..!t():~,�~~Ul<l~M1)i:i;~ m~J;J~~~$i~leng1ne, thereby giving huge weight
+lriflt(;swrv�1t'Yl'at~~ly(jf�y,~t}af�::Qi.J~Y:~~:~flsavings and additional speed required by
+
+                                                        the modem combat battlefield. The old
+   '�ltfi~t�>cy�w;~~Pti~b$lj~)(i.�:a; ;M.'(l~~�:~.~~��� tech Autocannon 20 was replaced by the
+
+                                                        more versatile longer ranged Gauss Rifle. 1Pt(�j:li~i;~'$$()({
+                                                        The Coventry Five-Tube Missile system
+                                                        remained a standard weapon. After years 1~~(~()~l~Q~Qj~;
+
+                                                           seeing the success of the flamer weapon
+
+1/NI{eq;~f:tgl)ltag;e~ }J:ijuti$~�~1imMW ........................ the Patton, designers decided to add a ..
+l8~~~:~.~~b�~1~Ili:Y�ts:8�~ff-~RQW!~�~tM~1:ibJHotShot Flamer to the Rommel-II weapon ,.���
+
+                                                     .� . suite. Standard armor was replaced by
+                                                        lighter more powerful Ferro Fibrous
+                                                        armor, giving the Rommel- II a ten
+
+                                                  itn''''�'ln...r,..<>nt increase in armor capacity
+
+
+           Bushwacker
+
+20-639
+KGA-28 Kanga
+
+                               20-645
+                               Marauder lie
+
+                       20-638
+
+FOR MORE INFORMATION, VISIT YOUR LOCAL RETAILER. ORDER A PHOTO CATALOG BY CALLING TOLL FREE IN THE USA OR CANADA,
+                                        MONDAY THRU FRIDAY, 8:30 TO 5:00 EST, 1(800) 543-0272 OR SENDING $4.00 TO:
+
+                                                          RAL PARTHA ENTERPRISES, INC.
+
+                                                              5938 CARTHAGE COURT CINCINNATI, OH 45212-1197
+                                                                    PHONE: (513) 631-7335 FAX: (513) 631-0028
+
+
+                   Revie1v: Tecfinica{ Readout: 3058
+
+The long awaited 3058 Technical Readout has finally               The Firestarter, Black Jack, Black Hawk and Avatar
+
+hit the street and this article is intended to give you an        are ok and provide some good variants, but they are nothing to
+
+overview of this product, along with some observations.           get excited about. Many variants would enjoy action on an ice
+
+The first thing most diehard Battletech fans are going planet because they all have a tendency to run hot. The Sunder
+
+to noticed is that something seems familiar about all this.       A version is very good and the company command version is
+
+Included are many 'Mechs that have been released previously, serviceable, but the primary version is not very inspiring. In
+
+mostly in campaign products like McCarron's Armored               our opinion, a speed 4-6 'Mech is going to have a lot of
+
+Cavalry. If you have all these products, then the 3058 book is    problems trying to get a shot with an AC/20 and is liable to be
+
+not the new bonanza you might have thought it was. If you         shot at rather consistently at range 10+. This 'Mech seems
+
+don't have all these products, then this book means more to       particularly flawed, as there was plenty of heat capacity
+
+you as there were several good 'Mechs republished from those available to make the two large lasers ER versions that could
+
+earlier products.                                                 add some respect to the 'Mech's punch beyond range 9.
+
+This book also marks the return of new vehicles, most             Aside from the Omni-Mechs there are regular 'Mechs
+
+use advanced tech equipment. FASA seems to have let their         in the book as well: some of them are good and some of them
+
+quality control slip a little here as there are several illeg!ll  not. Certain concepts might look familiar from past Tech
+
+units. Most problems involve hover engines not meeting the        Factory issues. (E.G. their Thunder Hawk with triple Gauss
+
+20% of total vehicle weight rule (e.g. Pegasus) or not enough     Rifles is very similar to our IS Behemoth). A lot ofdesigns
+
+heat sinks to fire all energy weapons (e.g. Badger D). There      use a mixture of old weapons (it seems like there is a surplus
+
+are many good vehicle designs (including some concepts            of regular large lasers out there) and new weapons. Sometimes
+
+already seen in TF like the Gauss Vtol). There are also some      these are not used in very good combination (the Pillager
+
+poor ones as well.                                                comes to mind with a standard large laser, when an ER model
+
+For those of you that only play with official FASA                would be better since there is plenty of heat capacity). This
+
+'Mechs, this issue introduces two major items not seen on a       book does have the best crop of 100 tonners; if you fix a fe.w
+
+large scale before: Innersphere Omni and C3 'Mechs. The           problems. Why doesn't the Thunder Hawk have double
+
+.. Omni's are mostly smaller Kurita 'Mechs, but the readout does
+
+include one larger version. Most of these designs are rather
+uninspired affairs, although this may be intentional as this is
+                                                                  heatsinks, for example?
+                                                                             There are several Clan designs available, but players
+
+                                                                  will find that they either run much too hot, have too thin
+
+supposedly the Innersphere's first attempt at Omni                armor, or both. Most designs are not very good and the Clan
+
+construction. Of the first three, one has very thin armor; even   will have trouble beating the best of the InnerSphere if they
+
+for a 25 tonner and the other two do not have double heat         elect to use a lot of these 'Mechs. Two designs do stand out as
+
+sinks. We can not fathom a reason why would you build an          really nasty. The Night Gyr and Turkina have several good
+
+advance tech unit without double heat sinks! If there is one      variants, with the Turkina B variant and Night Gyr D variant
+
+item of advance technology to be put in, it should be double      being at the top of the list.
+
+heat sinks.
+
+
+    T'lie T'ecfi :factory #10 - 'Batt{eJVlecfi Sfieet
+
+                                                         Armer Pts: 231                        TYPE: INNER SPHERE 3058
+                                                              BPV: 133
+                                                                                               NAME:CMD-IG GENERAL
+                                                                                               TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 5
+                                                                                                       RUNNING: 8
+
+                                                                                                       JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               LRM20                    RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             LT
+
+                                                                                               MEDIUM LASER             LT
+
+                                                                                               MEDIUM LASER             CT
+
+                                                                                               MEDIUM LASER             H
+
+                                                                                               AMMO:
+
+32                         32                                                                  LRM 20(6)                RA
+
+FASA Corrbat value: 5051                                                                       LRM 20(6)                RA
+
+                                                                                               LRM20(6)                 RA
+
+                               GUNNERY:                  PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd {5), 3rd (7), 4th {10), 5th {11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFfARM                CRITICAL HIT TABLE                RIGHT ARM                         OOOOOOOOOODOUBLE
+    I. Shoulder                                             1. Shoulder
+    2. Upper Ann Actuator               HEAD                2. Upper Ann Actuator                                                   10(20)
+                                        I. Life Support
+1 3. Lower Ann Actuator                 2. Sensots       1 3. Lower Arm Actuator                    HEAT SCALE
+                                        3. Cockpit
+    4. Hand Actuator                    4. Medium Laser     4. Hand Actuator                   oo.: I�.iiaWI.i:::::m::::::::::~::::::::J:J::I::t':t:::::::::::::::::::r::::r
+    5. Endo Steel                       5. Sensots          5. Ammo LRM 20
+    6. Endo Steel                       6. Life Support     6. Ammo LRM 20                     29
+
+    1. EndoSteel                        CENTER TORSO        1. AmmoLRM20                       �:' ::iro.M.~Uflt;.~~~~iUl.Rit:::::::II
+    2. Endo Steel                       1. Engine           2. EndoStee/
+                                        2. Engine         23. Endo Steel                       27
+2 3. EndoStee/                                              4. Endo Steel
+                                  1 3. Engine               5. Endo Steel                      ~~ !mi�.t~ii:iw.ii!Ufii!iit:::::::::::::::::::::::t::::::'
+    4. Endo Steel                                           6. Endo Steel
+    5. Endo Steel                       4. Gyro                                                25 -5 Movement Points
+    6. EndoSteel                       5. Gyro               RIGHT TORSO
+                                        6. Gyro              1. XLEngine                       l..\t:: :I~M~a:m:f..J.i'ii'III:Itti:::r:::::::tt::r
+    LEFT TORSO                                               2. XLEngine
+    1. XLEngine                         I. Gyro             3. XLEngine                        23 Ammo Explosion, avoid on 6+
+    2. XLEngine                         2. Engine                                              ll:~ ,:�m.~~&,i&:~:~@:::n:::::r::::::~::;:::::::::
+                                     2 3. Engine         14. LRM20
+1 3. XL Engine                          4. Engine                                               I
+                                        5. Medium Laser     5. LRM20
+    4. C-3 Master CPU                   6. Jump Jet          6. LRM20                              IM'il&m.~�:::~::::::::::::::~:;:::::::::::~::r:::~::r:~
+    5. C-3 Master CPU
+    6. C-3 Master CPU         Engine Hits 000                1. LRM20                          19 Ammo Explosion, avoid on 4+
+                              Gyro Hits 0 0                  2. LRM20
+    1. C-3 Master CPU         SensorsHits 00             23. Artemis IV FCS                    .�am :::~!l.iiiB!IM~:~Kii!It::::::::r:::::::::r:::::::
+    2. C-3 Master CPU                                       4. Medium Laser
+2 3. Guardian ECM                                           5. EndoSteel                             -3 Movement Points
+    4. Guardian ECM                                         6. Reroll
+    5. Medium Laser                                                                            wm :::IIB.a:B:~:i.�I!i'I::!tili!:I:::t::::
+    6. Medium Laser                                          RIGHT LEG
+                                                             1. Hip                            13 +2 Modifier to Fire
+     LEFT LEG                                                2. Upper Leg Actuator
+    I. Hip                                                   3. Lower Leg Actuator             l$~
+    2. Upper Leg Actuator                                    4. Foot Actuator
+    3. Lower Leg Actuator                                    5. Jump Jet
+    4. Foot Actuator                                         6. Jump Jet
+    5. Jump Jet
+    6. Jump Jet
+
+
+Tlie Tecli :factory #10 - 'Batt[e:JVLecli Sheet                                                                              --
+
+                                                       Am](r Pts: 231                          TYPE: INNER SPHERE 3058
+                                                            BPV: 158
+                                                                                               NAME: CMD-2FM FIELD MARSHAL
+                                                                                               TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 5
+                                                                                                      RUNNING: 8
+
+                                                                                                      JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               ERPPC               RA
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        CT
+
+                                                                                               MEDIUM LASER        CT
+
+                                                                                               MEDIUM LASER        H
+
+                                                                                               AMMO:
+
+                          32
+FASA Cmroat value: 5416
+
+                              GUNNERY:                 PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                               RIGIIT ARM                          OOOOOOOOOODOUBLE
+                                                          I. Shoulder                          0
+    1. Shoulder           CRITICAL HIT TABLE              2. Upper Arm Actuator                                   11(22)
+   2. Upper Arm Actuator
+                                     HEAD              1 3. Lower Ann Actuator                        HEAT SCALE
+1 3. Lower Ann Actuator
+                                      I. Life Support     4. Hand Actuator
+    4. Hand Actuator                  2. SensoJS          5. ERPPC
+    5. EndoSteel                      3. Cockpit          6. ERPPC
+    6. EndoSteel                      4. Medium Laser
+                                     5. SensoJS           I. ERPPC
+    1. EndoSteel                      6. Life Support     2. Endo Steel
+   2. EndoSteel                                        23. EndoSteel
+2 3. Endo Steel
+    4. Endo Steel                                         4. Endo Steel
+    5. Endo Steel                                         5. Endo Steel
+    6. Endo Steel
+                                                          6. Endo Steel
+
+    LEFT TORSO                      CENTER TORSO           RIGIIT TORSO
+   I. XLEngine                      1. Engine             I. XLEngine
+   2. XLEngine                     2. Engine              2. XLEngine
+                                                          3. XLEngine
+1 3. XLEngine                  1 3. Engine
+                                                       1 4. C-3 Master CPU
+   4. C-3 Master CPU               4. Gyro
+   5. C-3 Master CPU               5. Gyro                5. C-3 Master CPU
+   6. C-3 Master CPU               6. Gyro                6. C-3 Master CPU
+
+   1. C-3 Master CPU                1. Gyro               1. C-3 Master CPU
+   2. C-3 Master CPU               2. Engine              2. C-3 Master CPU
+2 3. Guardian ECM               2 3. Engine            23. Medium Laser
+                                   4. Engine
+   4. Guardian ECM                 5. Medium Laser       4. Medium Laser
+                                   6. Jump Jet           5. ReroO
+   5. Medium Laser
+   6. Medium Laser            Engine Hits 00 O            6. EndoSteel
+                              GyroHits 00
+    LEFT LEG                  Sensors Hits 00             RIGIITLEG
+   I. Hip                                                 I. Hip
+   2. Upper Leg Actuator                                  2. Upper Leg Actuator
+   3. Lower Leg Actuator                                  3. Lower Leg Actuator
+   4. Foot Actuator                                       4. Foot Actuator
+   5. JumpJet                                             5. Jump Jet
+   6. Jump Jet                                            6. Jump Jet
+
+
+    Tlie Tecli f'actory #10 - 'Batt(e:Jvlecli Slieet
+
+                                                         7  Armor Pts: 152 TYPE: INNER SPHERE 3058
+                                                            CPV: 70 NAME: PF-IA PATH FINDER
+
+                                                                                               TONNAGE: 45 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 7
+
+                                                                                                      RUNNING: 11
+
+                                                                                                      JUMPING: 7
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ERLARGELASER        LT
+
+                                                                                               SRM2                RT
+
+                                                                                               SRM2                RT
+
+                                                                                               AMMO:
+
+                                                                                               SRM2(50)            RA
+
+22                         22
+
+FASA Combat value:3119
+
+                               GUNNERY:                     PIWTING:
+
+HITS TAKEN: (Consciousness Number): lst (3), 2nd (5), 3rd (7), 4th (10), 5th (II), 6th (Dead)    TOTALHEATSINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                RIGHT ARM                         0000000000 DOUBLE
+    L Shoulder                                               l. Shoulder
+    2. Upper Arm Actuator               HEAD                2. Upper Arm Actuator                                                      10(20)
+                                        I. Life Support
+1 3. Lower Arm Actuator                2. Sensors        1 3. Lower Arm Actuator                    HEAT SCALE
+                                       3. Cockpit
+    4. Hand Actuator                   4. C-3 Slave         4. Hand Actuator
+    5. Endo Steel                      5. Sensors           5. Ammo SRM2
+    6. Endo Steel                      6. Life Support
+                                                            6. Endo Steel
+    1. Endo Steel
+    2. Endo Steel                                            l. Endo Steel
+                                                            2. Endo Steel
+2 3. Endo Steel
+                                                         23. Endo Steel
+    4. ReroU
+    5. ReroU                                                4. Endo Steel
+    6. ReroU                                                5. Reroll
+                                                            6. Rero/l
+
+    LEFT TORSO                       CENTER TORSO           RIGHT TORSO
+    I. XL Engine                     I. Engine              l. XLEngine
+   2. XLEngine                      2. Engine               2. XL Engine
+                                                            3. XL Engine
+1 3. XL Engine                  1 3. Engine 4. Gyro
+                                                         14. SRM2
+   4. ER Large Laser                5. Gyro
+   5. ER Large Laser                6. Gyro                 5. SRM2
+   6. Guaniian ECM                                          6. Beagle Activr Probe
+                                     I. Gyro
+    I. Guardian ECM                 2. Engine               1. Beagle Activr Probe
+   2. Jump Jet                                              2. Jump Jet
+                                 23. Engine
+2 3. Endo Steel                                          23. Endo Steel
+                                    4. Engine
+   4. EndoSteel                     5. Jump Jet             4. Endo Steel
+   5. Reroll                        6. ReroU                5. Reroll
+    6. Reroll                                               6. Reroll
+                               EngineHits 000
+    LEFT LEG                   GyroHits 00                  RIGHT LEG
+    1. Hip                     Sensors Hits 0 0             l. Hip
+    2. Upper Leg Actuator                                   2. Upper Leg Actuator
+                                                            3. Lower Leg Actuator
+   3. Lower Leg Actuator                                    4. Foot Actuator
+                                                            5. JumpJet
+   4. Foot Actuator                                         6. Jump Jet
+    5. Jump Jet
+    6. Jump Jet
+
+
+                                                                                               -
+
+The Tech :factory #10 - Ba.tt(e:Mecli Sheet                                                                           ,
+
+                            6                             6  Armor Pts: 1s4 TYPE: INNER-SPHERE 3058
+                                                                        BPV: 100 NAME: WKS-3XWAKIZASHI
+
+                                                                                               TONNAGE: 55 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 6
+                                                                                                      RUNNING: 9
+
+                                                                                                       JUMPING: 6
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ERPPC               LA
+
+                                                                                               SWORD               RA
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               SMALL LASER         CT
+
+                                                                                               SMALL LASER         CT
+
+                                                                                               SMALL LASER         H
+
+                               GUNNERY:                      PILOTING:                         AMMO:
+
+HITS TAKEN: (Consciousness Number): lst (3), 2nd (5), 3rd (1), 4th (10), 5th (11), 6th (Dead)      TOTAL HEAT SINKS
+
+    LEFT ARM                CRITICAL HIT TABLE                RIGHT ARM                         0000000000 DOUBLE
+                                                             1. Shoulder
+    1. Shoulder                          HEAD                2. Upper Arm AcbJator                                                         10(20)
+    2. Upper Arm Actuator               1. Life Support
+                                        2. Sensors        1 3. Lower Arm Actuator                    HEAT SCALE
+1 3. Lower Arm Actuator                3. Cockpit
+                                        4. Small Laser       4. Hand Actuator
+    4. ERPPC                            5. Sensors           5. Sword
+    5. ERPPC                             6. Life Support
+    6. ERPPC                                                 6. Sword
+
+    I. EndoSteel                                             1. Sword
+    2. EndoStee/                                             2. Sword
+2 3. Endo Steel                                            23. Endo Steel
+    4. EndoSteel                                             4. EndoSteel
+    5. EndoSteel                                             5. Endo Steel
+    6. Endo Steel
+                                                             6. Endo Steel
+
+    LEFT TORSO                    CENTER TORSO                RIGHT TORSO
+   1. XLEngine                   1. Engine                   1. XLEngine
+   2. XL Engine                  2. Engine                   2. XLEngine
+                                                             3. XLEngine
+1 3. XL Engine               1 3. Engine
+                                                          1 4. Medium Laser
+   4. Medium Laser               4. Gyro
+   5. Medium Laser               5. Gyro                     5. Medium Laser
+   6. Medium Laser               6. Gyro                     6. Medium Laser
+
+   1. Jump Jet                    I. Gyro                    1. Jump Jet
+   2. EndoSteel                  2. Engine                   2. Endo Steel
+2 3. EndoSteel                23. Engine                  23. EndoSteel
+   4. Triple Str. Mynomer        4. Engine                   4. Triple Str. Mynomer
+   5. Triple Str. Mynomer        5. Small Laser              5. Triple Str. Mynomer
+   6. Triple Str. Myno'mer       6. Small Laser              6. Triple Str. Mynomer
+
+    LEFT LEG                Engine Hits 000                  RIGHT LEG
+    1. Hip                  Gyro Hits 0 0                    1. Hip
+    2. Upper Leg Actuator   Sensors Hits 00                  2. Upper Leg Actuator
+   3. Lower Leg Actuator                                     3. Lower Leg Actuator
+    4. Foot Actuator                                         4. Foot Actuator
+    5. JumpJet                                               5. Jump Jet
+   6. Jump Jet                                               6. Jump Jet
+
+
+- Tfze Tecfz :factory #10 - 'Batt{e:Mecfz Sfieet
+
+                                                         AnnorPts: 211                         TYPE: CLAN 3058
+                                                               CPV: 151                        NAME: LOKITDPrimary
+                                                                                               TONNAGE: 65 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 5
+
+                                                                                                      RUNNING: 8
+
+                                                                                                      JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                Location:
+
+                                                                                               ERPPC                LA
+
+                                                                                               ERPPC                RA
+
+                                                                                               ER MEDIUM LASER      LT
+
+                                                                                               ER MEDIUM LASER      LT
+
+                                                                                               ER MEDIUM LASER      LT
+
+                                                                                               STREAKSRM6           RT
+
+                                                                                               AMMO:
+
+                                                                                               STREAK SRM6 (15)     RT
+
+                            GUNNERY:                     PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM                CRITICAL HIT TABLE               RIGIIT ARM                        0000000000 DOUBlE
+    1. Shoulder                                             1. Shoulder                          00000000 18(36)
+    2. Upper Arm Actuator                HEAD               2. Upper Arm Actuator
+                                        1. Life Support                                             HEAT SCALE
+1 3. Lower Arm Actuator                 2. Sensors       1 3. Lower Arm Actuator
+                                        3. Cockpit
+    4. ERPPC                           4. ReroU             4. ERPPC
+   5. ERPPC                            5. Sensors           5. ERPPC
+    6. HeatSink                         6. Life Support     6. Heat Sink
+
+    1. Heat Sink                         CENTER TORSO        1. Heat Sink
+    2. Heat Sink                         1. Engine          2. Heat Sink
+2 3. HeatSink                           2. Engine         23. Heat Sink
+   4. Ferro-Fibrous                                         4. Fe"o-Fibrous
+   5. Ferro-Fibrous               1 3. Engine               5. Fe"o-Fibrous
+   6. Fe"o-Fibrous                                          6. Fe"o-Fibrous
+                                        4. Gyro
+    LEFT TORSO                         5. Gyro               RIGIIT TORSO
+    1. XLEngine                         6. Gyro              1. XLEngine
+    2. XLEngine                                              2. XLEngine
+                                         1. Gyro            3. Streak SRM6
+1 3. Targeting Computer                 2. Engine
+                                     23. Engine          1 4. Streak SRM6
+    4. Targeting Computer               4. Engine
+   5. Targeting Computer               5. Endo Steel        5. Ammo Streak SRM6
+    6. ER Medium Laser                 6. Endo Steel        6. ReroU
+
+    1. ER Medium Laser          Engine Hits 000              1. Heat Sink
+    2. ER Medium Laser          Gyro Hits 0 0               2. Heat Sink
+2 3. Guardian ECM               Sensors Hits 00          23. ReroU
+    4. Beagle Active Probe                                  4. ReroU
+   5. ReroU                                                 5. ReroU
+    6. Ferro-Fibrous                                        6. Endo Steel
+
+    LEFT LEG                                                 RIGIITLEG
+    1. Hip                                                   1. Hip
+    2. Upper Leg Actuator                                   2. Upper Leg Actuator
+    3. Lower Leg Actuator                                   3. Lower Leg Actuator
+    4. Foot Actuator                                        4. Foot Actuator
+    5. Endo Steel                                           5. Endo Steel
+    6. Endo Steel                                           6. Endo Steel
+
+
+                  Tlie Tech :factory #10 - 'Batt{e:Jvlecfi Sfieet
+
+                                                                      Armor Pts: 211           TYPE: CLAN 3058
+                                                                            CPV: 123           NAME: LOKI TD A
+                                                                                               TONNAGE: 65 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                       WALKING: 5
+                                                                                                       RUNNING: 8
+
+                                                                                                        JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                                                                                                                                                                           Location:
+
+                                                                                               ER LARGE LASER                                                                                                                                                                  LA
+
+                                                                                               ER LARGE LASER                                                                                                                                                                  LA
+
+                                                                                               ER MEDIUM LASER                                                                                                                                                                 H
+
+                                                                                               LRM20                                                                                                                                                                           RT
+
+                                                                                               LB5-XAC                                                                                                                                                                         RA
+
+                                                                                               AMMO:
+
+                                                                                               LRM20(12)                                                                                                                                                                          RT
+
+~!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!! LB 5-X AC (20)     RA
+
+                                                  GUNNERY:  PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (1), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFfARM                                                     RIGHT ARM                      0000000000 DOUBlE
+                                                               I. Shoulder                     000000
+    I. Shoulder            CRITICAL HIT TABLE                  2. Upper Arm Acluator                                                                                                                                                                                           16(32)
+    2. Upper Arm Acluator
+                                        HEAD                1 3. Lower Arm Actuator                   HEAT SCALE
+1 3. Lower Arm Actuator                 I. Life Support
+                                        2. Sensms              4. LB 5-XAC                                                                                                                                                                                                         �:~~~
+    4. ER Large Laser                  3. Cockpit              5. LB 5-XAC
+                                       4. ER Medium La-;er
+   5. ER Large Laser                   5. Sensms               6. LB 5-XAC
+   6. ReroO                             6. Life Support
+                                                               1. LB 5-XAC
+    I. ReroO                                                   2. Ammo LB 5-X AC
+    2. ReroO                                                23. Reroll
+                                                               4. Ferro-Fibrous
+2 3. ReroU                                                     5. Ferro-Fibrous
+                                                               6. Ferro-Fibrous
+   4. Ferro-Fibrous
+   5. Ferro-Fibrous
+    6. Ferro-Fibrous
+
+    LEFfTORSO                 CENTER TORSO                      RIGHT TORSO
+    1. XLEngine               1. Engine                        l. XLEngine
+
+    2. XLEngine               2. Engine                        2. XLEngine
+                                                              3. LRM20
+1 3. Beagle Active Probe   1 3. Engine                      14. LRM20
+
+   4. HeatSink               4. Gyro                          5. LRM20
+                                                               6. LRM20
+   5. HeatSink               5. Gyro
+   6. HeatSink
+                              6. Gyro
+
+I. HeatSink                I. Gyro                          l. Artemis IV FCS
+
+                                                               2. AmmoLRM20
+
+                                                            23. AmmoLRM20
+                                                              4. ReroU
+ .. 2. Heat Sink
+
+2 3. HeatSink
+
+   4. ReroU
+                             2. Engine
+
+                           2 3. Engine 4. Engine
+
+5. ReroU                   5. Endo Steel                    5. ReroU
+
+6. Ferro-Fibrous           6. Endo Steel                    6. EndoSteel
+
+LEFfLEG                    Engine Hits 0 0 0                RIGHT LEG
+I. Hip                     GyroHits 00                      I. Hip
+2. Upper Leg Actuator      Sensors Hits 0 0                 2. Upper Leg Actuator
+                                                            3. Lower Leg Actuator
+3. Lower Leg Actuator                                       4. Foot Actuator
+4. Foot Actuator                                            5. Endo Steel
+5. Endo Steel                                               6. Endo Steel
+6. Endo Steel
+
+
+                                                                                                                               -
+
+� Tlie Tecli :factory #10 - 'Batt{e:Jvlecli Sheet
+
+                                                               Anna- Pts: 231                  TYPE: INNER SPHERE 3058
+                                                                     BPV: 116                  NAME: KNC0-3G KING NECRO
+                                                                                               TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 4
+                                                                                                       RUNNING: 6
+
+                                                                                                       JUMPING: 4
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                              Location:
+
+                                                                                               GAUSS RIFLE                        LA
+
+                                                                                               LB 10-X                            RT
+
+                                                                                               MEDIUM LASER                       LT
+
+                                                                                               MEDIUM PULSE LASER CT
+
+                                                                                               MEDIUM PULSE LASER CT
+
+                                                                                               MEDIUM PULSE LASER H
+
+                                                                                               AMMO:
+
+                             32                                                                GAUSS RIR...E (16)                 LT
+FASA Combat value: 4837
+                                                                                               LB 10-X S (10)                     RT
+
+                                                                                               LB 10-X C (10)                     RT
+
+                                 GUNNERY:                      PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTALHFATSINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                      RIGHT ARM                   0000000000DOUBIE
+    1. Shoulder                                                    1. Shoulder
+    2. Upper Arm Actuator               HEAD                      2. Upper Arm Actuator                                             10(20)
+                                        I. Life Support
+1 3. Lower Arm Actuator                 2. Sensms              1 3. Lower Arm Actuator                HEAT SCAlE
+                                        3. Cockpit
+    4. Hand Actuator                   4. Medium Pulse Laser      4. Hand Actuator                   Ammo Explosion, avoid on 6+
+    5. Gauss Rifle                      5. Sensms                 5. Endo Steel
+    6. Gauss Rifle                      6. Life Support           6. Endo Steel                ili': .'M\w@.w1k~:Mll�i::::::;~:':::::t::,;:::::::::�
+
+    l. Gauss Rifle                      CENTER TORSO               I. Endo Steel                I
+    2. Gauss Rifle                      1. Engine                 2. Endo Steel
+2 3. Gauss Rifle                        2. Engine               23. Endo Steel                 -.-~t: _:::f1iilii!II!R~i'Jii::::::::::::t:::::~:::::::::r::�
+    4. Gauss Rifle                                                4. Endo Steel
+    5. Gauss Rifle               1 3. Engine                      5. ReroU                          +3 Modifier to Fire
+    6. Endo Steel                                                 6. ReroU
+                                        4. Gyro                                                      -3 Movement Points
+    LEFT TORSO                                                     RIGHT TORSO
+    1. XL Engine                      5. Gyro                      1. XLEngine                 11
+    2. XL Engine                                                   2. XLEngine
+                                        6. Gyro                   3. XLEngine                  tQ:: �':l@!W\!&iilliM!::::::::::::~::::::::tit!IfU:
+1 3. XL Engine
+                                        l. Gyro                1 4. Ammo (LB 10-X) S            9
+    4. Ammo (Gauss Rifle)               2. Engine                                              '~$~ �t.1I:R~a~:~mr::::,:;: : ::::t:'::::::;::::};::::::::::~.
+    5. Ammo (Gauss Rifle)            23. Engine                    5. Ammo (LB 10-X) C
+    6. Medium Laser                     4. Engine                  6. LB 10-X                        -I Movement Points
+                                        5. Medium Pulse Laser
+    1. Endo Steel                       6. Medium Pulse Laser      l. LB lO-X
+    2. Endo Steel                                                  2. LB 10-X
+2 3. Endo Steel               Engine Hits 000                  23. LB 10-X
+    4. Endo Steel             Gyro Hits 00                        4. LB 10-X
+    5. Endo Steel             Sensors Hits 0 0
+    6. Endo Steel                                                 5. LB 10-X
+
+     LEFT LEG                                                      6. Endo Steel
+    l. Hip
+    2. Upper Leg ActuaiOr                                          RIGHT LEG
+    3. Lower Leg Actuator                                          1. Hip
+    4. Foot Actuator                                               2. Upper Leg Actuator
+    5. Jump Jet                                                    3. Lower Leg Actuator
+    6. Jump Jet                                                    4. Foot Actuator
+                                                                   5. Jump Jet
+                                                                   6. Jump Jet
+
+
+                         The Tech :factory #10 - 'Batt{e:Mecfi Sfieet
+
+         Vehicle Record Sheet                                                                                          FASA Corrbat Value: 3122
+
+Unit Type:PATION II                    Driving Skill:                                                                                   0
+                                                                                                                                          0
+ Tracked          Cruise  Flank        Gunnery Skill:                                                                                     0
+                  Speed:  Speed:                                                                                                        0
+ Tonnage:                                                                                                                               0
+65mNs                 5         8      Weapons & Ammo                                                                                   0
+                                                                                                                                        0
+                Tonnage: Engine Type:                               Turret                                                                0
+                 17.63 FUSION                                       Turret
+                                                                                               00000
+                                                                    Froot              00000 00000
+
+Internal Stru::ture:      Turret:                                   Rear                       00000
+    7.0                   1.6                                                          00000 00000
+
+Armor Trns:     Armor Point..:                                              0                  00000
+  13 FF             232                                                     0
+                                                                    Body    0                                          FASA Corrbat Value: 2982
+
+                                                                            0               000000
+                                                                            0           00000000
+Front:            51                            LB 10-X S � lO (1)  Body    0           00000000
+                                       Ammo LRM 10 � 24 (2)                             00000000
+                                                                            0           00000000
+                                                                            0
+                                                                                            000000
+Left Side:        48                                                Body
+                                                                                                                                        0
+Right Side:       48
+                                                                                                     0
+Rear:             35                                                                            00000
+                                                                                       00000 00000
+Turret:           50                                                                            00000
+                                                                                       00000 00000
+         Vehicle Record Sheet                                                                   00000
+
+Unit Type: ROMMEL II                   Driving Skill:
+
+Move. Type:       Cruise  Flank        Gunnery Skill:
+Tracked           Speed:  Speed:
+
+Tonnage: 5                      8      Weapons & Ammo
+
+65mNS
+
+Engine Rating:            Engine Type:                              Turret
+ 325XL                    FUSION Gauss Rifle(15)                    Turret
+
+Control Tonnage:                       LRM5 (2)                     Rear
+                                                                    Body
+    3.25
+
+Power Amplirer:           Heat Sinks:  Medium fulse Laser (2)
+      0                       lO
+
+Internal Stru::ture:      Turret:      Flamer (1)
+    7.0                    1.9
+
+Armor Trns:     Armor Points:          Ammo Gauss Rifle �24 (3)
+ ll.5FF             206
+
+Front:            44                   Ammo LRM5 � 24 (l)           Body
+                                                                                    0
+
+Left Side:        41
+
+RightS ide:       41
+
+Rear:             36
+
+Turret:           44
+
+
+         'Batt[e'Tecli Scenario: 'Bear J-{ttnt
+
+BACKGROUND:
+
+     In late 3058 Federated Suns and Kurita forces staged a joint raid into Rasalhague against a Ghost Bear Garrison world. The
+purpose of this raid was the joint testing of newly shared technologies.
+
+SETUP:
+
+                                                                                    @Rough
+                                                                                    �Light Woods
+                                                                                    eHeavy Woods
+                                                                                    @Water
+                                                                                    (/) Lv Change
+
+                                                                                          N
+
+                                                                                    +
+
+DEFENDER: The Defender consists of an Omni Star and a Garrison Star.
+
+Omni Star (Gunnery: 2, Piloting: 3)       Garrison Star (Gunnery: 3, Piloting: 4)
+Turkina C                                 Kodiak
+ManOWarC                                  Marauder IIC
+Loki TD Primary                           Grizzly A (may change 1T ammo for swarm)
+Loki TD A (may change 1T ammo for swarm)  Rifleman IIC
+Black Lanner C                            HunchBack IIC
+
+DEPLOYMENT:
+
+The Defender sets up first. All 'Mechs must start within 3 hexes from western map edge. Each Stars must start on a separate half
+of the map.
+
+ATTACKER: The Attacker consists of a combined company of Federated Suns and Kurita Mechs. All three lances have C3
+
+computers and are linked together. All 'Mechwarriors are Gunnery: 3 and Piloting: 4 except as noted.
+
+ Command Lance:
+ CMD-2FM Field Marshal (Gunnery: 3. Piloting: 3)
+ FLC-8R Falconer (Exchange the Med. Laser in LT for C3 Slave)
+
+ KNC0-3G King Necromancer (Exchange Med Laser in LT for C3 Slave)
+
+I > .��.�.�� . I
+
+
+         Eatt[eTecli Scenario: 'Bear 3fttnt
+
+FS9-0D Firestarter
+
+Assault Lance:
+NG-C3A Naginata (Gunnery: 2, Piloting: 3) May carry up to two tons of swarm ammunition.
+EMP-6A Emperor (Exchange Med. Laser in head for C3 Slave)
+NSR-9J Nightstar (Exchange 1 Ton of CT ammo for C3 Slave)
+PPR-5S Salamander (Exchange lTon of LT ammo for C3 Slave) May carry up to two tons of swarm ammunition.
+
+Close Assault Lance:
+CMD-lG General (Gunnery: 3, Piloting: 3) May carry up to one ton of swarm ammunition.
+BHKU-0 Black Hawk (Exchange Small Lasers in LT and RT for C3 Slave in LT)
+WKS-3X Wakizashi (Exchange Med. Laser in RT for C3 Slave)
+PF-lA Path Finder May carry up to one ton of inferno ammunition.
+
+DEPLOYMENT:
+
+The Attacker sets up second, one lance per map. All 'Mechs must start within 3 hexes of Eastern map edge.
+
+VICTORY CONDITIONS: The Battle continues until one side has been destroyed or retreated.
+
+SPECIAL RULES:
+
+      The Clan units operate under a set of modified honor rules. Clan 'Mechs will attempt to fight in one-on-one combat and will
+offer and accept challenges to �dual.
+
+CHALLENGES:
+      The winner of initiative may issue challenges to an opponent before movement of the tum. An exception to this rule is that on
+
+the first tum of play, the Clan issue the challenges.
+      If a challenge is accepted then the Clan 'Mech will only fire at that target until one of the following conditions are met: Clan
+
+honor is broken, the enemy 'Mech retreats from the map or is destroyed, or the enemy 'Mech retreats attempting to avoid combat
+for more than three turns in a row.
+
+      If a 'Mech fires on another 'Mech that is already challenged. that 'Mech will be considered to be challenged by both 'Mechs.
+      If an Inner Sphere 'Mech challenges a Clan 'Mech, The Clan must accept this challenge unless it is already under a challenge
+or the challenging 'Mech is more than 25 tons heavy or lighter than the Clan 'Mech. If this is the case. the Clan 'Mech may
+ choose to refuse the challenge. Likewise, Clan 'Mechs will not issue challenges outside the parameters of these weight restrictions.
+      If a Clan 'Mech enters the fire phase of a turn unchallenged, then it may fire at any 'Mech not yet challenged (this does not
+ "lock" this 'Mech on this target). but no more than one Clan 'Mech may fire at a single 'Mech per turn this way.
+      On turns that the Inner Sphere issues challenges, it may issue as many challenges as it desires. However, if the Inner Sphere
+ offers no challenges, then the Clan Force may then issue challenges.
+      On turns that the Clan may issue challenges if the Clan issues challenges by at least half of the Clan force not already under
+ challenge restrictions. the Inner Sphere must accept at least one of these new challenges. or risk breaking honor.
+
+ VIOLATING HONOR AND BROKEN HONOR:
+       If 2 or more Inner Sphere 'Mechs fire at a single Clan 'Mech on the same turn, the Inner Sphere is considered to have
+
+ violated honor. Each time honor is violated, roll a six sided die at the start of the every tum. If the resulting die roll is 6 or more
+ then honor is considered to have been broken.
+
+      The Clan may add 1 to the die roll for each time honor is broken.
+      If a Clan 'Mech is destroyed by the Inner Sphere violating honor, add an additional+ l.
+      On turns that the Clan may issue challenges, if the Clan issues challenges by at least half of the Clan force not already under
+ challenge restrictions. the Inner Sphere must accept at least one of these new challenges. If they refuse, honor is violated and a the
+ die roll may be made starting next tum. If honor has already been broken, then add an additional + 1.
+      Once honor is broken, then the Clan mechs do not have to follow honor engagement rules, and may fire at any target at will.
+       Physical attacks by the Inner Sphere at its' challenged 'Mech are not a breach of honor. Clan mechs will not conduct
+ physicals until they have been successfully attacked by a physical attack. Once a Clan 'Mech has been damaged by physical
+
+r�attacks. it is released from this honor restriction.
+
+
+~-~ ~ Th? (on1ytt(~~r .{or~~th:.'.~� M~cli Warrior 2 (jliost 'Bear Legacy
+
+,.: .:~.:.::__-.... ;,._ ... , �:----� :,��. ~ ...�. :.  .. -_; �-~~.:.::. ~} �~~~-t:�..:~--= ~-- ~- -~~--- ..~;_~~
+
+By Kent Logsdon                                                                            The play (graphics & motion) in this game seems to be
+      In 'MechWarrior 2 Ghost Bear's Legacy (MW2-GBL)                                smoother in this than in the original. One very nice feature is
+                                                                                     when you use the keyboard for movement, you can still use the
+you play the Ghost Bear clan. MW2-GBL provides the players                           mouse to change your targeting by moving your torso up/down &
+with 9 new clan 'Mechs & 5 Inner Sphere 'Mechs. Included also,                       left/right. This movement is much smoother than actually moving
+are 6 new weapons and 1 new defensive weapon; the Anti-Missile                       the 'Mech left or right, allowing you to track a plane or fast moving
+System (AMS). Of the new systems, the AMS is easily the most                         object easily.
+powerfuL I recommend at least 1 AMS with 2 tons ammunition for
+every 'Mech design. In combat, it is not uncommon to watch your                            They also have changed the combat simulator in this version.
+ammo counter go down as enemy missiles are shot down before                          It is now a random choice of terrain and enemy 'Mechs while you
+hitting you. Another weapon of note is the Inferno launcher.                         are the only friendly 'Mech. The simulator does have the enemy
+Inferno's in the computer game differ significantly from the board                   appear by themselves, so if you are quick enough in the kill, you
+game in that each Inferno missile does cumulative heat damage to                     only have to fight 1 enemy at a time.
+the target: e.g. 2 shots from 4 SRM-2 Infernos will shut down
+almost any 'Mech and one more hit will blow up any 'Mech                                   The story line in this game is O.K., but it really does not offer
+carrying ammo. One more weapon included is the Arrow IV                              any choices in the missions you have to play. I do like that you
+System. This weapon is huge in every way: weight, critical slots,                    must keep the same 'Mech through multiple missions, however I
+length of reload time, and damage. Two Arrow IV launchers will                       wished the game allowed you to change 'Mechs every 3 or 4
+kill most small to medium 'Mechs ifthey hit, and a 2nd salvo that                    missions instead of only 3 times. Even though you are restricted to
+hits will kill any 'Mech. But this weapon has one VERY BIG                           the same 'Mech in these missions, it will allow full modifications
+problem; it is susceptible to AMS.                                                   on your 'Mech each mission.
+
+                                                                                           All in all this is a very good game. If you liked the first one,
+                                                                                     you will like this one as well.
+
+Mission Summaries:
+
+MISSION 1: Trial on Alshain                              Terrain: Snow Field                                         Time: Day (New 'Mech)
+
+MISSION 2: Defend on Mannedorf                           Terrain: Snow Field                                         Time: Day
+
+MISSION 3: Patrol on Mannedorf                           Terrain: Ice/Snow Storm                                     Time: Day
+
+Equip your 'Mech with LRMs and/or Streaks to lock onto the PPC carriers fast and destroy them quickly. 2 LRM 20's or 2-3 Streak 6's will kill
+
+one. Do not fire at them unless you kill with your first or second shot as each PPC carrier has 3 PPCs and can damage you fast. Kill as many of
+
+them as you can, then take the defending 'Mech quickly as there is an Atlas coming up fast.
+
+MISSION 4: Trial on Alshain                              Terrain: Snow Field                                         Time: Day (New 'Mech)
+
+MISSION 5: Defend on Chandler                            Terrain: Desert                                             Time: Day
+
+The ER PPC blast radius will kill several Elementals ifthey are close together, otherwise use Streak missiles to hit the tiny Elementals.
+
+MISSION 6: Strike on Chandler                            Terrain: Plains                                             Time: Day
+
+MISSION 7: Strike on Wolcott                             Terrain: Forest                                             Time: Dusk
+
+Do not kill the general to advance, just cripple his 'Mech.
+
+MISSION 8: Circle of Equals                              Terrain: Mesa                                               Time: Day
+
+Equip your 'Mech with long range weapons and you will win before he can get into range. Be careful not to back off the cliff.
+
+MISSION 9: Raid on Jeanette                              Terrain: Marsh                                              Time: Day
+
+MISSION 10: Defend Jumpship                              Terrain: Space                                              Time: N/A
+
+Equip your 'Mech with at least 3 ER PPCs as there is no heat build up in space. Do not group fire them, use the mouse after you get pointed in
+
+the right direction and fill the sky with PPC balls in the direction of the enemy and he will die.
+
+MISSION 11: Trial of Possession                          Terrain: Canyon                                             Time: Day
+
+MISSION 12: Defend Alshain                               Terrain: Ice                                                Time: Night
+
+MISSION 13: Trial on Alshain                             Terrain: Snow Field                                         Time: Day (New 'Mech)
+
+MISSION 14: Underwater Strike                            Terrain: Underwater/Cave                                    Time: Dawn (Executioner)
+
+This mission is ridiculous. You must fight with Executioner that has SRM2 torpedoes and ER PPCs. You are given no option of trying different
+
+weapons or configurations. In underwater combat you are at risk every time you are hit. When a section hit and can be breached, and destroyed.
+
+So one lucky hit can destroy your almost undamaged 'Mech. The only way to complete this mission is by luck after 10 or 20 tries or by using the
+
+cheat code for invulnerability. Ctrl + Alt +Shift+ Clark= Xray vision. Ctrl + Alt +Shift+ Kent= Invulnerability
+
+MISSION 15: Strike on Moritz                             Terrain: City                                               Time: Dusk
+
+MISSION 16: Strike on Moritz 2                           Terrain: River Valley/Cave                                  Time: Day
+
+MISSION 17: Destroy Orbital Platform                     Terrain: Space                                              Time: N/A
+
+This mission is tough! I recommend 2 ER PPCs, 2 SRM2 Infernos (they still work in space), and as many ER Medium Lasers as you can get;
+
+also you will want jump jets. Once you have destroyed the gun turrets, switch to enhanced imaging to fmd the hole n the hull then line yourself
+
+up and jump for the hole. Kill all the 'Mechs except the Stone Rhino in the reactor room. You can kill him without fighting him by firing into
+
+the room and destroying the reactor. Then tum and beat feet out the door, be careful not to jump across the hole and not go though. Once
+
+outside, drop down to your ship, keep your secondary display on the down screen. If you have to use your jump jets sparingly to make sure you
+
+land on your ship. Then watch the Orbital Platform go boom.
+
+
+  Tlie Tech :factory: StLhmission (juide[ines
+
+                                                                                                          ..
+
+Editors Notes:
+           Hello everyone. Issue #10 of The Tech Factory is fmally here! I bet there were some of you out there that thought you
+
+would never here from us again! Well, if only you were so lucky! In all sincerity, I would like to apologize to our readers and
+distributors about the delay. Occasionally, real life intervenes, and one of us working on the magazine gets tied up. This time
+however, almost everyone had real life commitments that ate away a majority of our time. Almost everyone either changed jobs,
+or had their responsibiliiies and amount of time required increased dramatically. In addition to that, I am proud to announce a
+new member to my family- a new son- Mark. Between additional hours at work, and the new baby, my gaming time was cut
+down to almost nil.
+
+           This issue of The Tech Factory is our "C3" issue. In issues 1-5, we each issue revolved around a specific theme (working
+from a time frames of 3025, 3050;Clan, Vehicles, and 2750). I always planned on doing an issue that revolved around a Clan
+versus C3 scenario, and we finally put it together. Almost all the 'Mechs in this issue fit into the C3 category. The first two
+'Mechs provide new command and control with a twist. One thing we noticed when first messing with the Naginata was that
+while it was a big armored pig, because it was so big and slow, it was easy to hit. The command and control 'Mechs we designed
+were purposely built to be big enough to take some punishment, but we defmitely wanted speed and jump capability to provide for
+a defensive move bonus. Once the Command 'Mechs were built, we needed a spotter or two. While some of the 'Mech sheets may
+not specifically include a C3 slave unit, we designed all 'Mechs to include medium laser that could be replaced by a C3 slave unit
+in our scenarios. When Dick was looking around for a 'Mech to do for Tricky Dick, we realized we hadn't given him a chance to
+put his efforts into a Clan 'Mech yet. And when thinking of improving a Clan 'Mech, you don't have to look much farther than
+the Loki for a perfect choice.
+
+           Star Fleet Battles is back this issue, and with a vengeance! This issue we provide a six page update on the newest race in
+the Star Fleet Battles universe - The Paravians. The Paravians are a bird-like race that existed during the "Early Years" time
+period. This issue, we provide a complete background on the Paravians, and the most up to date rules necessary to run their ships -
+Including rules on the Quantum Wave Torpedo. It is very gratifying for me to publish the Paravians in The Tech Factory, and see
+them become an official part of the SFB universe as the Paravians and their weapon the Quantum Wave Torpedo were codesigned
+by myself and Tom Carroll. The QWT is an interesting weapon, because it was designed to contain elements of the plasma
+torpedo, PPD. and drone. In fact during the initial development phase we called it a P'drasma torp!. I hope you will find the
+QWT as fascinating a weapon as we do.
+
+            I am also excited to present to our readers a new rules supplement for Legions of Steel- The XenoMorphs, and the
+Corporate Militia. The Xenomorphs are exoskeleton bug like creatures from outer-space that exceUn hand to hand combat. The
+Corporate Militia is non power armored military unit employed by Earth's corporations to help keep Earth's colonies safe. The
+Xenomorphs may be played against the Corporate Militia, or played against any enemy in the LOS universe.
+
+
+                         The Teeh Factory
+                               Issue #10
+
+IN THIS ISSUE:
+
+BATILE'rECH:
+
+   Seven new BattleMechs, two new vehicles.
+
+   C3 Computers - Uncle Alvin tackles issues regarding
+       C3 strategy and tactics.
+
+   Scenarios -
+       Bear Hunt: Using C3 technology. Federated Suns
+       and Kurita forces stage a joint raid against a Clan
+       Ghost Bear garrison world.
+
+   Revie\v: Technical Readout- 3058.
+
+STAR FLEET BATTLES:
+
+   'Ibc Paravians!- Background for the early year race,
+   including rules for their weapon, the Quantun1 Wave
+   Torpedo. Also included are two new Paravian SSDs.
+
+LEGIONS OF STEEL:
+
+   Rules supplements for the XenoMorphs (exoskeleton
+   bug like creatures from outer-space) and the Corporate
+   Militia (a military unit employed by Earth's
+   corporations to keep Earth's colonies safe).
+
+COMPUTER CORNER:
+
+    Review and Strategy Hints for MechWarrior 2 - Ghost
+    Bear Legacy.

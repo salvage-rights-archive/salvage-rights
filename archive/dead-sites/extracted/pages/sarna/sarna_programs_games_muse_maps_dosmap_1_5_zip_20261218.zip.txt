@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/maps/dosmap_1_5.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_maps_dosmap_1_5_zip_20261218.zip
+TITLE: dosmap_1_5.zip
+
+ZIP archive with 2 entries:
+  DOSMAP.DOC (1120 bytes)
+  DOSMAP.EXE (113906 bytes)

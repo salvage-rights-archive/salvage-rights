@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/vehicle-vtolrs.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_vehicle_vtolrs_pdf_20261218.pdf
+TITLE: vehicle-vtolrs.pdf
+
+�
+
+GROUND VEHICLE RECORD SHEET
+
+Unit Type:           Cruising       Flank  Driving Skill:                                                 Front Armor
+Movement Type:         MP:          MP:    Gunnery Skill:
+Tonnage:                                                                                                  Turret Armor
+                                                     Weapons and Ammo
+                                                                                                          Rear Armor
+Engine Rating: Tonnage: Fusion I.C.E.
+
+Control Tonnage:     Lift Equipment:
+
+Power Amplifier:     Heat Sinks:                                           Left Side Armor                                          Right Side Armor
+
+Internal Structure:
+
+Turret:
+
+Armor tons:          Armor points:
+
+Front:
+
+Left/Right side:
+
+Rear:
+
+Turret:
+
+                                                                                            �
+
+             V.T.O.L. RECORD SHEET
+
+Unit Type:           Cruising Flanking     Driving Skill:                                                 Front
+Movement Type: VTOL                        Gunnery Skill:                                                  Rear
+Tonnage:             MP:              MP:
+                                             Weapons and Ammo
+                                                               Turn Elev.
+Engine Rating: Tonnage: Fusion I.C.E.                            1
+                                                                 2
+Control Tonnage:     Lift Equipment:                             3
+                                                                 4
+Power Amplifier:     Heat Sinks:                                 5                             Left Side                Right Side
+                                                                 6
+Internal Structure:                                              7
+                                                                 8
+Armor tons:          Armor points:                               9
+Front:                                                          10
+Left/Right side:
+Rear:
+Rotor:
+
+                                                               Permission granted to photocopy for personal use. Copyright � 1998 FASA Corporation.

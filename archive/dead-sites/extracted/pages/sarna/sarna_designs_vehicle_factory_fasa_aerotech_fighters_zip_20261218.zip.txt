@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/designs/vehicle_factory/fasa/aerotech_fighters.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_vehicle_factory_fasa_aerotech_fighters_zip_20261218.zip
+TITLE: aerotech_fighters.zip
+
+ZIP archive with 1 entries:
+  Aerotech_Fighters.vfd (1656 bytes)

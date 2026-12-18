@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/oct-10k.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_oct_10k_zip_20261218.zip
+TITLE: oct-10k.zip
+
+ZIP archive with 1 entries:
+  oct-10k.txt (1872 bytes)
+
+--- Preview: oct-10k.txt ---
+_______OCT-10K_________________________________OSTSCOUT_________________
+
+
+
+TONNAGE:							35
+
+INTERNAL STRUCTURE:		endo steel			 1.75
+
+ENGINE:				350 XL				14.75
+
+	WALKING MP:	10
+	RUNNING MP:	15
+	JUMPING MP:	10
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			72 ff				 4.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 7
+	CENTER TORSO		11		11/2
+	Rt/Lt TORSO		 8		 9/1 
+	Rt/Lt ARM		 6		 6
+	Rt/Lt LEG		 8		10
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+TAG				 H		1		 1.0
+Small Laser			RA		1		 0.5
+Small Laser			LA		1		 0.5
+Small Laser			CT  		1		 0.5
+Jump Jets			RT		3		 1.5
+Jump Jets			LT		3		 1.5
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+______________________________________________________________________
+--------------------- OPTIONAL CONFIGURATIONS ------------------------
+----------------------------------------------------------------------
+Small Lasers may be removed in favor of:
+	-Gaurdian ECM (CT)
+	-C3 slave (CT) and 1 Small Laser (CT)
+	     or
+	-Beagle Active Probe (CT)
+Small Lasers & TAG may be removed in favor of:
+	-2 Medium Lasers & 1 Small Laser (RA LA & CT)
+TAG may be removed in favor of
+	-C3 slave (H)
+----------------------------------------------------------------------
+
+	What was it that everyone hated about fighting a LAM?  Was it the
+fact that their heat burn was neigh non existant? No, it was that dreaded
+-5 movement modifier for jumping 10 hexes or more.  Well now that LAMs are
+gone.... the modifier is back.  This is the premier FO.  A standard mech
+that is all but impossible to hit.  Its offensive power is almost non
+existant, but hey, it IS non-existant in the 3050 Tech Readout; at least
+this version can fight off infantry and annoy someone while it is calling
+in a devistating volly of Artilery.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

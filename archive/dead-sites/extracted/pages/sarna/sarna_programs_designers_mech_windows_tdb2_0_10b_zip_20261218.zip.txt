@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/tdb2_0_10b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_tdb2_0_10b_zip_20261218.zip
+TITLE: tdb2_0_10b.zip
+
+ZIP archive with 3 entries:
+  DBoard.CAB (3339484 bytes)
+  setup.exe (140800 bytes)
+  SETUP.LST (5138 bytes)

@@ -1,0 +1,396 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battletech_total_control/bttc-0.3.2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battletech_total_control_bttc_0_3_2_zip_20261218.zip
+TITLE: bttc-0.3.2.zip
+
+ZIP archive with 213 entries:
+  bttc-0.3.2/ (0 bytes)
+  bttc-0.3.2/bin/ (0 bytes)
+  bttc-0.3.2/bin/.keepme (0 bytes)
+  bttc-0.3.2/bin/bttc (1614 bytes)
+  bttc-0.3.2/doc/ (0 bytes)
+  bttc-0.3.2/doc/manual/ (0 bytes)
+  bttc-0.3.2/doc/manual/.keepme (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/ (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/guide.html (2083 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/.keepme (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/ (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/ (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/general.html (3231 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/.keepme (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/index.html (1129 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/snapshot1.png (14153 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/snapshot2.png (10272 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/snapshot3.png (9740 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/snapshot4.png (8649 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/snapshot5.png (11467 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/snapshot6.png (8449 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/layouts/.keepme (0 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/file_format.html (6890 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/index.html (427 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/interface.html (6749 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/making_new_component.html (6900 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/making_new_layout.html (10392 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/modifying.html (1718 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial.html (6537 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_1.png (10325 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_10.png (8376 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_11.png (13810 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_12.png (26157 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_2.png (10073 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_3.png (9840 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_4.png (9958 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_5.png (8668 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_6.png (7236 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_7.png (10004 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_8.png (20509 bytes)
+  bttc-0.3.2/doc/manual/vehicle_editor/tutorial_9.png (9710 bytes)
+  bttc-0.3.2/doc/manual/Installation.txt (2872 bytes)
+  bttc-0.3.2/doc/manual/Introduction.txt (997 bytes)
+  bttc-0.3.2/doc/Makefile (37 bytes)
+  bttc-0.3.2/doc/faq (6925 bytes)
+  bttc-0.3.2/doc/programming/ (0 bytes)
+  bttc-0.3.2/doc/programming/OpenGL.txt (1457 bytes)
+  bttc-0.3.2/doc/programming/.keepme (0 bytes)
+  bttc-0.3.2/doc/programming/league.txt (6524 bytes)
+  bttc-0.3.2/doc/programming/ROADMAP (1614 bytes)
+  bttc-0.3.2/doc/programming/TODO (1070 bytes)
+  bttc-0.3.2/doc/programming/adding_cost.txt (2512 bytes)
+  bttc-0.3.2/doc/programming/camera_position.txt (2708 bytes)
+  bttc-0.3.2/doc/programming/client_server.txt (2848 bytes)
+  bttc-0.3.2/doc/programming/file_structure.txt (1158 bytes)
+  bttc-0.3.2/doc/programming/vision.txt (6142 bytes)
+  bttc-0.3.2/doc/testing/ (0 bytes)
+  bttc-0.3.2/doc/testing/.keepme (0 bytes)
+  bttc-0.3.2/doc/testing/BattleMech_Editor.txt (3047 bytes)
+  bttc-0.3.2/doc/tinkering/ (0 bytes)
+  bttc-0.3.2/doc/tinkering/.keepme (0 bytes)
+  bttc-0.3.2/doc/website/ (0 bytes)
+  bttc-0.3.2/doc/website/.keepme (0 bytes)
+  bttc-0.3.2/.cvsignore (18 bytes)
+  bttc-0.3.2/CHANGES (149 bytes)
+  bttc-0.3.2/LICENSE (15247 bytes)
+  bttc-0.3.2/Makefile (290 bytes)
+  bttc-0.3.2/NOTES (645 bytes)
+  bttc-0.3.2/README (8216 bytes)
+  bttc-0.3.2/lib/ (0 bytes)
+  bttc-0.3.2/lib/Makefile (402 bytes)
+  bttc-0.3.2/lib/.keepme (0 bytes)
+  bttc-0.3.2/lib/client.py (3084 bytes)
+  bttc-0.3.2/lib/bmed.py (1041 bytes)
+  bttc-0.3.2/lib/battlemech/ (0 bytes)
+  bttc-0.3.2/lib/battlemech/Makefile (55 bytes)
+  bttc-0.3.2/lib/battlemech/.keepme (0 bytes)
+  bttc-0.3.2/lib/battlemech/__init__.py (1089 bytes)
+  bttc-0.3.2/lib/battlemech/armor.py (18980 bytes)
+  bttc-0.3.2/lib/battlemech/client.py (1169 bytes)
+  bttc-0.3.2/lib/battlemech/data.py (3130 bytes)
+  bttc-0.3.2/lib/battlemech/design.py (81099 bytes)
+  bttc-0.3.2/lib/battlemech/ref.py (1295 bytes)
+  bttc-0.3.2/lib/battlemech/slotgroup.py (4107 bytes)
+  bttc-0.3.2/lib/config.py (1758 bytes)
+  bttc-0.3.2/lib/direction.py (1660 bytes)
+  bttc-0.3.2/lib/features.py (1378 bytes)
+  bttc-0.3.2/lib/game.py (1944 bytes)
+  bttc-0.3.2/lib/group.py (2258 bytes)
+  bttc-0.3.2/lib/hex.py (40248 bytes)
+  bttc-0.3.2/lib/map.py (24942 bytes)
+  bttc-0.3.2/lib/mymath.py (10301 bytes)
+  bttc-0.3.2/lib/object.py (4024 bytes)
+  bttc-0.3.2/lib/parse.py (6614 bytes)
+  bttc-0.3.2/lib/server.py (19870 bytes)
+  bttc-0.3.2/lib/team.py (1646 bytes)
+  bttc-0.3.2/lib/tell.py (6745 bytes)
+  bttc-0.3.2/lib/template.py (951 bytes)
+  bttc-0.3.2/lib/unit.py (3539 bytes)
+  bttc-0.3.2/lib/ved.py (1056 bytes)
+  bttc-0.3.2/lib/graphics/ (0 bytes)
+  bttc-0.3.2/lib/graphics/Makefile (55 bytes)
+  bttc-0.3.2/lib/graphics/.keepme (0 bytes)
+  bttc-0.3.2/lib/graphics/__init__.py (0 bytes)
+  bttc-0.3.2/lib/graphics/graphics.py (6157 bytes)
+  bttc-0.3.2/lib/graphics/map.py (165 bytes)
+  bttc-0.3.2/lib/graphics/point.py (2349 bytes)
+  bttc-0.3.2/lib/graphics/surface-old.py (33956 bytes)
+  bttc-0.3.2/lib/graphics/surface.py (9794 bytes)
+  bttc-0.3.2/lib/graphics/texture.py (3153 bytes)
+  bttc-0.3.2/lib/graphics/triangle.py (2120 bytes)
+  bttc-0.3.2/lib/graphics/utilities.py (1299 bytes)
+  bttc-0.3.2/lib/gui/ (0 bytes)
+  bttc-0.3.2/lib/gui/Makefile (593 bytes)
+  bttc-0.3.2/lib/gui/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/bmed/ (0 bytes)
+  bttc-0.3.2/lib/gui/bmed/Makefile (837 bytes)
+  bttc-0.3.2/lib/gui/bmed/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/bmed/__init__.py (0 bytes)
+  bttc-0.3.2/lib/gui/bmed/allocation.py (16022 bytes)
+  bttc-0.3.2/lib/gui/bmed/allocation.ui (22104 bytes)
+  bttc-0.3.2/lib/gui/bmed/allocation_AUTO.py (5259 bytes)
+  bttc-0.3.2/lib/gui/bmed/allocation_group.py (7504 bytes)
+  bttc-0.3.2/lib/gui/bmed/allocation_group.ui (2096 bytes)
+  bttc-0.3.2/lib/gui/bmed/allocation_group_AUTO.py (1161 bytes)
+  bttc-0.3.2/lib/gui/bmed/armor.py (19178 bytes)
+  bttc-0.3.2/lib/gui/bmed/armor.ui (46578 bytes)
+  bttc-0.3.2/lib/gui/bmed/armor_AUTO.py (17278 bytes)
+  bttc-0.3.2/lib/gui/bmed/equipment.py (11780 bytes)
+  bttc-0.3.2/lib/gui/bmed/equipment.ui (23295 bytes)
+  bttc-0.3.2/lib/gui/bmed/equipment_AUTO.py (4419 bytes)
+  bttc-0.3.2/lib/gui/bmed/general.py (9371 bytes)
+  bttc-0.3.2/lib/gui/bmed/general.ui (23035 bytes)
+  bttc-0.3.2/lib/gui/bmed/general_AUTO.py (6736 bytes)
+  bttc-0.3.2/lib/gui/bmed/graphics.py (211 bytes)
+  bttc-0.3.2/lib/gui/bmed/graphics.ui (34653 bytes)
+  bttc-0.3.2/lib/gui/bmed/graphics_AUTO.py (8232 bytes)
+  bttc-0.3.2/lib/gui/bmed/main.py (7531 bytes)
+  bttc-0.3.2/lib/gui/bmed/notes.py (1145 bytes)
+  bttc-0.3.2/lib/gui/bmed/notes.ui (1886 bytes)
+  bttc-0.3.2/lib/gui/bmed/notes_AUTO.py (1170 bytes)
+  bttc-0.3.2/lib/gui/bmed/tech.py (8487 bytes)
+  bttc-0.3.2/lib/gui/bmed/tech.ui (12611 bytes)
+  bttc-0.3.2/lib/gui/bmed/tech_AUTO.py (5435 bytes)
+  bttc-0.3.2/lib/gui/bmed/weight.py (3001 bytes)
+  bttc-0.3.2/lib/gui/bmed/weight.ui (28954 bytes)
+  bttc-0.3.2/lib/gui/bmed/weight_AUTO.py (8860 bytes)
+  bttc-0.3.2/lib/gui/bttc/ (0 bytes)
+  bttc-0.3.2/lib/gui/bttc/Makefile (127 bytes)
+  bttc-0.3.2/lib/gui/bttc/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/bttc/__init__.py (19 bytes)
+  bttc-0.3.2/lib/gui/bttc/main.py (437 bytes)
+  bttc-0.3.2/lib/gui/bttc/main.ui (3278 bytes)
+  bttc-0.3.2/lib/gui/bttc/main_AUTO.py (1867 bytes)
+  bttc-0.3.2/lib/gui/__init__.py (14 bytes)
+  bttc-0.3.2/lib/gui/client/ (0 bytes)
+  bttc-0.3.2/lib/gui/client/Makefile (55 bytes)
+  bttc-0.3.2/lib/gui/client/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/map_ed/ (0 bytes)
+  bttc-0.3.2/lib/gui/map_ed/Makefile (55 bytes)
+  bttc-0.3.2/lib/gui/map_ed/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/scenario_ed/ (0 bytes)
+  bttc-0.3.2/lib/gui/scenario_ed/Makefile (55 bytes)
+  bttc-0.3.2/lib/gui/scenario_ed/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/unit_ed/ (0 bytes)
+  bttc-0.3.2/lib/gui/unit_ed/Makefile (55 bytes)
+  bttc-0.3.2/lib/gui/unit_ed/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/ved/ (0 bytes)
+  bttc-0.3.2/lib/gui/ved/Makefile (55 bytes)
+  bttc-0.3.2/lib/gui/ved/.keepme (0 bytes)
+  bttc-0.3.2/lib/gui/ved/__init__.py (0 bytes)
+  bttc-0.3.2/lib/gui/ved/advanced_layout.py (370 bytes)
+  bttc-0.3.2/lib/gui/ved/advanced_layout.ui (134418 bytes)
+  bttc-0.3.2/lib/gui/ved/advanced_layout_AUTO.py (34334 bytes)
+  bttc-0.3.2/lib/gui/ved/basic.cw (66165 bytes)
+  bttc-0.3.2/lib/gui/ved/basic.py (132019 bytes)
+  bttc-0.3.2/lib/gui/ved/basic_layout.py (591 bytes)
+  bttc-0.3.2/lib/gui/ved/basic_layout.ui (64256 bytes)
+  bttc-0.3.2/lib/gui/ved/basic_layout_AUTO.py (14546 bytes)
+  bttc-0.3.2/lib/gui/ved/choose_layout.py (1055 bytes)
+  bttc-0.3.2/lib/gui/ved/choose_layout.ui (5302 bytes)
+  bttc-0.3.2/lib/gui/ved/choose_layout_AUTO.py (1984 bytes)
+  bttc-0.3.2/lib/gui/ved/layout.py (240 bytes)
+  bttc-0.3.2/lib/gui/ved/main.py (6963 bytes)
+  bttc-0.3.2/lib/gui/ved/my_layouts.py (374 bytes)
+  bttc-0.3.2/lib/gui/ved/set_vehicle.py (1627 bytes)
+  bttc-0.3.2/lib/item/ (0 bytes)
+  bttc-0.3.2/lib/item/Makefile (55 bytes)
+  bttc-0.3.2/lib/item/.keepme (0 bytes)
+  bttc-0.3.2/lib/item/battlemech/ (0 bytes)
+  bttc-0.3.2/lib/item/battlemech/__init__.py (0 bytes)
+  bttc-0.3.2/lib/item/battlemech/design.py (39831 bytes)
+  bttc-0.3.2/lib/item/__init__.py (0 bytes)
+  bttc-0.3.2/lib/item/database.py (47767 bytes)
+  bttc-0.3.2/lib/item/vehicle/ (0 bytes)
+  bttc-0.3.2/lib/item/vehicle/__init__.py (0 bytes)
+  bttc-0.3.2/lib/item/vehicle/design.py (14306 bytes)
+  bttc-0.3.2/lib/mechanized/ (0 bytes)
+  bttc-0.3.2/lib/mechanized/Makefile (55 bytes)
+  bttc-0.3.2/lib/mechanized/.keepme (0 bytes)
+  bttc-0.3.2/lib/mechanized/__init__.py (1471 bytes)
+  bttc-0.3.2/lib/mechanized/armor_loc.py (2630 bytes)
+  bttc-0.3.2/lib/mechanized/slot.py (2115 bytes)
+  bttc-0.3.2/lib/vehicle/ (0 bytes)
+  bttc-0.3.2/lib/vehicle/Makefile (55 bytes)
+  bttc-0.3.2/lib/vehicle/.keepme (0 bytes)
+  bttc-0.3.2/lib/vehicle/__init__.py (949 bytes)
+  bttc-0.3.2/lib/vehicle/client.py (1169 bytes)
+  bttc-0.3.2/lib/vehicle/data.py (2926 bytes)
+  bttc-0.3.2/lib/vehicle/design.py (102416 bytes)
+  bttc-0.3.2/lib/vehicle/ref.py (1295 bytes)
+  bttc-0.3.2/test/ (0 bytes)
+  bttc-0.3.2/test/.keepme (0 bytes)
+
+--- Preview: bttc-0.3.2/doc/manual/vehicle_editor/guide.html ---
+<html>
+  <head><title>Vehicle Editor User's Guide</title></head>
+  <body>
+  
+<h1>Vehicle Editor User's Guide</h1>
+
+<h2>Intended Audience</h2>
+
+<p>Anyone who wants to learn how to use the BTTC Vehicle Editor.</p>
+
+
+<h2>Introduction</h2>
+
+<p>The Vehicle Editor is designed with modularity in mind. Everything should be
+easily modifiable by someone with limited experience with programming. However,
+we have tried to not forget the end user, namely, you. We have tried to make
+everything intuitive and easy to use.</p>
+
+
+<h2>Before You Begin</h2>
+
+<p>This is just a couple of precautionary notes that will help you out later
+on.</p>
+
+<h3>Review the Rules</h3>
+
+<p> Review the Vehicle Construction Rules on pp. 118-129 of <i>BattleTech Master
+Rules</i>. With a few exceptions, I have stuck to the rules exactly. This means a
+lot of models that were published by FASA will not comply with the Vehicle
+Editor.</p> 
+
+<p>One rule that I have broken intentionally is the rule for calculating
+the weight of the Power Amplifiers for vehicles with energy weapons. The BMR
+says to round to the nearest 1/10 of a ton, but I round up to the nearest half
+ton.</p>
+
+<h3><a name="email" />Problems? Email Me!</h3>
+
+<p>I really would like to hear from you out there who can't get things to work.
+Email me at <a
+href="mailto:bttotalcontrol-general@lists.sourceforge.net,jgardn@u.washington.edu">bttotalcontrol-general@lists.sourceforge.net
+and jgardn@u.washington.edu</a> if you have
+any questions, concerns, or problems with the program. I have the time and the
+resources to help you.</p>
+
+<h2>Running It</h2>
+
+<p>To run it, execute the file <b>ved.py</b> in the <b>lib</b> directory. If you
+have complaints that look like "ImportError: No module named main" then you'll
+need to set your PYTHONPATH variable to point to the "lib" directory. If you get
+an "ImportError: No module named qt" then PyQt isn't installed properly. <a
+href="#email">Email</a>
+me if you need help.</p>
+
+<p>For a short tutorial that will introduce all the basic parts, go to the <a
+href="tutorial.html">tutorial page</a>.</p>
+
+
+
+
+--- Preview: bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/general.html ---
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+  <title>General Tab</title>
+                                                
+  <meta http-equiv="content-type" content="text/html; charset=ISO-8859-1">
+</head>
+<body>
+           
+<h1>General Tab</h1>
+      This is the general tab. Click on the image to find more info about 
+something.<br>
+      <br>
+     <img src="snapshot2.png" alt="General Tab" width="607" height="529" usemap="#widget_map">
+     <map name="widget_map">
+<area shape="rect" coords="8,24,120,39" href="#back">
+<area shape="rect" coords="91,62,145,82" href="armor.html">
+<area shape="rect" coords="152,62,233,82" href="equipment.html">
+<area shape="rect" coords="240,62,298,82" href="details.html">
+<area shape="rect" coords="305,62,371,82" href="preview.html">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="114,95,580,119" href="#name">
+<area shape="rect" coords="25,127,139,145" href="#free_weight">
+<area shape="rect" coords="26,156,127,173" href="#free_space">
+<area shape="rect" coords="27,186,163,202" href="#cost">
+<area shape="rect" coords="26,216,142,230" href="#battle_value">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+<area shape="rect" coords="28,95,108,116" href="#type">
+</map>
+     <br>
+      <br>
+      Here is a detailed explanation of each element.<br>
+       
+<h2><a name="type"></a>Type</h2>
+    The type designation of the vehicle. You can leave this blank if you
+like.<br>
+       
+<h2><a name="name"></a>Name</h2>
+    The name of the vehicle.<br>
+           
+<h2><a name="free_weight"></a>Free Weight</h2>
+      The number of tons that aren't allocated. You want to try and make
+this   number '0.0' by adding armor, equipment, or by getting a bigger engine.<br>
+           
+<h2><a name="free_space"></a>Free Space</h2>
+      The amount of space that isn't used. As long as this isn't negative,
+ you   are fine. If you need more space, increase the tonnage or remove some
+ items.<br>
+           
+<h2><a name="cost"></a>Cost</h2>
+      The cost of the vehicle, in C-Bills. See p. 137 of <i>BattleTech Master 
+  Rules</i>  to find out how this is calculated.<br>
+           
+<h2><a name="battle_value"></a>Battle Value</h2>
+      The battle value of the vehicle. See pp. 141-144 of <i>BattleTech Master
+   Rules </i>to find out how this is calculated.<br>
+           
+<h2><a name="clan"></a>Clan</h2>
+      Whether or not this is a clan vehicle. Check or uncheck by clicking 
+the   white box to the left. If it is checked, that means the vehicle is a
+clan   design. If it is unchecked, then it is an Inner Sphere design.<br>
+      <br>
+      <br>
+           
+<h2><br>
+      </h2>
+             
+</body>
+</html>
+
+
+--- Preview: bttc-0.3.2/doc/manual/vehicle_editor/layouts/basic/index.html ---
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+<head>
+  <title>User's Guide to the Basic Layout</title>
+</head>
+   <body>
+     
+<h1>User's Guide to the Basic Layout</h1>
+This is intended for anyone interesting in using the basic layout of the
+Vehicle Editor. It should be noted that you can switch layouts, install new
+layouts, or even make your own layouts rather easily. Information on how
+to do this is found elsewhere.<br>
+<br>
+<img src="snapshot2.png" alt="General Tab" width="607" height="529">
+<br>
+<br>
+This is a picture of the general tab. The layout of the basic layout revolves
+around the tabs at the top. If you want to edit the armor, click on the "Armor"
+tab. If you want to add details, click on the "Details" tab.<br>
+<br>
+For more information on each of the tabs, click on one of the links below.<br>
+<ul>
+  <li><a href="general.html">General Tab</a></li>
+  <li><a href="armor.py">Armor Tab</a></li>
+  <li><a href="equipment.html">Equipment Tab</a></li>
+  <li><a href="details.html">Details Tab</a></li>
+  <li><a href="preview.html">Preview Tab</a><br>
+  </li>
+</ul>
+<br>
+</body>
+</html>
+

@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/dos/mapcad.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_dos_mapcad_zip_20261218.zip
+TITLE: mapcad.zip
+
+ZIP archive with 16 entries:
+  BASIC.ICN (4384 bytes)
+  BASIC.MAP (2461 bytes)
+  CONFIG.EXE (23648 bytes)
+  MAPCAD.EXE (157744 bytes)
+  MAPCAD.DOC (54231 bytes)
+  MAPCAD.CFG (38 bytes)
+  MAPCAD.PIF (545 bytes)
+  MAPCAD1.ICO (766 bytes)
+  MAPCAD2.ICO (766 bytes)
+  MAPCAD3.ICO (766 bytes)
+  MAPCAD4.ICO (766 bytes)
+  MELOR.MAP (9153 bytes)
+  MELORA.MAP (8306 bytes)
+  README (904 bytes)
+  README.BAT (26 bytes)
+  TERRAIN.ICN (9852 bytes)

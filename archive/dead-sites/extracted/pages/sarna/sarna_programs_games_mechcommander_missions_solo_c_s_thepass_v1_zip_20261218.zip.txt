@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_thepass_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_thepass_v1_zip_20261218.zip
+TITLE: c_s_thepass_v1.zip
+
+ZIP archive with 2 entries:
+  ThePass.dpk (191790 bytes)
+  ThePass.txt (1368 bytes)
+
+--- Preview: ThePass.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: ThePass
+
+Mission Description: Initially a shoot-fest defense then a 
+shootfest offense.
+
+
+Planet: Cermak  
+
+Primary objective: Secure and defend allied HQ. Defend the pass. Destroy all Lizrd Clan forces. 
+
+Mission settings: Small artillery: 3
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 500000
+                  Drop limit: 500
+                  Tech. Base: Inner Sphere
+
+Author coments: Allied defensive positions consist of a series of emplacements beggining with 
+the large fort, then a smaller base then, and a couple places where walls stretch across the 
+narrow canyon then finally a base with some emplacements a repair bay and the allied HQ. The 
+allied mechs rally a number of times to push back the Lizards. Some lizards try an end run..
+oops.. can't tell too much.
+
+I keep making these big battle scenes cause they are cool to watch. I designed this mission so 
+the defenders can fall back to successive positions rather than multiple battles simultaneously.
+I miss too much of the action if its happening everywhere at once. Regretfully I did throw in 
+the end run which causes you to split your forces.. there I go again.. wait and see for yourself.
+
+
+

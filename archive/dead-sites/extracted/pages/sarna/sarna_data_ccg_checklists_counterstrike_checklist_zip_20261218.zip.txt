@@ -1,0 +1,128 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/counterstrike_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_counterstrike_checklist_zip_20261218.zip
+TITLE: counterstrike_checklist.zip
+
+ZIP archive with 1 entries:
+  counterstrike_checklist.txt (6577 bytes)
+
+--- Preview: counterstrike_checklist.txt ---
+Counterstrike(TM) Checkist
+Wizards of the Coast, Inc.
+(Released April 15th, 1997)
+
+Also available: BattleTech(TM) Unlimited Edition card list
+		BattleTech Limited Edition card list
+
+99 Cards Total (39 'Mechs, 37 Command, 23 Mission; 1 Vital, 
+37 Common, 30 Uncommon, 31 Rare)
+
+
+    Card Title                      Artist             Rarity 
+1   Accelerate Conflict             Janet Hamlin       R  
+2   Accelerated Turnaround          Doug Chaffee       U  
+3   Adam Steiner                    Mike Jackson       R  
+4   Annihilator ANH-2A              Clint Langley      R  
+5   Assassin ASN-23                 Doug Chaffee       U  
+6   Assassination                   Doug Chaffee       U  
+7   Bait and Switch                 Christina Wald     U  
+8   Berserker Warrior               Charles Gillespie  R  
+9   Black Hawk C Nova               Clint Langley      U  
+10  Black Market Connections        Patrick Beel       U  
+11  Blackjack BJ-1                  Tom Baxa           C  
+12  Blitzkrieg                      Colin MacNeil      R  
+13  Blockade                        Dom!               R  
+14  Blood of Kerensky               Mark Poole         C  
+15  Blow the Pass!                  Zak Plucinski      R  
+16  Bombardier BMB-12D              Ted Naifeh         R  
+17  Bribed Pilot                    Doug Chaffee       U  
+18  Catapult CPLT-C1                Kevin McCann       U  
+19  Champion CHP-1N                 Randy Gallegos     U  
+20  Chandrasekhar Kurita            Zina Saunders      R  
+21  Charger CGR-3K                  Charles Gillespie  R  
+22  Commando COM-5S                 David Seeley       C  
+23  Contract with Kell Hounds       Mike Raabe         R  
+24  Cover of Night                  Doug Chaffee       U  
+25  Crab CRB-27                     Kevin McCann       C  
+26  Cyclops CP 10-Z                 Colin MacNeil      U  
+27  Daishi B Dire Wolf              Joel Biske         R  
+28  Daishi Prime Dire Wolf          Joel Biske         R  
+29  Dasher A Firemoth               Kelly Krantz       R  
+30  Dasher B Firemoth               Kelly Krantz       R  
+31  Defensive Formation             Thomas Milliorn    C  
+32  Deploy Reinforcements           Patrick Beel       C  
+33  Double-Time Offense             Janet Aulisio      U  
+34  Earthwerks Limited              Patrick Beel       C  
+35  End Run                         Ted Naifeh         C  
+36  Fanatical Leader                Douglas Shuler     U  
+37  Fenris B Ice Ferret             Chippy             C  
+38  Field Command Post              Pat Morrissey      C  
+39  Field Construction Site         Lee M. Fields      C  
+40  Firefly FFL-4B                  Jeff Laubenstein   U  
+41  For the Chancellor!             Ted Naifeh         U  
+42  Gladiator D Executioner         Doug Chaffee       U  
+43  Grasshopper GHR-5J              Sam Wood           C  
+44  Guillotine GLT-3M               Sam Wood           C  
+45  Haakon Magnussen                Zina Saunders      R  
+46  Hazardous Battle Zone           Lee M. Fields      U  
+47  Hermes HER-1S                   David Seeley       C  
+48  Hermes HER-3S                   David Seeley       C  
+49  Hip Shattered                   David Seeley       R  
+50  Hunchback HBK-5M                Kevin McCann       C  
+51  Jenner JR7-K                    Jock               U  
+52  King Crab KGC-000               Randy Gallegos     R  
+53  Kintaro KTO-19                  Jock               U  
+54  Kintaro KTO-20                  Jock               C  
+55  Lance Diversion                 Thomas Milliorn    C  
+56  Lance Formation                 Thomas Milliorn    C  
+57  Lostech Cache                   Janet Aulisio      C  
+58  Massive Battlefield Confusion   Joel Biske         R  
+59  Master Scrounger                Janine Johnston    C  
+60  'Mech Hangar                    Joel Biske         C  
+61  Minefield                       Douglas Shuler     C  
+62  Mobile Long Tom                 Doug Chaffee       U  
+63  No Quarter                      Kevin McCann       R  
+64  Oda Hideyoshi                   Zina Saunders      R  
+65  Operations Liaison              Mark Tedin         C  
+66  Orbital Bombardment             Tom Wänerstrand    R  
+67  Overrun                         Doug Chaffee       C  
+68  Panther PNT-10K                 Doug Chaffee       C  
+69  Pinpoint Air Strike             Jeff Laubenstein   U  
+70  Puma B Adder                    Pete Venters       C  
+71  Puma D Adder                    Pete Venters       U  
+72  Quick Salvage Operation         Douglas Shuler     U  
+73  Recon Pilot                     Zak Plucinski      U  
+74  Report from the Norns           Zak Plucinski      R  
+75  Risky Combat Jump               Jeff Laubenstein   U  
+76  Ryan Steiner                    Liz Danforth       R  
+77  Ryoken B Stormcrow              Dom!               R  
+78  Ryoken C Stormcrow              Dom!               C  
+79  Secured Drop Site               Zak Plucinski      C  
+80  Sentinel STL-3L                 Chippy             C  
+81  Spider SDR-7M                   Sam Wood           C  
+82  Star Diversion                  Clint Langley      C  
+83  Star Formation                  Clint Langley      C  
+84  Strafing Run                    Douglas Shuler     C  
+85  Superior Navigation             Douglas Shuler     R  
+86  Tactical Nuke                   David Seeley       R  
+87  Thor Mobile Artillery           Michael Kimble     U  
+88  Thorn THE-N                     Ted Naifeh         C  
+89  Thumper Battery                 Mark Tedin         U  
+90  Tor Miraborg                    Jock               R  
+91  Trapped!                        Mike Jackson       R  
+92  Uller A Kit Fox                 Sam Wood           C  
+93  Ulric Kerensky                  Dom!               R  
+94  UrbanMech UM-R63                Mike Jackson       C  
+95  Veteran Officer                 Janine Johnston    U  
+96  Vicious Kick                    Sam Wood           C  
+97  Vindicator VND-3L               Matthew Wilson     U  
+98  Vlad of the Wards               Liz Danforth       R  
+99  Vulcan VT-5S                    Matthew Wilson     U  
+
+
+Copyright 1997 Wizards of the Coast, Inc.
+Battletech and Battlemech are registered trademarks of FASA
+Corporation.  The Battletech universe is owned by FASA Corporation 
+and is used under license. Wizards of the Coast is a registered 
+trademark of Wizards of the Coast, Inc.
+

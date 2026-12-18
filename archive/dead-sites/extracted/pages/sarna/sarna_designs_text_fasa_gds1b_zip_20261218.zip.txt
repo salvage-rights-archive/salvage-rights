@@ -1,0 +1,294 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/gds1b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_gds1b_zip_20261218.zip
+TITLE: gds1b.zip
+
+ZIP archive with 1 entries:
+  gds1b.txt (6514 bytes)
+
+--- Preview: gds1b.txt ---
+
+
+GDS-1B GRAND SLAM
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass: 100 Tons
+
+Chassis: Wells 900
+
+Power Plant: Vlar 300 XL
+
+Cruising Speed: 32.0 kph
+
+Maximum Speed:  50.4 kph
+
+Jump Jets: None
+
+ Jump Capacity: None
+
+Armour: Durallex Special Heavy with CASE
+
+Armament:
+
+ 2 Poland Main Model A Gauss Cannons
+
+ 2 Coventry T4H Short Range Streak Missile Racks
+
+ 1 Yori Flyswatter Anti-Missile System
+
+ 1 Fusigon Longtooth Extended Range PPC
+
+ 4 Magna Medium Lasers
+
+ 2 Magna Mk I Light Lasers
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: MultiGab 2000
+
+Targeting and Tracking System: Apple Churchill 2000
+
+
+
+MECH DATA
+
+
+
+Type:  GDS-1B Grand Slam                                     Tons
+
+Tonnage:                                                      100
+
+Internal Structure:                                            10
+
+Engine:  300 Vlar XL                                          9.5
+
+ Walking MPs:  3
+
+ Running MPs:  5
+
+ Jumping MPs:  0
+
+Total Heat Sinks:  14 DHS [28]                                  4
+
+Gyro:                                                           3
+
+Cockpit:                                                        3
+
+Armor Factor:      304                                         19
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          31                47
+
+Rear Center Torso:                            14
+
+      Rt/Lt Torso:          21                32
+
+ Rear Rt/Lt Torso:                            10
+
+        Rt/Lt Arm:          17                34
+
+        Rt/Lt Leg:          21                41
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+
+
+Gauss Rifle       LT    1    15   2   1-7   8-15 16-22     7     15
+
+Ammo (Gauss) 8    LT                                       1      1
+
+CASE              LT                                       1     .5
+
+Gauss Rifle       RT    1    15   2   1-7   8-15 16-22     7     15
+
+Ammo (Gauss) 8    RT                                       1      1
+
+CASE              RT                                       1     .5
+
+Med Laser         CT    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         CT(R) 3     5       1-3   4-6   7-9      1      1
+
+Med Laser          H    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         LA    3     5       1-3   4-6   7-9      1      1
+
+Anti-Missile Sys  LA    1                                  1     .5
+
+Ammo (AMS) 12     LA                                       1      1
+
+SRM-2 Streak      LA    2   2/m       1-3   4-6   7-9      1    1.5
+
+Ammo (Streak) 50  LA                                       1      1
+
+SRM-2 Streak      RA    2   2/m       1-3   4-6   7-9      1    1.5
+
+Ammo (Streak) 50  RA                                       1      1
+
+ER PPC            RA   15    10       1-7   8-14 15-23     3      7
+
+Sm Laser          LL(R) 1     3        1     2     3       1     .5
+
+Sm Laser          RL(R) 1     3        1     2     3       1     .5
+
+
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Actuator
+
+   4 Hand Actuator            4 Med Laser           4 Hand Actuator
+
+   5 Anti-Missile System      5 Sensors             5 SRM-2 Streak
+
+   6 Ammo (AMS) 12            6 Life Support        6 Ammo (Streak) 50
+
+
+
+   1 Med Laser                                      1 DHS
+
+   2 SRM-2 Streak                                   2  "
+
+2  3 Ammo (Streak) 50                            2  3  "
+
+   4 DHS                                            4 ER PPC
+
+   5  "                                             5  "  "
+
+   6  "                                             6  "  "
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Gauss Rifle              1 Engine              1 Gauss Rifle
+
+   2   "     "                2 Engine              2   "     "
+
+1  3   "     "             1  3 Engine           1  3   "     "
+
+   4   "     "                4 Gyro                4   "     "
+
+   5   "     "                5 Gyro                5   "     "
+
+   6   "     "                6 Gyro                6   "     "
+
+
+
+   1   "     "                1 Gyro                1   "     "
+
+   2 Ammo (Gauss) 8           2 Engine              2 Ammo (Gauss) 8
+
+2  3 CASE                  2  3 Engine           2  3 CASE
+
+   4 XL Engine                4 Engine              4 XL Engine
+
+   5  "    "                  5 Med Laser           5  "    "
+
+   6  "    "                  6 Med Laser (R)       6  "    "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Sm Laser(R)                                    5 Sm Laser(R)
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO                         OOOO
+
+SENSOR HITS  OO
+
+
+
+Armed with 2 Poland Main Model A Gauss Cannons and a Fusigon
+
+Longtooth ER PPC the GDS-1B Grand Slam is designed as an Assualt
+
+'Mech that can double in a Fire Support role, although it will have
+
+to stick close to a base to re-supply its Gauss ammo.
+
+
+
+For close-in work the GDS-1B mounts 2 Coventry T4H Short Range
+
+Streak Missile Racks, 4 Magna Medium Lasers (1 firing to the rear),
+
+and 2 Magna Mk I Light Lasers both of which fire into the rear arc.
+
+
+
+To help protect the pilot from incoming missiles a Yori Flyswatter
+
+Anti-Missile System has been mounted in the GDS-1B's left arm.
+
+CASE is installed in the Left and Right Torsos to protect the
+
+XL Engine and other components in the event that the torso armor
+
+is breached and one of the Gauss Rifles takes a hit and explodes.
+
+
+
+Although not yet tested in combat, field trials have been promising
+
+and the systems seem to mesh together nicely.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

@@ -1,0 +1,121 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/mfuk_weapons.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_mfuk_weapons_pdf_20261218.pdf
+TITLE: mfuk_weapons.pdf
+
+MechForce UK Web Site
+
+    Home                   Armoured Cowl (Level 2 tech)
+   Catalog
+   Events              This is a new piece of equipment that takes up one critical space within the 'Mechs
+ HPG Links             head and adds a further five points of armour to the head. The armour does not cover
+Membership             the central hex side in the front firing arc. Therefore, any shots hitting the head that
+                       cross the middle hex in the front firing arc, will bypass this additional protection. If a
+    News               shot does bypass the cowl and score a critical on the head and it is the cowl itself, it
+ Painting &            falls away and the extra armour it provides is lost.
+ Modelling
+
+   What is
+BattleTech?
+
+                       Any other hits against the head that come in across the other five hexes damage the
+                       extra cowl armour first, and then the head as normal.
+
+                       The cowl increases the armour around the head to fourteen points. The cowl, its
+                       supports and armour weigh one ton.
+
+                           Rotary Assault Cannon (RAC) (Level 2 tech)
+
+                       When using this weapon, a player must declare whether the system is firing in single,
+                       double, quad or six shot mode. As with the Ultra cannon firing rules, every one shot
+                       equates to the heat produced from that weapon. e.g. if you fire in double mode you
+                       generate twice as much heat. There is a possibility of jamming the RAC if it is fired
+                       faster than single speed. Once jammed, the weapon cannot be used for the rest of the
+                       game. Roll to hit and then consult the following table.
+
+                       Shot Mode   RAC jams on
+                         Double            2
+                           Quad
+                         Six-shot     3 or less
+                                      4 or less
+
+                       If the shot hits and does not jam, and hits the target, roll on the following table to
+                       determine the number of hits. (Ammo expenditure is the same as for Ultra cannons.
+                       e.g. if you declare that you are firing in dual mode, scratch twice as much ammo, even
+                       if only one lot hits.)
+
+file:///N|/wh40k/battletech/MechForce%20UK%20Web%20Site.htm (1 of 3) [10/4/2002 6:23:12 PM]
+
+
+MechForce UK Web Site
+
+                       RAC HIT TABLE
+
+                                                   Shots Fired
+
+                       Dice Roll        2          4            6
+                            2
+                            3           1          2            3
+                            4
+                            5           1          2            3
+                            6
+                            7           1          2            3
+                            8
+                            9           1          2            3
+                           10
+                           11           1          2            4
+                           12
+                                        1          3            4
+
+                                        2          3            4
+
+                                        2          3            5
+
+                                        2          3            5
+
+                                        2          4            6
+
+                                        2          4            6
+
+                       RAC TABLE
+
+                        Type      Heat  Min Short Medium Long Tons                           Crit Ammo BV
+                       RAC 2        1
+                       RAC 5        1      2       3-9 10-18 19-27 7                         4   45 185
+                       RAC 10       3
+                       RAC 20       7              1-7 8-14 15-21 10                         5   20 360
+
+                                                   1-6 7-12 12-18 14                         7   10 617
+
+                                                   1-4 5-8 9-12 16                           10  5  823
+
+                       Plasma Rifle(Level 3 tech)
+
+                       This weapon is powered by a port from the 'Mechs reactor system. Based on the old
+                       flamer gun system, the Plasma Rifle takes a feed of super heated plasma from the
+                       internal reactor. The principle is to project a small amount of this Plasma onto a target,
+                       delivering both kinetic and thermal damage. Super heated Plasma from the reactor is
+                       injected into the breach of the Rifle where it is contained and focused by a magnetic
+                       field. The plasma is fired by collapsing this field and channelling it down the barrel.
+
+                       A hit from the Plama Rifle does 10 points of damage. A hit also raises the targets
+                       internal temperature by 5 points on the heat scale for that turn. e.g. a target hit by two
+                       rifles in the same turn takes 20 points of damage and gains 10 heat for that turn. Any
+                       one critical on the Rifle causes one engine hit and two hits to the pilot from feedback.
+
+                       PLASMA RIFLE TABLE
+
+                       Type Heat Damage Min Short Medium Long Tons Crit BV
+
+                       Plasma     15 10 (+5*) 2       3-6 7-14 15-22 6                           2 195
+                         Rifle
+
+file:///N|/wh40k/battletech/MechForce%20UK%20Web%20Site.htm (2 of 3) [10/4/2002 6:23:12 PM]
+
+
+MechForce UK Web Site
+
+                       * 5 points of heat to target
+                       Click here to visit the list of Battle Values for all 'Mechs, Vehicles, VTOLs and Infantry.
+
+file:///N|/wh40k/battletech/MechForce%20UK%20Web%20Site.htm (3 of 3) [10/4/2002 6:23:12 PM]

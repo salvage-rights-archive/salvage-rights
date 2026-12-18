@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_outpost23_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_outpost23_v1_zip_20261218.zip
+TITLE: c_s_outpost23_v1.zip
+
+ZIP archive with 2 entries:
+  OutPost23.txt (854 bytes)
+  Outpst23.dpk (171991 bytes)
+
+--- Preview: OutPost23.txt ---
+Author: Vereth
+Email: Avalon@onramp.net
+Date: 11/10/99
+Mission: OutPost 23
+
+
+Objectives: 1. Capture Headquarters Building 
+                      2. Destroy Secondary Air field
+                      3. Destroy Primary Air feild Primary & secondary Stuctures.
+
+
+Description: Marcus Kotair running danegerously low on supplys and mechs has gone in search of Outpost 23 the main supply distibution facility on this planet. This Facility was long since thought to be destroyed and lost but obviously we were wrong. Kotair found the outpost and has begun salvaging the Starleauge era Battle Mechs stored there. He has a large head start and knows that we will try to stop him.
+
+Small Artillery: 3
+Large Artillery: 4
+Sensor Probes: 2
+Camera Drones: 1
+Time Limit: 0:00
+Resource Points: 600000
+Drop Weight:  700
+Technology Base: Inner Sphere
+

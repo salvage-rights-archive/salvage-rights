@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/owr-2m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_owr_2m_zip_20261218.zip
+TITLE: owr-2m.zip
+
+ZIP archive with 1 entries:
+  owr-2m.txt (1042 bytes)
+
+--- Preview: owr-2m.txt ---
+OWR-2M Ostwar                    65 tons
+
+Equipment                          Mass
+nternal Structure:     Endo        3.25
+Engine:               325 XL      11.75
+   Walking MP: 5
+   Running MP: 8
+   Jumping MP: 0
+Heat Sinks:          19 [38]        9
+Gyro:                               4
+Cockpit:                            3
+Armor Factor:          192          12
+                Internal   Armor
+               Structure   Value
+Head               3         8
+Center Torso       21        32
+Center Torso (rear)          9
+R/L Torso          15        22
+R/L Torso (rear)             8
+R/L Arm            10        20
+R/L Leg            15        21
+
+Weapons and AmmoLocationCritical  Tonnage
+ER Large Laser     LA      2        5
+ER Large Laser     RA      2        5
+ER Large Laser     CT      2        5
+SRM 6              LL      2        3
+SRM 6              RL      2        3
+Ammo (SRM)         LT      1        1
+  
+  Cost & CV
+            Cost:  14,162,912 C-bills
+            Combat Value:  4982
+

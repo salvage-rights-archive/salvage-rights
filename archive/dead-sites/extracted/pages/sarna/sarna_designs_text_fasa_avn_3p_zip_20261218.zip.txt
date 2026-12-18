@@ -1,0 +1,94 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/avn-3p.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_avn_3p_zip_20261218.zip
+TITLE: avn-3p.zip
+
+ZIP archive with 1 entries:
+  avn-3p.txt (2453 bytes)
+
+--- Preview: avn-3p.txt ---
+From: Patrick Akin (bpa@engr.uark.edu)
+
+	Remember the Grand Crusader? The 80-ton mech which was presented in 
+the Comstar Sourcebook? Well, even if you haven't seen it, I have, and it
+is one illegal mech design! :)  I designed the Avenger Prime to be as close
+as possible to the Grand Crusader's design while still remaining legal.
+
+
+Name:	AVN-3P Avenger Prime
+
+						Spaces	Tonnage
+
+Tonnage							80
+Internal	Endo				14	4
+Engine		320 XL				 6	11.25
+
+    Walk	4
+    Run		6
+    Jump 	0
+
+Heat Sinks	12 (24)				 6	 2
+Gyro							 3
+Cockpit							 3
+Armor		208					13
+
+		Int	Armor
+		---	-----
+	    H	3	8
+	  C T	25	30/10
+	L/R T	17	26/8
+	L/R A	13	22
+	L/R L	17	24
+
+					Loc.	Spaces	Tonnage
+
+Large Pulse Laser			LA	2	 7
+Large Pulse Laser			RA	2	 7
+LRM 20					LT	5	10
+Ammo (LRM) 12				LT	2	 2
+LRM 20					RT	5	10
+Ammo (LRM) 12				RT	2	 2
+Medium Laser				CT	1	 1
+Medium Laser				CT	1	 1
+Anti-Missile System			 H	1	 0.5
+Ammo (AMS) 12				LT	1	 1
+Ammo (AMS) 12				RT	1	 1
+
+Note: remove left and right hand actuators
+
+Critical Spaces
+---------------
+                             Head
+			     ----
+			     Life Support
+			     Sensors
+              Left Torso     Cockpit        Right Torso
+	      ----------     AMS	    -----------
+	      XL Engine	     Sensors        XL Engine
+              XL Engine      Life Support   XL Engine
+              XL Engine			    XL Engine
+Left Arm      LRM-20	     Center Torso   LRM-20	   Right Arm
+--------      LRM-20         ------------   LRM-20         ---------
+Shoulder      LRM-20         Engine         LRM-20         Shoulder
+Upper Arm     LRM-20         Engine         LRM-20         Upper Arm
+Lower Arm     LRM-20         Engine         LRM-20         Lower Arm
+Lg Pulse Lsr  Ammo LRM       Gyro           Ammo LRM       Lg Pulse Lsr
+Lg Pulse Lsr  Ammo LRM       Gyro           Ammo LRM       Lg Pulso Lsr
+Endo Steel    Ammo AMS       Gyro           Ammo AMS       Endo Steel
+Endo Steel    Endo Steel     Gyro           Endo Steel     Endo Steel
+Endo Steel                   Engine			   Endo Steel
+Endo Steel                   Engine			   Endo Steel
+Double HS     Left Leg       Engine         Right Leg      Double HS
+Double HS     --------       Medium Laser   ---------      Double HS
+Double HS     Hip            Medium Laser   Hip            Double HS
+	      Upper Leg			    Upper Leg
+	      Lower Leg			    Lower Leg
+	      Foot			    Foot
+	      Endo Steel		    Endo Steel
+	      Endo Steel		    Endo Steel
+
+A
+A
+A
+
+

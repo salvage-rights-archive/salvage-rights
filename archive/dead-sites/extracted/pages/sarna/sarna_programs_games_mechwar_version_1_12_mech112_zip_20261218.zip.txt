@@ -1,0 +1,6 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_1.12/mech112.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_1_12_mech112_zip_20261218.zip
+TITLE: mech112.zip
+
+Extraction error: NotImplementedError: That compression method is not supported

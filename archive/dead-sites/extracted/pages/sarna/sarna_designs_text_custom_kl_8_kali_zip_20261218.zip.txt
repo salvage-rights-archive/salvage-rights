@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/kl-8_kali.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_kl_8_kali_zip_20261218.zip
+TITLE: kl-8_kali.zip
+
+ZIP archive with 1 entries:
+  kl-8_kali.txt (2054 bytes)
+
+--- Preview: kl-8_kali.txt ---
+                          BattleMech Technical Readout
+
+KL-8 Kali
+
+Mass: 65 tons
+Chassis: Standard
+Power Plant: VOX 325
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Future Wars #26
+
+Type: KL-8 Kali
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 65
+
+Equipment                                                Mass
+Internal Structure:                                       6.5
+Engine:               325                                23.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            19                                 9
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         176                                11.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                8
+   Center Torso:            21               28
+   Center Torso (Rear):                       6
+   R/L Torso:               15               21
+   R/L Torso (Rear):                          6
+   R/L Arm:                 10               18
+   R/L Leg:                 15               22
+
+  BV : 1136   Cost : 6051762
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                   H         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  RL         1        3       1.0
+Medium Laser                  LL         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS LL1 RL1 RT1 LT1 LT1 LT1 
+ 
+*** END
+
+

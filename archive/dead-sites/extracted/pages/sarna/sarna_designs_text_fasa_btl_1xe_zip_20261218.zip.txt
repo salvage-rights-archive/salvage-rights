@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/btl-1xe.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_btl_1xe_zip_20261218.zip
+TITLE: btl-1xe.zip
+
+ZIP archive with 1 entries:
+  btl-1xe.txt (1730 bytes)
+
+--- Preview: btl-1xe.txt ---
+______BTL-1XE______________________________BATTLE_AXE___________________
+
+
+
+TONNAGE:							100
+
+INTERNAL STRUCTURE:						10.0
+
+ENGINE:				400 XL				26.25
+
+	WALKING MP:	4(5)
+	RUNNING MP:	6(8)
+	JUMPING MP:	0
+
+HEAT SINKS:			13(26)				 3.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			304				19.0
+	
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		31		46/15
+	Rt/Lt TORSO		21		30/11
+	Rt/Lt ARM		17		34
+	Rt/Lt LEG		21		42
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Hatchet				RA		7		 7.0
+Hatchet				LA		7		 7.0	
+ER Large Laser			RT		2		 5.0
+4 * Medium Laser		RT		4		 4.0
+Small Laser			RT		1		 0.5
+ER Large Laser			LT		2		 5.0
+4 * Medium Laser		LT		4		 4.0
+Small Laser			LT		1		 0.5
+Gaurdian ECM			CT		2		 1.5
+TS Myomer			RT		1		 0.0
+TS Myomer			LT		1		 0.0
+TS Myomer			RL		2		 0.0
+TS Myomer			LL		2		 0.0
+
+
+******* The duel hatchet rule is not an official rule but was verbally 
+	aproved by a FASA representitive a few years ago.  I am rather a 
+	bit behind the times right now so an official rulling may have 
+	been rendered by now that makes everything I am about to say
+ 	pointless...  The rule I have been using was that because a mech 
+	only requires 1 hand for a hatchet, 2 attacks are possible if the 
+	mech has a hatchet in each hand.  Just like punching.  So yes,  
+	when heated up this mech can deliver 2 40 point hatchets with the
+	entire 40 points from each going to 1 location! (100/5=20*2=40)
+	Let me know if ANYONE can find a mech that can take THAT! With
+        the extra movement points that the TS Myomer grants ,this sucker WILL
+	close with you before you can nail it.  Enjoy, and fear, this MONSTER!
+	I do.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

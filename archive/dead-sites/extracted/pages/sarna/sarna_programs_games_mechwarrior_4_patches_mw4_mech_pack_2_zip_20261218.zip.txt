@@ -1,0 +1,122 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/patches/mw4_mech_pack_2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_patches_mw4_mech_pack_2_zip_20261218.zip
+TITLE: mw4_mech_pack_2.zip
+
+ZIP archive with 3 entries:
+  MW4 Vengeance Variants.zip (50826 bytes)
+  MW4 Black Knight Variants.zip (57789 bytes)
+  readme.txt (5456 bytes)
+
+--- Preview: readme.txt ---
+BattleTech Mech Variants Pack 2 for MechWarrior 4, by RaptorRage          9/28/02
+---------------------------------------------------------------------------------
+
+Installation:
+
+To install, simply unzip or highlight and drag the .mw4 files to the 
+resource/variants subdirectory (for the Vengeance compatible variants) or the 
+resource/variantsx subdirectory (for the Black Knight compatible variants) in 
+your main MechWarrior 4 directory.
+
+Be sure to place the proper variants in the correct subdirectories as noted 
+above. Variants created in the Vengeance Mech Lab will not work properly in 
+Black Knight, and vice versa.
+
+---------------------------------------------------------------------------------
+
+Notes for Version 2:
+
+This is the update to the previous BattleTech Mech Variants Pack. This version 
+includes compatible variants for both Vengeance with the Inner Sphere and Clan 
+Mech Paks, as well as Black Knight with the Inner Sphere and Clan Mech Paks. 
+
+There are now 29 Vengeance compatible and 34 Black Knight compatible variants.
+
+The 21 variants that were included in the original BattleTech Mech Variants Pack 
+for Vengeance have been updated for this version. Some tweaking to the weapons 
+and armor have occurred for a few of the Mechs. The new variants can be 
+distinguished from the originals by the year date that denotes the Technology 
+Base of each Mech.
+
+---------------------------------------------------------------------------------
+
+Description:
+
+These variants recreate the Mechs published in the various BattleTech Technical 
+Readouts and Record Sheets publications for the BattleTech RPG:
+
+-Technical Readouts 2750, 3025, 3050, 3055, 3058, 3060, and 3067
+-Record Sheets 3025, 3050, 3055 & 3058, 3060, Upgrades/3062, and 3067
+
+The Inner Sphere Mechs are the most common configurations that are described in 
+the text of the various Technical Readouts. The Clan Mechs are the Primary 
+configurations (PRIME). Each Mech is listed by their particular model number 
+followed by the year they were introduced.
+
+I have modified the new Mechs introduced in MW4 to reflect the statistics found 
+in the Technical Readout: 3067 and Record Sheets: Upgrades. They are included 
+here for completeness.
+
+Each Mech has been restricted to its technology base. Inner Sphere Mechs use 
+only Inner Sphere weapons, even if in the publications they use ER or Streak 
+technology of the Star League era. Clan Mechs use their respective weapons. 
+
+The types of weapons and their mounted locations reflect the statistics found 
+in the various BattleTech Record Sheets. The speed of each Mech was set to most
+closely match the Running Movement Points of the BattleTech versions. Due to 
+the unique weapon slot system used in MW4, there are a few instances where the 
+weapon locations don't match up with the BattleTech variants. There are also a 
+few instances where there was no available slot for a particular weapon type.
+In those cases the weapon was omitted rather than replaced with a weapon that 
+would fit that slot but was not part of the BattleTech Mech version.
+
+Since the armor system of MechWarrior 4 uses a different point distribution 
+than previous MechWarrior games and the BattleTech RPG, for the sake of 
+simplicity I used maximum Ferro Fibrous armor, rather than computing the 
+proportion of BattleTech armor to MechWarrior 4 armor. This also helped use up 
+the extra tonnage that would otherwise be wasted in the MW4 game.
+
+To recreate the Mechs as accurately as possible using the available tonnage and 
+unique slot system of MW4, I installed the weapons and equipment first, then 
+adjusted the engine rating, then used the extra tonnage to maximize the armor.
+Any remaining tonnage went into additional heat sinks.
+
+These designs should be suitable for tournaments, team games, online roleplay,
+or any regular multiplayer mode. These designs are particularly suitable for
+Clan VS. Inner Sphere games that use restricted technology base weapons.
+
+Have fun seeing how effective the published variants designed for the RPG might 
+behave in the MW4 environment. You might be surprised how well some of these 
+stock BattleTech configurations can perform in MW4 multiplayer.
+
+---------------------------------------------------------------------------------
+
+Future versions:
+
+When MechWarrior 4: Mercenaries is released this November I will be creating a 
+new set of BattleTech variants to include the 10 new Mechs as well as the 34 
+original Mechs. That third pack will not include the Vengeance and Black Knight 
+compatible variants from this pack, since Mercenaries will be a standalone title 
+which can also use the Clan and Inner Sphere Mech Paks. Some BattleTech variants 
+will also make use of the new weapons that will be introduced in Mercenaries.
+
+If it is requested I can create other BattleTech variants beyond the single Inner 
+Sphere and Clan PRIME configurations. There are currently about 211 officially 
+published BattleTech variants for the 44 available MW4 Mechs to choose from.
+
+---------------------------------------------------------------------------------
+
+Contact:
+
+RaptorRage
+raptor@mn.rr.com
+
+Previously submitted designs to www.mechwarriorcenter.com
+
+Raven: Alseides
+Daishi: Railgunner
+Daishi: Revenant
+Loki: Lightspeed
+Uller: Velociraptor
+BattleTech Mech Variants Pack (Vengeance Only)

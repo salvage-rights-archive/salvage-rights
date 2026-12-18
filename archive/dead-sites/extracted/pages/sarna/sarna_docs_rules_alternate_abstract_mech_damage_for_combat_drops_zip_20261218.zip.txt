@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/abstract_mech_damage_for_combat_drops.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_abstract_mech_damage_for_combat_drops_zip_20261218.zip
+TITLE: abstract_mech_damage_for_combat_drops.zip
+
+ZIP archive with 1 entries:
+  abstract_mech_damage_for_combat_drops.txt (1429 bytes)
+
+--- Preview: abstract_mech_damage_for_combat_drops.txt ---
+Abstract 'Mech Damage for Combat Drops
+
+By Mike Jacobs
+bluetiger@gargamel.ptw.com
+
+Beta Version
+
+This is for those who want to do an Aerospace opposed 'Mech drop without having to muck about with the Aerospace rules.  First, roll 1d6 for each 'Mech in the Combat drop and add the Damage Done? and Unit Level modifiers from the Modifier Table. On a result of less than or equal to 3 the 'Mech receives damage, on a 4 or greater the 'Mech takes no damage.  If the 'Mech takes damage use the formula and the Damage Modifier column on the Modifer Table below to calculate the total damage taken (round fractions up):  
+Damage = (1d6/2) * Damage Modifier
+Modifier Table  Areospace Strength        Damage Done?  Unit Level  Damage Modifier 
+	Light (2 Lances or less)       +1       Green   +1        5
+	Medium (1-2 Companies)         +0       Regular +0       10 
+	Heavy (3-5 Companies)          -2       Veteran -1       15 
+	Very Heavy ( >5 Companies)     -4       Elite   -2       20  
+
+Damage is treated like standard LRM damage.  If the Attacking force has its own Aerospace forces assume that 1 Attacker fighter will keep 1 Defender fighter from attacking the dropping 'Mechs.  Use any remaining Defender fighters as the force that attacks the dropping 'Mechs.
+
+Note:  This system was made using the KISS principle and has not yet been tested.  If anyone uses this I'd like some feedback as to how it worked out.

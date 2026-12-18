@@ -1,0 +1,95 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/dgr-01_dugger.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_dgr_01_dugger_zip_20261218.zip
+TITLE: dgr-01_dugger.zip
+
+ZIP archive with 1 entries:
+  dgr-01_dugger.txt (3127 bytes)
+
+--- Preview: dgr-01_dugger.txt ---
+                          BattleMech Technical Readout
+
+DGR-01 Dugger
+
+Mass: 45 tons
+Chassis: Standard
+Power Plant: VOX 225
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 150 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Kobukya Heavy Industries
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 4
+Mecha Press #10
+Adapted from mecha in Walker Machine Xabungel.
+Variants A and B only; no Primary.
+Armor Factor 1 point over allocated armor tonnage.
+
+Type: DGR-01 Dugger
+Technology Base: Inner Sphere Level 2 Omni Custom
+Tonnage: 45
+
+Equipment                                                Mass
+Internal Structure:                                       4.5
+Engine:               225                                10.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            10                                 0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         152                                 9.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            14               20
+   Center Torso (Rear):                       8
+   R/L Torso:               11               16
+   R/L Torso (Rear):                          6
+   R/L Arm:                  7               14
+   R/L Leg:                 11               22
+
+Fixed Configuration
+  BV : 771   Cost : 4576925
+Weapons and Ammo          Location   Critical   Heat     Mass
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+Target Acquisition Gear       RT         1        0       1.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS H1 
+ 
+Alternate Configuration A
+  BV : 982   Cost : 5338175
+Weapons and Ammo          Location   Critical   Heat     Mass
+Beagle Active Probe           LT         2        0       1.5
+Large Laser                   LA         2        8       5.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+Alternate Configuration B
+  BV : 962   Cost : 5374425
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Pulse Laser            LA         1        4       2.0
+Medium Pulse Laser            LA         1        4       2.0
+Medium Pulse Laser            LA         1        4       2.0
+Medium Pulse Laser            LA         1        4       2.0
+Guardian ECM Suite            LT         2        0       1.5
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

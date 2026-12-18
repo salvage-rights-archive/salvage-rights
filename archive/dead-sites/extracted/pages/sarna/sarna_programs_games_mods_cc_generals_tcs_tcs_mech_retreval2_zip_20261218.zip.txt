@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/tcs_mech_retreval2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_tcs_mech_retreval2_zip_20261218.zip
+TITLE: tcs_mech_retreval2.zip
+
+ZIP archive with 3 entries:
+  Mech Retreval2/Mech Retreval2.map (342660 bytes)
+  Mech Retreval2/Mech Retreval2.tga (65580 bytes)
+  Mech Retreval2/ (0 bytes)

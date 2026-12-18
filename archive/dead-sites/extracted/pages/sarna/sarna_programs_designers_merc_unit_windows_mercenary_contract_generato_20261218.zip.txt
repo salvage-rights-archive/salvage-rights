@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/merc_unit/windows/mercenary_contract_generator_3_2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_merc_unit_windows_mercenary_contract_generato_20261218.zip
+TITLE: mercenary_contract_generator_3_2.zip
+
+ZIP archive with 3 entries:
+  Merc.exe (405504 bytes)
+  MERC.CNT (745 bytes)
+  MERC.HLP (21150 bytes)

@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/needs.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_needs_zip_20261218.zip
+TITLE: needs.zip
+
+ZIP archive with 1 entries:
+  needs.txt (3214 bytes)
+
+--- Preview: needs.txt ---
+NOTE: MechList will take submissions in any form - text, mech designer
+program files (MechWorks, MEP, BMD, TDB, etc.), whatever you have.
+Send all submissions, corrections, and comments to lethe99@hotmail.com
+
+Mech                                          Tons  Source
+BNC-3MA Banshee (2ppc, 1sl, 18 shs, 4/6)      95    ?
+LCT-3ML Locust                                20    ?
+AS8-K Atlas (non-XL, 3050 era)                100   ?
+FLE-5A Flea (mounts 1 ERLL, no arm act.)            ?
+Mantis LAM                                          ?
+MIT-5A (1 MPL in RT, no arm act.)                   ?
+STG-94D Stinger                               20    Arena of Doom (1994 convention event)
+PNT-94D Panther                               35    Arena of Doom (1994 convention event)
+BJ-94D Blackjack                              45    Arena of Doom (1994 convention event)
+PXH-94D Phoenix Hawk                          45    Arena of Doom (1994 convention event)
+HBK-94D Hunchback                             50    Arena of Doom (1994 convention event)
+TBT-94D Trebuchet                             50    Arena of Doom (1994 convention event)
+GRF-94X Griffin                               55    Arena of Doom (1994 convention event)
+SHD-94D Shadow Hawk                           55    Arena of Doom (1994 convention event)
+WVR-94D Wolverine                             55    Arena of Doom (1994 convention event)
+RFL-94X Rifleman                              60    Arena of Doom (1994 convention event)
+CPLT-94D Catapult                             65    Arena of Doom (1994 convention event)
+CRD-94D Crusader                              65    Arena of Doom (1994 convention event)
+TDR-94X Thunderbolt                           65    Arena of Doom (1994 convention event)
+ARC-94D Archer                                70    Arena of Doom (1994 convention event)
+WHM-94X Warhammer                             70    Arena of Doom (1994 convention event)
+BLR-94D Battlemaster                          85    Arena of Doom (1994 convention event)
+AS7-94D Atlas                                 100   Arena of Doom (1994 convention event)
+MAD-94D Marauder II                           100   Arena of Doom (1994 convention event)
+MadCat variants                               75    Australian Realms 8
+MAD-3RL Marauding Dragon                      75    Australian Realms 9
+NGT-4R Nightmare                              80    ComStar Intelligence Report 1/3027
+SHD-1R Shadowhawk                                   FASA (3025 Dragon fluff text)
+Lupus                                               FASA (FM:Cru. Cl. Hellfire fluff)
+Atlas II                                            FASA (Starleague Sourcebook fluff)
+Wolverine II                                        FASA (Starleague Sourcebook fluff)
+Woodsman                                            FASA (TR3055 Naga omni fluff)
+Shadowhawk-P                                        FASA (Unknown fluff text)
+BUE-01D Bullseye                                    Future Wars 41
+DRB-4XT Drillbit                                    Future Wars 41
+MGR-7C Meatgrinder                                  Future Wars 41
+MAD-2D Mauradette                                   Future Wars 41
+

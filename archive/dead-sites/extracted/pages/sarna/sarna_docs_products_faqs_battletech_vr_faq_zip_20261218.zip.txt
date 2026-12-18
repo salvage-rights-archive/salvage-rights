@@ -1,0 +1,227 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/faqs/battletech_vr_faq.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_faqs_battletech_vr_faq_zip_20261218.zip
+TITLE: battletech_vr_faq.zip
+
+ZIP archive with 1 entries:
+  battletech_vr_faq.txt (27374 bytes)
+
+--- Preview: battletech_vr_faq.txt ---
+
+
+        well, here it is. we also have a mailing list, for info on
+that send email to btech-request@world.std.com; and now without
+further ado...
+
+
+BattleTech VR FAQ
+by Norman "Beaver-1" Choe and Charlotte "Freya" Henkle
+
+Version 3.0 as of 2.12.95
+
+Comments to n-choe@uchicago.edu, c-henkle@uchicago.edu
+
+        NOTE: Neither Norman Choe nor Charlotte Henkle are official
+spokes-people for the firms FASA, Inc., Virtual World Entertainment,
+Inc., nor for the University of Chicago. Or anyone else you can name.
+        This work is freely distributable as long as it is kept
+intact. However, it is NOT in the public domain. Copyright 1995
+Norman Choe and Charlotte Henkle. All rights reserved.
+        Virtual World, Virtual Geographic League, Red Planet are
+trademarks of Virtual World Entertainment, Inc. BattleTech is a
+registered trademark of the FASA Corporation.
+
+---------------------------------------------------------------------
+
+**Table of Contents**
+
+Disclaimer
+Glossary
+Index
+Basic Information
+Strategy and Tactics
+Contacting others
+Appendices:
+        A. Mech list
+        B. More tips, and heat setups
+        C. FAQ Version History
+
+---------------------------------------------------------------------
+
+
+**Glossary of Terms**
+
+aka             "also known as"
+BattleTech      May refer to either the RPG or to the VR game.
+                aka btech
+BattleMech      refers to the vehicles used. aka mech
+BTC             BattleTech Center
+RPG             Role Playing Game; uses dice and such to
+                simulate combat.
+Virtual Reality a simulated environment in which a persons actions
+                may affect the environment around him. aka VR
+Macintosh       A kind of computer from Apple Computer Inc. aka mac
+FASA            makers of the BattleTech RPG
+VWC, VWS        Virtual World Center, Virtual World Site
+VWE             Virtual World Entertainment, Inc.
+
+---------------------------------------------------------------------
+
+**Index**
+
+The Basics:
+
+  1. What is BattleTech? (RPG)
+  2. What is BattleTech (VR)
+  3. Who started BattleTech VR?
+  4. Where can I play BattleTech?
+  5. How much does it cost and how long does it last?
+  6. What does a pod look like? How does it work?
+  7. What kind of 'mechs do they have?
+  7. What happens when I first go to a BattleTech Center?
+  8. What's Red Planet?
+  9. Won't I get slaughtered? I've only played xx times!
+  10. What is splash damage?  What is collision damage?
+  11  What's heat?
+  12. How do I avoid heat problems? What do I do?
+  13. What happens when I die?
+  14. How do I KILL others?
+  15. What if I don't want to fire all my weapons at once?
+  16. What's the best mech?
+  17. Can I play teams?
+  18. What are the pedals for?
+  19. What are the different conditions?
+  20. How do I see at night or in fog?
+  21. OK, so what are all the OTHER buttons on the panel for?
+  22. What kind of computer does VWE use?
+
+Tactics and Suggestions:
+
+  1. How can I get better?
+  2. I've heard people talk about spinning. What is that?
+  3. How do I set up the....
+  4. What about indirect fire?  How does that work?
+
+Contacts:
+
+  1. Wow this is cool, how do I start my own?
+  2. How do I contact VWE online?
+  3. How do I contact FASA?
+  4. Are there any World Wide Web sites?
+  5. Is there an online-service with info?
+  6. What about a mailing list?
+  7. What about an FTP site?
+
+Appendix A: Mech specifics and heat setups
+Appendix B: Optimum Heat Setups
+Appendix C: FAQ version history
+
+---------------------------------------------------------------------
+
+
+Basics:
+
+1. What is BattleTech? (RPG)
+        BattleTech is a RPG system put forth by FASA Corp. of
+Chicago. Its storyline involves futuristic battles fought in giant
+walking tanks referred to as "BattleMechs", or "mechs" for short.
+BattleTech is really too complicated to discuss fully here, but it
+is the basis for the btech vr game.
+
+2. What is BattleTech (VR)
+        At a number of sites around the US and Japan at present,
+there are places where you can sit in a cockpit and experience a
+virtual-reality simulation based on the BattleTech board game against
+other players. There are never any computer-generated opponents- for
+this reason, each battle has its own flavor, and no two games are
+ever the same.
+
+3. Who started BattleTech VR?
+        FASA opened the first BattleTech Center in Chicago near its
+corporate headquarters in 1990. Since then, a new company, Virtual
+World Entertainment, Inc. has been running the centers, including the
+original BattleTech Center. The two big names behind VWE are Jordan
+Weisman and Ross Babcock.
+
+4. Where can I play BattleTech?
+        From here on, all mention of BattleTech is the VR game. In
+addition to the original Chicago site there are (or soon will be)
+centers in the US, Japan and Australia.
+
+Thanks to "kim.exe" for the Japanese info.
+
+Working sites:
+
+Chicago, IL (16)        Tokyo, JP
+Dallas, TX  (24)                Dr. Jeekhan's (16)
+Houston, TX (8)                 Rongo Rongo (16)
+San Diego, CA (24)              Nishi-OgiKugo (8)
+Walnut Creek, CA (24)           Akihabara (8)
+Las Vegas, NV  (32)     Osaka (8)               
+Pasadena, CA (24)       Miyazaki (8)    
+
+
+Proposed sites:
+
+Atlanta, GA             London, GB
+Philadelphia, PA        Sydney, AU
+Costa Mesa, CA          Kyoto, JP
+Denver, CO              Montreal, CN
+Indianapolis, IN
+
+
+Notes:
+        1.There was a Boston-area site slated for May 95 but it has
+        been postponed indefinitely at this time.
+        2. Houston's status as a BattleTech Outpost is unclear at
+        this time.
+        3. As with all computer-related projects, things may be
+        behind schedule, or may be delayed.
+
+US site address:
+        
+        Chicago                                 Walnut Creek
+North Pier Festival Market              1375 N. Main St.
+435 E. Illinois St. #334                Walnut Creek, CA  94596
+Chicago, IL  60611                      (510) 988-0700
+(312) 836-5977
+
+        San Diego                               Dallas
+7510 Hazard Center Dr. #211             9330 N. Central Expressway #105
+San Diego, CA  92108                    Dallas, TX  75231
+                                        (214) 265-9664
+
+        Las Vegas                               Pasadena
+3053 Las Vegas Blvd. So. #11            One Colorado
+Las Vegas, NV  89109                    35 Hugus Alley, Suite 200
+(702) 369-3583                          Pasadena, CA  91103
+                                        (818) 577-9896
+
+        Houston                                 Atlanta
+BattleTech Outpost                      Virtual World Outpost
+730 Memorial City Shopping Ctr.         2215 Dave & Busters Dr.
+Houston, TX  77024                      Marietta, GA  30067
+(713) 827-0381                          (404) 951-5554
+
+
+
+5. How much does it cost and how long does it last?
+        At US sites except for Houston, the costs are structured as
+follows:
+        Monday-Friday 11am-5pm $7
+        Monday-Thursday 5pm-11pm $8
+        Fri 5pm-1am, Sat 11am-1am, Sunday 11am-11pm $9
+        One-time membership processing fee $1
+
+        This is for a ten-minute training session including watching
+a videotape, ten-minute game, and a five-minute mission review. Again,
+in Houston, game length and cost may differ. See blurb above.
+
+6. What does a pod look like? How does it work?
+        There are currently two different styles of pods being used
+at VWE sites:  2.5 and 3.0.  Both the 2.5 and 3.0 pods are
+roughly eight feet long and five feet tall. The main visible difference
+is that the 2.5 contain a swivel seat with a sliding adjuster, whereas
+in the 3.0's the seat only slides forward and back. In both cockpits,
+the throttle control is on the left arm rest of the seat and a joystick
+is on the right hand arm rest

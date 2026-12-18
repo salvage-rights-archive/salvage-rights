@@ -1,0 +1,366 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mechwarrior/windows/warrior-source-1.5.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mechwarrior_windows_warrior_source_1_5_zip_20261218.zip
+TITLE: warrior-source-1.5.zip
+
+ZIP archive with 36 entries:
+  frmSkillPackage.frm (17037 bytes)
+  ismosfos.dat (2494 bytes)
+  ispack.dat (1422 bytes)
+  planets.dat (44737 bytes)
+  skills.dat (1434 bytes)
+  weapons.dat (3002 bytes)
+  Vsview.ocx (169984 bytes)
+  Changes.txt (3878 bytes)
+  license.txt (18949 bytes)
+  readme.txt (1058 bytes)
+  About Dialog.frx (17717 bytes)
+  ASSIGNPR.FRX (71 bytes)
+  frmMain.frx (1090 bytes)
+  frmPackage.frx (1090 bytes)
+  frmPickReq.frx (1090 bytes)
+  frmPlanetList.frx (1090 bytes)
+  frmPrintPreview.frx (1173 bytes)
+  frmSkillPackage.frx (124 bytes)
+  frmSkills.frx (1090 bytes)
+  frmSplash.frx (16639 bytes)
+  frmWarrior1.frx (2193 bytes)
+  About Dialog.frm (10421 bytes)
+  frmMain.frm (19729 bytes)
+  frmPackage.frm (6919 bytes)
+  frmPickReq.frm (2627 bytes)
+  frmPlanetList.frm (1861 bytes)
+  frmPrintPreview.frm (16577 bytes)
+  equipt.dat (4032 bytes)
+  frmSkills.frm (1748 bytes)
+  frmSplash.frm (5798 bytes)
+  frmWarrior1.frm (257051 bytes)
+  Module1.bas (3619 bytes)
+  modWindow.bas (15679 bytes)
+  Warrior.vbp (1197 bytes)
+  Warrior.vbw (591 bytes)
+  frmPrintPreview.log (90 bytes)
+
+--- Preview: ismosfos.dat ---
+;Here is the general data file for MOS and FOS's for any
+;Inner Sphere warrior.  You may modify this as you choose.  Any
+;lines with a ; at the beginning are ignored.  Here's the data
+;structure:
+;
+;"Start <name>"
+;"<number of fields required>"          ;if 0, all are required
+;"Required"				;starts required list
+;"<required skill>"			;first skill req'd
+;"<required skill>"
+;"<required skill>"			;ect...
+;"Electives"				;Any skills optional
+;"<elective skill>"			;first elective skill
+;"<elective skill>"
+;"<elective skill>"			;ect..
+;"End"
+;If you edit this file and ever want to replace it with the backup, 
+;copy ismosfos.bak onto this file.
+
+"Start Aerospace Pilot MOS"
+"0"
+"Required"
+"Gunnery/Aerospace"
+"Piloting/Aerospace"
+"Electives"
+"Technician/Aerospace"
+"End"
+
+"Start BattleMech Pilot MOS"
+"0"
+"Required"
+"Gunnery/BattleMech"
+"Piloting/BattleMech"
+"Electives"
+"Technician/BattleMech"
+"End"
+
+"Start Calvary MOS"
+"0"
+"Required"
+"Drive"
+"Gunnery/Conventional"
+"Electives"
+"Gunnery/Artillery"
+"Technician/Mechanic"
+"Jump Pack"
+"End"
+
+"Start Infantry MOS"
+"0"
+"Required"
+"Unarmed Combat"
+"Support Weapons"
+"Electives"
+"Drive"
+"Gunnery/Artillery"
+"End"
+
+"Start Specialist (Recon) MOS"
+"2"
+"Required"
+"Demolitions"
+"Perception"
+"Security Systems"
+"Stealth"
+"Tracking"
+"Electives"
+"Disguise"
+"Escape Artist"
+"Interrogation"
+"End"
+
+"Start Specialist (Tech) MOS"
+"2"
+"Required"
+"Communications"
+"Computer"
+"Engineering"
+"Security Systems"
+"Technician"
+"Electives"
+"Cryptography"
+"Scrounge"
+"Tinker"
+"End"
+
+"Start Leadership Training"
+"0"
+"Required"
+"Bureaucracy"
+"Leadership"
+"Electives"
+"Protocol"
+"Strategy"
+"Tactics"
+"Training"
+"End"
+
+"Start Military Science"
+"0"
+"Required"
+"Strategy"
+"Tactics"
+"Electives"
+"Special Interest"
+"Militry History"
+"End"
+
+"Start Armored Infantry MOS"
+"0"
+"Required"
+"Gunnery/Battlesuit"
+"Piloting/Battlesuit"
+"Electives"
+"Demolitions"
+"Technician/Battlesuit"
+"End"
+
+"Start Dropship Pilot MOS"
+"0"
+"Required"
+"Piloting/Spacecraft"
+"Zero-G Operations"
+"Electives"
+"Communications/Conventional"
+"Computer"
+"Gunnery/Spacecraft"
+"End"
+
+"Start Marine MOS"
+"0"
+"Required"
+"Gunnery/Spacecraft"
+"Zero-G Operations"
+"Electives"
+"Demolitions"
+"Support Weapons"
+"End"
+
+"Start Jumpship Pilot MOS"
+"0"
+"Required"
+"Computer"
+"Navigation"
+"Electives"
+"Gunnery/Spacecraft"
+"Leadership"
+"Piloting/Spacecraft"
+"Strategy"
+"End"
+
+
+--- Preview: ispack.dat ---
+;Here is the data file for Inner Sphere Packages for any 
+;Inner Sphere warrior.  You may modify this as you choose.  Any
+;lines with a ; at the beginning are ignored.  Here's the data
+;structure:
+;
+;"Start <name>"
+;"<cost>"          			;cost for package
+;"<name #1>"				;USE THE EXACT NAME AS IN THE ismosfos.dat FILE
+;"<level #1>"				;level as above skill
+;"<name #2>"				
+;"<level #2>"				;etc
+;"End"
+;If you edit this file and ever want to replace it with the backup, 
+;copy ispack.bak onto this file.
+"Start Calvary Package"
+"13"
+"Drive/Ground"
+"2"
+"Gunnery/Artillery"
+"1"
+"Gunnery/Conventional"
+"2"
+"Small Arms"
+"2"
+"Survival"
+"1"
+"Technician/Mechanic"
+"1"
+"Unarmed Combat"
+"2"
+"End"
+"Start Guerilla Fighter Package"
+"19"
+"Blade"
+"1"
+"Demolitions"
+"1"
+"Disguise"
+"1"
+"Impersonation"
+"1"
+"Medtech"
+"1"
+"Perception"
+"2"
+"Scrounge"
+"1"
+"Security Systems"
+"1"
+"Small Arms"
+"2"
+"Stealth"
+"2"
+"Survival"
+"2"
+"Tracking"
+"1"
+"Unarmed Combat"
+"2"
+"End"
+"Start Infantry Package"
+"15"
+"Blade"
+"1"
+"Drive/Ground"
+"1"
+"Medtech"
+"1"
+"Quickdraw"
+"1"
+"Small Arms"
+"3"
+"Stealth"
+"2"
+"Support Weapons"
+"1"
+"Survival"
+"1"
+"Unarmed Combat"
+"2"
+"End"
+"Start MechWarrior Package"
+"13"
+"Gunnery/BattleMech"
+"2"
+"Leadership"
+"1"
+"Piloting/BattleMech"
+"2"
+"Small Arms"
+"2"
+"Survival"
+"1"
+"Technician/BattleMech"
+"1"
+"Unarmed Combat"
+"2"
+"End"
+
+
+--- Preview: skills.dat ---
+"Acrobatics","A"
+"Administration","M"
+"Alternate Identity","M"
+"Appraisal","M"
+"Archery","A"
+"Blade","A"
+"Bureaucracy","S"
+"Career Skills","M"
+"Climbing","A"
+"Communications/Conventional","M"
+"Communications/Hyperpulse Generator","M"
+"Computer","M"
+"Cryptography","M"
+"Demolitions","M"
+"Disguise","M"
+"Drive/Ground","P"
+"Drive/Naval","P"
+"Engineering","M"
+"Escape Artist","P"
+"Forgery","Mental"
+"Gambling","M"
+"Gunnery/Aerospace","P"
+"Gunnery/Artillery","P"
+"Gunnery/BattleMech","P"
+"Gunnery/BattleSuit","P"
+"Gunnery/Conventional","P"
+"Gunnery/Spacecraft","P"
+"Impersonation","S"
+"Interrogation","S"
+"Jump Pack","A"
+"Leadership","S"
+"Medtech","M"
+"Navigation","M"
+"Negotiation","S"
+"Perception","M"
+"Piloting/Aerospace","P"
+"Piloting/BattleMech","P"
+"Piloting/Battlesuit","A"
+"Piloting/Spacecraft","P"
+"Protocol","S"
+"Quickdraw","P"
+"Riding","A"
+"Running","A"
+"Scrounge","S"
+"Security Systems","M"
+"Seduction","S"
+"Small Arms","P"
+"Special Interest","M"
+"Stealth","P"
+"Strategy","M"
+"Streetwise","S"
+"Support Weapons","P"
+"Survival","M"
+"Swimming","A"
+"Tactics","M"
+"Technician/Aerospace","M"
+"Technician/BattleMech","M"
+"Technician/Battlesuit","M"
+"Technician/Electronics","M"
+"Technician/Mechanic","M"
+"Technician/Spacecraft","M"
+"Technician/Weapons","M"
+"Throwing Weapons","M"
+"Tinker","M"
+"Tracking","M"
+"Training","S"
+"Unarmed Combat","A"
+"Zero-G Operations","P"

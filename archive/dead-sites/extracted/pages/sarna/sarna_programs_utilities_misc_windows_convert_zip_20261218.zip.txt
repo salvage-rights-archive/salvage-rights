@@ -1,0 +1,131 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/windows/convert.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_windows_convert_zip_20261218.zip
+TITLE: convert.zip
+
+ZIP archive with 11 entries:
+  crud.pcx (42576 bytes)
+  nums.txt (74 bytes)
+  SYSTEM32.PAS (1420 bytes)
+  WINCRT.PAS (2632 bytes)
+  WINDOS.INC (1981 bytes)
+  WINDOS.PAS (4440 bytes)
+  convert.txt (2827 bytes)
+  CONVERT.dpr (5969 bytes)
+  CONVERT.exe (17408 bytes)
+  test.bat (38 bytes)
+  final.pcx (65272 bytes)
+
+--- Preview: nums.txt ---
+34
+17
+32
+21
+47
+31
+32
+21
+34
+17
+42
+21
+42
+21
+9
+3
+10
+15
+10
+
+
+--- Preview: convert.txt ---
+CONVERT.DPR
+
+Jason M. Knight - Paladin Systems North
+deathshadow60@hotmail.com
+June 2000
+
+Delphi Pascal Program to convert a specially encoded .PCX file
+of a Battletech damage chart to one with the proper number of
+damage circles.
+
+Usage:CONVERT.EXE
+
+CONVERT %1.pcx %2.pcx %3.txt
+  where
+    %1 is the infile (ex: crud.pcx)
+    %2 is the outfile (ex: final.pcx)
+    %3 is a textfile of armor box numbers, one number per line. (ex :nums.txt)
+
+OR
+
+CONVERT %1.pcx %2.pcx %3 %4 %5 %6 %7 %8 %9 %10 %11 %12 %13 %14 %15 %16
+        %17 %18 %19 %20 %21
+  where 
+    %1 is the infile (ex: crud.pcx)
+    %2 is the outfile (ex: final.pcx)
+    %3 to %21 are numerical values for armor
+
+The coding format for the infile is as follows
+
+256 Color Type 5 Zsoft PCX, Must be 800x600
+
+Palette index 0 = Black
+Palette index 1 = White
+Palette index 2 to 21 = As chart below
+
+The program scans each line of the image. If it detects a palette color
+that corresponds to an armor location, it first checks to see if there are
+still any undrawn damage boxes. If so, it sets the center point of the circle
+and then counts the number of pixels in a row of that color, which becomes
+the radius of the circle. It then draws the circle. Regardless of whether a
+circle needs to be drawn it erases all colored pixels.
+
+Example:
+
+  Before
+        +++++
+
+  Draw Circle
+
+      XXXXX
+     X     X
+    X   ++++X
+     X     X
+      XXXXX
+
+  After
+
+      XXXXX
+     X     X
+    X       X
+     X     X
+      XXXXX
+
+
+Armor/Internal values are listed in the following order.
+
+Palette   Text File   Command
+ Index   Line Number   Line        Location
+-----------------------------------------------------------------
+   2          1         %3         Left Arm Armor
+   3          2         %4         Left Arm Internal
+   4          3         %5         Left Torso Front Armor
+   5          4         %6         Left Torso Internal
+   6          5         %7         Center Torso Front Armor
+   7          6         %8         Center torso Internal
+   8          7         %9         Right Torso Front Armor
+   9          8        %10         Right Torso Internal
+  10          9        %11         Right Arm Armor
+  11         10        %12         Right Arm Internal
+  12         11        %13         Left Leg Armor
+  13         12        %14         Left Leg Internal
+  14         13        %15         Right Leg Armor
+  15         14        %16         Right Leg Internal
+  16         15        %17         Head Armor
+  17         16        %18         Head Internal
+  18         17        %19         Left Torso Rear Armor
+  19         18        %20         Center Torso Rear Armor
+  20         19        %21         Right Torso Rear Armor
+                                 
+

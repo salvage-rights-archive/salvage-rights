@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_expendable_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_expendable_v1_zi_20261218.zip
+TITLE: pa_s_expendable_v1.zip
+
+ZIP archive with 2 entries:
+  Expendable.txt (649 bytes)
+  Expendable.dpk (88045 bytes)
+
+--- Preview: Expendable.txt ---
+Author: Anger_NYC
+
+E-mail: thomaspc@ix.netcom.com	
+
+Title: They were Expendable
+
+Mission Description: Defend an office building from waves of attackers.
+
+Planet: Port Author
+
+Primary objective: Distroy all enemy and protect the building
+
+Mission settings: Small artillery: 2
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 9999999
+                  Drop limit: 260
+                  Tech. Base: Inner Sphere
+
+Author coments: This is my first mission. The resource points were hi but the the drop is 260 
+tons. 
+

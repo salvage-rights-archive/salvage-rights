@@ -1,0 +1,65 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_jfbase_v3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_jfbase_v3_zip_20261218.zip
+TITLE: c_s_jfbase_v3.zip
+
+ZIP archive with 3 entries:
+  Mech Commander/DPKs/My maps/JFBase.dpk (195535 bytes)
+  Mech Commander/JFBase.txt (1079 bytes)
+  Mech Commander/data/Missions/JFBase.txt (1343 bytes)
+
+--- Preview: Mech Commander/JFBase.txt ---
+Author: Timberwolf
+
+Date: 9/14/1999
+
+E-Mail: timberwolf_0@yahoo.com
+
+Mission Title: JFBase
+
+Description (brief): Destroy all enemy 'Mechs, Destroy Command structures, Destroy Main power, Destroy Secondary power.
+
+Planet: Cermak
+
+Mission Type: Solo
+
+Small Artillery: 1
+Large Artillery: 0
+Sensor Probes: 2
+Camera Drones: 1
+Time Limit: None
+Resource Points: 1M
+Drop Weight:  950T
+Technology Base: Clan
+
+Comments: You are to take command of a Clan Wolf Binary and assault one of the largest
+	  non-capitol bases in the Jade Falcon occupation zone.  It takes place during
+	  the refusal war.
+
+
+***NEW FOR VERSION 2***
+I relinked two of the artillery turrets, added mines to further funnel movement, rotated the mechs, and removed most of the fire support.
+(Less remarkable) I also move the allies more south so they will die easier.
+
+***NEW FOR VERSION 3***
+Changed colour scheme of Falcon & Wolf mechs to as close as i could get them to real colours (multi green would help)
+Removed 2 fuel tanks that usually killed the vultures (only in version 2).
+
+--- Preview: Mech Commander/data/Missions/JFBase.txt ---
+%fm%fc1%c****CLASSIFIED****%n
+%fs%fc5%c----------%n
+%fc6%c***Eliminate Jade Falcon Complex***%n
+%fc21. Destroy all enemy 'Mechs (40)%n2. Destroy command structures (3)%n3. Destroy main power supply%n4. Destroy secondary power supply%n%n
+%fc6FIRE SUPPORT:%n
+%fc2%t12ARTILLERY:    1 Small    0 Large%n
+%t12SENSOR PROBE:   2%n
+%t12CAMERA DRONE:    1%n%n
+%fc5%c----------%n
+%fc4The elimination of this base will tighten our grip on this sector. The base's garrison is large, you are looking at 2 trinaries, a command star, plus the local patrol. %n%nDue to the odds against you we have already send a heavy star in to soften up the area, no word yet as to how successful they were.%n%nIn a central complex there is command center, a base HQ, and a research facility.  These are priority targets.%n%nIn order to make a safe enterance into the base it is manditory that you take out the main power supplies in the area.%n%nScouts have given their locations, the main power is in the north-west mountains, the secondary power is in the forest just north of the main base.%n%nGood hunting, Star Captain.%n%n
+%fc5%c----------%n
+%fc1%fm%c**TACTICAL WARNING**%n
+%fc2%fs*Multiple assault 'Mechs make up the command star*%n%n
+%fm%fc6%c**TACTICAL NOTICE**%n
+%fs%fc2*Artillery turrets have been reported in the area*%n%n
+%fc6<<<<END DISPATCH
+

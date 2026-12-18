@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal/fasa/clan_refits.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_fasa_clan_refits_zip_20261218.zip
+TITLE: clan_refits.zip
+
+ZIP archive with 7 entries:
+  Shadow Hawk SHD-2H (C).hmp (812 bytes)
+  Rifleman RFL-3N (C).hmp (809 bytes)
+  Thunderbolt TDR-5S (C).hmp (812 bytes)
+  Archer ARC-2R (C).hmp (830 bytes)
+  Warhammer WHM-6R (C).hmp (915 bytes)
+  Marauder MAD-3R (C).hmp (830 bytes)
+  Atlas AS7-D (C).hmp (849 bytes)

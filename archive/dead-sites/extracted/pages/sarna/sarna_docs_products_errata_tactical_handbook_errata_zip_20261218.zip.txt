@@ -1,0 +1,173 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/tactical_handbook_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_tactical_handbook_errata_zip_20261218.zip
+TITLE: tactical_handbook_errata.zip
+
+ZIP archive with 1 entries:
+  tactical_handbook_errata.txt (7336 bytes)
+
+--- Preview: tactical_handbook_errata.txt ---
+
+BATTLETECH TACTICAL HANDBOOK ERRATA SHEET Version 1.0, 4/6/94	
+
+In spite of our best efforts, a number of errors made it into the Tactical 
+Handbook. We at FASA apologize for any confusion this may have caused. 
+The second printing of the book will incorporate all of the following 
+corrections and clarifications.	It is important to note that all of the 
+new weapons and equipment presented in the Tactical Handbook are for use 
+in Level Three games. In addition, most of these items are experimental, 
+and only available in limited quantities to the specific Houses and Clans 
+listed under the Availability of each item. As such, no price table was 
+included in the book. Mercenary units may attempt to acquire these items 
+from their employers, but may not buy them outright.
+
+Combat Value Tables, page 31	
+	The point value for CASE is per protected location, and 
+	only applies to Inner Sphere units. Clan CASE has no CV.	
+
+	The Missile Loader was cut from the final version of the 
+	book. Please ignore this CV listing.
+
+Power-Armor Combat Values Table, page 34	
+	There is no Clan SRM-2 battle armor unit. Reduce all Inner 
+	Sphere CVs in this table by 85 points.
+
+Example of Walking-Fire Attack, page 45	The shaded hexes represent the 
+	actual path of fire.
+
+Four-Legged Mechs, page 47	
+	The page reference in the second paragraph should read:
+		see Hull-Down Rules, p. 48.
+
+Jumping Fire, page 49	
+	The third paragraph says ÒAny unit firing on a jumping Mech 
+	adds a +1 To-Hit Modifier as well as all standard to-hit modifiers.
+	This modifier applies only to Mechs that are attacking and jumping, 
+	not all jumping Mechs.
+
+Line of Sight, page 51	
+	The example text does not match the diagram. It should read:
+		In the example chart, T marks the location of a 
+		targeted Mech standing in a Level 0 hex 
+	Also, the building plotted in the diagram is slightly taller 
+	than it should be. The top of the building should rest on the 
+	Elevation 2 line.
+
+Mech Mortars, page 54	
+	The +1 modifier for indirect fire described here is the normal 
+	modifier for that type of attack, not an additional modifier.
+	
+Missile Systems, page 56	
+	When the text refers to standard missiles, it means normal SRM 
+	or LRM launchers firing normal munitions. Therefore, the various 
+	types of missiles and targeting systems may not be combined. For 
+	example, a Streak launcher may not be Artemis IV guided, nor may 
+	it launch smoke warheads. Likewise, a normal LRM launcher may fire 
+	magnetic-pulse warheads, or it may use a heat-seeking guidance 
+	system, but not both at once.
+	
+Dead-Fire Missile, page 57	
+	Disregard the last sentence of the first paragraph under 
+	Game Notes. Hit location for DFM fire should be resolved 
+	per the normal rules.
+	
+Tandem-Charge Warhead, page 61	
+	Under Game Notes, the term SRU should be SRM. Note that missiles 
+	armed with TC warheads affect battle armor as normal SRM rounds.
+	
+Thunderbolt Launcher, page 61	
+	Because a Thunderbolt system fires a single missile, all of its 
+	damage is applied to a single location.	Anti-missile systems affect 
+	a Thunderbolt missile as though it were a flight consisting of one 
+	missile.
+	
+Claw, page 62	
+	A Mech gripped by a claw may force his opponent to let go by making 
+	a successful Piloting Skill Roll at the beginning of the Movement 
+	Phase. This roll is modified by comparing the skill of the held Mech 
+	to his opponent in the same way as for a Charging attack (see p. 32, 
+	BattleTech Compendium). A successful roll means the Mech has forced 
+	his opponent to let go.
+	
+Mechanical Jump Boosters, page 65	
+	As a result of certain technical restrictions, this item may not be 
+	installed in four-legged 
+	
+Mechs.Defensive Armaments, page 67	
+	Disregard the reference to a Clan laser anti-missile system. Also note 
+	that no unit can mount more than one type of armor.
+	
+Laser Anti-Missile System, page 68	
+	The Clan version of this item does not yet exist in the game. Though 
+	the Clans are certainly developing such an item, it has not yet been 
+	sighted in the Inner Sphere (as indicated by the listed Availability 
+	and Manufacturers, which include no Clans).
+	
+SLDF Neurohelmet, page 75	
+	This item actually reduces all Piloting Skill Roll target numbers 
+	by 1.
+	
+Weapons and Equipment Tables, pages 76-77	
+
+	The LB 2-X AC takes up 4 critical slots.	
+	The LB 5-X AC takes up 5 critical slots.	
+	Mech Mortar/1 weighs 2 tons.	
+	Mech Mortar/2 weighs 5 tons.	
+	Mech Mortar/4 weighs 7 tons.	
+	The Ultra AC/20 should have a Medium Range of 5-8 
+		and a Long Range of 9-12.
+	The Streak SRM-4 generates 3 heat.	
+	The Streak SRM-6 should generate 4 heat 
+		and take up 2 critical slots.	
+	The Mechanical Jump Boosters critical column should read +.	
+	The Command Console weighs 5 tons.	
+	The Laser Anti-Missile System weighs 1.5 tons 
+		and takes up 2 critical slots.
+	
+Solaris VII Weapons and Equipment Table, page 78	
+	Replace the table on page 78 with the following table.
+
+Type		Heat	Damage	Minimum	Delay	[0]	[+1]	[+2]	[+3]	[+4]	[+5]
+Ballistic Weapons
+Caseless AC/2	4	2	16	0	1-16	17-32	33-48	49-64	65-80	81-96
+Caseless AC/5	4	5	12	1	1-12	13-24	25-36	37-48	49-60	61-72
+Caseless AC/10	12	10	-	1	1-10	11-20	21-30	31-40	41-50	51-60
+Caseless AC/20	28	20	-	2	1-6	 7-12	13-18	19-24	25-30	31-36
+HV AC/2		4	2	12	1	1-20	21-40	41-60	61-80	81-110	111-140
+HV AC/5		12	5	-	2	1-16	17-32	33-48	49-64	65-88	89-112
+HV AC/10	28	10	-	2	1-12	13-24	25-36	37-48	49-64	65-80
+LB 2-X AC	4	2	24	1	1-20	21-40	41-56	57-72	73-92	93-112
+LB 5-X AC	4	5	16	1	1-16	17-32	33-46	47-60	61-74	75-88
+LB 20-X AC	24	20	-	3	1-8	9-16	17-22	23-28	29-34	35-40
+Mech Mortar/1	4	*	24	2	1-14	15-28	29-42	43-56	57-70	71-84
+Mech Mortar/2	8	*	24	2	1-14	15-28	29-42	43-56	57-70	71-84
+Mech Mortar/4	20	*	24	2	1-14	15-28	29-42	43-56	57-70	71-84
+Mech Mortar/8	40	*	24	2	1-14	15-28	29-42	43-56	57-70	71-84
+Ultra AC/2	4	2	12	1	1-18	19-36	37-58	59-80	81-104	105-128
+Ultra AC/10	16	10	-	2	1-14	15-28	29-42	43-56	57-70	71-84
+Ultra AC/20	40	20	-	3	1-8	9-16	17-24	25-32	33-40	41-48
+
+Missile Weapons
+ELRM-5		12	1/missile	40	2	1-24	25-48	49-68	69-88	89-120	121-152
+ELRM-10		24	1/missile	40	2	1-24	25-48	49-68	69-88	89-120	121-152
+ELRM-15		32	1/missile	40	2	1-24	25-48	49-68	69-88	89-120	121-152
+ELRM-20		40	1/missile	40	2	1-24	25-48	49-68	69-88	89-120	121-152
+LR DFM-5	8	2/missile	16	2	1-12	13-24	25-36	37-48	49-60	61-72
+LR DFM-10	16	2/missile	16	2	1-12	13-24	25-36	37-48	49-60	61-72
+LR DFM-15	20	2/missile	16	2	1-12	13-24	25-36	37-48	49-60	61-72
+LR DFM-20	24	2/missile	16	2	1-12	13-24	25-36	37-48	49-60	61-72
+SR DFM-2	8	3/missile	-	1	1-4	5-8	9-12	13-16	17-20	21-24
+SR DFM-4	12	3/missile	-	1	1-4	5-8	9-12	13-16	17-20	21-24
+SR DFM-6	16	3/missile	-	1	1-4	5-8	9-12	13-16	17-20	21-24
+Streak SRM-4	12	+		-	1	1-6	7-12	13-18	19-24	25-30	31-36
+Streak SRM-6	16	+		-	1	1-6	7-12	13-18	19-24	25-30	31-36
+Thunderbolt-5	12	5		20	2	1-12	13-24	25-36	37-48	49-60	61-72
+Thunderbolt-10	20	10		20	2	1-12	13-24	25-36	37-48	49-60	61-72
+Thunderbolt-15	28	15		20	2	1-12	13-24	25-36	37-48	49-60	61-72
+Thunderbolt-20	32	20		20	2	1-12	13-24	25-36	37-48	49-60	61-72
+
+BATTLETECH TACTICAL HANDBOOK is a Trademark of FASA Corporation. 
+Copyright  1994 FASA Corporation. All Rights Reserved.
+
+
+

@@ -1,0 +1,24 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/patches/hacks/mc_theclans.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_patches_hacks_mc_theclans_zip_20261218.zip
+TITLE: mc_theclans.zip
+
+ZIP archive with 2 entries:
+  The Clans start0.pkk (68472 bytes)
+  The Clans.txt (844 bytes)
+
+--- Preview: The Clans.txt ---
+The Clans
+
+Instructions: Rename the file 'The Clans start0.pkk' included with the zip file to
+'start0.pkk'. Make a backup of the old 'start0.pkk' first. Then copy the new file into the 
+Mechcommander folder '...\data\savegame' Run Mechcommander and have fun!
+
+What's new: Here's your chance to get a blazing fast wicked powerful Clan Omni under your
+butt. You also have the resource points to buy them and the Elite Mechwarriors to pilot them. Not to mention a full stockpile of every weapon you can think of. NOTE: Most of the Clan mechs (except for the Uller, Cougar, and Vulture) have no sprite files, and are invisible. Some mechs, like the Mad Cat, have only half a mech running around. Look for the mech's shadow to find an invisible one.
+
+
+You may edit this to your needs in Notepad.
+
+Legend Slayer
+legend_slayer@hotmail.com

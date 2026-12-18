@@ -1,0 +1,405 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar3025/mwb1src.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar3025_mwb1src_zip_20261218.zip
+TITLE: mwb1src.zip
+
+ZIP archive with 208 entries:
+  ASCII.TXT (2527 bytes)
+  LOADA.CPP (5340 bytes)
+  MECHPHAS.CPP (26502 bytes)
+  FUNCS.CPP (37250 bytes)
+  PHASES.CPP (10333 bytes)
+  DRAW.CPP (28834 bytes)
+  STRUCT.CPP (19231 bytes)
+  MACRO.CPP (88 bytes)
+  INFFUNC.CPP (39797 bytes)
+  READOPTS.CPP (25335 bytes)
+  MECHFUNC.CPP (128766 bytes)
+  AIMOVE.CPP (37154 bytes)
+  AI.CPP (8453 bytes)
+  AIWEAP.CPP (6931 bytes)
+  AIRAD.CPP (5318 bytes)
+  INIT.CPP (1626 bytes)
+  manifest.txt (3133 bytes)
+  ABOUT.TXT (2898 bytes)
+  MEC/ (0 bytes)
+  MEC/SHD-2H.MEC (267 bytes)
+  MEC/AXM-1N.MEC (293 bytes)
+  MEC/JR7-D.MEC (251 bytes)
+  MEC/BL9-KNT.MEC (360 bytes)
+  MEC/AS7-K.MEC (330 bytes)
+  MEC/WHM-6R.MEC (295 bytes)
+  MEC/HGN-732.MEC (345 bytes)
+  MEC/MAD-5S.MEC (282 bytes)
+  MEC/AWS-8Q.MEC (299 bytes)
+  MEC/CHG-1B0.MEC (72 bytes)
+  MEC/CHP-1N.MEC (248 bytes)
+  MEC/AV1-0.MEC (275 bytes)
+  MEC/KGC-001.MEC (354 bytes)
+  MEC/BAZ-1.MEC (264 bytes)
+  MEC/WRA-15D.MEC (331 bytes)
+  MEC/HELLBRIN.MEC (316 bytes)
+  MEC/TDR-5S.MEC (299 bytes)
+  MEC/PXH-1.MEC (273 bytes)
+  MEC/NOVA-PRI.MEC (358 bytes)
+  MEC/TIMBER.MEC (312 bytes)
+  MEC/SUMMONER.MEC (300 bytes)
+  MEC/SCP-1R.MEC (296 bytes)
+  MEC/STN-3L.MEC (234 bytes)
+  MEC/STG-3Z.MEC (277 bytes)
+  MEC/WSP-1A2.MEC (265 bytes)
+  MEC/RYOKEN.MEC (348 bytes)
+  MEC/LOKI.MEC (301 bytes)
+  MEC/THOR.MEC (288 bytes)
+  MEC/MADCAT.MEC (303 bytes)
+  MEC/VULTURE.MEC (256 bytes)
+  MEC/WSP-2C.MEC (260 bytes)
+  MEC/STG-3A.MEC (269 bytes)
+  MEC/STG-3R.MEC (281 bytes)
+  MEC/STG.MEC (119 bytes)
+  MEC/PHX-1X.MEC (296 bytes)
+  MEC/STG-B3C.MEC (284 bytes)
+  MEC/STG-1C.MEC (241 bytes)
+  MEC/WSP-CC.MEC (244 bytes)
+  MEC/CERBUS.MEC (324 bytes)
+  MEC/GRF-3GR.MEC (264 bytes)
+  MEC/AS7-D.MEC (302 bytes)
+  MEC/WSP-1A.MEC (268 bytes)
+  MEC/ARC-2R.MEC (262 bytes)
+  MEC/CRD-3D.MEC (276 bytes)
+  MEC/QKD-5A.MEC (299 bytes)
+  MEC/VTR-9A.MEC (292 bytes)
+  MANUAL.TXT (3421 bytes)
+  MECHLOAD.CPP (5206 bytes)
+  LOS7.CPP (11166 bytes)
+  WEAPON.DAT (25153 bytes)
+  AMMO.DAT (9117 bytes)
+  MECHSPR1.PCX (12909 bytes)
+  SPRITE2A.PCX (151851 bytes)
+  MECH7.CPP (16044 bytes)
+  Mech7.o (583611 bytes)
+  DATA1.CPP (19204 bytes)
+  WEAPDAT2.CPP (8717 bytes)
+  MECHAI.CPP (8442 bytes)
+  MECHAIWP.CPP (10919 bytes)
+  ROT2.PCX (14997 bytes)
+  OPTIONS.DAT (2592 bytes)
+  EXTRAS.CPP (279 bytes)
+  INFLOAD.CPP (2173 bytes)
+  EFFECTS.PCX (1540 bytes)
+  INFPHAS.CPP (8078 bytes)
+  ELMLOAD.CPP (2202 bytes)
+  TEMP (8084 bytes)
+  INFAI.CPP (1962 bytes)
+  INFAIWP.CPP (1440 bytes)
+  ARMLOAD.CPP (2234 bytes)
+  ELMPHAS.CPP (7902 bytes)
+  ELMFUNC.CPP (44179 bytes)
+  ELMAI.CPP (1963 bytes)
+  ELMAIWP.CPP (1442 bytes)
+  VSPEC.TXT (626 bytes)
+  VECLOAD.CPP (3734 bytes)
+  VECPHAS.CPP (7464 bytes)
+  VECFUNC.CPP (47110 bytes)
+  VECAI.CPP (1960 bytes)
+  VECAIWP.CPP (1471 bytes)
+  mw.exe (445440 bytes)
+  Makefile.win (604 bytes)
+  mw.dev (419 bytes)
+  MEPDATA.CPP (15113 bytes)
+  MEPLOAD.CPP (22990 bytes)
+  PREPROC.TXT (1609 bytes)
+  UPDATE.TXT (122 bytes)
+  HMPOLD.CPP (23620 bytes)
+  HMPLOAD.CPP (13634 bytes)
+  PARALLEL.CPP (3165 bytes)
+  DBMLOAD.CPP (14097 bytes)
+  PARFUNCS.CPP (8565 bytes)
+  MISSION.DAT (563 bytes)
+  MECH7.EXE (1427717 bytes)
+  VEC/ (0 bytes)
+  VEC/SCORPION.VEC (88 bytes)
+  VEC/HUNTER.VEC (84 bytes)
+  VEC/MANTCORE.VEC (93 bytes)
+  ELM/ (0 bytes)
+  ELM/KANAZUCH.ELM (54 bytes)
+  ELM/RAIDEN.ELM (45 bytes)
+  ELM/CAVALERF.ELM (52 bytes)
+  ELM/ELEMENT.ELM (53 bytes)
+  MAP/ (0 bytes)
+  MAP/BASIC2.MAP (584 bytes)
+  MAP/BASICP.MAP (898 bytes)
+  MAP/BASIC2.MSK (584 bytes)
+  MAP/BASIC.MSK (584 bytes)
+  MAP/BASIC.MAP (584 bytes)
+  MAP/FOREST.MAP (584 bytes)
+  MAP/VALLEY.MAP (584 bytes)
+  MAP/RIVER.MAP (584 bytes)
+  MAP/NULL.MAP (584 bytes)
+  MAP/ISLAND.MAP (584 bytes)
+  MAP/SAVE.MAP (584 bytes)
+  MAP/SAVE.MSK (584 bytes)
+  MAP/TRENCH.MAP (584 bytes)
+  MAP/TRENCH.MSK (584 bytes)
+  MAP/NULL.MSK (584 bytes)
+  MAP/RIVER2.MAP (584 bytes)
+  MAP/RIVER2.MSK (584 bytes)
+  MAP/CRAG.MAP (584 bytes)
+  SPR/ (0 bytes)
+  SPR/DEFAULT.PCX (5610 bytes)
+  SPR/GREYJEN.PCX (5833 bytes)
+  SPR/GREYMAR.PCX (4935 bytes)
+  SPR/GREYTBLT.PCX (5256 bytes)
+  SPR/GREYWAR.PCX (5613 bytes)
+  SPR/GREYGOL.PCX (6967 bytes)
+  SPR/DARKMCAT.PCX (6504 bytes)
+  SPR/DARKVULT.PCX (6955 bytes)
+  SPR/BLACKWAR.PCX (5563 bytes)
+  SPR/GREYINF.PCX (4156 bytes)
+  SPR/capflag.pcx (1888 bytes)
+  SPR/SIDE1.PCX (143822 bytes)
+  SPR/TOP1.PCX (38222 bytes)
+  SPR/sidetrim.pcx (20489 bytes)
+  SPR/VEC/ (0 bytes)
+  SPR/VEC/greytank.pcx (4088 bytes)
+  SPR/VEC/darktank.pcx (4088 bytes)
+  SPR/VEC/greypnzr.pcx (4395 bytes)
+  SPR/VEC/BLUEVEC.PCX (2899 bytes)
+  SPR/VEC/GREYVEC.PCX (4452 bytes)
+  SPR/VEC/REDVEC.PCX (2816 bytes)
+  SPR/ELM/ (0 bytes)
+  SPR/ELM/Blueelm.pcx (2679 bytes)
+  SPR/ELM/Blackelm.pcx (2679 bytes)
+  SPR/ELM/Greyelm.pcx (4694 bytes)
+  SPR/ELM/Redelm.pcx (2679 bytes)
+  SPR/INF/ (0 bytes)
+  SPR/INF/GREYINF.PCX (4156 bytes)
+  SPR/INF/redinf.pcx (3480 bytes)
+  SPR/INF/blueinf.pcx (3480 bytes)
+  SPR/INF/blackinf.pcx (4156 bytes)
+  SPR/MEC/ (0 bytes)
+  SPR/MEC/DEFAULT.PCX (5610 bytes)
+  SPR/MEC/GREYJEN.PCX (5833 bytes)
+  SPR/MEC/GREYMAR.PCX (4935 bytes)
+  SPR/MEC/GREYTBLT.PCX (5256 bytes)
+  SPR/MEC/GREYWAR.PCX (5613 bytes)
+  SPR/MEC/GREYGOL.PCX (6967 bytes)
+  SPR/MEC/DARKMCAT.PCX (6504 bytes)
+  SPR/MEC/DARKVULT.PCX (6955 bytes)
+  SPR/MEC/BLACKWAR.PCX (5563 bytes)
+  SPR/MEC/ARC1WASP.PCX (5593 bytes)
+  SPR/MEC/BLDATLAS.PCX (7009 bytes)
+  SPR/MEC/REDWAR.PCX (4445 bytes)
+  SPR/MEC/BLUEWAR.PCX (4982 bytes)
+  PLT/ (0 bytes)
+  PLT/REGULAR.PLT (23 bytes)
+  PLT/VETRAN.PLT (22 bytes)
+  PLT/PLTFRM.TXT (45 bytes)
+  PLT/ELITE.PLT (21 bytes)
+  PLT/BRAWN.PLT (21 bytes)
+  PLT/QUICK.PLT (21 bytes)
+  PLT/GREEN.PLT (21 bytes)
+  PLT/SAMURAI.PLT (23 bytes)
+  PLT/LEGEND.PLT (22 bytes)
+  PLT/RECRUIT.PLT (23 bytes)
+  PLT/CIVILIAN.PLT (24 bytes)
+  INF/ (0 bytes)
+  INF/MECRIFLE.INF (76 bytes)
+  INF/MECSRM.INF (70 bytes)
+  INF/JMPSRM.INF (70 bytes)
+  INF/MECLRM.INF (70 bytes)
+  INF/MECMRM.INF (70 bytes)
+  INF/JMPRIFLE.INF (76 bytes)
+  INF/JMPLRM.INF (70 bytes)
+  INF/AMMECSRM.INF (75 bytes)
+
+--- Preview: ASCII.TXT ---
+������������������������������������������������������������������������������
+                Regular ASCII Chart (character codes 0 - 127)
+  000   (nul)   016  (dle)   032 sp   048 0   064 @   080 P   096 `   112 p
+  001  (soh)   017  (dc1)   033 !    049 1   065 A   081 Q   097 a   113 q
+  002  (stx)   018  (dc2)   034 "    050 2   066 B   082 R   098 b   114 r
+  003  (etx)   019  (dc3)   035 #    051 3   067 C   083 S   099 c   115 s
+  004  (eot)   020  (dc4)   036 $    052 4   068 D   084 T   100 d   116 t
+  005  (enq)   021  (nak)   037 %    053 5   069 E   085 U   101 e   117 u
+  006  (ack)   022  (syn)   038 &    054 6   070 F   086 V   102 f   118 v
+  007  (bel)   023  (etb)   039 '    055 7   071 G   087 W   103 g   119 w
+  008  (bs)    024  (can)   040 (    056 8   072 H   088 X   104 h   120 x
+  009   (tab)   025  (em)    041 )    057 9   073 I   089 Y   105 i   121 y
+  010   (lf)    026   (eof)   042 *    058 :   074 J   090 Z   106 j   122 z
+  011  (vt)    027  (esc)   043 +    059 ;   075 K   091 [   107 k   123 {
+  012  (np)    028  (fs)    044 ,    060 <   076 L   092 \   108 l   124 |
+  013   (cr)    029  (gs)    045 -    061 =   077 M   093 ]   109 m   125 }
+  014  (so)    030  (rs)    046 .    062 >   078 N   094 ^   110 n   126 ~
+  015  (si)    031  (us)    047 /    063 ?   079 O   095 _   111 o   127 
+
+               Extended ASCII Chart (character codes 128 - 255)
+    128 �   143 �   158 �   172 �   186 �   200 �   214 �   228 �   242 �
+    129 �   144 �   159 �   173 �   187 �   201 �   215 �   229 �   243 �
+    130 �   145 �   160 �   174 �   188 �   202 �   216 �   230 �   244 �
+    131 �   146 �   161 �   175 �   189 �   203 �   217 �   231 �   245 �
+    132 �   147 �   162 �   176 �   190 �   204 �   218 �   232 �   246 �
+    133 �   148 �   163 �   177 �   191 �   205 �   219 �   233 �   247 �
+    134 �   149 �   164 �   178 �   192 �   206 �   220 �   234 �   248 �
+    135 �   150 �   165 �   179 �   193 �   207 �   221 �   235 �   249 �
+    136 �   151 �   166 �   180 �   194 �   208 �   222 �   236 �   250 �
+    137 �   152 �   167 �   181 �   195 �   209 �   223 �   237 �   251 �
+    138 �   153 �   168 �   182 �   196 �   210 �   224 �   238 �   252 �
+    139 �   154 �   169 �   183 �   197 �   211 �   225 �   239 �   253 �
+    140 �   155 �   170 �   184 �   198 �   212 �   226 �   240 �   254 �
+    141 �   156 �   171 �   185 �   199 �   213 �   227 �   241 �   255
+    142 �   157 �
+
+
+
+--- Preview: manifest.txt ---
+-----------------------------------------------------------------------------
+
+MechWar 3025
+
+File Manifest
+
+-----------------------------------------------------------------------------
+
+Source Code Files:
+
+-----------------------------------------------------------------------------
+
+Mech7.cpp     - The Main file for MechWar 3025, this has
+                all the #includes, the main() fuction
+                and the main game loop.
+
+mw.dev        - Dev-Cpp project file
+
+allegro.h     - essential for using the Allegro graphics
+                library
+
+weapdat2.cpp  - Contains the structs for WeaponTable and
+		and reads the Weapon and Ammo data from
+		WEAPONS.DAT and AMMO.DAT
+
+struct.cpp    - Contains Most of the important Classes
+                and Structs for the game
+
+data1.cpp     - Contains Most #defines and Most of the
+                Non-Graphical Global variables and 
+		classes
+
+los7.cpp      - Contains the Line Of Sight Algorithms
+		(which are not perfect)
+
+draw.cpp      - Contains the sprite functions, the
+		graphical initializations and weapon
+		animation routines. 
+
+funcs.cpp     - Contains most of the generic functions
+                that do not require a class. Also
+                Contains the getkey() function, which
+                handles all the input for the game.
+
+aimove.cpp    - All the different units use the same
+                AI functions to move straight at the
+                target.
+
+mechload.cpp  - These are the funcs that load the
+mepload.cpp     unit data from files. Those are
+vecload.cpp     .mec, .mep(Mech Engineer Pro), .vec
+infload.cpp     .inf and .elm files.
+elmload.cpp
+
+mechphas.cpp  - These are the unit specific phases
+vecphas.cpp     like the movement or weapon phase.
+infphas.cpp
+elmphas.cpp
+		
+mechfunc.cpp  - These files hold the basic actions
+vecfunc.cpp     that the units take like moving forward
+inffunc.cpp     or selecting weapons.
+elmfunc.cpp
+	   
+readopts.cpp  - Contains functions for reading 
+		MISSION.DAT, OPTIONS.DAT and pilot
+                data files.
+
+mechai.cpp    - Contains the generic AI for the
+vecai.cpp       units.
+infai.cpp
+elmai.cpp
+
+mechaiwp.cpp  - Contains the weapon centric AI for
+vecaiwp.cpp     thier units.
+infaiwp.cpp
+elmaiwp.cpp
+
+-----------------------------------------------------------------------------
+
+Other Files :
+
+-----------------------------------------------------------------------------
+
+Weapons.dat   - Contains all the Weapon data
+Ammo.dat      - Contains all the Ammo data
+Mission.dat   - Tells the program which sprites/maps/etc. to use
+Options.dat   - Tells the program which optional rules to use
+Effects.pcx   - 12 16x16 weapon fire sprites.
+Mechspr1.pcx  - Contains the cursor and hex outlines.
+rot2.pcx      - Contains river/road/hillside sprites.
+sprites2a.pcx - Contains the terrain Sprites
+32x36.pcx     - Contains a blank 32x36 hex for reference
+Updates.txt   - A list of things added or fixed on this version
+Manual.txt    - Game manual and other information
+Licence.txt   - GPL - GNU public Licence
+
+--- Preview: ABOUT.TXT ---
+
+Development History.
+
+  My first attempt to write a battletech program was back in 1996
+for my Computer Science ISU (independent study unit). It had supoort
+for upto 8 mechs at once, level 2 mechs and you could customize
+some of the graphics. I only got an 85% on it, hey normally an 85% is 
+a good mark but all the other projects where lame text apps that where
+buggy and missed half of their neccassary features! Now enough of my
+venting.
+
+  I went on and did other things, and in spring of '99 I started work
+on a complete rewrite. I managed to have a full GUI and a working 
+Mech Editor, but I lost all my work due to a harddrive snafu.
+I had sunk several months of spare time into that version and
+decided after all that to give it a break.
+
+  Boredom once again reared its ugly head in early 2001 and I went
+to work on the sourcecode you now have at your disposal. Its been
+a little more than a year and 600k+ of code and its still not done.
+Yet.
+
+The Mistakes I've made:
+
+  I hadn't played a game of real Battletech for about 3 years before
+I started work on MW3025, and I had forgotten about some of the 
+complexities of the game. I dove straight into the project and just
+started coding, which is good because I got a primitive ASCII version
+done in under two weeks. Though unfortunatley because of a lack of a 
+coherent plan as the program swelled it has become somewhat 
+garbled. 
+
+  When I say somehat garbled I mean almost INCOMPREHENSIBLE. I wrote
+the thing and sometimes even I get lost in it. Maybe its not that
+bad, it could do with some more comments and some housecleaning though.
+
+  Because it started out on a old 16-bit compiler it was just
+one source file, I didn't use a Project or a Make file. Since
+I'm not that familiar with externs I never took the time to
+split the file up and put it in a project so the compile time
+is usually about 20+ seconds on my computer.
+
+What I've learned:
+
+  Bottom-up programming is fine for a small program (50k of source or less)
+but anything larger and you should atleast sketch it out on a scrap of
+paper.
+
+  At the start I should of read the complete BMR cover to cover, maybe
+twice and put down a general outline of the program on paper. But
+if I knew the amount of work infront of me I probably would have
+choosen a differen

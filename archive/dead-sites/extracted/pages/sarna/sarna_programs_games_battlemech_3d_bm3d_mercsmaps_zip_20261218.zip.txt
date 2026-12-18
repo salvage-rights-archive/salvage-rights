@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battlemech_3d/bm3d_mercsmaps.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battlemech_3d_bm3d_mercsmaps_zip_20261218.zip
+TITLE: bm3d_mercsmaps.zip
+
+ZIP archive with 7 entries:
+  Merc1.map (4881 bytes)
+  Merc1.txt (990 bytes)
+  Merc2.map (3099 bytes)
+  RiverDelta.map (1405 bytes)
+  Steel.map (4358 bytes)
+  Steel.txt (650 bytes)
+  WoodHill.map (2969 bytes)
+
+--- Preview: Merc1.txt ---
+Merc Scenario #1
+by Fred Hartig
+
+General notes:
+
+This is the first scenario of a small series, depicting the battles and adventures of a small mercenary unit (named 'Rankins Predators'.)
+The setting is strictly 3025 (starting roughly one year before the 4th Succession War).
+
+The scenario is designed as YOU as player #1 (blue) against the COMPUTER as player #2 (green). It was only game tested this way.
+Play double-blind style (i.e. only units in LOS are shown). You can toggle it on the options screen.
+
+You play the role of the mercenary leader; Lieutenant Joshua Rankin. It is your job, to keep your unit and your men alive.
+
+Installation:
+
+1. Unzip the file 'merc1.zip' into your \BattleMech3D\Maps directory
+2. Start BattleMech3D and select the file 'Merc1.map'. Then click on the 'New Game' button.
+3. Player 1 is you (local); set player 2 to 'Computer' control
+4. Click 'OK' (without changing anything else)
+
+Thats it.
+Read the briefing and go ahead!
+
+
+
+
+
+
+--- Preview: Steel.txt ---
+The Steel Tip
+by Fred Hartig
+
+General notes:
+
+The scenario is designed as YOU as player #1 (blue) against the COMPUTER as player #2 (green). It was only game tested this way.
+Play double-blind style (i.e. only units in LOS are shown). You can toggle it on the options screen.
+
+Installation:
+
+1. Unzip the file 'steel.zip' into your \BattleMech3D\Maps directory
+2. Start BattleMech3D and select the file 'Steel.map'. Then click on the 'New Game' button.
+3. Player 1 is you (local); set player 2 to 'Computer' control
+4. Click 'OK' (without changing anything else)
+
+N.B.
+This is a large scenario, so save early, save often!
+
+Thats it.

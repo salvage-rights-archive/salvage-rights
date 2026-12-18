@@ -1,0 +1,29 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/coyoteden.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_coyoteden_zip_20261218.zip
+TITLE: coyoteden.zip
+
+ZIP archive with 10 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Coyote Den.tga (37650 bytes)
+  resource/UserMissions/coyote den.mw4 (1734510 bytes)
+  resource/UserMissions/Coyote Den.nfo (2404 bytes)
+  resource/UserMissions/coyote den.dep (13612 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/coyote_den.mw4 (1647090 bytes)
+  resource/maps/coyote_den.dep (3260 bytes)
+  resource/Coyote Den read me..txt (362 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/Coyote Den read me..txt ---
+Coyote Den
+Created by MechTech,
+A gift to Clan Coyote of the Orbital Drop Gaming League.
+To install unzip to a folder then simply drag and drop the files from
+the maps & usermissions to the correct mw4 resource folders under the same names.
+
+
+Map has a heat sink rating of .85 for day and 1 for night.
+1x1 terrain map with a 4x4 grid overlay.
+
+enjoy...

@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_portdefense_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_portdefense_v1_z_20261218.zip
+TITLE: pa_s_portdefense_v1.zip
+
+ZIP archive with 2 entries:
+  PortDefense.dpk (186796 bytes)
+  PortDefense.txt (2064 bytes)
+
+--- Preview: PortDefense.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: PortDefense
+
+Mission Description: Initially a shoot-fest defense based on allocation 
+of forces to protect two locations. Then a scouting mission attempting 
+to track down the remaining Lizards.
+
+
+Planet: Port Arthur (Modified MC map) 
+ 
+
+Primary objective:  Defend orbital guns and the air control tower. 
+Destroy the Lizrd trinary.
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 400000
+                  Drop limit: 400
+                  Tech. Base: Inner Sphere
+		  Dificulty level: Regular - Veteran 
+
+Author comments: Reports are sketchy but we believe that at least one 
+Lizard trinary has been inserted at Port Fasa. This port is the center 
+of trade, industry and agriculture for the province. It boasts a modest 
+seaport and space port. A rail line ships goods to the rest of the province. 
+Intel believes that the Lizards intend to destroy the orbital guns and 
+capture the air control tower so that a larger Lizard force can land at 
+the spaceport. 
+
+It is believed that they will also attempt to destroy warehouses, farms 
+and resources in an attempt to demoralize the population. They will likely 
+capture the centers of commerce and government as well.
+
+Capturing Port Fasa will put the Lizards in a key position to control the 
+entire province. 
+
+Your mission is to stop them. Secure (capture) and defend the orbital guns 
+and air control tower. You will seek out the Lizards and eliminate the threat.
+
+Local authorities can muster two reserve mechs and a few armored ground forces 
+to defend the port.
+
+Inside scoop: I wanted to realistically depict a port town that provides an
+multiple battlefield experience. The city fighting is interesting as is the 
+dock side action. I remade an existing MC map to get the rail road. I tried 
+to have the allies take a meaningfull part in the defense. 
+

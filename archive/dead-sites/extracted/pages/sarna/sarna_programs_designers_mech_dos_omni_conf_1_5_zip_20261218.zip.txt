@@ -1,0 +1,498 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/dos/omni_conf.1.5.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_dos_omni_conf_1_5_zip_20261218.zip
+TITLE: omni_conf.1.5.zip
+
+ZIP archive with 95 entries:
+  SOURCE/ (0 bytes)
+  CLANWEAP.DAT (1773 bytes)
+  OMNICONF.TXT (6685 bytes)
+  EGAVGA.BGI (5363 bytes)
+  TRIP.CHR (15113 bytes)
+  OMNICONF.EXE (101482 bytes)
+  LIGHT/ (0 bytes)
+  MEDIUM/ (0 bytes)
+  HEAVY/ (0 bytes)
+  ASSAULT/ (0 bytes)
+  SOURCE/OMNICONF.BAK (28752 bytes)
+  SOURCE/OMNICONF.C (28734 bytes)
+  SOURCE/FILEREQ.BAK (13117 bytes)
+  SOURCE/OMNICONF.H (438 bytes)
+  SOURCE/FILEREQ.C (13123 bytes)
+  LIGHT/DASHER_A.MEC (312 bytes)
+  LIGHT/DASHER_B.MEC (312 bytes)
+  LIGHT/DASHER_C.MEC (311 bytes)
+  LIGHT/DASHER_D.MEC (311 bytes)
+  LIGHT/DASHER_P.MEC (307 bytes)
+  LIGHT/KOSHI_A.MEC (312 bytes)
+  LIGHT/KOSHI_B.MEC (309 bytes)
+  LIGHT/KOSHI_C.MEC (308 bytes)
+  LIGHT/KOSHI_D.MEC (308 bytes)
+  LIGHT/KOSHI_P.MEC (306 bytes)
+  LIGHT/PUMA_A.MEC (307 bytes)
+  LIGHT/PUMA_B.MEC (306 bytes)
+  LIGHT/PUMA_C.MEC (308 bytes)
+  LIGHT/PUMA_D.MEC (308 bytes)
+  LIGHT/PUMA_P.MEC (303 bytes)
+  LIGHT/ULLER_A.MEC (308 bytes)
+  LIGHT/ULLER_B.MEC (309 bytes)
+  LIGHT/ULLER_C.MEC (314 bytes)
+  LIGHT/ULLER_D.MEC (311 bytes)
+  LIGHT/ULLER_P.MEC (305 bytes)
+  MEDIUM/BLKHWK_A.MEC (317 bytes)
+  MEDIUM/BLKHWK_P.MEC (317 bytes)
+  MEDIUM/DRGFLY_A.MEC (316 bytes)
+  MEDIUM/DRGFLY_B.MEC (315 bytes)
+  MEDIUM/DRGFLY_C.MEC (323 bytes)
+  MEDIUM/DRGFLY_D.MEC (316 bytes)
+  MEDIUM/DRGFLY_P.MEC (312 bytes)
+  MEDIUM/FENRIS_A.MEC (309 bytes)
+  MEDIUM/FENRIS_B.MEC (310 bytes)
+  MEDIUM/FENRIS_C.MEC (314 bytes)
+  MEDIUM/FENRIS_D.MEC (308 bytes)
+  MEDIUM/FENRIS_P.MEC (306 bytes)
+  MEDIUM/BLKHWK_B.MEC (320 bytes)
+  MEDIUM/BLKHWK_C.MEC (319 bytes)
+  MEDIUM/BLKHWK_D.MEC (319 bytes)
+  MEDIUM/RYOKEN_P.MEC (317 bytes)
+  MEDIUM/RYOKEN_A.MEC (312 bytes)
+  MEDIUM/RYOKEN_B.MEC (313 bytes)
+  MEDIUM/RYOKEN_C.MEC (310 bytes)
+  MEDIUM/RYOKEN_D.MEC (314 bytes)
+  HEAVY/LOKI_P.MEC (310 bytes)
+  HEAVY/LOKI_A.MEC (312 bytes)
+  HEAVY/LOKI_B.MEC (311 bytes)
+  HEAVY/THOR_P.MEC (303 bytes)
+  HEAVY/THOR_A.MEC (307 bytes)
+  HEAVY/THOR_B.MEC (310 bytes)
+  HEAVY/THOR_C.MEC (307 bytes)
+  HEAVY/THOR_D.MEC (313 bytes)
+  HEAVY/MADCAT_P.MEC (313 bytes)
+  HEAVY/MADCAT_A.MEC (318 bytes)
+  HEAVY/MADCAT_B.MEC (316 bytes)
+  HEAVY/MADCAT_C.MEC (314 bytes)
+  HEAVY/MADCAT_D.MEC (315 bytes)
+  HEAVY/VULTUR_P.MEC (309 bytes)
+  HEAVY/VULTUR_A.MEC (318 bytes)
+  HEAVY/VULTUR_B.MEC (315 bytes)
+  HEAVY/VULTUR_C.MEC (313 bytes)
+  HEAVY/THOR_M1.MEC (341 bytes)
+  HEAVY/THOR_M2.MEC (354 bytes)
+  HEAVY/THOR_M3.MEC (354 bytes)
+  HEAVY/THOR_M4.MEC (347 bytes)
+  HEAVY/MADCAT_M.MEC (382 bytes)
+  HEAVY/MADCAT_N.MEC (355 bytes)
+  ASSAULT/GLADIA_P.MEC (316 bytes)
+  ASSAULT/GLADIA_A.MEC (319 bytes)
+  ASSAULT/GLADIA_B.MEC (319 bytes)
+  ASSAULT/GLADIA_C.MEC (319 bytes)
+  ASSAULT/GLADIA_D.MEC (320 bytes)
+  ASSAULT/DAISHI_P.MEC (316 bytes)
+  ASSAULT/DAISHI_A.MEC (319 bytes)
+  ASSAULT/DAISHI_B.MEC (315 bytes)
+  ASSAULT/MASAKA_P.MEC (311 bytes)
+  ASSAULT/MASAKA_A.MEC (317 bytes)
+  ASSAULT/MASAKA_B.MEC (317 bytes)
+  ASSAULT/MASAKA_C.MEC (317 bytes)
+  ASSAULT/MANOWA_P.MEC (317 bytes)
+  ASSAULT/MANOWA_A.MEC (317 bytes)
+  ASSAULT/MANOWA_B.MEC (322 bytes)
+  ASSAULT/MANOWA_C.MEC (321 bytes)
+  ASSAULT/DAISHI_M.MEC (356 bytes)
+
+--- Preview: CLANWEAP.DAT ---
+NONE
+n0 0
+0.0 0
+0 0 0 0
+0
+0
+Anti-Missile-System
+n0 1
+0.5 1
+0 0 0 0
+24
+0
+Arrow_IV_System
+a20#10 10
+12.0 12
+0 30 6 6
+5
+0
+ER_Large_Laser
+n10 12
+4.0 1
+0 8 15 25
+0
+1
+ER_Medium_Laser
+n7 5
+1.0 1
+0 5 10 15
+0
+1
+ER_Small_Laser
+n5 2
+0.5 1
+0 2 4 6
+0
+1
+ER_PPC
+n15 15
+6.0 2
+0 7 14 23
+0
+1
+Large_Pulse_Laser
+p10 10
+6.0 2
+0 6 14 20
+0
+1
+Medium_Pulse_Laser
+p7 4
+2.0 1
+0 4 8 12
+0
+1
+Small_Pulse_Laser
+p3 2
+1.0 1
+0 2 4 6
+0
+1
+Flamer
+n2 3
+0.5 1
+0 1 2 3
+0
+0
+Gauss_Rifle
+n15 1
+12.0 6
+2 7 15 22
+8
+1
+LB_2-X_Autocannon
+n2 1
+5.0 3
+4 10 20 30
+45
+1
+LB_5-X_Autocannon
+n5 1
+7.0 4
+3 8 15 24
+20
+1
+LB_10-X_Autocannon
+n10 2
+10.0 5
+0 6 12 18
+10
+1
+LB_20-X_Autocannon
+n20 6
+12.0 9
+0 4 8 12
+5
+1
+LRM-5
+m5#1 2
+1.0 1
+0 7 14 21
+24
+0
+LRM-10
+m10#1 4
+2.5 1
+0 7 14 21
+12
+0
+LRM-15
+m15#1 5
+3.5 1
+0 7 14 21
+8
+0
+LRM-20
+m20#1 6
+5.0 4
+0 7 14 21
+6
+0
+Machine_Gun
+n2 0
+0.25 1
+0 1 2 3
+200
+1
+NARC_Missile_Beacon
+p0 0
+2 1
+0 4 8 12
+6
+0
+SRM-2
+m2#2 2
+0.5 1
+0 3 6 9
+50
+0
+SRM-4
+m4#2 3
+1.0 1
+0 3 6 9
+25
+0
+SRM-6
+m6#2 4
+1.5 1
+0 3 6 9
+15
+0
+SRM-2_Streak
+n4 2
+1.0 1
+0 4 8 12
+50
+0
+SRM-4_Streak
+n8 3
+2.0 1
+0 4 8 12
+25
+0
+SRM-6_Streak
+n12 4
+3.0 1
+0 4 8 12
+15
+0
+Ultra_AC/2
+m2#2 1
+5.0 2
+2 9 18 27
+45
+1
+Ultra_AC/5
+m2#5 1
+7.0 3
+0 7 14 21
+20
+1
+Ultra_AC/10
+m2#10 2
+10.0 4
+0 6 12 18
+10
+1
+Ultra_AC/20
+m2#20 7
+12.0 8
+0 4 8 12
+5
+1
+Active_Probe
+n0 0
+1.0 1
+0 0 0 5
+0
+0
+Double_Heat_Sink
+n0 -2
+1.0 2
+0 0 0 0
+0
+0
+Targeting_Computer
+n0 0
+-1.0 -1
+0 0 0 0
+0
+0
+Jump_Jet
+n0 1
+-2.0 1
+0 0 0 0
+0
+0
+Artemis_IV_FCS
+n0 0
+1.0 1
+0 0 0 0
+0
+0
+ECM_Suite
+n0 0
+1.0 1
+0 0 0 0
+0 
+0
+TAG
+p0 0
+1.0 1
+0 5 9 15
+0
+0
+A-Pod
+n0 0
+0.5 1
+0 0 0 0
+0
+0
+DONE
+
+
+--- Preview: OMNICONF.TXT ---
+OMNICONF 1.5 - Documentation
+----------------------------
+
+OmniConf is a little program I wrote on one afternoon after finding out that
+having to configure an OmniMech manually is quite time-intensive.
+With OmniConf you can easily design your own OmniMech-configuration without
+having to worry about total damage, weight limitations, etc.
+Basic requirements for OmniConf are VGA-graphics and 256K of RAM, so it
+should work on nearly every configuration.
+
+After a few weeks of continuous enhancements, the final version (so far)
+has grown a bit, but still should be easy to handle.
+
+To run OmniConf, just put all the files in this package in the appropriate
+directories (you DID unzip with -d ?), go to the directory containing
+omniconf.exe and start the program.
+
+First, select one of the given OmniMechs or select 'Other' to enter your
+own OmniMech-specification.
+
+Next you'll see a list of twenty empty weapon-slots and corresponding 
+ammo-slots. You can visit every slot with your '*'-cursor by using the 
+Cursorkeys.
+
+To change the weapon system / amount of ammo, press Enter or Return.
+A popup-requester will appear in which you can select the weapon system /
+ammount of ammo you wish to have.
+All equipment that won't exceed the available podspace is drawn in bright
+white, whereas equipment that would be too heavy in the actual configuration
+is shown in grey color (btw., you actually can select the grey items, of
+course).
+You can move the selection-bar via cursorkeys, page up/down and home/end.
+
+'c' is used to clear a weapon / ammo slot immediately to 'NONE'/0.0t .
+'i' gives you some information on the equipment in the current weapon space.
+
+A damage-chart-table is available via F1. There you can see the amount
+of damage your Mech can inflict over various ranges. 
+Drawn in white color is the maximum damage for all weapons without any regard 
+of missiles that may miss, ineffectiveness of weapons due to minimum range 
+limitations, etc.
+The grey area represents the modified damage-chart-table, in which ranges,
+missile-hits, etc. were taken into consideration.
+I started with a base efficiency of 100% for every weapon. The medium range
+efficiency of this weapon suffers a -17% penalty, long range -31%. Every hex 
+below minimum range gives a -8% efficiency.
+Pulse Lasers receive a +17% bonus for a lower to-hit roll.
+A targeting computer gives +8% for all direct firing weapons.
+I calculated the average percentage of hits for all missile-tables, by which
+the efficiency of SRM's, LRM's and Ultra-AC's is multiplied.
+If you have NARC or Artemis IV installed, missile efficiency is multiplied by
+the adjusted average percentage of hits.
+This should give a very accurate representation of the actual average damage
+the 'Mech can inflict over various ranges.
+
+To exit the damage chart screen, press any key.
+
+Press F5/F6 to load / save your configuration.
+
+Hitting F10 will select a new OmniMech.
+
+To exit the program, press ESC.
+You can also exit all requesters without changing the previous values by
+pressing ESC.
+
+I launch this program as freeware, so you are free to copy and spread the
+package as you like, as long as all files in this package are included in
+their original version (i.e. feel free to make modifications and enhancements
+to the program, but only for private use).
+
+Under no circumstances OmniConf is to be used as or in a commercial program
+without explicit permission from the author.
+
+Although OmniConf was written to run properly on all systems, I cannot give
+guarantees of any kind - so use OmniConf at your own risk.
+
+If you like the program and/or have any suggestions for enhancements, please
+drop me a line via email.
+
+OmniConf was written in 1993 by Martin MAVERICK Mueller,
+a.k.a. Clanwarrior Brokan, 3rd Falcon Guard, Jade Falcons. - "Challenge me, freeborn !"
+
+(The program was written on one afternoon and in a very sloppy mood - so please
+forgive me the ugly coding...  ;-> )
+(Further versions took a bit longer, but my mood was the same... :-}  )
+
+
+Email adress:
+	mnmuelle@informatik.uni-erlangen.de or
+	mueller@faui90.uni-erlangen.de
+
+Have Fun !
+
+--------------------------------------------------------------------------------
+
+Files included in the package:
+	Name        
+	-------------
+	OMNICONF.EXE        Main program
+	CLANWEAP.DAT        Weapon data - if you add something, do it only at the END !!!
+	OMNICONF.TXT        this text
+	EGAVGA.BGI          graphics driver
+	TRIP.CHR            font
+	SOURCE\OMNICONF.C   
+	SOURCE\OMNICONF.H   
+	SOURCE\FILEREQ.C
+	LIGHT\   } 
+	MEDIUM\  }  all OmniMech-configurations from 
+	HEAVY\   }  3050 Technical Readout
+	ASSAULT\ }
+
+Please make sure all of these files are included when you pass the package to
+your friends.
+
+--------------------------------------------------------------------------------
+
+Version 1.0: (24.03.93)
+	- 1st release - full of minor lacks, but working.
+
+Version 1.1: (27.03.93 - not released)
+	- added missing weapons (btw. who needs Arrow IV anyway ?)
+	- added jumpjets
+
+Version 1.2: (28.03.93 - not released)
+	- added calculation of criticals
+	- added automatically weighted jumpjets
+	- fixed some bugs in weapontable
+	- changed format of damage-field in CLANWEAP.DAT
+	- added new damagechart
+	- included built-in heatsinks/jumpjets into heat-buildup
+	- added F10 to restart without having to exit
+	- fixed ammo-allocation for MG's, SRM-2 and SRM-2 Streak
+
+Version 1.3: (29.03.93)
+	- added number of free criticals
+	- changed maxrange-line to crits_free
+	- added easy 'mech-selection and all Omni's from 3050
+
+Version 1.4: (10.04.93)
+	- recalculated missile-efficiency for normal_damage
+	- added Arrow IV - damage to normal_damage
+	- added save/load-option
+	- found some old source for filerequester and included it
+	- polished input of "Other"-Mechs
+	- added commentline
+	- included all configurations from 3050
+	- fixed bug with targeting computer crits
+	- added whole movement, not just jump range
+	- modified old filerequester-code to a new, general-purpose-selector
+	- changed weapon/ammo - input to popup-requester
+	- added scrollbar to selector

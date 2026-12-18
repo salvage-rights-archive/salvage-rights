@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battlemech_3d/bm3d_haus_2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battlemech_3d_bm3d_haus_2_zip_20261218.zip
+TITLE: bm3d_haus_2.zip
+
+ZIP archive with 4 entries:
+  haus_2.ASE (10453 bytes)
+  dach.bmp (3126 bytes)
+  hwand.bmp (3126 bytes)
+  haus_2.max (137728 bytes)

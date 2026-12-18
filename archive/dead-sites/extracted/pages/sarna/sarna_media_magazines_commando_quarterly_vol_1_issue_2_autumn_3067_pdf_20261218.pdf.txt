@@ -1,0 +1,2764 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/commando_quarterly_vol_1_issue_2_autumn_3067.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_commando_quarterly_vol_1_issue_2_autumn_3067_pdf_20261218.pdf
+TITLE: commando_quarterly_vol_1_issue_2_autumn_3067.pdf
+
+Issue 67-01 - Summer 3067 - Page - 1 -
+
+
+WizKids, LLC has sole ownership of the names,
+logo, artwork, marks, photographs, sounds, audio,
+video and/or any proprietary material used in
+connection with the game Classic BattleTech.
+WizKids, LLC has granted permission to the
+Commando Quarterly to use such names, logos,
+artwork, marks and/or any proprietary materials for
+promotional and informational purposes, but does not
+endorse, and is not affiliated with the Commando
+Quarterly in any official capacity whatsoever.
+
+
+                        Editor's Corner:
+
+                                    By Jason Weiser
+
+                              Hi all,
+                              Well, here is another issue of the Commando
+                        Quarterly. I am happy this enterprise has done as
+well as it has so far. Joel and I have been knocking ourselves out to
+get this to you fans and we appreciate the feedback. I am not as
+prominent in this issue as I am planning my impending nuptials for
+early November. Well wishes are welcome. But, I digress.
+      Mainly, I want to talk about change as it applies to BattleTech.
+Change is a dynamic force, and sometimes, it's good, sometimes, it's
+sad, but it's a constant dynamic in the real world, and it's so in
+BattleTech, seeing as how BattleTech is above all, a human story.
+      But, there are those in the community who, as a rule, fear
+change, either for its own sake, or because it upsets their view of the
+universe. Well, I am not going to attack their views, as if somebody
+wants to keep playing without the Clans or Star League tech, then
+who am I to tell them different, but I would like to ask them why?
+      Dynamic change is a force in BattleTech ever since Mike
+Stackpole wrote the Warrior Trilogy and set the universe on its ear.
+We all hungrily look for the next bit of source material and argue over
+portents as much as they do concerning real life events at Fox News
+or Langley. So, why decry change now when we are on the cusp of
+another major event, the Jihad and the coming of the Dark Age?
+      I am not going to tell you how to run your game because, once
+you spend your money for your BattleTech product, you can legally
+use it as a doorstop. But, give the coming change a chance. A lot of
+thought has gone into it and frankly, I am not as nervous about it as I
+was. In the end, it will improve BattleTech and make it a stronger,
+more dynamic universe that we'll all enjoy even more.
+      So, embrace the change!
+
+                                               Issue 67-02 - Autumn 3067 - Page - 1 -
+
+
+                          Departments:
+
+                          Editor In Chief: Jason Weiser
+                          Layout/Art Editor: Joel Steverson
+                          Assistant Editor: Jon Wooldridge
+                          Content Editor: Scott Taylor
+
+                                              Authors
+                  Ron "ThreethreeAlphasixseven" Barter (Commando #16)
+
+                             Ross "Koga" Hines (Commando #64)
+                         Buster "Banshee" McCall (Commando #74)
+
+                           Robert "Pidge" Pigeon (Commando #52)
+                         Joel "Septicemia" Steverson (Commando #9)
+                          Brian "Dragonskull" Stull (Commando #3)
+                      Jason "Panzerfaust150" Weiser (Commando #55)
+
+                                  Special Artistic Contribution:
+                              DropShip, JumpShip & WarShip
+                              Comparison Charts by John Haward
+
+Editor's Corner:                                                  1
+
+Departments:                                                      2
+
+WorldBook:                                                        3
+
+Tactical Analysis:                                                9
+
+Brother against Brother:                                          12
+
+Simulator Tech: Weaponry:                                         15
+
+Monte Diablo: Both Sides Speak:                                   18
+
+Monte Diablo In Memoriam:                                         22
+
+Ye Olde Paint Shoppe:                                             25
+
+News From The Front:                                              27
+
+Simulator Tech: Martial Olympiad:                                 30
+
+Simulator Tech: Scenario #1:                                      31
+
+Simulator Tech: Scenario #2:                                      34
+
+Simulator Tech: Scenario #3:                                      35
+
+Simulator Tech: Scenario #4:                                      39
+
+Commando Painting Gallery:                                        42
+
+DropShip, JumpShip, & WarShip Charts:                             44
+
+                                   Volume 1 - Issue #2
+
+Commando Quarterly, published by the FanPro Commandos, an affiliate of Combat
+Correspondence, principal office, 2923 Hemlock Street, 87323 Solaris City, Solaris VII,
+Freedom Theater, Lyran Alliance. Subscriptions: 1 Year (4 issues) 5 Kroner, Outside the
+Lyran Alliance: 12 Kroner. For subscriptions, customer service, and electronic delivery,
+log on to ComNet and navigate to http://www.commandohq.com
+
+                                            Issue 67-02 - Autumn 3067 - Page - 2 -
+
+
+                                 WorldBook:
+
+                                    By Joel Steverson
+
+                                    Worldbook is the standard stellar cartography and planetary
+
+                                 information database in the Inner Sphere. Abbreviated selections are
+
+                                 presented for the interest of our readers. Additional information,
+
+                                 including sales, and volume licensing, is available at ComStar & Word
+
+                                 Of Blake installations
+
+Tortuga Prime                    HVX2-7-7891-7547        Mean Surface Gravity (m/s2):   11.76 (1.2 G)
+                                                         Escape Velocity (km/h):        40,341
+System Catalog:                                          Rotational Period:             32.98 Hours
+
+Stellar Data:                    HVX2-7-7891-7547        Axial Inclination:             1.49�
+                                 (Unnamed)               Atmosphere:                    Class 5 (Marginal
+Star:                            G2IV                    Composition:                   Terran Type)
+                                 0.998 Sol                                              79.14% Nitrogen (N2)
+Type:                            1.10 Sol                Hydrographics:                 17.37% Oxygen (O2)
+Mass:                            1.02 Sol                                               1.27% Sulfurous (SO2)
+Luminosity:                                                                             2.22% Other
+Radius:                                                                                 74% of the surface
+
+System Data:                                             Mean Temperature (�C):         covered by liquid H2O
+                                                                                        41.2
+
+                                                         Temperature Range (�C):        23.6 to 32.9 Polar
+
+Planetary System:                                                                       43.1 to 58.8 Equatorial
+
+Bodies:                          5
+
+Planetoids:                      1                       Planetography:
+
+Asteroid Belts:                  1                       Radius (km):                   5339.04
+
+                                                         Circumference (km):            33,529.17
+
+Planetary Data:                                          Total Surface Area (km2):      358,027,172.40
+                                                         Land Surface Area (km2):       93,087,064.83
+
+                                                         Inhabited Surface Area (km2):  8,310.21
+
+Planet:                HVX2-7-7891-7547-3                Surface Topography:
+
+Common Name:                     Tortuga Prime           Topographic Range (km):                   14
+
+                                 (AKA Tortuga)           Ocean/Sea/Lake:                           57%
+
+Position In System:              3                       River/Basin                               17%
+
+Mean Orbital Radius:             0.89 AU                 Steppe/Plains/Lowlands                    13%
+
+Orbital Inclination:             8.62 %                  Valley/Rift:                              3%
+
+Orbital Eccentricity:            0.0248                  Rising Ground:                            2%
+
+         Perihelion:             0.8897 AU               Low Hills:                                3%
+
+         Aphelion:               0.8902 AU               High Hills:                               3%
+
+Period:                          257.49 Standard Days    Low Mountains (> 2000 m):                 1%
+
+Mass (1024kg):                   5.069 (0.84 Terra)      High Mountains (< 2000 m):                1%
+
+Equatorial Diameter:             11261.35 (0.88 Terra)   Arable Land:                              15%
+
+Mean Planetary Density (kg/m3):  7932.24 (1.43 Terra)
+
+                                    Issue 67-02 - Autumn 3067 - Page - 3 -
+
+
+Satellite Data:                          N/A                     People:                    80,378
+                                                                                            9.67
+ComStar Data:                            None                    Population:                82.65 %
+                                         None                    Population Density (km2):  European (41.78%)
+ComStar Facility Class:                  None                    Urbanization:              African (18.32%)
+ComStar Representative:                                          Ethnic Groups:             Asian (17.42%)
+Com Guard Units On Site:                 Foodstuffs, Water                                  Others (22.48%)
+                                         None                    Religion:                  Gregorian (25.7%)
+Economy:                                 Slave Labor (various                               Inheritor (21.5%)
+                                         types) 93%                                         Sunnis (16.4%)
+Natural Resources:                       Other Labor 7%                                     Omniss (14.3%)
+Processed/Manufactured Goods:                                                               Unfinished Bk (8.6%)
+Labor Force:                                                                                Buddhism (5.1%)
+                                                                                            Others (8.4%)
+
+Education:                               12.4%                   Transportation:            None
+                                         N/A                                                10.18 AU
+Literacy Rate:                           N/A                     Recharging Station:        218.64 Hours
+Primary School Enrollment:               N/A                     Distance To Jump Point:    1
+Secondary School Enrollment:             N/A                     Travel Time:
+Tertiary School Enrollment:                                      Chief Ports:               0
+Science/Technical Graduates:             Queensnote              Off Planet Facilities:     0
+                                         (approx. 0.32 Cb)
+Finance:                                 5,236 Cb                             Orbital:      0
+                                         420 Million Cb                       Deep Space:   0
+Currency:                                Military Equipment      Merchant Fleet:            17
+                                         Munitions                            JumpShips:
+Per Capita Income:                       New Port Royal (37%)                 DropShips:
+Gross Domestic Product:                  Fletcher's Feast (24%)               Shuttles:
+Imports:                                 N/A
+                                         N/A                     Climate:
+Principal Sources (< 10%):               Foodstuffs                       Situated on the inner fringes of the
+                                         Water
+             Mean Tariff:                New Port Royal (43%)    habitable zone around an unremarkable yellow
+             Percent Tariff Exempt:      Fletcher's Feast (37%)  star, this tropical planet bakes its inhabitants
+Exports:                                 New Hati (15%)          with a scorching average temperature of 41
+                                         4.7%                    �C. Plentiful large bodies of water keep the air
+             Principal Markets (< 10%):  3.6%                    moist and humid, while violent weather,
+                                                                 hurricanes and lesser tropical storms, ravage
+Growth In Export Amount:                 Tortuga Dominions       the costal regions and deliver upwards of 203
+Growth In Market Share:                  Military Dictatorship   days of rain a year to inland regions.
+                                         Twyla Sumeral
+Government:                              Raider's Roost                   Summer and autumn bring the worst of
+                                                                 the seasonal weather, where violent storms
+Allegiance:                              44.7 Years              can spend two weeks or more exhausting
+Government Type:                         6.7 %                   themselves upon the coast. Winter heralds the
+Principal Official:                      12.4%                   arrival of calmer weather and milder 30 �C
+Planetary Capital:                       - 5.7 %                 days. Temperatures soar early into the spring,
+                                                                 and while plentiful rainfall accompanies the
+Health:                                  37% GDP                 warmer weather, the more violent storms
+                                         44,208 (55%)            generally remain at bay until the waning
+Life Expectancy At Birth:                                        months of the season.
+Birth Rate:                              0
+Mortality Rate:                          0                       Ecology:
+Population Growth Rate:                  0                                While there has never been a formal
+                                         5
+Military Data:                           16                      study of Tortuga Prime, scant information is
+                                         36                      available from the observations of the late Dr.
+Defense Spending:                        Tortuga Fusiliers       Bonacieux, chief medical officer of the AFFC
+Military Manpower Potential:             1 Battalion (07% Upg)   9th RCT. His notes describe a tropical jungle,
+AeroSpace Forces:                        None                    vis-�-vis the fractious wild described by Terran
+                                         1 Regiment              novelist Edgar Rice Burroughs, filled with
+             Orbital:                    None                    lethal predators, ranging in size from the
+             Deep Space:                 N/A
+Warships:
+             JumpShips:
+             DropShips:
+             Aerospace Fighters:
+Ground Forces:
+             `Mech Forces:
+Armor Forces:
+Infantry Forces:
+Training Facilities:
+             Subjects:
+
+                                         Issue 67-02 - Autumn 3067 - Page - 4 -
+
+
+meter-long Tortugan Wolverine to the twelve        Fusiliers further enhanced the quality of life on
+meter-long Ararcara a close relative to the        Tortuga Prime, surprisingly by doing nothing.
+Terran Python. Considering the predilection of
+the vagabonds who make Tortgua Prime their                  Twyla Sumeral, the current leader of
+home, it is highly probable all of the predatory   the Tortuga Dominions, seems content leaving
+species were intentionally introduced.             her citizens to their own devices, which has
+                                                   thus far proven remarkably more efficient than
+         The deadliest of land-based predators     Trevaline's so-called "Reign of Death". Freed
+is the Crossfield Krait. A distant descendant of   from the fear of wanton violence at the hands
+the Terran Coral Snake, it inhabits Gateway        of their government, the citizens of Tortuga
+Island, where its bite accounts for roughly        prime have invested in their community. The
+thirty percent of the annual deaths. Victims       corresponding economic surge led to the
+experience a slow and agonizing failure of their   reestablishment of trade between many worlds
+central nervous system characterized by violent    in the Dominions; a first since before the
+spasms leading to paralysis within ten             Succession Wars.
+minutes. Blindness and arrhythmia follow,
+leading to death within six hours.                          Justice in Raider's Roost, the only
+                                                   official settlement on Tortuga Prime, is harsh,
+         The rough oceans, home to a myriad of     swift, and most often at the hands of
+transplanted and native life, are temperate        Constables; the current moniker assumed by
+clear to the poles. Far from a tropical            gang leaders. Trials, when they do occur, are
+paradise, this would-be haven for recreational     always for capital crimes, and generally staged
+activities lies practically infested with schools  for the entertainment of the ruling body.
+of Robsart Sharks who account for nearly half
+of the planet's aquatic life. These natives of              In this uncouth society many unusual
+the low-tech world of Robsart in the Federated     events are cause for jollity, with the arrival of
+Commonwealth quickly adapted to the oceans         the latest booty, whether goods or slaves -
+of Tortuga Prime where they found abundant         often considered one in the same - always a
+food in schools of previously introduced           cause for festivities. Scant revelries (on or off-
+species. The dominant species in the aquatic       world) are more macabre than the annual
+food chain, the Robsart Sharks would likely        Retribution Day celebration. Armed citizens,
+overrun the oceans if not for their fiercely       either enduring the week long wait in line or
+territorial nature and intra-species predation.    powerful enough to command preferential
+                                                   treatment, enter the city council building,
+         Tropical flora cling fiercely to every    where three hundred randomly selected
+centimeter of land, kept at bay only through       prisoners are gathered together in the
+slave labor and liberal use of herbicides. Many    courtyard. There, they endure a day of jeers,
+species of plant are edible, though their value    taunts, and worse at the hands of the crowd,
+is clearly lost on this non-agrarian society.      until, as the last rays of daylight sink behind
+                                                   the mountains, they are shot dead by the
+         On a world with only the barest of        assemblage.
+medical essentials, Malaria, Xanthian Fever,
+and other diseases run rampant. Passed by                   Local folklore tells of countless
+myriad insects, disease ranks as the number        settlements lost to the jungle. The most
+one killer on Tortuga Prime accounting for         famous tale dates back to the latter half of the
+nearly one third of the annual deaths.             27th century when the Pirates Of Tortuga first
+                                                   defended their home from marauding bandits.
+Sociology:                                         The Pirate aerospace forces shot down an
+         Tortuga Prime, and by inference the       opposing DropShip, the type often varies, but
+                                                   the ship purportedly made an emergency
+Tortuga Dominions, was a case study in the         landing on an unknown island, where its
+most deplorable forms of human government          survivors lived in secret for years before finally
+and society. Since the apprehension of Paula       succumbing to the jungle. Not surprisingly,
+Trevaline in 3042, living conditions actually      the DropShip is said to have been loaded with
+improved. Twelve years later, Fuchida's            countless riches.
+
+Issue 67-02 - Autumn 3067 - Page - 5 -
+
+
+Topography:                                         into action, and would doom their decedents
+                                                    to a life of savagery. Leaving the bulk of his
+Tortuga Prime features three principal              forces on planet, Colonel Strong took the
+                                                    survivors of Alpha Battalion on a raid into
+continents along with nine smaller land             Federated Suns territory. After successfully
+                                                    looting a factory complex on Skepptuna, one of
+masses and several island chains accounting         Colonel Strong's lieutenants, determined to
+                                                    exact his vengeance upon Alexander Davion by
+for about one fourth of the total planetary         proxy, turned his SMG on the captured
+                                                    workers. In what the Pirates Of Tortuga would
+surface. Topographical variation is minimal         later call the First Shot Of Retribution, over
+                                                    three hundred people where murdered.
+with the deepest ocean trench and highest
+                                                             With the unofficial stopgap on violence
+mountain separated by only a handful of             now open they committed countless atrocities
+                                                    by the close of the 26th century, acquiring
+kilometers.                                         machinery and supplies at the expense of the
+                                                    Federated Suns. They chose their targets well
+Mountainous terrain predominates on                 and wisely left behind no survivors keeping
+                                                    them safe from reciprocities by First Prince
+the smaller land masses, leaving only small         Alexander Davion. For nearly two hundred
+                                                    years they kept their base of operations secret,
+coastal plains suitable for settlement. This        all the while marshalling their resources. The
+                                                    Pirates Of Tortuga colonized their fifth world,
+tectonically active planet is home to more than     Morgan's Holdfast, in 2731, and proclaimed
+                                                    the formation of the Tortuga Dominions in
+one hundred active volcanoes, with countless        2742, renaming their capital planet Tortuga
+                                                    Prime.
+others lying dormant. Twenty-nine volcanoes
+                                                             In 2765 the AFFS, having finally
+experience regular eruptions, some occurring        captured and "interrogated" the crew of a
+                                                    Tortuga Dominions JumpShip, was prepared to
+on a nearly monthly basis. On the continent of      attack. The sudden and violent assassination
+                                                    of the Cameron line threw the entire Inner
+New South Hampton, the original home to             Sphere into turmoil. Many lesser military
+                                                    operations abandoned, and the Tortuga
+Raider's Roost, the volcano Cursed Prince has       Dominions grew even stronger.
+
+been erupting every forty-three days since the               For the next three centuries little
+                                                    changed for the average citizen of Tortuga
+planet was first settled.                           Prime. Piracy was the way of life, with little to
+                                                    be garnered from an honest living. While
+The           northernmost  continent,              capitalism and greed conspired to strip the
+                                                    planet of its natural resources, its citizens
+Strongpoint, is home to vast savannahs, fertile     turned to a life of crime. Those who didn't join
+                                                    the pirates often found themselves enrolled in
+plains, and, presently, the planetary capital of    one of the many street gangs, or earning their
+                                                    keep guarding the local slave population.
+Raider's Roost. Across the shallow seas to the      Enmity begat enmity and civility gradually
+                                                    declined until Paula "Lady Death" Trevaline
+east lies the continent of Harlan, and former       began her rule in 3015.
+
+home of Raider's Roost. The planetary capital                Trevaline's rule was absolute and
+                                                    tyrannical, the worst in a long line of despots.
+has moved nearly a dozen times in the history       It was under her auspices that the infamous
+
+of Tortuga Prime, with the last move occurring
+
+in 3042 after the previous capital was razed
+
+by the AFFC.
+
+History:
+"It might be a sweltering den of putrescence,
+
+but just let the First Prince try and come get us,
+
+and he'll see how much we love our new
+
+home." - Attributed to Colonel J. B. Strong,
+Commanding officer, Federated Suns 237th
+Light Calvary Regiment - October 21st, 2587.
+
+         Tortuga Prime would likely have gone
+unsettled if not for the Reunification War.
+During the later days of the War Of Star
+League Oppression (as it is still called by many
+Periphery nations) the Federated Suns 237th
+Light Calvary Regiment was nearly annihilated
+by Taurian defenders. The survivors deserted,
+eventually settling the planet Tortuga in 2587.
+
+         Under the leadership of Colonel Strong
+they established a small colony. After living
+out of their DropShips for the first year, the
+need for material and machinery forced them
+
+                            Issue 67-02 - Autumn 3067 - Page - 6 -
+
+
+penal island of Hard Labor was created.                    At the direction of Sumeral, rebuilding
+During the 3030's when her actions against        the shattered Tortugan aerospace assets has
+the Federated Suns had made Tortuga Prime a       become the number one priority. Largely
+priority target, Tortugan piracy suffered.        funded by Hard Labor, it is a project seeing
+Keeping her seat of power in the Tortuga          excellent success. Barring any external
+Dominions required constant income. If            interference, it is estimated that the new
+rumors are true it was while entertaining a       Pirates Of Tortuga will soon pose considerable
+representative of the Mica Majority with the      threat to travel in the Rimward reaches of the
+slow and torturous death of a prisoner that       Periphery.
+Lady Death received the inspiration for Hard
+Labor. Supposedly Lady Death's company            Notable Settlements:
+was so enthralled with the execution it gave      Raider's Roost:
+Lady Death the idea for creating a locale
+where she could guarantee death, and sell it to            Not so much a city, but a collection of
+the highest bidder. After making necessary        disassociated neighborhoods, Raider's Roost
+arrangements, Lady Death began selling            passes for the planetary capital. Of the nearly
+verdicts and sending, oftentimes innocent,        eighty thousand people who make Tortuga
+prisoners to their deaths. A lucrative practice   Prime their home, nearly three quarters reside
+picked up by Twyla Sumeral shortly after her      in Raider's Roost. It is the only official
+arrival in 3054.                                  settlement, and home to the planet's only
+                                                  maintained space port, though several other
+         During the War of 3039, her increased    communities and ports exist.
+raiding activities against the Federated Suns
+would later lead to the destruction of her                 Over the last three hundred years,
+empire. In 3042 the AFFC 9th RCT, after           Raider's Roost has been relocated multiple
+nearly three months on planet, finally captured   times, due to natural (or unnatural) disasters.
+her and razed Raider's Roost in an effort to put  Not a single structure from the original city is
+a final end to Tortugan piracy. Those who         known to remain, however the city council
+survived the collapse of Lady Death's empire      building, home to the infamous Council Of
+eked-out a meager existence until 3054 when       Death, is built in part from pieces of the
+Fuchida's Fusiliers broke their contract with     previous Raider's Roosts.
+the AFFC and fled into the Periphery, where
+they took up the reigns of the shattered                   Raider's Roost also boasts the planet's
+Tortuga Dominions.                                only officially maintained space port, however
+                                                  other unofficial ports do exist; the majority of
+                                                  which are in poor repair.
+
+Present Day:                                      Gateway Island:
+         Although Tortuga Prime (and the                   Gateway Island is home to Hard Labor,
+
+Tortuga Dominions) suffered significant losses    the worst place on an unforgiving planet. It is
+during the AFFC raid of 3042, the arrival of      a prison where the question of death is
+Fuchida's Fusiliers and skillful leadership of    answered in days or months, and a name
+Twyla Sumeral, have fostered an economic          connoting death to many inhabitants of the
+boon to the careworn settlement. For the first    Periphery.
+time in over a century commercial trade, exists
+between planets in the Tortuga Dominions,                  GPS tracking devices are implanted in
+and while Tortuga Prime has little to offer in    prisoners when they arrive at the walled
+the way of valuable exports, it's abundant        coastal encampment called Gateway. This
+water supply and aquatic life help provide        allows the extensive surveillance system to
+foodstuffs for many neighboring planets.          track (and broadcast) their every move,
+Prisoner imports continue to rise, lending        facilitating wagering upon the fate of individual
+credence to Tortuga Prime's reputation as the     inmates - a popular pastime. The current
+Periphery's prison planet.                        record holder, J.C. Strangefeld, has surpassed
+                                                  the average prisoner life expectancy of six
+                                                  months by nearly eight years. Rumors tell that
+
+Issue 67-02 - Autumn 3067 - Page - 7 -
+
+
+this ex-pirate from Federated Suns space is                              must be administered immediately and only successfully
+immune to the bite of the deadly Crossfield                              neutralizes the venom in 35% of the cases. If a bite victim can be
+Krait. More fantastical is the claim that he                             given advanced supportive care within one hour of the attack,
+secretly manufactures anti-venom and                                     (respirator, I.V. fluids) the venom will work its way out of the body
+distributes it to members of his gang.                                   in 48-72 hours and the victim usually makes a full recovery.
+
+         Transported, in the company of heavily                          Name: Banded    Crossfield Krait
+armed guards, via armored J-27 to Hard                                                    (Bungaris Fasciatis Tortugas)
+Labor, nearly half of the malnourished                                   Homeworld:       Tortuga Prime,
+prisoners fail to survive the sweltering heat.                                            Tortuga Dominions, Periphery
+Those who do quickly labor to bury the dead                              Type:            Native
+from their convoy, lest the stench of rotting                            Body Shape:      Snake-like
+flesh attract the copious deadly predators                               Coloring:        Dark grey with yellow
+                                                                                          bands from head to tail
+                                                                         Length:          Up to 2 meters
+                                                                         Diameter:        25 cm
+                                                                         Weight:          10 kg
+
+intentionally seeded upon the island. That STR BOD DEX RFL INT                                                            WIL EDG
+task completed, they suffer a miserable 1 2 1 13 4
+                                                                                                                          6       3
+
+existence while fighting to keep the rampant                             Traits:         Aggressive, Bad Hearing (4)
+jungle growth at bay, sans the help of even                                              Cold Blooded, Good Smell (2)
+rudimentary tools.                                                       Skills:         AniMelee +10 (Poison),
+                                                                                         Perception +4, Stealth +3
+         Those seeking escape first must                                 Size:           Very Small (-2)
+                                                                         Armor:          -
+
+contend with the jungle itself, then a plethora                          Attack:         1�1D6 (Bite)
+of nefarious booby traps, before finally facing                          Bite            [9D6; Lethal; Injected; 5
+the motion tracking machine guns guarding                                                minutes; 2 Doses; Cont. Effect]
+Gateway, where they might steal a ship.                                  Movement:       Ground 6/10/---; Air 15 (Glide
+                                                                                         from above only)
+
+Should they find that option unsavory they can                           Tortugan Wolverine
+make for the shores where it's a two hundred                             (Gulo Canis Tortuga)
+
+kilometer swim through Robsart Shark infested                                         Originally mistaken for a species of wolf, and thought
+waters to the nearest island.                                            to have been produced by the genetic engineering of wolf and
+                                                                         wolverine, the Tortugan Wolverine bears little resemblance to its
+Classic BattleTech Simulator Notes                                       Terran namesake, aside from its temperament. Averaging one
+    � High Gravity World: 1.2 G                                          meter in length, the Tortugan Wolverine prefers to make its
+    � High Temperature World: Assume                                     home in deadfall or small caves.
+         55�C for encounters near the equator
+                                                                                      Tortugan Wolverines hunt and live in packs, and are
+[These creatures were made using the                                     quite capable of killing prey four or five times their size. They
+Creature Creation rules for the upcoming                                 learn to hunt from the alpha pair of their particular pack, and their
+                                                                         preferred prey are large herbivores (such as cattle). Fearless
+                                                                         and aggressive, they pose a definite threat to unwary travelers,
+                                                                         and in times of food shortage are known to venture into
+                                                                         settlements and prey upon children, the elderly, or anyone
+                                                                         unlucky enough to be caught alone and outside.
+
+Classic BattleTech RPG Companion. A                                      Homeworld:      Tortuga Prime
+                                                                         Environment:    Tropical Climates
+treasure trove of information for 3rd                                    Type:           Introduced, Possibly Genetically Altered
+                                                                         Body shape:     Fur-legged
+Edition Gamemasters and Players alike.                                   Coloring:       Reddish fur with white stripe-like banding
+                                                                                         running lengthwise along the torso
+Look for it in December!]                                                Length:         100 cm
+                                                                         Height:         58 cm
+Banded Crossfield Krait                                                  Weight:         52 kg
+(Bungaris Fasciatis Tortugas)
+                                                                            STR     BOD        DEX     RFL      INT       WIL        EDG
+             The Crossfield Krait is a snake native to Tortuga                5       5
+Prime. First identified by early settler Jamison Crossfield this                               2       7          5          8                  2
+snake has many traits that make it singularly deadly. Extremely          Traits:
+aggressive, this snake makes its home in the lower jungle                                Aggressive (2), Bad Vision (2), Blood Rage,
+canopy of the equatorial islands of Tortuga Prime. A unique
+ability of the Crossfield Krait allows it to flatten its body and glide                  Good Hearing (1), Good Smell (3), Night
+short distances from trees. This silent ambush attack is the
+snake's primary hunting method. The Crossfield Krait will attack                         Vision, Pack Hunter, Showy Coloring
+any creature that passes beneath its perch, regardless of size. A
+bite from a Crossfield Krait results in an extremely potent              Skills:         AniMelee +7, Bite Grip +3, Climbing +2,
+neurotoxin being injected into the victim. The venom acts quickly
+on the victim's neurological system, first paralyzing muscles in         Size:           Perception +2, Swimming +2
+the vicinity of the bite, and then suppressing respiration.              Armor:
+Untreated bites are invariably fatal within 6 hours, although some       Attack:         Small (-1)
+colonists have survived bites on their extremities by immediately        Movement:
+amputating the bitten body part. A crude anti-venom exists, but                          Furred hide [1/0/0/0]
+
+                                                                                         1�2D6 (bite)
+
+                                                                                         Ground 6/12/24; Water 3/6; Sprinting 6
+
+                                                                                         turns; Jumping 4 meters
+
+Issue 67-02 - Autumn 3067 - Page - 8 -
+
+
+Tactical Analysis:
+
+                                   By Ron Barter
+
+                                          Continuing on from the last analysis briefing, we have arrived
+                                 at the medium weight class of `Mech, more commonly referred to as
+                                 the medium `Mech. An old Terran adage can be applied to the
+usefulness of this design, "Jack of all Trades". The medium `Mech by far is the most common
+`Mech that can be seen on the battlefield and serves a very useful purpose as being able to cover
+a variety of niches in military units requirements, both effectively and more importantly, cheaply.
+
+         Following the 3 maxims discussed in              Since the medium role is a general
+the last analysis:                               purpose one, the variety of missions and roles
+                                                 suited to this class weight are numerous, but
+         1) Speed                                there are several key roles worth mentioning:
+         2) Firepower
+         3) Protection                           1) Patrol/ Reconnaissance Hunter-Killer
+                                                 2) Fire Support
+         Let's have a look at how these maxims   3) Flank Guard and Escort
+apply to the medium `Mech.                       4) Picket
+                                                 5) Urban Defense
+         With regards to speed the maximum       6) Skirmisher
+running speed an Inner Sphere medium can
+attain is 129.6 KPH, while not as fast as some            A Patrol `Mech is essential to any
+lights, the mediums that can attain this speed   military unit; it maintains lines of security,
+(the Wraith for example) rival such light        limits opportunity of infiltration and warns of
+`Mechs as the Raven or Razorback, and there      approaching enemy attacks. At the same time
+are no Heavy or assault `Mechs that can reach    they can also be tasked with detecting and
+this speed, and most cannot average medium       neutralizing enemy recon `Mechs, denying the
+running speeds of 80 or 90 KPH (Clan Heavies     enemy the needed intel for a successful attack.
+being the exception to this of course).          Although lacking the speed of most recon
+                                                 `Mechs, they usually carry sufficient long range
+         As for firepower, a 35 ton light `Mech  weapons that combined with there own speed
+with a maximum speed of 129.6 KPH has an         to make up the difference and if not kill the
+unmodified (i.e. no endo steel chassis or ferro  enemy `Mech at least drive it off, thus denying
+fibrous armor) payload capacity of 12 tons       the intelligence anyway. Examples of this
+with maximum armor protection. A medium          include the StarSlayer, and Lynx both with
+`Mech with a top speed of 90 KPH has an          speeds of 80 KPH and large lasers or ER
+unmodified payload of 18 tons. An additional     PPC's to reach out to that enemy `Mech.
+6 tons of payload allows for heavier weapons
+to be carried, more specialized equipment like            Every combat unit needs fire support to
+jump jets, ECM, advanced targeting systems       lay down a needed barrage to repel a enemy
+can be allocated, and perhaps more               assault or to assist in a attack, this support
+importantly extra ammunition can be carried.     can be provided by field artillery, aircraft, or
+                                                 armored vehicles. A medium `Mech usually
+         The third maxim is protection, light    follows the age old axiom of the Artilleryman
+`Mechs can carry a maximum of 7.5 tons of        "Shoot and Scoot", heavy and assault class
+armor protection whereas a medium can            `Mechs can fill this role to, but they usually
+mount a staggering 12 tons of protection,        lack the mobility of a medium, the Trebuchet
+coupled with increased weapons payload and       for example has a top speed of 80 KPH and
+a very good speed capability, allows the         most variants are fitted with jump jets as well.
+medium to fill more roles than light `Mechs
+can.
+
+Issue 67-02 - Autumn 3067 - Page - 9 -
+
+
+BSW-X1 Bushwacker - 80 Km/hr     LNX-9Q Lynx - 80 Km/hr top       TBT-7M Trebuchet - 80 Km/Hr
+top speed, mounting a Extended   speed, can make jumps of up to   top speed, 150 metre Jump
+Large Laser, Class 10            150 metres, all energy armament  capacity, makes this fire support
+Autocannon, machine guns and 2   makes this `Mech an excellent    `Mech a very mobile and deadly
+Class 5 Long Range Missile       skirmisher, and recon hunter     opponent with 2 LRM-15 racks
+launchers; this `Mech can        killer.                          and a NARC Beacon for added
+perform all of the above stated
+roles quite adequately, with a                                    accuracy.
+emphasis on Long range combat
+and fire support roles.
+
+         More importantly for any unit                     As stated, in the previous article small
+commander is the cost- effectiveness of           `Mechs are best suited to urban defense, while
+medium fire support `Mechs, a Single              light `Mechs are ideal, medium `Mechs
+Salamander `Mech costs 18 million c-bills, for    complement light `Mechs and provide heavier
+that price you can purchase a lance of 55 ton     weapons to deal deadly damage at medium to
+Apollo `Mechs (4.9 million c-bills each) and      close range, with the lights luring the enemy
+have enough cash left over to purchase a hover    forces into traps. During the Second World
+scout vehicle equipped with Target acquisition    War on 20th Century Terra, the German State
+gear (TAG), to allow for designation of semi-     when fighting the English state in the Middle
+guided LRMs or indirect spotting. A single        Eastern campaign would send out 2 or 3 light
+Salamander can fire 60 missiles at a target, 4    units to harass the English forces. The English
+Apollo's can rain down 120 missiles on a          forces would respond and chase the probe unit
+target, plus there are 4 targets in a lance to    with a mixture of heavy and medium tanks,
+engage compared to a single Assault `Mech.        only to be lured into a kill zone of heavy Tanks
+                                                  with direct fire artillery. Imagine the surprise
+         Flank guard, escort and picket are       on a Enemy `Mech pilot in say a Zeus chasing
+general duties best suited for the medium         a defending Raven, only to turn around a
+`Mech, lights have the speed but not enough       corner to not only face the Raven, but a pair of
+armor or firepower to go head to head with        Hunchback medium `Mechs with fully loaded
+enemy forces that may encroach on these           Class 20 Autocannon!!
+areas. `Mech laager points (i.e. re-supply or
+repair points), need to be protected as `Mechs             Perhaps the best role of the medium
+are usually powered down. Pickets are forward     `Mech is that of a skirmisher, in this role,
+sentry's that warn of approaching enemy units     medium `Mechs are deployed forward of an
+and can delay them until the powered down         assault or after a successful attack.
+units can reach combat status again or escape.    Skirmishers, probe enemy defenses and snipe
+Flank guards, protect your flank from enemy       at command `Mechs. This type of action is
+encirclement, mediums have the advantage of       designed to harass enemy units, keep them off
+mobility to check out the flanks at great speed.  balance, probe defensive perimeters for
+As for escorts, they are the best units to        weaknesses and more importantly cause
+protect convoys bringing up needed supplies       confusion and disorder by going after
+from enemy `Mech raiders.                         command `Mechs.
+
+Issue 67-02 - Autumn 3067 - Page - 10 -
+
+
+SYU-2B Sha Yu - 119 Km/Hr top      APL-1M Apollo - Fire support         TR1 Wraith - 119 Km/Hr top
+speed, light armor, equipped with  `Mech, with only a top speed of      speed and a astounding 210
+stealth armor, Target acquisition  60 KM/hr , features a standard       metre jump capacity, this
+gear, and extended range lasers    engine for increased survivability,  medium is suited to deep
+allows this `Mech to hunt enemy    Artemis IV for better fire control   penetration recon, hunting enemy
+recon `Mechs, act as a             and 2 LRM-15 launchers. The          recon `Mechs, and makes an
+skirmisher, and deliver precision  design is very inexpensive, and      excellent flank guard.
+artillery onto enemy targets       ideal for planetary militias and
+                                   cash strapped units to fill out
+                                   there fire support lances.
+
+Famous Medium's? Well the current Champion of
+
+Solaris has used a medium to good effect including the
+
+protection of Victor Steiner-Davion on Alynia. During the
+
+recent fighting in St. Ives a House warrior unit known as the
+
+"Arcade Rangers", used medium `Mechs and unorthodox
+
+tactics to help defeat veteran units on several different
+
+occasions. Little Richard's Panzer Brigade makes extensive use
+
+of Medium `Mechs along with Heavy `Mechs for a good
+
+balance of force.
+
+The 2nd Khorsakov's Cossacks are perhaps one of the
+
+best units that make use of fast, well armed `Mechs over heavy
+
+and assault class, relying
+
+almost exclusively on
+
+medium class designs
+
+with light and a few
+
+heavy designs to round
+
+out there unit.
+
+So are Medium                                                           TSN-1C Tessen - a new foray by
+                                                                        Comstar, 97 Km/Hr top speed
+BattleMechs the solution                                                energy weapons coupled with
+                                                                        TAG, INARC, and the New C3i
+for every tactical problem                                              command and control system.
+                                                                        This `Mech is the ultimate
+that a unit can face on                                                 skirmisher that can also act as a
+                                                                        designator for fire support `Mechs,
+the battlefield? The                                                    wading into enemy lines at high
+                                                                        speed, it can seek out the most
+answer is a resounding                                                  dangerous enemy `Mechs and/or
+                                                                        the command units use iNarc to
+No! However, they are a ENF-6T Enforcer III - 80 Km/Hr and              foul up there sensors, and then
+useful component of any jump jets with a 150 metre capacity,            tag them for fire support missiles,
+                                                                        while using C3i target handoff to
+unit and a wise unit this version mounts a Gauss rifle and a            allow its lance mates to add to the
+                                                                        devastation.
+commander must make single extended range medium laser
+
+sound decisions on unit     tied into a fearsome targeting
+selection based on the      computer. In the skirmisher role, this
+overall role of the unit,   `Mech has the capacity to hunt enemy
+and what the budget         command `Mechs, strike at them, then
+allows for.                 jump to safety, only to attack again
+                            later.
+
+                            Issue 67-02 - Autumn 3067 - Page - 11 -
+
+
+                           Brother against Brother
+
+                                          By Jason Weiser
+
+Pealey Flats, Lowell Township
+New Rhodes III
+Kentares PDZ, Draconis March
+Federated Commonwealth (Suns)
+January 16th, 3063
+
+       "Dammit, little brother, why in hell are  for this. God help me, Colonel Raddick doesn't
+
+you supporting her? She's no more a Davion       want this any more than I do. A third of the
+
+than a Liao," snapped Captain James Greevy.      Regiment is from New Rhodes and
+
+Why can't he see this?                                              surrounding worlds.
+
+Why is he forcing my                                                "What is going
+
+hand?                                                               to get you and the rest
+
+       "Like it or not,                                             of your scarecrows to
+
+she is our right-" said                                             see reason, little
+
+Leftenant          Martin                                           brother?             James
+
+Greevy, with a bit of a                                             pleaded. He was
+
+smirk framed by his                                                 getting desperate. He'd
+
+green eyes and dirty                                                been alone with him in
+
+blond hair. The smirk                                               this stuffy old tent for
+
+soon faded to a frown                                               an hour now, with
+
+as he was cut off by his                                            orders from Colonel
+
+brother's retort.                                                   Raddick to "Make your
+
+       "Rightful what?                                              stubborn brother see
+
+Soverign? My ass.                                                   reason before we are
+
+She's nothing to us;                                                forced to wax him and
+
+she made that clear in                                              the rest of that
+
+3057. She's power mad Martin, and she a          collection of Sunday soldiers they call militia."
+
+spoiled Lyran princess who hasn't done a thing   It was proving to be a Herculean task.
+
+rough in her life." His long black hair blew in  "You and your money soldiers come
+
+the wind, his dark blue eyes shone with a mad    here, to your supposed home world?" Martin
+
+fury. They seemed alone in that open field, but  retorted, a nasty sneer crossing his face, "And
+
+they weren't. James had met his brother          you have the nerve? The very nerve, No!
+
+Martin in an attempt to head off what was        Unmitigated gall! To tell us about honor and
+
+coming, but Martin was an obtuse man, even       duty to our homeland and our ruler, to the
+
+as kids- Dammit to hell, he has to see, we       oath we both took? Now, James, I know I am
+
+have him outgunned and numbered. All the         not a graduate of the Goshen War College, nor
+
+militia has is 1 lance of `Mechs and a couple    a "well-traveled" sell sword like you." as he
+
+regiments of armour and infantry whose           waggled his fingers for emphasis on the "sell
+
+equipment was old in the 4th war. We're a        sword" comment. "But I think I learned a few
+
+combined arms merc unit, with a battalion of     things during my time in my OTC class in
+
+`Mechs alone. Raddick's Ravagers aren't the      College and with the Bryceland Training
+
+Kell Hounds, but dammit, we don't need to be     Battalion. One of them happened to be
+
+                           Issue 67-02 - Autumn 3067 - Page - 12 -
+
+
+loyalty." Martin's face was turning red, he was              A voice whispered into James's ear, it
+angry, he flung to his feet, and his camp chair     was a calm, gravelly voice that he'd heard
+flew back, right into the knees of the militia      many times before, in worse circumstances.
+sentry standing behind him, who, if he hadn't       "Come on now sir, throttle down before a
+been wearing his issue knee protectors, might       whole bunch of people die when they don't
+have gotten a nasty sprain out of it at least.      have to." Sergeant-Major Foxton intoned.
+
+         Martin came around the table to the                 James looked closely at his brother, it
+left, and brought his face to within inches of      seemed that the boy he'd once grew up with
+James. "I think, you forgot that lesson, big        and loved fiercely, for all of his faults, had
+brother." spitting out "big brother" as if it were  morphed imperceptibility into a man of
+a curse. "And if I have to kill you to reinforce    bitterness and not a bit ugly in character.
+that lesson, as well as to clean the stain on the
+family honor, the same honor you-"                           James turned to leave, but then, turned
+                                                    back, his brother rubbing his throat trying to
+         James saw red, his hand moved before       sooth the nagging ache.
+he thought a thing about what he was doing.
+Before he realized it, his hand had wrapped                  "I am going to say this once little
+around his brother's throat, safeties on small      brother, I am going to give you one chance
+arms from guards snick-snacked as they were         when we next meet. Here's hoping you take
+being turned off, in preparation of what was        it." James spat. With that, he stormed from
+seeming to come.                                    the tent, Sergeant Major Foxton and two
+                                                    Ravager Sentries in tow.
+
+Sedrick Heights, Lowell Township
+New Rhodes III
+Kentares PDZ, Draconis March
+Federated Commonwealth (Suns)
+January 20th, 3063
+
+         The small arms fire was tapering off       but few were outright destroyed, though one or
+now, as the militia resistance began to             two were afire.
+collapse. It was obvious to many of the militia
+that the resistance had been doomed from the                 It was then that both the proximity
+start, but they had decided to try..not that it     alarm and the incoming missile alarm went
+changed just how dumb a move it had been.           off, as two flights of LRMs smashed into the
+One of the damn fools said it was for the honor     back of his `Mech. The `Hammer staggered,
+of the flag? What flag, what honor? They only       with James barely able to keep it upright, he
+managed to get themselves slaughtered.              swerved it around in a jerky motion, the `Mech
+                                                    again almost skidding and falling on the
+         It was mostly clean up now, mostly of      pavement. It was an enemy Dervish, mostly
+infantry and downed MechWarriors, as most of        blackened from various hits, and it's left arm
+the militia `Mechs and tanks had been               hung limply at a strange angle, obviously out
+accounted for early and crushed outside of          of action. Enough however, remained of the
+Sedrick, the survivors fleeing pell-mell into       paint job to recognize just who the Dervish's
+town with the Ravagers hard on their heels.         warrior was.
+Then, the Ravagers began to take casualties,
+not many mind you, but some of the militia got               James opened a tight-beam to the
+mad, and decided to make what stands they           `Mech. "Martin, it's over, don't make me do
+could. It didn't work out very well for them in     this. You've obviously fought well, but there
+the end.                                            isn't any hope you can win this."
+
+         All this was jumbled in James's mind                The response was the right arm coming
+as he walked his Warhammer down a street of         up, and a flight of SRMs and a maroon beam
+quiet homes, many had been fought over and          of a Medium Laser stabbing forth at James's
+were in various states of disrepair and damage,     `Hammer. Both missed wide to the left.
+
+Issue 67-02 - Autumn 3067 - Page - 13 -
+
+
+Martin must be hurt; he wouldn't have           started...and the screaming, one could hear it
+
+missed a shot like that. Better end this quick  even through the armor of the BattleMech "Oh
+
+before he gets lucky and kills me.              God, NO!"
+
+James backed off a bit then aimed both                 James frantically completed the prep
+
+PPCs at the Dervish, who was shuffling in a     work on the charge then lit the friction fuse
+
+strange, damaged gait that suggested some       and took cover behind the `Mech's rear head
+
+kind of actuator damage. He placed the          cowl.
+
+reticule over the right leg, which looked the          The charge went off seconds later with
+
+worse for wear, and triggered both PPCs. The    a loud THUWMP.
+
+man-made lightning made a loud CRACK as it             But, it hadn't blown the hatch away
+
+left the cannon and                                                   completely; James
+
+proceeded                                                             grabbed his 12cm
+
+downrange, the left                                                   escape tool and began
+
+hand cannon missed                                                    to use it to pry away
+
+and turned a one-                                                     the hatch a bit more
+
+story rambler into                                                    so he could somehow
+
+matchwood, and the                                                    get in to save Martin.
+
+right hand beam                                                                   Martin's
+
+connected  and                                                        screams     became
+
+severed the leg                                                       louder and more
+
+below the knee. The                                                   incoherent. He was
+
+Dervish, stopped,                                                     screaming, "I forgive
+
+then slid straight                                                    you" very loudly now,
+
+down on its face.                                                     and soon, they
+
+James                                                                 changed to "Momma!"
+
+looked on hopefully;                                                              James
+
+he idled his reactor                                                  managed to pry open
+
+and undid his                                                         the hatch just enough,
+
+harness,   then                                                       when a 2 meter long
+
+popped his hatch                                                      jet of flame came out
+
+and threw down his                                                    of the hatch, forcing
+
+chain ladder. His                                                     James back and
+
+leaving his `Mech                                                     immolating  the
+
+became a blur, as                                                     cockpit. Martin's last
+
+he suddenly found                                                     seconds were ones
+
+himself outside the                                                   James never forgot, as
+
+Dervish's access                                                      the screams became
+
+hatch with his                                                        something that he
+
+Mydron drawn. He tried the manual hatch         would have sworn would never have come
+
+release, it didn't work, he then grabbed into   from a human throat.
+
+his haversack and produced a jury-rigged               James collapsed in the mud, silent
+
+frame charge he carried around to help          tears streaking his face. He raised his face to
+
+extricate fellow MechWarriors from the          the sky and roared an incoherent and pathetic
+
+regiment. As he began to apply the charge to    scream of rage, fury and loss.
+
+the hatch, it was then that he smelled it. It          Infantry from the Ravagers happened
+
+was burning cockpit insulation. Something in    upon James, kneeling and catotonic, his eyes
+
+the cockpit, probably the survival flares or    glistning with unshed tears in the shadow of
+
+some electrical system had caught fire and it   his fallen brother's Dervish.
+
+was spreading. Then, the pounding
+
+                      Issue 67-02 - Autumn 3067 - Page - 14 -
+
+
+                     Simulator Tech: Weaponry
+
+                     How To Make A Rotary Autocannon
+
+                                   By: Brian Stull
+
+                                          With the release of the Field Manual: Federated Suns, many
+                                 people have enjoyed the raw firepower that a Rotary Autocannon can
+                                 provide. Designs that employ Rotary Autocannon such as the Templar
+and Argus have become favorites of many players. The problem with the Rotary Autocannon is
+that there are no miniatures out yet that correctly depicts what one of these weapons would look
+like. Many people have made modifications to their miniatures using pieces from other games.
+Often these pieces are not the same scale as the Battletech miniatures, and cause the `Mech to
+look odd. I have found a way to make Rotary Autocannon out of simple brass tubes and rods,
+and I will share the process of constructing them with you.
+
+Tools and Materials                                glue or other metal bonding substance like JB
+                                                   Weld.
+
+                                                   The Process
+                                                            The first thing you need to do when
+
+                                                   making a RAC is cut the barrels. The choice
+                                                   to use tubes or rods will determine the tool you
+                                                   use for cutting. Use the pipe cutter if you are
+                                                   using tubes, and use the dikes if you are using
+                                                   rods. The rods and dikes do speed up the
+                                                   process, but they do not have the nice open
+                                                   end on the barrel that the tubes have. Using
+                                                   rods adds an additional step to make them
+                                                   look like they have an open end. I will talk
+                                                   about this later.
+
+The first things that you will need to construct            Start by cutting 6 equal length pieces
+a Rotary Autocannon from scratch are tools         for the barrels, and one piece that is just a bit
+and materials. Tools are pretty easy. I use        longer. This longer piece will be the center of
+two types of hobby files, a round file and a flat  the RAC and what you attach the other barrels
+file. I also use a pair of small dikes or wire     to. Once this is complete, some filing may be
+cutters, a pin vise with hobby drill bits, some    needed depending on your methods. If you
+needle nosed pliers, and a K&S pipe cutter.
+This pipe cutter is a special tool that can be
+found at most hobby shops for around $5.
+K&S is also the company that provides the
+brass tubes and rods to most hobby shops.
+The tubes and rods come in many different
+sizes. I attempted to stay in scale as much as
+possible when I chose tubes sizes. I chose a
+1/16" tube as the barrels for RAC 5 designs,
+and a 3/32" rod for RAC 2 barrels. I also put
+bands around the barrels once I have them in
+the proper shape. For these I use 7/32" and
+3/16" tubes. You will also need either some
+
+                     Issue 67-02 - Autumn 3067 - Page - 15 -
+
+
+used the pipe cutter, filing the ridge off that it           The next step is to add the bands
+creates as it cuts is essential. This allows the    around the barrels. You will need to use the
+barrels to fit flush with each other. Do the        pipe cutter for this. The size of the band
+same thing for the center piece.                    depends on what size barrels you used. Take
+                                                    the pipe and cut thin bands (less than 1/8"
+         Now you may begin attaching the            wide) off with the pipe cutter. Next, to get it
+barrels together. I like to start with two          to fit over the barrels may require some filing.
+barrels. While holding them with my needle          Take the round file and insert it into the pipe
+nose pliers, I place them side-by-side in the       that you just cut, and file the inside down until
+pliers with the ends I am holding flush, and        it will just fit over the end of the barrels. I also
+then I add a drop of glue. Then I take the          like to file the sides down and any ridges that
+center piece and place it in the glue and slide     may be present from the cutting process.
+it up until there is just a little bit extending    Next, fit this over the barrels and secure it into
+beyond the other end of the barrels. This           place with a bonding substance. I like to place
+extension is what I use as an attachment point      a thin band toward the front of the gun, and a
+for the RAC on a miniature. Next I remove           thicker band toward the back.
+what I have from the pliers and carefully begin
+attaching the rest of the barrels around this                The next step is optional. Use some
+center piece, until I have something that looks     Kneadatite or some other putty and fill in the
+not unlike a Gatling Gun.                           gaps that are visible between the bands and
+                                                    the barrels. This makes the gun look more
+                                                    realistic. Also, if the barrel ends don't line up
+                                                    like they should, just take a flat file to them
+                                                    until they look pretty even. Then take a pin
+                                                    vise to drill open the end of the tubes again.
+
+                                                             If you use rods for your barrels instead
+                                                    of tubes, take a pin vise with a drill bit that is
+                                                    slightly smaller than the rod, and indent the
+                                                    end of the rod. This will make the rod look
+                                                    like it is hollow like a gun barrel.
+
+                                                             Now you should have a beautiful hand
+                                                                                    made RAC ready to
+                                                                                    attach to the `Mech
+                                                                                    of your choice. If
+                                                                                    you don't get it to
+                                                                                    look the way you
+                                                                                    want the first time,
+                                                                                    don't give up. You
+                                                                                    will learn from your
+                                                                                    mistakes and the
+                                                                                    next attempt you
+                                                                                    make will turn out
+                                                                                    much better than the
+                                                                                    first.
+                                                                                              Enjoy!
+
+Issue 67-02 - Autumn 3067 - Page - 16 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 17 -
+
+
+Monte                                            Diablo:  Both  Sides
+Speak
+
+                                          Monte Diablo, very few names evoke the tragedy of the
+                                Federated-Commonwealth Civil war more than this lonely peak. The
+pivotal battle of a two-year struggle for control of the planet Giauser, Monte Diablo is seen by
+many as a turning point in the struggle for control of the spinward Lyran Alliance. As famous as
+this battle has become, much of the details of the battle have remained shrouded in mystery, until
+now.
+
+The Martial Olympiad brought together under a flag of truce combatants from both sides of the
+Civil War. The storm scoured plains of Tukkayyid played host to teams from the Lyran Alliance
+and the Federated Suns. It was here that I found Staff Sergeant Samuel Grant, LAAF and
+Sergeant Major Richard Jablonski, AFFS. Both veterans of the Clan Wars, these two erstwhile
+AFFC comrades had both been at Monte Diablo, but neither was aware that the other had been
+present. I interviewed them separately at first, then brought them together for a freeform
+discussion of that fateful day.
+
+This interview is first in a three part series.
+
+CQ: Staff Sergeant Grant, prior to the Battle of  and set up a listening post, or an ambush, and
+Monte Diablo, what was the campaign on            just wait. A lot of the times we'd shadow the
+Giauser like?                                     2nd's patrols. Kind of ambush the ambusher.
+                                                  We hit the 4th Crucis pretty hard in the first
+Grant: It was slow. I mean one of those "23       three months or so.
+hours 45 minutes of boredom, 15 minutes of
+terror a day." kind of situations. We'd go out    CQ: What happened then?
+on 48 to 72 hour patrols by company, then
+have a week or so back at base camp. It was       Grant: Well, we were on a Battalion strength
+pretty routine at first.                          patrol. It was Kilo, Bravo, and Echo
+                                                  companies. Some kind of big push that the
+CQ: But you knew that the 4th Crucis was out      puzzle palace (2nd and 7th Donegal Guards
+there?                                            Combined Headquarters) had dreamed up.
+                                                  Anyway, it was planned to be a Recon in force,
+Grant: Oh yeah, the Lancers let us know they      but things changed beau-coup rikki-tik when
+were there. When we first grounded, the 2nd       we ran smack dab into the Comguard LZ.
+had been engaged on Giauser for close to a
+year, and their morale was really in the toilet.  CQ: You mean the 167th Comguard?
+The 4th Crucis had been ambushing every
+patrol they sent into the bush and casualties     Grant: Yeah, their DropShips grounded within
+were pretty high. For whatever reason, the 2nd    a klick of our point lance, near a place called
+C.O. (Leutnant-General Delmar Voss) wouldn't      Shorthorn's Ridge. Hauptmann Carmen
+alter the patrol patterns, even though they       radioed for support and we spread out and
+were getting hit every single time.               pinned them in the landing zone. They
+                                                  deployed under fire and we cut them to pieces,
+CQ: Did this pattern continue after the arrival   I mean we hammered them for a solid 6
+of the 7th Donegal.                               hours. The minute the last `Mech was clear,
+                                                  the DropShips dusted off, so they didn't have
+Grant: It did for the 2nd. Our old man            diddly for support. After dark a few of their
+(Leutnant-General Daniel Voss-Steiner) put us     `Mechs, about a battalion, were able to
+onto a rotating patrol schedule. We'd go out      disengage and break clear. We overran their
+
+Issue 67-02 - Autumn 3067 - Page - 18 -
+
+
+perimeter about an hour later. The MP's came      patrolling were areas that we'd cleared a year
+in and took everybody left alive prisoner. I      before, I mean there was zero chance of
+heard we got a lot of good intel out of those     contact in there. The 7th did all of the patrols
+guys. After that, things got really quiet in our  that had any chance of contact, so we ended
+sector for a few months.                          up pulling all the long-range stuff, which really
+                                                  had the guys pissed off.
+CQ: Monte Diablo happened on August 17th;
+can you tell us what led up to the battle and     CQ: Then how did the 2nd end up having two
+how you happened to be there?                     lances at Monte Diablo to the 7th's one?
+
+Grant: Well, throughout the summer we fell        Grant: Well, the main reason was that we'd
+into a routine of patrol, ambush, and counter     cleared the Ephraim Valley back in May of '65.
+ambush. It worked pretty well, but what we        It wasn't even a free fire zone. Weapons were
+really wanted to happen was for the 4th Crucis    tight in there, that's how safe we thought it
+to come out and fight with their main body. I     was.
+mean everybody knew that if we could pin
+them, we'd do them pretty easily. After we did    CQ: Why was your lance from the 7th Donegal
+the Comguard at Shorthorn's Ridge, the morale     operating in a cleared area?
+really boosted. A lot of the guys began to see
+light at the end of the tunnel, so they became    Grant: We were transiting back to base camp
+a lot more aggressive, especially the 7th         when the word came down to move to contact
+Donegal. We thought we'd have this thing          at Monte Diablo. We'd already been out for
+wrapped up by Christmas.                          three days and we were pretty tired. That wore
+                                                  off as soon as we learned that the 4th Crucis
+CQ: What about the 2nd Donegal?                   Headquarters Company was up there. We all
+                                                  saw a chance to end this thing that day.
+Grant: Well, all I know is what I heard, but it
+seems that their C.O. really lost it. He was      CQ: Tell us about the early battle.
+one of those "Boy Generals" that sometimes
+come out of the Nagelring. As far as anybody      Grant: Well, we were about 8 klicks away from
+could tell, he was being groomed for one of the   Monte Diablo when we got the call. It was
+top slots in the corporation and he just needed   pitch black, I don't know, about 0330. There
+one tour as C.O. of a Combat command to           was no moon, so we ran on thermal. It made
+punch his ticket to Theatre Command. The          for slow going, because the ground was pretty
+thing was, the kid didn't seem to be able to do   broken and rocky as we approached the hill.
+anything that he hadn't learned at the            We reached the base of the mountain about
+Nagelring. He was good, especially at tactics;    0515, by that time the elements from the 2nd
+Shorthorns Ridge showed that. But it was all      were already engaged on the far side of the
+in a textbook sense, and that made him            mountain. That gave us time to deploy and get
+predictable.                                      ready to hit the 4th Crucis from over the
+                                                  ridgeline.
+CQ: How did that effect the Lyran operations?
+                                                  CQ: Was there enough light by this time?
+Grant: As far as the 2nd went, they were pretty
+much out of the fight. Voss's J.O.'s (Junior      Grant: There was on the eastern slope of the
+Officers) wouldn't piss if their pants caught on  mountain. The side we were on was still in
+fire unless they got an ok from Headquarters.     shadow, so it was a little trickier going. There
+Voss had taken to biting the head off of anyone   was a lot of chatter on the Tac-Com
+who brought him bad news. Being assigned to       frequencies, so we could hear what was going
+Voss's CMS (Command Martial Staff) took on a      on with the 2nd and we were in a real hurry to
+whole new meaning for them. They started          get into the fight.
+referring to the CMS as the "Career
+Modification System." Nobody wanted to work       CQ: You were piloting a Barghest BattleMechs,
+there, and it really showed in the stuff that     right?
+came out of 2nd's C.P. All they had the 2nd
+                                                  Grant: No, at Monte Diablo I was piloting a
+                                                  Razorback. I drive a Barghest now.
+
+Issue 67-02 - Autumn 3067 - Page - 19 -
+
+
+CQ: Ah, my notes say there was a Barghest the Tac-Com that the 2nd was going to pieces
+
+there.                                             on the other side, so as much as we wanted
+
+Grant: Yeah, there was one with the 2nd. I to, we didn't push the issue.
+
+think that the `Mech-jock driving that one got a   CQ: Had your lance suffered any casualties at
+few kills before they brought that Barghest        this point?
+down.
+                                                   Grant: Yeah, Ray Capazzutto had his
+CQ: What happened as you neared the                Commando gutted.
+ridgeline?
+                                                   CQ: Were you able to pick him up?
+Grant: We picked up some really accurate PPC       Grant: No, he was killed. The 2nd `s losses
+fire from further up the hill, so we were pinned   were much worse though. A Hauptmann, two
+for about 15 minutes. The fire was relentless      Leutnants and two Sergeants.
+and really on the dot. We finally ID'd a
+Comguards Hussar that was spotting for a           CQ: Many people considered the Lyran mission
+lance. We found out after the fight that they      at Monte Diablo a "Headhunter" mission. Were
+had that new iC3 rig, and that was why the         you ever ordered to specifically target anyone?
+
+fire was so on the spot accurate. Anyway Nick      Grant: By "anyone" I assume you mean
+Orazco was able to work his Lynx around and        General Giggens. I wasn't given any specific
+defiladed the Hussar. Once they lost targeting     instructions to target any particular `Mech or
+the fire let up and we were able to close with     person. I can't speak to what may have been
+the Comstar lance.                                 passed on discrete, because I wasn't
+
+CQ: How far from the peak were you at that         monitoring discrete. I can tell you that no one
+time.                                              ever told me to come up on discrete, so if they
+                                                   ever passed any instructions like that, they
+Grant: We were only about 150 meters below         weren't meant for me.
+the ridgeline when we closed with the
+Comguard. I remember seeing the Thug               CQ: But you did know Giggens was there,
+silhouetted. Let me tell you man, that is a        right?
+
+scary sight. The upside was that he made one       Grant: Yeah, we knew he was there. But then
+hell of a target. We all unloaded on that Thug,    again, we were all there. Buy the ticket, take
+but the damn thing wouldn't go down. It finally    the ride.
+ended up going hull down over the ridge. I lost
+track of it after that because I tangled with the  CQ: Had you been ordered to eliminate
+Tessen that came up on my right. Both of us        General Giggens, would you have done so?
+grabbed cover and began sniping at each other
+from behind boulders, it was pretty much a         Grant: Yes.
+
+                                                   CQ: Would you consider that a lawful order?
+
+stand-off, but I knew from the Tac-Com that        Grant: Yes
+things were starting to slip on the other side,
+and if we were going to make a difference we'd     CQ: AFFS High Command might disagree.
+need to make a move really soon.
+                                                   Grant: AFFS High Command doesn't sign my
+CQ: What time was it by then?                      paycheck. Listen, in combat you just don't
+                                                   have time to second-guess orders, if you have
+Grant: I'm not sure, but I'd say around 1000.      a job to do you do it. It really is that simple.
+Between the Comguard lance and how steep
+the hill was it took us quite a while to get near  CQ: What prompted the Lyran forces to
+the top.                                           withdraw from Monte Diablo.
+
+CQ: What happened when you reached the             Grant: After the Hauptman in charge of the
+top?                                               2nd's lances was killed they really fell apart. It
+                                                   was pretty evident that we weren't going to
+Grant: We never did. After the Comguard fire       dislodge them from the mountain, and as far
+let up a lance of 4th Crucis machines came         as anyone knew the command structure of the
+over the ridge and really bore down on us          4th Crucis had been eliminated. We just didn't
+hard. By this time it was pretty obvious from      see any reason to keep fighting up-hill with
+
+        Issue 67-02 - Autumn 3067 - Page - 20 -
+
+
+what we had on hand, when we could just           Grant: If they were ineffective when Voss was
+come back later with more.                        in command, they were non-existent after he
+                                                  was wounded. It pretty much brought the
+CQ: Did you later return to Monte Diablo?         entire campaign to a halt. We all just stood
+                                                  down and waited for the next shoe to drop.
+Grant: Yes, but it was almost 72 hours later.
+By that time the 4th Crucis was long gone.        CQ: Which was?
+
+CQ: Why the delay?                                Grant: Caesar Steiner's arrival on Giauser. He
+                                                  for all intents and purposes showed up and
+Grant: I wish I knew. What I heard was that       took command of the 2nd Donegal. The thing
+Voss was furious that Voss-Steiner had ordered    is, he did it without any prior authorization. He
+the 2nd in without consulting him. According to   just showed up and did it.
+folks that were in the C.P. Voss and Voss-
+Steiner had a screaming match that ended in       CQ: And the Cavanaugh Theatre Commander
+each trying to relieve the other of command.      signed off on this?
+Man, sometimes the shit piled up so deep you
+needed wings to stay above it. Anyway, by the     Grant: That was the thing, Caesar Steiner
+time they got it together enough to probe the     didn't even ask! He was well known in the 2nd
+mountain, there wasn't anything there. They       Donegal because he'd been C.O. when he was
+never had any sort of combined HQ after           younger. After all the crap that they'd been
+Monte Diablo.                                     shoveled under Voss they felt safe with him, so
+                                                  it wasn't any big stretch when he took over
+CQ: After the battle at Monte Diablo, what was    command and they left. We weren't shedding
+the campaign like?                                any tears when they left either because we
+                                                  were tired of pulling their patrols for them.
+Grant: It stopped. We just stayed in base-
+camp and held on to what we had. No more          CQ: Do you have any thoughts on Giauser,
+offensive patrols, no more nothing. As far as     Monte Diablo, or the whole campaign?
+the 7th Donegal was concerned, the fight was
+over.                                             Grant: Just that it was a waste of time and
+                                                  good people.
+CQ: What about the 2nd Donegal?
+                                                  CQ: How has it affected you?
+Grant: Pretty much the same, except the 4th
+Crucis raided their firebases more because        Grant: I'm not sure, I miss Ray Capazzutto, I
+they were further back and had a lot looser       know that. He was funny as hell and never let
+security. That's how they ended up losing their   any of the crap get him down. It's a damn
+C.P.                                              shame he had to go out for such a stupid
+                                                  reason; because a couple of spoiled silver
+CQ: What can you tell us about the raid that      spoons couldn't share a sandbox
+ended in the loss of Leutnant-General Delmar
+Voss?                                             CQ: Voss and Voss-Steiner?
+
+Grant: Just that Voss was in the C.P. when the    Grant: Victor and Katrina Steiner-Davion.
+4th Crucis overran their base camp. The 4th
+Crucis targeted the Mobile H.Q. and Voss lost     Promoted to Staff Sergeant after the Giauser
+an eye, his left arm, and both his legs. I heard  Campaign, Staff Sergeant Grant is currently a
+that the doctors said that they could have        Basic Military Training instructor at the Royal
+saved his legs if they could have operated        New Capetown Military Academy.
+earlier, but they had to medevac him all the
+way to New Munich because a fighter crashed
+into the MASH unit that was attached to the
+base camp and took it out.
+
+CQ: How did the loss of Voss affect the 2nd
+Donegal?
+
+Issue 67-02 - Autumn 3067 - Page - 21 -
+
+
+                        Monte Diablo In Memoriam
+
+                                   By Joel Steverson
+
+                                          For the two year anniversary of the battle of Monte Diablo on
+                                 the planet of Giauser, Archon Peter Steiner-Davion and First Princess
+                                 Yvonne Steiner-Davion each sent representatives to dedicate the first
+                                 memorial to the fallen warriors of the Federated Commonwealth Civil
+                                 War. Little could they have suspected the extent to which Monte
+Diablo touched both sides of the conflict. Scarcely could they believe the impact that small
+ceremony would have on their realms, or the overwhelming feeling of closure it provided to the
+survivors, successors, and victims of the war. Commando Quarterly was fortunate enough to
+have attended the ceremony, and is proud to reproduce, for the first time anywhere, the text of
+the commemorative plaque lain atop hill 1253; its words inspired by ancient Terran head of
+state.
+
+                                              In Memoriam:
+        For those who gave that last full measure of devotion to the
+
+            cause in which they so deeply believed, let our grateful
+           nations never allow their sacrifice to have been in vain.
+
+          These seven hundred names, the honorable soldiers who
+                 fought upon this planet, shall never be forgotten.
+
+           Archon Peter Steiner-Davion First Princess Yvonne Steiner-Davion
+
+Allen, TX            Paul Mann            Austin, TX            Chris Perkins    Paul Wolf
+Michael S. Trout     Dennis Gilchrist II  Robert Pigeon         Jay Freeman      Chris Searls
+Jerome M. Jacobson   Justin Harris        Darren Blair          Loren Lyle       Eric Peddicord
+David Martin         Jackie Leaf          Christopher Peterson  John Lambert     Dave Fanjoy
+Jeff Lemay           Scott Johnson        Wade Hollman          Dave Stinger     Jason Elrod
+Bentley DeMars       Terence Harris       Stephen Yung          Chris Rice       Mike DuVal
+Steve Blazo          Noble Hays           Stephen Gawenis       Lloyd Lyle       David Brigance
+Adam Davis           William Leaf         Earl Mills            Kevin Rank       Christopher Perkins
+Rahim F. Dewji       Darrel Castillo      James Blair           Richard D. Genn  Kurt Leta
+Adam Harrison                             James Lillian         Isacc Howard     Chad Derrenbacker
+Sean K. Archer       Arlington, WA        Chris Friede          Shawn Englebert  Todd Derrenbacker
+Roger (ICER) Wilson  Denise Jenner        Cameron MacDonald     Chad Walker      Matthew Shaw
+Wanda Wilson         Kevin Jenner         Tom Derryberry                         William Compston Jr.
+Gabriel Ratliff      Jon Ohlemeier        David Frederick       Carbondale, IL   Andrew Zinn
+Richard L. Hamer     Joseph Knight        John Kraemer          David Bruce      Eric Killmon
+                     Scott Jewell                               Lucas Webster    Mandy Killmon
+Arlington, TX        Mike Palase          Bellvue, NE           Dale Staley
+Tom Stanley          Jeff Ehrhardt        Andrew Hall           Tony Hicks       Cleveland, OH
+John Domanslay       Mark Mills           Chris Meyer           Kevin Collier    Robert Granfors
+Clay Crowe           Dan Niesinger        Nate Boardman                          Ethan Eberle
+Ray Kadleck          Lucas Frerlinger     Dan Eveans            Chantilly, VA    Don Rempinski
+Peyton Cell          Darin Dwicka                               Ben Klinefelter  Don Kolochek
+Joel Simmons         David Ries           Boise, ID             Carl Lucas       Joe Swartz
+Eric Allen                                Kelly Gomer           Ben Cates        Phil Roby
+
+                     Issue 67-02 - Autumn 3067 - Page - 22 -
+
+
+Brian Huss             Dover, NH              Will Readie          Tory Mulch             Livonia, MI
+Lori Huss              Dave Baughman          John Summers                                Arnoldy, Keith
+Kelly Roby             Korac MacArthur        Derek Kerr           Johnson City, NY       Belcher, Eric
+Nate Chokan            Josh Carter            The Giz              Game 1                 Chiaverotti, Paul
+Eddie Williams         Dennis Busse           Brian Kenny          Gordo J. Mosher        Harris, Herbert
+                       Nathan Milliken        Poly Meredith        Gary Wilbur            Heath, Tom
+Colonie, NY            Adam C Duclos          Martin Sweeney       Paul Parke             Long, Michael A.
+Lou Myers Jr.          David Chevalier        Raymond Orr          Karen Parke            McKinney, Clifford
+Jason Weiser           Adrith Bicchieri       Jim Britton          Michael Simpson        Pehrson, Jon
+Eric Alexopoulus       George Weatherby       Alan Hunton          Roger Simpson Sr.      Seguin, Jeff
+James Roberts          Russell Purkey         Oliver Power         Roger Simpson Jr.      Snavley, Robert
+Jeff Reiser            Joseph Bicchieri       Graeme Marden        Steven Disbro          Vogelheim, Karl
+Tim Johnson                                   James MacLeod        Jim Edwards            Wade, Aristides
+Marvin Matos           Dublin, Ireland        George Dick          Chris Hunt             Wilson, Ted
+Ryan Fontanna          Brian Kenny            Kenneth Burns        Dan Binkis             Wreblis, Jeff
+Adam Fasolot           Nicholas Whyte                              Clifford Murphy        Raulfestone, Erich
+Eric Lautensclager     Mark Hall              Graz Austria         Mike Collins           Larkins, Scott
+John Rebori            Lorcan Nagle           Thomas Andritsch     Mike Bender            Gougeon, Joshua
+Terry Duell                                   Nicolai              Bill Burch             Heath, Shawn
+Ed Rotundaro           Edmonton, Alberta      Walter Scholger      Jarrod Purseglove      Kubitski, Greg
+Jim Spencer            Amy La Olsen           Oliver Redl          John Hudson            Peace, Jim
+Bob Schlain            Conrad Shupe           Matthias Winkler     Steve Mills Sr.        Walters, A.J.
+Jason Blanchet         Shem Taylor            Daniel Jocham        Steve Mills Jr.        Nichols, Robert
+Yasu Ikehara           Andrew Bend            Philipp Jocham       Robert Craig           Brown, Chad
+Pat Lowell             Tim Bend               Georg St�bler                               Taylor, Robbin
+                       Bryce Garrison         Jean Haid            Johnson City, NY       Hetrick, Thomas
+Colorado Springs, CO   Donny Jones            Alexander Gobec      Game 2
+Andrew Poellien        Garet Danvers          Michael Pyrek        Gordo J. Mosher        Lynwood, WA
+Niket Sirsi            Steve Begin            Alex Hausch          Gary Wilbur            David Ramseyer
+Omar Bailey            Johnathan Giese        Anna Sussmann        Paul Parke             Chris Snider
+Justin Crandall        Nathaniel Olsen        Thomas Wiesler       Karen Parke            James Havliceck
+Greg Swanson                                  Andreas Gmoser       Michael Simpson        Rick Nordon
+Jerrod Dool            Frankfurt Main,        Markus Sp�tauf       Roger Simpson Sr.      Jeremy Foglesong
+Mark Swanson           Germany                Markus St�ger        Roger Simpson Jr.      Jason Ehlers
+Jon Bowen              Nils Kapeller          Willibald Stumptner  Steven Disbro          Gerry Sunada
+Ken Rehor              Stefan Augustin                             Jim Edwards            Les Wilson
+Matt Lum               Florian Elwart         Greenwood, In        Chris Hunt             Kevin Glaubitz
+Marc Scott             Tobias Fleige          Ronald P. Ralston    Dan Binkis             Richard Grise
+John E. Tiffany        Thorsten Hollerith     Rick A. Martin       Clifford Murphy        Jason P. Brower
+Mike Wheaton           Philipp K�hnel         Jason R. Byers       Mike Collins           David Draper
+Sean Masters           Christoph Reichert     Ron Whittle          Mike Bender            John Gills
+Jon Gottis             Alexander Scheibel     Theodore Crawford    Bill Burch             John Beckett
+Mo Jafari              Karl Schmidt           Derek Lawson         Jarrod Purseglove      Stuart Thomas
+Joel Steverson         Christian Waidner      Gregory Bousum       John Hudson
+Lara Harman-Steverson  Asim Beygang,                               Steve Mills Sr.        Madison, WI
+Mark Coffey            Ilias Chatziioannidis  Hamilton, Ontario    Steve Mills Jr.        John MacPartland
+Jeremy Harding         Andreas Hilgard        James Miller         Robert Craig           Peter La Casse
+Darrell Myers          Nils Janson            Stephen Strangways                          Eastwood Alexander
+                       Peter Kardas           Chris Latour         Junction City, KS      David M. Zey
+Dayton OH              David Nadal            Fred Brinkman        Michael Cox            Red Baron
+Adam Thompson          Karsten Neels          Nicholas Charland    Jason Smith            William H. Taft
+Bill Shuler            Stefan Schweitzer      David Kmet           James Nagel III        Ben Peterson
+Charles Kidd           Eberhard V.            David Abraham        Kurstan Schroeder      Ted Hooper
+Chris McIntosh         Massenbach             Charles Simpson      Todd Yehle             Amber Schell
+Christopher Pipinou                           Marc Grossman        Hugh M. Peeples        James MacPartland
+Dale Matthis           Fresno, CA             Steve Rozon          William J. Pennington  Joel Finkelman
+Dan Richards           Brad Becerra           Dan Bartens                                 Amalor Myrnnyx
+Dave Low               Rod Hicks              B.J. Baye            Kiel, Germany          Adam Cox
+David Clark            Sean Bryan             Ed Karl              Michael Wandrei        Brian Benzing
+Frank Buschelman       Rob Staris             Chuck Green          Oliver Senkel          Aaron Pavao
+James Hettel           Art Cuelho             Erik Thorup          Henning Schramm        Robin Powers
+Jeremy Barnhill        Mark Reindl            Tim Pearce           Stephan Klebowski
+Joey Carpenter                                Jeff Gusso           Daniel Albrecht        Madrid, Spain
+John Teserovitch       Glasgow Scotland       Rob van Vlimmeren    Lars Lange             Vicente Eugenio
+Kenn Potter            Garry Jackson          Gregg Henry          Ralph Krummbeck        Manzano Ortiz
+Kenny Ray Cox Jr.      Gary Sanderson         Martin Plut          Marco Nikolay          Bernardo Grau
+Garry Cooper           Mark Guz                                    Patrick Berndt         Santiago De Laurentis
+Patrick McGuire        Dave McCulloch         Jacksonville, IL     Jan Henrick Garken     Antonio Desandara
+Paul Ciaravola         Ruairi Bateson         Penton Wright Jr.                           Gineure Astolfi
+Paul Woods             Pat Browne             Travis DeLaporte     Knoxville, TN          Fernando Pastor
+Sam Mercer             Gearoid Madden         Bryan Cannon         Rusty Hellein          Ricard Navarre
+Jacob Steberl          Darmuid O'Connor       Steve Pinkerton      Andrew Norris          F�lix Bermejo
+Shawn Kendall          Billy Donovan          Nick Butcher         Sean Whelan            Pedro Pereira
+Brian Stull            Jason Cooke            Phillip Jones        Albert Scarbro         Luis Drag�
+                       Richie Ryan            Kristine Fintoski    Ralph M. Thacker       Guillermo Soria
+                       Luke Maloney           Max Stenzel                                 Zacknafein Do'urden
+
+                       Issue 67-02 - Autumn 3067 - Page - 23 -
+
+
+Jorge Aguado        Scott W. Ruppert        Chuck Stocky       Brian Blaney         Colin Welland
+David G�mez         Russ Ruppert                                                    Neil Power
+Bruno Romero        Terence D. Shaw II      Rockville, MD      Sacramento, CA       Andrew Davis
+Alberto Rodr�guez   Matthew Sin             Aaron Skrivanek    Justin Sean Nelson   Tim Marshall
+Fernando Torija     Matthew Taylor          Chris Lyons        Ginger Nelson        Ron Barter
+Paul Pargan         David Webster           Jason Ramboz       Mark Main
+Jaime Andr�s        Allen Wiles             Branden Clark      Nicholas Campbell    Tulsa, OK
+Fern�ndez           Tracy Zimmerman         Mike Brown         Troy Ussery          James Whitfield
+Ignacio Espinosa                            Mike Oren          L. Paul Egedi        Robert Whitfield
+Jorge Couso         Norfolk, VA             Robert Harris      Michael F. Zabkar    Dan Arnold
+Luis Garc�a         Kevin M. Luppino        Jeff Kautz         David Carey          Alex Woodruff
+Stormile Carter     Paul Rees               Daniel Heistand    Kevin Hagedon        Ben Phillips
+Mijail Cabrera      Harvey W. Brown Jr.     Michael Schwaab    Carl Hardy           Chris Cook
+Jose Mar�a Delgado  Christopher A. Wood     Jon Seal           Robin L. Brush       David Goodman
+Salvador Prados     Wayne D. Achippard      Brant Sponberg                          Mark Hall
+Jes�s E. �lvarez    Michael Mitchell                           Salem, MA            Sam Huerta
+                    William Sinclair        San Antonio, TX    Michael J. Mahaney   Angel Cox
+Memphis, TN                                 Jeremiah Preszler  Douglas M. Akin      Mike Villarreal
+Tyler Miles         Norman, OK              Robert Charnock    Craig Phillips       Christopher Rantz
+Brandon Thrash      Ross Hines              James Ryan         John LeBlan          Trent Thompson
+Rob Bessey          Wes Williams            Justin Burke       Jaime Royal          Trystab Thompson
+Michael Paul        Robert Hassler          Liam Martin        Steven Siano         John Schnake
+Nick Green          Erik Larsen             Francis Lyons      Dave Johnson         Bret Moser
+Jere Blalock        James Monroe                               Glenn Phillips       Jonathan Cox
+Tabatha Blackwell   Jason McElhaney         San Diego, CA
+Jesse Edwards                               James Dement       Santa Fe, NM         Victoria, British
+Greg Worf           Panama City, FL         Nathan Vickers     Roger Avants         Columbia
+Chris White         Game 1                  Joe Hunt           Angelo Micono        Clint Swereda
+Todd Thrash         John Deemer             Ben Brooks         Gary Trujillo        Dave Smith
+                    Jeremy Follis           Peter Grub         Titus Sgro           Mathew Duncan
+Miami, FL           Kirk Kirkland           Eric Springer      Eric Salzman         Trevor Record
+Mike Tunez          Travis Prall            Chris Fischer                           Brian Critchley
+Bryan Sebastian     Keith McKerm            George Blouin      Saskatoon,           Ryan McIntyre
+Chris Tunez                                 Michael Mahoney    Saskatchawan         Richard DiCastri
+Oscar Morejon       Panama City, FL         William Marshall   Paul Brown
+Daniel Fangeo       Game 2                  Robert Myers       Dan Brown            Vienna, Austria
+                    John Demer              Joe Clunis         Randy Day            Johann Haderer
+Moscow, Russia      Jeremy Follis           Anthony Sandoval   Alan Goode           Roman Paravicini
+Yuri Zuev           Kirk Kirkland           Jason Donahue      Mark Phillips        Norbert H�nigsberger
+Gleb Mitin          Travis Prall            John Young         Ryan Phillips        Stefan Cernohuby
+Artem Asaturian     Keith McKerm            Chris Vickers      Michael Reves        Gabriel Zupcan
+Andrey Borzenko     Doncaster, England      Glen Vickers       Jason Stadnyk        Christian Roith
+Aleksandr Kisanov   Mark Wallace            Brandon Nini                            Dorian Jakowitsch
+Denis Orehov        John Reeves             George Sampson     Singapore            R.F. Wehringer
+Ilya                Andrew Pickens          Ben Brock          Clarence Chan
+Igor                Tony Philips            Michael Wenski     Marcus A. Chua       West Allis, WI
+Dmitry Kuznetsov    Darren Smith            Scott Taylor       Maurice Han          Bill Masino
+Vadim Ziborov       Miles Sprakes                              Yeo Jia Tian         Rick Seidl
+Ivan Kozlov         Simon Hall              San Rafael, CA     Kerlin Zhou          Wyatt Smith
+Dmitry Lyadovsky                            Liam Grant         Andrew Chia          Sam Snell
+Dmitry Sukhanov     Porto, Portugal         Rolando Vargas     Teow Loo Shuin       John Kielman
+Vladimir            Ricardo Sousa           Simon Armstrong    Ong Rui Long         Tom Evans
+Evgeniy             M�rio Sousa             Robin Armstrong    Eddie                Gary Larson
+Nikolai Anoschenko  Pedro Matos             Rylan Grant        Rand Choo            Tim Schmidt
+Evgeniy Knyschenko  Filipe Santos           Ben Karnow         Chong Hin            Chris Trossen
+Dmitriy Kononenko   Jos� Lu�s Leit�o        Levi Grant         Chong Kiat           Mike Nelson
+Ilya Kirichenko     Jos� Henrique Pinheiro  Kelly Wong         Darren Wyatt         Rick Remer
+Ivan Chekunov       Fernando Carvalho       Alissa Shelang     Austin Lim           Kelly Galien
+Alexei Ustuzhanin                           Brad Griffin       Charles Ardy         Chris Smith
+                    Richmond, VA            Patrick Wong       James Wong
+Norcross, GA        Kate Hagopian           Jon Redditt        Edmund Low
+T. J. Austin        Chris Berry             Greg Millo         Zhou Yong Xiang
+Jason Bailey        Greg Kropp              Ambert Tarchus     Marisa Ong Yijin
+Brian Davis         Bill Kropp              Bryce Jefferson
+Leon B. Davis       Mike Varney             Robert Owens       St. Albert, Alberta
+Robert Dunkirk      Mike Diggs                                 Al Riddell
+Edward S. Dietsche  Mike Broyhill           Savannah, GA       Sean Bluett
+Rob Gatheim         Charles Millican        Shelvin Johnson    Paul Gairdner
+Mike Griffin        Alan Austin Jr.         Ron Randall        Rod Klatt
+Dustin Hughes       Nathan Bell             Gary Zabnicky
+Roland Jackson      Bill Clements           Jay Gunderson      St. Johns,
+Terry Marajda       Laurence Mangapane      Craig Hopkins      Newfoundland
+Patrick Phillips    Kenneth Heefner         Chuck Presley      Andrew Marshall
+Richard J. Pisker   Ben Warhol              Rob Shaffer        Chris Eustace
+Jason Rimeik        Bill Lemond             Scott Knight       Adam Nical
+Mark Ruppert                                Eric Old           Julia Fowler
+
+                    Issue 67-02 - Autumn 3067 - Page - 24 -
+
+
+Ye Olde Paint Shoppe
+
+The Basics of Weathering
+
+                       By: Ron Barter
+
+         So, you just finished painting a `Mech.    from the last brush stroke, continue to do this
+As it is drying you realize that even though it     until the paint looks dry.
+has an incredible paint job, it looks like it just
+walked out of a `Mech Showroom.                              The brush is now ready to start dry
+                                                    brushing, quickly run the brush back and forth
+         Now some Battletech players like their     over the area you wish the effect to be
+miniatures like this, and that's fine, I prefer to  displayed. Besides joint wear, you can dry
+make my `Mechs look like they have seen             brush black or gunmetal around gun port
+some action and show signs of wear and tear.        muzzles to mimic carbon build up from firing,
+                                                    brown paint on raised footpads to mimic
+         That is where weathering comes in, a       acquired mud, you can paint an entire mini's
+technique used by modelers to age an item,          body then after drying, do a dry brush in a
+and make it appear more realistic by showing        lighter shade of the same color; the ideas are
+signs of use and exposure to the elements.          only limited to your imagination.
+Weathering can accomplish this using many
+techniques, but the two I will mention here are              The next weathering feature is a wash,
+dry bushing and washes.                             washes enhance and actually raise the sunken
+                                                    or recessed detail of a miniature, cracks and
+         Dry brushing involves using small          grooves in the miniature become visible and
+amounts of paint that are lightly brushed over      add considerable detail to the miniature. A
+the surface of the area being painted. Small        wash is not so much as paint that is thinned
+amounts of the paint are picked up by               down, but as thinner that has paint mixed in.
+irregularities on the surface area enhancing the    To do a wash you first must select a paint
+detail of the miniature. For example, an easy       color, as you are trying to bring out detail, use
+way to show wear and tear on a BattleMechs          dark colors if the overall color of the mini is a
+miniature is to dry brush silver or steel color     lighter color such as gray, and similarly light
+paint on the joints of the miniature.               colors if the mini is painted dark overall.
+
+         To accomplish this you will need an                 First and foremost, with this
+older paintbrush, as the bristles tend to be        weathering technique make sure THE PAINT
+softer and have a higher degree of flexibility      IS DRY! 2 hours is a safe bet before you try to
+when wiping over the surface of the area being      do a wash, otherwise your brand new paint job
+dry brushed.                                        may be lost.
+
+         Next you will need a small amount of                Again, like with dry brushing the paint
+paint, dipping the brush into a paint jar is too    cap is your best friend with this technique as
+much paint!!!! The easiest way is to vigorously     well. I would first however get a small
+shake the paint jar (Cap on of course!), then       container (the medicine type pill holders or
+remove the cap, the paint on the inside surface     medicine dispensers that come with the Vicks
+of the cap is more than enough to do the job.       44 cough medicine, which are readily
+Dip the tip of the bristles into the paint residue  available at pharmacy's), and fill it with paint
+on the cap.                                         thinner (acrylic paints can be thinned with
+                                                    rubbing alcohol, enamels can use commercial
+         The next step involves removing most       brush cleaner) about 1/3 of the way up.
+of the paint that you just dipped the brush
+into, gently rub the brush into a piece of paper             After shaking the bottle, remove the
+(newsprint works best) each time moving away        cap, and using another old brush dip the
+
+Issue 67-02 - Autumn 3067 - Page - 25 -
+
+
+bristles in the paint, a little heavier than you     I would suggest that you may want to practice
+would for dry brushing. Then dip the brush           on something other than the miniature that
+into the thinner, allowing the paint to come off     you just finished painting some hours ago, but
+the brush and mix with the thinner.                  what ever you decide to practice on make sure
+                                                     it also has some raised surfaces so you can see
+         Remove the brush and clean it,              the effect.
+ensuring that it is dry, dip the brush back into
+the thinner/paint mix and transfer the brush to               Finally, for the more experienced
+the miniature. Lightly touch the brush against       painter you can also try a straight thinner wash
+the area you want to apply the wash to,              about 15 minutes after the last coat of paint,
+capillary action will actually draw the thinner      this should cause streaks in the painted
+off the brush onto the mini, if you applied to       finished that will give the appearance of repair
+much a paper towel or cotton ball can draw           work in the field (ie. Old armor bolted over
+the excess off, if it appears to light add a little  holes).
+more paint to the thinner and try it again.
+
+                                                     An Example Of This Technique
+
+Another Example Of This
+Technique
+
+                                              Issue 67-02 - Autumn 3067 - Page - 26 -
+
+
+                           News From The Front
+
+                           Recounting battles from around the Inner Sphere
+
+                                          By Joel Steverson
+
+Black Mountains, Outside Raider's Roost
+
+Tortuga Prime
+
+Tortuga Dominions
+
+March 20th, 3042
+
+Janell watched as the fleeing pirate               arm, coagulating around the elbow and ruining
+
+`Mechs stole towards a small mountain, her         the joint. Janell's brow briefly perked with
+
+eyes sending voluminous rounds of                  excitement, then furrowed in disgust as waste
+
+autocannon         fire                                             heat poured into her
+
+chasing after them. A                                               cockpit, but the heat
+
+day of reckoning had                                                couldn't suppress her
+
+finally come for the                                                rapidly growing cherubic
+
+Pirates Of Tortuga                                                  grin. I hit it!
+
+Prime. Only four                                                            The           enemy
+
+remained, one lance                                                 Trebuchet sidestepped left
+
+out of nearly a                                                     moving obliquely across
+
+company, and in one of                                              her field of view and
+
+those `Mechs, the                                                   answered with a volley of
+
+infamous Lady Death.                                                missiles. Fire blossomed
+
+Bringing her                                                        across its chest as the
+
+Enforcer to a stop atop                                             exhaust from fifteen
+
+a small hillock she                                                 LRM's kissed the
+
+leveled her BlazeFire                                               Trebuchet             goodbye.
+
+Sweetshot extended                                                  Seconds later the
+
+range large laser and                                               warheads detonated on
+
+sited her target. The                                               Janell's left leg showering
+
+new weapon was in                                                   the ground with ruined
+
+field trials, a gift from                                           armor plates. The color of
+
+the prestigious New                                                 her Enforcer's left leg
+
+Avalon Institute of                                                 shifted from green to
+
+Science. Improving the                                              yellow on her damage
+
+weapon's range by                                                   display, indicating minor
+
+nearly fifty percent                                                damage. If that's all
+
+came at the cost of                                                 you've got, this is going to
+
+significantly increased                                             be easy. The Trebuchet
+
+heat output. She                                                    turned to duck teasingly
+
+wasn't sure if the trade off was worthwhile,       behind a small hill before Janell's laser could
+
+particularly on a planet as searing as Tortuga     recharge. Glowering, she urged her fifty-ton
+
+Prime. As her targeting reticle flashed gold       prototype forward into a loping gait.
+
+she squeezed her primary trigger sending mega      As she rounded a small copse she
+
+joules of coherent light racing towards her        toggled her lance's frequency. "Shel, sweep
+
+target, nearly 570 meters away. Armor melted       around to the left. Take Argyle with you and
+
+like liquid skin from the bandit Trebuchet's left  keep them from getting past that mountain
+
+                           Issue 67-02 - Autumn 3067 - Page - 27 -
+
+
+ahead of us. I'll go right with Jason and make      that they could ill-afford to scale the face with
+
+sure they don't double back."                       Janell so close in pursuit. It was more likely
+
+           "Got it boss." Sheldon's voice           that they would circle the mountain, using it
+
+crackled back at her.                               for cover while scaling its back. If she could
+
+           "Who do you think she is?" Jason         reach the face first, she could cut them off and
+
+asked. Even the poor quality of the                 herd them back towards Argyle and Sheldon
+
+communication system could not keep the             where she'd have them caught in crossfire.
+
+excitement out of his voice.                        She and Jason were slightly closer to the
+
+           "I've got my money on the Wyvern,"       mountain, and while slower than the pirate
+
+she replied, glancing at her HUD for its            `Mechs, they could just beat them there, if she
+
+position. "Could be the Champion too. We've         acted fast.
+
+got pretty sketchy intel though. I say we slag      "Push it to the limit Jason," she called
+
+them all just to be sure."                          into her comlink. "We're going to get to the
+
+           "Fine with me," Jason replied, his       mountain first, then drive them home."
+
+voice partly drowned by the staccato bark of        "Right with you!"
+
+his          light                                                                          Janell,
+
+autocannon.                                                             focused upon
+
+           The enemy                                                    reaching            the
+
+Champion shrugged                                                       mountain ahead
+
+off the damage                                                          of her prey, first
+
+inflicted    by                                                         mistook it for
+
+Sheldon's                                                               feedback in her
+
+Blackjack,   and                                                        neuralhelmet; a
+
+continued towards                                                       deep baritone
+
+the mountain. An                                                        sound, floating
+
+eyesore against the                                                     nondescriptly just
+
+lightly forested hills                                                                      outside
+
+the black peak rose                                                           perception,
+
+nearly       seventy                                                    possibly nothing
+
+meters above the                                                        more                than
+
+surrounding terrain.                                                    background noise.
+
+Bathed in jagged                                                        Planting            her
+
+boulders     it                                                         Enforcer's right
+
+resembled a hastily                                                     leg, she twisted
+
+piled collection of                                                     back to the left,
+
+slightly melted coral                                                   carving a deep rut
+
+more than a mountain. It formed the                 in the unusually spongy ground. Myomer
+
+outermost point of an extensive stretch of          pulled taunt, like corded muscle, swinging the
+
+mountains running southwest from Raider's           massive laser into line with her target. The
+
+Roost. If the bandit `Mechs made it safely to       noise grew. Her hand wrapped tight around
+
+the mountain range the task force, of which         her joystick, Janell wrestled with inertia
+
+Janell was a part, would spend months               bringing her `Mech's massive right arm inline
+
+tracking them down.                                 with her target. Rising in volume and pitch
+
+           "Looks to me like they want to get       the crescendo nibbled at her subconscious.
+
+round there pretty badly," Jason added,             Somewhere, tucked safely away in a part of
+
+squeezing off more shots from his autocannon.       herself she kept locked away during combat,
+
+           "Yeah..." Janell's voice trailed off as  the part that thrived upon methodical
+
+she contemplated the situation.                     reasoning, something stirred; a prickly
+
+           Her lance was closing in on the          sensation dancing at the edge of her senses.
+
+bandits, pushing them south towards the             As lock-on tone rang in her ears instinct
+
+mountains, but her opponent had to realize          screamed at her to squeeze the trigger, and
+
+                               Issue 67-02 - Autumn 3067 - Page - 28 -
+
+
+just as she was tightening down upon that        begged, with all its furious pent up energy, to
+lethal device, the sensation, like a ravenous
+animal, finally clawed through into her          defy the rule of gravity. Janell dared to
+consciousness. Her chest tightened, and with
+a sharp breath, the spasm raced down her         believe, if just for an instant, that somehow,
+arm, spoiling her aim, and as the laser missed
+high and left, an overwhelming sense of dread    someway, it might indeed succeed, though as
+stole her senses from the fight, and pulled
+them back towards the mountain. The world        the spray reached its perihelion and streamed
+seemed caught in the briefness of an instant,
+as the now shrill sound pulled her in, and       downward, she knew, and she screamed.
+Janell knew, with
+all the horrible                                    The lava, thousands of degrees of
+dread of someone
+who sees before                                  searing hot liquid rock, cascaded down,
+them the last few
+seconds of their                                 scalding the ground, flash boiling the
+life speeding past,
+that which was                                   remaining globules of water from the morning
+about to come.
+                                                 rain. Within seconds the flow washed over
+         The first
+tremor knocked                                            Janell's splayed out
+mesmerized
+Janell from her                                           `Mech blistering armor
+feet, yet as her
+`Mech crashed to                                          and threatening to
+the ground in a
+tangle of steel                                           consume it entirely.
+and stone, she
+remained                                                     Never                      more
+transfixed upon
+the mountain.                                             panicked in her life than
+Like the fire that
+bursts from the                                           at that instant, Janell
+core of an
+overloading                                               made her last mistake.
+reactor, the red gout stole from the top of the
+mountain. Arcing towards the heavens, it                  Consumed                      with
+
+                                                          desperation, she thought
+
+                                                          not of her predicament,
+
+                                                          but solely of her quickest,
+
+                                                          safest, and surest
+
+                                                          method of escape. It
+
+                                                          was something drilled
+
+                                                          into her during her days
+
+                                                          in the academy, a last
+
+                                                          ditch effort to be used
+
+                                                          when everything had
+
+                                                          gone wrong.
+
+                                                             Reaching behind
+
+                                                          her head, Janell yanked
+
+                                                          her ejection cord.
+
+                                                             Her lancemates
+
+                                                          never recovered from the
+
+                                                 violent and unexpected nature of her death.
+
+*  *  *  *  *  *                                 *  *  *  *  *         *
+
+         Lady Death, using the chaos to her utmost advantage, escaped into the Black Hills
+where the AFFC task force spent three weeks chasing her before finally trapping her in a box
+canyon. Major Janell Sheridan of the 9th Armed Forces Federated Commonwealth Regimental
+Combat Team, was never recovered.
+
+            Issue 67-02 - Autumn 3067 - Page - 29 -
+
+
+Simulator  Tech:                         Martial
+Olympiad
+
+Pictures By Jason Weiser
+
+                                          The popularity of the New Star League's Martial Olympiad has
+                                 created a groundswell in the number of simulator games, many
+                                 attempting to recreate the epic engagements of the Olympiad.
+         For many people living on lower tech worlds, the standard holotable or tri-vid gaming
+console are well beyond reach. On those planets, many people still enjoy the Classic BattleTech
+simulator game in the old-fashioned stylus and paper method. The following pictures were
+taken during a historical recreation simulation of this year's Martial Olympiad in which Comstar
+faced off against the Draconis Combine. Featured above left, Comstar Adept Jason Robinette,
+and above right, Draconis Combine Tai-I Ed Lasso. The winner, Adept Robinette's units finished
+24th overall in the simulated Olympiad.
+
+Issue 67-02 - Autumn 3067 - Page - 30 -
+
+
+Simulator Tech: Scenario #1
+
+Recon, In Force
+
+       By Robert Pigeon
+
+          With input from: Ross Hines
+
+Background:                                        lines on Terra, St. Jamis has also ordered the
+Personal Journal: Adolph Guenther                  development and production of many brand
+                                                   new designs. It is these designs that ComStar
+         I was afraid we were going to have to     has come to test.
+use riot gas upon our own forces when
+Precentor Cabral asked for volunteers for this              On the dry, desolate hills of the Austin
+mission.                                           Wildlife Preserve, selected elements of
+                                                   ComStar's 31st Division will meet the newly
+         The Precentor Martial needed tactical     formed Devine Retribution Level II, a unit
+information about the new units that the Word      composed completely of Expatriates; former
+of Blake has been fielding in the last few         Com Guard officers that were trying to redeem
+years. Precentor Cabral was given the task of      ComStar from the inside many left when
+putting together a "pirate" force that was to      Victor Steiner-Davion became Precentor
+land on New Earth and test, not only the           Martial, and they realized that their mission
+Blakist's machines, but also their will to fight.  was impossible. Devine Retribution is a unit
+ROM had discovered that a newly formed             cobbled-together from the officers that left at
+Level II has recently been deployed to New         that time. This will be their first trial by fire.
+Earth, and that these "Expatriates" have been
+outfitted with many new `Mechs.                    Game Setup:
+                                                            Lay out the BattleTech maps as show.
+         The Precentor Martial doesn't want us
+to openly start anything with the Word of          Use Both Open Terrain maps from BattleTech
+Blake, so our forces will be going in as           Map Set 5, both Rolling Hills maps from
+"Pirates," but Precentor Cabral told us that he    BattleTech Map Set 3, the Scattered Woods
+wasn't going to be sending his "lambs" to the      and the Lake Area maps from BattleTech Map
+slaughter. He called this mission a, "Recon...     Set 2.
+In force!"
+
+Situation:
+Austin Wildlife Preserve
+New Earth, Chaos March
+1 Apr 3067
+
+         For the past decade the Word of Blake
+has been stepping up is propaganda campaign
+in the Chaos March. Through any means
+available to them, they have bribed, coerced,
+or browbeat their way into administering to the
+Hyper-Pulse Generators and garrisoning many
+of the planets in the March.
+
+         At the same time, Precentor Martial St.
+Jamis began a large build up of military forces
+to strengthen and expand the Militia. Along
+with continuing production of already existing
+
+                                              Issue 67-02 - Autumn 3067 - Page - 31 -
+
+
+                                                   ACTION                      VICTORY POINTS
+
+                                                   ComStar
+
+Attacker:                                          Per WoB `Mech Destroyed before turn 10 10
+         The attacker consists of a Level II from
+                                                   Per WoB `Mech Crippled before turn 10  5
+The Molehill Climbers III-kappa 31st Division
+(The Lost Boys IV-theta), ComStar's 6th Army       Per WoB `Mech Destroyed after turn 10  5
+
+The Volunteers II-alpha                            Per WoB `Mech Crippled after turn 10   2
+
+Demi-Precentor VIII Adolph Guenther (P 2, G 2)     Word of Blake
+          BL6-KNT Black Knight (BV: 1,846)
+                                                                                          -10
+Demi-Precentor II Walter DuPonce (P 3, G 2)
+          THG-12E Thug (BV: 2,214)                 Per ComStar `Mech Destroyed            -5
+
+Adept XIII Tos Newson (P 2, G 2)                   Per ComStar `Mech Crippled
+          MON-76 Mongoose (BV: 1,122)
+                                                   Victory Conditions:
+Adept XX Morgan Blakcheque (P 3, G 3)
+          SPT-NF Spartan (BV: 1,664)                              VICTORY TABLE
+
+Adept VII Victory Hassan (P 4, G 3)                        Total Point                    Results
+          ST-8A Shootist (BV: 1,596)
+                                                   31 or higher Decisive ComStar Victory
+Acolyte IIX Jeremy Thredgil (P 4, G 3)
+          EXT-5E Exterminator (BV: 1,566)                         16 to 30  Substantial ComStar
+
+Deployment:                                                                               Victory
+          The Black Knight, Mongoose, Spartan,
+                                                                  6 to 15 Marginal ComStar Victory
+and Shootist will enter from the eastern edge
+of Desert Mountain Map on turn one. The                           -5 to 5                 Draw
+Thug and Exterminator will enter from any side
+of either map on a later turn (see special rules)           -6 to -15       Marginal WoB Victory
+
+Defender:                                          -16 to -3026 Substantial WoB Victory
+          The defender consists of a Level II
+                                                   -30 or lower             Decisive WoB Victory
+from Dreams of Revenge III-alpha 10th Division
+(Shooting Stars), Word of Blake Militia            Special Rules
+
+Devine Retribution II-alpha                        Hit and Run Rules
+Demi-Precentor (Adept IV) Ord Mandell (P 4, G 3)            ComStar is not here to destroy the
+
+          WHF White Flame (BV: 1,676)              Word of Blake Level II (no matter how much
+Adept V Janice Brothers (P 4, G 3)                 the individual warriors want to) They are here
+                                                   to asses the fighting capabilities of the Word of
+          VQR-2B Vanquisher (BV: 2,290)            Blake's new `Mechs; to this effect the ComStar
+Adept II Bruce Burns (P 4, G 3)                    machines are all broadcasting their battle
+                                                   ROMs to a nearby Skulker scout vehicle.
+          LGC-02 Legacy (BV: 1,551)                Precentor Martial Gavin Dow has determined
+Acolyte XII Vito Kawasaki (P 5, G 4)               that 90 full seconds of fighting should be long
+                                                   enough to get the intelligence that he needs.
+          GUR-2G Gurkha (BV: 895)                  After turn 15, all ComStar `Mechs will exit, at
+Acolyte IV Willis Markham (P 5, G 4)               best speed, the western edge of the battlefield.
+
+          BLF-21 Blue Flame (BV: 1,676)            First Round
+Acolyte II Jennifer Motiff (P 5, G 4)                       Due to the unexpected assault by the
+
+          LNC25-04 Lancelot (BV: 1,256)            ComStar forces, and the relative inexperience
+                                                   Devine Retribution has with working together,
+Deployment:                                        the Word of Blake Forces will be too shocked
+         The defender may set up anywhere on       to return fire on the first turn.
+
+the Desert Hills map.
+
+Issue 67-02 - Autumn 3067 - Page - 32 -
+
+
+Word of Blake Initiative
+         Due to the fact that this Level II has
+
+been together for less than a month, they are
+unable to work together well until something
+spurns them on. To represent this, the Word of
+Blake will always loose Initiative until the first
+`Mech (ComStar or Word of Blake) has been
+downed
+
+Attacker Deployment
+         The attackers are trying
+
+(without any real conviction) to
+appear as pirates. To help
+accomplish this, the ComStar
+forces will only deploy the four
+`Mechs mentioned in Attacker
+Deployment, until the first ComStar
+`Mech is crippled or destroyed. At
+that point, the last two `Mech may
+enter from any edge of either map,
+on the next turn.
+
+Aftermath:
+         "I have never professed to
+
+be a `True Believer,' but the way
+the ComStar was heading was
+fundamentally wrong and against
+the tenants of the organization that
+I joined all those years ago.
+
+         That being said the `Pirate'
+raiding forces certainly proved why
+ComStar and not the Clans were
+victorious at Tukayyid. They
+mauled us, but they have also
+learned that we too fought and
+bled on Tukayyid.
+
+         Though they came out of
+the exchange `ahead' it was they
+who were forced to flee the field,
+not us.
+
+         This battle may not have
+been the Word of Blake, but his
+Will be Done!"
+
+- From the personal log of
+Demi-Precentor (Adept IV) Ord Mandell
+
+                                              Issue 67-02 - Autumn 3067 - Page - 33 -
+
+
+                     Simulator Tech: Scenario #2
+
+                     The Hunt For November-231
+
+                            By Dave Baughman
+
+Situation:                                                                 Precentor IV-Epsilon Ronald Anderson
+Upland Plains                                                  (Gunnery 0, Piloting 2) EXT-4D Exterminator
+Kathil, Federated Commonwealth
+June 25th, 3065                                                            Adept XII-Epsilon Denise Kramer (Gunnery 1,
+                                                               Piloting 2) JR7-D Jenner
+            As the fighting in the Formed Federated
+Commonwealth heated up, the Word of Blake devised a                        Adept IV-Epsilon Juan Rodriquez (Gunnery 2,
+plan to steal key technologies from the Steiner and Davion     Piloting 3) HSR-200-D Hussar
+militaries. One such operation was the move to steal the
+Davion targeting computer; though this operation spanned                   Adept X-Epsilon Aaron Stein (Gunnery 1,
+several works and numerous different methods, one              Piloting 3) JVN-10N Javelin
+particular phase of the operation took place during the
+fighting on Kathil. Several months earlier, the Word of Blake              Adept I-Epsilon Richard Pierce (Gunnery 3,
+special forces team Merciful Cleansing II-Alpha had            Piloting 2) THE-N Thorn
+assassinated and assumed the identities of Emphatic
+Communication II-Alpha, a Com Guard unit that had                          Adept V-Epsilon Herman Beecher (Gunnery 1,
+volunteered to help the Allied forces fighting on Kathil.      Piloting 2) NXS1-A Nexus
+
+            After their arrival on Kathil, the false Emphatic  Defender:
+Communication was integrated into the 2nd NAIS Cadre,                      The defender is November-231, a MechWarrior
+where they fought with great skill. Ultimately, however,
+Merciful Cleansing dropped its pretense when November-         from the 2nd NAIS Cadre who has become separated from
+231, who piloted a tarcomp-equipped Templar was                her unit, and is now being stalked by Merciful Cleansing II-
+separated from her lance by a "chance" rockslide. Pouncing     Alpha.
+quickly, the WOB unit descended on the lone `Mech. Just
+over a minute into the fight, the WOB operatives detonated                 Leftenant Barbara Franks (Gunnery 3, Piloting 4)
+a satchel charge that had been concealed in the leg,           TLR-1OA Templar-A
+shattering its hip - after this, it was only a matter of time
+before the mighty assault `Mech fell before the light WOB      Victory Conditions:
+machines.                                                                  The goal of Merciful Cleansing II-Alpha is to
+
+            "Emphatic Communication" II-Alpha disappeared      capture a working example of the Federated Suns' new
+less than an hour later, but thanks to the jamming of          targeting computer; they must also eliminate any evidence
+November-231's communications, the Cadre's `Mech               of their ambush, so the Templar's pilot must not survive.
+Commanders never realized what had happened. Any
+investigation into the vanished `Mech unit ended when the            � The Attacker wins a decisive victory if they render
+2nd Cadre was wiped out in the course of the fighting.                    the Templar inoperable without destroying its
+                                                                           targeting computer.
+Set-Up:
+                                                                     � The Attacker wins a marginal victory if they render
+         Set up two standard BattleTech map sheets side                   the Templar inoperable, but also destroy its
+                                                                           targeting computer.
+by side. The
+                                                                     � The Defender wins a marginal victory if it exists off
+Defender sets up                                                           the far right edge of the play area.
+
+in the hex row on                                                    � The Defender wins a decisive victory if it exists as
+                                                                           described above after destroying three or more
+the far left of the                                                        enemy `Mechs.
+
+play area; see                                                 Special Rules:
+                                                                           Attacker Arrival: The attacker arrives during the
+special  rules
+                                                               end phase of turn one, placing one `Mech on each of the
+below for attacker                                             "six" map edges (that is, one on the left, one on the right,
+                                                               and one on the top and bottom of each of the two map
+setup conditions.                                              sheets.
+
+Attacker:                                                                  Sabotage: Word of Blake sympathizers have
+            The attacker consists of Merciful Cleansing II-    sabotaged the Templar. During the end phase of turn 5, the
+                                                               player controlling Precentor Anderson should roll a critical
+Epsilon, a Word of Blake special forces team masquerading      hit check against the Templar's right leg. Re-roll any results
+as the Com Guard unit Emphatic Communication II-Epsilon.       of "12."
+
+                                                                           Optional Rules: If playing with level 3 rules, the
+                                                               Exterminator is equipped with a null-signature system.
+
+                                Issue 67-02 - Autumn 3067 - Page - 34 -
+
+
+Simulator Tech: Scenario #3
+
+Vive la Patrie!
+
+       By Buster G. McCall
+
+Background:                                       failed. Siouxsie wanted confirmation from the
+Siouxsie's Banshees                               person commanding this ship.
+DropShip Spirit                                   "Captain Pit�n, what's going on out there?"
+Fort Loudon
+Tamar March, Lyran Alliance                                The calm, heavily accented reply
+24 December 3062                                  belayed the concern Captain Murice Pit�n felt
+                                                  for his beloved DropShip as it bucked through
+        The Union-class DropShip, Spirit,         the atmosphere over Brunei. "Capitaine
+groaned in protest at the infernal temperatures   Nansouty, il fait beau. All is well. No ci-
+generated by her steep angle of approach into     devants anywhere on our scopes."
+Fort Loudon's upper atmosphere. Captain
+Siouxsie Nansouty ordered the rapid 2G, 4-                 Ci-devant was a term Siouxsie heard
+day, return to Fort Loudon as soon as she         several Fort Loudon locals use over the past
+entered the system. Her best response to          year. From its use, she figured it must be a
+Victor Davion's call to arms. Victor's call was   derogatory term some native Loudonites,
+sure to draw the units stationed on Fort          especially the anti-Katherine activists, adopted
+Loudon into what appeared to be a full-scale      when referring to any loyalist forces. Her
+civil war. Siouxsie wanted to land her            mercenary liaison, Major Lawrence Montkreith,
+returning raiding party on-planet before the      tried to explain the term's origination, born
+conflict engulfed her support personnel left      during an ancient Terran revolution in a state
+garrisoned near Monterre in the jungle            called France. Siouxsie remembered studying
+continent of Brunei. This was definitely not      the French Revolution while at the War College
+the homecoming Captain Nansouty envisioned.       of Goshen, but more as a backdrop to the rise
+Nansouty's 5-month foray into Clan occupied       of a young Corsican officer named Bonaparte.
+territory had proved extremely profitable. She    Typically, she had dismissed the story as
+brought back a large stash of Clan weaponry       irrelevant and steered the conversation back to
+and expendables at the cost of only one           the preparations for her expedition into clan
+medium `Mech destroyed, zero casualties.          space. But now, her own troops were
+Returning to Fort Loudon was supposed to          beginning to use the term. Tensions were high
+herald a great celebration to ring in the New     between the three major units garrisoning Fort
+Year, not more fighting.                          Loudon. Captain Nansouty prayed her troops
+                                                  had not already entered the fray.
+        The Spirit suddenly dropped as the ship
+encountered heavy turbulence. The sensation                Siouxsie sensed the animosity between
+left Siouxsie's stomach somewhere near the        the house units garrisoning Fort Loudon even
+back of her throat, but switched her focus from   before she departed for the deep raid into Clan
+her musings back to the landing at hand.          Jade Falcon space five long months ago.
+Data feeds connecting the cockpit of her          Marshal Orsina, Commander of the Fourth
+Leopard, a highly modified Thug, to the Spirit's  Davion Guards, actively led anti-Katherine
+sensor array didn't register any hostile craft,   movements across the planet. Even
+but ship-to-'Mech connections sometimes           submitting signed editorials to the popular
+                                                  resistance newsletter, Lib�rateur. Siouxsie
+                                                  expected Orsina to rally behind Victor's
+
+Issue 67-02 - Autumn 3067 - Page - 35 -
+
+
+standard and challenge Major General Ito's         Nova Cat elemental turned MechWarrior. "A
+Fifth Alliance Guards for control of Fort          warrior lives to sharpen his claws in combat.
+Loudon. What Siouxsie didn't know was the          A warrior does not revel in time away from the
+choice other units on planet would make            fight."
+between maintaining defenses against the Clan
+threat or joining what promised to be a bloody              "Oh, lighten up big guy," taunted the
+civil war. With all communication from Fort        indomitable Trent, "we've got to get you a
+Loudon down, or jammed, Captain Nansouty           hobby. Maybe you'd be interested in tyin' tin
+would have to wait until she landed at the         cans to the tails o' stray cats. Oh! But then
+Zettle Metals mining company spaceport in          again, I guess that wouldn't be your cup o'
+Monterre's industrial sector to learn more         milk."
+about Loudon's political climate.
+                                                            Budgie gracefully pivoted his Yu Huang
+        Siouxsie felt the Spirit slow and rotate   toward the much smaller Enforcer III and
+roughly 45 degrees in preparation for landing.     pointed to his `Mech's massive LBX-20
+External cameras focused on the spaceport,         autocannon with the stubby barrel of his ER
+searching for any signs of potential enemy         PPC. "I might begin collecting the remains of
+activity. Captain Nansouty exhaled a heavy         neurohelmets I have forcibly removed from
+sigh of relief when all she saw were the heavy     smart-mouthed kittens."
+loaders and other equipment common to an
+industrial port. Seconds later, the Spirit                  "Stand down!" ordered Captain
+touched down in one of the empty pads.             Nansouty. "Captain Pit�n just reported a lance
+                                                   of unidentified `Mechs headin' this way. He's
+        "Capitaine, we have landed safely,"        tried to hail them, but no response."
+proclaimed the now cheerful Captain Pit�n,
+clearly relieved his ship made it relatively                             * * * * * * *
+unscathed, "Souhaiter la Bienvenue en                       Siouxsie gingerly stepped over the
+Monterre."                                         remains of a 5th Alliance Guard Jenner as she
+                                                   brought both of her ER PPCs in line with an
+        "Merci Captain Pit�n," replied Siouxsie,   enemy Highlander. Twin arcs of azure
+"an excellent landing. My complements to the       lightening reached out to caress the Alliance
+crew. Please leave your sensors active and let     `Mechs already battered torso. Armor flash-
+me know if anything tall and metallic heads        boiled and ran in rivulets down the
+our way."                                          Highlanders legs as smaller, more deadly bolts
+                                                   of ravenous, highly charged particles searched
+        "As you command, Capitaine," Pit�n         the vulnerable internals for succor. One spark
+acknowledged.                                      must have located a still full ammo bin. For in
+                                                   the next instant, a series of rippling explosions
+         Siouxsie then gave the sign for techs to  blasted the back casing from the Highlander,
+lower the ramp. She triggered the automatic        rocking the assault `Mech violently. The left
+disconnects to external communication and          arm hung limp at the hapless `Mech's side as
+power feeds as the bay's restraints freed her      the huge machine dropped like a rag doll, face
+Leopard from their protective embrace.             first, to the ground. Battle damage
+Stepping slowly at first to avoid damaging any     assessment (BDA) registered the `Mech as still
+equipment in the bay, Captain Nansouty             operational, but the uncontrolled fall clearly
+gracefully led the three remaining `Mechs of       told of a pilot knocked unconscious from the
+her command lance out of the DropShip and          massive feedback created by the ammo
+into the sweltering jungle heat of Fort Loudon's   explosion.
+equatorial regions.                                         Not wasting any time, Siouxsie charged
+                                                   forward to point-blank range and raked the
+         "Cap'n, it's sure good to land on a       downed `Mech with six Medium Pulse Lasers.
+friendly DZ," said the youngest, yet most          The already taxed heat sinks struggled to
+deadly, member of her company, the crack           dissipate the massive amounts of heat
+shot Trent "Headshot" Thi�bault, riding a state-   produced by the lasers' focusing `Mechanisms.
+of-the art Enforcer III.                           Siouxsie was forced to hit her shutdown
+
+         "The kitten's words do not befit a
+warrior," added Budgie, the massive former
+
+Issue 67-02 - Autumn 3067 - Page - 36 -
+
+
+override as the emerald beams stitched deep      Alliance Caesar immediately turned and moved
+fissures into the back, arms, and legs of the    toward the 'downed' Leopard, apparently
+Highlander, but the tough rear armor             looking for an easy kill. Just as the Caesar
+prevented any serious wounds. Exasperated,       began to step past Budgie's Yu Huang, both
+Siouxsie drove her foot through the battered     Budgie and Siouxsie rolled to bring nearly all
+torso, crushing the remaining structure and      their offensive weaponry to bear on the still
+destroying the Highlander's fusion heart.        confident Caesar. Siouxsie sent five lasers,
+                                                 coupled with one of her ER PPCs directly into
+         Glancing down the street, Captain       the legs and torso of the advancing Caesar.
+Nansouty noted Budgie's lame, yet still          Some of the deadly beams found their way
+functioning, Yu Huang, laying barely 30          into the vulnerable internals, but all missed the
+meters from it's severed leg and surrounded by   Caesar's vital components. Budgie's strike
+at least 14 burning Fenrir battle armor husks.   proved much more lethal. Propelling himself
+Tactical showed two Fenrir retreating to the     onto his back using his ER PPC wielding left
+north. They were done for the day. Trent still   arm; the former Nova Cat toggled for standard
+had the Alliance Nightsky on the ropes, but      ammo in his large bore autocannon,
+the Caesar seemed to have disappeared after      unleashing a deadly hail of fire directly into the
+absorbing Siouxsie's last volley. Just as        Caesar's already battered right side. Under the
+Nansouty started to switch to IR, hoping to      Yu Huang's withering fire combined with the
+spot the heat plum that rose above all but the   sympathetic, and equally violent, discharge of
+coolest running `Mechs, her proximity alarms     the Caesar's Gauss Rifle capacitors, the
+warned her of an enemy emerging from a side      Alliance `Mech simply ceased to exist.
+street directly behind her.
+                                                          Siouxsie made the Sign of the Cross
+         Before Siouxsie could dodge out of the  and sent a prayer of thanks to God when she
+street, a violent crash struck her `Mech         sensed another presence on the street. She
+squarely between the shoulders, shattering       deftly righted her `Mech and faced the new
+nearly all the Leopard's back armor. Luckily     arrival.
+the Caesar's ER PPC missed low and to the
+right, turning a parked hovercar into a small             Waving his Enforcer III's right hand in a
+sunburst shattering any remaining unbroken       mock salute, Trent bowed to the tactical
+glass in a nearby bakery. Wishing to avoid any   prowess displayed by his elders then gestured
+further exploitation of her nearly non-existent  over his right shoulder. "You'll find a one-
+rear armor, Siouxsie triggered her jump jets     armed, decapitated Nightsky about three
+and sailed out of the Caesar's line of sight.    blocks east of here and a couple of squashed
+                                                 Fenrir about five blocks north."
+         Siouxsie continued to track the Caesar
+through Budgie's targeting system. The                    Siouxsie returned Trent's salute then
+Alliance MechWarrior seemed uncertain about      stood in awe as hundreds of locals poured onto
+his next move, pivoting back and fourth          the, until recently, deserted streets around the
+between the downed, unmoving Yu Huang and        Banshee `Mechs. Some moved to help Budgie
+the building Siouxsie just bounded over.         out of the cockpit of his downed Yu Huang
+Seizing the opportunity presented by the         while others were leading the surviving
+Caesar's indecision, Nansouty formed a plan.     Alliance warriors down the street where young
+She contacted her number two, putting the        and old jeered and cursed the ci-devants.
+plan into action.                                Then the crowd began to chant in unison
+                                                 waving old Lyran Commonwealth banners.
+         "Budgie, don't respond. I want you to   Captain Siouxsie Nansouty didn't know if this
+play possum. Lay there like your `Mech's         was the type of response Victor Steiner-Davion
+dead. In about eight seconds, I'll give you a    expected, but she did know she would thank
+target warriors dream of."                       God for another victory and stay here, doing
+                                                 whatever she could to protect these people.
+         Bounding her Leopard back into the      The next thing she knew, Siouxsie was
+street with the Yu Huang directly between her
+and the Caesar, Siouxsie dropped prone as
+clumsily and violently as she could. The
+
+Issue 67-02 - Autumn 3067 - Page - 37 -
+
+
+standing on her battered Leopard's shoulder                  Budgie (Piloting 4, Gunnery 3)
+chanting with the people...                                  Yu Huang Y-H9G (BV 2,226)
+Vive la Patrie! Vive la Patrie! Vive la Patrie!
+                                                             Trent "Head-Hunter" Thi�bault (Piloting 4, Gunnery
+Game Setup:                                                  3) Enforcer III ENF-6T (BV 2,018)
+         Lay out the BattleTech maps as shown
+                                                             Special Rules
+(hex 1501 is the northeast corner of both                    1. The Banshee player may seize the initiative
+                                              maps).         twice during the scenario. The Banshee player
+                                                             must declare this before rolling the dice for
+Deployment:                                                  initiative. This represents Siouxsie's knack for
+         Siouxsie's Banshees have moved out of               anticipating the enemy's next move.
+                                                             2. The Banshee `Mechs will not withdraw
+Zettle Metals Incorporated's spaceport to                    during the scenario. 5th Alliance Guard
+intercept advancing elements of the 5th                      `Mechs will withdraw off the east edge of the
+Alliance Guard.                                              board if stripped of all offensive ranged
+                                                             weapons capable of inflicting 5 or more points
+Attacker:                                                    of damage. The Guard battle armor will
+         Enter from the east edge of the board               withdraw off the north edge only after 12 of
+                                                             the 16 suits are destroyed.
+on Turn 1.
+                                                             Victory Conditions:
+First Leutnant Rudolph von Klebber (Piloting 4,                       The 5th Guard player wins a total
+Gunnery 3) Caesar CES-3R (BV 1,775)
+Leutnant Christopher Plummer (Piloting 5, Gunnery            victory if all Banshee `Mechs are destroyed
+3) Highlander HGN-732 (BV 2,206)                             while only losing one friendly `Mech (the Fenrir
+Leutnant Aaron Baugh (Piloting 4, Gunnery 4)                 are expendable). The Guards win a marginal
+Nightsky NGS-4s (BV 1,080)                                   victory if the above conditions are met, but two
+Leutnant Christi Henderson (Piloting 5, Gunnery 4)           friendly `Mechs are destroyed (again, the Fenrir
+Jenner JR7-D (BV 669)                                        are expendable).
+1 Fenrir Battle Armor Platoon (Gunnery: 4)
+4 Squads, 16 Troops (BV 888)                                          The Banshee player wins a decisive
+                                                             victory by destroying or forcing the withdrawal
+                                                             of all attacking units while losing only one unit.
+                                                             The Banshees win a marginal victory if two
+                                                             units are lost while destroying or driving off all
+                                                             attacking units.
+
+                                                             Any other result is a draw. Happy hunting.
+
+Defender:
+         Banshee `Mechs enter anywhere along
+
+the west edge of the board on Turn 1.
+
+Captain Siouxsie Nansouty (Piloting: 3, Gunnery 2)
+Leopard LPD-D1, 3054 (BV 2,400) *
+
+* You can find this `Mech in HM Pro under the `MechForce UK
+`Mech directory. Looks just like the old Battledroid Cestus
+
+NOTE: May substitute a Victor VTR-10D (BV 2,584)
+
+Issue 67-02 - Autumn 3067 - Page - 38 -
+
+
+Simulator Tech: Scenario #4
+
+Chasing Death
+
+       By Joel Steverson
+
+Background:                                                    been proud of us. At this point I almost
+         In 3042 the Armed Forces Federated                    hope there isn't an afterlife. I don't
+                                                               think I could stand facing her after we
+Commonwealth 9th Regimental Combat Team                        failed her like that."
+descended upon Tortuga Prime in the Tortuga
+Dominions. Their goal: The utter destruction                   - From AFFC Leftenant Sheldon
+of the Pirates Of Tortuga, and capture of their                Jackson's personal journal
+leader, Paula "Lady Death" Trevaline.
+                                                      Special Rules:
+         Their unexpected arrival caught the
+Tortugan defeders by surprise, and a running          Earthquake:
+battle ensued.                                                 At the beginning of every turn roll 2D6.
+
+Situation:                                            If the result is equal to 6 or more, an
+Black Mountains, Outside Raider's Roost               earthquake occurs. After the first earthquake
+Tortuga Prime                                         occurs, increase this target number to 10.
+Tortuga Dominions
+0627 March 20th, 3042                                          The first earthquake is a pre-eruption
+                                                      tremor and imposes a +3 to hit modifier for all
+         Following a brutal initial engagement        weapon attacks during the turn in which it
+with the Pirates Of Tortuga, the AFFC forces          occurs. Additionally, all `Mechs standing at
+pursued several scattered elements. Pursuit           the start of the movement phase must make a
+group 4 gave chase as their opponents,                PSR at +3 modifier.
+believed to include Lady Death, raced towards
+the Black Mountains, and potential safety.                     If, for the duration of the game, any
+                                                      additional earthquakes occur, they add a +1
+                  "I still get shivers just thinking  modifier to weapons fire, and require a PSR for
+         about it. One minute we had the pirates      each `Mech standing at the beginning of the
+         trapped between us and the major.            movement phase with a +1 modifier.
+         Then the next thing I knew the mountain
+         just exploded. This enormous fireball        Eruption:
+         comes out of the top and crashed down                 At the end of the movement phase on
+         on the major.
+                                                      the turn in which the first earthquake occurs
+                  I remember hearing her scream       the volcano erupts. The eruption is centered
+         right as the eruption hit. I don't really    on hex 0808 on the Large Mountain #1
+         know what happened next, it was all so       mapsheet, and has a blast radius of 8 hexes.
+         disjointed. We blew it though. For all       All hexes within this radius are converted to
+         the effort we put up after the Major         Liquid Magma hexes and retain their current
+         went down, we may as well have laid          elevation.
+         out the red carpet for the pirates
+         retreat.                                              Standing `Mechs within the blast radius
+                                                      take 2D6 points of damage to four randomly
+                  That's what gets me the most. If    determined locations (determine which column
+         we'd at least brought them in I could        of the hit location table to roll on as if the
+         have told myself that at least she'd have    attack came from hex 0808). Prone `Mechs
+                                                      within the blast radius take 2D6 points of
+
+Issue 67-02 - Autumn 3067 - Page - 39 -
+
+
+damage to every location. In either case,           `Mechs standing in a Magma hex generate an
+make separate damage rolls for each location.       additional 10 points of heat.
+
+         After the eruption the Magma will                   `Mechs entering a Magma hex may
+spread by one hex each round until it reaches       become stuck. For each Magma hex entered
+a 10 hex radius.                                    make a PSR. If the roll fails, the `Mech
+                                                    becomes stuck and may make no further
+Exiting The Field:                                  movement during that round. A failed roll
+         Unless an attacking `Mech is missing a     does not cause the `Mech to fall, though a
+                                                    `Mech may fall due to a subsequent failed
+leg, it must attempt to exit the field once it      PSR. At the beginning of the following turn's
+meets any of the following conditions:              Movement Phase, make a PSR for any stuck
+                                                    `Mech. If the roll is successful, the `Mech may
+    � Three Pilot Hits                              move normally. If the roll is unsuccessful the
+    � Two Engine Hits                               `Mech may not move, but may make another
+    � One Gyro Hit                                  PSR in subsequent turns.
+    � Unable to do 5 or more points of
+                                                             A `Mech that jumps into a Magma hex
+         damage with weapon attacks.                automatically becomes stuck.
+         Defending `Mechs may fight to the
+death.                                                       A `Mech that falls while stuck, remains
+                                                    stuck.
+Gravity:
+         Due to the increased gravity of Tortuga             Attacks against stuck units receive a -2
+                                                    to hit modifier.
+Prime, all `Mechs suffer the following effects:
+Divide the Walking MP of each `Mech by 1.2                    Finally all PSR's made by a `Mech
+(round down at .5) and calculate a new              occupying a Magma hex suffer an additional
+Running MP.                                         +4 modifier.
+
+         Calculate the damage for any falls         Nonfunctional:
+normally, then multiply the result by 1.2 and                For purposes of this scenario, a `Mech
+apply that amount of damage per normal
+falling rules.                                      unit is considered nonfunctional when it loses
+                                                    a leg, suffers two gyro hits, or is unable to
+Heat:                                               inflict 5 or more points of damage with
+         Due to the tropical nature of the planet,  weapon attacks.
+
+all `Mechs generate 1 additional heat point per     Game Setup:
+round.                                                       Lay out the
+
+Magma:                                              BattleTech maps as
+         Magma hexes cost 2MP per hex and           shown. You will need
+                                                    the Large Mountain #1
+generate additional heat for `Mechs standing in     map from BattleTech
+and/or moving through them.                         Map Set 5, and the
+                                                    Woodland map from
+         Additionally, at the end of the            BattleTech Map Set 6.
+Movement Phase, each `Mech's moving                 Treat all Woods hexes
+through Magma takes 2D6 points of damage            within 10 hexes of hex
+to all locations exposed to Magma (legs if the      0808 on the Large
+`Mech is standing, all locations if the `Mech       Mountain map as rough
+falls while moving through Magma).                  terrain. Treat all water
+Furthermore, if a `Mech both starts and ends        hexes on the Large
+its movement in Magma it takes an additional        Mountain #1 map as
+2D6 points of damage to each location               clear hexes of the same
+exposed to Magma.                                   elevation.
+
+         `Mechs moving out of a Magma hex
+generate an additional 5 points of heat, while
+
+Issue 67-02 - Autumn 3067 - Page - 40 -
+
+
+Deployment:                                         Victory Conditions:
+         See each unit's entry in the following              The scenario ends when all the units
+
+two sections.                                       from both sides have been destroyed, exited
+                                                    the field, or are rendered nonfunctional.
+Attacker:
+         The attacker consists of Pursuit Group              Victory points are awarded as follows:
+
+Four, AFFC 9th RCT. The Enforcer and                    � Per enemy unit destroyed (+ its BV in
+Blackjack enter through either Large Mountain                victory points)
+#1 map hexes 0117 or 0216. The
+Warhammer and Clint enter through either                � Per friendly unit lost (- its BV in victory
+Woodland map hexes 0101 or 0201.                             points)
+
+Pursuit Group Four                                      � Per defending exiting the field (+ its BV
+                                                             in victory points)
+Major Janell Sheridan (Piloting 3, Gunnery 2)
+Prototype* ENF-5D Enforcer (BV 1334)                Aftermath:
+*The prototype replaces the Enforcer's Large Laser           Although the AFFC was successful in
+with an ER Large Laser.
+                                                    capturing Lady Death and eliminating the
+MechWarrior Jay Downes (Piloting: 5, Gunnery 4)     Pirates Of Tortuga within twenty years a new
+BJ-1 Blackjack (BV 795)                             group of outlaws would take over and revitalize
+                                                    the Tortuga Dominions.
+Leftenant Shel Jackson (Piloting: 5, Gunnery: 4)
+WHM-6R Warhammer (BV 978)
+
+MechWarrior Argyle Jones (Piloting: 3, Gunnery 2)
+CLNT-1-2R Clint (BV 931)
+
+Defender:
+         The defender consists of surviving
+
+elements of the Pirates Of Tortuga. They enter
+through either Large Mountain #1 map hexes
+0106 or 0107.
+
+Pirates Of Tortuga
+
+Paula Trevaline (Piolting: 3, Gunnery 2)
+TBT-5N Trebuchet (BV 1296)
+
+MechWarrior Dan Wilson (Piloting: 4, Gunnery: 3)
+WVE-6N Wyvern (BV 996)
+
+MechWarrior Tara Vance (Piolting: 5, Gunnery 4)
+CN9-A Centurion (BV 772)
+
+MechWarrior Ron Windsor (Piloting:  5, Gunnery:
+4)
+CHP-2N Champion (BV 839)
+
+Objective
+         The attacker's objective is to prevent
+
+the escape of, and destroy all the defending
+`Mechs.
+
+         The defender's objective is to escape,
+exiting through the north edge of the
+Woodland map, and to destroy as many
+attacking `Mechs as possible.
+
+Issue 67-02 - Autumn 3067 - Page - 41 -
+
+
+                        Commando Painting Gallery
+
+                                      Pictures Of `Mechs painted by various Commandos
+
+                                                                                                         "The Toronto Touqued Scumdogs"
+                                                                                                         Painted by: Martin Plut
+
+                                                                                                                       The lance was painted using Testors model
+                                                                                                         paints. After priming, the units were painted with a
+                                                                                                         base coat of "Flat Battle Grey". The minis then
+                                                                                                         received a coat of black wash to darken all the cracks
+                                                                                                         and details. A rough gray dry-brush was applied
+                                                                                                         followed by a dry-brush of white. After the course
+                                                                                                         initial dry-brushing, the minis were again black-
+                                                                                                         washed. A final dry-brush of flat gray was applied.
+                                                                                                         The course white dry-brush followed by the second
+                                                                                                         ink-wash is what contributed mostly to the "mottled"
+                                                                                                         effect. A thinned white paint was then absorbed onto
+                                                                                                         an old toothbrush and sprayed onto the minis in a
+                                                                                                         mist/spray manner to augment the "mottled" effect.
+
+                                                                                                         Commando Bio:
+                                                                                                                       Martin has been playing Battletech for over
+
+                                                                                                         15 years, since the original release of the box-set.
+                                                                                                         Over the years, he has acquired every Battletech
+                                                                                                         (non-battledroid) miniature and painted them all with
+                                                                                                         good skill. Martin joined the Commando ranks after
+                                                                                                         the creation of Classic Battletech by FanPro Games.
+Martin was once identified as "Setting the bar of excellence for other Commandos to benchmark" by the ComandoCO during the
+Martial Olympiad. Great pride was taken with this criticism and hard efforts are endured to keep up to the expectations of his fellow
+Commandos.
+             As an Engineering manager, part-time university student, husband and recent father, Martin has difficulties scheduling time
+for Battletech events. Efforts have been made by Martin to recruit two new Commandos for the Toronto area that will assist in
+spreading the love and enjoyment of ClassicBattletech to southern Ontario as well as sharing the glory and truth of the WORD OF
+BLAKE!
+
+Stone Rhino
+Painted By Tim Piazzi
+
+             I based painted the Stone Rhino
+black. Then I used a wash of Fortress Grey.
+The gray was a little thick and washed over the
+black in a marbleized pattern. Then, I
+highlighted with Red and Orange. I printed out
+the Decals Scum posted and applied the
+Commando Logo and painted my Commando
+number.
+
+Commando Bio:
+             I have been married for 14 years to
+
+my lovely wife Dana and have my daughter Gail
+(11years old) and son Tony (just turned 22
+months). Except for my tour of duty with the
+Marines, I have lived my life in Michigan. I am
+just two months short of my 10th Anniversary at
+Ford Motor Company. All but the first six
+months have been spent as a
+Toolmaker/Machining Specialist.
+
+             I got introduced to BattleTech in 1987 While stationed at Camp Pendleton CA. I was a founding member of Morguhn's
+Marauders. In 1988 when I came home I brought a copy of the Marauders home and Introduced BattleTech to my friends. We played
+BattleTech off and on for some eight years. In 1996 We started up BattleTech playing full time, My job as a Machining specialist
+provided the time and opportunity (computer controlled machines provide lots of down time while they run) to roll and record all of the
+Clan Toumans. I got Clan Star Adder and Goliath Scorpion as my two Clans.
+
+             The highlight of my gaming career was back in 1998. My daughter (all of 7 at the time) and I entered a local Bloodnamed
+Tournament. When the dust settled and lasers cooled, my daughter Gail had won herself the Kerensky Bloodname. A father could
+not be prouder!
+
+                                              Issue 67-02 - Autumn 3067 - Page - 42 -
+
+
+Commando Catapult                                    Commando Centurion
+Painted By Andrew Hall                               Painted By Joel Steverson
+
+                 I started with a base coat of grey               I painted this `Mech with Polly's acrylic paints. I started
+followed by applying watered down black ink          with a wash of dark gray (I don't primer my mini's) and began layering
+indiscriminately over the `Mech. A higher            on different shades of gray, white, and silver, working from dark to
+concentration was played on top, which allowed       light and using mostly dry-brush techniques. The weathering details
+the downhill flow of water to carry some ink down    were added later using a combination of rust colors, and highlights for
+to the lower extremeties to balance out the          worn spots. Finally, I finished with a clear coat spray. I chose the
+concentrations. I then used red ink for the          Centurion for my Commando `Mech as it has always been a favorite
+highlights followed by orange ink to give it a       of mine, and I was particularly interested in seeing how the color
+reddish-orange appearance. Afterwards, I added       scheme would turn out. I found the degree of detail in the miniature
+details such as warning stripes, writing,            challenging enough to make it a rewarding piece to paint.
+commando symbol, etc. For the base, I used a         Commando Bio:
+metal file to smooth the sides. Next, using Elmer's
+glue, I glued on dirt and placed flock above the                  Joel Steverson has been playing Classic BattleTech since
+glue dirt mix.                                       1985. He's been married to his wonderful wife, Lara, for almost four
+                                                     years. Together they have a dog, cat, Greenwing Macaw, but not
+Commando Bio:                                        kids, yet. He works in the Information Technology field, as an e-mail
+             Andrew Hall, an eight year veteran of   & network administrator. When he's not tied to a computer he enjoys
+                                                     reading, writing, and a variety of outdoor activities - including the
+Battletech, is currently a pre-health Biology major  recently acquired hobby of skydiving.
+at the University of Nebraska-Omaha. For an
+occupation besides student, Andrew is a 3rd year                        Commando Lynx
+AFROTC cadet and laborer at the Offutt Aero                             Painted By Robert Pigeon
+Club. For interests, Andrew is a devoted fan of
+the Nebraska Cornhuskers and is very involved in
+politics.
+
+Issue 67-02 - Autumn 3067 - Page - 43 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 44 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 45 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 46 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 47 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 48 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 49 -
+
+
+Issue 67-02 - Autumn 3067 - Page - 50 -
+
+
+
+
+A Classic BattleTech Fanzine

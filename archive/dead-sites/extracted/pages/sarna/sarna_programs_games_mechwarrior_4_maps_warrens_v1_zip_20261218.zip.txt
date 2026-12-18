@@ -1,0 +1,51 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/maps/warrens-v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_maps_warrens_v1_zip_20261218.zip
+TITLE: warrens-v1.zip
+
+ZIP archive with 7 entries:
+  Warrensreadme.txt (1790 bytes)
+  warrenstactical.jpg (117981 bytes)
+  warrens-v1.tga (37650 bytes)
+  Warrens-v1.nfx (2132 bytes)
+  Warrens-v1.nfo (2131 bytes)
+  warrens-v1.mw4 (638346 bytes)
+  warrens-v1.dep (14016 bytes)
+
+--- Preview: Warrensreadme.txt ---
+Map Name                   : Warrens-V1
+Game                       : (Mechwarrior 4 & Black Knight)
+Date Released              : 04/17/2002
+File Name                  : 
+Author                     : Solarmech
+E-Mail Address             : Solarmech@aol.com
+Map Can be Found At        : http://www.mektek.net
+Author's Homepage          : http://www.mektek.net & http://members.aol.com/~Solarmech/index.html
+Description                : A series of interconnecting canyons 
+
+*BUILD INFORMAION*
+Credits                     :
+Programs Used              : Photopaint 7+, ImageJ, Terragen, MW4 Mission Editor
+Build Time                 : WAY to long
+Additional Credits         :
+Version                    : Version 2 of terrain / Version 1 of mission
+
+*GAME INFORMATION*
+Single Player              : No
+Multiplayer Modes          : Attrition, Destruction, Team Attrition, Team Destruction, CTF, KotH, Team KotH
+Theme                      : Desert 
+Type                       : Arena?
+Bot Enabled                : Yes
+Bot Friendly               : No
+Pre-Added Bots Presant(MP) : 0
+
+Number of Polygones        : 1,800
+Map Size                   : 2 by 2 
+Known Bugs                 : Near Team 4 Drop Zone, invisiable ramp at entrance to dead end canyon. The overview map is distorted.  
+
+Copyrights/Permissions     : Yes, but I have to be sent a copy or told where I can download it.
+
+Notes                      : This map requires both the warrens-tex2.zip (Terrain) and the warrens-v1.zip (mission)
+                             The files from the warrens-tex2.zip are to be placed in the mechwarrior4/resources/maps directory
+                             The files from the warrens-v1.zip are to be placed in the mechwarrior4/resources/usermissions directory 
+

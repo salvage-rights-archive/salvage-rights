@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/windows/btgraph.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_windows_btgraph_zip_20261218.zip
+TITLE: btgraph.zip
+
+ZIP archive with 2 entries:
+  cygwinb19.dll (393728 bytes)
+  btgraph.exe (4076259 bytes)

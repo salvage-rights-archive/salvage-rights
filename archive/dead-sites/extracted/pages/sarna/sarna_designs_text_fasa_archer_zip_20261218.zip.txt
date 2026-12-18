@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/archer.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_archer_zip_20261218.zip
+TITLE: archer.zip
+
+ZIP archive with 1 entries:
+  archer.txt (1274 bytes)
+
+--- Preview: archer.txt ---
+______________________________________ARCHER____________________________
+
+
+
+TONNAGE:							70.0
+
+INTERNAL STRUCTURE:		endo steel			 3.5
+
+ENGINE:				280 XL				 8.0
+
+	WALKING MP:	4
+	RUNNING MP:	6
+	JUMPING MP:	0
+
+HEAT SINKS:			11(22)				 1.0
+
+GYRO:								 3.0
+							
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			216				13.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		22		30/13
+	Rt/Lt TORSO		15		20/10
+	Rt/Lt ARM		11		 22
+	Rt/Lt LEG		15		 30
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Large Laser			RA		2		 5.0
+Long Range Missle 20 Rack	RT		5		10.0
+ AMMO (LRM) 12			RT		2		 2.0
+Artimis IV FCS			RT		1		 1.0
+CASE				RT		1		 0.5
+ER Large Laser			LA		2		 5.0
+Long Range Missle 20 Rack	LT		5		10.0
+ AMMO (LRM) 12			LT		2		 2.0
+Artimis IV FCS			LT		1		 1.0
+CASE				LT		1		 0.5
+Medium Laser			CT(R)		1		 1.0
+
+
+	An improvement over the old Rasalhague/Wolf's Dragoons Archer
+featuring the original 20 racks of missles and using a combination of both
+ER and old-tech Large Lasers to control the heat output.  overall not a
+bad mix of laser and high level missle capacity; the duel loads of ammo
+for each launcher is a definate plus for those who like to be able to
+mix-n-match ammo types. 
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

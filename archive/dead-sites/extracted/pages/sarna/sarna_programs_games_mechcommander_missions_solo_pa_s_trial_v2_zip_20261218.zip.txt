@@ -1,0 +1,28 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_trial_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_trial_v2_zip_20261218.zip
+TITLE: pa_s_trial_v2.zip
+
+ZIP archive with 2 entries:
+  Trial.txt (301 bytes)
+  Trialv2.dpk (167900 bytes)
+
+--- Preview: Trial.txt ---
+Author-Rogue
+
+Email address-RogueRaith@Aol.com
+
+Mission title-Trial
+
+Mission description-A Wolf Clan Trial of Position
+
+Planet-Port Aurther
+
+Solo or Multiplayer mission-Solo
+
+Primary Mission objective-Destroy all Enemies
+
+Mission settings-Artilary=none, Drop weight=75, RP=110000 
+ 
+
+

@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_bmr_vehicle_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_bmr_vehicle_tables_zip_20261218.zip
+TITLE: rus_bmr_vehicle_tables.zip
+
+ZIP archive with 5 entries:
+  BMR_Vehicle_Tables/Vehicle Assault BMR.txt (248 bytes)
+  BMR_Vehicle_Tables/Vehicle Heavy BMR.txt (216 bytes)
+  BMR_Vehicle_Tables/Vehicle Light BMR.txt (287 bytes)
+  BMR_Vehicle_Tables/Vehicle Medium BMR.txt (277 bytes)
+  BMR_Vehicle_Tables/ (0 bytes)
+
+--- Preview: BMR_Vehicle_Tables/Vehicle Assault BMR.txt ---
+Alacorn Mk VI Heavy Tank,1
+Sturmfeur Heavy Tank,2
+Schrek PPC Carrier,3
+Partisan Heavy Tank,4
+Demolisher Heavy Tank,5
+Ontos Heavy Tank,6
+Ontos Heavy Tank,5
+Schrek PPC Carrier,4
+Partisan Heavy Tank,3
+Behemoth Heavy Tank,2
+Challenger X MBT,1
+
+--- Preview: BMR_Vehicle_Tables/Vehicle Heavy BMR.txt ---
+Zhukov Heavy Tank,1
+Patton Tank,2
+Po Heavy Tank,3
+Manticore Heavy Tank,4
+Pike Support Vehicle,5
+LRM Carrier,6
+SRM Carrier,5
+Bulldog Medium Tank,4
+Von Luckner Heavy Tank,3
+Rommel Tank,2
+Tokugawa Heavy Tank,1
+
+--- Preview: BMR_Vehicle_Tables/Vehicle Light BMR.txt ---
+Yellow Jacket Gunship,1
+Striker Light Tank,2
+Harasser Missle Platform,3
+Hunter Light Tank,4
+Saladin Assault Hovertank,5
+Saracen Medium Hovertank,6
+Scimitar Medium Hovertank,5
+Pegasus Scout Hovertank,4
+Scorpion Light Tank,3
+J. Edgar Light Hovertank,2
+Cavalry Attack Helicopter,1

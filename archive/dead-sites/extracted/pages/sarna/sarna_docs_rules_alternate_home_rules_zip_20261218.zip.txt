@@ -1,0 +1,204 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/home_rules.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_home_rules_zip_20261218.zip
+TITLE: home_rules.zip
+
+ZIP archive with 1 entries:
+  home_rules.txt (13736 bytes)
+
+--- Preview: home_rules.txt ---
+From: rheney@csugrad.cs.vt.edu (Bolo Mk XXXIX)
+Newsgroups: rec.games.mecha
+Date: 1 Feb 1994 01:22:06 -0500
+
+Hello,
+
+	O.k., these are some of the home rules we use.  Any comments or
+suggestions?
+
+	-Rick.
+
+CHOBHAM Reactive Armor
+     Each ton of chobham gives 10 points of reactive armor.  A
+location may have an amount of chobham equal to 5% the mechs
+total tonnage +1.  Every time a location with chobham armor is
+hit, roll one die.  if the die roll is equal to or less than the
+number of charges on that location, then one charge goes off and
+the mech takes no damage from the attack.  Chobham is not
+effective against melee attacks, or artillery attacks.
+
+     Chobham Reactive armor may be added to Omnimechs in pod
+space.  May be added in 1 or 1/2 ton lots.
+
+FUSION CANNON:           Clan Version        IS Version
+     Minimum Range:             -                   1
+     Short Range:               6                   5
+     Medium Range:             14                  10
+     Long Range:               20                  15
+     Extreme Range:           100                  75
+     Maximum Range:           LOS                 LOS
+     Damage:                   20                  15
+     Heat:                     20                  15
+     Tonnage:                   8                   9
+     Criticals:                 3                   4
+
+All Fusion Cannon:
+     Fusion Cannon recieve a -2 bonus to hit.  This weapon fires
+a stream of fusion energy from the mechs fusion powerplant.  Only
+vehicles with fuision plowerplants may use this weapon.
+
+Innersphere Fusion Cannon:
+     Inner Sphere version has a minimum range of 1 because of
+slow tracking mechanisms.
+
+FOUR ARMED BATTLEMECHS:
+     Tonnage: (IS of both arms / IS of mech) x IS mass.  Round to
+nearest .5  ton.
+     Critical: 8 (4 from LT and 4 from RT)
+     IS value: same as original arms
+     Max Armor: same as original arms
+     Critical slots: same as original arms
+
+     Four armed mechs may make up to 4 punch attacks per turn. 
+The arms are used in tandem pairs, that is first the top/bottom
+two are used and then the other two are used; the order they are
+used in does not matter.  All attacks made by the arms that are
+used second, suffer a -2 penalty.
+     When an "arm hit" result is rolled, roll randomly to
+determine which of the two arms on that side is hit.
+
+ARM SHIELDS:
+        Crit: 3 (4 for Ferro-fibrous shield)
+        Tonnage: 1 (.5 for Ferro-fibrous shield)
+        DP: 6 (Clan DP: 8)
+
+      Automatically protects arms.  A pilot skill roll is needed
+to protect, the Center Torso, Left/Right Torsos, and Head. 
+Subtract the current DP of the shield from the damage to the arm, 
+If the damage penetrates the shield, the arm takes the surplus
+damage on it's armor and the shield receives 1 point of damage. 
+If damage does not penetrate the shield, then it takes no damage.
+      The shield may not protect the head (or Torsos) on any turn
+that hte arm it is mounted in fires weapons mounted (or held) in
+it or punches/pushes.
+
+CHARGED PARTICLE SHIELD
+      Innersphere Charged particle shield:
+        Range: 1 hex
+        Heat: 2
+        Tonnage: 2
+        Crit.: 2
+
+      Clan Charged particle shield:
+        Range: 1 hex
+        Heat: 1
+        Tonnage: 1
+        Crit.: 1
+
+      Is mounted as a weapon (i.e. facing front, back, arm, leg,
+etc.).  When on the CPS produces heat every turn.  Any PPC fire
+which passes through the 1st hex in the firing arc the CPS is
+mounted in receives a +2 penalty to hit.
+
+VERY SHORT RANGE MISSILES
+     VSRM (Very Short Range Missile)  These missiles receive a -2
+bonus to target anything in short range but double the penalty
+for other ranges.
+
+Inner Sphere Technology
+  Weapon  Heat  DMG      S    M    L    Tons  Shots  Critical
+VSRM/3     3     *      1-2   3    4    1     30       1
+VSRM/6     4     *      1-2   3    4    2     15       1
+VSRM/9     5     *      1-2   3    4    3     10       2
+
+Clan Technology
+  Weapon  Heat  DMG      S    M    L    Tons  Shots  Critical
+VSRM/3     3     *      1-3  4-5   6    +     30       1
+VSRM/6     4     *      1-3  4-5   6    1     15       1
+VSRM/9     5     *      1-3  4-5   6    1+    10       1
+
+     * Each missile does 4 points of damage.  Roll hit location
+for each missile that hits.  VSRM/9 uses the "10" column on the
+missile table to determine how many hit (subtract one from the
+the VSRM/3 uses the "6" column dividing the result by two (round
+up).
+
+MULTI-MISSILE SYSTEM
+     MMS (Multi-Missile System)  These missiles are extremely
+short range.  They have no range penalties.  They receive a bonus
+to hit based on the range to the target.  They take up + ton and
+1 critical.  Each missile does 1 point of damage.  To determine
+how many missiles hit start rolling for groups of 20 on the
+appropriate table when there are less than 20 missiles left roll
+on the next closest table (always choosing the smaller table)
+until all the missiles are accounted for.  If there is an odd
+missile left over roll on the 2 table and subtract 1 from the
+number of missiles that hit.  When determining where the missiles
+hit, roll each seperately.
+
+                        +2  +1  +0  -2  Bonus to hit
+Weapon      Heat   DMG   S   M   L   E   Tons  Shots  Crit
+MMS/9         3     *   1-2 3-4 5-6  ?    1/2    5     1
+Clan-MMS/9    3     *   1-3 4-6 7-9  ?    1/4    5     1
+
+PHASED ARRAY RADAR
+	Must be placed in a torso or head location.
+
+     Critical: 2, tonnage: 1
+     Critical: 1, tonnage: 1 (Clan)
+
+  Gives +2 bonus to hit any airborne craft (including mechs that
+jumped this turn, the +1 penalty for targeting a jumping mech is
+not applied)  Works only with direct fire weapons.
+
+     The PAR may be mounted externally, if so, it uses 1 less
+critical slot, the bonus becomes +3, and it has the following
+restrictions:
+
+  Any time the location which mounts the PAR is hit, roll a die
+on a 1 the radar is hit instead.  It can take 12 points of damage
+before it is destroyed/blown off (exess damage to the PAR unit is
+lost for that shot).  It stops working after it takes 6 points of
+damage.  PAR may be targeted by mechs with a targeting computer.
+
+VERY LONG RANGE MISSILES
+VLRMs (Very Long Range Missiles)
+
+               +4   +2   +0 (Penalty to hit)
+Weapon    Min  Sh   Md   Ln   Ht   Dmg  Ton  Crit      Ammo/ton
+VLRM/10   7    8    16   24   5    *    4    2         12
+VLRM/20   7    8    16   24   7    *    8    4         6
+VLRM/30   7    8    16   24   9    *    12   6         4
+
+               +4   +2   +0 (Penalty to hit)
+Weapon    Min  Sh   Md   Ln   Ht   Dmg  Ton  Crit      Ammo/ton
+VLRM/10   4    10   20   30   5    *    2    1         12
+VLRM/20   4    10   20   30   7    *    4    3         6
+VLRM/30   4    10   20   30   9    *    6    5         4
+
+Missiles do 1 point of damage each.  Roll hit location for each
+missile separately.  Target modifier within the min. range is min
+range penalty plus short range penalty.
+
+RECOILLESS RIFLE
+Weapon         Ht   Dm   Sh   Md   Ln   Shot      Crit      Ton
+RR (IS)        0    3    2    4    6    50        1         1
+RR (Clan)      0    3    2    4    6    50        1         .5
+
+CHAINGUN
+Weapon    Ht   Dm   Sh   Md   Ln   Shots     Crit      Ton
+IS        1    4    1    2    3    100       1         1
+Clan      1    4    1    2    3    100       1         1/2
+
+RAIL REPEATER
+     These are a smaller, automatic version of the Gauss Rifle.
+
+Weapon    Ht   Dm   Mn   Sh   Md   Ln   Shots     Crits     Ton
+IS        2    6    -    1    2-3  4    25        1         3
+Clan      1    6    -    1-2  3-4  5-6  25        1         2
+
+GATTLING CANNON
+Weapon    Ht   Dm   Sh   Md   Ln        Shots     Crit      Ton
+IS        3    8    1-4  5-8  9-12      30        4         4
+Clan      3    8    1-5  6-10 11-15     30        3         3
+

@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_skovold_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_skovold_v1_zip_20261218.zip
+TITLE: pa_s_skovold_v1.zip
+
+ZIP archive with 2 entries:
+  Skovold.dpk (180948 bytes)
+  Readmesoon.txt (286 bytes)
+
+--- Preview: Readmesoon.txt ---
+Mission 4 Operation Salamander
+
+Side: Inner Sphere
+Tonnage: 500
+RP: 425000
+Artillery: 2 Small
+Sensor: 2
+Objectives: Destroy All enemies
+            Protect General Skovold's Mauler
+	    Proceed to Extraction Point
+
+For comments or questions E-mail Birdman mbirdman@micron.net

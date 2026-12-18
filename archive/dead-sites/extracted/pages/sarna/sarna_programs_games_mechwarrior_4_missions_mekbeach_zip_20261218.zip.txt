@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/mekbeach.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_mekbeach_zip_20261218.zip
+TITLE: mekbeach.zip
+
+ZIP archive with 11 entries:
+  Mek-Beach/maps/ (0 bytes)
+  Mek-Beach/maps/mek-oceanshore.mw4 (8511398 bytes)
+  Mek-Beach/maps/mek-oceanshore.dep (20203 bytes)
+  Mek-Beach/Read Me Mek-Beach.txt (597 bytes)
+  Mek-Beach/UserMissions/ (0 bytes)
+  Mek-Beach/UserMissions/mek-beach.dep (13984 bytes)
+  Mek-Beach/UserMissions/Mek-Beach.tga (37650 bytes)
+  Mek-Beach/UserMissions/Mek-Beach.nfo (2616 bytes)
+  Mek-Beach/UserMissions/mek-beach.mw4 (1469982 bytes)
+  Mek-Beach/mek-beach-screenshot.jpg (29024 bytes)
+  Mek-Beach/ (0 bytes)
+
+--- Preview: Mek-Beach/Read Me Mek-Beach.txt ---
+Mek-Beach
+Created on 10-02-2001 
+by MechTech
+e-mail comments to SciFiPrime@home.com
+Member of MekTek Mapping Guild, Visit us at www.mektek.net
+Player Admin of the OrbitalDrop Gaming League, Visit us at www.orbitaldrop.com
+
+3x3 map size.
+Map supports 4 teams for Team KoTH, Team Attrition, Team Destruction & CTF.
+also supports Koth, Att & Dest. 
+Single player option for exploring only. No AI's are on this map.
+
+To install unzip to an empty folder and than drag and drop the files to the folders
+all files go into to the resources folder then either maps or user missions folder.
+
+

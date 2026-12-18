@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3057_revised/3057r_nightwing_warship_184-185.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3057_revised_3057r_nightwing_warship_184_20261218.pdf
+TITLE: 3057r_nightwing_warship_184-185.pdf
+
+NIGHTWING (SURVEILLANCE)
+
+      DiTron Heavy Industries of Terra developed the Nightwing as part of the Terran   Structural Integrity: 65
+Hegemony's ongoing effort to maintain its current intelligence edge over all           Battle Value: 34,174
+neighboring realms. Designed exclusively for surveillance in potentially hostile
+territories, this small WarShip, which would be a companion to the older Tracker       Armor
+surveillance vessel, was deliberately constructed to resemble common civilian                Fore: 28
+JumpShips of the era. This appearance allowed it to infiltrate neighboring states            Fore-Sides: 24
+under the guise of a simple transport or trader, a tactic that gave this ship broad          Aft-Sides: 24
+reach across the Inner Sphere.                                                               Aft: 22
+
+      A sophisticated network of electronic sensors lined the outer hull of the        Cargo                                1 Door
+Nightwing, along with an array of retractable sensor dishes and antennae in the              Bay 1: Cargo (2,295.5 tons)    3 Doors
+side and forward sections of the vessel. Additionally, four small craft bays allowed         Bay 2: Sensors/Spy Gear        1 Door
+for the use of in-system shuttles and landing craft, or even two lances of aerospace         Bay 3: Small Craft (4)
+fighters. These vehicles could provide additional information even as the Nightwing
+parked at the jump point and drew a charge from its detachable jump sail.              Dropship Capacity: 0
+                                                                                       Grav Decks: 1 (80 meters diameter)
+      Though designed to appear as a JumpShip, the Nightwing featured a WarShip's      Escape Pods: 0
+drive with a maximum acceleration of 2.5 Gs for in-system and combat maneuvers.        Life Boats: 15
+Though often not used, these engines and a formidable array of capital lasers,         Crew: 20 officers, 70 enlisted/non-rated, 18 gunners, 20 bay personnel
+PPCs, and autocannons allowed this vessel to quickly deal with any opposition
+short of another WarShip or heavy aerospace fighter screen.                            Ammunition: 40 rounds NAC/20 ammunition (16 tons)
+
+      Despite a long and distinguished history as a spy vessel, the passage of time    Notes: Equipped with 129.5 tons of standard armor. Sensors/Spy Gear rated at
+ultimately led to the Nightwing's demise. Its electronics suite became outdated and    75 tons.
+was too entwined with the vessel's internal structures to be replaced. This, as well
+as its slow speed and increasingly high profile among the neighboring realms,          Weapons:                                 Capital Attack Values (Standard)
+forced the Hegemony to request a new surveillance ship to take its place. The          Arc (Heat) Type                      Short Medium Long Extreme Class
+search for a replacement began in 2525, finally ending in the selection of the hyper-  Nose (135 Heat)
+advanced Bug-Eye. The Nightwing was gradually phased out over the following                                                 9        9    9  9 Capital PPC
+century. None are thought to have survived the Amaris crisis.                                         1 Medium NPPC
+                                                                                       FL/FR (60 Heat)                      20       20 20   -- Capital AC
+NIGHTWING (SURVEILLANCE)
+                                                                                                      1 NAC/20 (10 rounds)  20       20 20   -- Capital AC
+Tech: Star League                                                                      LBS/RBS (60 Heat)
+Introduced: 2447                                                                                                            9        9    9  9 Capital Laser
+Mass: 100,000 tons                                                                                    1 NAC/20 (10 rounds)
+Length: 305 meters                                                                     AL/AR (140 Heat)                     18       18 18   18 Capital PPC
+Sail Diameter: 571 meters
+Fuel: 5,600 tons (56,000)                                                                             2 NL-45
+Tons/Burn-day: 19.75                                                                   Aft (270 Heat)
+Safe Thrust: 3
+Maximum Thrust: 5                                                                                     2 Medium NPPC
+Sail Integrity: 3
+KF Drive Integrity: 4
+Heat Sinks: 1,200
+
+184
+
+
+NIGHTWING (SURVEILLANCE)
+
+                                                                                                                                                                                                        185

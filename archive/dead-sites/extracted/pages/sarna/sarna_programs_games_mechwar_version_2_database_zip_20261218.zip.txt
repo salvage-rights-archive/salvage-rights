@@ -1,0 +1,12 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_2/database.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_2_database_zip_20261218.zip
+TITLE: database.zip
+
+ZIP archive with 6 entries:
+  MechWar/Database/Mechs.VAL (2550 bytes)
+  MechWar/Database/Equipment.DB (14336 bytes)
+  MechWar/Database/Equipment.PX (4096 bytes)
+  MechWar/Database/DBDWORK.INI (2 bytes)
+  MechWar/Database/Mechs.DB (10240 bytes)
+  MechWar/Database/Equipment.VAL (3811 bytes)

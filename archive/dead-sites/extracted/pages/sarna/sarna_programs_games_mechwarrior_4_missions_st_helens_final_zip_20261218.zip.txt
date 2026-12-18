@@ -1,0 +1,15 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/st-helens-final.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_st_helens_final_zip_20261218.zip
+TITLE: st-helens-final.zip
+
+ZIP archive with 9 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/st-helens.dep (13353 bytes)
+  resource/UserMissions/st-helens.mw4 (1294392 bytes)
+  resource/UserMissions/st-helens.nfo (2303 bytes)
+  resource/UserMissions/st-helens.tga (37650 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/terrain-sthelens-v10.dep (10985 bytes)
+  resource/maps/terrain-sthelens-v10.mw4 (5058637 bytes)
+  resource/ (0 bytes)

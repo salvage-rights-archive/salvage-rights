@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/dos/mega616.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_dos_mega616_zip_20261218.zip
+TITLE: mega616.zip
+
+ZIP archive with 13 entries:
+  RESOURCE.000 (790004 bytes)
+  README.1ST (1214 bytes)
+  MEGA.BAT (48 bytes)
+  MODEMS.CFG (136 bytes)
+  MEGA.DOC (14704 bytes)
+  MEGATRON.EXE (57425 bytes)
+  ORDER.FRM (2842 bytes)
+  MODEMS.INI (89 bytes)
+  SIMPLE.INI (56 bytes)
+  RESELLER.LIC (2266 bytes)
+  WHATS.NEW (881 bytes)
+  NOTICE.TXT (889 bytes)
+  mega616.txt (127 bytes)
+
+--- Preview: NOTICE.TXT ---
+From:  John Stanely  [Internet Address: Dracus@Aol.Com]
+Subj:  Distribution
+Date:  03/20/93
+
+Unregistered Working Demo
+-------------------------
+The shareware release of Megatron is a fully functional version of 
+the game with two exception. They are as follow:
+
+    The FM synthesized sound effects only work during the first 
+    round of combat.  Then the game swithcec to IBM PC sounds.
+    
+    The Explosive Sensor Mines only work during the first round
+    of combat.
+
+
+Shareware Release
+-----------------
+This version of Megatron (6.x.x) is released as shareware to the 
+software community.  No express time limit is placed on the length 
+of time this copy can be distributed as shareware.  All commercial 
+rights to the game are expressly reserved by the author.  If you are
+a shareware reseller you must follow the terms listed in the 
+RESELLER.LIC file.
+
+
+--- Preview: mega616.txt ---
+Megatron VGA -- two player modem combat. Uses 3D raytraced graphics and 
+modem speeds up to 9600 baud for realtime combat.
+
+

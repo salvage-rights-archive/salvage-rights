@@ -1,0 +1,16 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/deckbuilder/commandersedition.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_deckbuilder_commandersedition_zip_20261218.zip
+TITLE: commandersedition.zip
+
+ZIP archive with 10 entries:
+  _INST32I.EX_ (316789 bytes)
+  _ISDEL.EXE (8192 bytes)
+  _SETUP.1 (131849 bytes)
+  _SETUP.DLL (5984 bytes)
+  _SETUP.LIB (192817 bytes)
+  DISK1.ID (5 bytes)
+  SETUP.EXE (44608 bytes)
+  SETUP.INI (40 bytes)
+  SETUP.INS (66760 bytes)
+  SETUP.PKG (224 bytes)

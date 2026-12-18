@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/kinesthetic_control_system.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_kinesthetic_control_system_zip_20261218.zip
+TITLE: kinesthetic_control_system.zip
+
+ZIP archive with 1 entries:
+  kinesthetic_control_system.txt (1023 bytes)
+
+--- Preview: kinesthetic_control_system.txt ---
+K.C.S.:  Kinesthetic Control System
+
+The KCS takes up 2 extra tons (counts as a 5 ton cockpit total) and the last head critical space (marked KCS).  A hit to this space disables the KCS.  Effects of the KCS:
+
+1.  -2 to all Piloting skill rolls (and physical attack rolls).  The KCS increases the pilot's ability to use his natural balancing tendencies and dexterity-based abilities.
+2.  +1 to all Gunnery skill rolls.  The aiming is less accurate with the KCS as rough movements are handled by the pilot's body.
+3.  No ranged weapons may be used with the KCS system if they are not mounted in the arms.
+4.  Unless the whole head goes (such as in a Hatchetman), the pilot cannot eject.
+5.  A disabled KCS has the same effects as the pilot being killed ('cept, of course, that he isn't dead).
+
+Example:
+
+A 3025 Wasp could be modified to be armed only with a medium laser and piloted using the KCS.  This would result in a small, highly maneuverable scout with minimal weapons capability.
+
+alex@apogee.nosc.mil
+

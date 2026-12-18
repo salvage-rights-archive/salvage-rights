@@ -1,0 +1,7 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/Vault2.0.-.TTRPG-Gamebooks/BattleTech/Core%20Rulebooks/Total%20Warfare%20%287th%20Printing%2C%202021%29.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/spawningpool/spawningpool_battletech_books_core_rulebooks_total_warfare_7th_printing_2021_pdf_20261218.pdf
+TITLE: Total Warfare (7th Printing, 2021).pdf
+
+PDF text extraction failed (pdftotext exit 1): Syntax Error: Top-level pages reference is wrong type (null)
+The archived PDF is damaged or has an invalid cross-reference table.

@@ -1,0 +1,119 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/bsad.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_bsad_pdf_20261218.pdf
+TITLE: bsad.pdf
+
+BATTLESPACE                                                                                      Vessel Data
+
+  AERODYNE DROPSHIP RECORD SHEET                                                     Type: ____________________ Tonnage:_________
+
+                                                                                     Name: ____________      Affiliation: __________
+
+                                                                                     Thrust:                 Technology Base :
+
+                                                                                     Safe Thrust: ______           Clan
+
+ARMOR DIAGRAM                                                                        Maximum Thrust: ______        Inner Sphere
+
+                                      Nose Armor ___                                 Fighters/Small Craft: ___/___ Launch Rate: ______
+                                                                                     Life Boats/Escape Pods: ___/___
+
+                                                                                     Total Heat Sinks: ___ (____)  Single
+                                                                                                                   Double
+
+                                                                                     Weapons and Equipment Inventory
+
+                                                                                     Weapon      Heat Arc SRV MRV LRV ERV
+
+                                                                                                           Standard (1-6) (7-12) (13-20) (21-25)
+                                                                                                             Capital (0-12) (13-24) (25-40) (41-50)
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                               1 TO 3                    4 TO 6                      __________ ____ ___ ____ ____ ____ ____
+                       123456                      123456
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+                       TRANSFER KF BOOM DOCK COL
+ Left                                              RADAR     GEAR  NAV SYS    Right
+Armor                                                                         Armor
+                       FL WP NOSE WP FR WP         AL WP  AFT WP   AR WP             __________ ____ ___ ____ ____ ____ ____
+  ___                                                                           ___
+                       COMPUTER          BRIDGE        LEFT           RIGHT          __________ ____ ___ ____ ____ ____ ____
+                                                   THRUSTER        THRUSTER
+
+                       BAY DOOR          BAY DOOR  BAY DOOR  LIFE SUPPORT            __________ ____ ___ ____ ____ ____ ____
+
+                       BAY 1             BAY 2     BAY 3           CIC
+
+                          CREW REACTION  FUSION PLANT        TRANSIT DRIVE           __________ ____ ___ ____ ____ ____ ____
+                       QUARTERS MASS        DAMAGED             DAMAGED
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                       HULL COLLAPSE     PLANT DESTROYED     DRIVE DESTROYED         __________ ____ ___ ____ ____ ____ ____
+                                         SHIP DESTROYED
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+
+                                         Aft Armor ___                               __________ ____ ___ ____ ____ ____ ____
+                                                                                     __________ ____ ___ ____ ____ ____ ____
+Cost: _____
+
+                                                                                                 Crew Data
+Velocity Record                                                                      Gunnery Skill: ____
+   Turn #                                                                                                          Piloting Skill: ____
+   Thrust              1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+   Velocity
+   Effective Velocity                                                                Hits Taken  123456
+   Altitude                                                                          Modifier    +1 +2 +3 +4 +5 Incp.
+   Fuel
+                                                                                     Crew: ____  Marines: ___ Other: ___
+
+                                                                                     Passengers: ____ Elementals: ___ Battle Armor: ___
+
+                       Version 0.8b - Copyright 2001 WizKids, LLC. BattleTech�,BattleSpace� and AeroTech 2 are trademarks of WizKids, LLC.

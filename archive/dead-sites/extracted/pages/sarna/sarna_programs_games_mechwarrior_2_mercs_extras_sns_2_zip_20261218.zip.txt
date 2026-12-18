@@ -1,0 +1,56 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/sns-2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_sns_2_zip_20261218.zip
+TITLE: sns-2.zip
+
+ZIP archive with 3 entries:
+  1A/SNS-2.BWD (8244 bytes)
+  1A/SNS-2.TDL (8279 bytes)
+  1A/SNS-2.TXT (2600 bytes)
+
+--- Preview: 1A/SNS-2.TXT ---
+Clan Diamond Shark Omni Mech Development labs
+
+Final Report: Project Sand Shark
+
+
+ During combat against Clan Snow Raven in 3069 then Oathmaster Sandman's
+mech was destroyed from the hips down. Other then the distruction his
+Hellbringers legs there was no signifiacant damage to the mech to other
+then armor.  Senior Tech Vladimir in a moment of inspiration mounted the
+torso and arms onto the remains of a salvaged Snow Raven Timberwolf, of
+which only the legs and hips were undamaged.  Thought this field emergency
+refit was incapable of torso twisting, OM Sandman took the mech into combat.
+The mech never actually saw combat during the battle, though the sight of
+this bastard omnimech aproching the battle area was sufficiant to demoralize
+the remaining Snow Raven warriors.  OM Sandman, after the battle, directed
+his tech to make the mech fully functional. Over a period of two weeks parts
+and fittings were fabricated to bring full functionality to the mech. It was
+discovered during this time that the mech would be able to maintain a gross
+weight or 75 tons with no loss of mobility or function.  In the aftermath of
+the Snow Raven battle a vast quantity of stores and materials were recovered,
+including hundreds of replacement leg and hip assembly's for the Timberwolf
+class omnimech (ed: the timberwolf is known for it rather fragile legs) along
+with with several hundred replacement VLAR-300XL fusion plants.  A decision
+was made at that time to see if an assembly line could be geared up to produce
+was was informally known as the Sand Shark omnimech utilizing the parts
+recovered from clan snow raven and the spare torso and arm assemblies from
+Clan Diamond Sharks own stores along with the adaptor assemblies fabricated
+from Senior Tech Vladimirs original work on OM Sandmans mech.  Production of
+the mech started in late 3069 with ver 40 units rolled out in the first month
+alone (no basic construction had to be done remember, simply assembly from
+existing parts) The basic production run of this unit is sceduled for 120
+omni mechs, with the remaning assemblies to be kept as spares.
+  On September 27, 3069 the chassis was officially named the Sand Shark heavy
+omni mech in honor of it's first pilot and carries the designation of SNS-2
+
+End of technical file.
+
+Notes: This chassis is to be used as a varient of the Timberwolf and requires
+the code [SNS-2] to be used is the variant name.
+
+comments on this Chassis are to be sent to vladimir@pacbell.net or can be made
+online to [CDS]% Sandman on mercnet or kali when he is present.
+
+
+

@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/designs/btech_3.1b/fasa/btechmks.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_btech_3_1b_fasa_btechmks_zip_20261218.zip
+TITLE: btechmks.zip
+
+ZIP archive with 3 entries:
+  CLAN3055.MEC (10841 bytes)
+  IS2750.MEC (5860 bytes)
+  CLAN3050.MEC (21682 bytes)

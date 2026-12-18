@@ -1,0 +1,16 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander_2/missions/simulation.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_2_missions_simulation_zip_20261218.zip
+TITLE: simulation.zip
+
+ZIP archive with 10 entries:
+  textures/simulation.burnin.jpg (264877 bytes)
+  textures/simulation.detail.tga (65580 bytes)
+  textures/ (0 bytes)
+  missions/simulation.fit (92359 bytes)
+  missions/simulation.pak (312242 bytes)
+  missions/simulation1.fit (92403 bytes)
+  missions/simulation1.pak (311198 bytes)
+  missions/simulation2.fit (92404 bytes)
+  missions/simulation2.pak (311822 bytes)
+  missions/ (0 bytes)

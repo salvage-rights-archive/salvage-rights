@@ -1,0 +1,67 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/mch-2f_microhammer.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_mch_2f_microhammer_zip_20261218.zip
+TITLE: mch-2f_microhammer.zip
+
+ZIP archive with 1 entries:
+  mch-2f_microhammer.txt (1826 bytes)
+
+--- Preview: mch-2f_microhammer.txt ---
+                          BattleMech Technical Readout
+
+MCH-2F Microhammer
+
+Mass: 35 tons
+Chassis: Endo Steel
+Power Plant: Magna 245 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #5, p. 18
+
+Type: MCH-2F Microhammer
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.0
+Engine:               245 XL                              6.0
+   Walking MP:          7
+   Running MP:         11 
+   Jumping MP:          0
+Heat Sinks:            11 [22]                            1
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         108  FF                             6.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            11               15
+   Center Torso (Rear):                       5
+   R/L Torso:                8               11
+   R/L Torso (Rear):                          5
+   R/L Arm:                  6               11
+   R/L Leg:                  8               12
+
+  BV : 1029   Cost : 5742451
+Weapons and Ammo          Location   Critical   Heat     Mass
+PPC                           LA         3       10       7.0
+PPC                           RA         3       10       7.0
+*** ACTUATORS RA LA 
+*** HS LT1 RT1 
+*** ES RT1 RT1 RT1 LT1 LT1 LT1 CT1 RL1 LL1 LA1 LA1 LA1 RA1 RA1 
+*** FF LL1 RL1 LA1 LA1 RA1 RA1 RA1 LT1 LT1 LT1 RT1 RT1 RT1 CT1 
+ 
+*** END
+
+

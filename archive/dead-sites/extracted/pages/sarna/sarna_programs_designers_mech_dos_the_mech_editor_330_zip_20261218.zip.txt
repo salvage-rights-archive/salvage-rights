@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/dos/the_mech_editor_330.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_dos_the_mech_editor_330_zip_20261218.zip
+TITLE: the_mech_editor_330.zip
+
+ZIP archive with 19 entries:
+  ASSAULT.MCH (19300 bytes)
+  BLANK.MCH (386 bytes)
+  CASSAULT.MCH (8106 bytes)
+  CHEAVY.MCH (4632 bytes)
+  CLAM.MCH (386 bytes)
+  CLIGHT.MCH (3088 bytes)
+  CMED.MCH (1544 bytes)
+  CONFIG.EXE (11296 bytes)
+  CONFIG.TBL (14 bytes)
+  EDITWEPS.EXE (15072 bytes)
+  ENGINES.TBL (474 bytes)
+  HEAVY.MCH (17370 bytes)
+  INTERNAL.TBL (152 bytes)
+  LAM.MCH (2316 bytes)
+  LIGHT.MCH (10422 bytes)
+  MECHEDIT.EXE (101008 bytes)
+  MED.MCH (15054 bytes)
+  MENU.TBL (168 bytes)
+  WEAPONS.TBL (13600 bytes)

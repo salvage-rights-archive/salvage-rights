@@ -1,0 +1,84 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/windows/gtraqer.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_windows_gtraqer_zip_20261218.zip
+TITLE: gtraqer.zip
+
+ZIP archive with 2 entries:
+  Game Traqer.exe (87040 bytes)
+  readme.txt (2851 bytes)
+
+--- Preview: readme.txt ---
+Ok, here is the readme file for Game Traqer.
+	First up, the name. It's pronounced 
+Game Tracker. I just spelled it with a Q.
+	I'm writing this in lieu of a help
+file because I have no idea how to make a 
+help file. If anyone knows how to make a 
+help file, email me at president@backwards.net 
+and I'll give you a job at Undecided Software, 
+Etc.
+	Speaking of Undecided Software, Etc.,
+you probably wondering what the Etc. is. 
+First I don't know how to spell the full
+version of Etc. and we also do consulting and
+webpage design. If you want us to do a webpage
+for you, or consulting in the Hattiesburg, MS
+area, email me at president@backwards.net.
+	Now, I am going to do the real part
+of the readme file. It's pretty simple to use.
+	If you just want the program to roll
+2 dice for you, click on the roll dice button.
+It will show you what each die rolled and the
+total. ***NOTE*** Game Traqer, being a high 
+quality program doesn't pick a random number
+between 1 and 12. It picks two numbers 
+between 1 and 6. Just picking between 1 and 12
+throws of the probability. ***END OF NOTE***
+if you want to roll one die then you click on
+the roll dice button and look at the first die
+readout.
+	If you want to roll a hit location
+for Battletech, click on the roll hit location
+button. Once again, it picks two numbers 
+between 1 and 6. It will also show what it
+rolled if your friends think you are cheating.
+	If you want to keep track of heat, you
+can click on the more heat or less heat 
+buttons. If you don't get that, your 3 year
+old little brother can help you with it.
+The little boxes show you the movement and fire
+modifiers. These show you how many movement
+points will be subtracted or what modifier you
+have to use to hit something. The shutdown and
+ammo explosion boxes show you what you have to
+roll to avoid shutting down or having an ammo
+explosion. The roll for heat problems button
+will automaticaly roll 2 dice to see if your
+'Mech did shutdown.
+	If you want to calculate modifiers,
+well, that's pretty straightforward. Just check
+all the boxes that apply and at the upper right
+hand corner you will see the modifiers.
+
+	***TECH SUPPORT SECTION***
+Question 1: Game Traqer won't run.
+Answer 1: Delete it.
+
+	***YOU MAY USE THIS PROGRAM AS LONG AS
+YOU DON'T SELL IT OR MAKE MONEY OFF OF IT. IF
+MORE THAN ONE PERSON USES THIS PROGRAM ON YOUR
+COMPUTER OR IF A GROUP USES THIS PROGRAM, YOU
+MUST REGISTER. EMAIL ME AT 
+president@backwards.net FOR THE LATEST 
+REGISTRATION INFO.***
+
+Since you've read all the way to the bottom of
+this readme file, I'll tell you a joke as a
+reward. OK?
+Comedian: "Two guys walked into a bar."
+Spectator: "So?"
+Comedian: "You would think the second one
+	would've ducked!"
+Spectator: [LOL]
+Spectator: [ROTFL]
+Spectator: [Has a heart attack.]

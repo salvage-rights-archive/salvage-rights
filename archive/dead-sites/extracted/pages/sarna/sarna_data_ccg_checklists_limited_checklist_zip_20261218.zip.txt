@@ -1,0 +1,124 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/limited_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_limited_checklist_zip_20261218.zip
+TITLE: limited_checklist.zip
+
+ZIP archive with 1 entries:
+  limited_checklist.txt (19889 bytes)
+
+--- Preview: limited_checklist.txt ---
+Number   Card Title                        Artists               Rarity  
+1        Accurate Intelligence             Glen Kim              C  
+2        Aerospace Fighter Mission         Doug Chaffee          C  
+3        Alex Mallory                      Joel Biske            R  
+4        Ambush!                           Stuart Beel           C  
+5        Ammo Explosion                    David Roach           U  
+6        Arms Reduction                    Romas Kukalis         R  
+7        Arrow IV Battery                  Romas Kukalis         U  
+8        Assassin ASN-21                   Charles Gillespie     U  
+9        Atlas AS7-D                       Mike Raabe            C  
+10       Atlas AS7-K                       Mike Raabe            R  
+11       Awesome AWS-8Q                    Doug Chaffee          C  
+12       Awesome AWS-9M                    Doug Chaffee          C  
+13       Axman AXM-1N                      Doug Chaffee          R  
+14       Banshee BNC-3E                    Kelly Krantz          U  
+15       Banshee BNC-5S                    Kelly Krantz          C  
+16       Battalion Support                 Douglas Shuler        U  
+17       Bearer of McKennsy Hammer         Mike Kimble           R  
+18       Bjorn Jorgensson                  Douglas Shuler        R  
+19       Black Hawk A Nova                 Clint Langley         C  
+20       Black Hawk B Nova                 Clint Langley         C  
+21       Black Hawk D Nova                 Clint Langley         C  
+22       Black Hawk Prime Nova             Clint Langley         C  
+23       Black Knight BL6-KNT              Charles Gillespie     U  
+24       Blackjack BJ2                     Tom Baxa              C  
+25       Caesar CES-3R                     Randy Gallegos        C  
+26       Candace Liao                      Liz Danforth          R  
+27       Cataphract CTF-3D                 Dave Seeley           U  
+28       Catapult CPLT-C3                  Charles Gillespie     C  
+29       Caught in Hangar                  Randy Asplund-Faith   C  
+30       Centurion CN9-A                   Dave Seeley           C  
+31       Centurion CN9-D                   Dave Seeley           U  
+32       Chaparral Missile Tank            Doug Chaffee          U  
+33       Charger CGR-1A1                   Charles Gillespie     U  
+34       Cicada CDA-2A                     Mike Jackson          C  
+35       Cicada CDA-3M                     Mike Jackson          C  
+36       Clint CLNT-2-3T                   Clint Langley         U  
+37       Clint CLNT-2-3U                   Clint Langley         U  
+38       Combat Engineers                  Pat Morrisey          U  
+39       Commando COM-2D                   Dave Seeley           C  
+40       Communications Blackout           Romas Kukalis         U  
+41       Communications Failure            Douglas Shuler        R  
+42       Comstar Bank Account              Dylan Martin          U  
+43       Contract with Gray Death Legion   Jeff Miracola         R  
+44       Contract with Wolf's Dragoons     Janine Johnston       R  
+45       Coventry Metal Works              Romas Kukalis         V  
+46       Critical Hit                      Mike Jackson          C  
+47       Crockett CRK-5003-1               David Deitrick        U  
+48       Culling                           Mark Poole            R  
+49       Cyclops CP11A                     Mark Poole            C  
+50       Daishi A Dire Wolf                Joel Biske            R  
+50       Dasher C Firemoth                 Kelly Krantz          U  
+52       Dasher D Firemoth                 Kelly Krantz          C  
+53       Dasher Prime Firemoth             Kelly Krantz          C  
+54       Death Commando Strike             Mike Kimble           R  
+55       Death From Above                  Thomas Milliorn       U  
+56       Dervish DV-6M                     Charles Gillespie     C  
+57       Dervish DV-7D                     Charles Gillespie     C  
+58       DEST Pilot                        Craig Hooper          R  
+59       Dragon DRG-1N                     Chris Moeller         C  
+60       Dragonfly A Viper                 Thomas Milliorn       R  
+61       Dragonfly B Viper                 Thomas Milliorn       U  
+62       Dragonfly C Viper                 Thomas Milliorn       U  
+63       Dragonfly D Viper                 Thomas Milliorn       U  
+64       Dragonfly Prime Viper             Thomas Milliorn       U  
+65       Dropship Site                     Chris Trevas          U  
+66       Effective Groundwork              Brice Parker          U  
+67       Elemental Point                   Stuart Beel           U  
+68       Elias Crichell                    Janine Johnston       R  
+69       Elite Infantry                    Douglas Shuler        R  
+70       Elite MechWarrior                 Joel Biske            U  
+71       Enforcer ENF-4R                   Ron Spencer           C  
+72       Enforcer ENF-5D                   Ron Spencer           C  
+73       Evantha Fetladral                 Douglas Shuler        R  
+74       Expert 'Mech Technicians          Doug Chaffee          C  
+75       Exterminator EXT-4D               Dave Seeley           U  
+76       Extra Armor Plating               Brice Parker          C  
+77       Falcon FLC-4P                     Chris Moeller         U  
+78       Feint                             Dave Seeley           C  
+79       Fenris A Ice Ferret               Brian Dugan           U  
+80       Fenris C Ice Ferret               Brian Dugan           C  
+81       Fenris D Ice Ferret               Brian Dugan           C  
+82       Fenris Prime Ice Ferret           Brian Dugan           C  
+83       Ferro-Fibrous Armor               Kelly Krantz          C  
+84       Firestarter FS9-H                 Chris Moeller         C  
+85       Firestarter FS9-S                 Chris Moeller         R  
+86       Flashman FLS-8K                   Dave Seeley           R  
+87       Flea FLE-17                       Kelly Krantz          U  
+88       Forged Mission Orders             David Ho              C  
+89       Galen Cox                         Liz Danforth          R  
+90       Gladiator A Executioner           Doug Chaffee          U  
+91       Gladiator B Executioner           Doug Chaffee          R  
+92       Gladiator C Executioner           Doug Chaffee          U  
+93       Gladiator Prime Executioner       Doug Chaffee          C  
+94       Good Shooting!                    David Deitrick        C  
+95       Grand Dragon DRG-5K               Stuart Beel           C  
+96       Grasshopper GHR-5H                Sam Wood              C  
+97       Gray Death Pilot                  D. Alexander Gregory  U  
+98       Grayson Death Carlyle             Zina Saunders         R  
+99       Guerrilla Support                 Alan Rabinowitz       R  
+100      Guillotine GLT-5M                 Sam Wood              R  
+101      Hanse Davion "The Fox"            Kevin McCann          R  
+102      Hatamoto-Chi HTM-27T              Tom Baxa              U  
+103      Hatchetman HCT-3F                 Charles Gillespie     C  
+104      Hatchetman HCT-5S                 Charles Gillespie     U  
+105      Head Shot                         Charles Gillespie     U  
+106      Heavy Fog                         Dylan Martin          U  
+107      Heavy Industry                    Stuart Beel           V  
+108      Helicopter Support                Kelly Krantz          C  
+109      Heroic Sacrifice                  Joel Biske            C  
+110      Highlander HGN-732                Charles Gillespie     R  
+111      Holographic Decoy                 Jim Nelson            C  
+112      Hoplite HOP-4D                    Mike Raabe            R  
+113      Hornet HNT-171                    Mike Raabe            U  
+114      Hovert

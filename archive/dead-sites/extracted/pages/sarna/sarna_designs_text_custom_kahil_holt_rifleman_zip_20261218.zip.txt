@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/kahil_holt_rifleman.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_kahil_holt_rifleman_zip_20261218.zip
+TITLE: kahil_holt_rifleman.zip
+
+ZIP archive with 1 entries:
+  kahil_holt_rifleman.txt (2080 bytes)
+
+--- Preview: kahil_holt_rifleman.txt ---
+                          BattleMech Technical Readout
+
+Kahil Holt's Rifleman
+
+Mass: 60 tons
+Chassis: Kallon Type IV
+Power Plant: Pitban 240
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Kallon Royalstar
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Kallon Industries
+Communications System: Garret T11-A
+Targeting & Tracking System: Garret D2j
+
+Overview: 3
+BattleTechnology #8
+Modified by Team Banzai for Kahil Holt.
+10 Single HS, 2 Double HS.
+
+Type: Kahil Holt's Rifleman
+Technology Base: Inner Sphere Level 1 3025
+Tonnage: 60
+
+Equipment                                                Mass
+Internal Structure:                                       6.0
+Engine:               240                                11.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            12                                 2
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         120                                 7.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                6
+   Center Torso:            20               22
+   Center Torso (Rear):                       4
+   R/L Torso:               14               15
+   R/L Torso (Rear):                          2
+   R/L Arm:                 10               15
+   R/L Leg:                 14               12
+
+  BV : 856   Cost : 5163200
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+Large Laser                   RA         2        8       5.0
+Large Laser                   LA         2        8       5.0
+PPC                           RA         3       10       7.0
+PPC                           LA         3       10       7.0
+Medium Laser                 CTR         1        3       1.0
+*** HS LL1 RT1 LT1 
+ 
+*** END
+
+

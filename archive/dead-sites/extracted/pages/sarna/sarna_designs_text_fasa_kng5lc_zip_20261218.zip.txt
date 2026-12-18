@@ -1,0 +1,264 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/kng5lc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_kng5lc_zip_20261218.zip
+TITLE: kng5lc.zip
+
+ZIP archive with 1 entries:
+  kng5lc.txt (5569 bytes)
+
+--- Preview: kng5lc.txt ---
+
+
+KNG-5LC KANGA
+
+
+
+Tech Base:  3050
+
+
+
+Mass:  75 Tons
+
+Chassis: Technicron Type E
+
+Power Plant: 375 GM XL
+
+Cruising Speed: 54.0 kph
+
+Maximum Speed: 86.9 kph
+
+Jump Jets: None
+
+ Jump Capacity: 0
+
+Armour: StarShield A with CASE
+
+Armament:
+
+ 1 Shigunga LRM-15 Rack
+
+ 1 Defiance 1001 ER PPC
+
+ 1 MainFire Point Defence Anti-Missile System
+
+ 3 Intek Medium Lasers
+
+
+
+Manufacturer: Luthien Armor Works (Luthien)
+
+Communications System: Scarborough Talky-2 with C3 Master
+
+Targeting and Tracking System: BlazeFire SightLock
+
+
+
+MECH DATA
+
+
+
+Type:  KNG-5LC Kanga                                         Tons
+
+Tonnage:                                                       75
+
+Internal Structure:                                           7.5
+
+Engine:      375 GM XL                                      19.25
+
+ Walking MPs:   5
+
+ Running MPs:   8
+
+ Jumping MPs:   0
+
+Total Heat Sinks:        10 [20]
+
+Gyro:                                                           4
+
+Cockpit:                                                        3
+
+Armor Factor:       176                                        11
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          23                21
+
+Rear Center Torso:                            10
+
+      Rt/Lt Torso:          16                20
+
+ Rear Rt/Lt Torso:                             9
+
+        Rt/Lt Arm:          12                19
+
+        Rt/Lt Leg:          16                20
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+LRM-15            RA     5  1/m   6   1-7   8-14 15-21      3      7
+
+Ammo (LRM) 40     RT                                        5      5
+
+CASE              RT                                        1     .5
+
+C3 Computer       LT                                        5      5
+
+Anti-Missile Sys   H     1                                  1     .5
+
+Ammo (AMS) 24     RT                                        2      2
+
+ER PPC            LA    15   10       1-7   8-14 15-23      3      7
+
+Med Laser         CT     3    5       1-3   4-6   7-9       1      1
+
+Med Laser         CT     3    5       1-3   4-6   7-9       1      1
+
+Med Laser         LT     3    5       1-3   4-6   7-9       1      1
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Act
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Act
+
+   4 Hand Actuator            4 Anti-Missile Sys    4 Hand Actuator
+
+   5                          5 Sensors             5
+
+   6                          6 Life Support        6
+
+
+
+   1 ER PPC                                         1
+
+   2  "  "                                          2
+
+2  3  "  "                                       2  3
+
+   4                                                4 LRM-15
+
+   5                                                5  "   "
+
+   6                                                6  "   "
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 C3 Computer              1 Engine              1 Ammo (LRM) 8
+
+   2  "    "                  2 Engine              2 Ammo (LRM) 8
+
+1  3  "    "               1  3 Engine           1  3 Ammo (LRM) 8
+
+   4  "    "                  4 Gyro                4 Ammo (LRM) 8
+
+   5  "    "                  5 Gyro                5 Ammo (LRM) 8
+
+   6 Med Laser                6 Gyro                6 CASE
+
+
+
+   1                          1 Gyro                1 Ammo (AMS) 12
+
+   2                          2 Engine              2 Ammo (AMS) 12
+
+2  3                       2  3 Engine           2  3
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 Med Laser           5  "  "
+
+   6  "  "                    6 Med Laser           6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Act
+
+   3 Lower Leg Actuator                             3 Lower Leg Act
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5                                                5
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Built as part of the Integrated Company Concept (ICC) by the
+
+Draconis Combine with material assistance from the Federated
+
+Commonwealth the KNG-5LC Kanga, along with the KNG-3RG and -4CC,
+
+forms the basis for the ICC.  The KNG-5LC, with its C3 Master
+
+Computer, is used by the ICC Lance Commanders to coordinate the
+
+activities of his Lance.
+
+
+
+Armed with a Shigunga LRM-15 Rack and a Defiance 1001 ER PPC the
+
+KNG-5LC is well equiped to preform its role as a Fire Support Mech
+
+and also to protect itself.  Also helping to protect this Mech is
+
+its good mobility and armor plus 3 Intek Medium Lasers and a
+
+MainFire Point Defence Anti-Missile System.
+
+
+
+An ICC Company would normally consist of 3 ROO-1C's, 3 KNG-3RG's, 2
+
+KNG-5LC's, 1 KNG-4CC, and 3 LON-3A's.  Lance composition is left up
+
+to the Company Commander.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mad-5kb.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mad_5kb_zip_20261218.zip
+TITLE: mad-5kb.zip
+
+ZIP archive with 1 entries:
+  mad-5kb.txt (1978 bytes)
+
+--- Preview: mad-5kb.txt ---
+
+
+
+
+
+
+
+                 Type: IS MAD-5Kb Marauder                   Mass
+
+                 Tonnage:                                   75.00
+
+                 Internal Structure:   Endo Steel II         4.00
+
+                 Engine:               300                  19.00
+                    Walking MP's:      4
+                    Running MP's:      6
+                    Jumping MP's:      4                     4.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+
+                 Gyro & Cockpit                              6.00
+
+                 Heat Sinks:           18                    8.00
+                    Heat Points:       36
+
+                 Armor Factor:         223                  14.00
+
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      23        34/10
+                    Lt./Rt. Torso:     16        23/8
+                    Lt./Rt. Arm:       12         24
+                    Lt./Rt. Leg:       16         30
+
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 ER Large Laser        RA         2          5.00
+                 ER Large Laser        LA         2          5.00
+                 ER Large Laser        CT         2          5.00
+                 M. Pulse Laser        RA         1          2.00
+                 M. Pulse Laser        LA         1          2.00
+                 C3 Slave Computer     HD         1          1.00
+                 Jump Jet              LL         1          0.00
+                 Jump Jet              LL         1          0.00
+                 Jump Jet              RL         1          0.00
+                 Jump Jet              RL         1          0.00
+
+

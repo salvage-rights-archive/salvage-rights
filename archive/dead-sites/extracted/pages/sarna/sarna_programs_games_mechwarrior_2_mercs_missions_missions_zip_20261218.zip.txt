@@ -1,0 +1,152 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/missions.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_missions_zip_20261218.zip
+TITLE: missions.zip
+
+ZIP archive with 77 entries:
+  WB01.MWM (68608 bytes)
+  WAR2.MWM (51200 bytes)
+  VOLL.MWM (64512 bytes)
+  twr1.mwm (37376 bytes)
+  Strn.mwm (78848 bytes)
+  Srm1.mwm (48128 bytes)
+  Spy's City.txt (2707 bytes)
+  SHW5.MWM (22528 bytes)
+  shw4.mwm (50176 bytes)
+  Shw3.mwm (42496 bytes)
+  shw2.mwm (43520 bytes)
+  Axe1.mwm (49152 bytes)
+  sha1.mwm (35840 bytes)
+  sfm1-6.zip (38515 bytes)
+  SCR1.MWM (58880 bytes)
+  NK-1.MWM (46592 bytes)
+  NDRA.MWM (35840 bytes)
+  NDR9.MWM (47616 bytes)
+  NDR8.MWM (53248 bytes)
+  NDR7.MWM (47616 bytes)
+  NDR6.MWM (32768 bytes)
+  NDR5.MWM (41984 bytes)
+  NDR4.MWM (46592 bytes)
+  NDR3.MWM (53760 bytes)
+  NDR2.MWM (57344 bytes)
+  NDR1.MWM (39936 bytes)
+  mik2.mwm (70144 bytes)
+  mik1.mwm (64000 bytes)
+  Lok1.mwm (48640 bytes)
+  Lmf3.mwm (51200 bytes)
+  Lmf2.mwm (90624 bytes)
+  Lmf1.mwm (52224 bytes)
+  Lk-2c.mwm (131072 bytes)
+  Lk-2b.mwm (131072 bytes)
+  lk-2.txt (250 bytes)
+  Lk-2.mwm (132608 bytes)
+  Lk-1.mwm (62976 bytes)
+  Lf02.mwm (80384 bytes)
+  Lf01.mwm (60928 bytes)
+  Led6.mwm (38912 bytes)
+  Led5.mwm (50176 bytes)
+  Led4.mwm (53248 bytes)
+  Led3.mwm (36352 bytes)
+  Led2.mwm (26112 bytes)
+  Led1.mwm (33280 bytes)
+  Kyr3.mwm (60928 bytes)
+  Kyr2.mwm (59904 bytes)
+  Kyr1.mwm (49664 bytes)
+  KIN2.MWM (73728 bytes)
+  jak2.mwm (57856 bytes)
+  Ism1.mwm (31794 bytes)
+  hyp2.exe (19105 bytes)
+  hyp1.exe (22865 bytes)
+  Grim.mwm (53760 bytes)
+  FZ2A.MWM (46592 bytes)
+  FOZ2.MWM (46592 bytes)
+  EDW5.MWM (76800 bytes)
+  EDW4.MWM (57856 bytes)
+  EDW3.MWM (52736 bytes)
+  EDW2.MWM (68608 bytes)
+  EDW1.MWM (41984 bytes)
+  Dhil.mwm (56832 bytes)
+  Dem2.mwm (35328 bytes)
+  DEM1.MWM (43520 bytes)
+  Deat.mwm (62464 bytes)
+  Ddqe.mwm (51200 bytes)
+  DAR1.MWM (83456 bytes)
+  D&d@.mwm (51712 bytes)
+  Cog2.mwm (53248 bytes)
+  Cog1.mwm (46080 bytes)
+  City.mwm (69632 bytes)
+  Cano.mwm (58880 bytes)
+  bm51.mwm (52224 bytes)
+  AXE3.MWM (52224 bytes)
+  Axe2.mwm (142336 bytes)
+  shw1.mwm (49152 bytes)
+  Reap.mwm (50176 bytes)
+
+--- Preview: Spy's City.txt ---
+Please NOTE : This is an update release of the mission "Spy's City".
+This version is 1.6 of the normal mission and version 1.2 of the 
+Net Battle Tech version. Please ensure that all the people who are
+playing in these missions have the same Version number. The version
+number can be obtained from the Mission Breifing screen at the bottom
+right.
+
+How To Play "Spy's City" :
+Team1 :-
+Team1 is the Recon Team and you have to get to the Enemy City and
+destroy the 4 HeadQuarters buildings that surround NAV HQ. Then get to
+the HPG Uplink at NAV HPG and identify either the uplink Focal (center
+bit of the satelite dish) or the HPG building. If you have time you can
+also destroy the satelite Focal, but this is not an essential part of
+the mission. Then you will hear the Dropship telling you to return with
+the information you have collected. Please try to get back to the ship.
+The mission ends when either you have destroyed all Enemy Mechs or you
+manage to get back to the Dropship.
+
+Team2 :-
+Team2 is the defence team and their job is to protect the City and HPG
+Uplink from Enemy attacks. You must seek out and destroy any Enemys.
+Most importantly, you must not let the Enemy escape to their Dropship
+if they have vital information about your HPG Uplink.
+The mission ends when either you have destroyed all Enemy Mechs or you
+have destroyed the Enemy's Dropship (as they can't escape without this)
+
+Differences in "Spy's City (NBT Version)" :
+
+For the Recon team, you MUST complete the mission, even if all Enemy
+Mechs have been eliminated (this no longer ends the mission). You must
+also defend your Dropship from attack (tho the Dropships sheilds are
+uprated from the normal mission and it is much harder for the Enemy to
+destroy).
+The Defence teams job remains the same, only that it is harder to
+destroy the Dropship.
+
+The main reason for this difference is to be realistic (well, as
+realistic as ya can be not having taken part in a real Mech battle :)
+the 1st mission is a fun one .. Team1 against Team2 .. but in the NBT
+one consider this ....
+If you're Team1 (recon) and you only had 1 leg left and no jets and
+somehow you managed to kill the last enemy ... in reality (virtual that
+is :) .. you couldn't possibly succeed in the mission goals by getting
+to the HPG and back to the Dropship .. now could ya ?
+So the only alternative would be the good 'ole Eject cord, resulting in
+mission in-complete.
+
+Anyways, I hope ya all have lots of fun playing these missions and get
+some good stratergies going.
+
+Watch this space for more missions from me based on actual Battle Tech
+scenarios.
+
+
+Star Captain ~^Fozz^~ 
+Clan Goliath Scorpion
+
+out.
+
+--- Preview: lk-2.txt ---
+Do NOT place all three lk-2 missions in the .\mercs\mission
+directory at the same time. The briefings will not display properly.
+
+Also, LK-2B.MWM and LK-2C.MWM MUST be renamed to LK-2.MWM in order for the Mercs
+Shell to find them and not crash.
+

@@ -1,0 +1,138 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/docs/intro.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_docs_intro_zip_20261218.zip
+TITLE: intro.zip
+
+ZIP archive with 1 entries:
+  intro.txt (7596 bytes)
+
+--- Preview: intro.txt ---
+
+ 
+                                                 Revision 2, 1MAR1993
+
+ 
+        The world of the BattleTech MUSE is set at the year 3026 for
+the Inner Sphere.  This MUD (Multi-User Synthetic Environment) allows
+the interaction of many people at once, within the context of the
+BattleTech game.  Roll playing is probably the largest single section
+of the game, but actual 'Mech battles (as soon as they are implemented)
+will also make up a large portion of the time spent on-line.  In most
+instances, the MUSE will have more detail about the Political aspects of
+the Inner Sphere than some of you hard core war-gammers would like (you
+know who you are, those that simply choose a lance of 'Mechs and go off
+to fight your enemy).  It is important to note that 'Mech pilots are not
+the only jobs that are available.  You might take a civilian job within
+the Government of your chosen realm, join an intelligence service and
+spy of members of your own House for internal security reasons, or
+penetrate the unit of an enemy realm and take on the dangerous roll of a
+deep-cover operative.  Even AeroSpace fighters and Jump-Ships need
+pilots.
+        
+        Once one is linked into the Battletech MUSE, the player must
+choose which House to serve: Steiner, Davion, Kurita, Marik or Liao.
+It is also possible to serve with one of the various Mercenary units
+(the Wolf's Dragoons or the 12th Star Guards, for example).  It is even
+possible for someone to join secret ranks of ComStar, the pseudo-
+religious sect that controls interstellar communications.  Once your
+House is chosen, you must join a unit (if a Merc unit is picked, then
+the House you serve is the one which is currently employing it).
+Joining a unit usually is not a problem, for recruiting is almost an
+active pursuit for the active members of the game.
+ 
+        Help is easily attainable.  To begin with, simply typing 'help'
+is always useful-try and note what you do not understand, and then try
+to work your way through it.  It is also simple to ask those who are
+currently on-line (do a 'CENSUS' (yes, in caps!) and then 'page
+<playername> = <message>' asking for some help.  Please mention that you
+are new to the system, and would like some advice.  Please do not
+hesitate to ask, for most of us are friendly people, and are willing to
+help someone along, or point you in the right direction and tell you the
+correct person to talk to.  The option of connection to the MUSE as a
+Guest user ('connect guest guest' from the first connection message) is
+also an option, if you just wish to wander around, trying to see what
+is there, and talk to a few people.  Do not be surprised when, at
+first, the MUSE itself seems confusing.  It is-quite confusing, and
+very complex.  Do not give up-keep at it, and ask as many questions are
+you need.  After some time is spent on-line, much of what was once
+confusing will become natural and even 'homey'.  
+ 
+        In a MUSE, the ability to program (or 'code') your environment
+is an important aspect of the game.  This game-setup is _not_ simply
+joining a House and unit, then immediately slugging out battles with
+other Houses and players.  The whole world expands and changes only as
+much as the people who are playing work on it.  Sure, battles will be
+important, for the old House feuds are still there, but those who wish
+to join only to fight 'Mech battles are going to be disappointed.  You
+who are new to MUSH/MUSEs should be ready to sit down and learn how to
+code the basics very soon after joining up.  Very good documentation
+may be found in the file for beginners in programming, via anonymous FTP
+at caisr2.caisr.cwru.edu, in /pub/mush   filename: mushman.2.006.tar.Z.
+Also, available at the BattleTech FTP site (soda.berkeley.edu), in
+/pub/btech/muse you should be able to find 2 files, titled muse-news and
+online-help.  These files are the compiled NEWS from the MUSE and
+(almost all?) of the help on-line for commands.  Neither one are
+formatted well, and I will not stake my life of the TOTAL inclusive of
+the commands, nor are either of them formatted to look 'nice' but they
+are there for your use, if you wish.  Take note, these two files are
+large, more than 150k.  In short, the social actions and programming on
+the MUSE are very important, almost as much as the character
+roll-playing.
+ 
+
+        Once you are in a unit, you will notice the various military
+ranks.  These ranks are actually important aspects of the game, for they
+dictate which powers and commands to which you have access.  Your rank
+also directly determines your 'income'.  The money gained (known as
+C-Bills: Comstar's currency) is used for the programming in the game.
+You gain rank by proving your improved programming skills to your
+Commanding Officer (CO), general suck-uping to those who hold higher
+rank, leadership skills, the ability to follow orders, and (presumably)
+good combat on the battlefield.  The game starts you off as a private,
+though working up from there is not hard, but in order to attain Officer
+rank, you had better be prepared to work, and spend some time
+programming.  The number of 'O' slots is limited within a combat unit,
+and you must show your skills in order to take your place.  Depending
+upon your CO's preferences, the unit may either follow very strict rank
+guidelines and require the use of many "sir"s, "ma'am"s and salutes-no
+to mention polite behavior.  Conversely, you CO may not really care how
+you act towards higher ranking officers, but remember-your CO most
+likely is not the highest rank possible in your House, and you might
+just run into an officer that will likes to return salutes and be
+addressed as an officer.  A special note, too-when you speak to your
+House leader (rank of Colonel or Lt. Colonel) you should be especially
+careful and formal in your address.  Those few positions come with many
+responsibilities and the leader of the realm deserves all the respect
+that is possible through a telnet link.
+ 
+        As of this date, however, the MUSE is going through some major
+changes, not to mention a site change.  Patience is required, from
+everyone-including those who current members.  However, current rumor
+has it that it will not be long until it goes back on-line.  Everything
+was saved when the computer was taken off line in mid-January, so we
+should be able to pick up where things were left off.  The home base for
+the MUSE is changing from it's former nest, and I have no idea as to the
+new IP address.  My only bit piece of advice is to check the FTP site,
+this FAQ and the rec.games.mecha, rec.games.mud.misc, rec.games.mud.tiny
+and rec.games.mud.announce newsgroups.  New players are vital to the
+survival of the MUSE, so we really will try to let out the message when
+the game goes back up, and changes in the IP address.  I have good word
+that the 'Mechs _will_ be ready before the MUSE is again open to the
+public, so there might be a wait before the BattleTech MUSE once again
+graces the presence of the Internet.  I know I have my fingers crossed.
+Hope to see you on!
+ 
+                               --LTjg Aarin,
+                                   CO, 1st Fire Lance, 1st Royal Guards
+                                   House Steiner
+ 
+
+Please note, this is only a draft of this information.  Please feel
+to make suggestions, comments (please be nice-no hard flames) or any-
+thing else that you may wish to say.  I am (I think?) open to criticism
+and creative hints, so please feel free to send some e-mail with a 
+subject line of Subject: MUSE-FAQ.
+                           briggs@groucho.la.asu.edu
+ 
+
+

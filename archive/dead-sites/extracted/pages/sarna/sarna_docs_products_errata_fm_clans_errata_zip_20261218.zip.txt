@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_clans_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_clans_errata_zip_20261218.zip
+TITLE: fm_clans_errata.zip
+
+ZIP archive with 1 entries:
+  fm_clans_errata.txt (990 bytes)
+
+--- Preview: fm_clans_errata.txt ---
+Field Manual Crusader Clans 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+Standard Clan 'Mech Organization Table (p. 8)
+In the Standard Clan 'Mech Organization table, the word Units in the header should be apart of the middle column-i.e. Component Units.
+
+Standard Clan Aerospace Organization Table (p. 9)
+In the Standard Clan Aerospace Organization table, replace "50-100 fighters" under the Total Strength column with "60-150 fighters."
+
+Payne Kindraa: Strength of Will (p. 48)
+Change PAYNE KINDRAA: STRENGTH OF WILL to KINDRAA PAYNE: STRENGTH OF WILL.
+
+Insignia (p. 67)
+The insignia on this page is incorrect. The correct insignia is found on page 87.
+
+Insignia (p. 87)
+The insignia on this page is incorrect. Look at the last sentence of the second paragraph for a description of the correct insignia.
+
+Hellion (p. 189)
+Under Equipment, the "Internal Structure" and "Armor Value" headers should both be moved over one column to the right.
+

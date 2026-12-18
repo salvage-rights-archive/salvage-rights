@@ -1,0 +1,125 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/bslw.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_bslw_pdf_20261218.pdf
+TITLE: bslw.pdf
+
+BATTLESPACE                                                                                                         Vessel Data
+
+      LARGE WARSHIP RECORD SHEET                                                                        Type: ____________________ Tonnage:_________
+
+ARMOR DIAGRAM                                                                                           Name: ____________      Affiliation: __________
+
+            Nose Armor                                                                                  Thrust:                 Technology Base :
+                    ___
+                                                                                                        Safe Thrust: ______           Clan
+
+                                                                                                        Maximum Thrust: ______        Inner Sphere
+
+                                                                                                        Dropships: ______       Escape Pods: ______
+
+                                                                                                        Small Craft: ______     Life Boats: ______
+
+                                                                                                        Fighters: ______        Launch Rate: ______
+
+                                                                                                        Total Heat Sinks: ___ (____)  Single
+                                                                                                                                      Double
+
+                                                                                                        Weapons and Equipment Inventory
+
+                                                                                                        Weapon      Heat Arc SRV MRV LRV ERV
+
+                                                                                                                              Standard (1-6) (7-12) (13-20) (21-25)
+                                                                                                                                Capital (0-12) (13-24) (25-40) (41-50)
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                    1 TO 3                            4 TO 6                            __________ ____ ___ ____ ____ ____ ____
+
+Fore-Left                123456123456                                                       Fore-Right  __________ ____ ___ ____ ____ ____ ____
+   Armor                                                                                        Armor
+     ___                 DOCK COLL NAV LIGHTS DOCKING COLLARS TRANSFER DOCK COLL                   ___  __________ ____ ___ ____ ____ ____ ____
+
+   Aft-Left              FL WP NOSE WP FR WP                AL WP     AFT WP     AR WP       Aft-Right  __________ ____ ___ ____ ____ ____ ____
+    Armor                                                                                       Armor
+        __               FORE-LEFT   NOSE        FORE RT    AFT LEFT    AFT      AFT RT            ___  __________ ____ ___ ____ ____ ____ ____
+                           CAP WP   CAP WP       CAP WP     CAP WP    CAP WP     CAP WP
+
+                         LBS C WP   RADAR RBS C WP LBS C WP           JUMP SAIL   RBS C WP              __________ ____ ___ ____ ____ ____ ____
+                         COMS                                           ARRAY
+                                    SHEILDING    OBS        LEFT                    RIGHT
+                                    MAIN BRIDGE                        NAV SYS   THRUSTER               __________ ____ ___ ____ ____ ____ ____
+                                                 DECK THRUSTER
+
+                         BAY DOOR                BAY DOOR                BAY DOOR                       __________ ____ ___ ____ ____ ____ ____
+
+                              BAY 1              BAY 2                         BAY 3                    __________ ____ ___ ____ ____ ____ ____
+
+                            CREW                            GRAV DECK 1  GRAV DECK 2
+                         QUARTERS
+                                             COMPUTER         REC                 CREW                  __________ ____ ___ ____ ____ ____ ____
+                              CIC                CORE                         QUARTERS
+                                                              AUX                                       __________ ____ ___ ____ ____ ____ ____
+                                                            BRIDGE    AUXILLARY COMPUTER
+                         ENG        ESC SYS
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                  HELIUM                                                __________ ____ ___ ____ ____ ____ ____
+                                                 TANKAGE
+
+                                                   FIELD    DRIVE     REACTION LIFE                     __________ ____ ___ ____ ____ ____ ____
+                                                 INITIATOR   COIL        MASS SUPPORT
+
+                         FUSION PLANT                                                                   __________ ____ ___ ____ ____ ____ ____
+                            DAMAGED
+
+                                                 DRIVE CHARGING       LITHIUM    TRANSIT                __________ ____ ___ ____ ____ ____ ____
+                                             CONTROLER SYSTEM         BATTRY     DAMAGE
+
+                         PLANT DESTROYED         KF DRIVE DESTROYED HULL COLL DRIVE DEST                __________ ____ ___ ____ ____ ____ ____
+                                                    SHIP DESTROYED
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                        __________ ____ ___ ____ ____ ____ ____
+
+Cost: _____                                                                                             __________ ____ ___ ____ ____ ____ ____
+
+     Velocity Record                                              Aft Armor ___                         __________ ____ ___ ____ ____ ____ ____
+     Turn #              1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+     Thrust                                                                                             __________ ____ ___ ____ ____ ____ ____
+     Velocity
+     Effective Velocity                                                                                                   Crew Data
+     Fuel                                                                                               Gunnery Skill: ____
+                                                                                                                                      Piloting Skill: ____
+
+                                                                                                        Crew: ____        Marines: ___ Other: ___
+
+                                                                                                        Passengers: ____ Elementals: ___ Battle Armor: ___
+
+                         Version 0.8a - Copyright 2001 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.

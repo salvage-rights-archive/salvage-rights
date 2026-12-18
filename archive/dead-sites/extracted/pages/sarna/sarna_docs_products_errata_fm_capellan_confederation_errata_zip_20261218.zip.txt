@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_capellan_confederation_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_capellan_confederation_errata_zip_20261218.zip
+TITLE: fm_capellan_confederation_errata.zip
+
+ZIP archive with 1 entries:
+  fm_capellan_confederation_errata.txt (1470 bytes)
+
+--- Preview: fm_capellan_confederation_errata.txt ---
+Field Manual Capellan Confederation 
+ 
+ERRATA 1.0
+Compiled Errata for the First printing as of 10/1/00
+
+Credits (p. 3)
+Add 'Corrected 2nd Printing.'
+
+(p. 41)
+Cut the entire top line off of the top of the first column: i.e. "…consists of green, padded combat fatigues woven with ballistic… ."
+
+Dai Da Chi House Aerospace (p. 63)
+Change the following sentence from, "Dai Da Chi is the only Warrior House to train…," to "Dai Da Chi is one of only two Warrior Houses to train… ."
+
+Aldebaran 12th Home Guard (p. 81)
+The icon for this unit should be changed from an aerospace fighter to a vehicle.
+
+(pp. 91-92)
+The last part of the final sentence under TACTICS on page 91 is found at the top of the first column on page 92.
+
+Lockhardt's Ironsides (p. 95)
+The final sentence of the second paragraph has a spurious 'period,' right before the final word of 'quietly.'
+
+Shin Legion (p. 101)
+The word Shin Legion is missing from the top of the page. Additionally, the words St. Cyr's Armored should be deleted from under the Tactics paragraph.
+
+Organization and Equipment (p. 120)
+Under the Homeworld column of the "House Hiritsu (2 battalions)" line, the word Return-a part of the word No Return-has fallen to the next line.
+
+MHL-2L Marshal Record Sheet (p. 155)
+In the Mech Data box of the record sheet, exchange the following information
+
+Walking: 5
+Running: 8
+Jumping: 0
+
+for the information below.
+
+Walking: 4
+Running: 6
+Jumping: 4
+ 
+

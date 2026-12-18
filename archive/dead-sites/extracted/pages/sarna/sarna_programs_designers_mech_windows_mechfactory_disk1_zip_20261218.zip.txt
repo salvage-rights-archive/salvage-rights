@@ -1,0 +1,20 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/mechfactory_disk1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_mechfactory_disk1_zip_20261218.zip
+TITLE: mechfactory_disk1.zip
+
+ZIP archive with 14 entries:
+  Battle Tech/Install/disk/Disk1/ven2232.ol_ (23637 bytes)
+  Battle Tech/Install/disk/Disk1/VB40032.DL_ (471787 bytes)
+  Battle Tech/Install/disk/Disk1/THREED32.OC_ (98555 bytes)
+  Battle Tech/Install/disk/Disk1/stkit432.dl_ (12439 bytes)
+  Battle Tech/Install/disk/Disk1/ST4UNST.EX_ (32997 bytes)
+  Battle Tech/Install/disk/Disk1/setup132.ex_ (68972 bytes)
+  Battle Tech/Install/disk/Disk1/SETUP.LST (12267 bytes)
+  Battle Tech/Install/disk/Disk1/setup.exe (58880 bytes)
+  Battle Tech/Install/disk/Disk1/olepro32.dl_ (46041 bytes)
+  Battle Tech/Install/disk/Disk1/msvcrt40.dl_ (183001 bytes)
+  Battle Tech/Install/disk/Disk1/msvcrt20.dl_ (154560 bytes)
+  Battle Tech/Install/disk/Disk1/ctl3d32.dl_ (15385 bytes)
+  Battle Tech/Install/disk/Disk1/MFC40.DL1 (72907 bytes)
+  Battle Tech/Install/disk/Disk1/MSRDO20.DL_ (203077 bytes)

@@ -1,0 +1,81 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/fsh-9r_fisher.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_fsh_9r_fisher_zip_20261218.zip
+TITLE: fsh-9r_fisher.zip
+
+ZIP archive with 1 entries:
+  fsh-9r_fisher.txt (2663 bytes)
+
+--- Preview: fsh-9r_fisher.txt ---
+                          BattleMech Technical Readout
+
+FSH-9R Fisher
+
+Mass: 45 tons
+Chassis: Endo Steel
+Power Plant: GM 315 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: 7
+   Jump Capacity: 210 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 5
+BattleTechnology: The Early Years
+Fisher has cargo space for one "rider" in each torso 
+(RT/CT/LT).  Riders were roughly equivalent to Word of 
+Blake's Tornado PaL suits, or other non-Elemental 
+powered armor.
+
+Type: FSH-9R Fisher
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 45
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.5
+Engine:               315 XL                             11.0
+   Walking MP:          7
+   Running MP:         11 
+   Jumping MP:          7
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         152                                 9.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            14               17
+   Center Torso (Rear):                      10
+   R/L Torso:               11               12
+   R/L Torso (Rear):                         10
+   R/L Arm:                  7               14
+   R/L Leg:                 11               22
+
+  BV : 1269   Cost : 9790690
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER Large Laser                RA         2       12       5.0
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Beagle Active Probe           RT         2        0       1.5
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+@Anti-Missile System (12)     LT         1        0       1.0
+Anti-Missile System           LT         1        1       0.5
+*** ACTUATORS RA RH LA LH 
+*** ES H1 RA1 RA1 RA1 RT1 RA1 LA1 RT1 RA1 LA1 RT1 LT1 RA1 LA1 
+ 
+*** END
+
+

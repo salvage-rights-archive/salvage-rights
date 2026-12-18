@@ -1,0 +1,51 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/maxtech_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_maxtech_errata_zip_20261218.zip
+TITLE: maxtech_errata.zip
+
+ZIP archive with 1 entries:
+  maxtech_errata.txt (2403 bytes)
+
+--- Preview: maxtech_errata.txt ---
+MAXIMUM TECH REVISED 
+ 
+ERRATA 1.0
+
+Compiled Game Rules Errata for First and Second printings as of 10/1/00.
+
+Credits (p. 4)
+Insert the line, "Corrected 2nd Printing" where appropriate.
+
+TERRAIN AND MOVEMENT
+
+Expanded Movement Costs and Terrain Table Key (p. 9)
+All of the letters from A through L should be superscript-see p. 9 of original Max Tech for clarification. Additionally, the lines following G and J should be slightly indented.
+
+Movement Dice (p. 16)
+In the second column, fifth sentence the line reads, "After a unit twists or rotates its turret during the Reaction Phase, simply move the unit's movement die from the front hexside to the hexside the unit's torso or turret now faces."
+Change to: "After a unit twists or rotates its turret during the Weapon Attack Phase, simply move the unit's movement die from the front hexside to the hexside the unit's torso or turret now faces."
+
+EQUIPMENT
+
+Inner Sphere Level 3 Weapons and Equipment Table (p. 85)
+At the top of the table, the header Range should be moved over to the right between the words Med. And Long.
+
+Clan Level 3 Weapons and Equipment Table (p. 86)
+At the top of the table, the header Range should be moved over to the right between the words Med. And Long.
+
+MASTER TABLES
+
+Master Table (pp. 106-107)
+Beginning with the "Imp IMP-2E" row and ending with "Lancelot LNC25-02" row, the entries on the C-bill Cost column are shifted down to the next row. Delete "2,563,340" under the C-bill Cost column of the "Imp IMP-2E" row, adjust all the subsequent C-bill Cost entreis up one row and insert "4,769,600" into the "Lancelot LNC25-02" row. 
+
+Master Tables (pp. 115-118)
+The information under the Heat, Dmg and Ammo columns of the following lines should have two asterics, not just one: Laser AMS, Long Tom Cannon, Sniper Cannon, Thumper Cannon, Grenade Launcher-p. 116: PPC Capacitor-p. 117: Laser AMS, Grenade Launcher, Streak LRM 5, Streak LRM 10, Streak LRM 15, Streak LRM 20.
+
+Master Table (p. 116)
+The header on this page is incorrect; use the header from the top of page 117
+.
+The TAG line, second from the bottom, needs to be moved over one column to the right.
+
+Master Table (p. 117)
+Under 'Missile Weapons,' you will find the ATM 3, ATM 6, ATM 9 and ATM 12; they all have '2' under the 'Heat' column That is incorrect. The correct heat, in the order given above, is '2, 4, 6, 8 
+

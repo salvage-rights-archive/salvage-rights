@@ -1,0 +1,126 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/shadow_boxing.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_shadow_boxing_zip_20261218.zip
+TITLE: shadow_boxing.zip
+
+ZIP archive with 1 entries:
+  shadow_boxing.txt (10761 bytes)
+
+--- Preview: shadow_boxing.txt ---
+SHADOWBOXING
+Roleplaying BattleTech
+Rules
+
+INTRODUCTION
+	A MechWarrior roleplaying sessions can get easily interrupted and derailed by the apparent need to conduct a small scale BattleMech fight. Instead of the traditional method which requires time to prepare, the ShadowBoxing rules allow to conduct small roleplaying based fights with similar outcomes to the BattleTech boardgame.
+
+RULES
+	Patterned closely on the MechWarrior  second Edition man-to-man combat rules, ShadowBoxing allows a character to fight in BattleMechs with little change in rules.
+
+SCALE
+	ShadowBoxing uses the original BattleTech scale of 30 meter hexes.
+
+TIME
+	Each round of combat represents ten seconds of elapsed time.
+
+DETERMINING INITIATIVE
+	At  the start of each combat round, every character piloting a 'Mech rolls 2D6. The player adds to this result the Piloting skill level of his character. This produces the Initiative Score.
+	The pilot with the lowest Initiative Score takes his actions first, the pilot with the next-highest Initiative Score next and so on until the pilot with the highest Initiative Score goes last.
+	If two or more characters tie on the Initiative Score, compare their Tactics skill and if still tied tied their ITN ratings. The one with the highest Tactics, or if still tied, highest ITN wins the Initiative. If after comparing all ITN,  the pilots still remain at a draw, roll 1D6 to break the deadlock.
+
+	Seizing the Initiative
+	A pilot with a high Initiative Score can pre-empt the actions of others, since they have sized up the combat better than the others. Thus, any pilot who has a higher Initiative Score can "seize the initiative" and act before the "slower" pilot.
+	Surprise
+	In most combat conditions, both sides are aware of each other. It is possible that a carefully laid ambush or some such event may lead to the surprise of the opposition. In such case, the opposition automatically loose initiative and may not preform any actions that turn.
+
+POSSIBLE ACTIONS
+	There are three kinds of actions that a pilot may preform in a single round. They are Incidental Actions, Simple Actions and Complex Actions. They are defined below. All actions in italic are optional and all items indicated by an asterisk are defined later in this section.
+
+	A pilot may preform a single Complex Action or up to two Simple Actions per turn. The pilot may combine any number (within reason) of Incidental Actions. 
+
+	Incidental Actions
+	Just like in MechWarrior, Incidental Actions require little or no attention. Pilots may use the communication channels to say a sentence or switch from visual to other sensory systems. ShadowBoxing borrows and re-qualifies some Solaris VII actions as Incidental due to the different time scale. 
+	
+	Eject ammunition from 1 weapon
+	Override field inhibitor from a PPC
+	Set LRM to fire hot loads
+	Eject
+	Dodge*
+
+	Simple Actions
+	Simple Actions are those that a pilot has learned to preform by reflex. The following list of simple actions may be preformed by the pilot. 
+	
+	Walking
+	Running
+	Jumping
+	Standing Up
+	Dropping to Ground
+	Fire 1 Weapon
+	Fire 1 TIC (Targeting Interlock Circuit) *
+	Reconfigure 1 TIC*
+	Physical Attack 
+
+	Complex Actions
+	Complex Actions require a pilots complete attention. Refer to the following list.
+
+	Fire 2/3 TICs*
+	Charging
+	Sprinting*
+	Evade*
+
+NEW ACTION RULES
+	Dodge
+	Dodge is an Incidental Action that implies an evasive maneuver based on the character's Piloting Skill. Each character can dodge as many times as their Piloting Skill level. A pilot needs to declare that his is dodging a shot just after the attacker announces the weapon. This way, even if the attacker missed, the targeted pilot has wasted a dodging maneuver. Dodge rolls are based on the Piloting Skill Base minus the 'Mechs movement modifier plus the attacker's Weapon's Damage divided by four.
+	Without any dodging, the targeted 'Mechs movement  modifier is when applied into the To Hit roll of the firing 'Mech. For this reason, Dodging is important, and Elite pilots survive much longer on the battlefield.
+
+	For example, a Griffin is dodging an incoming AC/20 shot from a Victor.  The Griffin's Pilot's base Piloting Skill is 4  and he made the 'Mech run this turn for -2 modifier. The enemy's AC/20 adds +5, bringing the total modified roll to 7.
+
+	Evade
+	Unlike Dodge, Evade is a Complex Action that allows the pilot to actively to maneuver his 'Mech out of the way from incoming attacks. An evading 'Mech receives an additional +2 movement modifier for that turn only. 
+
+	Sprinting
+	A new movement mode available to BattleMechs is Sprinting. A sprinting 'Mech moves faster but sacrifices it's evasive maneuvers for speed. The 'Mech suffers all the penalties as it where running, but can move up to two times the Walking speed.
+	Due to the all out movement, the pilot cannot dodge while sprinting and if any piloting skill rolls are needed, the pilot takes an additional +2 penalty. Sprinting creates 3 points of heat per turn.
+
+	TICs (Targeting Interlock Circuits)
+	Without the aid of  TICs, a MechWarrior would be lucky to fire more then two weapons per turn triggering manually each system. Fortunately, BattleMechs are equipped with sophisticated battle computers that can interlock the various onboard weapons systems. When a TICs is fired, all weapons interlocked in it fire.
+	All BattleMech's have 3 TICs, designated A, B and C. Usually, A refers to short range weapons, B to medium range and C to long range weapons. Expert 'Mech pilots can configure them in many other ways.
+	All pilots must set their initial TIC linkages before combat, otherwise the weapons are assumed to be set by the above mentioned standard. Each TIC may be reconfigured by checking the appropriate boxes next to the weapon. A single weapon may be linked to all three TICs, but can only fire once during a turn.
+
+	Eject
+	A pilot may eject anytime from his 'Mech. If the pilot is ejecting during the Combat Phase, he need's to roll a Piloting Skill roll modified by the last fired weapon's damage divided by four.
+
+	INTEGRATING BattleTech RULES
+
+	ShadowBoxing uses a combat system that merges some of BattleTech and Mechwarrior II.
+
+	Sequence of  Play
+	The sequence is the same as that used in BattleTech, with the following modifications.
+
+	Initiative Phase
+	The Imitative system form Mechwarrior is used in ShadowBoxing. See the section above for further details.
+
+	Weapon Attack Phase
+	During a 10 second phase, a BattleMech pilot can choose to fire one or more weapons or TICs depending on the type of movement he pursued.
+
+	Physical Attack Phase
+	Physical attacks are all simple actions.
+
+	Heat Phase
+	Overheating is dangerous problem of many 'Mech fights. Any BattleMech that overheat, runs higher risk of getting damaged to more sluggish response of limbs and computers. To simulate this, any excess heat is indicated by placing a period in the next available damage box. If the next turn the 'Mech get's hit by a weapon, that box is assumed to have already lost one point of damage.
+
+	End Phase
+	Most cockpit ejections, dumping of ammunition and such are handled during the End Phase.
+
+	MOVEMENT
+
+	Movement is the most abstract part of ShadowBoxing. The gamemaster needs to speed along the combat by describing the enemy, their movement and the terrain the players are fighting on. He can assign quick modifiers based straight or loose on the following rules. Players in turn must announce their intentions "I'm heading for that hill", and the speed at which they are moving.
+
+	COMBAT
+	
+	ShadowBoxing changes only one change to Combat is in Damage Resolution.
+
+	Damage Resolution
+
+	Instead of  BattleTech's 'Mech sheets, ShadowBoxing uses an abstract form borrowed from Mechwarrior. Using a damage track system similar to Mechwarrior (page 56), the armor of a 'Mech is translated into a four track condition monitor. 
+	Unlike human combat, a s

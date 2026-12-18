@@ -1,0 +1,85 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/windows/ismap32.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_windows_ismap32_zip_20261218.zip
+TITLE: ismap32.zip
+
+ZIP archive with 4 entries:
+  ReadMe.txt (2873 bytes)
+  planets3055.dat (92477 bytes)
+  ISMap.exe (298496 bytes)
+  ISMap32.txt (215 bytes)
+
+--- Preview: ReadMe.txt ---
+
+			**********************************
+			IS Map ver 1.00
+			by Craig J. Lipinski
+			Copyright c 1997 by Bitwise, Inc.
+			All Rights Reserved.
+			**********************************
+
+
+INTRODUCTION
+------------
+IS Map ver 1.00 is a 32 bit Windows program that allows the user to view and print .dat files created by the Inner Sphere Map Project.  Currently, only single year map files are supported.
+
+
+System Requirements 
+-------------------
+Windows 95 or Windows NT 4.0.
+486DX2/66 required.  Pentium 120 or better recommended.
+16 MB RAM for Windows 95.  32 MB RAM for Windows NT.
+
+
+USING THE MOUSE
+---------------
+LEFT MOUSE BUTTON - Pressing and holding the left mouse button while dragging the mouse creates a "zoom rectangle."  The map will zoom in so that the rectangle selected fills the screen.
+RIGHT MOUSE BUTTON - Pressing and holding the right mouse button while dragging the mouse will lay down a "jump path."  When the right mouse button is released, the jump path (as well as the distance in light years) will be added to the map.  Notice that the target line will not stretch beyond 30 light years while dragging the mouse.  However, if you release the right mouse button beyond the line, a jump path of the appropriate length (possible greater than 30 light years) will be created.  The 30 light year limit on the target line exitsts simply to guide the user to the maximum jump range.  Selecting 'Undo' or 'Ctrl+Z' will remove the last jump path.
+
+
+DISTRIBUTION
+------------
+This software is distrubuted under the "Freeware" system.  You may distribute the files listed below freely, provided you DO NOT modify them.
+
+
+FILES
+-----
+ismap.exe		Main Program File
+readme.txt		This File
+planets3055.dat		Sample Data File
+	
+
+DISCLAIMER OF WARRANTY
+----------------------
+THIS SOFTWARE IS LICENSED "AS IS" AND WITHOUT WARRANTIES AS TO PERFORMANCE OF MERCHANTABILITY OR ANY OTHER WARRANTIES WHETHER EXPRESSED OR IMPLIED.  BECAUSE OF THE VARIOUS HARDWARE AND SOFTWARE ENVIRONMENTS INTO WHICH THIS PROGRAM MAY BE PUT, NO WARRANTY OF FITNESS FOR A PARTICULAR PURPOSE IS OFFERED.  THE USER MUST ASSUME THE ENTIRE RISK OF USING THE PROGRAM.  BITWISE INC. ASSUMES NO LIABILITY FOR DIRECT, INDIRECT, CONSEQUENTIAL, OR SPECIAL DAMAGES EVEN IF BITWISE INC. IS ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+
+KNOWN BUGS
+----------
+1) The drawing code has not been optimized.  Drawing may be slow on older machines.
+2) The legend looks like crap. (but it works).
+3) Printing is not quite WYSIWYG.  The zoom level is a little bit higher that what you see on the screen.  Be sure to look at the print preview before printing.
+
+VERSION HISTORY
+---------------
+ver 1.00	8/26/97		Initial Release
+
+
+CONTACTING THE AUTHOR
+---------------------
+Please mail any comments, suggestions, or bug reports to:
+
+	CraigLipinski@pobox.com
+
+--- Preview: ISMap32.txt ---
+ISMap.zip
+
+
+
+This is a win 32 program for reading, displaying, and printing .dat files created
+
+by the Inner Sphere Map project.  The map file for 3055 is included.
+
+
+
+Requires windows 95 or windows nt ver 4.0.

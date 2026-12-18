@@ -1,0 +1,202 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/covert_operations/covertops_equipment_106-108.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_covert_operations_covertops_equipment_106_20261218.pdf
+TITLE: covertops_equipment_106-108.pdf
+
+A GUIDE TO COVERT OPS
+
+                106
+
+
+                                    A GUIDE TO COVERT OPS
+
+                                  NEW EQUIPMENT
+
+    The following equipment, especially elective                    consumable equipment for ten analyses of hair, fiber,
+
+enhancements, is tailor-made for use by covert                      blood, DNA, fingerprints and general chemical residues.
+
+operatives and is rarely used by other individuals in the           The kit includes a digital holocamera with 50-image
+
+BattleTech universe. Each item description contains                 capacity, a pocket transcriber for recording notes and a
+
+rules for using the item or provides a page reference for           specialized noteputer that can perform genetic and
+
+the appropriate rules in CBT: RPG.                                  chemical composition analyses like a Scanalyzer (see pp.
+
+                                                                    148-149, CBT: RPG).
+
+FORENSIC ANALYSIS KITS                                                    Use of this kit confers a -3 modifier for
+      Common in police stations and standard equipment              Investigations or Career/Detective Checks. Each use
+                                                                    requires 1D6 minutes of time.
+for private eyes and detectives,
+
+a forensic analysis kit
+
+enables investigators                                               Counter-Forgery Kit (Basic)
+                                                                          This FAK is used to analyze the integrity of most
+to  quickly
+                                                                    forms of low-tech documentation and images. Essentially
+record, analyze                                                     a high-resolution scanner and electronic microscope,
+                                                                    combined with a specialized portable computer, the
+and identify                                                        counter-forgery kit can be used over and over, conferring a
+                                                                    -2 target number modifier to any rolls made to ascertain
+forensic                                                            whether a document has been altered or copied. This kit
+                                                                    can only determine if the image or document has been
+evidence at a                                                       altered or copied, not whether it is the original work of an
+                                                                    individual pretending to be someone else. Each use
+crime scene.                                                        requires 2D6 turns to yield results.
+
+These kits are
+
+specialized for
+
+various
+
+functions, ranging from fingerprint and fiber analysis to
+
+genetic residual readers. Counter-forgery analysis kits
+
+can help determine whether electronic or print media has            Counter-Forgery Kit (Electronics)
+been faked. When properly used, these kits can place the                  This FAK is used to analyze the integrity of most
+resources of a virtual crime lab in the user's hands. In some
+cases, results can even be admissible evidence in court.            forms of electronic documentation, software and
+                                                                    images. This system combines high-resolution scanning
+
+Forensic Analysis Kit (Basic)                                       of electronic media with sophisticated software that
+      This particular FAK allows the user to quickly obtain         analyzes the media bit by bit. In this way, the electronics
+                                                                    counter-forgery kit functions exactly like the basic kit,
+fingerprint, hair, fiber and blood type analysis from a crime       providing a -2 modifier for checks to tell whether the
+scene using minimal technology. It comes with enough                electronic recording in question has been doctored or
+sterile adhesives, fingerprinting powder, blood-typing              illegally copied. A complete analysis requires 1D6 turns.
+chemicals and litmus papers for five analyses of each type.
+
+In addition to basics like magnifying glasses, tweezers and         Subvocal Microcommunicator
+sterile storage bags, this kit includes a holocamera with
+
+30-image capacity and a pocket audio disc recorder for               Created for covert communications
+
+taking images and notes from a crime scene.                         in crowded environments, the subvocal
+
+    This kit provides a -2 target number modifier for an            communicator was designed to
+
+Investigations or Career/Detective Check. Each use                  thwart casual eavesdroppers
+
+requires 1D6 x 5 minutes of time.                                   and recording devices, and
+
+                                                                    even to discourage lip-readers.
+
+Forensic Analysis Kit (Advanced)                                    Its main pick-up is a wire-thin collar
+
+    This FAK performs all the functions of the basic kit,           that presses skin-tight against the
+
+but uses more advanced technology, including genetic                throat, where it can generally be
+
+sampling and analysis. It comes with enough                         disguised by a shirt collar or
+
+                                             FORESIC ANALYSIS KITS
+
+Item                              Equipment  Cost/Refill       Weight Afil  Notes
+Forensic Analysis Kit, Basic         Rating     300/75                      -2 TN; 1D6 x 5 min. per use; Pwr use: 0.2/hr
+Forensic Analysis Kit, Advanced      C/A/A                     5 kg  --     -3 TN; 1D6 min. per use; Pwr use: 0.6/hr
+Counter-Forgery Kit, Basic           D/B/B    4,500/100                     -2 TN; 2D6 turns per use; Pwr use: 0.4/hr
+Counter-Forgery Kit, Electronics     D/A/A       700/--        8 kg  --     -2 TN; 1D6 turns per use; Pwr use: 0.4/hr
+                                     D/B/A       900/--
+                                                               4 kg  --
+
+                                                               4 kg  --
+
+                                                               107
+
+
+                                        NEW EQUIPMENT
+
+camouflaged as a choker necklace. The subvocal              combinations taking more than thirty minutes.
+communicator functions much like a standard                       To use the device, an intruder must first remove the
+microcommunicator, but picks up and amplifies speech
+that sounds to casual observers and recording devices       keypad cover and connect the codebreaker to the
+like a mere whisper or hum--in effect, speech made          keypad's electronics. A Technician: Electronics Check is
+without moving the lips. Special circuitry attached to the  required to do so, with the target number determined by
+pickup by wire (or wireless), in a device barely half the   the lock's complexity. Players may make multiple
+size of a handheld calculator, effectively translates this  attempts to hook up the codebreaker, though advanced
+subvocal speech for a recipient within the                  keypads may have additional security circuitry that will
+communicator's range. Combined with a standard              raise the alarm if a check fails. Keypads may also block
+earpiece, connected to the unit by wire or wireless         input after a set number of failures, making them almost
+means, this communicator allows agents to relay             impervious to this simple brute-force approach.
+information with little fear of casual detection.
+                                                                  Anyone with knowledge of electronics and computer
+      Use of a subvocal communicator without making a       programming can build a codebreaker device using common
+check requires a minimum +3 bonus in the user's             components and approximately twenty hours of effort.
+Comms/Conventional Skills. Otherwise, the character
+must make a Comms/Conventional Check each time he           Advanced Electronic Codebreaker
+uses the communicator, against a base target number of            A more advanced version of the standard
+12, to successfully transmit messages.
+                                                            codebreaker, this device uses finesse over brute force and
+Electronic Codebreaker                                      "cons" the code out of the keypad. The advanced
+                                                            codebreaker normally takes between one and ten minutes
+      This relatively simple piece of equipment attaches    to break a keypad code of any length, and will not trip an
+                                                            alarm for failed attempts because of the way it works. Like
+to any electronic keypad through which a security code is   the standard codebreaker, the advanced version must be
+                                                            attached to the keypad electronics. A Technician:
+normally                                                    Electronics Check is required to accomplish this, with the
+                                                            target number determined by the lock's complexity.
+entered. By
+                                                                  Availability of advanced electronic codebreakers is
+running through                                             restricted to major Inner Sphere intelligence agencies
+                                                            and the Clans. While such units sometimes appear on
+all   possible                                              the black market, they generally cost at least twice the
+                                                            normal price.
+combinations, the
+                                                            ELECTIVE ENHANCEMENTS
+codebreaker can
+                                                                  Modern cybernetic technologies, made possible by
+(given time) break the                                      the wonders of the recent technological renaissance and
+                                                            the ethical flexibility of covert operations, have
+code. Just how fast                                         combined to create a small but slowly growing trend in
+                                                            personal enhancements: prosthetic upgrades and
+the codebreaker can                                         elective implants.
+
+run   through                                                     Prosthetic upgrades enhance the capabilities of an
+                                                            operative who has already sacrificed an arm, leg or other
+combinations                                                major body part in the line of duty. These upgrades
+                                                            typically modify an existing Type 3 or 4 replacement limb,
+depends on                                                  allowing an agent to effectively use his own handicap to
+
+the design of
+
+the keypad.
+
+Many keypads
+
+take time to
+
+reset after an
+
+incorrect code is
+
+entered, which limits how many combinations the
+
+codebreaker can attempt per minute. A three-digit
+
+keypad with a two-second delay, for example, only allows
+
+thirty attempts per minute, with up to one thousand
+
+                                        MICROCOMMUNICATORS
+
+Item                         Equipment  Cost                Notes
+Subvocal Microcom, Standard    Ratings  400                 Range: 100 meters; Pwr use: 1/hr; Micro power packs only
+Subvocal Microcom, Wireless     D/C/D   600                 Range: 100 meters; Pwr use: 1/hr; Micro power packs only
+                                D/C/E
+
+                                        ELECTRONIC CODEBREAKERS
+
+                             Equipment
+
+Item                         Rating     Cost   Weight       Afil  Notes
+
+Electronic Codebreaker       C/D/E      1,000  2 kg         --    Pwr use: 0.1/hr
+
+Advanced Electronic Codebreaker E/E/F 20,000   3 kg         --    Pwr use: 0.2/hr
+
+                                               108

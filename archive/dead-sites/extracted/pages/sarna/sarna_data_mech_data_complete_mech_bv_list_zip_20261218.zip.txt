@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/complete_mech_bv_list.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_complete_mech_bv_list_zip_20261218.zip
+TITLE: complete_mech_bv_list.zip
+
+ZIP archive with 1 entries:
+  complete_mech_bv_list.xls (131584 bytes)

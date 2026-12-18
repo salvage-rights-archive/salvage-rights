@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_strikeueda_v1.2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_strikeueda_v1_2_20261218.zip
+TITLE: pa_s_strikeueda_v1.2.zip
+
+ZIP archive with 2 entries:
+  Strike on Ueda.dpk (164737 bytes)
+  Strike on Ueda.txt (587 bytes)
+
+--- Preview: Strike on Ueda.txt ---
+Strike on Ueda
+by Soulburn
+joseph18@home.com
+
+Description
+This is my second mission for Distribution to Dropship Command. Also, my first experiment with non-controlled, ally units. Let me know your thoughts.
+
+Uses Port Arthur tileset
+Solo Mission
+
+Objectives:
+Disable main power
+Destroy HPG complex
+Seize Supply depot
+
+Settings
+1 lance
+250tons
+300000rp
+5 sensor probes
+
+Changes in v1.2
+Allied attacking star now has a chance to beat forces at starport
+Previous settings proved too difficult
+Terrain now looks better
+
+Clans still find arty Dishonorable. sorry :)

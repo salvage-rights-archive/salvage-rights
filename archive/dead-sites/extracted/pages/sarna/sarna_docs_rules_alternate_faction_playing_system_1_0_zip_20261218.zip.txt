@@ -1,0 +1,102 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/faction_playing_system_1.0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_faction_playing_system_1_0_zip_20261218.zip
+TITLE: faction_playing_system_1.0.zip
+
+ZIP archive with 1 entries:
+  faction_playing_system_1.0.txt (30679 bytes)
+
+--- Preview: faction_playing_system_1.0.txt ---
+Roleplay Based Factional Playing System
+For BattleForce
+
+**Disclaimer:  This is my proposal for a Roleplay Based FPS for BattleForce as a guide for enjoyment and participation. This revision comes after both Chas & Shen’s revisions
+
+
+A.  Faction Setup:
+	Will be based on House/Clan/Mercenary/Periphery/Pirate/Independent Affiliation Units.
+
+1. Established Orders:
+	Lyran Alliance		Federated Commonwealth		Capellan Confederation
+	Free Worlds League	Draconis Combine		St. Ives Compact
+	ComStar		Word of Blake			Periphery
+	Chaos March		Independent			Clan Wolf
+	Clan Wolf(In Exile)	Clan Nova Cat			Clan Ghost Bear
+	Clan Jade Falcon		Clan Smoke Jaguar		Clan Diamond Shark
+	Clan Ice Hellion		Clan Snow Raven			Clan Star Adder
+	Clan Hell's Horses	Clan Steel Viper			Clan Coyote
+	Clan Cloud Cobra	Clan Fire Mandrill		Clan Goliath Scorpion
+	Clan Blood Spirit		Clan Burrock			Pirates
+
+a.)  All factions that are affiliated with the aforemention Orders, the command structure will be filled with NPC. (Ie:ILkhan & Khans)
+Each Faction will have its own internal Command Structure, but will not be incontrol of the Order that it is 
+affiliated with. IAW; General Order 10-27-22001, "There will be no member of BattleForce bearing the rank of 
+House Lord, Clan Khan, ilKhan or Famous Person."
+
+b.)  All Factions and their members must declare an affiliation.  Individuals must declare their affiliation.An individual has complete say over His/Her PC's actions. Affiliation can be that of an independent mechwarrior unattached to any unit. 
+
+c.)  All problems between individuals, and between factions will be brought to the BattleForce Operators.
+(See BattleForce Operators description.) All problems within a faction are to be taken care of by the faction itself.
+
+B.  Factions:
+
+	The faction system will be the standard within BattleForce.
+A faction must consist of multiple members. 1 single person can not go out & form his own faction.
+
+1.  Factions will be outlined as INDIVIDUAL UNITS, not multiple units with the same name. No "Legions of 
+Vega", just one of them.  The only units exempt from this are home-brew units not published in any FASA books.
+(i.e. Death From Ahead Battlion)
+
+2.  Any faction maybe formed by a group that wants to form one.  The requirements listed below before they are authorized to form their own faction on BattleForce.
+
+	a.  Must be on-line as an active participant for not less then 30 days.
+	b.  A petition must be brought before the Clan Council or Inner Sphere Council for radification.
+	c.  They must submit their proposed Faction T.O & E for review and to show how and why they are what they have.
+	d.  New Clan Factions must meet the requirements setforth by the Clan Council in order to ensure that these new factions ARE true Clan factions and not someone just wanting to use Clan Weapons. This would done through Trials of Positions and Bloodrite Trials for those future Clan Faction leaders.
+
+3.  Factions will be responsible for their own internal record keeping and activities, ect...
+
+4.  Faction jumping is allowed, but the Faction Leaders have a say on WHO join their faction. (Obiviously, if one is jumping factions continuiously, one may not be able to join a faction, because who wants someone you can not count on being there.) Faction jumping should/could be limited to 3 moves at a max.  But this would be a guide and not as a rule, unless it is voted as such.
+
+5.  A person can only be a member of one faction at a time. No if, ands or butts.
+
+6.  Faction Leaders control their factions as they see fit.  The can not tell a member that they can not move, but they can say who can and will join their faction. The Faction leader has complete say over who is in his unit. In effect, a person may form a faction and be the sole member of their formed faction.
+
+7.  Factions may not be absorbed unless all people in the faction agree to such.  If the previous head of the
+faction wishes to be abosrbed anyone willing to take over the faction may, an the faction will continue as an individual unit.  If nobody wishes to take over the faction, the faction is dissolved.
+
+8.  If the Faction Leader wishes, (and as soon as space is made available) provisions will be made for offering space for factions to post a webpage, unless they have their own site to which to post one.
+
+9. All interaction between factions is to be regulated by the overall plotline & GM if it is to be included as part of the FPS . Therefore all interaction done outside of the GM’s knowledge are disallowed for sake of use within the FPS. In other words if your faction wishes to attack another it had better have a damn good reason to do so within the situational plotline. 
+
+10. The Faction leader is required to have meetings (or designate someone to do so) with all members of his/her faction at least twice a month. Any faction that refuses will be considered inactive for the sake of any RPG within the FPS. If anyone within the faction wishes to participate where the Faction head does not wish to do so can for the sake of the FPS become the Faction head in the eyes of the FPS.
+These meetings can be as simple as just a small gathering of members to play a informal match. It does not matter as long as the faction gets together to do something. A copy of your faction meeting should be sent to the GM to be interpretted for its potential use within the RPG area of the FPS. 
+
+11. Each Faction will receive general information (aka rumors) of things that may or may not be occuring within the realm of the RPG FPS. These rumors are there to generate reaction & give each faction a course of action or inaction based on them. Please bring the info up during your Gatherings.
+
+C.  Faction Unit Setups:
+
+	We are going on the premise that one faction member may control an individual Lance or Star and nothing larger, as this will become encumberson to effectively operater with in the scope of BattleForce. For sake of simplicity. 1-4 members can run up to 1 lance. 5-8 can run 2 etc...
+& the same for clan Stars (1-5, 6-10). So in order for a unit to grow it must first fill out its current ranks.
+A IS unit with 4 members can be no larger than a lance in size. A IS unit with 5 members can be 2 lances in size. This will be used thruout the FPS system.
+
+
+But first we must define what a Unit is in the scope of BattleForce Factions.  As per BattleTech.  A unit for us on BattleForce will be defined as the smallest level of organization of 'Mechs, Armor, Infantry or AeroSpace. The bases is as follows:
+
+	Inner Sphere					Clan
+Unit Type:	Composition:		Unit Type:		Composition:
+Squad		7 Infantrymen		Point			1 Mech/5 Elementals
+Lance (*)	4 Mechs or Armor	Star(*)			5 Pnts of Mechs/Elementals
+Platoon		4 Std Squads; 3 Jump Inf	Nova			1 Star Mechs/1 Star Elementals
+Company	3 Lances or platoons	Binary			2 Stars of Mechs/Elementals
+Battalion	3 Companies		Trinary			3 Stars of Mechs/Elementals
+Regiment	3 to 5 Battalions		Supernova		2 or 3 Novas
+RCT		1 Mech Regiment, 	Cluster			3 to 5 Trinaries
+		3 Armored Regiments,	Galaxy			3 to 5 Clusters
+		5 Inf Regiments ect...
+
+The Inner Sphere Armies and the Clans organized their troops in different ways as shown above. *On BattleForce, we will be using the Lance/Star units as the base of our organization.  This will be going along with the idea of 1 to 4 /5 people can run a Lance / Star. (This will get everyone involved that wants to play and to be involved in combat.)
+
+1.  Faction Unit setup will initially setup using BVs from MaxTech for fleshing out each individual Lance or Star. These BVs will also be used to configure our Resources/Support funds, then after that they will not be used for anything else other then used for combat. (More on this later.)
+
+2.  Depending on the size of the Faction, they can have as many Lances/StarsCompanies/Trinaries as they do have members. But only the units inwhich there are active members ma

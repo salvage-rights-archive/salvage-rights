@@ -1,0 +1,2030 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/battlevalue_tables_3.0.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_battlevalue_tables_3_0_pdf_20261218.pdf
+TITLE: battlevalue_tables_3.0.pdf
+
+BATTLE VALUE TABLES 3.0
+
+      The following tables include all FASA and FanPro-published battle armor, vehicles, ProtoMechs and BattleMechs.
+Variants of vehicles are listed in parentheses after the name of the vehicle; specific Clan names of 'Mechs appear in
+parentheses after the 'Mech.
+
+      Because FASA made necessary corrections to many BattleMechs and vehicles for the record sheet books published in
+1996, the Source notations refer to the record sheet books rather than the Technical Readouts in which the 'Mechs,
+vehicles and battle armor originally appeared. Units that do not appear in a Record Sheet book, but have been published in
+various other BattleTech sourcebooks, such as the Field Manual series, are also included.
+
+      Any Source marked with an asterisk (*), can also be found in 3067.
+      This list includes any errata and so supercedes all previously published lists.
+
+SOURCE                                                 ABBREVIATION
+
+BattleTech Record Sheets: 3025 & 3026                  3025/3026
+BattleTech Record Sheets: 3050                         3050
+BattleTech Record Sheets: 3055 & 3058                  3055/3058
+BattleTech Record Sheets: 3060                         3060
+BattleTech Record Sheets: Upgrades                     Upgrades
+BattleTech Record Sheets: 3067                         3067
+BattleTech Field Manual: Capellan Confederation        CCAF
+BattleTech Field Manual: ComStar                       ComStar
+BattleTech Field Manual: Crusader Clans                Crusader
+BattleTech Field Manual: Draconis Combine              DCMS
+BattleTech Field Manual: Federated Suns                AFFS
+BattleTech Field Manual: Free Worlds League            FWLM
+BattleTech Field Manual: Lyran Alliance                LAAF
+BattleTech Field Manual: Periphery                     Periphery
+BattleTech Field Manual: Warden Clans                  Warden
+BattlePack: Fourth Succession War                      BP 4th
+
+BATTLE ARMOR TABLE
+
+Name                                Battle       Tons     C-bill  Technology    Source
+Achileus Light Battle Armor Squad   Value                 Cost         Base
+                                                   4                             3060
+      Flamer                          88           4   1,920,000    IS/Level 2   3060
+      Machine Gun                     86           4   1,920,000    IS/Level 2   3060
+      Small Laser                     95               1,920,000    IS/Level 2
+Clan Battle Armor Point (Standard)                 5                             3060
+      Flamer                         245           5   3,500,000  Clan/Level 2   3060
+      Machine Gun                    234           5   3,500,000  Clan/Level 2   3060
+      Small Laser                    279               3,500,000  Clan/Level 2
+Fa Shih Battle Armor Squad                         4                             CCAF
+      Flamer                          87           4   2,250,000    IS/Level 2   CCAF
+      Machine Gun                     85           4   2,250,000    IS/Level 2   CCAF
+      Small Laser                     94           4   2,250,000    IS/Level 2   CCAF
+      TAG                             75               2,250,000    IS/Level 2
+Fenrir Battle Armor Squad                          4                             LAAF
+      Medium Pulse Laser             222           4   3,000,000    IS/Level 2   LAAF
+      2 Small Pulse Lasers           138           4   3,000,000    IS/Level 2   LAAF
+      3 Small Lasers                 148           4   3,000,000    IS/Level 2   LAAF
+      3 Machine Guns                 106           4   3,000,000    IS/Level 2   LAAF
+      SRM 4                          166           5   3,000,000    IS/Level 2   3060
+Gnome Battle Armor Point             360               5,250,000  Clan/Level 2
+Gray Death Light Scout Armor Squad                 4                             3060
+      Rifle/Flamer                    63               1,650,000    IS/Level 2
+
+                                                                                1
+
+
+Machine Gun                                 65      4 1,650,000         IS/Level 2    3060
+                                                    4 1,650,000         IS/Level 2    3060
+Laser/SRM                                   74      4 1,800,000         IS/Level 2    3060
+                                                    4 2,600,000         IS/Level 2    AFFS
+Infiltrator Battle Armor Squad              60
+                                                    4 2,400,000         IS/Level 2    3060
+Infiltrator Mk. II Battle Armor Squad       121     4 2,400,000         IS/Level 2    3060
+                                                    4 2,400,000         IS/Level 2    3060
+Inner Sphere Battle Armor Squad (Standard)          4 2,400,000         IS/Level 2    3060
+
+Flamer                                      150     4 1,850,000         IS/Level 2    3060
+                                                    4 1,850,000         IS/Level 2    3060
+Machine Gun                                 141     4 1,850,000         IS/Level 2    3060
+                                                    4 1,850,000         IS/Level 2    3060
+Small Laser                                 177     4 3,300,000         IS/Level 2    3060
+
+SRM                                         132     4 2,550,000         IS/Level 2    3060
+                                                    4 2,550,000         IS/Level 2    3060
+Kage Light Battle Armor Squad                       4 2,550,000         IS/Level 2    3060
+
+Flamer                                      79      4 2,400,000         IS/Level 2  ComStar
+                                                    4 2,400,000         IS/Level 2  ComStar
+Machine Gun                                 77      4 2,400,000         IS/Level 2  ComStar
+                                                    5 3,325,000       Clan/Level 2
+Small Laser                                 88      4 1,800,000         IS/Level 2    3060
+                                                    5 3.325.000       Clan/Level 2    3060
+TAG                                         63      5 3,500,000       Clan/Level 2  Warden
+                                                                                    Warden
+Kanazuchi Battle Armor Squad                251
+
+Longinus Battle Armor Squad
+
+Flamer                                      168
+
+Machine Gun                                 159
+
+Small Laser                                 195
+
+Purifier Adaptive Battle Armor Squad
+
+ER Small Laser                              184
+
+Narc                                        89
+
+TAG                                         70
+
+Salamander Battle Armor Point               247
+
+Sloth Battle Armor Squad                    109
+
+Sylph Battle Armor Point                    211
+
+Undine Battle Armor Point                   168
+
+VEHICLE TABLE                               Battle  Tons      C-bill  Technology      Source
+                                            Value    60       Cost         Base     3025/3026
+Name                                         263     60    1,086,400                Upgrades
+AC/2 Carrier                                 400     90    2,996,800    IS/Level 1
+AC/2 Carrier (LB-X Variant)                 1,210    90   19,195,938    IS/Level 2     3067
+Ajax Assault Tank                           1,409    90   19,633,531    IS/Level 2     3067
+Ajax A                                      1,081    95   23,174,062    IS/Level 2     3067
+Ajax B                                      1,372    95   16,609,125    IS/Level 2  3055/3058
+Alacorn Mk VI Heavy Tank                    1,527    30   17,257,500    IS/Level 2  Upgrades
+Alacorn Mk VII Heavy Tank                   1,224    10    1,362,000    IS/Level 2     3060
+Anhur Transport                                      10      87,600   Clan/Level 2  3025/3026
+APC (Hover)                                   46     10      64,350     IS/Level 1  3025/3026
+APC (Tracked)                                 53     40      68,425     IS/Level 1  3025/3026
+APC (Wheeled)                                 62     20    2,148,767    IS/Level 1     3060
+Ares Medium Tank                             938     75     970,433   Clan/Level 2     3060
+Asshur Artillery Spotter                     809     30    4,345,250  Clan/Level 2     3060
+Athena Combat Vehicle                       1,453    30     681,850   Clan/Level 2  3055/3058
+Badger A                                     222     30     785,850     IS/Level 2  3055/3058
+Badger B                                     216     30     711,750     IS/Level 2  3055/3058
+Badger C                                     235     30     782,600     IS/Level 2  3055/3058
+Badger D                                     325     30     741,000     IS/Level 2  3055/3058
+Badger E                                     226     30     713,375     IS/Level 2  Upgrades
+Badger F                                     210     30    1,002,950    IS/Level 2  Upgrades
+Badger (Clan)                                393     30     750,425   Clan/Level 2  Upgrades
+Badger (Clan 2)                              282     50     798,850   Clan/Level 2  3055/3058
+Badger Tracked Transport                     334     50    2,413,333    IS/Level 2  3055/3058
+Bandit A                                     539           2,376,333    IS/Level 2  3055/3058
+Bandit B                                     389                        IS/Level 2
+
+                                                                                    2
+
+
+Bandit C                                 428    50          2,387,333     IS/Level 2
+            3055/3058
+                                         463    50          2,253,333     IS/Level 2
+Bandit D
+            3055/3058              476   50 2,348,333       IS/Level 2    3055/3 058
+                                   526                      IS/Level 2    3055/3058
+Bandit E                                 50 2,292,333       2,311,333     IS/Level 2
+Bandit F                           735
+Bandit G                           836   474    50
+                                   566
+            3055/3058               16   366    50          2,306,333     IS/Level 2
+Bandit H                           232
+                                   752     50    2,949,333  Clan/Level 2   Upgrades     3060
+            Upgrades               716     50    2,770,333  Clan/Level 2   Upgrades     3060
+Bandit (Clan)                      989     50    2,353,333                 3055/3058
+Bandit (Clan 2)                    157     50     391,667     IS/Level 2
+Bandit Hovercraft                  797     15     611,000     IS/Level 1       3060
+BattleMech Recovery Vehicle        358    100    3,044,667    IS/Level 2       3050
+Beagle                             307    100    3,022,667    IS/Level 1   3025/3026
+Behemoth Heavy Tank                499    100    6,438,667    IS/Level 1   3025/3026
+Behemoth (Flamer Variant)          597     25     333,125     IS/Level 2   Upgrades
+Behemoth (Kurita Variant)          632     75    3,694,250    IS/Level 1   3055/3058
+Blizzard Hover Transport           744     60    1,128,800    IS/Level 1   3055/3058
+Brutus Assault Tank                717     60    1,131,200    IS/Level 1   3025/3026
+Bulldog Medium Tank                168     60    1,475,200    IS/Level 1   3025/3026
+Bulldog (AC/2 Variant)            1,176    75    3,085,250    IS/Level 1   3025/3026
+Bulldog (LRM Variant)              500     25     705,528     IS/Level 2       3050
+Burke                              444     25    1,001,611    IS/Level 1   3055/3058
+Cavalry Attack Helicopter          431     25     705,528     IS/Level 2   Upgrades
+Cavalry (Infantry Variant)         140     20     541,100     IS/Level 1   3055/3058
+Cavalry (SRM Variant)              425     90   15,691,150    IS/Level 2   3055/3058
+Centipede Scout Car                376     50    2,338,000    IS/Level 2   3055/3058
+Challenger X MBT                   669     35    1,003,254    IS/Level 2       3050
+Chaparral                          473     35    1,215,342    IS/Level 2       3060
+Chevalier Light Tank               114     35    1,197,717    IS/Level 2       3060
+Chevalier (Active Probe Variant)   739     50    1,217,000    IS/Level 2       3060
+Chevalier (Speed Variant)          609     50    1,275,000    IS/Level 1   3025/3026
+Condor Heavy Hover Tank            676     50    2,124,667    IS/Level 1   3025/3026
+Condor (Davion Variant)           1,184    50    1,184,000    IS/Level 2   Upgrades
+Condor (Laser Variant)            1,090    30     212,175     IS/Level 1   3025/3026
+Condor (Liao Variant)              830     30    1,830,000    IS/Level 3   3025/3026
+Coolant Truck 135-K               1,039    80    2,151,000    IS/Level 2       3050
+Cyrano                             774     80    4,743,000    IS/Level 1   3025/3026
+Demolisher Heavy Tank             1,439    80    5,697,900    IS/Level 2   Upgrades
+Demolisher (Arrow IV Variant)     1,169    80    4,315,500  Clan/Level 2   Upgrades
+Demolisher (Clan)                  710     80    4,644,000    IS/Level 2   Upgrades
+Demolisher (Gauss Variant)         687    100    7,511,000    IS/Level 2   Upgrades
+Demolisher (MRM Variant)           638     60    2,185,950    IS/Level 2       3060
+Demolisher II Heavy Tank            42     21     999,600     IS/Level 2       3050
+Demon                             1,182    21    1,621,800  Clan/Level 2       3060
+Donar Assault Helicopter          1,741    50    2,505,333  Clan/Level 2       3060
+Donar (Reconnaissance Variant)             50    2,433,333    IS/Level 1   3025/3026
+Drillson Heavy Hover Tank         1,242    50    2,619,333    IS/Level 1   3025/3026
+Drillson (SRM Variant)                     40     336,000     IS/Level 2   Upgrades
+Drillson (Streak Variant)                  55    9,048,125    IS/Level 3   3025/3026
+Engineering Vehicle                        50    4,691,667  Clan/Level 2       3067
+Enyo Strike Tank                         1,022              Clan/Level 2       3060
+Epona A                                  1,322        50     4,061,667    Clan/Level 2
+Epona B                                    50         50     4,451,667    Clan/Level 2
+Epona C                                          3,606,667  Clan/Level 2       3060
+Epona Pursuit Tank
+
+                                                                          3
+
+
+Ferret (Armor Variant)               55   5   58,431       IS/Level 1  3025/3026
+Ferret (Cargo Transport)              1                    IS/Level 1  3025/3026
+Ferret Light Scout VTOL              45   5   34,514       IS/Level 1  3025/3026
+Flatbed Truck                         9                    IS/Level 1
+Flatbed Truck (Armor Variant)        38   5   46,764       IS/Level 1     3060
+Flatbed Truck (SRM Variant)          42                    IS/Level 1     3060
+Fortune Wheeled Assault Vehicle     895   10  26,250       IS/Level 2     3060
+Fulcrum Heavy Hovertank             819                    IS/Level 2     3067
+Fury                                692   10  47,250       IS/Level 2  3055/3058
+Gabriel                             175                    IS/Level 2     3050
+Galleon Light Tank GAL-100          162   10  65,100       IS/Level 1     3050
+Galleon GAL-200                     168                    IS/Level 1  3025/3026
+Galleon Light Tank                  393   80 3,931,667     IS/Level 2  3025/3026
+Gladius Medium Hover Tank           378                    IS/Level 1  3055/3058
+Glaive Medium Tank                  599   50 8,675,667     IS/Level 2     3060
+Glory Heavy Fire Support Vehicle   1,149                   IS/Level 2     3067
+Glory (Light Gauss Rifle Variant)   915   80 4,183,500     IS/Level 2     3067
+Goblin Medium Tank                  280                    IS/Level 1     3067
+Goblin (LRM Variant)                380   5   98,633       IS/Level 1  3025/3026
+Goblin (SRM Variant)                371                    IS/Level 1  3025/3026
+Goblin Infantry Support Vehicle     436   30  323,700      IS/Level 2  3025/3026
+Hachiman Fire Support Tank         1,195                 Clan/Level 2  3055/3058
+Harasser Missile Platform           337   30  313,950      IS/Level 1     3060
+Harasser (Laser Variant)            245                    IS/Level 1  3025/3026
+Harasser (LRM Variant)              316   30 1,205,750     IS/Level 1  3025/3026
+Hawk Moth Gunship                   735                    IS/Level 2  3025/3026
+Hawk Moth (Armor Variant)           674   40  915,600      IS/Level 2     3060
+Heavy BattleMech Recovery Vehicle    45                    IS/Level 1     3060
+Heavy Hover APC                      70   45 1,659,262     IS/Level 1     3060
+Heavy Hover APC (LRM Variant)       167                    IS/Level 1     3060
+Heavy Hover APC (MG Variant)        110   85 6,140,150     IS/Level 1     3060
+Heavy Hover APC (SRM Variant)       153                    IS/Level 1     3060
+Heavy LRM Carrier                   773   85 5,873,750     IS/Level 1     3060
+Heavy Tracked APC                    77                    IS/Level 1     3060
+Heavy Tracked APC (LRM Variant)     147   45  607,550      IS/Level 1     3060
+Heavy Tracked APC (MG Variant)      106                    IS/Level 1     3060
+Heavy Tracked APC (SRM Variant)     137   45  848,975      IS/Level 1     3060
+Heavy Wheeled APC                    70                    IS/Level 1     3060
+Heavy Wheeled APC (LRM Variant)     147   45  933,075      IS/Level 1     3060
+Heavy Wheeled APC (MG Variant)      102                    IS/Level 1     3060
+Heavy Wheeled APC (SRM Variant)     136   45 1,739,275     IS/Level 1     3060
+Heimdall A                         1,539                 Clan/Level 2     3060
+Heimdall Ground Monitor Tank       1,225  50 3,274,750   Clan/Level 2     3067
+Hephaestus A                        580                  Clan/Level 2     3067
+Hephaestus B                        771   25  561,750    Clan/Level 2     3067
+Hephaestus C                        389                  Clan/Level 2     3067
+Hephaestus Scout Tank               580   25  381,750    Clan/Level 2     3067
+Hetzer Wheeled Assault Gun          376                    IS/Level 1     3067
+Hetzer (LB-X Variant)               524   25  525,000      IS/Level 2  3025/3026
+Huitzilopochtli Assault Tank        769                  Clan/Level 2  Upgrades
+Hunter Light Support Tank           427   25  935,000      IS/Level 1     3060
+Hunter Light Support Tank           480                    IS/Level 2  3025/3026
+Indra Infantry Transport            689   25  935,000    Clan/Level 2  3055/3058
+Ishtar Heavy Fire Support Tank     1,128                 Clan/Level 2     3060
+J. Edgar Light Hover Tank           328   70  585,000      IS/Level 1     3060
+J. Edgar (Flamer Variant)           243                    IS/Level 1  3025/3026
+J. Edgar (Kurita Variant)           476   20  196,700      IS/Level 2  3025/3026
+                                                                       Upgrades
+                                          20  280,700
+
+                                          20  226,100
+
+                                          20  318,500
+
+                                          80 2,940,000
+
+                                          20  130,600
+
+                                          20  202,600
+
+                                          20  155,800
+
+                                          20  235,000
+
+                                          20  119,717
+
+                                          20  185,717
+
+                                          20  142,817
+
+                                          20  215,417
+
+                                          95 23,713,219
+
+                                          95 22,367,719
+
+                                          30 2,047,500
+
+                                          30 2,023,000
+
+                                          30 2,005,000
+
+                                          30 2,095,000
+
+                                          40  664,000
+
+                                          40 1,450,000
+
+                                          85 3,714,954
+
+                                          35 1,135,125
+
+                                          35 1,527,750
+
+                                          35 1,057,108
+
+                                          65 3,306,317
+
+                                          25  729,250
+
+                                          25  684,250
+
+                                          25 1,253,125
+
+                                                                       4
+
+
+J. Edgar (Machine Gun Variant)          267   25  690,250       IS/Level 1  3025/3026
+J. Edgar (TAG Variant)                  360                     IS/Level 2  Upgrades
+J-27 Ordnance Transport & Trailer        34   25 1,176,250      IS/Level 3  3025/3026
+Karnov UR Transport                      19                     IS/Level 1  3025/3026
+Karnov UR Transport                      70   10  61,517        IS/Level 2  3055/3058
+Kestrel VTOL                             76                     IS/Level 1
+Ku Wheeled Assault Tank                 831   30  550,000     Clan/Level 2     3050
+Light SRM Carrier                       423                     IS/Level 1     3060
+Lightning                               349   30  572,000       IS/Level 2     3060
+LRM Carrier                             693                     IS/Level 1     3050
+LRM Carrier                             666   25  425,639       IS/Level 2  3025/3026
+Magi                                    395                     IS/Level 2  3055/3058
+Main Gauche Light Support Tank          295   50 1,974,688      IS/Level 2     3050
+Main Gauche (C3 Variant)                302                     IS/Level 2     3067
+Main Gauche (XL Variant)                375   40  824,200       IS/Level 2     3067
+Manteuffel A                            987                     IS/Level 2     3067
+Manteuffel B                           1,028  35 1,466,250      IS/Level 2     3067
+Manteuffel Attack Tank                 1,017                    IS/Level 2     3067
+Manticore Heavy Tank                    619   60 1,872,000      IS/Level 1     3067
+Manticore Heavy Tank                    578                     IS/Level 2  3025/3026
+Mantis Light Attack VTOL                571   60 3,088,000      IS/Level 2  3055/3058
+Marksman                                392                     IS/Level 2     3060
+Mars Assault Vehicle                   1,620  70 3,585,867    Clan/Level 2     3050
+Mars (ATM Variant)                     1,489                  Clan/Level 2     3060
+Mars (XL Variant)                      2,029  30  832,650     Clan/Level 2     3067
+MASH Truck                               87                     IS/Level 3     3060
+Maultier Hover APC                      115   30 1,158,625      IS/Level 2  3025/3026
+Maxim Heavy Hover Transport             591                     IS/Level 1  3055/3058
+Maxim Heavy Hover Transport             548   30 2,399,150      IS/Level 2  3025/3026
+Maxim (Anti-Personnel)                  471                     IS/Level 2  3055/3058
+Maxim (Clan)                            898   70 16,675,052   Clan/Level 2  3055/3058
+Maxim (Fire Support)                    624                     IS/Level 2  Upgrades
+Maxim (Infantry Variant)                525   70 16,058,802     IS/Level 2  3055/3058
+Minion Advanced Tactical Vehicle        318                     IS/Level 2  Upgrades
+Minion (TAG Variant)                    285   70 16,865,771     IS/Level 2     3067
+Minion (Targeting Computer Variant)     326                     IS/Level 2     3067
+Mithras Light Tank                      506   60 2,640,800    Clan/Level 2     3067
+Mobile Headquarters                     149                     IS/Level 3     3060
+Mobile Long Tom (w/2 Am. & 2 Sup.)      532   60 3,196,800      IS/Level 3  3025/3026
+Monitor Naval Vessel                    571                     IS/Level 1  3025/3026
+Morningstar City Command Vehicle        412   15  421,875       IS/Level 2  3025/3026
+Morningstar (Company Command Variant)   350                     IS/Level 2     3067
+Morningstar (Laser Variant)             601   65 2,951,300      IS/Level 2     3067
+Morr�g� Fire Support Vehicle           1,232                  Clan/Level 2     3067
+Morr�g� (Laser Variant)                 935   100 8,609,667   Clan/Level 2     3067
+Musketeer Hover Tank                    834                     IS/Level 2     3067
+Musketeer (Armor Variant)               553   100 8,456,667     IS/Level 2     3067
+Myrmidon Medium Tank                    492                     IS/Level 1     3067
+Neptune Submarine                       604   100 21,902,000    IS/Level 1     3060
+Neptune (LRM Variant)                   735                     IS/Level 1  3025/3026
+Neptune (SRM Variant)                   706   20  304,333       IS/Level 1  3025/3026
+Nightshade                              355                     IS/Level 2  3025/3026
+Odin Scout Tank                         619   15  291,200     Clan/Level 2     3050
+Ontos Heavy Tank                        619                     IS/Level 1     3060
+Ontos (LRM Variant)                     866   50 1,320,000      IS/Level 1  3025/3026
+Ontos Heavy Tank                        842                     IS/Level 2  3025/3026
+Ontos (Light Gauss Variant)             868   50 1,553,000      IS/Level 2  3055/3058
+                                                                            Upgrades
+                                              50 1,328,000
+
+                                              50 2,283,000
+
+                                              50 1,546,000
+
+                                              50 2,468,000
+
+                                              20  870,333
+
+                                              20  590,333
+
+                                              20  534,333
+
+                                              25  870,000
+
+                                              25  392,812
+
+                                              80 1,722,275
+
+                                              75 1,568,531
+
+                                              60 8,353,150
+
+                                              60 10,439,650
+
+                                              60 6,544,850
+
+                                              80 4,918,500
+
+                                              80 3,995,100
+
+                                              50 1,846,667
+
+                                              50 1,672,667
+
+                                              40 1,393,467
+
+                                              100 4,614,000
+
+                                              100 5,271,000
+
+                                              100 5,304,000
+
+                                              25 1,375,000
+
+                                              20  769,358
+
+                                              95 2,259,562
+
+                                              95 3,117,562
+
+                                              95 6,656,325
+
+                                              95 6,288,750
+
+                                                                            5
+
+
+Oro Heavy Tank                   873   60 3,400,000   Clan/Level 2     3060
+Packrat LRPV PKR-T5              206                    IS/Level 1  3025/3026
+Padilla Heavy Artillery Tank     621   20   408,650     IS/Level 2  3055/3058
+Partisan Heavy Tank              420                    IS/Level 1  3025/3026
+Partisan (AC/2 Variant)          327   75 14,794,500    IS/Level 1  3025/3026
+Partisan (LRM Variant)           768                    IS/Level 1  3025/3026
+Partisan Air Defense Tank        588   80 1,866,600     IS/Level 2  3055/3058
+Partisan (Company Command)       585                    IS/Level 2  3055/3058
+Partisan (Lance Command)         503   80 1,629,000     IS/Level 2  3055/3058
+Partisan (RAC Variant)           881                    IS/Level 2  Upgrades
+Partisan (XL Variant)            861   80 2,530,800     IS/Level 2
+Patton Tank                      486                    IS/Level 1     3060
+Patton (Ultra Variant)           742   80 4,490,100     IS/Level 2  3025/3026
+Pegasus Scout Hovertank          419                    IS/Level 1  Upgrades
+Pegasus Scout Hovertank          515   80 9,695,700     IS/Level 2  3025/3026
+Pegasus (C3 Variant)             569                    IS/Level 2  3055/3058
+Peregrine Attack VTOL            521   80 6,575,400     IS/Level 1  Upgrades
+Pike Support Vehicle             334                    IS/Level 1  3055/3058
+Pike (Clan)                      544   80 4,945,500                 3025/3026
+Pilum Heavy Tank                 767                  Clan/Level 2  Upgrades
+Pilum (Arrow IV Variant)         585   80 12,635,100    IS/Level 2  3055/3058
+Pinto Attack VTOL                984                    IS/Level 2
+Plainsman Medium Hovertank       413   65 2,755,363     IS/Level 2     3060
+Po Heavy Tank                    360                    IS/Level 1     3060
+Po (Light Gauss Rifle)           415   65 3,210,350     IS/Level 1  3055/3058
+Puma                             943                    IS/Level 2  3055/3058
+Regulator Hovertank              954   35   835,125     IS/Level 1  Upgrades
+Rhino                            904                    IS/Level 2     3050
+Ripper                           518   35 2,037,733     IS/Level 1  3055/3058
+Rommel Tank                      550                    IS/Level 2     3050
+Rommel (Gauss Variant)           771   35 1,990,133     IS/Level 1     3050
+Rotunda                                                 IS/Level 2  3025/3026
+Saladin Assault Hover Tank       483   30 1,536,000      440,367    Upgrades
+Saladin (LB-X Variant)           638                    IS/Level 1  IS/Level 2
+Saladin (Ultra Variant)          691   60 1,035,200     IS/Level 2  3025/3026
+Saracen Medium Hover Tank        437                    IS/Level 2  Upgrades
+Saracen (MRM Variant)            435   60 2,652,400     IS/Level 1  Upgrades
+Savannah Master Hovercraft       160                    IS/Level 2  3025/3026
+Schiltron A                     1,088  70 3,324,150     IS/Level 1  Upgrades
+Schiltron B                     1,071                   IS/Level 2  3025/3026
+Schiltron C                      714   70 3,000,150     IS/Level 2     3060
+Schiltron D                     1,211                   IS/Level 2     3060
+Schiltron                              30 2,150,000     IS/Level 2     3060
+Schrek PPC Carrier               662                  13,682,083    Upgrades
+Scimitar Medium Hover Tank       323   35   871,533     IS/Level 1  IS/Level 2
+Scimitar (TAG Variant)           327                    IS/Level 1  3025/3026
+Scorpion Light Tank              163   60 1,064,800     IS/Level 2  3025/3026
+Scorpion (SRM Variant)           230                    IS/Level 1  Upgrades
+Scorpion (MRM Variant)           239   60 1,324,800     IS/Level 1  3025/3026
+Sea Skimmer Hydrofoil            195                    IS/Level 2  3025/3026
+Sea Skimmer (SRM 2 Variant)      270   95 5,911,912     IS/Level 1  Upgrades
+Shamash Reconnaissance Vehicle   408                    IS/Level 1  3025/3026
+Shoden Assault Vehicle          1,050  45 2,161,250                 3025/3026
+Shoden (Streak SRM Variant)     1,068                 Clan/Level 2     3060
+Skulker Wheeled Scout Tank       155   80 4,285,800   Clan/Level 2     3067
+Sprint Scout Helicopter           73                  Clan/Level 2     3067
+Sprint (C3 Variant)                    10   282,222                 3025/3026
+                                  73                    IS/Level 1  3055/3058
+                                       65 2,901,387     IS/Level 2
+                                                                    3055/3058
+                                       65 3,122,075     IS/Level 2
+
+                                       341  20                                  3050
+                                                                                3060
+                                       35   911,625
+
+                                       35 1,506,625
+
+                                       35 1,268,625
+
+                                       35   813,025
+
+                                       35   892,925
+
+                                       5    91,667
+
+                                       80 13,445,833
+
+                                       80 14,640,208
+
+                                       80 12,542,833
+
+                                       80 13,738,083
+
+                                       776  80
+
+                                       80 3,825,900
+
+                                       35   727,175
+
+                                       35 1,088,425
+
+                                       25   327,083
+
+                                       25   466,458
+
+                                       25   383,958
+
+                                       25   371,333
+
+                                       25   324,000
+
+                                       11   273,890
+
+                                       70 3,862,800
+
+                                       70 3,577,275
+
+                                       20   179,300
+
+                                       10   504,444
+
+                                       10   771,111
+
+                                                                    6
+
+
+Sprint (Laser Variant)                352    10    491,111     IS/Level 2  3055/3058
+Sprint (Troop Transport)               12                      IS/Level 2  3055/3058
+SRM Carrier                           676    10    171,111     IS/Level 1  3025/3026
+SRM Carrier                           645                      IS/Level 2  3055/3058
+Striker Light Tank                    342    60 1,932,800      IS/Level 1  3025/3026
+Striker (LRM Variant)                 383                      IS/Level 1  3025/3026
+Striker Light Tank                    449    60 1,979,200      IS/Level 2  3055/3058
+Striker (Narc Variant)                356                      IS/Level 2  3055/3058
+SturmFeur Heavy Tank                  763    35    563,315     IS/Level 1  3025/3026
+SturmFeur (Heavy Gauss Variant)      1,309                     IS/Level 2  Upgrades
+Stygian Strike Tank                   754    35    599,740     IS/Level 2
+Stygian (Armor Variant)               736                      IS/Level 2     3067
+Svantovit Infantry Fighting Vehicle   546    35 1,143,471    Clan/Level 2     3067
+Svantovit (Streak SRM Variant)        737                    Clan/Level 2     3060
+Swift Wind Scout Car                   25    35    980,733     IS/Level 1     3060
+Swift Wind (ICE Variant)               25                      IS/Level 1  3025/3026
+Thor                                  325    85 2,395,288      IS/Level 2  3025/3026
+Tokugawa Heavy Tank                   586                      IS/Level 2     3050
+Typhoon Urban Assault Vehicle         726    85 13,865,750     IS/Level 2  3055/3058
+Typhoon (RAC Variant)                1,056                     IS/Level 2  3055/3058
+Tyr Infantry Support Tank            1,020   40 2,013,000    Clan/Level 2  Upgrades
+Vedette Medium Tank                   229                      IS/Level 1     3067
+Vedette (AC/2 Variant)                211    40 1,920,000      IS/Level 1  3025/3026
+Vedette (Liao Variant)                248                      IS/Level 1  3025/3026
+Vedette Medium Tank                   307    35 1,411,567      IS/Level 2  3025/3026
+Vedette (NETC Variant)                297                      IS/Level 2  3055/3058
+Vedette (RAC Variant)                 511    35 1,666,567      IS/Level 2  3055/3058
+Von Luckner Heavy Tank VNL-K65N       708                      IS/Level 1  Upgrades
+Von Luckner Heavy Tank VNL-K75N       942    7.5   62,440      IS/Level 2  3025/3026
+Warrior H-7 Attack Helicopter         406                      IS/Level 1  Upgrades
+Warrior H-7A                          394    7.5   37,440      IS/Level 1  3025/3026
+Warrior H-7C                          721                      IS/Level 1  3025/3026
+Warrior H-8 Attack Helicopter         548    55 1,906,125      IS/Level 2  3025/3026
+Yellow Jacket Gunship                1,110                     IS/Level 2  3055/3 058
+Yellow Jacket (Ammo Variant)         1,295   60 2,504,450      IS/Level 2  3055/3058
+Zephyr                                640                      IS/Level 2     3060
+Zhukov Heavy Tank                     532    70 2,850,075      IS/Level 1     3050
+Zorya Light Tank                      415                    Clan/Level 2  3055/3058
+                                             70 3,099,825                     3060
+PROTOMECH TABLE
+                                             45 2,435,800
+Name
+Centaur                                      50    725,750
+Centaur 2
+Centaur 3                                    50    701,000
+Gorgon
+Gorgon 2                                     50    673,250
+Gorgon 3
+Harpy                                        50    941,000
+Harpy 2
+Harpy 3                                      50    919,250
+Hydra
+Hydra 2                                      50    948,500
+Hydra 3
+Minotaur                                     75 3,685,938
+
+                                             75 4,134,375
+
+                                             21    540,600
+
+                                             21    493,000
+
+                                             21    683,400
+
+                                             20    740,000
+
+                                             30 1,240,000
+
+                                             30 1,190,000
+
+                                             40 2,323,050
+
+                                             75 1,816,063
+
+                                             35 1,292,175
+
+                                     Battle  Tons    C-bill  Technology       Source
+                                     Value     5     Cost         Base          3060
+                                      138      2   727,020                  Upgrades
+                                      100      5   704,576   Clan/Level 2       3067
+                                      198      8   751,669   Clan/Level 2       3060
+                                      213      2   871,902   Clan/Level 2   Upgrades
+                                      251      8   820,980   Clan/Level 2       3067
+                                      190      2   882,810   Clan/Level 2       3060
+                                               2   614,559   Clan/Level 2   Upgrades
+                                       28      2   619,684   Clan/Level 2       3067
+                                       27      6   612,264   Clan/Level 2       3060
+                                       31      2   757,927   Clan/Level 2   Upgrades
+                                      140      6   787,315   Clan/Level 2       3067
+                                      195          791,608   Clan/Level 2  Clan/Level 2
+                                      202     368            Clan/Level 2
+                                                       9
+                                                                946,556                  3060
+
+                                                                           7
+
+
+Minotaur 2          106     2     888,895      Clan/Level 2 Upgrades
+Minotaur 3
+Roc                 396     9     963,506      Clan/Level 2  3067
+Roc 2
+Roc 3               284     7     839,388      Clan/Level 2  3060
+Satyr
+Satyr 2             205     2     858,381      Clan/Level 2 Upgrades
+Satyr 3
+Siren               211     7     775,054      Clan/Level 2  3067
+Siren 2
+Siren 3             102     4     662,688      Clan/Level 2  3060
+
+BATTLEMECH TABLE    76      2     701,376      Clan/Level 2 Upgrades
+
+Name                133     4     688,610      Clan/Level 2  3067
+Akuma AKU-1X
+Akuma AKU-1XJ       53      3     635,974      Clan/Level 2  3060
+Albatross ALB-3U
+Annihilator ANH-1A  52      2     636,025      Clan/Level 2 Upgrades
+Annihilator ANH-2A
+Annihilator C       86      3     649,930      Clan/Level 2  3067
+Anubis ABS-3L
+Anubis ABS-3R       Battle  Tons      C-bill   Technology      Source
+Anubis ABS-3T       Value    90       Cost          Base       DCMS*
+Anvil ANV-3M        1,535    90    9,502,280                    3067
+Anvil ANV-3R        1,649    95    9,736,455     IS/Level 2  3055/3058
+Anvil ANV-5M        1,296    100  25,593,101     IS/Level 2     3050
+Anvil ANV-5Q        1,151    100   7,696,666     IS/Level 2     3050
+Anvil ANV-8M        1,299    100   9,700,666     IS/Level 1  Upgrades
+Apollo APL-1M       2,005    30   11,676,000     IS/Level 2  Periphery*
+Apollo APL-1R        807     30    5,153,525   Clan/Level 2  Periphery*
+Apollo APL-2S        749     30    5,270,525     IS/Level 2
+Apollo APL-3T        871     60    5,440,175     IS/Level 2      3067
+Arcas               1,244    60    5,856,960     IS/Level 2  3055/3058
+Arcas 2             1,264    60    5,732,160     IS/Level 2
+Archer ARC-2K       1,452    60    6,372,160     IS/Level 2     3060
+Archer ARC-2R       1,210    55    5,548,160     IS/Level 2     3060
+Archer ARC-2S       1,138    55    7,156,480     IS/Level 2     3060
+Archer ARC-2W       1,044    55    5,052,174     IS/Level 2  Upgrades
+Archer ARC-4M        973     55    4,649,174     IS/Level 2  3055/3058
+Archer ARC-5R       1,120    55    5,126,574     IS/Level 2     3060
+Archer ARC-5S       1,011    65    5,080,074     IS/Level 2     3060
+Archer ARC-5W       2,393    65   14,777,949     IS/Level 2     3060
+Archer ARC-6S       2,681    70   14,520,549   Clan/Level 2     3067
+Archer ARC-6W        977     70    6,170,774   Clan/Level 2     3067
+Archer ARC-7L       1,117    70    6,384,974     IS/Level 1  3025/3026
+Archer ARC-8M        997     70    6,425,774     IS/Level 1  3025/3026
+Arctic Fox AF1       932     70    6,447,874     IS/Level 1  3025/3026
+Arctic Fox AF1A     1,539    70    7,352,274     IS/Level 1  3025/3026
+Arctic Fox AF1B     1,319    70    7,491,674     IS/Level 2     3050
+Arctic Fox AF1C     1,040    70   13,616,774     IS/Level 2     3050
+Arctic Fox AF1D     1,128    70   13,5 35,174    IS/Level 2     3050
+Arctic Wolf         1,480    70   11,921,165     IS/Level 2     3050
+Arctic Wolf 2       1,167    70    6,044,974     IS/Level 2     3067
+Argus AGS-2D        1,612    70    7,604,270     IS/Level 2     3067
+                    1,377    30    7,593,674     IS/Level 2     3067
+                     766     30    5,102,175     IS/Level 2     3067
+                     736     30    5,064,800     IS/Level 2     3060
+                     634     30    4,993,462     IS/Level 2     3060
+                     747     30    5,011,338     IS/Level 2     3060
+                     643     40    5,090,800     IS/Level 2     3060
+                    1,044    40    7,617,494     IS/Level 2     3060
+                    1,207    60    7,432,694   Clan/Level 2     3060
+                    1,360         12,268,800   Clan/Level 2     3060
+                                                 IS/Level 2     3067
+
+                                                             8
+
+
+Argus AGS-4D            1,426  60 11,978,400     IS/Level 2  Upgrades*
+Assassin ASN-101         586   40 3,537,264      IS/Level 1  3025/3026
+Assassin ASN-21          596   40 3,765,814      IS/Level 1  3025/3026
+Assassin ASN-23          609   40 3,924,014      IS/Level 2
+Assassin ASN-30          846   40 6,318,480      IS/Level 2      3050
+Atlas AS7-C             1,650  100 22,960,000    IS/Level 2  Upgrades
+Atlas AS7-CM            1,725  100 25,176,000    IS/Level 2
+Atlas AS7-D             1,557  100 9,626,000     IS/Level 1      3060
+Atlas AS7-K             1,649  100 22,576,000    IS/Level 2      3060
+Atlas AS7-S             1,658  100 9,954,000     IS/Level 2  3025/3026
+Atlas AS7-S2            2,147  100 19,334,000    IS/Level 2      3050
+Avatar AV1-O            1,089  70 17,523,105     IS/Level 2      3050
+Avatar AV1-OA           1,204  70 17,168,230     IS/Level 2  Upgrades
+Avatar AV1-OB           1,179  70 17,902,418     IS/Level 2  3055/3058
+Avatar AV1-OC           1,094  70 19,712,918     IS/Level 2  3055/3058
+Avatar AV1-OD           1,170  70 17,187,355     IS/Level 2  3055/3058
+Avatar AV1-OE           1,383  70 18,763,043     IS/Level 2  3055/3058
+Avatar AV1-OF           1,607  70 17,726,043     IS/Level 2      3060
+Awesome AWS-8Q          1,358  80 6,598,170      IS/Level 1  Upgrades
+Awesome AWS-8R          1,283  80 6,436,170      IS/Level 1  Upgrades
+Awesome AWS-8T          1,312  80 6,598,170      IS/Level 1  3025/3026
+Awesome AWS-8V          1,323  80 6,481,170      IS/Level 1  3025/3026
+Awesome AWS-9M          1,469  80 18,090,121     IS/Level 2  3025/3026
+Awesome AWS-9Q          1,623  80 7,456,050      IS/Level 2  3025/3026
+Axman AXM-1N            1,165  65 11,840,511     IS/Level 2      3050
+Axman AXM-2N            1,238  65 11,989,011     IS/Level 2      3060
+Axman AXM-3S            1,499  65 10,806,180     IS/Level 2      3050
+Baboon (Howler)          587   20 1,826,240    Clan/Level 2      3050
+Bandersnatch BNDR-01A   1,216  75 15,860,250     IS/Level 2  Upgrades
+Banshee BNC-3E          1,223  95 9,530,853      IS/Level 1  3055/3058
+Banshee BNC-3M          1,267  95 9,824,328      IS/Level 1  3055/3058
+Banshee BNC-3Q          1,151  95 9,574,728      IS/Level 1  3025/3026
+Banshee BNC-3S          1,323  95 8,870,745      IS/Level 1  3025/3026
+Banshee BNC-5S          1,613  95 25,429,496     IS/Level 2  3025/3026
+Banshee BNC-6S          1,713  95 20,772,278     IS/Level 2  3025/3026
+Banshee BNC-7S          1,687  95 20,788,170     IS/Level 2      3050
+Barghest BGS-1T         1,309  70 16,392,306     IS/Level 2  Upgrades
+Barghest BGS-2T         1,340  70 16,045,506     IS/Level 2     LAAF*
+Barghest BGS-3T         1,692  70 15,899,306     IS/Level 2      3060
+Battle Cobra A          1,178  40 4,515,000    Clan/Level 2      3060
+Battle Cobra B          1,421  40 5,026,000    Clan/Level 2     LAAF*
+Battle Cobra C          1,319  40 5,006,750    Clan/Level 2  3055/3058
+Battle Cobra H          1,258  40 5,019,000    Clan/Level 2  3055/3058
+Battle Cobra PRIME      1,236  40 4,595,500    Clan/Level 2  Upgrades
+Battle Hawk BH-K305      710   30 3,761,940      IS/Level 2  Upgrades
+BattleMaster BLR-1D     1,323  85 8,146,044      IS/Level 1  3055/3058
+BattleMaster BLR-1G     1,212  85 8,501,244      IS/Level 1  3055/3058
+BattleMaster BLR-1S     1,227  85 8,299,594      IS/Level 1  3025/3026
+BattleMaster BLR-3M     1,495  85 8,939,694      IS/Level 2  3025/3026
+BattleMaster BLR-3S     1,165  85 19,789,944     IS/Level 2  3025/3026
+BattleMaster BLR-4S     1,606  85 16,984,110     IS/Level 2      3050
+BattleMaster BLR-5M     1,484  85 9,348,544      IS/Level 2      3050
+BattleMaster BLR-CM     1,651  85 13,344,050     IS/Level 2      3067
+BattleMaster BLR-K3     1,498  85 23,373,764     IS/Level 2      3067
+Behemoth (Stone Rhino)  2,626  100 10,512,000  Clan/Level 2      3067
+Beowulf BEO-12          1,147  45 9,180,240      IS/Level 2      3067
+Berserker BRZ-A3        1,654  100 32,120,334    IS/Level 2  3055/3058
+                                                                 3060
+                                                             3055/3058
+
+                                                             9
+
+
+Berserker BRZ-B3         1,659  100 32,060,334    IS/Level 2     3060
+Bishamon BSN-3K          1,089  45 8,858,340      IS/Level 2     3060
+Bishamon BSN-4K           932   45 10,725,215     IS/Level 2     3060
+Black Hawk A (Nova)      2,298  50 11,426,874   Clan/Level 2     3050
+Black Hawk B (Nova)      1,501  50 10,678,281   Clan/Level 2     3050
+Black Hawk C (Nova)      1,455  50 10,709,686   Clan/Level 2     3050
+Black Hawk D (Nova)      1,392  50 11,000,312   Clan/Level 2     3050
+Black Hawk E (Nova)      2,340  50 11,784,999   Clan/Level 2  Upgrades
+Black Hawk H (Nova)      1,552  50 11,659,374   Clan/Level 2     3060
+Black Hawk PRIME (Nova)  2,448  50 11,586,249   Clan/Level 2     3050
+Black Hawk S (Nova)      2,063  50 11,208,436   Clan/Level 2     3060
+Black Hawk-KU BHKU-O     1,510  60 14,595,000     IS/Level 2  3055/3058
+Black Hawk-KU BHKU-OA    1,508  60 15,162,000     IS/Level 2  3055/3058
+Black Hawk-KU BHKU-OB    1,165  60 14,332,000     IS/Level 2  3055/3058
+Black Hawk-KU BHKU-OC    1,485  60 14,280,000     IS/Level 2  3055/3058
+Black Hawk-KU BHKU-OD    1,430  60 14,586,000     IS/Level 2  3055/3058
+Black Hawk-KU BHKU-OE    1,710  60 15,546,000     IS/Level 2     3060
+Black Knight BL-6-KNT    1,191  75 7,136,938      IS/Level 2     3050
+Black Knight BL-7-KNT    1,106  75 6,594,438      IS/Level 1  3025/3026
+Black Knight BL-9-KNT    1,222  75 15,438,500     IS/Level 2     3050
+Black Knight BL-12-KNT   1,450  75 7,460,250      IS/Level 2  Upgrades
+Black Lanner A           1,801  55 18,046,199   Clan/Level 2  3055/3058
+Black Lanner B           1,636  55 17,697,449   Clan/Level 2  3055/3058
+Black Lanner C           1,900  55 17,759,449   Clan/Level 2  3055/3058
+Black Lanner D           1,390  55 17,686,793   Clan/Level 2  3055/3058
+Black Lanner E           1,804  55 18,036,511   Clan/Level 2  Upgrades
+Black Lanner H           1,616  55 17,511,449   Clan/Level 2  Upgrades
+Black Lanner PRIME       1,657  55 18,098,511   Clan/Level 2  3055/3058
+Black Watch BKW-7R       1,831  85 8,918,018      IS/Level 2     3060
+Blackjack BJ-1            795   45 3,147,225      IS/Level 1  3025/3026
+Blackjack BJ-1DB          881   45 3,105,175      IS/Level 1  3025/3026
+Blackjack BJ-1DC          718   45 2,973,950      IS/Level 1  3025/3026
+Blackjack BJ-2            858   45 3,441,575      IS/Level 2     3050
+Blackjack BJ-3           1,099  45 3,592,375      IS/Level 2    BP 4th
+Blackjack BJ2-O          1,187  50 8,915,938      IS/Level 2  3055/3058
+Blackjack BJ2-OA         1,231  50 9,127,344      IS/Level 2  3055/3058
+Blackjack BJ2-OB         1,298  50 9,521,094      IS/Level 2  3055/3058
+Blackjack BJ2-OC         1,161  50 9,509,844      IS/Level 2  3055/3058
+Blackjack BJ2-OD         1,184  50 8,973,594      IS/Level 2  3055/3058
+Blackjack BJ2-OE         1,158  50 9,080,469      IS/Level 2    FWLM*
+Blackjack BJ2-OF         1,258  50 9,344,844      IS/Level 2     3060
+Blitzkrieg BTZ-3F        1,092  50 10,787,500     IS/Level 2     3060
+Blood Asp A              2,901  90 29,656,625   Clan/Level 2     3060
+Blood Asp B              2,662  90 30,449,875   Clan/Level 2     3060
+Blood Asp C              1,969  90 29,809,812   Clan/Level 2     3060
+Blood Asp D              1,977  90 29,309,875   Clan/Level 2     3060
+Blood Asp E              3,042  90 29,631,450   Clan/Level 2  Upgrades
+Blood Asp PRIME          2,295  90 29,416,750   Clan/Level 2     3060
+Blood Kite               2,484  85 9,691,225    Clan/Level 2  Crusader*
+Blood Kite 2             2,901  85 10,216,625   Clan/Level 2     3067
+Bloodhound B1-HND        1,090  45 9,263,252      IS/Level 2     3067
+Bloodhound B2-HND        1,206  45 9,552,165      IS/Level 2     3067
+Blue Flame BLF-21        1,021  45 7,102,390      IS/Level 2     3067
+Bombardier BMB-10D       1,015  65 5,636,511      IS/Level 1  3025/3026
+Bombardier BMB-12D       1,277  65 13,907,409     IS/Level 2     3050
+Bombardier BMB-14C       1,346  65 15,689,822     IS/Level 2  Upgrades
+Bowman                   1,815  70 16,953,136   Clan/Level 2     3067
+
+                                                              10
+
+
+Bowman 2             2,262  70 17,078,936  Clan/Level 2     3067
+Brigand LDT-1         721   25 2,286,250     IS/Level 2     3067
+Brigand LDT-X1        838   25 2,336,250     IS/Level 2     3067
+Brigand LDT-X2        728   25 2,286,250     IS/Level 2     3067
+Buccaneer BCN-3R     1,091  55 11,664,370    IS/Level 2     3060
+Burrock              1,747  75 19,075,000                   3067
+Bushwacker BSW-L1    1,342  55 8,707,125   Clan/Level 2  Upgrades
+Bushwacker BSW-S2    1,103  55 10,390,786    IS/Level 2     3060
+Bushwacker BSW-X1    1,073  55 12,259,207    IS/Level 2  3055/3058
+Caesar CES-3R        1,420  70 13,424,674    IS/Level 2     3050
+Caesar CES-4S        1,439  70 11,560,340    IS/Level 2  Upgrades
+Canis                2,223  80 15,796,800    IS/Level 2     3060
+Cataphract CTF-1X    1,092  70 5,998,054                    3050
+Cataphract CTF-2X    1,035  70 5,877,354   Clan/Level 2    BP 4th
+Cataphract CTF-3D    1,236  70 13,598,754    IS/Level 1     3050
+Cataphract CTF-3L    1,324  70 15,379,504    IS/Level 1     3050
+Cataphract CTF-4L    1,634  70 8,020,884     IS/Level 2  Upgrades
+Catapult CPLT-A1     1,184  65 5,658,126     IS/Level 2  3025/3026
+Catapult CPLT-C1     1,165  65 5,790,126     IS/Level 2  3025/3026
+Catapult CPLT-C3     1,030  65 5,872,626     IS/Level 1     3050
+Catapult CPLT-C4     1,104  65 5,893,251     IS/Level 1  3025/3026
+Catapult CPLT-C5     1,329  65 6,540,876     IS/Level 2    CCAF*
+Catapult CPLT-H2     1,341  65 6,034,326     IS/Level 1  Periphery*
+Catapult CPLT-K2     1,052  65 5,349,576     IS/Level 2  3025/3026
+Catapult CPLT-K5     1,244  65 12,249,876    IS/Level 2  Upgrades
+Cauldron-Born A      1,860  65 18,732,311    IS/Level 1  3055/3058
+Cauldron-Born B      2,048  65 18,756,030    IS/Level 2  3055/3058
+Cauldron-Born C      1,666  65 18,467,280                3055/3058
+Cauldron-Born D      1,814  65 18,401,280  Clan/Level 2  Upgrades
+Cauldron-Born H      1,815  65 18,421,905  Clan/Level 2  Upgrades
+Cauldron-Born PRIME  1,769  65 18,271,343  Clan/Level 2  3055/3058
+Centurion CN9-A       772   50 3,491,500   Clan/Level 2  3025/3026
+Centurion CN9-AH      749   50 3,529,750   Clan/Level 2  3025/3026
+Centurion CN9-AL      887   50 3,395,876   Clan/Level 2  3025/3026
+Centurion CN9-D       894   50 9,664,500                    3050
+Centurion CN9-D3      968   50 10,714,500    IS/Level 1     3050
+Centurion CN9-D5     1,376  50 11,010,000    IS/Level 1  Upgrades
+Centurion CN9-YLW     782   50 3,454,750     IS/Level 1  3025/3026
+Centurion CN9-YLW2   1,327  50 10,191,000    IS/Level 2     3060
+Centurion CN10-B     1,078  55 5,166,254     IS/Level 2     3060
+Cerberus MR-5M       1,633  95 25,490,726    IS/Level 2  3055/3058
+Cerberus MR-V2       1,791  95 25,182,626    IS/Level 1  3055/3058
+Cestus CTS-6Y        1,495  65 11,327,361    IS/Level 2  3055/3058
+Cestus CTS-6Z        1,275  65 11,432,961    IS/Level 2  3055/3058
+Chameleon CLN-7V      839   50 4,623,375     IS/Level 2  3055/3058
+Chameleon CLN-7W     1,101  50 4,857,000     IS/Level 2  3055/3058
+Chameleon CLN-7Z     1,283  50 9,538,500     IS/Level 2  3055/3058
+Champion CHP-1N      1,077  60 5,837,600     IS/Level 2     3050
+Champion CHP-2N       839   60 5,071,200     IS/Level 1  3025/3026
+Champion CHP-3N      1,059  60 11,901,600    IS/Level 2     3050
+Champion CHP-3P      1,252  60 13,203,200    IS/Level 2  Upgrades
+Charger CGR-1A1       820   80 7,520,369     IS/Level 2  3025/3026
+Charger CGR-1A5      1,132  80 7,756,771     IS/Level 1    BP 4th
+Charger CGR-1A9      1,315  80 8,021,371     IS/Level 2     3050
+Charger CGR-1L        772   80 7,662,119     IS/Level 2  3025/3026
+Charger CGR-2A2       866   80 7,770,119     IS/Level 1  Periphery*
+Charger CGR-3K       1,485  80 21,336,719    IS/Level 1     3050
+                                             IS/Level 1
+                                             IS/Level 1
+                                             IS/Level 2
+                                             IS/Level 2
+
+                                                         11
+
+
+Charger CGR-C         1,479  80 21,696,719    IS/Level 2      3060
+Charger CGR-SA5       1,717  80 17,751,240    IS/Level 2  Upgrades
+Charger CGR-SB        1,330  80 6,298,920     IS/Level 1  3025/3026
+Chimera CMA-1S        1,005  40 6,737,500     IS/Level 2  Upgrades*
+Chimera CMA-C         1,007  40 7,079,800     IS/Level 2
+Cicada CDA-2A          567   40 3,705,216     IS/Level 1      3067
+Cicada CDA-2B          523   40 3,692,966     IS/Level 1  3025/3026
+Cicada CDA-3C          656   40 3,306,334     IS/Level 1  3025/3026
+Cicada CDA-3F         1,202  40 8,687,466     IS/Level 2  3025/3026
+Cicada CDA-3M          714   40 7,742,466     IS/Level 2  Upgrades
+Clint IIC             1,176  40 6,990,480   Clan/Level 2
+Clint CLNT-1-2R        621   40 3,220,280     IS/Level 1      3050
+Clint CLNT-2-3T        672   40 3,572,380     IS/Level 1      3060
+Clint CLNT-2-3U        943   40 3,951,080     IS/Level 2  3025/3026
+Clint CLNT-2-4T        531   40 3,143,280     IS/Level 1  3025/3026
+Clint CLNT-5U         1,118  40 6,324,080     IS/Level 2      3050
+Cobra CBR-02           994   45 4,143,375     IS/Level 2  3025/3026
+Commando COM-2D        432   25 1,891,250     IS/Level 1  Upgrades
+Commando COM-3A        392   25 1,879,375     IS/Level 1      3060
+Commando COM-4H        628   25 1,923,750     IS/Level 2  3025/3026
+Commando COM-5S        504   25 2,220,000     IS/Level 2  3025/3026
+Commando COM-7S        601   25 2,965,000     IS/Level 2  Periphery*
+Commando IIC           816   25 2,372,500   Clan/Level 2      3050
+Corvis                1,366  40 3,373,814   Clan/Level 2  Upgrades
+Cossack C -SK1         374   20 2,362,440     IS/Level 2      3060
+Cougar A              1,429  35 6,919,312   Clan/Level 2      3060
+Cougar B              1,564  35 6,069,655   Clan/Level 2      3060
+Cougar C              1,442  35 6,197,484   Clan/Level 2      3060
+Cougar D              1,088  35 6,114,797   Clan/Level 2      3060
+Cougar E              1,351  35 6,662,137   Clan/Level 2      3060
+Cougar H              1,288  35 6,403,022   Clan/Level 2      3060
+Cougar PRIME          1,227  35 6,065,437   Clan/Level 2  Upgrades
+Crab CRB-20            921   50 3,915,874     IS/Level 1  Upgrades
+Crab CRB-27            965   50 4,050,874     IS/Level 2      3060
+Crab CRB-30           1,204  50 9,987,874     IS/Level 2  3025/3026
+Crab CRB-C             950   50 4,365,874     IS/Level 2      3050
+Crimson Langur A      1,710  50 13,761,876  Clan/Level 2  Upgrades
+Crimson Langur B      1,981  50 14,987,188  Clan/Level 2      3060
+Crimson Langur C      1,268  50 13,307,188  Clan/Level 2      3067
+Crimson Langur PRIME  1,784  50 13,986,876  Clan/Level 2      3067
+Crockett CRK-5003-0   1,325  85 7,456,425     IS/Level 1      3067
+Crockett CRK-5003-1   1,619  85 8,388,825     IS/Level 2      3067
+Cronus CNS-5M         1,437  55 12,651,178    IS/Level 2  3025/3026
+Cronus CRS-3M         1,070  55 4,896,656     IS/Level 1      3050
+Crossbow A            1,628  65 8,409,499   Clan/Level 2      3067
+Crossbow B            1,521  65 8,632,249   Clan/Level 2      3067
+Crossbow C            1,385  65 9,175,718   Clan/Level 2  3055/3058
+Crossbow H            1,461  65 8,481,172   Clan/Level 2  3055/3058
+Crossbow PRIME        1,658  65 9,135,499   Clan/Level 2  Upgrades
+Crusader CRD-3D       1,020  65 5,615,061     IS/Level 1  Upgrades
+Crusader CRD-3K        997   65 5,440,161     IS/Level 1  3055/3058
+Crusader CRD-3L       1,032  65 5,722,311     IS/Level 1  3025/3026
+Crusader CRD-3R        948   65 5,686,011     IS/Level 1  3025/3026
+Crusader CRD-4D       1,015  65 5,573,811     IS/Level 2  3025/3026
+Crusader CRD-4K        946   65 5,499,561     IS/Level 2  3025/3026
+Crusader CRD-5K       1,223  65 12,309,111    IS/Level 2      3050
+Crusader CRD-5M       1,348  65 11,892,981    IS/Level 2      3050
+                                                              3067
+                                                              3050
+
+                                                          12
+
+
+Crusader CRD-5S                1,149  65 5,935,656      IS/Level 2     3050
+Crusader CRD-7L                1,507  65 6,564,360      IS/Level 2     3067
+Crusader CRD-8S                1,711  65 12,167,211     IS/Level 2     3067
+Cyclops CP-10-Q                1,213  90 9,149,260      IS/Level 1  3025/3026
+Cyclops CP-10-Z                 965   90 9,217,660      IS/Level 1  3025/3026
+Cyclops CP-11-A                1,251  90 9,274,660      IS/Level 2     3050
+Cyclops CP-11-C                1,364  90 11,858,660     IS/Level 2     3050
+Cyclops CP-11-G                1,770  90 10,275,960     IS/Level 2  Upgrades
+Cyclops CP-11-H                1,261  90 9,675,560      IS/Level 2  Periphery*
+Cyclops CP-12-K                1,463  90 9,981,460      IS/Level 2  Upgrades
+Daikyu DAI-01                  1,324  70 16,167,906     IS/Level 2  3055/3058
+Daikyu DAI-02                  1,714  70 17,136,906     IS/Level 2  Upgrades
+Daimyo DMO-1K                   936   40 3,265,546      IS/Level 2  3055/3058
+Daimyo DMO-2K                   928   40 3,142,346      IS/Level 2     3060
+Daimyo DMO-4K                  1,034  40 3,167,546      IS/Level 2     3060
+Daishi A (Dire Wolf)           2,689  100 28,725,000  Clan/Level 2     3050
+Daishi B (Dire Wolf)           2,127  100 29,368,124  Clan/Level 2     3050
+Daishi C (Dire Wolf)           3,290  100 29,532,500  Clan/Level 2  Upgrades
+Daishi H (Dire Wolf)           2,517  100 28,518,750  Clan/Level 2     3060
+Daishi Hohiro (Dire Wolf)      2,676  100 28,645,624  Clan/Level 2     3060
+Daishi PRIME (Dire Wolf)       2,341  100 29,350,000  Clan/Level 2     3050
+Daishi Prometheus (Dire Wolf)  2,319  100 29,175,000  Clan/Level 2     3060
+Daishi S (Dire Wolf)           2,875  100 29,307,500  Clan/Level 2     3060
+Daishi Widowmaker (Dire Wolf)  2,534  100 29,278,124  Clan/Level 2     3050
+Dart DRT-3S                     360   25 2,183,750      IS/Level 2  3055/3058
+Dart DRT-4S                     560   25 2,273,750      IS/Level 2     3060
+Dart DRT-6S                     548   25 2,292,500      IS/Level 2     3060
+Dasher A (Fire Moth)            550   20 4,421,801    Clan/Level 2     3050
+Dasher B (Fire Moth)            840   20 4,100,801    Clan/Level 2     3050
+Dasher C (Fire Moth)            636   20 4,088,801    Clan/Level 2     3050
+Dasher D (Fire Moth)           1,446  20 4,154,051    Clan/Level 2     3050
+Dasher E (Fire Moth)            663   20 4,127,801    Clan/Level 2  Upgrades
+Dasher H (Fire Moth)            485   20 3,821,801    Clan/Level 2     3060
+Dasher PRIME (Fire Moth)        982   20 4,208,801    Clan/Level 2     3050
+Dervish DV-6M                   868   55 4,989,996      IS/Level 1  3025/3026
+Dervish DV-7D                  1,328  55 5,571,216      IS/Level 2     3050
+Dervish DV-8D                  1,415  55 11,154,316     IS/Level 2  Upgrades
+Devastator DVS-2               2,093  100 22,398,000    IS/Level 2  3055/3058
+Devastator DVS-3               2,182  100 22,270,500    IS/Level 2  3055/3058
+Dragon DRG-1C                  1,021  60 4,992,000      IS/Level 1  3025/3026
+Dragon DRG-1N                   917   60 5,036,800      IS/Level 1  3025/3026
+Dragon DRG-5N                  1,053  60 5,260,480      IS/Level 2     3050
+Dragon Fire DGR-3F             1,618  75 15,918,000     IS/Level 2  3055/3058
+Dragon Fire DGR-4F             1,565  75 16,093,000     IS/Level 2     3060
+Dragonfly A (Viper)            1,525  40 11,322,032   Clan/Level 2     3050
+Dragonfly B (Viper)            1,329  40 10,710,057   Clan/Level 2     3050
+Dragonfly C (Viper)             971   40 11,009,657   Clan/Level 2     3050
+Dragonfly D (Viper)            1,380  40 11,009,221   Clan/Level 2     3050
+Dragonfly E (Viper)            1,564  40 11,109,407   Clan/Level 2  Upgrades
+Dragonfly H (Viper)            1,544  40 11,192,532   Clan/Level 2     3060
+Dragonfly PRIME (Viper)        1,206  40 10,946,657   Clan/Level 2     3050
+Duan Gung D9-G9                 729   25 3,344,584      IS/Level 2     3060
+Eagle EGL-1M                    718   25 2,216,979      IS/Level 2     3060
+Eagle EGL-2M                    745   25 2,237,916      IS/Level 2     3060
+Emperor EMP-6A                 1,636  90 18,682,700     IS/Level 2  3055/3058
+Enfield END-6J                 1,345  50 8,846,000      IS/Level 2     3060
+Enfield END-6Q                 1,090  50 8,594,374      IS/Level 2  3055/3058
+
+                                                                    13
+
+
+Enforcer ENF-4R             895   50 3,536,876      IS/Level 1  3025/3026
+Enforcer ENF-5D            1,039  50 8,808,874      IS/Level 2     3050
+Enforcer III ENF-6M        1,427  50 8,685,874      IS/Level 2     3060
+Enforcer III ENF-6T        1,614  50 8,525,000      IS/Level 2     AFFS*
+Excalibur EXC-B2           1,361  70 16,075,086     IS/Level 2
+Excalibur EXC-C1           1,456  70 16,093,786     IS/Level 2  3055/3058
+Exterminator EXT-4A        1,067  65 6,531,497      IS/Level 1  3055/3058
+Exterminator EXT-4D        1,220  65 15,852,622     IS/Level 2  3025/3026
+Exterminator EXT-5E        1,253  65 18,743,010     IS/Level 2
+Fafnir FNR-5               2,412  100 11,470,000    IS/Level 2     3050
+Fafnir FNR-5B              2,230  100 11,118,000    IS/Level 2  ComStar*
+Falcon FLC-4N               523   30 2,249,390      IS/Level 1
+Falcon FLC-4P               561   30 2,307,890      IS/Level 2     LAAF*
+Falcon Hawk FNHK-9K         889   35 4,544,550      IS/Level 2     3067
+Falcon Hawk FNHK-9K1A       900   35 4,436,550      IS/Level 2     3050
+Falconer FLC-8R            1,887  75 18,891,250     IS/Level 2     3050
+Fenris A (Ice Ferret)      1,210  45 12,332,885   Clan/Level 2  3055/3058
+Fenris B (Ice Ferret)      1,308  45 12,336,238   Clan/Level 2  3055/3058
+Fenris C (Ice Ferret)      1,057  45 12,737,252   Clan/Level 2  3055/3058
+Fenris D (Ice Ferret)      1,541  45 12,122,362   Clan/Level 2     3050
+Fenris E (Ice Ferret)      1,329  45 12,472,900   Clan/Level 2     3050
+Fenris H (Ice Ferret)      1,342  45 12,432,300   Clan/Level 2     3050
+Fenris PRIME (Ice Ferret)  1,529  45 12,543,588   Clan/Level 2     3050
+Fire Falcon A               742   25 4,450,130    Clan/Level 2  Upgrades
+Fire Falcon B              1,275  25 4,540,364    Clan/Level 2     3060
+Fire Falcon C               930   25 4,813,411    Clan/Level 2     3050
+Fire Falcon D               745   25 4,690,364    Clan/Level 2  3055/3058
+Fire Falcon E              1,025  25 4,860,676    Clan/Level 2  3055/3058
+Fire Falcon H              1,003  25 4,474,739    Clan/Level 2  3055/3058
+Fire Falcon PRIME          1,281  25 4,706,770    Clan/Level 2  3055/3058
+Fire Scorpion              1,379  65 6,194,211    Clan/Level 2   Warden*
+Fire Scorpion 2            1,341  65 6,605,061    Clan/Level 2  Upgrades
+Fireball ALM-7D             289   20 3,088,240      IS/Level 2  3055/3058
+Fireball ALM-8D             481   20 3,107,440      IS/Level 2     3060
+Fireball ALM-9D             434   20 3,135,040      IS/Level 2     3060
+Firefly C                  1,174  30 2,441,400    Clan/Level 2  3055/3058
+Firefly FFL-4A              649   30 2,203,500      IS/Level 1     3060
+Firefly FFL-4B              716   30 2,342,600      IS/Level 2     3060
+Firestarter FS9-C           846   35 3,329,100      IS/Level 2  Upgrades
+Firestarter FS9-H           500   35 3,046,950      IS/Level 1     3050
+Firestarter FS9-M           671   35 3,066,525      IS/Level 1     3050
+Firestarter FS9-S           551   35 3,511,688      IS/Level 2  Periphery*
+Firestarter FS9-S1          613   35 3,511,688      IS/Level 2  3025/3026
+Firestarter FS9-O          1,009  45 10,146,375     IS/Level 2  3025/3026
+Firestarter FS9-OA          902   45 10,179,000     IS/Level 2     3050
+Firestarter FS9-OB          957   45 10,493,015     IS/Level 2     3050
+Firestarter FS9-OC          939   45 10,338,952     IS/Level 2  3055/3058
+Firestarter FS9-OD         1,210  45 10,930,735     IS/Level 2  3055/3058
+Firestarter FS9-OE          932   45 9,819,400      IS/Level 2  3055/3058
+Firestarter FS9-OF         1,225  45 10,440,452     IS/Level 2  3055/3058
+Firestarter FS9-OG         1,008  45 10,183,985     IS/Level 2  3055/3058
+Flashman FLS-7K            1,192  75 6,341,125      IS/Level 1    DCMS*
+Flashman FLS-8K            1,409  75 17,831,625     IS/Level 2    FWLM*
+Flashman FLS-9C            1,393  75 19,956,125     IS/Level 2     3060
+Flea FLE-4                  360   20 1,519,200      IS/Level 1  3025/3026
+Flea FLE-15                 352   20 1,520,400      IS/Level 1     3050
+Flea FLE-17                 371   20 1,728,000      IS/Level 2  Upgrades
+                                                                   3050
+                                                                   3050
+                                                                   3050
+
+                                                                14
+
+
+Galahad (Glass Spider)         1,636  60 5,712,000    Clan/Level 2  3055/3058
+Galahad 2 (Glass Spider)       1,755  60 5,382,400    Clan/Level 2     3060
+Gallowglas GAL-1GLS            1,497  70 6,646,179
+Gallowglas GAL-2GLS            1,664  70 6,596,454      IS/Level 2  3055/3058
+Gallowglas WD                  2,024  70 7,594,636      IS/Level 2  3055/3058
+Garm GRM-01A                    662   35 2,874,060    Clan/Level 2  3055/3058
+Garm GRM-01B                    732   35 3,002,310      IS/Level 2
+Garm GRM-01C                    960   35 2,968,560      IS/Level 2     3060
+Gladiator A (Executioner)      2,761  95 35,817,033     IS/Level 2     3060
+Gladiator B (Executioner)      2,783  95 36,343,533   Clan/Level 2     AFFS*
+Gladiator C (Executioner)      2,531  95 36,382,533   Clan/Level 2     3050
+Gladiator D (Executioner)      2,384  95 35,435,808   Clan/Level 2     3050
+Gladiator E (Executioner)      2,460  95 37,253,572   Clan/Level 2     3050
+Gladiator H (Executioner)      2,500  90 36,196,916   Clan/Level 2     3050
+Gladiator PRIME (Executioner)  2,586  95 35,713,072   Clan/Level 2  Upgrades
+Goliath GOL-1H                 1,200  80 7,616,641    Clan/Level 2     3060
+Goliath GOL-2H                 1,298  80 7,983,841      IS/Level 1     3050
+Goliath GOL-3M                 1,310  80 17,149,441     IS/Level 2  3025/3026
+Goliath GOL-3S                 1,374  80 15,659,640     IS/Level 2     3067
+Goliath GOL-4S                 1,730  80 14,822,640     IS/Level 2     3050
+Goliath GOL-5D                 1,668  80 8,243,941      IS/Level 2     3067
+Goshawk (Vapor Eagle)          2,243  55 12,227,795     IS/Level 2     3067
+Goshawk 2 (Vapor Eagle)        2,016  55 12,257,245   Clan/Level 2     3067
+Grand Crusader GRN-D-01        1,197  80 15,550,200   Clan/Level 2  3055/3058
+Grand Crusader GRN-D-02        1,211  80 15,714,000     IS/Level 2     3060
+Grand Dragon DRG-1G             997   60 5,212,800      IS/Level 2  3055/3058
+Grand Dragon DRG-5K            1,183  60 13,354,880     IS/Level 1  3055/3058
+Grand Dragon DRG-7K            1,280  60 15,641,280     IS/Level 2  3025/3026
+Grand Dragon DRG-C             1,154  60 13,690,880     IS/Level 2     3050
+Grand Titan T-IT-N10M          1,364  100 29,023,334    IS/Level 2  Upgrades
+Grand Titan T-IT-N11M          1,688  100 28,797,834    IS/Level 2     3060
+Grasshopper GHR-5H             1,268  70 6,024,574      IS/Level 2  3055/3058
+Grasshopper GHR-5J             1,201  70 6,334,074      IS/Level 1  Upgrades
+Grasshopper GHR-5N             1,316  70 6,160,574      IS/Level 2  3025/3026
+Grasshopper GHR-6K             1,484  70 7,360,774      IS/Level 1     3050
+Grasshopper GHR-C              1,219  70 6,672,274      IS/Level 2  Upgrades
+Great Wyrm                     1,139  45 4,064,133      IS/Level 2  Upgrades
+Grendel A                      1,972  45 12,362,338   Clan/Level 2     3060
+Grendel B                      1,800  45 12,052,400   Clan/Level 2     3060
+Grendel C                      1,450  45 12,457,948   Clan/Level 2  3055/3058
+Grendel D                      1,991  45 12,360,073   Clan/Level 2  3055/3058
+Grendel E                      1,788  45 12,507,338   Clan/Level 2  3055/3058
+Grendel H                      1,871  45 12,358,712   Clan/Level 2  3055/3058
+Grendel PRIME                  2,124  45 12,445,712   Clan/Level 2  Upgrades
+Griffin IIC                    1,492  40 4,255,510    Clan/Level 2  Upgrades
+Griffin IIC 2                  1,454  40 4,238,710    Clan/Level 2  3055/3058
+Griffin IIC 3                  1,317  40 4,488,960    Clan/Level 2  3055/3058
+Griffin IIC 4                  1,407  40 4,458,510    Clan/Level 2     3067
+Griffin GRF-1DS                1,202  55 10,041,106   Clan/Level 2     3067
+Griffin GRF-1N                 1,021  55 4,957,106      IS/Level 2     3067
+Griffin GRF-1S                 1,061  55 4,783,506      IS/Level 1     3050
+Griffin GRF-3M                 1,440  55 10,173,244     IS/Level 1  3025/3026
+Griffin GRF-5M                 1,108  55 9,963,994      IS/Level 2  3025/3026
+Griffin GRF-6CS                1,469  55 12,178,556     IS/Level 2     3050
+Griffin GRF-6S                 1,461  55 9,155,540      IS/Level 2     3067
+Grim Reaper GRM-R-PR29         1,118  55 10,211,606     IS/Level 2     3067
+Grizzly                        2,152  70 7,080,954      IS/Level 2     3067
+                                                      Clan/Level 2  3055/3058
+                                                                    3055/3058
+
+                                                                    15
+
+
+Guillotine GLT-3N      1,296  70 6,300,484     IS/Level 2      3050
+Guillotine GLT-4L      1,222  70 6,062,484     IS/Level 1  3025/3026
+Guillotine GLT-5M      1,295  70 6,470,484     IS/Level 2
+Guillotine GLT-8D      1,627  70 7,364,684     IS/Level 2      3050
+Guillotine IIC         2,187  70 7,353,634   Clan/Level 2  Upgrades
+Gunslinger GUN-1ERD    2,176  85 16,767,012    IS/Level 2
+Gurkha GUR-2G           892   35 6,646,410     IS/Level 2      3060
+Gurkha GUR-4G           787   35 6,477,660     IS/Level 2  3055/3058
+Ha Otoko               1,466  65 6,458,211   Clan/Level 2
+Ha Otoko HKO-1C        1,082  65 11,637,561    IS/Level 2      3067
+Hammer HMR-3M           616   30 2,489,240     IS/Level 2      3067
+Hammer HMR-3P           736   30 2,533,440     IS/Level 2      3060
+Hammer HMR-3S           528   30 2,541,240     IS/Level 2      3060
+Hankyu A               1,148  30 6,662,988   Clan/Level 2  3055/3058
+Hankyu B               1,094  30 6,458,400   Clan/Level 2  Upgrades
+Hankyu C               1,627  30 6,948,987   Clan/Level 2  3055/3058
+Hankyu D               1,100  30 6,591,488   Clan/Level 2  3055/3058
+Hankyu H               1,148  30 6,490,738   Clan/Level 2  3055/3058
+Hankyu PRIME           1,313  30 7,257,737   Clan/Level 2  3055/3058
+Hatamoto-Chi HTM-27T   1,270  80 8,236,921     IS/Level 2  Upgrades
+Hatamoto-Chi HTM-28T   1,754  80 8,483,400     IS/Level 2  Upgrades
+Hatamoto-Hi HTM-27U    1,251  80 8,107,321     IS/Level 2  3055/3058
+Hatamoto-Hi HTM-C      1,237  80 8,553,721     IS/Level 2      3050
+Hatamoto-Hi HTM-CM     1,238  80 10,587,721    IS/Level 2  Upgrades
+Hatamoto-Kaze HTM-27V  1,302  80 8,175,721     IS/Level 2      3050
+Hatamoto-Ku HTM-27W    1,285  80 7,904,821     IS/Level 2      3060
+Hatamoto-Mizo HTM-27Y  1,311  80 8,046,121     IS/Level 2      3060
+Hatchetman HCT-3F       769   45 3,129,390     IS/Level 1      3050
+Hatchetman HCT-5S       826   45 6,135,240     IS/Level 2      3050
+Hatchetman HCT-6D      1,424  45 7,667,890     IS/Level 2      3050
+Hauptmann HA1-O        1,819  95 12,870,608    IS/Level 2  3025/3026
+Hauptmann HA1-OA       2,172  95 12,478,050    IS/Level 2      3050
+Hauptmann HA1-OB       1,662  95 12,454,406    IS/Level 2  Upgrades
+Hauptmann HA1-OC       2,122  95 12,863,783    IS/Level 2      3060
+Helios HEL-3D          1,559  60 5,736,000     IS/Level 2      3060
+Helios HEL-4A          1,426  60 5,604,800     IS/Level 2      3060
+Helios HEL-C           1,544  60 6,008,000     IS/Level 2     LAAF*
+Hellfire               1,495  60 6,824,960   Clan/Level 2      3060
+Hellfire 2             1,793  60 13,508,560  Clan/Level 2      3060
+Hellhound (Conjurer)   1,714  50 5,320,500   Clan/Level 2      3060
+Hellion A              1,290  30 6,545,500   Clan/Level 2  Crusader*
+Hellion B              1,043  30 6,659,900   Clan/Level 2      3067
+Hellion C              1,547  30 6,732,050   Clan/Level 2  3055/3058
+Hellion PRIME          1,439  30 6,600,425   Clan/Level 2  Crusader*
+Hellspawn HSN-7D       1,094  45 8,375,200     IS/Level 2  Crusader*
+Hellspawn HSN-8E       1,186  45 8,810,200     IS/Level 2      3067
+Hellspawn HSN-9F        998   45 7,990,950     IS/Level 2  Crusader*
+Hercules HRC-LS-9000   1,336  70 16,398,086    IS/Level 2  Upgrades*
+Hermes HER-1A           501   30 2,569,970     IS/Level 1      3067
+Hermes HER-1S           596   30 2,701,270     IS/Level 1      3067
+Hermes HER-3S           510   30 3,588,520     IS/Level 2  3055/3058
+Hermes HER-3S1          572   30 3,588,520     IS/Level 2  3025/3026
+Hermes HER-3S2          466   30 3,601,520     IS/Level 2      3050
+Hermes HER-4S           787   30 5,980,520     IS/Level 2      3050
+Hermes II HER-2M        740   40 3,263,214     IS/Level 1      3050
+Hermes II HER-2S        665   40 3,165,680     IS/Level 1      3050
+Hermes II HER-5C        887   40 7,804,580     IS/Level 2  Upgrades
+                                                           3025/3026
+                                                           3025/3026
+                                                           Upgrades
+
+                                                           16
+
+
+Hermes II HER-5S           740   40 3,456,180      IS/Level 2       3050
+Hermes III HER-4K          749                     IS/Level 1   3025/3026
+Highlander IIC            2,827  40 3,200,680    Clan/Level 2
+Highlander HGN-732        1,838                    IS/Level 2       3060
+Highlander HGN-733        1,424  90 10,091,280     IS/Level 1       3050
+Highlander HGN-734        1,793                    IS/Level 2   3025/3026
+Highlander HGN-736        2,118  90 8,936,080      IS/Level 2   Upgrades
+Hitman HM-1                704                     IS/Level 2   Upgrades
+Hollander BZK-F3           861   90 8,307,180      IS/Level 2   3055/3058
+Hollander BZK-G1           768                     IS/Level 2   3055/3058
+Hollander II BZK-F5       1,084  90 15,766,580     IS/Level 2   3055/3058
+Hollander II BZK-F7       1,087                    IS/Level 2       3060
+Hoplite C                 1,455  90 10,695,480   Clan/Level 2      LAAF*
+Hoplite HOP-4B             994                     IS/Level 1   Upgrades
+Hoplite HOP-4C             836   30 5,538,520      IS/Level 1      BP 4th
+Hoplite HOP-4D             865                     IS/Level 2       3050
+Hornet HNT-151             429   35 2,585,160      IS/Level 1       3050
+Hornet HNT-171             491                     IS/Level 2       3050
+Hunchback IIC             1,524  35 2,860,560    Clan/Level 2       3050
+Hunchback HBK-4G           851                     IS/Level 1   3055/3058
+Hunchback HBK-4H           850   45 3,912,390      IS/Level 1   3025/3026
+Hunchback HBK-4J           853                     IS/Level 1   3025/3026
+Hunchback HBK-4N           843   45 4,058,840      IS/Level 1   3025/3026
+Hunchback HBK-4P           960                     IS/Level 1   3025/3026
+Hunchback HBK-4SP          854   55 5,191,209      IS/Level 1   3025/3026
+Hunchback HBK-5H           901                     IS/Level 2   3025/3026
+Hunchback HBK-5M           932   55 4,335,759      IS/Level 2   Periphery*
+Hunchback HBK-5N           903                     IS/Level 2       3050
+Hunchback HBK-5P          1,162  55 4,093,809      IS/Level 2       3050
+Hunchback HBK-5S          1,311                    IS/Level 2   Upgrades
+Huron Warrior HUR-WO-R4L  1,139  55 4,431,709      IS/Level 2   Upgrades
+Huron Warrior HUR-WO-R4M  1,178                    IS/Level 2   3055/3058
+Hussar HSR-200-D           577   20 1,248,700      IS/Level 2   3055/3058
+Hussar HSR-300-D           484                     IS/Level 1       3050
+Hussar HSR-400-D           534   20 1,441,600      IS/Level 2   3025/3026
+Hussar HSR-500-D           867                     IS/Level 2       3050
+Icestorm                         50 8,110,000     4,423,750     ComStar*
+Imp C                     2,680                  Clan/Level 2  Clan/Level 2
+Imp IMP-2E                1,619  50 3,467,876      IS/Level 1    Upgrades
+Imp IMP-3E                1,411                    IS/Level 2       3050
+Imp IMP-4E                1,820  50 3,425,876      IS/Level 2       3050
+Initiate INI-02            851                     IS/Level 2   Upgrades
+Jackal JA-KL-1532          678   50 3,560,876      IS/Level 2       3060
+Jackal JA-KL-55            902                     IS/Level 2   3055/3058
+JagerMech JM6-A            841   50 3,437,126      IS/Level 1   Upgrades
+JagerMech JM6-DD           713                     IS/Level 2   3025/3026
+JagerMech JM6-H           1,155  50 3,377,876      IS/Level 2       3050
+JagerMech JM6-S            749                     IS/Level 1   Periphery*
+JagerMech III JM6-D3      1,225  50 3,446,876      IS/Level 2   3025/3026
+JagerMech JM7-D           1,171                    IS/Level 2       3060
+JagerMech JM7-F           1,562  50 3,824,500      IS/Level 2       3060
+Javelin JVN-10F            702                     IS/Level 1      AFFS*
+Javelin JVN-10N            487   50 3,643,000      IS/Level 1   3025/3026
+Javelin JVN-10P            514                     IS/Level 2   3025/3026
+Javelin JVN-11D            977   50 3,575,876      IS/Level 2       3050
+Jenner IIC                1,024                  Clan/Level 2   Upgrades
+Jenner IIC 2              1,330  50 4,594,000    Clan/Level 2   3055/3058
+                                                                    3060
+                                 50 6,568,875
+
+                                 50 8,279,000
+
+                                 50 8,256,500
+
+                                 30 2,790,840
+
+                                 30 2,563,340
+
+                                 30 4,821,440
+
+                                 30 6,152,640
+
+                                 619  25                                     3060
+
+                                 100 11,010,000
+
+                                 100 9,420,000
+
+                                 100 22,330,000
+
+                                 100 10,987,000
+
+                                 40 3,107,184
+
+                                 30 4,635,540
+
+                                 30 4,610,840
+
+                                 65 5,514,576
+
+                                 65 11,419,926
+
+                                 65 5,879,226
+
+                                 65 5,232,426
+
+                                 65 14,006,574
+
+                                 70 13,742,234
+
+                                 70 13,715,034
+
+                                 30 2,361,840
+
+                                 30 2,400,840
+
+                                 30 2,370,940
+
+                                 30 4,504,240
+
+                                 35 7,490,475
+
+                                 35 7,614,675
+
+                                                               17
+
+
+Jenner IIC 3              725   35 7,177,275    Clan/Level 2     3060
+Jenner JR7-C              651   35 3,589,875      IS/Level 2     3060
+Jenner JR7-D              669   35 3,198,375      IS/Level 1  3025/3026
+Jenner JR7-F              792   35 3,121,425      IS/Level 1  3025/3026
+Jenner JR7-K              694   35 3,306,375      IS/Level 2     3050
+Jinggau JN-G8A           1,915  65 14,427,324     IS/Level 2     3060
+Kabuto KBO-7A             448   20 2,413,040      IS/Level 2     3060
+Katana CRK-5003-2        1,312  85 7,793,125      IS/Level 2     3050
+Katana CRK-5003-C        1,321  85 8,214,000      IS/Level 2     3060
+Katana CRK-5003-CM       1,331  85 10,328,550     IS/Level 2     3060
+King Crab KGC-000        1,509  100 10,122,000    IS/Level 2     3050
+King Crab KGC-0000       1,401  100 9,622,000     IS/Level 1  3025/3026
+King Crab KGC-001        1,714  100 22,628,000    IS/Level 2     3050
+King Crab KGC-005        1,918  100 13,322,000    IS/Level 2  Upgrades
+Kingfisher A             2,047  90 13,475,157                 3055/3058
+Kingfisher B             2,053  90 13,881,282   Clan/Level 2  3055/3058
+Kingfisher C             2,391  90 13,193,125   Clan/Level 2  3055/3058
+Kingfisher D             1,966  90 13,265,562   Clan/Level 2  3055/3058
+Kingfisher E             2,191  90 13,385,500   Clan/Level 2  Upgrades
+Kingfisher H             2,158  90 13,041,125   Clan/Level 2  Upgrades
+Kingfisher PRIME         2,103  90 13,017,968   Clan/Level 2  3055/3058
+Kintaro KTO-18            864   55 4,704,456    Clan/Level 2  3025/3026
+Kintaro KTO-19           1,002  55 4,944,706                     3050
+Kintaro KTO-20           1,081  55 4,926,106      IS/Level 1     3050
+Kintaro KTO-21           1,206  55 6,551,281      IS/Level 2  ComStar*
+Kintaro KTO-C            1,069  55 5,251,606      IS/Level 2     3060
+Kodiak                   2,363  100 29,791,334    IS/Level 2  3055/3058
+Komodo KIM-2             1,340  45 7,740,390      IS/Level 2  3055/3058
+Komodo KIM-2A            1,268  45 7,740,390    Clan/Level 2  3055/3058
+Koshi A (Mist Lynx)       631   25 4,801,042      IS/Level 2     3050
+Koshi B (Mist Lynx)      1,141  25 4,892,058      IS/Level 2     3050
+Koshi C (Mist Lynx)      1,338  25 5,199,480    Clan/Level 2     3050
+Koshi D (Mist Lynx)       861   25 4,616,668    Clan/Level 2     3050
+Koshi E (Mist Lynx)      1,046  25 4,790,105    Clan/Level 2  Upgrades
+Koshi H (Mist Lynx)      1,015  25 4,940,105    Clan/Level 2     3060
+Koshi P (Mist Lynx)      1,058  25 4,654,949    Clan/Level 2     3060
+Koshi PRIME (Mist Lynx)   895   25 4,812,761    Clan/Level 2     3050
+Kraken (Bane)            1,685  100 22,509,000  Clan/Level 2  3055/3058
+Kraken 2 (Bane)          2,106  100 22,997,000  Clan/Level 2     3060
+Kraken 3 (Bane)          2,616  100 24,018,000  Clan/Level 2     3060
+Lancelot LNC25-01        1,185  60 13,025,600   Clan/Level 2     3050
+Lancelot LNC25-02         968   60 4,769,600    Clan/Level 2  3025/3026
+Lancelot LNC25-04        1,256  60 14,934,400     IS/Level 2  Upgrades
+Lao Hu LHU-2B            1,410  75 18,779,688     IS/Level 1    CCAF*
+Lao Hu LHU-3B            1,281  75 21,143,938     IS/Level 2     3067
+Lao Hu LHU-3C            1,611  75 18,123,438     IS/Level 2     3067
+Legacy LGC-01            1,751  80 9,329,490      IS/Level 2     3067
+Legacy LGC-02            1,661  80 9,531,090      IS/Level 2     3067
+Lightray LGH-4W          1,166  55 12,577,811     IS/Level 2     3067
+Lightray LGH-4Y          1,067  55 12,604,161     IS/Level 2     3067
+Lightray LGH-5W          1,288  55 12,771,561     IS/Level 2     3067
+Linebacker A             1,854  65 20,394,825     IS/Level 2  3055/3058
+Linebacker B             1,849  65 19,747,715     IS/Level 2  3055/3058
+Linebacker C             1,824  65 20,137,219   Clan/Level 2  3055/3058
+Linebacker D             1,865  65 20,308,715   Clan/Level 2  3055/3058
+Linebacker E             1,669  65 20,762,156   Clan/Level 2  Upgrades
+Linebacker H             1,891  65 20,752,360   Clan/Level 2  Upgrades
+                                                Clan/Level 2
+                                                Clan/Level 2
+
+                                                              18
+
+
+Linebacker PRIME             2,016  65 20,277,985   Clan/Level 2  3055/3058
+Lineholder KW1-LH2            987   55 4,515,666      IS/Level 1  3055/3058
+Lineholder KW1-LH3            935   55 4,608,666      IS/Level 2  3055/3058
+Lineholder KW1-LH8           1,081  55 5,121,716      IS/Level 2  Upgrades
+Lobo                         1,299  40 7,554,400
+Locust IIC                    975   25 2,044,791    Clan/Level 2      3067
+Locust IIC 2                  857   25 2,162,291    Clan/Level 2  3055/3058
+Locust IIC 3                  902   25 2,147,291    Clan/Level 2
+Locust IIC 4                  701   25 2,122,291    Clan/Level 2      3067
+Locust IIC 5                  798   25 2,394,791    Clan/Level 2      3067
+Locust LCT-1E                 484   20 1,574,200    Clan/Level 2      3067
+Locust LCT-1L                 364   20 1,848,400                      3067
+Locust LCT-1M                 382   20 1,571,200      IS/Level 1  3025/3026
+Locust LCT-1S                 376   20 1,543,600      IS/Level 2      3050
+Locust LCT-1V                 356   20 1,512,400      IS/Level 1  3025/3026
+Locust LCT-1V2                444   20 1,571,200      IS/Level 1  3025/3026
+Locust LCT-3D                 377   20 1,660,000      IS/Level 1  3025/3026
+Locust LCT-3M                 464   20 1,788,400      IS/Level 2      3067
+Locust LCT-3S                 431   20 1,700,800      IS/Level 2      3050
+Locust LCT-3V                 434   20 1,553,800      IS/Level 2      3050
+Locust LCT-5M                 516   20 3,318,000      IS/Level 2      3050
+Locust LCT-5V                 537   20 1,799,200      IS/Level 1  3025/3026
+Loki A (Hellbringer)         1,651  65 18,717,359     IS/Level 2      3067
+Loki B (Hellbringer)         1,454  65 18,137,797     IS/Level 2      3067
+Loki C (Hellbringer)         1,698  65 18,862,043   Clan/Level 2      3050
+Loki H (Hellbringer)         1,492  65 18,504,405   Clan/Level 2      3050
+Loki PRIME (Hellbringer)     2,178  65 19,074,686   Clan/Level 2   Warden*
+Longbow LGB-7Q               1,376  85 7,408,325    Clan/Level 2      3060
+Longbow LGB-7V               1,366  85 17,176,325   Clan/Level 2      3050
+Longbow LGB-12C              1,342  85 17,577,312     IS/Level 1  3055/3058
+Longbow LGB-OW               1,034  85 8,647,671      IS/Level 2  3055/3058
+Lynx LNX-9C                  1,478  55 10,164,641     IS/Level 2  Upgrades
+Lynx LNX-9Q                  1,525  55 10,105,741     IS/Level 1  3055/3058
+Lynx LNX-9R                  1,529  55 10,260,741     IS/Level 2  3055/3058
+Mad Cat Mk II                2,877  90 24,017,900     IS/Level 2  3055/3058
+Mad Cat A (Timber Wolf)      2,470  75 23,652,892     IS/Level 2  3055/3058
+Mad Cat B (Timber Wolf)      2,012  75 23,857,421   Clan/Level 2  Upgrades*
+Mad Cat C (Timber Wolf)      2,164  75 24,329,921   Clan/Level 2      3050
+Mad Cat D (Timber Wolf)      2,351  75 24,326,642   Clan/Level 2      3050
+Mad Cat E (Timber Wolf)      2,194  75 24,572,188   Clan/Level 2      3050
+Mad Cat H (Timber Wolf)      2,095  75 24,815,546   Clan/Level 2      3050
+Mad Cat PRIME (Timber Wolf)  2,252  75 24,233,125   Clan/Level 2  Upgrades
+Mad Cat Pryde (Timber Wolf)  2,624  75 24,614,296   Clan/Level 2      3060
+Mad Cat S (Timber Wolf)      2,229  75 24,173,516   Clan/Level 2      3050
+Maelstrom MTR-5K             1,490  75 18,016,688   Clan/Level 2      3050
+Man O' War A (Gargoyle)      2,166  80 26,234,962   Clan/Level 2      3060
+Man O' War B (Gargoyle)      1,631  80 26,207,399     IS/Level 2  3055/3058
+Man O' War C (Gargoyle)      1,969  80 26,523,524   Clan/Level 2      3050
+Man O' War D (Gargoyle)      2,248  80 25,626,112   Clan/Level 2      3050
+Man O' War H (Gargoyle)      1,821  80 26,364,899   Clan/Level 2      3050
+Man O' War PRIME (Gargoyle)  1,342  80 26,024,812   Clan/Level 2  Upgrades
+Mandrill                     1,279  30 3,900,065    Clan/Level 2      3060
+Marauder II C                2,991  100 29,517,334  Clan/Level 2      3050
+Marauder II MAD-4A           1,769  100 9,356,000   Clan/Level 2      3060
+Marauder II MAD-4H           1,729  100 10,444,000  Clan/Level 2      3067
+Marauder II MAD-4S           2,249  100 19,002,000    IS/Level 1      3050
+Marauder II MAD-5A           1,725  100 22,528,000    IS/Level 2      3067
+                                                      IS/Level 2      3067
+                                                      IS/Level 2      3050
+
+                                                                  19
+
+
+Marauder IIC              2,217  85 9,913,534   Clan/Level 2  3055/3058
+Marauder IIC 2            2,244  85 10,033,784  Clan/Level 2     3067
+Marauder IIC 3            2,278  85 10,262,259  Clan/Level 2     3067
+Marauder MAD-3D           1,136  75 6,597,500
+Marauder MAD-3L           1,098  75 6,467,125     IS/Level 1  3025/3026
+Marauder MAD-3M           1,105  75 6,299,125     IS/Level 1  3025/3026
+Marauder MAD-3R           1,089  75 6,635,125     IS/Level 1  3025/3026
+Marauder MAD-5D           1,504  75 15,828,750    IS/Level 1  3025/3026
+Marauder MAD-5L           1,614  75 10,452,750    IS/Level 2
+Marauder MAD-5M           1,391  75 15,641,500    IS/Level 2     3050
+Marauder MAD-5R           1,548  75 16,233,000    IS/Level 2     3067
+Marauder MAD-5S           1,466  75 15,498,000    IS/Level 2     3050
+Marauder MAD-5T           1,390  75 15,326,500    IS/Level 2     3067
+Marauder MAD-7D           1,582  75 15,680,000    IS/Level 2     3050
+Marauder MAD-9M           1,383  75 16,273,250    IS/Level 2     3067
+Marauder MAD-9S           1,403  75 14,000,875    IS/Level 2     3067
+Marshal MHL-2L            1,169  55 4,940,574     IS/Level 2     3067
+Marshal MHL-X1             995   55 4,545,324     IS/Level 2     3067
+Masakari A (Warhawk)      2,167  85 26,233,964    IS/Level 2    CCAF*
+Masakari B (Warhawk)      2,063  85 25,862,230  Clan/Level 2     3060
+Masakari C (Warhawk)      2,522  85 25,499,745  Clan/Level 2     3050
+Masakari D (Warhawk)      2,238  85 26,229,339  Clan/Level 2     3050
+Masakari H (Warhawk)      2,185  85 25,662,199  Clan/Level 2     3050
+Masakari PRIME (Warhawk)  2,632  85 26,425,324  Clan/Level 2  Upgrades
+Matador                   1,830  60 5,740,960   Clan/Level 2     3060
+Mauler MAL-1R             1,113  90 18,399,600  Clan/Level 2     3050
+Mauler MAL-3R             1,698  90 19,433,675    IS/Level 2     3060
+Mauler MAL-C              1,133  90 18,872,700    IS/Level 2     3050
+Men Shen MS1-O            1,199  55 16,628,594    IS/Level 2  Upgrades
+Men Shen MS1-OA           1,232  55 16,897,906    IS/Level 2     3060
+Men Shen MS1-OB           1,128  55 16,719,656    IS/Level 2     3060
+Men Shen MS1-OC           1,151  55 16,613,579    IS/Level 2     3060
+Men Shen MS1-OD           1,157  55 16,624,719    IS/Level 2     3060
+Mercury MCY-102            408   20 2,711,740     IS/Level 2     3060
+Mercury MCY-97             380   20 1,974,940     IS/Level 2     3060
+Mercury MCY-98             484   20 1,580,440     IS/Level 2  Upgrades
+Mercury MCY-99             471   20 1,796,440     IS/Level 1     3050
+Merlin MLN-1A             1,039  60 4,960,000     IS/Level 2  3025/3026
+Merlin MLN-1B             1,060  60 4,954,400     IS/Level 1     3050
+Mongoose MON-66            633   25 2,229,479     IS/Level 1  3055/3058
+Mongoose MON-67            612   25 1,885,729     IS/Level 2  3055/3058
+Mongoose MON-76            724   25 3,879,479     IS/Level 1     3050
+Naga A                    1,344  80 26,744,812    IS/Level 2  3025/3026
+Naga B                    1,379  80 26,902,312  Clan/Level 2  Upgrades
+Naga C                    1,252  80 26,628,374  Clan/Level 2  3055/3058
+Naga D                    1,287  80 26,738,062  Clan/Level 2  3055/3058
+Naga PRIME                1,268  80 26,457,937  Clan/Level 2  3055/3058
+Naginata NG-C3A           1,734  95 13,261,170  Clan/Level 2  3055/3058
+Nexus NXS1-A               626   25 2,213,959     IS/Level 2  3055/3058
+Nexus NXS1-B               671   25 3,116,146     IS/Level 2  3055/3058
+Night Gyr A               2,522  75 20,764,844    IS/Level 2  3055/3058
+Night Gyr B               2,145  75 20,325,156  Clan/Level 2  Upgrades
+Night Gyr C               2,350  75 20,207,031  Clan/Level 2  3055/3058
+Night Gyr D               2,708  75 22,475,469  Clan/Level 2  3055/3058
+Night Gyr E               2,554  75 20,578,906  Clan/Level 2  3055/3058
+Night Gyr H               2,484  75 20,788,906  Clan/Level 2  3055/3058
+Night Gyr PRIME           2,750  75 20,565,781  Clan/Level 2  Upgrades
+                                                Clan/Level 2  Upgrades
+                                                              3055/3058
+
+                                                              20
+
+
+Night Hawk NTK-2Q             863   35 5,126,625     IS/Level 2  3055/3058
+Nightsky NGS-4S              1,029  50 9,420,000     IS/Level 2  3055/3058
+Nightsky NGS-4T              1,107  50 9,627,375     IS/Level 2
+Nightsky NGS-5S               904   50 8,907,000     IS/Level 2      3060
+Nightsky NGS-5T              1,175  50 9,607,500     IS/Level 2      3060
+Nightstar NSR-9FC            1,600  95 25,712,441    IS/Level 2      3060
+Nightstar NSR-9J             2,135  95 20,159,978    IS/Level 2  3055/3058
+Ninja-To NJT-2               1,171  65 16,080,900    IS/Level 2  3055/3058
+Ninja-To NJT-3               1,279  65 15,915,900    IS/Level 2      3067
+Nobori-nin A (Huntsman)      1,870  50 11,334,062  Clan/Level 2      3067
+Nobori-nin B (Huntsman)      1,960  50 11,724,999  Clan/Level 2  3055/3058
+Nobori-nin C (Huntsman)      1,927  50 12,065,781  Clan/Level 2  3055/3058
+Nobori-nin D (Huntsman)      1,851  50 11,690,312  Clan/Level 2  3055/3058
+Nobori-nin H (Huntsman)      2,060  50 12,345,624  Clan/Level 2  Upgrades
+Nobori-nin PRIME (Huntsman)  1,870  50 12,634,734  Clan/Level 2  Upgrades
+No-Dachi NDA-1K              1,183  70 17,628,886    IS/Level 2  3055/3058
+No-Daichi NDA-2K             1,216  70 17,832,461    IS/Level 2    DCMS*
+No-Daichi NDA-2KO            1,303  70 17,704,961    IS/Level 2      3067
+Nova Cat A                   2,646  70 17,383,918  Clan/Level 2      3067
+Nova Cat B                   2,078  70 18,429,418  Clan/Level 2      3060
+Nova Cat C                   1,705  70 17,284,255  Clan/Level 2      3060
+Nova Cat D                   1,671  70 17,766,418  Clan/Level 2      3060
+Nova Cat E                   1,882  70 18,767,293  Clan/Level 2      3060
+Nova Cat PRIME               2,165  70 17,672,918  Clan/Level 2  Upgrades
+O-Bakemono OBK-M10           1,027  80 18,093,451    IS/Level 2      3060
+Orion IIC                    1,923  75 8,267,000   Clan/Level 2  3055/3058
+Orion ON1-K                  1,069  75 6,674,500     IS/Level 1      3060
+Orion ON1-M                  1,192  75 15,576,750    IS/Level 2  3025/3026
+Orion ON1-V                   931   75 6,774,250     IS/Level 1      3050
+Orion ON1-VA                 1,111  75 6,436,500     IS/Level 1  3025/3026
+Orion ON2-M                  1,633  75 7,735,000     IS/Level 2  3025/3026
+Osiris OSR-3D                 937   30 5,230,550     IS/Level 2  Upgrades
+Osiris OSR-4D                1,081  30 5,562,700     IS/Level 2  Upgrades*
+Ostroc OSR-2C                 951   60 5,025,600     IS/Level 1      3067
+Ostroc OSR-2D                 942   60 5,360,960     IS/Level 2  3025/3026
+Ostroc OSR-2L                 970   60 4,982,400     IS/Level 1      3050
+Ostroc OSR-2M                1,036  60 5,238,400     IS/Level 1  3025/3026
+Ostroc OSR-3C                 976   60 4,918,400     IS/Level 1  3025/3026
+Ostroc OSR-3C                 994   60 5,189,760     IS/Level 2  3025/3026
+Ostroc OSR-4L                1,431  60 7,069,760     IS/Level 2      3067
+Ostscout OTT-7J               497   35 3,409,200     IS/Level 1      3067
+Ostscout OTT-7K               372   35 3,422,700     IS/Level 2  3025/3026
+Ostscout OTT-9CS              734   35 7,929,337     IS/Level 2      3050
+Ostscout OTT-9S               631   35 6,050,700     IS/Level 2      3067
+Ostsol OTL-4D                1,034  60 5,032,960     IS/Level 1      3067
+Ostsol OTL-4F                1,023  60 5,096,960     IS/Level 1  3025/3026
+Ostsol OTL-5D                1,006  60 5,152,960     IS/Level 2  3025/3026
+Ostsol OTL-5M                1,102  60 11,458,560    IS/Level 2      3067
+Ostsol OTL-6D                1,379  60 13,119,360    IS/Level 2      3050
+Ostsol OTL-7M                1,294  60 12,048,960    IS/Level 2      3067
+Ostsol OTL-8M                1,196  60 14,844,560    IS/Level 2      3067
+Owens OW-1                    695   35 7,882,874     IS/Level 2      3067
+Owens OW-1A                   551   35 7,812,843     IS/Level 2  3055/3058
+Owens OW-1B                   629   35 8,096,343     IS/Level 2  3055/3058
+Owens OW-1C                   729   35 7,929,280     IS/Level 2  3055/3058
+Owens OW-1D                   526   35 7,951,218     IS/Level 2  3055/3058
+Owens OW-1E                   654   35 7,887,093     IS/Level 2  3055/3058
+                                                                     3060
+
+                                                                 21
+
+
+Pack Hunter               1,384    30    3,206,840    Clan/Level 2       3060     3060
+Panther PNT-9R             664     35    2,485,710      IS/Level 1   3025/3026
+Panther PNT-10K            706     35    2,916,360      IS/Level 2
+Panther PNT-12A            925     35    2,881,260      IS/Level 2       3050
+Panther PNT-C              696     35    3,082,410      IS/Level 2   Upgrades
+Penetrator PTR-4D         1,375    75    7,628,250      IS/Level 2
+Penetrator PTR-4F         1,384    75    7,628,250      IS/Level 2       3060
+Penetrator PTR-6M         1,459    75    7,453,250      IS/Level 2   3055/3058
+Penetrator PTR-6S         1,391    75    7,952,000      IS/Level 2
+Peregrine (Horned Owl)    1,409    35    3,487,860                       3060
+Peregrine 2 (Horned Owl)  1,232    35    3,629,610    Clan/Level 2       3060
+Perseus P1                1,290    75   20,494,142    Clan/Level 2       3060
+Perseus P1A               1,409    75   20,901,562                   3055/3058
+Perseus P1B               1,431    75   19,335,858      IS/Level 2       3060
+Perseus P1C               1,487    75   19,472,031      IS/Level 2     FWLM*
+Perseus P1D               1,358    75   21,312,266      IS/Level 2     FWLM*
+Phantom A                 1,271    40   10,550,137      IS/Level 2     FWLM*
+Phantom B                  966     40   11,055,887      IS/Level 2     FWLM*
+Phantom C                 1,413    40   10,394,825    Clan/Level 2       3067
+Phantom D                 1,443    40   10,845,887    Clan/Level 2   3055/3058
+Phantom E                  836     40   10,547,950    Clan/Level 2   3055/3058
+Phantom H                  967     40   10,412,325    Clan/Level 2   3055/3058
+Phantom PRIME             1,029    40   11,206,387    Clan/Level 2   3055/3058
+Phoenix Hawk IIC          1,996    80   21,6 29 ,939  Clan/Level 2   Upgrades
+Phoenix Hawk IIC 2        2,568    80   22,525,439    Clan/Level 2   Upgrades
+Phoenix Hawk IIC 3        2,259    80   21,398,639    Clan/Level 2   3055/3058
+Phoenix Hawk IIC 4        2,157    80   22,984,439    Clan/Level 2   3055/3058
+Phoenix Hawk PXH-1         838     45    4,067,540    Clan/Level 2       3067
+Phoenix Hawk PXH-1D        883     45    4,057,390    Clan/Level 2       3067
+Phoenix Hawk PXH-1K        872     45    3,628,552      IS/Level 1       3067
+Phoenix Hawk PXH-3D       1,148    45    8,394,340      IS/Level 1   3025/3026
+Phoenix Hawk PXH-3K       1,204    45    8,288,490      IS/Level 1   3025/3026
+Phoenix Hawk PXH-3M       1,057    45    8,455,240      IS/Level 2   3025/3026
+Phoenix Hawk PXH-3PL      1,116    45    8,015,165      IS/Level 2       3050
+Phoenix Hawk PXH-3S       1,037    45    8,909,090      IS/Level 2       3050
+Phoenix Hawk PXH-4L       1,117    45    5,255,815      IS/Level 2       3050
+Phoenix Hawk PXH-6D       1,463    45    8,468,290      IS/Level 2       3067
+Phoenix Hawk PXH-7CS      1,148    45    9,354,965      IS/Level 2       3050
+Phoenix Hawk PXH-7S       1,190    45    7,734,953      IS/Level 2       3067
+Pillager PLG-3Z           2,551   100   22,290,000      IS/Level 2       3067
+Pillager PLG-4Z           2,542   100   12,162,000      IS/Level 2       3067
+Pinion                    1,490    45    4,289,390      IS/Level 2       3067
+Pinion 2                  1,490    45    4,263,290      IS/Level 2   3055/3058
+Piranha                    801     20    2,780,940    Clan/Level 2   Upgrades
+Pouncer A                 1,942    40    9,228,887    Clan/Level 2       3067
+Pouncer B                 1,588    40    9,146,200    Clan/Level 2       3067
+Pouncer C                 1,596    40    8,671,163    Clan/Level 2   3055/3058
+Pouncer D                 2,182    40    9,148,387    Clan/Level 2   3055/3058
+Pouncer E                 1,659    40    9,314,200    Clan/Level 2   3055/3058
+Pouncer H                 1,586    40    9,019,500    Clan/Level 2   3055/3058
+Pouncer PRIME             2,191    40    8,755,687    Clan/Level 2   3055/3058
+Predator                         1,592                Clan/Level 2   Upgrades
+Puma A (Adder)            1,304    35         60      Clan/Level 2   Upgrades
+Puma B (Adder)            1,176    35    7,232,794    12,127,200     3055/3058
+Puma C (Adder)            1,268    35    7,042,866    Clan/Level 2  Clan/Level 2
+Puma D (Adder)            1,130    35    7,285,444    Clan/Level 2       3050
+Puma E (Adder)            1,143    35    7,132,304    Clan/Level 2       3050
+                                         7,482,544    Clan/Level 2       3050
+                                                      Clan/Level 2       3050
+                                                                     Upgrades
+
+                                                                    22
+
+
+Puma H (Adder)            1,158  35 6,886,688   Clan/Level 2      3060
+Puma PRIME (Adder)        1,560  35 7,021,688   Clan/Level 2      3050
+Quickdraw QKD-4G          1,012  60 5,514,560                 3025/3026
+Quickdraw QKD-4H          1,006  60 5,514,560     IS/Level 1  3025/3026
+Quickdraw QKD-5A          1,070  60 5,447,360     IS/Level 1  3025/3026
+Quickdraw QKD-5K          1,170  60 5,716,160     IS/Level 1      3050
+Quickdraw QKD-5M          1,142  60 5,746,560     IS/Level 2      3050
+Quickdraw QKD-8K          1,375  60 6,244,160     IS/Level 2  Upgrades
+Quickdraw QKD-C           1,124  60 6,052,160     IS/Level 2      3060
+Rabid Coyote              1,888  55 6,063,806     IS/Level 2      3067
+Raijin RJN101-A           1,132  50 9,956,250   Clan/Level 2  3055/3058
+Raijin RJN101-C           1,179  50 11,016,000    IS/Level 2  Upgrades
+Rakshasa MDG-1A           1,412  75 18,943,750    IS/Level 2  3055/3058
+Rakshasa MDG-1B           1,439  75 18,593,750    IS/Level 2      3060
+Rakshasa MDG-2A           1,480  75 18,346,125    IS/Level 2  Upgrades
+Raptor RTX1-O              655   25 3,917,449     IS/Level 2  3055/3058
+Raptor RTX1-OA             702   25 3,918,620     IS/Level 2  3055/3058
+Raptor RTX1-OB             533   25 4,030,339     IS/Level 2  3055/3058
+Raptor RTX1-OC             790   25 4,156,511     IS/Level 2  3055/3058
+Raptor RTX1-OD             428   25 4,540,886     IS/Level 2  3055/3058
+Raptor RTX1-OE             517   25 3,820,964     IS/Level 2    DCMS*
+Raptor RTX1-OF             959   25 4,589,324     IS/Level 2      3060
+Raven RVN-3L               592   35 5,548,275     IS/Level 2      3050
+Raven RVN-4L               667   35 6,054,075     IS/Level 2     CCAF*
+Razorback RZK-9S           761   30 3,535,350     IS/Level 2  Upgrades*
+Razorback RZK-9T           860   30 3,810,300     IS/Level 2      3067
+Red Shift RDS-2A           549   20 2,942,400     IS/Level 2      3067
+Red Shift RDS-2B           485   20 2,942,400     IS/Level 2      3067
+Rifleman IIC              2,123  65 5,741,588     IS/Level 2  3055/3058
+Rifleman IIC 2            1,208  65 5,927,076   Clan/Level 2      3067
+Rifleman IIC 3            1,629  65 5,836,875   Clan/Level 2      3067
+Rifleman IIC 4            2,023  65 6,048,075   Clan/Level 2      3067
+Rifleman RFL-3C            860   60 4,808,000   Clan/Level 2  3025/3026
+Rifleman RFL-3N            797   60 4,860,000     IS/Level 1  3025/3026
+Rifleman RFL-4D            869   60 4,980,800     IS/Level 1  3025/3026
+Rifleman RFL-5D           1,115  60 10,208,000    IS/Level 1      3050
+Rifleman RFL-5M           1,043  60 9,926,400     IS/Level 2      3050
+Rifleman RFL-6X           1,275  60 12,232,800    IS/Level 2      3067
+Rifleman RFL-7M           1,166  60 10,923,600    IS/Level 2      3067
+Rifleman RFL-8D           1,664  60 10,464,000    IS/Level 2      3067
+Ryoken A (Stormcrow)      1,894  55 15,422,112    IS/Level 2      3050
+Ryoken B (Stormcrow)      1,786  55 15,447,009  Clan/Level 2      3050
+Ryoken C (Stormcrow)      1,656  55 14,890,946  Clan/Level 2      3050
+Ryoken D (Stormcrow)      1,698  55 15,456,988  Clan/Level 2      3050
+Ryoken E (Stormcrow)      1,757  55 16,137,050  Clan/Level 2   Warden*
+Ryoken H (Stormcrow)      1,731  55 14,937,156  Clan/Level 2      3060
+Ryoken PRIME (Stormcrow)  1,911  55 14,771,112  Clan/Level 2      3050
+Sagittaire SGT-8R         1,740  95 20,226,375  Clan/Level 2      3067
+Salamander PPR-5S         1,381  80 18,406,921    IS/Level 2  3055/3058
+Salamander PPR-5T         1,352  80 20,772,419    IS/Level 2      3060
+Salamander PPR-6S         1,424  80 19,209,721    IS/Level 2      3060
+Salamander PPR-6T         1,381  80 18,225,121    IS/Level 2      3060
+Savage Coyote A           2,536  85 22,143,460    IS/Level 2   Warden*
+Savage Coyote B           1,867  85 21,403,344  Clan/Level 2   Warden*
+Savage Coyote C           2,771  85 22,566,531  Clan/Level 2      3067
+Savage Coyote PRIME       2,145  85 22,937,688  Clan/Level 2   Warden*
+Scarabus SCB-9A            732   30 5,489,770   Clan/Level 2  3055/3058
+                                                  IS/Level 2
+
+                                                              23
+
+
+Scarabus SCB-9T       749   30 6,033,820      IS/Level 2     3060
+Scorpion SCP-10       785   55 5,336,340      IS/Level 2     3050
+Scorpion SCP-1N       786   55 5,181,340      IS/Level 1  3025/3026
+Scorpion SCP-12C     1,148  55 12,736,428     IS/Level 2     3067
+Scorpion SCP-12S      969   55 9,583,340      IS/Level 2     3067
+Scylla               2,771  100 29,965,334  Clan/Level 2     3067
+Sentinel STN-3K       536   40 3,149,230      IS/Level 1  3025/3026
+Sentinel STN-3L       614   40 3,292,030      IS/Level 2     3050
+Sentinel STN-3M       655   40 3,287,480      IS/Level 2     3050
+Sentinel STN-4D      1,064  40 3,757,880      IS/Level 2  Upgrades
+Sentinel STN-C        586   40 3,581,480      IS/Level 2     3060
+Sentry SNT-04         961   40 3,232,926      IS/Level 2     3060
+Sha Yu SYU-2B        1,035  40 7,859,134      IS/Level 2    CCAF*
+Sha Yu SYU-4B         962   40 8,080,334      IS/Level 2     3067
+Shadow Cat A         1,972  45 12,039,531   Clan/Level 2  3055/3058
+Shadow Cat B         2,123  45 13,043,656   Clan/Level 2  3055/3058
+Shadow Cat C         1,817  45 12,095,719   Clan/Level 2  Upgrades
+Shadow Cat H         1,980  45 11,872,781   Clan/Level 2  Upgrades
+Shadow Cat PRIME     2,057  45 11,785,510   Clan/Level 2  3055/3058
+Shadow Hawk IIC      1,646  45 4,752,302    Clan/Level 2  3055/3058
+Shadow Hawk IIC 2    1,517  45 4,723,302    Clan/Level 2     3067
+Shadow Hawk IIC 3    1,398  45 4,606,940    Clan/Level 2     3067
+Shadow Hawk IIC 4    1,663  45 4,927,390    Clan Level 2     3067
+Shadow Hawk SHD-2D    765   55 4,587,431      IS/Level 1  3025/3026
+Shadow Hawk SHD-2D2   896   55 4,627,731      IS/Level 2     3050
+Shadow Hawk SHD-2H    918   55 4,539,381      IS/Level 1  3025/3026
+Shadow Hawk SHD-2K   1,018  55 4,544,806      IS/Level 1  3025/3026
+Shadow Hawk SHD-5D   1,629  55 5,623,606      IS/Level 2     3067
+Shadow Hawk SHD-5M   1,349  55 10,296,856     IS/Level 2     3050
+Shadow Hawk SHD-7CS  1,370  55 11,716,656     IS/Level 2     3067
+Shadow Hawk SHD-7M   1,351  55 10,313,906     IS/Level 2     3067
+Shogun C             2,820  85 10,139,850   Clan/Level 2  Upgrades
+Shogun SHG-2E        1,498  85 7,955,000      IS/Level 2     3050
+Shogun SHG-2F        1,490  85 8,140,000      IS/Level 2     3050
+Shootist ST-8A       1,277  70 6,555,229      IS/Level 2  3055/3058
+Shugenja SJA-7C      1,274  75 17,745,000     IS/Level 2     3060
+Sirocco SRC-3C       1,760  95 10,115,040     IS/Level 2     3060
+Sirocco SRC-5C       1,884  95 10,087,740     IS/Level 2     3060
+Snake SNK-1V          910   45 7,221,870      IS/Level 2  3055/3058
+Snow Fox              627   20 1,820,440    Clan/Level 2     3060
+Snow Fox 2            484   20 1,887,440    Clan/Level 2     3060
+Solitaire             951   25 4,507,084    Clan/Level 2     3067
+Spartan SPT-N2       1,280  80 20,552,639     IS/Level 2  3055/3058
+Spartan SPT-NF       1,280  80 20,642,639     IS/Level 2  3055/3058
+Spector SPR-5F       1,141  35 6,136,718      IS/Level 2  3055/3058
+Spider SDR-5D         412   30 2,942,290      IS/Level 1  3025/3026
+Spider SDR-5K         433   30 2,728,440      IS/Level 1  3025/3026
+Spider SDR-5V         514   30 2,984,540      IS/Level 1  3025/3026
+Spider SDR-7M         492   30 3,115,840      IS/Level 2     3050
+Spider SDR-8M         588   30 3,193,840      IS/Level 2  Upgrades
+Spider SDR-C          500   30 3,414,840      IS/Level 2     3060
+Spirit               1,377  35 6,588,630    Clan/Level 2     3067
+Stalker STK-3F       1,152  85 7,463,825      IS/Level 1  3025/3026
+Stalker STK-3H       1,249  85 7,648,825      IS/Level 1  3025/3026
+Stalker STK-4N       1,225  85 7,245,525      IS/Level 1  3025/3026
+Stalker STK-5M       1,316  85 7,952,225      IS/Level 2     3050
+Stalker STK-5S       1,009  85 16,134,775     IS/Level 2     3050
+
+                                                          24
+
+
+Stalker STK-7D          1,533  85 8,294,938     IS/Level 2  Upgrades
+Stalker STK-8S          1,583  85 14,072,025    IS/Level 2  Upgrades
+Stalking Spider         1,884  50 5,781,500   Clan/Level 2
+Stalking Spider 2       1,735  50 5,825,000   Clan/Level 2      3060
+Starslayer STY-3C       1,294  50 4,873,624     IS/Level 2      3060
+Starslayer STY-3D       1,408  50 5,020,250     IS/Level 2  3055/3058
+Stealth STH-1D          1,067  45 10,456,240    IS/Level 2  3055/3058
+Stiletto STO-4A          746   35 5,280,525     IS/Level 2  3055/3058
+Stiletto STO-4B          936   35 5,501,250     IS/Level 2     LAAF*
+Stinger STG-3G           438   20 1,662,240     IS/Level 1      3067
+Stinger STG-3R           320   20 1,615,440     IS/Level 1  3025/3026
+Stinger STG-5M           352   20 1,768,440     IS/Level 2  3025/3026
+Stinger STG-5R           409   20 1,758,240     IS/Level 2      3050
+Stinger STG-6L           603   20 2,116,240     IS/Level 2      3067
+Stooping Hawk A         2,333  55 7,143,820   Clan/Level 2      3067
+Stooping Hawk B         1,709  55 8,011,820   Clan/Level 2      3060
+Stooping Hawk C         2,286  55 7,105,070   Clan/Level 2      3060
+Stooping Hawk D         1,639  55 6,798,655   Clan/Level 2      3060
+Stooping Hawk E         1,525  55 7,418,945   Clan/Level 2      3060
+Stooping Hawk PRIME     1,881  55 7,229,070   Clan/Level 2  Upgrades
+Strider SR1-O            738   40 5,082,437     IS/Level 2      3060
+Strider SR1-OA           613   40 5,159,437     IS/Level 2  3055/3058
+Strider SR1-OB           798   40 4,348,750     IS/Level 2  3055/3058
+Strider SR1-OC           759   40 4,716,250     IS/Level 2  3055/3058
+Strider SR1-OD           713   40 5,145,437     IS/Level 2  3055/3058
+Strider SR1-OE           864   40 4,572,750     IS/Level 2  3055/3058
+Strider SR1-OF           878   40 4,947,250     IS/Level 2    DCMS*
+Striker STC-2C          1,154  80 7,709,701     IS/Level 1      3060
+Striker STC-2D          1,329  80 8,037,301     IS/Level 2  3055/3058
+Sunder SD1-O            1,381  90 27,693,688    IS/Level 2  3055/3058
+Sunder SD1-OA           1,722  90 27,863,500    IS/Level 2  3055/3 058
+Sunder SD1-OB           1,362  90 34,500,438    IS/Level 2  3055/3058
+Sunder SD1-OC           1,493  90 28,382,438    IS/Level 2  3055/3058
+Sunder SD1-OD           1,782  90 28,557,000    IS/Level 2    DCMS*
+Supernova               2,508  90 9,346,100   Clan/Level 2      3060
+Tai-sho TSH-7S          1,518  85 13,738,100    IS/Level 2  3055/3058
+Talon TLN-5W            1,030  35 6,034,275     IS/Level 2      3060
+Tarantula ZPH-1A         636   25 3,620,416     IS/Level 2  3055/3058
+Tempest TMP-3M          1,613  65 11,924,001    IS/Level 2  3055/3058
+Templar TLR1-O          1,770  85 25,338,449    IS/Level 2  3055/3058
+Templar TLR1-OA         2,047  85 26,270,387    IS/Level 2     AFFS*
+Templar TLR1-OB         1,451  85 25,484,137    IS/Level 2     AFFS*
+Templar TLR1-OC         1,726  85 26,871,637    IS/Level 2     AFFS*
+Templar Grayson TLR1-O  1,670  85 25,514,199    IS/Level 2      3067
+Templar Tancred TLR1-O  1,708  85 25,720,012    IS/Level 2      3067
+Tessen TSN-1C           1,079  50 10,824,000    IS/Level 2      3067
+Tessen TSN-C3           1,090  50 10,089,000    IS/Level 2  ComStar*
+Thanatos THS-4S         1,639  75 19,339,250    IS/Level 2      3067
+Thor A (Summoner)       2,119  70 20,635,520  Clan/Level 2  Upgrades*
+Thor B (Summoner)       2,175  70 21,541,832  Clan/Level 2      3050
+Thor C (Summoner)       2,168  70 21,116,302  Clan/Level 2      3050
+Thor D (Summoner)       2,664  70 20,965,957  Clan/Level 2      3050
+Thor E (Summoner)       2,530  70 21,788,332  Clan/Level 2      3050
+Thor H (Summoner)       2,394  70 20,976,582  Clan/Level 2  Upgrades
+Thor M (Summoner)       2,254  70 21,312,864  Clan/Level 2      3060
+Thor PRIME (Summoner)   2,306  70 21,303,832  Clan/Level 2      3050
+Thorn THE-N              484   20 1,653,120     IS/Level 2      3050
+                                                                3050
+
+                                                            25
+
+
+Thorn THE-N1            595   20 2,446,620      IS/Level 2  Upgrades
+Thorn THE-S             445   20 1,558,320      IS/Level 1  3025/3026
+Thresher               2,043  60 13,323,200   Clan/Level 2  3055/3058
+Thug THG-10E           1,203  80 7,760,641      IS/Level 1  3025/3026
+Thug THG-11E           1,450  80 8,414,041      IS/Level 2
+Thug THG-12E           1,476  80 9,974,641      IS/Level 2      3050
+Thunder Hawk TDK-7KMA  1,610  100 22,422,000    IS/Level 2  ComStar*
+Thunder Hawk TDK-7X    1,967  100 22,162,000    IS/Level 2  3055/3058
+Thunder Hawk TDK-7Y    2,037  100 22,082,000    IS/Level 2  3055/3058
+Thunder Stallion       2,099  85 9,354,710    Clan/Level 2  3055/3058
+Thunder Stallion 2     2,153  85 8,655,410    Clan/Level 2
+Thunder THR-1L         1,227  70 15,613,536     IS/Level 2      3060
+Thunderbolt TDR-5S     1,015  65 5,413,761      IS/Level 1      3060
+Thunderbolt TDR-5SE    1,180  65 5,560,611      IS/Level 1  3055/3058
+Thunderbolt TDR-5SS    1,077  65 5,320,536      IS/Level 1  3025/3026
+Thunderbolt TDR-7M     1,338  65 6,093,561      IS/Level 2  3025/3026
+Thunderbolt TDR-7SE    1,737  65 6,590,211      IS/Level 2  3025/3026
+Thunderbolt TDR-9M     1,500  65 6,482,961      IS/Level 2      3050
+Thunderbolt TDR-9NAIS  1,637  65 14,413,959     IS/Level 2      3067
+Thunderbolt TDR-9S     1,244  65 5,961,231      IS/Level 2      3067
+Thunderbolt TDR-9SE    1,355  65 5,851,011      IS/Level 2      3067
+Thunderbolt TDR-10SE   1,630  65 7,921,761      IS/Level 2      3050
+Ti Ts'ang TSG-9H       1,462  60 15,361,280     IS/Level 2      3050
+Ti Ts'ang TSG-9J       1,464  60 15,299,680     IS/Level 2      3067
+Toyama TYM-1A          1,352  75 16,267,125     IS/Level 2      3060
+Trebuchet TBT-5J       1,034  50 4,383,500      IS/Level 1      3060
+Trebuchet TBT-5N        864   50 4,299,500      IS/Level 1      3060
+Trebuchet TBT-5S        841   50 4,023,500      IS/Level 1  3025/3026
+Trebuchet TBT-7K        792   50 4,051,250      IS/Level 1  3025/3026
+Trebuchet TBT-7M       1,206  50 8,916,500      IS/Level 2  3025/3026
+Trebuchet TBT-9K       1,097  50 8,913,500      IS/Level 2  3025/3026
+Turkina A              2,788  95 26,360,344   Clan/Level 2      3050
+Turkina B              3,043  95 25,507,219   Clan/Level 2  Upgrades
+Turkina C              2,464  95 27,005,062   Clan/Level 2  3055/3058
+Turkina D              2,864  95 28,607,719   Clan/Level 2  3055/3058
+Turkina H              2,481  95 25,989,844   Clan/Level 2  3055/3058
+Turkina PRIME          2,759  95 26,925,844   Clan/Level 2  Upgrades
+Uller A (Kit Fox)      1,218  30 5,165,712    Clan/Level 2  Upgrades
+Uller B (Kit Fox)      1,016  30 5,315,619    Clan/Level 2  3055/3058
+Uller C (Kit Fox)      1,195  30 6,046,300    Clan/Level 2      3050
+Uller D (Kit Fox)      1,070  30 5,555,550    Clan/Level 2      3050
+Uller E (Kit Fox)      1,520  30 5,676,369    Clan/Level 2      3050
+Uller H (Kit Fox)      1,122  30 5,230,712    Clan/Level 2      3050
+Uller PRIME (Kit Fox)  1,014  30 5,359,088    Clan/Level 2  Upgrades
+Uller S (Kit Fox)      1,354  30 5,444,400    Clan/Level 2      3060
+UrbanMech IIC           737   30 1,830,725    Clan/Level 2      3050
+UrbanMech UM-R60        454   30 1,471,925      IS/Level 1      3060
+UrbanMech UM-R60L       443   30 1,581,125      IS/Level 1      3060
+UrbanMech UM-R63        494   30 1,760,525      IS/Level 2  3025/3026
+UrbanMech UM-R70        604   30 1,774,825      IS/Level 2  3025/3026
+Ursus                  1,509  50 4,535,500    Clan/Level 2      3050
+Uziel UZL-2S           1,215  50 10,038,750     IS/Level 2  Upgrades
+Uziel UZL-3S           1,029  50 9,783,750      IS/Level 2      3060
+Valkyrie VLK-QA         640   30 2,205,320      IS/Level 1  Upgrades*
+Valkyrie VLK-QD         690   30 2,587,520      IS/Level 2  Upgrades*
+Valkyrie VLK-QD1        835   30 3,907,020      IS/Level 2  3025/3026
+Valkyrie VLK-QD3        853   30 3,141,320      IS/Level 2      3050
+                                                                3067
+                                                                3067
+
+                                                            26
+
+
+Valkyrie VLK-QF           563   30 2,163,070      IS/Level 1  3025/3026
+Vanquisher VQR-2A        1,858  100 12,422,000    IS/Level 2  ComStar*
+Vanquisher VQR-2B        1,832  100 12,022,000    IS/Level 2
+Venom SDR-9K              634   35 6,371,910      IS/Level 2     3067
+Venom SDR-9KA             677   35 6,344,910      IS/Level 2  3055/3058
+Venom SDR-9KB             638   35 6,063,435      IS/Level 2
+Verfolger VR5-R          1,370  65 14,413,959     IS/Level 2     3060
+Victor VTR-9A             971   80 8,027,221      IS/Level 1     3060
+Victor VTR-9A1           1,110  80 8,036,221      IS/Level 1     3067
+Victor VTR-9B            1,165  80 8,044,321      IS/Level 1  3025/3026
+Victor VTR-9K            1,634  80 8,512,321      IS/Level 2  3025/3026
+Victor VTR-9S            1,140  80 8,062,321      IS/Level 1  3025/3026
+Victor VTR-10D           1,723  80 9,178,321      IS/Level 2     3050
+Victor VTR-10L           1,933  80 10,323,121     IS/Level 2  3025/3026
+Victor VTR-C             1,601  80 8,958,721      IS/Level 2  Upgrades
+Viking VKG-2F            1,749  90 10,227,700     IS/Level 2     3067
+Viking VKG-2G            1,878  90 9,539,900      IS/Level 2     3060
+Vindicator VND-1AA        835   45 3,864,033      IS/Level 1     3060
+Vindicator VND-1R         900   45 3,181,082      IS/Level 1     3060
+Vindicator VND-3L        1,069  45 3,524,370      IS/Level 2  3025/3026
+Vindicator VND-4L        1,177  45 8,119,420      IS/Level 2  3025/3026
+Vindicator VND-5L        1,104  45 4,636,882      IS/Level 2     3050
+Viper (Black Python)     2,413  75 18,838,750   Clan/Level 2    CCAF*
+Viper 2 (Black Python)   2,131  75 19,297,250   Clan/Level 2  Upgrades
+Vixen (Incubus)          1,422  30 5,314,790    Clan/Level 2  3055/3058
+Vixen 2 (Incubus)        1,573  30 5,477,290    Clan/Level 2     3060
+Vixen 3 (Incubus)        1,216  30 5,326,490    Clan/Level 2  3055/3058
+Vulcan VL-2T              523   40 3,462,900      IS/Level 1     3060
+Vulcan VL-5T              626   40 3,524,500      IS/Level 1     3060
+Vulcan VT-5M              761   40 3,789,100      IS/Level 2  3025/3026
+Vulcan VT-5S              681   40 7,149,100      IS/Level 2  3025/3026
+Vulture A (Mad Dog)      1,510  60 15,632,000   Clan/Level 2     3050
+Vulture B (Mad Dog)      1,903  60 15,819,200   Clan/Level 2     3050
+Vulture C (Mad Dog)      1,707  60 14,580,000   Clan/Level 2     3050
+Vulture D (Mad Dog)      1,966  60 16,149,000   Clan/Level 2     3050
+Vulture H (Mad Dog)      1,735  60 15,002,000   Clan/Level 2     3050
+Vulture PRIME (Mad Dog)  1,871  60 15,292,000   Clan/Level 2  Upgrades
+War Dog WR-DG-02FC       1,553  75 15,559,250     IS/Level 2     3060
+Warhammer IIC            2,159  80 9,183,001    Clan/Level 2     3050
+Warhammer IIC 2          2,173  80 9,525,001    Clan/Level 2  3055/3058
+Warhammer IIC 3          2,038  80 8,832,001    Clan/Level 2  3055/3058
+Warhammer IIC 4          2,162  80 9,685,651    Clan/Level 2     3067
+Warhammer WHM-4L         1,321  70 14,942,434     IS/Level 2     3067
+Warhammer WHM-6D         1,169  70 5,945,184      IS/Level 1     3067
+Warhammer WHM-6K         1,022  70 6,059,084      IS/Level 1     3067
+Warhammer WHM-6L          943   70 6,077,784      IS/Level 1  3025/3026
+Warhammer WHM-6R          978   70 6,070,984      IS/Level 1  3025/3026
+Warhammer WHM-7M         1,238  70 6,694,034      IS/Level 2  3025/3026
+Warhammer WHM-7S         1,236  70 6,577,584      IS/Level 2  3025/3026
+Warhammer WHM-8D         1,396  70 7,500,684      IS/Level 2     3050
+Warhammer WHM-9D         1,841  70 16,344,366     IS/Level 2     3050
+Warhammer WHM-9S         1,433  70 11,359,400     IS/Level 2     3067
+Wasp WSP-1A               336   20 1,646,640      IS/Level 1     3067
+Wasp WSP-1D               327   20 1,636,320      IS/Level 1     3067
+Wasp WSP-1K               330   20 1,613,520      IS/Level 1  3025/3026
+Wasp WSP-1L               290   20 1,656,720      IS/Level 1  3025/3026
+Wasp WSP-1S               336   20 1,725,120      IS/Level 2  3025/3026
+                                                              3025/3026
+                                                                 3050
+
+                                                              27
+
+
+Wasp WSP-1W          316   20 1,633,320     IS/Level 1  3025/3026
+Wasp WSP-3L          411   20 2,137,200     IS/Level 2     3067
+Wasp WSP-3M          346   20 1,781,520     IS/Level 2     3050
+Wasp WSP-3S          584   20 2,535,120     IS/Level 2     3067
+Wasp WSP-3W          276   20 1,656,720     IS/Level 2     3050
+Watchman WTC-4M      865   40 2,990,026     IS/Level 2
+White Flame WHF-3B  1,341  70 14,684,940    IS/Level 2  3055/3058
+Whitworth WTH-1      771   40 2,912,934     IS/Level 1     3067
+Whitworth WTH-1H     927   40 2,886,894     IS/Level 2
+Whitworth WTH-1S     753   40 2,859,734     IS/Level 1  3025/3026
+Whitworth WTH-2      784   40 3,164,934     IS/Level 2  Periphery*
+Whitworth WTH-2A    1,037  40 3,659,484     IS/Level 2  3025/3026
+Wolf Trap WFT-1      827   45 7,898,658     IS/Level 2
+Wolf Trap WFT-C      836   45 8,203,158     IS/Level 2     3050
+Wolfhound IIC       1,473  35 5,694,030   Clan/Level 2  Upgrades
+Wolfhound WLF-1      736   35 2,925,180     IS/Level 1
+Wolfhound WLF-2      903   35 3,141,180     IS/Level 2     3050
+Wolfhound WLF-3S     944   35 4,795,268     IS/Level 2     3060
+Wolverine WVR-6K     970   55 4,514,194     IS/Level 1     3050
+Wolverine WVR-6M    1,059  55 4,865,656     IS/Level 1     3050
+Wolverine WVR-6R     957   55 4,827,681     IS/Level 1     3050
+Wolverine WVR-7D    1,090  55 11,270,256    IS/Level 2  Upgrades
+Wolverine WVR-7K    1,165  55 9,962,056     IS/Level 2  3025/3026
+Wolverine WVR-7M    1,309  55 11,451,606    IS/Level 2  3025/3026
+Wolverine WVR-8C    1,356  55 10,568,106    IS/Level 2  3025/3026
+Wolverine WVR-8D    1,354  55 11,470,206    IS/Level 2     3050
+Wolverine WVR-8K    1,481  55 10,289,106    IS/Level 2     3050
+Wolverine WVR-9D    1,123  55 11,078,056    IS/Level 2     3050
+Wraith TR1          1,089  55 13,225,324    IS/Level 2     3067
+Wyvern IIC          1,426  45 4,060,290   Clan/Level 2     3067
+Wyvern WVE-5N        883   45 3,475,215     IS/Level 2     3067
+Wyvern WVE-6N        797   45 3,237,415     IS/Level 1     3067
+Wyvern WVE-9N        951   45 3,729,690     IS/Level 2  3055/3058
+Wyvern WVE-10N      1,098  45 5,037,590     IS/Level 2     3060
+Yeoman YMN-6Y       1,222  60 5,696,000     IS/Level 2     3050
+Yu Huang Y-H10G     2,132  90 24,033,100    IS/Level 2  3025/3026
+Yu Huang Y-H9G      1,781  90 23,655,000    IS/Level 2     3050
+Zeus ZEU-6S         1,148  80 7,617,901     IS/Level 1  Upgrades
+Zeus ZEU-6T         1,170  80 7,752,001     IS/Level 1     3060
+Zeus ZEU-9S         1,419  80 8,614,201     IS/Level 2     3060
+Zeus ZEU-9T         1,480  80 15,334,200    IS/Level 2     3060
+                                                        3025/3026
+                                                        3025/3026
+                                                           3050
+                                                           LAAF*
+
+                                                        28

@@ -1,0 +1,68 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/um-r6l.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_um_r6l_zip_20261218.zip
+TITLE: um-r6l.zip
+
+ZIP archive with 1 entries:
+  um-r6l.txt (1476 bytes)
+
+--- Preview: um-r6l.txt ---
+___________UM-R6L_________________________URBANMECH__________________
+
+
+
+TONNAGE:							30
+
+INTERNAL STRUCTURE:		endo steel			 1.5
+						
+ENGINE:				180 XL				 3.5
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	6
+
+HEAT SINKS:			11(22)				 1.0
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			104 ff				 6.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		  9
+	CENTER TORSO		10		12/7
+	Rt/Lt TORSO		 7		10/4
+	Rt/Lt ARM		 5		 10
+	Rt/Lt LEG		 7		 14
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Medium Laser			RA		1		 1.0
+Medium Laser			RA		1		 1.0
+Medium Laser			RA		1		 1.0
+Medium Laser			LA		1		 1.0
+Medium Laser			LA		1		 1.0
+Medium Laser			LA		1		 1.0
+Small Laser			 H		1		 0.5
+Gaurdian ECM			RT		2		 1.5
+Beagle Active Probe		LT		2		 1.5
+Jump Jets			CT		2		 1.0
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+
+						*** ARMS FLIP ***
+
+
+	In this varient the Urbanmech begins to show its capabilities as a
+down-and-dirty, up-close and personal, city fighter.  With its Beagle
+Active Probe and its Gaurdian ECM Suite, it is able to alternatly find and
+hide from the enemy.  With its new and improved movement (3 times faster
+than the original) it is able to respond to a threat across the city in
+very little time. Once it locates its target the 6 Medium Lasers it
+carries can unleash 30 points of damage each and every round.  With its
+small laser slipping in ocasionally just to add insult to injury, or to take
+out infantry.
+

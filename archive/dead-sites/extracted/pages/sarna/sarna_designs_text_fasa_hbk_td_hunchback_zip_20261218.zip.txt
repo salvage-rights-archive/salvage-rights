@@ -1,0 +1,87 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hbk-td_hunchback.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hbk_td_hunchback_zip_20261218.zip
+TITLE: hbk-td_hunchback.zip
+
+ZIP archive with 1 entries:
+  hbk-td_hunchback.txt (2795 bytes)
+
+--- Preview: hbk-td_hunchback.txt ---
+                          BattleMech Technical Readout
+
+HBK-TD Hunchback
+
+Mass: 50 tons
+Chassis: Endo Steel
+Power Plant: Vlar 300 XL
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: None
+   Jump Capacity: 180 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 13
+Tech Factory #6  By Richard Herbert
+Another in the series of articles where our
+design specialist takes a 'Mech that is
+generally thought as a poor design, and
+tinkers with it.
+This issue we present a new variation of
+the 3050 Hunchback. When the
+Hunchback was converted to advanced
+technology, they did not make very many
+improvements. This variant represents
+what could have been accomplished if
+they had better taken advantage of
+advanced technology.
+
+Type: HBK-TD Hunchback
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 50
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.5
+Engine:               300 XL                              9.5
+   Walking MP:          6
+   Running MP:          9 
+   Jumping MP:          6
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         160                                10.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            16               25
+   Center Torso (Rear):                       6
+   R/L Torso:               12               18
+   R/L Torso (Rear):                          6
+   R/L Arm:                  8               16
+   R/L Leg:                 12               20
+
+  BV : 1244   Cost : 9703875
+Weapons and Ammo          Location   Critical   Heat     Mass
+Autocannon/20               R/CT       8/ 2       7      14.0
+@Autocannon/20 (10)           LT         2        0       2.0
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Small Laser                    H         1        1       0.5
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+*** ES LA1 LA1 LA1 LA1 LA1 LA1 LA1 RA1 RA1 RA1 RA1 RA1 RA1 RA1 
+ 
+*** END
+
+

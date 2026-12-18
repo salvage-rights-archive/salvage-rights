@@ -1,0 +1,151 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/faction_playing_system_other.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_faction_playing_system_other_zip_20261218.zip
+TITLE: faction_playing_system_other.zip
+
+ZIP archive with 1 entries:
+  faction_playing_system_other.txt (12037 bytes)
+
+--- Preview: faction_playing_system_other.txt ---
+FACTION PLAY SYSTEM
+
+	In order to form a new faction it requires five people with specific time online, along with an essential number of battles played.  This becomes the base for setting up faction resources.  Each of the five members will have direct control over a lance/star, for all its combat functions.  Each faction will also take over the defense of three planets.
+	These planets will provide the controlling faction with a portion of their economy for the faction’s use.  This funding will take place as a planetary value for each world.  In the event a factory is present on the world, it will be rated for the amount of production it provides each month.
+	These funds may be used to purchase transport for the unit.  Transports are necessary to shift forces between planets.  Both dropships and jumpships will be provided for the initial members of the faction.  So transport for five lances/stars and their jumpships to carry them will be provided.
+
+*********************
+  I.  Starting Faction Setup
+
+. Five people make up each faction
+. $200 million for each faction 
+(3) Purchase of five lances/stars
+(4) Leftover funds become unit’s starting funds.
+. Three planets for each faction to defend/maintain
+(6) Each planet given a value that it provides to the faction
+(7) If a factory is present, it also has production value
+(8) A faction then designates a planet for their “Home Base.”
+. Home Base adds +$10 Million to that faction’s income from that planet
+
+Example:
+
+Faction:  Clan Easter Bunny
+
+Members:  Tom_Bunny, Sarah_Bunny, Larry, Moe, Curly
+$200 Million is provided to purchase units
+They purchase 5 stars, consisting of: 
+2 Archers, 2 Warhammers, and 1 Battlemaster costing $33 Million stationed on Gienah
+3 King Crabs, 2 Salamanders costing $68 Million stationed on Arcadia
+5 Urbanmechs costing $9 Million stationed on Arcadia
+5 Urbanmechs costing $9 Million stationed on Ford
+4 Behemoths, and a Puma costing $18 Million stationed on Ford
+Costing a total of $137 from $200, leaving them with $63 Million to start the game.
+
+Transport:
+Hunter stationed at Arcadia
+Merchant stationed at Ford
+Union-C stationed at Arcadia
+Leopard stationed at  Arcadia
+Leopard stationed at  Ford
+
+Planets:  
+Gienah	$3 Million, Factory $1 Million
+Arcadia  	$6 Million, HomeBase +$10 Million
+Ford	$5 Million
+
+*********************
+	A turn will occur over the period of two real-time weeks, which take the place of one battletech month.  In the course of the two weeks many things must occur.  A faction will collect its income, move units, fight in campaigns, and purchase new units.  
+The financial management will require the attention of one person, presumably the executive officer, in conjunction with the commanding officer.  They will manage a journal of transactions for the faction.  At the beginning of each turn the income from planets will be recorded, as well as set expenses, and any planned purchases.  
+Also maintained will be an inventory in which all the unit’s assets are kept, along with their current station.  This Inventory can be maintained by a designated quartermaster within the unit, or tacked onto the underpaid, overworked executive officer.  Finally, a general log of all moves will be maintained.  This is basically to keep track of units as they move around.
+*********************
+. Faction Management
+
+. Time
+(2) Each Turn = Two real-time Weeks
+(3) Two real-time Weeks = One Battletech Month
+(4) One Battletech Month = Each Turn
+. Unit Records
+(6) Journal of Transactions
+. Planetary Incomes
+. Purchases
+(9) Inventory of Items
+. All equipment with their planetary locations
+(11) General Log
+. All official movements
+
+Example:
+Clan Easter Bunny Journal, Turn One(June 3060)
+Current Funds =  $63 Million
+Planetary Revenue, Arcadia, +$16 Million, new total = $79
+Planetary Revenue, Gienah, +$3 Million, new total = $82
+Planetary Revenue, Ford, +$5 Million, new total = $87
+Factory Production, Gienah, +$1 Million, 
+Purchase 4 Urbanmechs to Arcadia, -$4 Million, new total $83
+Purchase 10 Supply Packs, -$20 Million, new total $63 Million
+Purchase Leopard to Arcadia, -$60 Million, new total $3 Million 
+Carry Forward, $3 Million Cash 
+
+Planetary Inventory:
+Arcadia:
+Merchant Jumpship, “Always Another”
+Leopard “Headless Chocolate Bunny”
+Leopard “Never Found”
+Leopard “Splatted Egg”
+Curly = 4 Behemoths, Puma
+2 Supply Packs
+
+Gienah:
+Larry = 2 Archers, 2 Warhammers, and 1 Battlemaster
+2 Supply Packs
+
+Ford:
+saKhan Sarah_Bunny’s Star = 5 Urbanmechs
+4 Supply Packs
+
+Launam(Hostile):
+Jumpship Hunter “Bunny Love” 
+Dropship, Union-C “Cadbury” carrying,
+Moe’s Star = 3 King Crabs, 2 Salamanders 
+Khan Tom_Bunny’s Star = 5 Urbanmechs
+4 Urbanmechs
+4 Supply Packs
+
+General Log:
+1.   Union-C “Cadbury” loads,
+  Khan Tom_Bunny’s Star = 5 Urbanmechs 
+  Moe = 3 King Crabs, 2 Salamanders 
+  4 Urbanmechs
+  4 Supply Packs(One for each lance slot on the dropship, One for each vacant mech slot)
+  travels to Hunter Jumpship, “Bunny Love,” jumps for the planet, Launam.
+
+. Leopard “Splatted Egg” loads,
+      Curly = 4 Behemoths, Puma
+      Supply Pack
+      travels to Merchant Jumpship, “Always Another,” jumps for planet, Arcadia.
+
+*********************
+	During the course of the game combat will occur when two or more factions occupy the same planet, without the consent of all sides involved.  This brings the conflict into campaign mode.  When campaign mode occurs on a planet, it only receives a partial amount of the normal income.  Each unit compiles a list of its available resources which will be recorded and converted into data for the campaign, along with saved for later confirmation.
+	Once the data is setup, one side will be able to struggle against the other opposing side(s).  Forces will maneuver and join in combat for a set duration of time, during prolonged combats, when neither side is able to disengage, or willing to, the battle will freeze.  All other units will continue moving toward objectives, to assist in the fight, block would be reinforcements, retreat, or whatever they decide.  After all movement is complete, then the battle may continue.
+	Combat will be joined, and on occasion larger battles may develop in a concentrated area bringing many units into conflict with each other.  These eventualities will take patience in the first of such conflicts, but are necessary to maintain a realistic level of play.  Hopefully players will strive to avoid these conflicts, or become familiar with them to limit the amount of time spent playing them.
+	At a cease of open hostilities, or a set number of turns pass, the campaign for the month will end.  This will coincide with the end of the battletech month as well.  If neither side has began a retreat from the system for the next turn, then the campaign will again resume.  If reinforcements arrive they are added to the roster of participating units and may take part in the next month’s activities.  
+
+*********************
+III.  Campaign Mode
+
+. The faction trespasses onto territory of another faction.
+(2) Units on both sides are tallied and converted into useable information
+(3) A Large Hex Map is used for maneuvering in the campaign
+. Each Lance takes the slowest mech of the unit as their speed
+. Noteworthy targets are determined for each side and placed on the hex map
+. Factories
+. Supply Depots
+. Population Centers
+. Dropships
+      (3) When two opposing forces come into contact, battle occurs.
+. A battle segment may last six(or nine) rounds of combat
+. A battle may end if one side retreats, is destroyed, or run out of turns
+. If it runs out of turns, it is *paused*
+. A *paused* battle freezes the units involved until the next campaign turn
+. After non-*paused* units have moved, the *paused* battle continues
+(15) The Campaign for the Battletech Month may come to an end many way
+. If all hostile forces are destroyed
+. If all hosti

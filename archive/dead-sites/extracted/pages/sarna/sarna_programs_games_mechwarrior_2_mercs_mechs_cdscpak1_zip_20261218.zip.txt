@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/mechs/cdscpak1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_mechs_cdscpak1_zip_20261218.zip
+TITLE: cdscpak1.zip
+
+ZIP archive with 9 entries:
+  MNTA.BWD (8964 bytes)
+  MNTA.TDL (8999 bytes)
+  read1st.txt (902 bytes)
+  SNS-2.BWD (8244 bytes)
+  SNS-2.TDL (8279 bytes)
+  SNS-2B.BWD (8272 bytes)
+  SNS-2B.TDL (8307 bytes)
+  SST-1A.BWD (9048 bytes)
+  SST-1A.TDL (9083 bytes)
+
+--- Preview: read1st.txt ---
+CDS Chassis Pack.
+
+Unzip the *.BWD and *.TDL extention files to your Mercs\Chassis
+Folder.
+
+Use the chassis as varients of the following mechs.
+
+
+SST-1A   Sandstorm      65 Tons  Use Clan Hellbringer
+SNS-2b   Sandshark-B    70 tons  Use Clan Summoner
+SNS-2    Sandshark      75 Tons  Use Clan Timberwolf
+MNTA     Manta          85 Tons  Use Clan Warhawk
+
+These files may be deseminated freely as long as the archive is unaltered
+and proper credit is givin to the person that put them together..you know..
+ME!  Kudo's and appreciation to Clan Diamond Shark currently of ADL.
+My team, and a great bunch of guys.  Look for some of these chassis as
+included in Fozz's MeX shell for mercs 1.1/Titanium/ and MW-2 Titanium.
+For other mercs related files go to. http://cds.dyndns.org/cds/
+or http://www.badkarma.org/  or look up Slayer Battletech page (the best there is)
+on Sarna.net. 
+
+

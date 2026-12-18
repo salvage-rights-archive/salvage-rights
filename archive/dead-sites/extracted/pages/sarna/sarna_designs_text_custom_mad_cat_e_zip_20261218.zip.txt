@@ -1,0 +1,82 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/mad_cat_e.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_mad_cat_e_zip_20261218.zip
+TITLE: mad_cat_e.zip
+
+ZIP archive with 1 entries:
+  mad_cat_e.txt (2599 bytes)
+
+--- Preview: mad_cat_e.txt ---
+                          BattleMech Technical Readout
+
+Mad Cat E
+
+Mass: 75 tons
+Chassis: Endo Steel
+Power Plant: 375 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5
+   Jump Capacity: 150 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+Tech Factory #13
+(1/2 ton over; ignores 1/4 ton round-up rule)
+Clan name: Timber Wolf
+
+Type: Mad Cat E
+Technology Base: Clan Custom
+Tonnage: 75
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.0
+Engine:               375 XL                             19.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            20 [40]                           10
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         230  FF                            12.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            23               36
+   Center Torso (Rear):                       9
+   R/L Torso:               16               25
+   R/L Torso (Rear):                          7
+   R/L Arm:                 12               24
+   R/L Leg:                 16               32
+
+  BV : 2741   Cost : 18984438
+Weapons and Ammo          Location   Critical   Heat     Mass
+Jump Jet(s)                   CT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+ER Large Laser                LA         1       12       4.0
+ER Large Laser                LT         1       12       4.0
+ER Large Laser                RA         1       12       4.0
+ER Small Laser                LT         1        2       0.5
+ER Small Laser                LT         1        2       0.5
+ER Small Laser                LA         1        2       0.5
+ER Small Laser                LA         1        2       0.5
+ER Small Laser                RA         1        2       0.5
+ER Small Laser                RA         1        2       0.5
+Targeting Computer            RT         3        0       3.0
+*** ACTUATORS RA RH LA LH 
+*** HS LT1 RT1 RA1 RA1 LA1 
+*** ES CT1 RT1 LT1 RL2 LL2 
+*** FF H1 RT2 LT2 RA1 LA1 
+ 
+*** END
+
+

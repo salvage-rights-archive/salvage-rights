@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_hitnrun_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_hitnrun_v1_zip_20261218.zip
+TITLE: pa_s_hitnrun_v1.zip
+
+ZIP archive with 2 entries:
+  hitnrun.dpk (202684 bytes)
+  hitnrun.txt (869 bytes)
+
+--- Preview: hitnrun.txt ---
+Author: mantis
+
+Email address: a-decarr@microsoft.com
+
+Mission title: Hit 'n' Run
+
+Mission description:  
+
+There is a Clan HQ located in the Sakai River delta that is coordinating attacks for the entire region.  It is imperative that this installation be destroyed before we begin the next phase of our operation.
+
+
+Port Arthur
+
+Solo
+
+Difficulty level: Regular
+
+Primary Mission objective:  Destroy Clan HQ, get outta there.
+
+Author comments:  
+
+Well, I made this in August 1999 as an exercise.  We were waiting for the MC2 editor to be functional, and were just hashing out mission ideas using the Gold editor (and deciding what we wanted for MC2's editor!)
+
+Like gemini, this isn't supposed to be a "hard" mission, though this one is much more difficult.  There are several ways to play it, and it is totally winnable with a lone Stiletto-J.
+
+

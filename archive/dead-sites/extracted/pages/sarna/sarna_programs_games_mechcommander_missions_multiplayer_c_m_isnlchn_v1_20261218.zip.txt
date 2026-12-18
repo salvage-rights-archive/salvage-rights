@@ -1,0 +1,31 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/c_m_isnlchn_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_c_m_isnlchn_v1_20261218.zip
+TITLE: c_m_isnlchn_v1.zip
+
+ZIP archive with 2 entries:
+  islanchn.dpk (163038 bytes)
+  attach.txt (586 bytes)
+
+--- Preview: attach.txt ---
+Author: Draigon	
+Email Address: Ericskule@AOL.com
+Mission Title: IslandChain
+Mission Description: This map is a lot like Capture the base. 
+Instead of having an extremely hilly environment, this map is very watery.
+Jump Capability is highly recommended.
+Planet: Cermak
+Multiplayer
+Primary Mission Objective: Capture the enemy's base.
+Mission Settings: 
+Small Arty-0
+Large Arty-0
+Time Limit-none
+Camera Drones-0
+Sensor Probes-0
+Resource points-decided in game
+Drop Weight-990
+Technology Base-decided in game
+
+Author Comments: Please Email me any comments on my map.
+	

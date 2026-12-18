@@ -1,0 +1,93 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/mirc/bbot.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_mirc_bbot_zip_20261218.zip
+TITLE: bbot.zip
+
+ZIP archive with 58 entries:
+  users.txt (21 bytes)
+  right.txt (46 bytes)
+  punchr.txt (23 bytes)
+  punchl.txt (23 bytes)
+  punchf.txt (23 bytes)
+  missile6.txt (37 bytes)
+  missile5.txt (37 bytes)
+  missile4.txt (37 bytes)
+  missile20.txt (45 bytes)
+  missile2.txt (37 bytes)
+  missile15.txt (41 bytes)
+  missile10.txt (39 bytes)
+  MISS6.TXT (112 bytes)
+  MISS5.TXT (112 bytes)
+  MISS4.TXT (112 bytes)
+  MISS20.TXT (142 bytes)
+  MISS2.TXT (112 bytes)
+  MISS15.TXT (122 bytes)
+  MISS10.TXT (115 bytes)
+  left.txt (46 bytes)
+  alias1.ini (597 bytes)
+  init2.txt (6 bytes)
+  init.txt (6 bytes)
+  front.txt (70 bytes)
+  dice.txt (21 bytes)
+  crit.txt (35 bytes)
+  bulletin.txt (0 bytes)
+  battlelog9.txt (2015 bytes)
+  battlelog7.txt (1590 bytes)
+  battlelog2.txt (12482 bytes)
+  battlelog10.txt (50678 bytes)
+  battle.txt (30 bytes)
+  battelogs.txt (1743 bytes)
+  move.pif (967 bytes)
+  weapons.ini (5090 bytes)
+  variables.ini (323 bytes)
+  users.ini (79 bytes)
+  servers.ini (105 bytes)
+  script-seen.ini (2597 bytes)
+  script-help.ini (9530 bytes)
+  script-bulletin.ini (408 bytes)
+  script-battlebot.ini (3732 bytes)
+  remote.ini (1592 bytes)
+  raw.ini (22 bytes)
+  privbull.ini (116 bytes)
+  mirc.ini (1937 bytes)
+  init.ini (269 bytes)
+  events.ini (290 bytes)
+  commands.ini (32 bytes)
+  bulletin.ini (397 bytes)
+  battle.ini (1802 bytes)
+  alias-seen.ini (831 bytes)
+  alias-logs.ini (928 bytes)
+  aliases2.ini (26705 bytes)
+  aliases.ini (30517 bytes)
+  alias-bulletin.ini (3237 bytes)
+  kickf.txt (24 bytes)
+  README.txt (147 bytes)
+
+--- Preview: users.txt ---
+[Slayer]
+[Slayer2]
+
+
+--- Preview: right.txt ---
+
+RTC
+RL
+RA
+RA
+RL
+RT
+CT
+LT
+LA
+LL
+H
+
+
+--- Preview: punchr.txt ---
+RT
+RT
+CT
+RA
+RA
+H
+

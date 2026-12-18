@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_there_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_there_v1_zip_20261218.zip
+TITLE: c_s_there_v1.zip
+
+ZIP archive with 2 entries:
+  Somewhere Out There.txt (1105 bytes)
+  SWOT.dpk (147533 bytes)
+
+--- Preview: Somewhere Out There.txt ---
+Author: The Rabbit	
+EMail Address: rabbithole@gtemail.net	
+Mission Title: Somewhere Out There
+Mission Description:
+	Great news commander, your war isn't over yet.  Upon interogating 
+top Jaguar officers we found a new problem on Cermak.  It seems that the
+Clan Fire Mandrill also had a stake in this planet.  It is unknown if the Clan
+for Fire Mandrill knew of this Clan unit on Cermak, but we can't worry about that 
+now.  They have an Engine drill, and they are drilling for something, and I can
+tell you it isn't oil they're looking for.  Commander find that drill and annhilate 
+it and all Mandril forces.  Also while you are at it take down their temporary HPG 
+station and Data Center, this will keep the Mandrils from finding out what happened 
+to their unit.
+
+Planet: Cermak
+Mission Type: Solo
+Primary Mission Objective:
+1.) Destroy all Fire Mandril facilities
+2.) Destroy Fire Mandril HPG and Data Station
+3.) Eliminate all Mandril's on planet
+Mission Settings:
+2 Small Artillery strikes 
+0 Large
+0 Sensor Probes 
+1 Camera Drone
+250,000 RP
+990 Ton drop weight
+Clan Tech

@@ -1,0 +1,179 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/docs/cnc_helpfile.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_docs_cnc_helpfile_zip_20261218.zip
+TITLE: cnc_helpfile.zip
+
+ZIP archive with 1 entries:
+  cnc_helpfile.txt (18849 bytes)
+
+--- Preview: cnc_helpfile.txt ---
+                                       _______                                              ____                   /    _____\   
+            /  _   \               /     /     \|  
+         _/__ / |   |             |      |          ___                       
+       /        |   |     __      |   *   \        /   \__     | 
+                |    \__ /  \ __ /    *    \_____/         \__/|
+                 \        **        *****          ***  __     | 
+                   \ _  ****/ \ ************ / \ ****  /  \___/
+                       \   |    \**********/    |****  |
+       __               | |   ___|********|___   |***  |            ____
+        \ \ __         /  *\ /                \ /****   \       __/   ___\
+          \ __ \ ___ /   ***  |\            /|  *******   \ __ /    _/   \|
+              \       *****    \ \        / /    ********          / 
+                \ __  *****  /\  \ \    / /  /\  ******  ___     /  
+       |            \   *** |   \  \|  |/  /   | ****   /   \__/  
+       ||            |  ***  \  / \      /  \ /  ****  |   
+       | \          |  ****    \ __|    |__ /    ****   \        __
+       |  \        /  ******       |    |       *******   \ __ /  _ \
+       \    \ __ /  *********      ------      ***  __          /  \_\
+         \          __   *****   . \ .. / .   **   /   \ ____ /      \|
+           \ ____ /    \   **** . .  \/  . . ****   \   
+                        |  ****   ___||___   ******   \
+                       /   *****            *********   \
+                     /   ************************  __     \
+                    |  ****  __________  *****   /    \    |
+                    |  **  /            \  *   /       |   |
+                    |    /               |   /        /   /
+                    |   |                |  |       /   / 
+                     \  |          \ ___/   |      |  / 
+                       \|           \ ____ /       |/
+                        |                          /
+===============================================================================
+|*******************************    CLAN    **********************************|
+|*****************************    NOVA CAT    ********************************|
+|*******************************    HELP    **********************************|
+===============================================================================
+
+
+Welcome to Clan Nova Cat, Cadet!
+This is a document put together to give you the info necessary to
+start playing this MUSE. I will try to give you a few hints on both
+the roleplay and the combat. Read this and you will have come a good
+way to become a Warrior. A Panther(trainer) will take care of your 
+training and fill in the gaps. Once you know how to control a 'Mech
+you will be required to take 9 tests before being entitled to ToP.
+Talk to your trainer and he will explain.
+
+Index
+
+1.  General MUSE info
+     1.1  Commands
+     1.2  Channels
+2.  Roleplay
+     2.1  Basic RoE explanation
+     2.2  General IC behavior
+3.  Sims/Combat 
+     3.1  Modifiers to BTH
+     3.2  Heat and its effects
+          3.2.1 Heatsources
+          3.2.2 Effects of overheating
+     3.3  Hints
+
+
+
+1. General MUSE info.
+   I will bring up a few vital commands and ways to communicate
+   in this part.
+
+1.1 Commands
+    OOC - Will bring you to the out of character location on the MUSE.
+          Here you can talk in person to people of other factions and
+          this is also the place to register when you intend to be
+          inactive on the MUSE for a longer period of time.
+   
+    IC - Will return you to the in character location.
+    
+    Home - Will transport you to the location specified as your home.
+           This is set by @link me=#room. The # can be found in the
+           description of the room. Ex. Nova Cat Nexus(#566RLHq).
+           The number for this room would be #566.
+           As a SibCadet you should keep your initial home, change
+           after you ToP(explained in the files listed in the RP part).
+    
+    page <name>=<message> - The MUSE version of tell. Used to talk to
+           a single person anywhere on the MUSE.  
+
+    +mail <name>=<message> - This will leave a mail to the person in
+           question, good to use when a person is not logged on but
+           you still have to reach him.
+
+           To check if you have mail type, yeah thats right, +mail.
+           To read it type +mail <mess #>. After reading it discard it
+           by first: +mail delete=<mess #> then type +mail clear.
+
+    census - Will bring up a list of all people from your faction logged
+           on with their rank and assignment.
+
+    addcom <alias>=<channel> - Will add this comchannel. To use the channel
+           type <alias> <message>. To check who is on a channel use
+           <alias> who. Ex. addcom nova=Nova_Cat. 
+           By typing nova Hello! you will tell everybody on the
+           Nova_Cat channel Hello! To temporarly turn a channel off use 
+           alias> off.
+    
+    delcom <alias> - Will remove the channel.
+
+    comlist - Will give you a list of the comchannels you are currently
+            on.
+
+    say - Well, as it reads. ex  say Hello! 
+
+    pose - The way to smile, grin and be social. Try typing 'pose smiles.'
+          That explains a lot. There is a short form of this command
+          as well. Use : instead of pose.
+
+    comtitle <channel alias>=<title> - Sets a comtitle for you, used in
+          sims to indicate ID and on other channels to convey rank or
+          maybe a joke. Ex. comtitle nova=SibCadet.
+
+
+    Other commands can be found by typing help commands.
+
+1.2 Channels
+    These channels are named EXACTLY as written, capitals ARE capitals.    
+    This is an excerpt from inews channels.
+
+   OOC channels are limited to the following:
+      Nova_Cat: Generic all around OOC channel.
+      Nova_222: "  in case of high traffic.
+      Nova_Sim: For the establishment of OOC sims.
+      Nova_Gar: For people in the Garfield bay.
+      Nova_Mor: For people in the Morris bay.
+      Nova_High: Nova Cat High command for informal meetings
+ 
+   IC channels will follow the basic formula of
+      CNC/Galaxy/Unit-with unit being the number of the unit and acronym
+      For example...CNC/Alpha/21NCL  for the 21st Nova Cat Lancers (Not a
+      real unit)-These channels are for all members of that unit. Keshiks will
+      be written as one word...ex. CNC/Alpha/Keshik.
+     
+      CNC/Galaxy-This is the Galaxy high command channel. The commander of that
+      Galaxy and the star Colonels under him should be on this.
+     
+      In addition to these, there are the following channels..
+     
+      CNC/Command-For those of Star Colonel rank or higher.
+      CNC/Talk   -For people to talk to each other IC who are not on the same
+                 World
+      CNC/Cadets -For Trainers and Cadets
+     
+      
+      Note that being on a IC channel you should not belong to will be 
+      considered a grave offence.  For permission to create further channels,
+      email Istal at dshaffer@pegasus.rutgers.edu and give the name of 
+      the channel and the reason you think we need it.
+
+1.3 Recommended reading
+
+      All inews       - Make sure you understand these fully.
+      clannews RoE    - This is basic RoE, modified as of inews RP.
+      news IC         - Not quite true, we go fully IC 1st jan '95.
+      fnews cgb=mechs - Listing of mechs and their weapons configs.
+
+   These newsfiles + the lectures offered at the very beginning
+    of your life as a Nova Cat will give you a good start. Also
+   some reading of BTech novels is recommended. The Panther will
+   teach you most of it.    
+
+   Two words mean a lot in this context, IC and OOC.
+   If a room is OOC you can speak freely and noone holds any rank.
+   No roleplay is expected in a OOC room

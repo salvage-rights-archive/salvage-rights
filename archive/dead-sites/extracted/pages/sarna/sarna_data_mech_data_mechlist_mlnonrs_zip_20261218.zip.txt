@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/mlnonrs.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_mlnonrs_zip_20261218.zip
+TITLE: mlnonrs.zip
+
+ZIP archive with 1 entries:
+  mlnonrs.txt (16092 bytes)
+
+--- Preview: mlnonrs.txt ---
+ORIG  NAME                        TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+----- FASA Inner Sphere mechs     ------------------- ----- ------------- ------------- ------------- ------ ----------------
+SRCH  CPR-HD-002 Copperhead       25    X   F D 0     0     0   0         150 6/9/2     80  9  12/6   9/3    6  9  12 MPL ML ML ML SL SRM4(25) SOS2
+SOL7  KT-P2 Koto                  25    X E F D 0     1376  0   3541667   200 8/12/0    80  8  12/4   10/2   6  10 10 LPL SL MG(200) MG ()
+FMDC  RTX1-OE Raptor-E            25  O X E   D 517   0     0   0         175 7/11/0    56  6  8/2    7/2    5  6  10 MRM10(48) MRM10 MRM10 SL
+DRAG  RTX1-OF Raptor-F            25  O X E   D 0     0     0   0         175 7/11/0    56  6  8/2    7/2    5  6  10 LL+ LL+ ML+ ML+ SL+ <==CLAN TECH  c3s
+TBWC  WSP-2A Super Wasp           25            0     0     0   0         200 8/12/6    64  9  10/4   7/2    6  7  10 ML SRM2(50)
+UD92  FLS-P2 Flashfire            30      E   D 0     0     0   0         180 6/9/0     80  8  11/7   7/4    7  9  10 MPL MPL SRM6(15) SRM6 FL FL FL FL
+SOL7  SA-MN Mantis                30    X E F D 0     1765  0   5683600   270 9/14/0    89  9  14/6   7/4    8  11 12 ML SL SL hatchet hatchet masc
+VR25  STG-10 Stinger LAM          30  L         0     1484  0   2060240   180 6/9/6     96  9  15/4   10/4   8  12 11 ML SL SL
+AERO  STG-A4 Stinger LAM          30  L         0     1484  0   2060240   180 6/9/6     80  9  12/3   9/3    6  10 11 ML ML ML
+AERO  WSP-105 Wasp LAM            30  L         0     1439  0   2004340   180 6/9/6     80  9  12/3   9/3    6  10 11 ML SRM2(50)
+SOL7  LNG-1B Longshot             35    X E   D 0     2083  0   5724968   245 7/11/0    98  9  14/7   11/5   7  10 10 SRM6(30) SRM6 ML ML SL SL NARC(6)
+S7MR  NAP-MC Napoleon             35      E F D 0     1883  0   3059122   245 7/11/0    90  9  14/5   11/4   7  9  10 MG(200) MG MG MG MG MG SSRM2(100) SSRM2 ()
+DRAG  OW-1E Owens-E               35  O X       0     0     0   0         280 8/12/0    112 9  16/5   12/4   10 15 10 ML+ ML+ ML+ <==CLAN TECH  MRM10(24) beagle c3s tag
+MCAC  SPR-3F Spector              35    X E   D 0     2401  0   5731379   245 7/11/7    119 9  19/5   16/4   14 18 10 LL ML ML ecm
+FMDC  SR1-OE Strider-E            40  O   E     864   0     0   0         240 6/9/0     120 9  15/6   14/5   12 14 10 SSRM6(15) SSRM6(15) ML
+DRAG  SR1-OF Strider-F            40  O   E     0     0     0   0         240 6/9/0     120 9  15/6   14/5   12 14 10 SSRM6(30) SSRM6 MPL <==CLAN TECH  ()
+SOL7  TS-P4 Tsunami               40          D 0     2355  0   3760960   240 6/9/6     136 9  17/6   15/5   12 20 10 ML ML SSRM2(50) MG(200) MG ()
+SRCH  WRW-LF-004 Werewolf         40    X   F D 0     0     0   0         200 5/8/3     161 12 20/9   18/7   16 19 16 MPL SPL SPL SRM6(15) MG(200) MG
+MERC  BJ-3 Blackjack              45      E   D 0     2851  0   3665963   180 4/6/4     184 9  18/9   16/6   14 22 11 PPC PPC ML ML ML ML
+OR    BJ-3 Blackjack              45          D 0     2670  0   3592375   180 4/6/4     136 9  18/9   15/6   12 17 10 PPC PPC ML ML ML ML
+SOL7  DAD-3C Daedlus              45    X E   D 0     2934  0   8241366   270 6/9/6     128 8  20/8   16/6   11 13 10 LPL SL SRM6(15) SRM4(25) SRM4 MG(200) ()
+FMDC  FS9-OE Firestarter-E        45  O X E   D 931   0     0   0         270 6/9/6     136 9  20/7   16/6   12 16 12 MRM20(12) MPL SPL FL FL* sword
+FMFW  FS9-OF Firestarter-F        45  O X E   D 1225  0     0   0         270 6/9/6     136 9  20/7   16/6   12 16 13 LL+ LL+ ML+ ML+ SL+ FL FL*
+DRAG  FS9-OG Firestarter-G        45  O X E   D 0     0     0   0         270 6/9/6     136 9  20/7   16/6   12 16 12 LL+ LL+ LRM10(12) <==CLAN TECH   FL FL* artemis
+FMFW  BJ2-OE Blackjack-E          50  O X E   D 1134  0     0   0         200 4/6/4     152 9  22/9   18/6   14 18 10 LGR(32) LRM10(24) LL+ SL+
+DRAG  BJ2-OF Blackjack-F          50  O X E   D 0     0     0   0         200 4/6/4     152 9  22/9   18/6   14 18 10 GR(16) LPL MPL MPL MPL SL+ <==CLAN TECH
+UD92  BMB-010 Bombard             50    X E   D 0     0     0   0         100 2/3/0     260 9  18/13  14/10  16 20 10 AC20(20) AC20
+SLSB  MCK-5S Mackie               50            0     0     0   0         200 4/6/0     168 9  24/7   18/6   16 24 12 PPC AC5(20) SRM2(50) SL SL
+AERO  PHX-HK2 Phoenix Hawk LAM    50  L         0     0     0   0         250 5/8/5     128 6  23/5   18/4   10 15 12 LL ML ML MG(200) MG
+VR25  PHX-HK2M Phoenix Hawk LAM   50  L         0     0     0   0         250 5/8/5     128 6  23/5   18/4   10 15 12 LRM10(24) ML ML
+SOL7  SA-RN Ronin                 50    X E F D 0     3002  0   8993750   250 5/8/0     161 8  23/8   17/6   15 23 10 LPL SRM4(50) SRM4 SRM4 SRM4 claw artemis ()
+S7MR  AKU-MU Akuma                55      E   D 0     3295  0   5110169   275 5/8/5     176 9  23/10  18/8   18 23 10 LPL SPL MG(400) MG MG MG MG MG MG MG MG MG () ecm
+FOT   BCN-3R Buccaneer            55    X   F D 1092  3285  0   11622520  330 6/9/0     179 9  27/9   19/6   17 25 10 LL+ ML ML ML ML MPL SRM6(15) hatchet artemis
+PER   MHL-X1 Marshal              55        F   995   3031  0   4340722   220 4/6/4     179 9  26/8   20/6   18 24 18 LL ML MPL FL LRM5(24) MG(100) MG
+DRAG  BHKU-OE Black Hawk-KU-E     60  O X     D 0     0     0   0         300 5/8/5     200 9  30/9   20/8   20 28 14 LL+ LL+ SSRM6(30) SSRM6 <==CLAN TECH  c3s
+TBWC  GRF-2N Super Griffin        60          D 0     0     0   0         275 4/6/9     160 9  24/7   22/7   13 18 13 PPC ML LRM10(24)  10 single HS, 3 double HS
+CSIR  Hybrid Rifleman             60            0     0     0   0         240 4/6/0     146 9  22/4   *      *  12 14 LRM20(12) PPC ML ML ML ML* rt-15/2, lt-22/6, ra-20, la-22 (Samuel "Shorty" Snee
+CSIR  Rifleman-Marik              60            0     0     0   0         240 4/6/0     120 6  22/4   15/2   15 12 10 ML ML AC5(4) AC5 AC5 AC5 (1 shot each; overweight)
+MERC  CRD-4BR Crusader            65          D 0     3551  0   5879059   260 4/6/0     192 9  33/8   24/6   20 21 10 LRM15(16) LRM15 SSRM2(50) SSRM2 ML ML MG(200) MG ()
+ROYR  Crusader-Crael              65            0     2971  0   5265259   260 4/6/0     184 9  25/8   24/6   20 21 10 ML ML SRM6(15) SRM6 SRM6 SRM6 MG(200) MG claw claw (Crael)
+SOL7  MR-P1 Morpheus              65    X     D 0     4065  0   16444973  390 6/9/6     210 9  34/7   24/6   20 30 10 MPL MPL ML ams(12) beagle ecm
+MERC  OWR-2M Ostwar               65    X E   D 0     4986  0   14089999  325 5/8/0     192 9  32/9   22/8   20 21 19 LL+ LL+ LL+ SRM6(15) SRM6
+UNB   P1 Wildfire                 65    X E F D 0     0     0   0         390 6/9/0     197 9  33/9   24/6   20 23 13 LPL MPL SPL STK2(50) STK2 MG(200) ams(12) () torpit (Burke Kale)
+DRAG  AV1-OD Avatar-D             70  O X     D 0     0     0   0         280 4/6/4     192 9  30/9   22/8   16 26 10 GR(8) SSRM4(25) LL+ <==CLAN TECH   MRM40(12) ML ML ()
+BPSW  CTF-2X Cataphract           70            0     0     0   0         280 4/6/0     208 9  30/13  20/10  22 26 14 AC10(20) LL ML ML SRM4(25)
+S7MR  HIT-MC Hitcher              70    X E   D 0     4599  0   15190237  350 5/8/0     200 9  31/10  22/8   22 23 14 LB10(20) MPL MPL MG(200) MG MG MG SSRM2(50) SSRM2 ()
+FMDC  NDA-1K No-Dachi             70    X E   D 1184  0     0   17628888  350 5/8/0     192 9  29/10  22/8   20 22 10 PPC+ SRM2(50) SRM4(25) ML MRM20(12) MRM20(12) sword tsm
+MERC  WHM-7K Warhammer            70      E   D 0     5010  0   6813032   280 4/6/0     216 9  30/13  20/10  22 30 18 PPC+ PPC+ ML ML SPL SPL SSRM2(50) SSRM2 TAG
+FMFW  P1 Perseus-Primary          75  O X E   D 1290  0     0   20303829  300 4/6/0     224 9  36/9   24/8   21 32 12 UAC10(20) LRM20(12) SRM4(25) MPL ML+ ML+ ML+ SL+ artemis ()
+FMFW  P1A Perseus-A               75  O X E   D 1409  0     0   20520938  300 4/6/0     224 9  36/9   24/8   21 32 12 LRM20(12) LRM20(12) SRM6(30) MPL MPL TAG ecm artemis ()
+FMFW  P1B Perseus-B               75  O X E   D 1398  0     0   

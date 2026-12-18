@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/mechforce_internal_heating_unit_mf_magazine_v1i4.doc
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_mechforce_internal_heating_unit_mf_magazine_v1i4_20261218.doc
+TITLE: mechforce_internal_heating_unit_mf_magazine_v1i4.doc
+
+
+
+Internal Heating Unit (I.H.U.)
+      The Experimental triple-strength myomer system has one great flaw. It
+requires a significant amount of heat to activate it. This prevents its use
+where it is most needed, on lightweight recon Battlemechs. The Internal
+Heating Unit is a series of vents that tie in directly to the Battlemechs
+engine core. As long as the engine is running, heat is being fed directly
+to the myomer bundles. The IHU keeps a 'Mech's at just the right level so
+the advanced myomers can function efficiently.
+
+Game Notes
+      This system weighs three tons and takes up to two critical spaces.
+The network of thin venting tubes spans the 'Mech's myomer system. The
+triple-strength myomers no longer require a level of nine to start. They
+start to function at full capacity the moment the 'Mech is activated. The
+only drawback to this is that the Battlemech will always generate one
+additional heat point per turn, regardless of its actions.
+      When the IHU is destroyed via a critical hit, roll 2D6. This is the
+amount of heat the 'Mech generates for the rest of the game, unaffected by
+the heat sinks. This reflects the damage to the heat vents, as they cannot
+be shut down,.
+
+Availability
+      Draconis Combine, Federated Commonwealth, Free Worlds League, Lyran
+Alliance, St. Ives Compact, Word of Blake
+
+Manufacturers
+      Draconis Combine - New Samarkand Metals (New Sarmarkand)
+      Federated Commonwealth - Corean Enterprises (New Avalon)
+      Free Worlds League - Kali Yama Weapons Industries Inc. (Kalidasa)
+      Lyran Alliance - Defiance Industries (Hesperus II)
+      St. Ives Compact - Ceres Metal Industries (St. Ives)
+
+Combat Value
+      Unit tonnage x 2
+
+This Equipment printed in Mechforce North America Vol #1 Issue #4
+
+
+

@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/tight_end.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_tight_end_zip_20261218.zip
+TITLE: tight_end.zip
+
+ZIP archive with 1 entries:
+  tight_end.txt (2159 bytes)
+
+--- Preview: tight_end.txt ---
+                          BattleMech Technical Readout
+
+Tight End
+
+Mass: 55 tons
+Chassis: Endo Steel
+Power Plant: 275 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Tech Factory #9
+(1/2 ton over; ignores 1/4 ton round-up rule)
+
+Type: Tight End
+Technology Base: Clan Custom
+Tonnage: 55
+
+Equipment                                                Mass
+Internal Structure: ES                                    3.0
+Engine:               275 XL                              8.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            16 [32]                            6
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         182  FF                             9.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            18               27
+   Center Torso (Rear):                       8
+   R/L Torso:               13               20
+   R/L Torso (Rear):                          6
+   R/L Arm:                  9               18
+   R/L Leg:                 13               25
+
+  BV : 1752   Cost : 10423958
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER Medium Laser                H         1        5       1.0
+ER Medium Laser               RT         1        5       1.0
+Streak SRM-4                  RT         1        3       2.0
+Streak SRM-4                  LT         1        3       2.0
+Streak SRM-4                  LT         1        3       2.0
+@Streak SRM-4 (25)            RA         1        0       1.0
+Gauss Rifle                   LA         6        1      12.0
+Gauss Rifle Ammo              LA         2        0       2.0
+*** ACTUATORS RA RH LA LH 
+*** HS RT1 LT1 RL1 LL1 CT1 
+*** ES RT1 RT1 RT1 RT1 LT1 LT1 LT1 
+*** FF LT1 LT1 LT1 RA1 RA1 RA1 RA1 
+ 
+*** END
+
+

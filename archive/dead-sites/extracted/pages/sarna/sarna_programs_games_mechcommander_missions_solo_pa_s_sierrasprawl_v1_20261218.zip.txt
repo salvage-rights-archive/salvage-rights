@@ -1,0 +1,66 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_sierrasprawl_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_sierrasprawl_v1_20261218.zip
+TITLE: pa_s_sierrasprawl_v1.zip
+
+ZIP archive with 2 entries:
+  SierraSprawl.txt (2546 bytes)
+  SierraSprawl.dpk (198418 bytes)
+
+--- Preview: SierraSprawl.txt ---
+Author: WolfCross
+
+email address: WolfCross0@hotmail.com
+
+Mission Title: Sierra Sprawl
+
+Mission Description:
+ 
+The planetary governor was kidnapped late last night.  An enemy commando raid successfully wisked him off in an armored train.   
+
+In hopes of delaying the commandos get away, an artillery strike was ordered to take out the bridge before the train crossed it.  The bridge was disabled, but unfortunately the strike came in late and the train crossed over the bridge unharmed.  The resulting strike also damaged our repair facilities in the area.
+
+We believe that not only did the commandos kidnap the governor, they also acquired some of our encrypted tactical plans.  We need to rescue the governor and destroy any traces of the tactical plans.
+
+The train has stopped at a nearby town called Sierra.  A base known only as Sierra Base resides next to the town.  
+
+We need you to capture the HQ where the governor is most likely to be and destroy the data centers which are probably being used to decipher our encryption codes. You need to also capture the valuable components residing in the resource bunkers within Sierra Base.   Battalion Commander Brigadier General Kage commands Sierra Base, take him downtown and drag his Atlas behind him.  Finally make it to the extraction point for pickup.
+	
+Planet: Port Arthur
+
+Mission Type: Solo
+
+Mission Objectives: 
+
+	1.) Destroy Base Power Generators
+	2.) Capture Clan HQ Building
+	3.) Destroy Data Centers in Base
+	4.) Capture Resource Bunkers
+	5.) Slag Brigadier General Kage
+	6.) Make it to the Extraction Point
+
+
+Settings: 
+	Small Artillery: 3
+	Large Artillery: 1
+	Sensor Probes: 3
+	Camera Drones: 0
+	Time Limit: none
+	RP: 500,000
+	Drop Weight: 625
+	Tech Base: Inner Sphere
+	Resources: Limited
+	Difficulty: Veteran
+
+Author Comments:
+Whoa ... I have not made a mission in a very long time.  
+
+Development:
+I tried to incorporate a lot of tactics that the player can utilize while playing this mission.  Scouting ... Bait/Lure ... Shoot 'Em ... and hopefully Urban Warfare will play a dominant role in this mission.  But unfortunately,  multiple attack routes are required to give the player options in his/her assault/scouting tactics ... so it may Flop or Rock for you.
+
+Tactical Suggestions:
+Try to eliminate the two moving columns (or as much as you can).   You will find the mission A LOT easier doing so.
+
+Take out the Generator Base first ... unless of course you want to assault a base with active turrets in it.
+
+Good Luck

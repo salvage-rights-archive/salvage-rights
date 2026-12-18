@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/coastal-mission.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_coastal_mission_zip_20261218.zip
+TITLE: coastal-mission.zip
+
+ZIP archive with 7 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/mektek_coastal_F.tga (37650 bytes)
+  resource/UserMissions/mektek_coastal_F.nfo (2180 bytes)
+  resource/UserMissions/mektek_coastal_f.dep (18139 bytes)
+  resource/UserMissions/mektek_coastal_f.mw4 (1613131 bytes)
+  resource/maps/ (0 bytes)
+  resource/ (0 bytes)

@@ -1,0 +1,155 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/covert_operations/covertops_contents_2-3.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_covert_operations_covertops_contents_2_3_20261218.pdf
+TITLE: covertops_contents_2-3.pdf
+
+A GUIDE TO COVERT OPS
+
+                        TABLE OF CONTENTS
+
+PROFESSIONAL COURTESY            5   Ordo Vigilis Operative            39        Republic                     72
+                                                                                 The Clans                    72
+INTRODUCTION                     8          (Generic)                            Organization                 72
+                                                                                 Current Operations           72
+CHARACTER CREATION               10  Outworlds Alliance Infiltration       ComStar ROM                        73
+                                                                                 Brief History and Overview   74
+Traits                           11         Division Operative         40        Divisions of ROM             76
+                                                                           Word of Blake ROM                  77
+Bloodmark                        11  Outworlds Alliance Trader/                  Brief History and Overview   77
+                                                                                 Organization and Operations
+Life Debt                        11         Operative                  41                                     79
+                                                                                      of ROM                  80
+Ki Focus                         11  Renegade Insurgent                41  The Clan Watch                     81
+                                                                                                              81
+Unremarkable Appearance 13           Safe Operative                    42        Overview
+                                                                                 The Clan Watch Branches      84
+Skills                           13  Star League Member State              Star League Intelligence           85
+                                                                              Command                         85
+Environmental Combat             13         Liaison Subcommand         43        Smoking the Jaguars          85
+                                                                                 Operation Star Fall          85
+Jack of All Trades               14  Star League Special                         A New Age
+                                                                                 Organization                 87
+Affiliations                     14         Circumstances "Fury" Team 44   Magistracy of Intelligence         87
+                                                                              Ministry (MIM)                  89
+Black Dragons                    14  Taurian Ministry of Intelligence            Brief History and Overview
+                                                                                 Branches of the MIM          90
+Free Capella                     15         Operative                  45  Taurian Ministry of                90
+                                                                               Intelligence                   92
+Free Skye                        15  Wolfnet Covert Tour               46        Brief History and Overview
+                                                                                 Branches of the TMI          93
+Heimdall                         15  Word of Blake ROM Covert              Outworlds Alliance                 93
+                                                                               Intelligence                   93
+Omniss: Dante's Inferno          16         Operative                  47        Formation                    94
+                                                                                 Switch and Bait              94
+Nekakami                         16  New Fields                        48        Reunification War            94
+                                                                                 The League Falls             94
+Zhanzheng de guang               16  OVERVIEW OF INTELLIGENCE                    The Long Road                95
+                                                                                 Organization                 95
+Double Agents                    17  AGENCIES                          49  Ordo Vigilis                       96
+                                                                                 Introduction
+Defection                        17  Internal Security Force           49        Ordo Vigilis Sections        97
+                                                                           Federal Intelligence Command       97
+Turning "Mole"                   17  Brief History                     49      (FIC)                          98
+                                                                                 Brief History and Overview   99
+Additional Paths                 18  Branches of the ISF               52        Branches of the FIC          99
+                                                                           Wolfnet                            99
+Events                           18  Order of the Five Pillars (O5P) 53          Origins                      99
+                                                                                 Growing Capabilities         100
+Stage 1: Early Childhood         18  Brief History and Overview 53               Wolfnet Today                100
+                                                                                 A Look at Wolfnet            101
+Nekakami Childhood               18  Department of Military                      Divisions                    101
+                                                                           Independent Groups                 102
+Stage 2 and 3                    18  Intelligence                      54        Nekakami
+                                                                                 Omniss
+Nekakami Aspirant                19  Overview                          54
+
+Stage 3: Higher Education        20  Inside the DMI                    55
+
+Federated Suns DMI/MIIO              DMI Divisions                     56
+
+        Training                 20  Ministry of Information,
+
+Intelligence Operative               Intelligence, & Operations 58
+
+        Training (Generic)       21  Overview                          58
+
+SAFE Training                    22  Command                           59
+
+Wolfnet Training                 24  MIIO Divisions                    59
+
+Stage 3 and 4                    25  Maskirovka                        60
+
+Order of the Five Pillars (O5P)      Evolution of the Maskirovka 60
+
+        Initiate/Adept           25  The Burning Down                  61
+
+Magistracy Intelligence          26  Xin Sheng                         62
+
+Ministry (MIM) Operative         28  Branches of the Maskirovka 62
+
+Stage 4: Real Life               28  SAFE                              64
+
+Clan Watch Operative             28  History                           64
+
+ComStar ROM Operative            30  Safe Branches                     66
+
+Fanatic/Guerilla Operative 31        Analysis Branch                   66
+
+Free Rasalhague Field                Covert Operations                 67
+
+        Operative                33  Counterintelligence               67
+
+ISF Covert Operative             33  Lyran Intelligence Corps (LIC) 67
+
+Lyran Intelligence Corps             Brief History and Overview 68
+
+        Operative                34  Branches of the LIC               70
+
+Maskirovka Covert Operative 36       Mimir                             71
+
+DMI/MIIO Operative               37  Birth and Death                   71
+
+Mimir Resistance Operative 38        Tyr                               72
+
+                                                       2
+
+
+                                              TABLE OF CONTENTS
+
+             Free Capella                102               Analysis                   120  Classic BattleTech RPG Rules  131
+             Free Skye Movement          102               Sabotage, Kidnapping and        How to Run Operation
+             Black Dragons               103                                          120                                132
+             Heimdall                    103                   Assassination          121      Backstab                  132
+             Zhanzheng de guang          104               Security/Spy-Hunters       121        The Adventure Sections  132
+             Thuggees                    104        Covert Ops Characters                                                133
+             Monei Domini                105               Covert Operations-Only     122  Overview                      133
+NEW EQUIPMENT                            106                                          122        Getting Starting        135
+             Forensic Analysis Kits      107                   Campaigns                                                 137
+             Microcommunicator,                            Mixed Character Campaigns  122  Help Wanted                   140
+                                         107               Mainly Non-Covert               Warning Shots                 142
+                 Subvocal                108                                          122  Needle in the Haystack        145
+             Electronic Codebreaker                            Campaigns              123  Crossfire!                    147
+             Advanced Electronic         108        Player Character Double- and      123  Bulls in the China Shop       151
+                                         108                                          123  Betrayal in the Void          153
+                 Codebreaker             110            Triple-Agents                 124  The Scene of the Crime        154
+      Elective Enhancements              112               Double-Blind Play          124  Break-In                      156
+                                         116               Moles and Turncoats             Warp-up
+             Prosthetic Upgrades                                                      124  Research
+             Elective Implants           117        Covert Operations NPCS                 Cast of Characters
+COVERT OPS CAMPAIGNS                                       Using NPC Templates        124
+      Running Adventures in              117               Spy (Secondary)            125
+          Covert Operations                                Special Forces Trooper     125
+             Clan vs. Inner Sphere       118                   (Primary)              125
+                                         118               Close-Protection Detail    126
+                 Adventures              118                   (Secondary)            126
+             Nation States vs. Private                     Analyst (Everyday)         130
+                                         118               Scientist (Secondary)      131
+                 Agencies                                  "Cleaner" (Unique)
+             Professionals Vs. Playboys
+      Types of Games                                Covert Operations Encounters
+             Espionage and Intelligence                    Generating Encounters
+
+                 Gathering                    OPERATIONS BACKSTAB
+                                                    Calculated Risk
+
+                                              3

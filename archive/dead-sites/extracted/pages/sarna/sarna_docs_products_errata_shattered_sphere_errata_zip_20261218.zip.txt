@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/shattered_sphere_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_shattered_sphere_errata_zip_20261218.zip
+TITLE: shattered_sphere_errata.zip
+
+ZIP archive with 1 entries:
+  shattered_sphere_errata.txt (630 bytes)
+
+--- Preview: shattered_sphere_errata.txt ---
+THE SHATTERED SPHERE 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First and Second printings as of 10/1/00
+
+Federated Commonwealth map (p. 17)
+Replace "Archernar PDZ" with "Achernar PDZ" and "Sindar PDZ" with "Sirdar PDZ."
+
+Lyran Alliance Armed Forces (p. 47)
+Replace "78 Regiments" with "77 Regiments" and under Freedom Theater replace "14 Regiments" with "13 Regiments."
+
+Lyran Alliance Armed Forces (p. 48)
+Delete the two rows of the "15th Arcturan Guards;" fourth 'unit' row from the top of the page.
+
+Melissia Theater (p. 49)
+Replace "Winter" with "Elite" under the Experience column of the "7th Crucis Lancers." 
+

@@ -1,0 +1,70 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cnn-1a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cnn_1a_zip_20261218.zip
+TITLE: cnn-1a.zip
+
+ZIP archive with 1 entries:
+  cnn-1a.txt (2167 bytes)
+
+--- Preview: cnn-1a.txt ---
+
+Type:    CNN-1A "Cannon"
+Tons:                         65
+Internal Structure:            6.5
+Engine:            260 GM XL   6.75
+         Walking:  4
+         Running:  6
+         Jumping:  4
+Total Heat Sinks:  16 (32)     6
+Gyro:                          3
+Cockpit:                       3
+Armor Factor:      208         13
+         Head:  3     9
+           CT:  5     33/12
+        R/L T:  4     24/8
+        R/L A:  2     22
+        R/L L:  3     23
+ 
+Weapons & Ammo:
+ER PPC                RT   3   7
+ER PPC                LT   3   7
+SRM2 Streak           RA   1   1.5
+SRM2 Streak           LA   1   1.5
+Ammo (SRM Streak) 25  RA   1   0.5   
+Ammo (SRM Streak) 25  LA   1   0.5
+Anti-Missile System   H    1   0.5
+Ammo (Anti-Missl) 12  CT   1   1
+Beagle Probe          CT   2   1.5
+Guardian ECM          CT   2   1.5
+Jump Jets             RL   2   2
+Jump Jets             LL   2   2
+ 
+Background:
+  While attempting to track down information on the
+new PRO-1A Pyro design from the unit known as 
+O'keefe's Roadrunners (which had discovered that 
+cache) we came across another design.  Their unknown
+tech has come up with an interesting new design for
+what appears to be a fire-support mech.  Project BG91-01
+doesn't appear to have a name yet, but has been 
+currently labeled as "Cannon".
+  The "Cannon" packs an impressive combination of
+firepower, armor, mobility and advanced support systems.  
+It mounts two massive Longtooth ER PPC's on each of
+its shoulders, while two Streak launchers are found on
+its forearms.  While not packing an extensive array
+of weapons, with its heavily armored body and double
+strength heat sinks, this mech appears to have a long
+life with virtually no need for ammo-reloads. We currently
+have yet to see any functional prototype but we continue
+to monitor their battle-testing fields.
+
+
+  ||\_      Trevor Ryder                      ACME BBS
+  // o\_    tryder@oksun1.okanagan.bc.ca      (604) 765-0785
+ ||  ___\   tryder@okcins.okanagan.bc.ca      Fido: 1:353/200
+ ||   \                  
+ ||____|    BTMUSE 3026: Capt. Rand(olf O'Keefe), 7th Crucis Lancers
+(_______)   BTMUSE 3056: Colonel Grayson Carlyle, Gray Death Legion
+.
+

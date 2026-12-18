@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/desertraidstdmissions.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_desertraidstdmissions_zip_20261218.zip
+TITLE: desertraidstdmissions.zip
+
+ZIP archive with 7 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/desert raid.dep (13995 bytes)
+  resource/UserMissions/desert raid.mw4 (1418762 bytes)
+  resource/UserMissions/Desert Raid.nfx (3869 bytes)
+  resource/UserMissions/Desert Raid.tga (37650 bytes)
+  resource/maps/ (0 bytes)
+  resource/ (0 bytes)

@@ -1,0 +1,113 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/faqs/ccg_faq_battletech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_faqs_ccg_faq_battletech_zip_20261218.zip
+TITLE: ccg_faq_battletech.zip
+
+ZIP archive with 1 entries:
+  ccg_faq_battletech.txt (5049 bytes)
+
+--- Preview: ccg_faq_battletech.txt ---
+
+                                   The BattleTech TCG
+                               Frequently Asked Questions
+
+Q: Can I play with more than sixty cards?
+A: Your deck size is limited to sixty cards -- unless of course you and your 
+   opponent agree otherwise prior to playing a non-tournament game.
+
+Q: I've got a Dasher D Firemoth with a deployment cost of 4/2A/1M/1T. What 
+   does it cost me to play this card?
+A: The total cost of playing any card is the total of all the numbers in its 
+   deployment cost. So the Dasher D costs 4 + 2 + 1 + 1 or 8 resources to put 
+   into play.  However, the reason that half of that cost is written with 
+   letters next to the numbers is that if you have the corresponding assets 
+   in play, you can ignore that part of the cost -- that is, you can ignore 
+   the number next to the letter.  So, using the Dasher D as an example, if 
+   you have the Tactics asset in play, the total cost of the Dasher D is 
+   only 7. If you have Assembly, Munitions, and Tactics in play, the total
+   cost is only 4.  Note that you don't have to have two Assembly assets in 
+   play: merely having the asset lets you completely ignore the number next 
+   to it. You also do not have to tap a card with an asset in order to use 
+   that asset.
+
+Q: How much damage can I repair on my 'Mechs each turn?
+A: You may only repair 1 damage per turn, period, regardless of how many 
+   Assembly assets you have in play, or how many resources you have available.
+
+Q: If I have two Support: Tactics cards in play, is my initiative +2?
+A: Assets are not cumulative, so no matter how many Support: Tactics cards you
+   have, your initiative is still just +1. If you want to raise your 
+   initiative any higher, you will need to use cards that add to your 
+   initiative, as opposed to merely giving you Tactics.
+
+Q: I'm confused: once I've paid for a card, when does it come into play?
+A: Command cards come into play at any point during the Deploy phase if their
+   deployment cost is paid. 'Mechs come into play during the End phase, if 
+   their deployment cost has been paid.
+
+Q: Can I choose to leave a card unrevealed and build up more counters to 
+   bluff my opponent?
+A: Yes.
+
+Q: Can I choose to reveal a card that isn't completely constructed, to get 
+   some benefit from it (for example, Point Defense System)?
+A: As long as that card doesn't say, "Scrap when revealed," you can.
+
+Q: What happens with the excess damage done to a card under construction? Say 
+   a card under construction has five construction counters on it. During a 
+   first attack, I do 3 damage to it, removing one counter. In the next attack
+   I again do 3 damage. Does this destroy one or two construction counters.
+A: The extra point is lost, even between attacks during the same turn. So you
+   would destroy one construction counter.
+
+Q: Do I have to tap a 'Mech to block with it?
+A: Yes. Blocking taps the blocking 'Mech.
+
+Q: When do we determine initiative during combat?
+A: Right after the block or blocks have been declared. Then, if someone plays
+   an effect that changes his or her initiative, you'll have to recalculate 
+   it.
+
+Q: If I attack a tapped 'Mech, does it get to deal damage?
+A: A tapped 'Mech that is attacked still deals its damage, unless it is 
+   depleted. It is considered blocking for purposes of various Mission cards.
+
+Q: The Trebuchet TBT-7M has an attack of 2, and Missile 1. Does this mean that
+   if I use the Missile, I can't use the attack to deal damage?
+A: No, the 'Mech's options are in addition to any damage it normally deals.
+
+Q: The rules on the Turn Sequence say: ". . . and resolving each mission in 
+   turn." Does this mean I can only run one mission per turn?
+A: No, they should say ". . . and resolving each mission in sequence."
+
+Q: Is Overheat damage separate from mission damage? That is, does armor apply
+   separately to both mission damage and Overheat damage?
+A: Overheat damage is added to any damage suffered during a mission, and all 
+   that damage is applied at the same time, so armor only applies once to that
+   lump sum, not separately for each source of damage.
+
+Q: Is NARC cumulative? If my attacking group contains three 'Mechs with NARC, 
+   am I allowed to subtract up to three from a missile role?
+A: NARC is not cumulative: "You may subtract 1 from each of your missile rolls
+   if the missiles are assigned by a 'Mech in a group that includes at least
+   one NARC 'Mech."
+
+Errata:
+
+Combat Engineers is incorrectly listed as Infantry Support in its own card 
+text.
+
+Bjorn Jorgensson, the Ghost Bear pilot, should have the "unique" keyword on 
+the card.
+
+Specific Card Rulings:
+
+Misrouted Command can be played against tapped 'Mechs.
+
+
+(C)1996 Wizards of the Coast, Inc. BattleTech and 'Mech are registered 
+trademarks of FASA Corporation. (C)1996 FASA Corporation. All rights reserved.
+The BattleTech universe is owned by FASA Corporation and used under license.
+
+
+

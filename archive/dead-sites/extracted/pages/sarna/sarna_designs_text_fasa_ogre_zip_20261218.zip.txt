@@ -1,0 +1,215 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/ogre.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_ogre_zip_20261218.zip
+TITLE: ogre.zip
+
+ZIP archive with 1 entries:
+  ogre.txt (5724 bytes)
+
+--- Preview: ogre.txt ---
+I am sending this back to myself so I can get it sooner:
+
+Ogre
+If you haven't played it, the Ogre game is a game of strategic combat.  One side
+gets a full army (basic scenario about 2 companies in BT terms) and the other 
+side gets one unit an Ogre.  The game states that it is an even match.  The
+Ogre is an oversized cybernetic tank with lots and lots and lots of firepower.
+Really they probably could not be incorporated into a Battletech campaign but 
+could be used in a (level 4?) tournament or Operational game.  If the character
+wants to add them then just say that when the earth united under the UN after 
+the third world war (which did happen in this universe) Ogre production 
+continued at a slower pace.  When men went into space they took the Ogre's
+and production facilities with them in the first dropships big enough to carry
+them.  They were stripped of their nuclear capabilities for safeties sake 
+before the Age of War (also because the Terran government did not want colonist
+using nukes).  They were finally outlawed and deactivated after the Ares 
+convention but never dismantled.  All were hidden except that sometimes a 
+rouge unit will activate and terrorize the countryside.  None of the units are
+nuclear.
+
+I will explain the rest after I give you the stats:
+
+Ogre Mark I
+Movement Type:		Multitracked		
+Tonnage:		155 Tons		155
+Cruise Speed:		3
+Flank Speed:		5
+Engine:						30.5
+Control:		Robotic			15.5
+Heat Sinks:		24			9
+Internal Structure:				16
+Armor factor:		270			15
+			54 per facing and turret
+
+Weapons and ammo
+Main Battery					30
+Medium Lasers (x8)				8
+Machine Guns (x4)				2
+Ammo (MB) 20					4
+Ammo (MG) 200					1
+
+Omniturret:					8.5
+Enviro Sealing:					15.5
+Combat Value:		11,260
+Tread Units		18
+Treads per MP:		9
+
+Ogre Mark II
+Movement Type:		Multitracked
+Tonnage:		315 Tons		315
+Cruise Speed:		3
+Flank Speed:		5	
+Engine:						65
+Control:		Robotic			31.5
+Heat Sinks:		36			15
+Internal Structure:				32
+Armor factor:		835			41.5
+			167 per side
+
+Weapons and Ammo
+Main Battery					30
+Gauss Rifles (x2)				30
+Medium Lasers (x12)				12
+Machine Guns (x6)				3
+Ammo (MB) 20					4
+Ammo (Gauss) 32					4
+Ammo (MG) 200					1
+
+OmniTurret:					14.5
+Enviro Sealing:					31.5
+CV			25,116
+Tread Units:		30
+Treads per MP:		10
+
+Ogre Mark III
+Movement Type:		Multitracked
+Tonnage:		625 Tons		625
+Cruise Speed:		3
+Flank Speed:		5
+Engine:						122
+Control:		Robotic			62.5
+Heat Sinks:		48			17
+Internal Stucture:				63
+Armor Factor:		1185			66
+			237 per side and turret
+
+Weapons and Ammo
+White Shark Missile (x2)			80
+Main Battery 					30
+Gauss Rifles (x4)				60
+Medium Lasers (x16)				16
+Machine Guns (x8)				4
+Ammo (MB) 50					10
+(^^Scratch that)
+Ammo (MB) 30					6
+Ammo (Gauss) 72					9
+Ammo (MG) 500					2.5
+
+Omni Turret					24.5
+Enviro Sealing					62.5
+CV:			69,007
+Tread Units:		60
+Treads per MP:		20
+
+Ogre Mark V
+Movement Type:		Multitracked
+Tonnage:		1250 Tons		1250
+Cruise Speed:		3
+Flank speed:		5
+Engine:						244
+Control:		Robotic			125
+Heat Sinks:		72			32
+Internal Stucture:				125
+Armor Factor:		1790			100
+			358 per side or turret
+
+Weapons and Ammo
+White Shark Missile (x6)			240
+Main Battery (x2)				60
+Gauss Rifles (x6)				90
+Medium Lasers (x24)				24
+Machine Guns (x12)				36
+
+Omniturret:					43
+Enviro Sealing:					125
+CV:			198,261
+Tread Units:		45
+Treads per MP:		15
+
+Ogre Mark 
+Movement Type:		Multitracked
+Tonnage:		2500
+Cruise Speed:		3
+Flank Speed:		5
+Engine:						487.5
+Control:		Robotic			250
+Heat Sinks:		96			35
+Internal Structure:				250
+Armor Factor:		6370			355.5
+			1274 per side and turret
+
+(BTW this is the Ogre Mark VI, the very scary one)
+Weapons and Ammo
+Main Batteries (x3)				90
+White Sharks (x20)				800
+Gauss Rifles (x8)				120
+Medium Lasers (x32)				32
+Machine Guns (x16)				8
+Ammo (total tons)				72
+
+Omniturret					83
+Enviro sealing					250
+CV			505,163
+Tread Units:		72
+Treads per MP:		24
+
+If you have the 2750 you will know what the White Shark missile is.  The Ogre 
+can only fire one missile per round.  According to the orbital bombardment rules
+any naval weapon is an area effect weapon so it does 50/30/10 damage at base hex
+one hex away and two hexes away.  The main battery is a modified Long Tom/NAC
+unit modified for direct firing.  It has the stats:
+
+		Damage		Short	Medium	Long	Tons	Ammo
+Main Battery	20/10		1-8	9-16	17-28	30	5
+
+It hits an area like a Long Tom.
+
+The enviro sealing allows the ogre to move along the bottom of water ways like
+in the introductory story to the game.  
+The omniturret allows the unit to fire any of its weapons in any direction.
+It uses a dropship's engine which is too bulky for a ground or aerospace unit.
+
+Hit location chart
+
+Roll
+2	Armor (critical)
+3-4	Armor (lose 1d6 tread units)
+5-9	Armor
+10	Turret armor
+11-12	Turret armor (critical)
+
+Critical hit chart
+1	Missile destroyed
+2 	Main Battery destroyed
+3	Gauss Rifle destroyed
+4	Medium Laser destroyed
+5	Machine Gun destroyed
+6 	Medium Laser destroyed
+
+I used the Machine Gun for its anti-infantry capabilities and the medium laser
+for its anti-elemental capabilities.  For you purist out there just replace
+them all with an equal tonnage of machine guns (or pretend it is a ballistic
+weapons that just happens to have all the stats of a medium laser and 50 ammo
+and strip out all extra heat sinks [the ones that have weight]).
+	Tread Units indicate the mobility of the unit.  If the character loses
+a number of treads equal to its treads per MP stat it loses one MP.  Losing
+them all makes it immobile.
+	To target a specific critical hit location add +4 to hit and roll, if
+the roll is 2,3,4,11,12 that critical location is destroyed.  This also applies
+to treads except roll 1d6 for treads destroyed.
+	Any questions just ask me, enjoy!
+
+Sammy Grimes
+
+
+

@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_sl_depot_v3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_sl_depot_v3_zip_20261218.zip
+TITLE: c_s_sl_depot_v3.zip
+
+ZIP archive with 2 entries:
+  SL_Depot_v3.dpk (238545 bytes)
+  Faliconi.txt (1896 bytes)
+
+--- Preview: Faliconi.txt ---
+Star League Supply Depot
+J-dog Teenwolf Bentley Hole
+jab0655@rit.edu
+
+Objectives
+Primary:
+
+1) Destroy the AirBase Control Structures
+    a) Mission Control
+    b) Air Control Tower
+    c) Headquarters Building
+
+2) Protect the Turret Control
+
+Secondary:
+
+3) Find and Capture the Sensor Control
+
+    This is the world of Faliconi.  During our return to the Inner Sphere we discovered this planet on the boarder between Clan Smoke Jaguar's invasion corridor and ours.  We discovered that this planet was once used by the great SLDF as a depot world in the periphery.  We will take control of this place of purity for Clan Wolf.  Unfortunately Smoke Jaguar forces arrived first.     
+    We have the resources to take this world, but only one Union Dropship to bring your Binary to planet.  We have dropped artillery into the SJ airfield in the South.  Now destroy the support buildings.  We were unable to prevent the SJ from taking the SLDF main base.  This base and its supporting bases are to be avoided.  We also need you to take control of the smaller, newer post-Star League era base to the West and hold it.  Lastly, if you can find and capture the Sensor Control it would greatly help our cause on planet.
+
+small artillery: 0
+large artillery: 0
+sensor probes: 0
+camera drones: 0
+RP: 1,250,000
+Weight Limit: 750
+Time Limit: 23 min
+Tech base: Clan
+Tile set: Cermak
+Hacks: oh yea
+
+This is my second map.  Hopefully this map presents a slightly tougher mission than my first map, "Kaifeng."  The time limit is to spur you on, as the longer you wait the more enemy mechs will be waiting for you when you get to the west base.  This is the Third incarnation of this map as I had huge problems with the map file becoming unreadible even before I began adding hacks. Hopefully this map is enjoyable and hard at the same time.\par
+tab J-dog Teenwolf Bentley Hole
+
+ 

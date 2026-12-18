@@ -1,0 +1,31 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_laststand_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_laststand_v1_zip_20261218.zip
+TITLE: pa_s_laststand_v1.zip
+
+ZIP archive with 2 entries:
+  Laststand.dpk (167221 bytes)
+  Laststand.txt (606 bytes)
+
+--- Preview: Laststand.txt ---
+Author TWolf
+
+Email address Mak913@aol.com
+
+Mission title laststand
+
+Mission description.  Based losely on the last mission of Mechwarrior 2 mercs you must defend the Imperial city on Luthien from the Smoke Jaguers.  you have to prtect the 2 main pwer generatiors and destory all smoke Jaguars.
+
+planet  Port Aurthor
+
+Primary mission odjective defend power and destory all smoke Jaguars
+
+Mission settings  small artillery 3
+		  sensor probse 0
+		  time limit 10 min
+		  Large artillery 0
+		  R.P.  1000000
+		  drop wieght 650
+		  tech I.S.
+
+Author comments  This is a very hard mission.

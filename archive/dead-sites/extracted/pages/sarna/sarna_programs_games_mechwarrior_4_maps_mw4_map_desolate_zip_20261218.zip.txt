@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/maps/mw4_map_desolate.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_maps_mw4_map_desolate_zip_20261218.zip
+TITLE: mw4_map_desolate.zip
+
+ZIP archive with 3 entries:
+  Desolate.tga (38185 bytes)
+  Desolate.nfo (769 bytes)
+  Desolate.mw4 (110855 bytes)

@@ -1,0 +1,98 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/tro_3060_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_tro_3060_errata_zip_20261218.zip
+TITLE: tro_3060_errata.zip
+
+ZIP archive with 1 entries:
+  tro_3060_errata.txt (2138 bytes)
+
+--- Preview: tro_3060_errata.txt ---
+Technical Readout 3060 
+ 
+ERRATA 2.0
+
+Compiled Errata for the First, Second, Third and Fourth printings as of 10/1/00
+
+*Mantis Light Attack VTOL (p. 11)
+Replace the following game stats:
+
+Battle Value: 546
+Engine: 70 3
+
+Add the following equipment:
+
+Beagle Active Probe Body 1.5
+Guardian ECM Suite Body 1.5
+
+*Gladius Medium Tank (pp. 20-21)
+Change the vehicles name to "Gladius Medium Hover Tank."
+
+*Schiltron (p. 29)
+Under Alternate Configuration A, the Location of both MRM 10s should be "Turret."
+
+*Schiltron (p. 29)
+Under Alternate Configuration A, the Location of both MRM 10s should be "Turret."
+
+*Demolisher II Heavy Tank (p. 31)
+The Armor Value should be: 
+
+60
+50/50
+40
+60 
+
+
+*Epona Pursuit Tank (p. 55)
+'Omni' button on the bottom left hand corner should be highlighted.
+
+*GRM-01A Garm (p. 83)
+The critical slot for "Ammo (LRM) 12" should be "1" not "2."
+
+*SNT-04 Sentry (p. 87)
+The Battle Value, should be 961.
+
+*CBR-02 Cobra (p. 93)
+The Armor Value should be: 
+
+9
+16
+5
+15
+4
+11
+13 
+
+
+
+*BKW-7R Black Watch (p. 121)
+The Armor Value should be: 
+
+9
+37
+12
+26
+10
+24
+31 
+
+
+ProtoMechs (pp. 190-191)
+
+*Add the following sentence to the end of the first paragraph under ProtoMech Rules, "ProtoMechs are Level 2 units."
+
+*Under Missile Launchers, the sentence reads, "When firing missiles from launchers of non-standard size (such as an SRM-5 or LRM-7)..." 
+Cut the words "SRM-5 or."
+
+*ProtoMech Missile Weapons BV (p. 19,)
+Under the ProtoMech Missile Weapons BV Table, the Item BV and Ammo BV (per ton) values for the SRM 5 should be "47" and "6," respectively.
+
+*ProtoMech Record Sheets (pp. 204-205)
+Cut the "+1 to Hit" and "Main Gun Destroyed" along with the two 'boxes' from the 'Main Gun' row on every Hit Locations and Critical Hits table.
+
+*BattleForce 2
+The BattleForce 2 stats on several units were incorrect. The BattleTech Record Sheets: 3060 (stock # 1708), includes a complete BattleForce 2 stats list of all the units in that book. You can look in that volume for the correct stats. 
+
+* denotes corrections made in the 3rd printing.
+
+ 
+

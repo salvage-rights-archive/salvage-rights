@@ -1,0 +1,11 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/coastal-terrain.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_coastal_terrain_zip_20261218.zip
+TITLE: coastal-terrain.zip
+
+ZIP archive with 5 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/mektek_coastal.dep (34228 bytes)
+  resource/maps/mektek_coastal.mw4 (20307744 bytes)
+  resource/ (0 bytes)

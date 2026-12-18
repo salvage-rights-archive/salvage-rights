@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/large_warship_damage.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_large_warship_damage_zip_20261218.zip
+TITLE: large_warship_damage.zip
+
+ZIP archive with 1 entries:
+  large_warship_damage.txt (2822 bytes)
+
+--- Preview: large_warship_damage.txt ---
+Die #1 |        1  to  3        |         4  to  6        | 
+       |--------------------------------------------------|
+Die #2 | 1   2   3   4   5   6  | 1   2   3   4   5   6   | 
+Hit #  |--------------------------------------------------|
+    1  | DC    | NL     |      DC       |   T   |   DC    | 
+       |_______|________|_______________|_______|_________|
+    2  | FL W  | N W    | FR W  | AL W  |  A W  | AR W    |
+       |_______|________|_______|_______|_______|_________|
+    3  | FL C- | N C -  | FR C- | AL C- | A C-  | AR C-   |
+       |__W____|___W____|____W__|___W___|___W___|____W____|
+    4  | FL C- | N C -  | FR C- | AL C- | A C-  | AR C-   |
+       |__W____|__W_____|___W___|__W____|__W____|____W____|
+    5  |L B C W| Radar  |R B C W|L B C W| JS A  |R B C W  |
+       |_______|________|_______|_______|_______|_________|
+    6  |COM| Shiedling      |OBS| L Thr | JS A  | R Thr   |
+       |___|________________|___|_______|_______|_________|
+    7  |COM| Main Bridge    |OBS| L Thr | Nav   | R Thr   |
+       |___|________________|___|_______|_______|_________|
+    8  |   Bay Door     |  Bay Door     |  Bay Door       |
+       |________________|_______________|_________________|
+    9  |   Bay # 1      |  Bay # 2      |  Bay # 3        |
+       |________________|_______________|_________________|
+    10 | Crew Quarters  |Comp Cr| Grav # 1  | Grav # 2    |
+       |________________|_______|___________|_____________|
+    11 | Crew Quarters  |Comp Cr| Rec.  | Crew Quarters   |
+       |________________|_______|_______|_________________|
+    12 |      CIC       |Comp Cr|Aux Br.| Crew Quarters   |
+       |________________|_______|_______|_________________|
+    13 |  Eng. | ESC Sys|Comp Cr|Aux Br.| Aux Computer    |
+       |_______|________|_______|_______|_________________|
+    14 |                  Heluim Tank                     |
+       |__________________________________________________|
+    15 |                  Heluim Tank                     |
+       |__________________________________________________|
+    16 | Fusion Plant   |Fld Int|Dr Coil|R Mass | Life Sup|
+       |___Damaged______|_______|_______|_______|_________|
+    17 | Fusion Plant   |Fld Int|Dr Coil|R Mass | Life Sup|
+       |___Damaged______|_______|_______|_______|_________|
+    18 | Fusion Plant   |Dr Cont|Charge |L. Bat |Transit  |
+       |___Damaged______|_______|_______|_______|_________|
+    19 | Fusion Plant   |Dr Cont|Charge |L. Bat |Transit  |
+       |___Damaged______|_______|_______|_______|_________|
+    20 | Fusion Plant   |KF Drive Destr.|Hull   |Drive    |
+       |___Destroyed____|_______________|Coll.__|___Dest__|
+    21 |              Ship      Destroyed                 |
+       |__________________________________________________|
+       
+  
+

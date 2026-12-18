@@ -1,0 +1,85 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/ca.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_ca_pdf_20261218.pdf
+TITLE: ca.pdf
+
+Vessel Data
+
+                                                                             Type: ____________________ Tonnage:_________
+
+                                                                             Affiliation: __________
+
+CONVENTIONAL AIRCRAFT RECORD SHEET                                           Thrust:                  Technology Base :
+
+                                                                             Safe Thrust: ______             Clan
+
+ARMOR DIAGRAM                   Nose Damage                                  Maximum Thrust: ______          Inner Sphere
+                         Threshold (Total Armor)
+                                                                             Weapons and Equipment Inventory
+                                      ___ (___)
+
+                                                                             Type        Loc. Heat SRV MRV LRV ERV
+
+                                                                                                              (1-6) (7-12) (13-20) (21-25)
+
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+                                                                             __________ ____ ____ ____ ____  ____ ____
+
+    Left Wing Damage                                   Right Wing Damage     Total Heat Sinks: 0
+Threshold (Total Armor)                             Threshold (Total Armor)
+
+             ___ (___)                                           ___ (___)
+
+                             Critical Damage                                              Pilot Data
+
+                         Avionics +1 +2 +5                                   Name: _________________________________________
+
+                         Cargo                                               Gunnery Skill: ____      Piloting Skill: ____
+
+                         Engine 2 4 D                                        Hits Taken           123456
+
+                         FCS   +2 +4 D                                       Consciousness # 3 5 7 10 11 Dead
+
+                         Gear  +5                                            Modifier             +1 +2 +3 +4 +5 Dead
+
+                         Life Support +2
+
+                         Sensors +1 +2 +5
+
+                         Thrusters:
+                             Left +1 +2 +3 D
+
+                             Right +1 +2 +3 D
+                         Structural Integrity: ___
+
+                         Aft Damage Threshhold
+                                   (Total Armor)
+                                      ___ (___)
+
+BV: _______
+Cost: _____
+
+Bomb Load
+
+Velocity Record        1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+   Turn #
+   Thrust
+   Velocity
+   Effective Velocity
+   Altitude
+   Fuel
+
+                         Version 0.8a - Copyright 2001 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.

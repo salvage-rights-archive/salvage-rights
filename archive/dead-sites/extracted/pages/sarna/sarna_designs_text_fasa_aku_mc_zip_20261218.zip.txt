@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/aku-mc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_aku_mc_zip_20261218.zip
+TITLE: aku-mc.zip
+
+ZIP archive with 1 entries:
+  aku-mc.txt (1405 bytes)
+
+--- Preview: aku-mc.txt ---
+AKU-MC Akuma   [Solaris VII]     55 tons
+
+Equipment                          Mass
+Internal Structure:    Endo        2.75
+Engine:                275         15.5
+   Walking MP: 5
+   Running MP: 8
+   Jumping MP: 5
+Heat Sinks:          10 [20]        0
+Gyro:                               3
+Cockpit:                            3
+Armor Factor:          176          11
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       18        23
+Center Torso (rear)          10
+R/L Torso          13        18
+R/L Torso (rear)             8
+R/L Arm            9         18
+R/L Leg            13        23
+
+Weapons and AmmoLocationCritical  Tonnage
+Large Pulse Laser  RT      2        7
+Small Pulse Laser  RT      1        1
+Ammo (MG) 400      RT      2        2
+CASE               RT      1       0.5
+Guardian ECM       H       1       1.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+MG                 LT      1       0.5
+  
+  Cost & CV
+            Cost:  5,110,169 C-bills
+            Combat Value:  3295
+

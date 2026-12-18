@@ -1,0 +1,284 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/field_manual_mercenaries_revised/fm_mercs_rev_recordsheets_1-3.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_field_manual_mercenaries_revised_fm_mercs_1f2a15_20261218.pdf
+TITLE: fm_mercs_rev_recordsheets_1-3.pdf
+
+ALTERNATE MERCENARY FORCE
+                CREATION WORKSHEET 1
+
+STEP 1: DETERMINE STARTING VALUES
+
+STAGE 1: IDENTIFY COMMANDER
+Check all that apply and add the listed bonuses. Note Tour of Duty repeat multipliers (CBT:RPG Life Path/Fast Generation Experience
+Bonuses) apply to all modifiers gained per Tour of Duty repeat (maximum of 3 passes). Note columns marked by an asterisk (*) indi-
+cate CBT stats for fast-generated commanders only, and do not apply to those created via CBT:RPG rules.
+
+LIFE PATH/ORIGIN BONUSES              Base    Base P/G                                                Category Modifiers
+                                      Age*       TNs*
+Highest Training                                  7/6                              Warriors  Support  Experience Equipment       Tech Level
+      Family Trained (Nobility)        18         6/5                                +0.08     +0.05                                   0
+      Academy/Clan Dropout             18         5/4                                   0        0    0                   +0.05        0
+      Academy/Clan Graduate            20         4/4                                +0.05       0                                     0
+      Academy Graduate w/ OCS          22         4/3                                +0.10       0    -0.05               0            0
+      Clan Graduate w/2+ Kills         20                                               0        0
+                                                                                                      0                   0         +0.05
+
+                                                                                                      +0.05               0
+
+                                                                                                      0                   0
+
+                                      Base    Base P/G                                                Category Modifiers
+                                      Age*       TNs*
+Commander's Origins                   -2 yrs     -1/-1                             Warriors  Support Experience Equipment        Tech Level
+      Clan Origins                    +1 yr      +1/0                                -0.15                                          +0.10
+      Periphery Origins                                                              +0.15   -0.15    +0.05               -0.08      -0.10
+
+                                                                                             +0.10    0                   -0.03
+
+                                      Base    Base P/G                                                Category Modifiers
+                                      Age*       TNs*
+Combat Experience                     +4 yrs     -1/-1                             Warriors  Support  Experience Equipment       Tech Level
+      Covert Ops (x 1) (x 2)          +2 yrs     -0/-0                               +0.03     +0.03                                +0.05
+      Paramilitary Service            +2 yrs     -0/-0                               +0.05     +0.03  +0.10               -0.10        0
+      Training Battalion              +2 yrs     -1/-1                               +0.05       0                                     0
+      Tour of Duty (x 1) (x 2) (x 3)                                                 +0.05     +0.05  +0.05               0         +0.05
+
+                                                                                                      +0.05               +0.05
+
+                                                                                                      +0.05               0
+
+                                                                                                      Category Modifiers
+
+Attribute/Trait/Skill                                                              Warriors  Support  Experience Equipment       Tech Level
+      Bad Reputation                                                                 -0.13     -0.10                                   0
+      Brave                                                                          +0.05    +0.05   0                   0            0
+      Combat Paralysis                                                                  0        0                                     0
+      Combat Sense                                                                      0        0    +0.05               0            0
+      Contact or Well-Connected                                                         0      +0.05
+      Enemy                                                                             0      -0.10  -0.10               0         +0.05
+      Good Reputation                                                                +0.08     +0.08                                   0
+      Land Grant, Property, or Wealth                                                   0      +0.08  +0.10               0            0
+      Madness                                                                        -0.10     -0.15
+      Timid                                                                             0        0    0                   +0.08     +0.05
+      Title                                                                             0     +0.05                                    0
+      Unlucky                                                                        -0.13     -0.10  0                   0            0
+      SOC or CHA 3 or less                                                              0      -0.10                                   0
+      SOC or CHA 7 or more                                                              0      +0.10  0                   0
+      Administration Skill (+3 or higher)                                               0      +0.08                                 -0.05
+      Leadership Skill (+3 or higher)                                                +0.05       0    0                   +0.13        0
+      Negotiation Skill (+3 or higher)                                                  0      +0.05                                   0
+      Scrounge Skill (+3 or higher)                                                     0      +0.05  0                   0            0
+                                                                                                                                       0
+                                                                                                      -0.05               0            0
+
+                                                                                                      0                   +0.08     +0.05
+
+                                                                                                      -0.10               -0.03
+
+                                                                                                      -0.05               0
+
+                                                                                                      +0.05               0
+
+                                                                                                      0                   +0.03
+
+                                                                                                      0                   0
+
+                                                                                                      0                   +0.03
+
+                                                                                                      0                   +0.03
+
+TOTALS
+
+COMMANDER'S INFORMATION
+
+RANK/NAME:                                                                                    ROLE:
+                                                                                   Leadership: +
+CO'S FINAL AGE:          years Tactics: +                                                             Administration: +
+                                                                                     Scrounge: +          Negotiation: +
+CO'S CBT P/G SCORES: /                     Strategy: +
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.
+
+
+ALTERNATE MERCENARY FORCE
+        CREATION WORKSHEET 2
+
+STAGE 2: IDENTIFY HIRING HALL
+Check the appropriate Hiring Hall used (if any), and add its modifiers to the totals from the commander's Life Path/Origins. Note that
+only one Hall is used during the point-based creation process.
+
+HIRING HALL MODIFIERS TABLE                                                                            Category Modifiers
+
+      Hiring Hall World (Location)                                                 Warriors  Support          Experience Equipment       Tech Level
+      Antallos/Port Krin (Periphery)                                                 +0.15     -0.05                                         -0.10
+      Arc-Royal (Lyran Alliance)                                                     +0.15     +0.15            -0.10        +0.05          +0.05
+      Astrokaszy (Periphery)                                                         +0.25     +0.05                                         -0.05
+      Fletcher (Chaos March)                                                         +0.10     +0.05            +0.10        -0.13           -0.05
+      Galatea (Lyran Alliance)                                                       +0.15       0                                           -0.05
+      Herotitus (Periphery)                                                          +0.20     +0.15            -0.05        -0.05           -0.05
+      Northwind (Chaos March)                                                        +0.10     +0.05                                        +0.05
+      Outreach (Chaos March)                                                         +0.25     +0.05            -0.05        +0.10          +0.10
+      Solaris VII (Lyran Alliance)                                                   +0.15     +0.15                                         -0.05
+      Westerhand (Capellan Confederation)                                            +0.10       0              0            +0.03           -0.05
+
+                                                                                                                0            +0.03
+
+                                                                                                                +0.05        -0.03
+
+                                                                                                                +0.10        -0.08
+
+                                                                                                                +0.05        -0.10
+
+                                                                                                                -0.05        -0.05
+
+FINAL TOTALS
+
+STAGE 3: DETERMINE FINAL
+STARTING CATEGORY POINT VALUES
+Check the appropriate force size desired and multiply by the quantity (if other than 1). Then multiply the number for each category by
+one plus the final total modifiers for that category to determine the unit initial category points.
+
+BASE INITIAL CATEGORY POINTS TABLE                                                                     Base Category Points
+
+Base Force Size                            Quantity                                Warriors  Support Experience Equipment                Tech Level
+      Lance                                                                             6                                                      4
+      Company                                                                          22    8                  4            36                16
+      Battalion                                                                        70                                                      70
+      Regiment                                                                               29                 16           176
+                                                                                      214                                                     250
+                                                                                             93                 70           630
+
+                                                                                             285                250          2350
+
+TOTAL (Base Category x Quantity, per Category):
+TOTAL MODIFIER (per Category):
+FINAL TOTAL (Category Total x [Total Modifier + 1]):
+
+STEP 2: SELECT PERSONNEL AND EXPERIENCE LEVELS
+
+Note the quantity and point costs for all warrior and support personnel, by personnel type. Note any point deficits or remainders after
+spending by subtracting the final cost in personnel and experience purchases from their respective final category point pool totals.
+
+PERSONNEL
+
+                   Warriors                                                                                     Support Personnel
+
+Quantity Warrior Type     Point Cost       Final Cost                                        Quantity  Support Type Point Cost           Final Cost
+
+Same                       x 2 =                                                                       Tech/Mechanic       x 2 =
+
+Complementary              x 3 =                                                                       Medical             x 2 =
+
+Distant                    x 4 =                                                                       Administrative      x 1 =
+
+FINAL COST                   (Warriors):                                                                                     (Support):
+CATEGORY TOTAL               (Warriors):                                                                                     (Support):
+DEFICIT/REMAINDER            (Warriors):                                                                                     (Support):
+
+EXPERIENCE
+
+                   Warriors                                                                                     Support Personnel
+
+Quantity Experience TN*      Point Cost    Final Cost                                        Quantity  Experience TN Point Cost          Final Cost
+                                 x 4 =
+Elite                  5         x 2 =                                                                 Elite           5     x 4 =
+                                 x 0 =
+Veteran                7        x -2 =                                                                 Veteran         6     x 2 =
+                                x -3 =
+Regular                9                                                                               Regular         7     x 0 =
+
+Green                  11                                                                              Green           9     x -2 =
+
+"Ultra-Green" 15                                                                                       "Ultra-Green" 10      x -3 =
+
+FINAL COST                   (Warriors):                                                                                     (Support):
+CATEGORY TOTAL               (Warriors):                                                                                     (Support):
+DEFICIT/REMAINDER            (Warriors):                                                                                     (Support):
+
+* TN for Warriors represents the combination of Gunnery and Piloting base skills. For units that do not use Piloting skill in normal CBT
+gameplay, subtract 4 from the listed TN.
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.
+
+
+ALTERNATE MERCENARY FORCE
+        CREATION WORKSHEET 3
+
+STEP 3: SELECT EQUIPMENT AND TECHNOLOGY LEVELS
+Note the quantity and point costs for all equipment, matched to the appropriate personnel types chosen above. Note any point deficits
+or remainders after spending by subtracting the final cost in equipment and technology purchases from their respective final category
+point pool totals.
+
+EQUIPMENT                                                                          Quantity and Point Value
+Unit Type
+                        [Light]                 [Medium]                                 [Heavy]      [Assault*] [Super-Heavy*]                Final Cost
+                                                                                                                                            =
+BattleMech                                x8 +  x16 +                                    x21 +               x26                            =
+                                                                                                                                            =
+Aircraft, Conventional                    x5 +  x10 +                                    x15 +                                  x(tons/5)   =
+                                                                                                                                            =
+Aerospace Fighter                         x6 +  x12 +                                    x18 +               x35 +              x(tons/5)   =
+                                                                                                                                            =
+Conventional Vehicle                      x4 +                                     x8 +  x12 +               x14 +              x(tons/5)   =
+                                                                                                                                            =
+VTOL/Airship                              x4 +                                     x8 +                                         x(tons/5)   =
+                                                                                                                                            =
+Artillery Unit                            x3 +                                     x6 +  x10 +               x12
+
+Naval Vessel (Water)                      x2 +                                     x4 +  x6 +                x7 +               x(tons/50)
+
+Battle Armor Squad                        x3 +                                     x3 +  x4 +                x4
+
+Conventional Infantry Squad (Foot)              x1 + (Motor)                             x2 + (Jump)         x2 + (Anti-'Mech)   x2
+
+DropShip, any Class                                                                                   Total Tonnage:             /50
+
+JumpShip, any Class                                                                                   Total Tonnage:            /500
+
+                                                                                                        FINAL EQUIPMENT POINT COST
+                                                                                                         EQUIPMENT CATEGORY TOTAL
+
+                                                                                                            DEFICIT/REMAINDER POINTS
+
+* Note that Assault Aerospace Fighters reflect "small craft" designs weighing 100-200 tons. Super-Heavy units are those Support
+Vehicles which exceed the normal weight ranges for each vehicle class given in BMR and AT2.
+
+TECHNOLOGY
+
+                                                Technology Level and Point Values
+
+                                                Level 2+                                 Level 2+
+
+Unit Type                  Level 1              (Std Engine) (Non-Std Engine)                                Omni           Clan               Final Cost
+BattleMech                          x0 +                                                                                          x4        =
+Aircraft, Conventional              x0 +        x2 +                                     x3 +                     x2 +            x1        =
+Aerospace Fighter                   x0 +                                                                                          x3        =
+Conventional Vehicle                x0 +        x1 +                                                                              x2        =
+VTOL/Airship                        x0 +                                                                                          x2        =
+Artillery Unit                      x0 +        x2 +                                     x3 +                     x2 +            x2        =
+Naval Vessel (Water)                x0 +                                                                                          x2        =
+Battle Armor Squad                              x2 +                                     x3 +                     x1 +            x3        =
+DropShip, Any Class     (L2 IS)                                                                                                             =
+JumpShip, Any Class     (L1 IS)                 x2 +                                     x3 +                     x1 +    tons/100          =
+                        (L1 IS)                                                                                         tons/1,000
+                                                x2 +                                     x3 +                     x2 +
+
+                                                x2 +                                     x3 +                     x1 +
+
+                                                x0 +                                                  (L2 Clan)
+
+                                                x0 + (L2 IS)                             tons/200 + (L2 Clan)
+
+                                                x0 + (L2 IS)                             tons/2,000 + (L2 Clan)
+
+                                                                                                                                     FINAL COST
+                                                                                                                            CATEGORY TOTAL
+                                                                                                                        DEFICIT/REMAINDER
+
+Determining and Assigning Equipment
+Use the SR 3070 (Mercenary Force Roster) to enter the names, types, tech, and experience levels of all units generated, using either
+the random tables or player's choice within the established quantities, tech levels, and weight classes of all units determined above to
+fill in details. Consult the text for maintenance costs, types, and values per unit. Note: War Chest value based on Final value of all
+Deficit/Remainder points added together as described under Finishing Touches (p. 89).
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.

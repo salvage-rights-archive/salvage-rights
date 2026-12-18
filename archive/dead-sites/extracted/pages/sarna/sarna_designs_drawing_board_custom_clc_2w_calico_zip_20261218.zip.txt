@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/designs/drawing_board/custom/clc-2w_calico.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_drawing_board_custom_clc_2w_calico_zip_20261218.zip
+TITLE: clc-2w_calico.zip
+
+ZIP archive with 2 entries:
+  clc-2w_calico.dbm (3261 bytes)
+  clc-2w_calico.hst (2519 bytes)

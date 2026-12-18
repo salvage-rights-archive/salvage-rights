@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/programs/mcg_twdscsme.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_programs_mcg_twdscsme_zip_20261218.zip
+TITLE: mcg_twdscsme.zip
+
+ZIP archive with 2 entries:
+  TedIds.csv (53126 bytes)
+  TWDSCSME.doc (9728 bytes)

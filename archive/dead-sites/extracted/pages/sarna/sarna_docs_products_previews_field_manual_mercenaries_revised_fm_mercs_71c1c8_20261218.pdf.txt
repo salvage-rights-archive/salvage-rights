@@ -1,0 +1,325 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/field_manual_mercenaries_revised/fm_mercs_rev_running_153-156.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_field_manual_mercenaries_revised_fm_mercs_71c1c8_20261218.pdf
+TITLE: fm_mercs_rev_running_153-156.pdf
+
+FIELD MANUAL: MERCENARIES
+
+         RUNNING A
+MERCENARY FORCE
+
+      Creating a mercenary command takes a profes-          DRAGOONS RATING                    CALCULATION        TABLE
+sional soldier only halfway to independence. Once a         Average Experience Rating                  Value
+force has been formed and its mettle first tested on the    Green                                      +5
+field of battle, a long journey begins toward the twin      Regular                                    +10
+goals of survival and profit. Honor and glory fall by the   Veteran                                    +20
+wayside on the battlefield--these are luxuries only the     Elite                                      +40
+best forces can afford.
+                                                            Commander Rating                   Value
+      This section sketches out the basic considerations    Positive Trait (each)              +1
+of running a mercenary force. Mercenary Rating pro-         Negative Trait (each)              -1
+vides guidelines for generating an official force rating,   Leadership Skill                   As skill bonus
+while Contract Offers and Contract Negotiations list        Negotiations Skill                 As skill bonus
+rules for generating and negotiating contracts.             Strategy Skill                     As skill bonus
+Missions explains such considerations as contract           Tactics Skill                      As skill bonus
+advances, preparations and transportation rates, and
+Maintenance and Logistics provides rules for maintain-      Combat Record*                     Value
+ing the combat readiness of the force's machines            Each Successful Mission            +5
+between contracts. Battle offers rules for generating       Each Partially Successful Mission  0
+force-wide game advantages, specializations and other       Each Failed Mission                -10
+developments that help a force improve over time, while     Each Contract Breach               -25
+Failures and Breaches outlines the penalties of coming
+up short.
+
+MERCENARY RATING                                            Transportation Rating              Value
+                                                            DropShip Capacity                  +5 per each 10% over 50%
+      Most mercenary forces and MRBC-approved hiring        JumpShip                           +10
+halls use the Dragoons Rating to indicate a mercenary       WarShip (w/ no DropShip capacity)  +20
+command's state of readiness, as well as its ability to     WarShip (w/ DropShip capacity)     +30
+respond to different situations. The rating system origi-   Vessel is Auxiliary Unit           Multiply value by 0.5
+nated by Wolf's Dragoons when Outreach became
+known as the Mercenary's World remains the most pop-        Technology Rating                  Value
+ular system used by employers when seeking a force          Level 1 Technology                 --
+worthy of their needs. Though some existing forces are      Level 2 Technology                 +5 per each 10% over 30%
+rated according to other systems, many systems use
+similar enough concepts to produce essentially the          Support Rating                     Value
+same result.                                                Technical Support                  +5 per each 10% over 60%
+                                                            Medical Support                    +2 per each 5% over 75%
+      The following paragraphs explain how to determine     Administrative Support             +1 per each 10% over 60%
+a mercenary command's initial Dragoons Rating and
+update it during the force's career.
+
+FINDING THE RATING                                          Financial Rating                   Value
+      Dragoons Ratings are calculated by adding up a        Mercenary Command in debt          -10 per full year
+
+force's numerical quality, command, combat record,          * For any covert missions, multiply the value of the mission outcome
+transportation, technology and support ratings. The         by 0.5, rounding up.
+sum of all these components (recalculated every time         Full percentages only; Round fractions down; Maximum 100%
+the force returns from a mission) provides a state-of-the-  Count Clan percentages double.
+command overview of all these factors.
+
+To find the value of each of these ratings, consult
+
+the Dragoons Rating Calculation Table below and add                 calculated separately. Count any auxiliary units (DropShips and
+all results that apply to the mercenary force. Any sub-forces       JumpShips not owned directly by the mercenary command) at
+within a command that operate independently (such as an indi-       half value.
+vidual regiment within a multi-regimental command) should be
+
+                                                               153
+
+
+                           RUNNING A MERCENARY FORCE
+
+Average Experience Rating                                                  To successfully complete a mission, a mercenary force must
+
+Players can find a force's Average Experience Rating (AER) by achieve all the primary objectives defined in the mission contract.
+
+using the system for computing the experience rating of its main If the force achieves none of the primary objectives, the mission
+
+body of troops for its War Chest multiplier (see War Chest, p. 151). has failed. If the force achieves some--but not all--of the prima-
+
+Note, however, that all combat units are calculated for this rating, ry objectives, the mission is considered a partial success and
+
+including any DropShips and WarShips, regardless of whether or not does not affect the Combat Record Rating. Secondary mission
+
+they are auxiliary units (not owned by the mercenary command). objectives also do not affect the CRR.
+
+JumpShips, even if armed, are not counted as combat units.                 Typically, only the Mercenary Review and Bonding
+
+The final average experience rating adds 5 points to a force's Commission (in most games, the gamemaster) can determine if
+
+Dragoons Rating for Green, 10 for Regular, 20 for Veteran and 40 a force has committed a breach of contract. If playing without a
+
+for Elite.                                                                 gamemaster, the players involved should select a neutral judge or
+
+                                                                           panel of judges to decide the matter, present their cases to the
+
+Command Rating                                                             judge or panel and then abide by the judge's decision. In either
+
+To determine the force's Command Rating, simply add up the case, when resolving a contract breach, consult the rules under
+
+commander's Leadership, Tactics, Strategy and Negotiation skill Mission Failures and Contract Breaches, p. 179.
+
+levels. Then add 1 point for each positive trait featured at least         Every completed non-garrison/non-retainer contract, or
+
+once in the commander's character and subtract 1 point for each every three years of uneventful garrison duty/retainer contract,
+
+negative trait. For purposes of this                                       counts as a single completed mission, worth 5 points in the
+
+calculation, positive traits are: Brave,                                          Dragoons Rating system regardless of
+
+Combat Sense, Contact, Good                       LEVEL ONE                       how long the contract actually runs. If a
+Reputation, Land Grant, Title,            EQUIPMENT TABLE                         contract covers several missions, treat
+Wealth, Well-Connected or a 7+ in                                                 each mission separately for purposes of
+
+SOC or CHA. Negative traits are:          AC/2, AC/5, AC/10, AC/20                determining a force's CRR. However, a
+Bad Reputation, Combat Paralysis,         Armor (standard)                        breach of contract on any single mission
+Madness, Timid, Unlucky, a 3 or less      Cockpit (standard)                      of a multi-mission contract nullifies the
+in SOC or CHA and Clan or                 Engine (standard)                       entire contract, and the single contract
+Periphery origins.                        Flamer, Flamer (vehicle)                breach penalty applies in place of any
+                                          Gyro (standard)                         mission completion or failure modifiers.
+      If the player used the fast gen-    Hatchet
+eration method instead of the CBT:        Heat Sink (standard)                        The above rules refer only to conven-
+RPG character rules, he may not           Internal Structure (standard)           tional contracts. Any contracts accepted
+know the actual skill levels for a        Jump Jet (standard)                     that include covert operations, because
+commander's Leadership, Tactics,          Large Laser, Medium Laser, Small Laser  they are less well known and less overt-
+Strategy and Negotiations. The            LRM 5, LRM 10, LRM 15, LRM 20           ly advertised by employers and merce-
+player should roll 1D6 for each skill.    Machine Gun                             naries alike, are worth only half the stan-
+Subtract 4 from the roll result if the    PPC                                     dard value for success, failure or breach.
+relevant skill was not purchased as       SRM 2, SRM 4, SRM 6
+a trait under the fast generation sys-                                            Transportation Rating
+tem, then add 1 if the commander                                                      To determine a force's Transportation
+
+has a Regular skill rating, 2 for a                                               Rating, allot 5 points for every 10 per-
+
+Veteran rating and 4 for Elite. The                                               cent of the force's total DropShip trans-
+
+final result is the commander's skill level in that skill. Once he has port capability that exceeds 50 percent. Add 10 points for any
+
+determined all the skill levels, the player adds them up to find the JumpShips or WarShips the force possesses.
+
+Command Rating. Treat any final results of less than 1 as 1.               A force's DropShip capacity is simply the percentage of com-
+
+                                                                           ponent sub-forces that the command's DropShips can carry,
+
+Combat Record Rating                                                       rounded off to the nearest 10 percent. For purposes of this cal-
+      To calculate a force's Combat Record Rating (CRR), add 5             culation, each BattleMech, aerospace fighter and vehicle lance
+                                                                           counts as a full sub-force, as do infantry platoons and battle
+points for every mission the mercenary command has success-                armor squads. A force cannot receive more than 25 points for its
+fully completed. Subtract 10 points from the sum for each failed           DropShip capacity even if that capacity exceeds 100 percent.
+mission and 25 points for any breach of contract. If the player used
+the force creation system to create the force, count missions from               Add 10 points if the force possesses any JumpShips, 20
+the force's mission experience path(s) in Step 2, Stage 3                  points for any WarShips without DropShip capacity and 30 points
+(Creating a Mercenary Force, pp. 142 and 144) when calculating             for any WarShips that can accommodate DropShips. These
+the Combat Record Rating.                                                  bonuses apply only once, regardless of how many vessels the
+                                                                           merc command actually possesses.
+
+                                                                      154
+
+
+                    RUNNING A MERCENARY FORCE
+
+Technology Rating                                                   man-hours, and then determine the amount of weekly man-hours
+
+The Technology Rating (TR) is the percentage of a force's           produced for each category by its support staff. Allot 5 points for
+
+BattleMech, vehicle and fighter tonnage constructed with            every 10 percent of required technical support the command can
+
+advanced technology (Inner Sphere or Clan Level 2 equipment).       generate in excess of 60 percent. Add 2 points for every 5 per-
+
+A unit is considered to be Level 2 or higher if its equipment       cent of medical support that is then produced in excess of 75 per-
+
+includes anything not shown on the Level 1 Equipment Table          cent, and 1 point for every 10 percent of administrative support
+
+below, or if it incorporates Clan technology.                       provided over 60 percent.
+
+To calculate a force's TR, determine the percentage of the          The formulas for determining a command's support needs
+
+force's total number of combat units (excluding conventional        and the man-hours produced by its support staff are part of Step
+
+infantry) that use Level 2 technology or Clan-made equipment.       4 in Creating a Mercenary Force, p. 148.
+
+Allot 5 points for every 10 percent
+
+above 30 that the unit possesses in                                                      Financial Rating
+
+Inner Sphere Level 2 technology.           EQUIPMENT RATING TABLE                              A force's Financial Rating (FR)
+
+Units that use Clan technology are                                                       indicates whether or not a mercenary
+
+worth double their percentage, so              Level 2+/Clan   Equipment                 command is financially solvent or oper-
+double the percentage calculation              Percentage      Rating                    ating in debt. If a mercenary com-
+result when resolving Clan unit per-           15 or less      F                         mand's current war chest is below 0 C-
+centages, and add the result to the            16 to 45        D                         bills, the command is considered in
+number of Level 2+ units to find the           46 to 65        C                         debt and loses 10 points from its rating
+force's overall Technology Rating.             66 to 85        B                         for every year (or fraction thereof) in
+Whether units employ Clan or Inner             86 and up       A                         which it consistently remains that way.
+Sphere Level 2 technology, however,                                                      If a mercenary command pays off all
+
+the maximum technology percentage                                                        its debts at any point, this modifier
+
+cannot exceed 100.                         DRAGOONS RATING TABLE                         automatically drops to 0.
+
+      Though not all mercenary forces          Total Points    Rating                    Finding the Dragoons Rating
+have Dragoons Ratings, they do                 <0              F                              The sum of the above ratings pro-
+have Equipment Ratings, which sum              0-45            D
+up the level of technology in a similar        46-85           C                         duces a final score for the mercenary
+fashion to the TR formula. To find a           86-120          B                         command that the player may cross-ref-
+force's Equipment Rating, simply               121-150         A                         erence against the Dragoons Rating
+cross-reference the total percentage           151+            A* (A-star)               Table to find his force's Dragoons Rating.
+of Level 2/Clan units within the force
+
+against the Equipment Rating Table                                                      CONTRACT
+below. While not critical to computing                                                  OFFERS
+Dragoons Ratings, knowing a force's average Equipment Rating
+                                                                    In a given month, a mercenary command may attract
+
+can help unrated forces obtain contracts.                           numerous contract offers, depending on its location (or at least
+
+                                                                    that of its hiring hall), its force type and its mercenary rating.
+
+A mercenary command has four Level 1 'Mechs,                        These factors not only influence the number of contracts offered,
+
+six Level 2 Inner Sphere 'Mechs and two Clan 'Mechs.                but also by which employers and for what mission types.
+
+The percentages of these units in the force are com-                On the first of each month, the mercenary command player
+
+puted as follows:                                                   makes a series of rolls to determine the number of contract offers
+
+Level 2 units = (6 / 12) x 100 = 50 percent                         received. The Contract Modifiers Table below provides a list of
+
+Clan units = (2 / 12) x 100 = 16.67 x 2 = 33.33                     modifiers that may apply to this roll and however many subse-
+
+percent                                                             quent rolls are needed to determine the employer and mission
+
+Added together, the total percentage of units with                  per offer. When rolling for a new contract, the player running the
+
+Level 2/Clan technology is thus 83.33 percent (rounding             mercenary force must select all Hiring Hall, Main Force Type and
+
+down to 83 percent). This exceeds 30 percent by a                   Dragoons/Equipment Rating modifiers that apply and add them
+
+53.33 percent, or five full 10 percent increments. The              to the dice roll results for the appropriate tables.
+
+unit therefore has a 25-point Technology Rating.                    These offers remain open only for the month in which they
+
+                                                                    are received, after which they are shopped out to other merce-
+
+Support Rating                                                      nary forces. A merc command therefore has a narrow window of
+
+To determine a force's Support Rating (SR), determine its           opportunity in which to discuss possible terms for a mission and
+
+technical, medical and administrative support needs in weekly       draw up a contract.
+
+                                                               155
+
+
+                           RUNNING A MERCENARY FORCE
+
+CONTRACT MODIFIERS TABLE                                                       may roll again to choose another employer or pick an appropri-
+                                                                               ate world or Chaos March power that is geographically closest to
+             Contract Table Modifiers                                          the second resulting employer. Players can use the same tech-
+                                                                               nique to resolve a mercenary employer as well; consulting the
+Hiring Hall                Offers Employers   Missions                         Employment Roster (see p. 183. Field Manual: Updates) should
+                                                  -2                           help to find a regimental-sized mercenary command located
+Antallos (Port Krin)       -1      -2             +2                           geographically closest to the second resulting employer.
+                                                  -1
+Arc-Royal                  +1      +2             -1                                  If the initial result indicates a corporate employer, the
+                                                   0                           player may either create one or select it from any BattleTech
+Astrokaszy                 +1      -2             -1                           product. Players may also generate a corporate employer by
+                                                  +2                           rolling on any random 'Mech-generation table, then looking up
+Fletcher                   +1      -1              0                           the manufacturer of the 'Mech design in the appropriate
+                                                  -1                           Technical Readouts.
+Galatea                    +1      0              +1
+                                                  -4                           THE MISSION
+Heroditus                  0       -1                                                 To determine a contract mission, roll 2D6 and consult the
+
+Northwind                  0       0                                           Contract Mission Table, applying the appropriate Missions
+                                                                               modifiers from the Contract Modifiers Table. Locate the mis-
+Outreach                   +2      0                                           sion type that corresponds with the contract employer and roll
+                                                                               result. If the initial result is Special or Covert, roll again (once
+Solaris VII                +1      0                                           more applying all relevant modifiers) and refer to the appropri-
+                                                                               ate column for the contract mission. Mission results separat-
+Westerhand                 -1      0                                           ed by a slash indicate dual-purpose contracts, where the mer-
+                                                                               cenary force is expected to perform both roles simultaneously.
+No Hall                    -2      -3
+                                                                                      Select mission targets within the closest Successor
+Main Force Type            Offers  Employers  Missions                         State, Clan Occupation Zone, Periphery realm or corporate
+Aerospace fighters            0          0        +1                           holding that is hostile or potentially hostile toward the contract
+BattleMechs                  +1         +1         0                           employer. Consider the mission type and political conditions
+Conventional armor           +1          0        -1                           when setting targets. Corporate employers are most likely to
+Infantry (conventional)      +1          0        -2                           authorize missions against other corporations.
+Infantry (battle armor)      +1         +1        -2
+Infantry (Special Forces)    +2          0        -3                                  See Contracts (Employment and Contracts, p. 23) for
+                                                                               descriptions of mission types.
+Dragoons/Equipment         Offers  Employers  Missions
+Rating                       +3          0        +1                           Responsibilities
+A*                           +3          0         0                              Primary responsibilities for the various contract missions are
+A                            +2          0         0
+B                            +1          0         0                           fairly standard (see Contracts, page 23). Gamemasters should
+C                             0          0        -1                           create more specific responsibilities based on the particular
+D                            -2         -1        -1                        contract. For example, if a mercenary force will be serving as part
+F                            -1         -1        -1                        of a larger planetary-assault command, the force's contract might
+Unrated                                                                     specify particular targets.
+
+NUMBER OF OFFERS                                                            CONTRACT OFFERS TABLE
+      To determine how many contract offers a mercenary com-
+                                                                            Modified    Offers
+mand receives in a month, roll 2D6 and consult the Contract                 2D6 Roll      0
+Offers Table. Apply all appropriate modifiers to the roll result to         3 or less     1
+reflect the effects of hiring hall locale, the force's primary unit         4-5           2
+type and its Dragoons/Equipment Rating.                                     6-9           3
+                                                                            10-12         4
+DETERMINING EMPLOYER                                                        13-15         5
+      To determine a contract's employer, first roll 3D6 and consult        16 or more
+
+the Contract Employer Table, applying the Employers modifier
+from the Contract Modifiers Table above. If the roll result indicates
+a Periphery Employer, roll 3D6 again (once more applying all
+appropriate modifiers) and consult the Periphery Employer col-
+umn to determine which Periphery state is offering the contract.
+
+          If the initial result yields an independent world or Chaos
+March power, the gamemaster may choose any faction he or she
+deems appropriate. In the absence of a gamemaster, the player
+
+                                                                       156

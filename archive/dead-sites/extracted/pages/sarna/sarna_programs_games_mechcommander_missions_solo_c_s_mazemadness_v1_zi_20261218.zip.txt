@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_mazemadness_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_mazemadness_v1_zi_20261218.zip
+TITLE: c_s_mazemadness_v1.zip
+
+ZIP archive with 2 entries:
+  MazeMadness.dpk (196038 bytes)
+  MazeMadness.txt (1174 bytes)
+
+--- Preview: MazeMadness.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: MazeMadness
+
+Mission Description: 
+
+
+Planet: Cermak 
+
+Primary objective: Destroy all Lizard forces, Destroy Mobile Orbital 
+Guns, Capture Lizard Lodge, Destroy Research Facility?
+
+Mission settings: Small artillery: 4
+		  Large artillery: 1
+                  Sensor probes: 3
+                  Camera drones: 2
+                  Time Limit: none
+                  Resource points: 500000
+                  Drop limit: 540
+                  Tech. Base: Inner Sphere
+
+Author coments: This is a continuation of mission Politics but 
+back at the front lines. Destruction of civilian facilities is 
+unacceptable. This part of Cermak is so rugged that few roads exists. 
+Outlaying operations are resupplied via aircraft. The combination of 
+craters crevases and canyons turn the landscape into a maze.
+
+The Lizards conciously or unconciously mirror the lanscape in the 
+design of their main base. The emphasis is on scouting, avoiding 
+decisive engagements and "eating the elephant one bite at a time".
+
+Like Politics, Mazemadness is very challenging. You may want to 
+take along a refit vehicle.
+

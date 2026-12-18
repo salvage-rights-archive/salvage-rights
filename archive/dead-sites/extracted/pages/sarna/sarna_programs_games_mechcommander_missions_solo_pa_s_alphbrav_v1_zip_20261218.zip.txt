@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_alphbrav_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_alphbrav_v1_zip_20261218.zip
+TITLE: pa_s_alphbrav_v1.zip
+
+ZIP archive with 2 entries:
+  AlphBrav.dpk (184504 bytes)
+  AlphBrav.txt (351 bytes)
+
+--- Preview: AlphBrav.txt ---
+Mission Name: AlphBrav
+Author: 
+Date: 9.10.99
+File Size:  190K 
+Download
+Objective:  Elininate all enemies, capture two Clan HQ buildings, destroy all of the MOG's and the supply trucks in the MOG base
+Artillery:  5 small, 5 large
+Sensor Probes:  5
+Camera Drones:  5
+Time Limit:  None
+RP Level:  600K
+Drop Weight:  700T
+Team:  Inner Sphere

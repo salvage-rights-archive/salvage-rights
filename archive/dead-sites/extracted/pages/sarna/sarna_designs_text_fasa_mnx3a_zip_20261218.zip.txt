@@ -1,0 +1,256 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mnx3a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mnx3a_zip_20261218.zip
+TITLE: mnx3a.zip
+
+ZIP archive with 1 entries:
+  mnx3a.txt (5073 bytes)
+
+--- Preview: mnx3a.txt ---
+
+
+MNX-3A MANX
+
+
+
+Tech Base:  IS 3025
+
+
+
+Mass:  55 Tons
+
+Chassis: Lang T1
+
+Power Plant:  275 Core Tek
+
+Cruising Speed: 56.4 kph
+
+Maximum Speed:  83.1 kph
+
+Jump Jets: Lexington Lifters
+
+ Jump Capacity: 60 m
+
+Armour: Maxmillian 60
+
+Armament:
+
+ 1 Harpoon-6 SRM Launcher
+
+ 1 CeresArms Smasher PPC
+
+ 2 Victory 23R Medium Lasers
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: Barret 4000
+
+Targeting and Tracking System: Eagle Eye SY10-1D
+
+
+
+MECH DATA
+
+
+
+Type:  MNX-3A Manx                                           Tons
+
+Tonnage:                                                      55
+
+Internal Structure:                                          5.5
+
+Engine:  275 Core Tek                                       15.5
+
+ Walking MPs: 5
+
+ Running MPs: 8
+
+ Jumping MPs: 2                                                1
+
+Total Heat Sinks:  15                                          5
+
+Gyro:                                                          3
+
+Cockpit:                                                       3
+
+Armor Factor: 160                                             10
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          18                21
+
+Rear Center Torso:                             9
+
+      Rt/Lt Torso:          13                19
+
+ Rear Rt/Lt Torso:                             7
+
+        Rt/Lt Arm:           9                14
+
+        RT/Lt Leg:          13                20
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+
+
+PPC               RA   10    10   3   1-6   7-12 13-18     3      7
+
+SRM-6             LT    4   2/m       1-3   4-6   7-9      2      3
+
+Ammo (SRM) 15     CT                                       1      1
+
+Med Laser         LA    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         RT    3     5       1-3   4-6   7-6      1      1
+
+Jump Jet          RL                                       1     .5
+
+Jump Jet          LL                                       1     .5
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Actuator
+
+   4 Hand Actuator            4                     4 Hand Actuator
+
+   5 Med Laser                5 Sensors             5 PPC
+
+   6                          6 Life Support        6  "
+
+
+
+   1                                                1  "
+
+   2                                                2
+
+2  3                                             2  3
+
+   4                                                4 HS
+
+   5 HS                                             5
+
+   6                                                6
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 SRM-6                    1 Engine              1 HS
+
+   2  "  "                    2 Engine              2
+
+1  3 HS                    1  3 Engine           1  3 Med Laser
+
+   4                          4 Gyro                4
+
+   5                          5 Gyro                5
+
+   6                          6 Gyro                6
+
+
+
+   1                          1 Gyro                1
+
+   2                          2 Engine              2
+
+2  3                       2  3 Engine           2  3
+
+   4                          4 Engine              4
+
+   5                          5 Ammo (SRM) 15       5
+
+   6                          6                     6
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Jump Jet                                       5 Jump Jet
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO                         OOOOO
+
+SENSOR HITS  OO
+
+
+
+Notes:
+
+
+
+Devoloped for House Davion to counter House Kurita's Panthers the
+
+MNX-3A Manx was designed as a light assault 'Mech that could hold
+
+its own against 'Mechs of its weight class or lower.
+
+
+
+Although its jumping distance is only 60m that is usually enough for
+
+the Manx to jump over the enemies heavier 'Mechs and attack his lighter
+
+'Mechs.
+
+
+
+The Manx's biggest problem is heat buildup.  The smart Manx pilot will
+
+use the CeresArms Smasher PPC for long distance work and then switch
+
+to using the 2 Victory 23R Medium Lasers and the Harpoon-6 SRM for
+
+close in work.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

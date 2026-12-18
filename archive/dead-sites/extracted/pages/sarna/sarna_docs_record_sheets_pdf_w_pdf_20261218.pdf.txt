@@ -1,0 +1,115 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/w.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_w_pdf_20261218.pdf
+TITLE: w.pdf
+
+Vessel Data
+
+                                                                                  Type: ____________________ Tonnage:_________
+
+       LARGE CRAFT RECORD SHEET                                                   Name: ____________        Affiliation: __________
+
+ARMOR DIAGRAM                                                                     Thrust:                   Technology Base :
+
+CAPITAL SCALE ARMOR                                                               Safe Thrust: ______          Clan
+
+Nose Damage Threshold                                                             Maximum Thrust: ______       Inner Sphere
+           (Total Armor)
+                ___(___)                                                          Dropships: ______         Escape Pods: ______
+
+                                                                                  Small Craft: ______       Life Boats: ______
+
+                                                                                  Fighters: ______          Launch Rate: ______
+
+                                                                                  Total Heat Sinks: ___ (____) Single
+
+Advanced Movement                                                                 Heat Generation per Arc:     Double
+            Vectors
+                                                                                  Nose: _____________ Fore-Left:_____________
+            A___
+                                                                                  Fore-Right:_________ Left Broadside:________
+F___            B___
+                                                                                  Right Broadside:_____ Aft-Left:______________
+E___            C___
+                                                                                  Aft-Right:___________ Aft:__________________
+      D___
+
+                                                                                  Weapons and Equipment Inventory
+
+                                                                                  Bay         Location SRV MRV LRV ERV
+                                                                                                     Standard (1-6) (7-12) (13-20) (21-25)
+
+                                                                                                       Capital (0-12) (13-24) (25-40) (41-50)
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                              Critical Damage                                     __________ _________ ____ ____ ____ ____
+
+  Fore-Left           Avionics +1 +2 +5 Cargo 1 2 3          Fore-Right           __________ _________ ____ ____ ____ ____
+    Damage                                                      Damage
+  Threshold           CIC  +2 +4 D Doors                      Threshold           __________ _________ ____ ____ ____ ____
+(Total Armor)
+   ___ (___)          Engine -1 -2 -3 -4 -5 D               (Total Armor)         __________ _________ ____ ____ ____ ____
+                                                               ___ (___)
+     Aft-Left         Life Support  +2 Docking Collars                            __________ _________ ____ ____ ____ ____
+     Damage                                                    Aft-Right
+   Threshold          Sensors +1 +2 +5                          Damage            __________ _________ ____ ____ ____ ____
+ (Total Armor)                                                Threshold
+    ___ (___)         Thrusters:          Grav Decks        (Total Armor)         __________ _________ ____ ____ ____ ____
+                      Left +1 +2 +3 D   Sail Integrity: __     ___ (___)
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                      Right +1 +2 +3 D                                            __________ _________ ____ ____ ____ ____
+
+                      KF Drive Integrity: ___                                     __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                      Structural Integrity: ___                                   __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+                                                                                  __________ _________ ____ ____ ____ ____
+
+BV: _______                         Aft Damage Threshold (Total Armor) ___ (___)                    Crew Data
+Cost: _____           1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20          Gunnery Skill: ____
+                                                                                                            Piloting Skill: ____
+  Velocity Record
+                                                                                  Hits Taken  123456
+  Turn #                                                                          Modifier    +1 +2 +3 +4 +5 Incp.
+  Thrust
+  Velocity                                                                        Crew: ____        Marines: ___ Other: ___
+  Effective Velocity
+  Fuel                                                                            Passengers: ____ Elementals: ___ Battle Armor: ___
+
+                      Version 0.8a - Copyright 2001 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.

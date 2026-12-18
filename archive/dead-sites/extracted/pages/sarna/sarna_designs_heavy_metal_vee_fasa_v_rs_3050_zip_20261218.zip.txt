@@ -1,0 +1,24 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_vee/fasa/v-rs-3050.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_vee_fasa_v_rs_3050_zip_20261218.zip
+TITLE: v-rs-3050.zip
+
+ZIP archive with 18 entries:
+  Beagle.hmv (2557 bytes)
+  Burke.hmv (2014 bytes)
+  Chaparral.hmv (2360 bytes)
+  Cyrano.hmv (2293 bytes)
+  Demon.hmv (1819 bytes)
+  Fury.hmv (1844 bytes)
+  Gabriel.hmv (2334 bytes)
+  Kanga.hmv (2769 bytes)
+  Lightning.hmv (2592 bytes)
+  Magi.hmv (2000 bytes)
+  Marksman.hmv (1972 bytes)
+  Nightshade.hmv (1763 bytes)
+  Puma PMA-005.hmv (2109 bytes)
+  Rhino.hmv (1764 bytes)
+  Ripper.hmv (2183 bytes)
+  Rotunda.hmv (2155 bytes)
+  Thor.hmv (2123 bytes)
+  Zephyr.hmv (1738 bytes)

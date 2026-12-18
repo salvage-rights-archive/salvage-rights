@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/patches/hacks/mc_elite_pilots.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_patches_hacks_mc_elite_pilots_zip_20261218.zip
+TITLE: mc_elite_pilots.zip
+
+ZIP archive with 2 entries:
+  Elite Pilots.txt (641 bytes)
+  Elite Pilots start0.pkk (68469 bytes)
+
+--- Preview: Elite Pilots.txt ---
+Elite Pilots
+
+Instructions: Rename the file 'Vulture & Mantis start0.pkk' included with the zip file to
+'start0.pkk'. Make a backup of the old 'start0.pkk' first. Then copy the new file into the 
+Mechcommander folder '...\data\savegame' Run Mechcommander and have fun!
+
+What's new: All the pilots in this one are elite. No more screwing up (much) when it counts.
+Now you can take your favorite pilot out and not have to wory about there skills. And as
+with all the rest of the files, I've included a little bit extra RP (I love doing that!)
+
+
+You may edit this to your needs in Notepad.
+
+Legend Slayer
+legend_slayer@hotmail.com

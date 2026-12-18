@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_jailbreak_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_jailbreak_v1_zip_20261218.zip
+TITLE: c_s_jailbreak_v1.zip
+
+ZIP archive with 2 entries:
+  JjBreak.dpk (177083 bytes)
+  JailBreak.txt (355 bytes)
+
+--- Preview: JailBreak.txt ---
+Jail Break, by Bear- kjt@penn.com
+
+Rescue the imprisoned Aerospace Pilots from the freeborn IS dogs.
+
+Location: Cermak
+Status: solo player
+Level: Regular-Veteran
+Primary Obj: Capture Prison Compounds
+Settings:
+
+-2 small arty strikes
+-2 camera drones
+-2 sensor probes
+130 ton limit
+180000 RP
+
+Please review this puppy... she's my firstborn!

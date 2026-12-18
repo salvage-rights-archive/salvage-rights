@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_ba_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_ba_tables_zip_20261218.zip
+TITLE: rus_ba_tables.zip
+
+ZIP archive with 26 entries:
+  inner sphere battle armor/ (0 bytes)
+  inner sphere battle armor/House Davion.txt (189 bytes)
+  inner sphere battle armor/House Kurita.txt (159 bytes)
+  inner sphere battle armor/House Steiner.txt (172 bytes)
+  inner sphere battle armor/House Marik.txt (164 bytes)
+  inner sphere battle armor/House Liao.txt (158 bytes)
+  inner sphere battle armor/Free Rasalhague Republic.txt (170 bytes)
+  inner sphere battle armor/SLDF  Comstar.txt (160 bytes)
+  inner sphere battle armor/WoB.txt (162 bytes)
+  clan battle armor/ (0 bytes)
+  clan battle armor/Clan Wolf.txt (176 bytes)
+  clan battle armor/Clan Ghost Bear.txt (178 bytes)
+  clan battle armor/Clan Jade falcon.txt (189 bytes)
+  clan battle armor/Clan Hells Horses.txt (158 bytes)
+  clan battle armor/Clan Steel Viper.txt (178 bytes)
+  clan battle armor/Clan Snow Raven.txt (172 bytes)
+  clan battle armor/Clan Star Adder.txt (180 bytes)
+  clan battle armor/Clan Nova Cat.txt (182 bytes)
+  clan battle armor/Clan Goliath Scorpion.txt (162 bytes)
+  clan battle armor/Clan Diamond Shark.txt (184 bytes)
+  clan battle armor/Clan Cloud Cobra.txt (160 bytes)
+  clan battle armor/Clan Coyote.txt (176 bytes)
+  clan battle armor/Clan Ice Hellion.txt (177 bytes)
+  clan battle armor/Clan Fire Mandril.txt (179 bytes)
+  clan battle armor/Clan Blood Spirit.txt (177 bytes)
+  Read Me.txt (342 bytes)
+
+--- Preview: inner sphere battle armor/House Davion.txt ---
+ Nighthawk MK XXI , 1
+ Infiltrator MK II , 2
+ Infiltrator MK II , 3
+ Infiltrator , 4
+ Cavalier , 5
+ Standard , 6
+ Standard , 5
+ Sloth , 4
+ Wolverine  , 3
+ Wolverine , 2
+ Titan , 1
+
+--- Preview: inner sphere battle armor/House Kurita.txt ---
+ Nighthawk MK XXI , 1
+ Kage , 2
+ Kage , 3
+ Raiden , 4
+ Raiden , 5
+ Raiden , 6
+ Standard , 5
+ Standard , 4
+ Standard , 3
+ Kanazuchi , 2
+ Kanazuchi , 1
+
+--- Preview: inner sphere battle armor/House Steiner.txt ---
+ Nighthawk MK XXI , 1
+ GDL Scout , 2
+ Infiltrator , 3
+ Infiltrator , 4
+ GDL Standard , 5
+ Standard , 6
+ Standard , 5
+ sloth , 4
+ Sloth , 3
+ Fenrir , 2
+ Fenrir , 1

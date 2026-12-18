@@ -1,0 +1,84 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cgr-9zj_charger.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cgr_9zj_charger_zip_20261218.zip
+TITLE: cgr-9zj_charger.zip
+
+ZIP archive with 1 entries:
+  cgr-9zj_charger.txt (2907 bytes)
+
+--- Preview: cgr-9zj_charger.txt ---
+                          BattleMech Technical Readout
+
+CGR-9ZJ Charger
+
+Mass: 80 tons
+Chassis: Endo Steel
+Power Plant: LTV 400 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5
+   Jump Capacity: 150 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #13
+
+Type: CGR-9ZJ Charger
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 80
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.0
+Engine:               400 XL                             26.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            14 [28]                            4
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         248                                15.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            25               35
+   Center Torso (Rear):                      15
+   R/L Torso:               17               24
+   R/L Torso (Rear):                         10
+   R/L Arm:                 13               26
+   R/L Leg:                 17               34
+
+  BV : 1777   Cost : 23182622
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER PPC                        LT         3       15       7.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                   H         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Small Laser                   LT         1        1       0.5
+Small Laser                   LT         1        1       0.5
+3x Myomer                     RT         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Sword                         RA         6        0       4.0
+*** ACTUATORS RA RH LA 
+*** ES RA1 RA1 RL1 RL1 LL1 LL1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 
+ 
+*** END
+
+

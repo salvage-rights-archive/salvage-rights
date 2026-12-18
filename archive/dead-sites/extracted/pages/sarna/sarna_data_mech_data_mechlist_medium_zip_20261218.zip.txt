@@ -1,0 +1,65 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/medium.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_medium_zip_20261218.zip
+TITLE: medium.zip
+
+ZIP archive with 1 entries:
+  medium.txt (28671 bytes)
+
+--- Preview: medium.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+VR25  ASN-101 Assassin                40            586   1786  302 3577863   280 7/11/5    64  7  11/4   9/2    5  5  10 ML 3xSL SRM2(50) LRM5(24)
+3025  ASN-21 Assassin                 40            596   1856  300 3688813   280 7/11/7    72  8  12/4   10/2   6  6  10 ML SRM2(50) LRM5(24)
+3050  ASN-23 Assassin                 40            609   1900  301 3058813   280 7/11/7    72  8  12/4   10/2   6  6  10 MPL LRM5(24) artemis
+3025  CDA-2A Cicada                   40            567   1439  311 3825617   320 8/12/0    64  9  11/6   6/3    4  6  10 2xML SL
+VR25  CDA-2B Cicada                   40            523   1429  312 3813367   320 8/12/0    56  8  10/6   6/2    3  5  10 2xML FL
+VR25  CDA-3C Cicada                   40            656   1525  313 3425333   280 7/11/0    64  9  11/6   6/3    4  6  11 PPC 2xMG(200)
+3050  CDA-3M Cicada                   40    X     D 714   2125  314 7855867   320 8/12/0    64  9  11/6   6/3    4  6  10 UAC5(20) 2xML SPL ()
+VR25  CLNT-1-2R Clint                 40            621   1624  317 3332280   240 6/9/0     72  9  11/4   6/4    6  8  10 AC10(10) ML
+3025  CLNT-2-3T Clint                 40            672   1852  315 3425080   240 6/9/6     72  9  11/4   6/4    6  8  10 AC5(20) 2xML
+3050  CLNT-2-3U Clint                 40          D 943   2339  316 4092600   240 6/9/6     72  9  11/4   6/4    6  8  10 PPC+ 2xMPL
+VR25  CLNT-2-4T Clint                 40            531   1578  318 3157280   240 6/9/0     72  9  11/4   6/4    6  8  10 2xAC2(45) ML
+3055  DMO-1K Daimyo                   40        F D 936   2210  420 3310347   200 5/8/0     134 9  16/7   15/5   12 19 11 PPC+ 2xML SRM6(30)
+VR55  DMO-2K Daimyo                   40        F D 928   2422  0   3142346   200 5/8/0     134 9  16/7   15/5   12 19 13 LL+ 2xML SRM6(30)
+VR55  DMO-4K Daimyo                   40        F D 936   2590  0   3310347   200 5/8/0     134 9  16/7   15/5   12 19 15 PPC+ 3xML
+VR25  HER-2M Hermes II                40            740   1688  345 3258732   280 7/11/0    120 9  17/6   14/5   11 14 12 3xML FL 2xMG(100)
+3025  HER-2S Hermes II                40            665   1633  346 3279780   240 6/9/0     120 9  17/6   14/5   11 14 10 AC5(20) ML FL
+SSAB  HER-4K Hermes III               40            749   1779  347 3205160   240 6/9/0     120 9  17/6   14/5   11 14 12 2xLL
+3050  HER-5S Hermes II                40      E   D 740   2194  348 3563980   240 6/9/0     120 9  17/6   14/5   11 14 10 UAC5(20) MPL FL
+3060  INI-02 Initiate                 40      E   D 913   0     0   3186144   160 4/6/0     136 9  17/6   15/5   12 20 11 LRM15(8) SRM6(15) 2xML 3xSL+ ams(12) ()
+3060  SNT-04 Sentry                   40      E   D 948   2428  0   3232926   200 5/8/5     136 9  17/6   15/5   12 20 10 PPC 2xSPL 4xMG(200) FL ()
+DRAG  SR1-O Strider                   40  O   E     1099  1756  0   4712750   240 6/9/0     120 9  15/6   14/5   12 14 10 2xSSRM6(30) MPL <==CLAN TECH  ()
+3058  SR1-O Strider-Primary           40  O   E     737   1932  0   5082437   240 6/9/0     120 9  15/6   14/5   12 14 10 SRM6(30) SRM6 SL artemis beagle ()
+3058  SR1-OA Strider-A                40  O   E     635   1940  0   5159437   240 6/9/0     120 9  15/6   14/5   12 14 10 SL 2xNARC(12) beagle c3s tag ()
+3058  SR1-OB Strider-B                40  O   E     864   1770  0   4348750   240 6/9/0     120 9  15/6   14/5   12 14 10 2xLRM10(24) ()
+3058  SR1-OC Strider-C                40  O   E     759   1868  0   4716250   240 6/9/0     120 9  15/6   14/5   12 14 10 LL 2xLRM5(48) c3s ()
+3058  SR1-OD Strider-D                40  O   E     770   2074  0   5145437   240 6/9/0     120 9  15/6   14/5   12 14 10 2xMPL SL 2xSSRM2(50) beagle c3s tag ()
+FMDC  SR1-OE Strider-E                40  O   E     864   1713  0   4572750   240 6/9/0     120 9  15/6   14/5   12 14 10 2xSSRM6(30) ML
+VR60  SR1-OF Strider-F                40  O   E     737   1812  0   5082437   240 6/9/0     120 9  15/6   14/5   12 14 10 2xSRM6(30) SL beagle artemis ()
+3025  STN-3K Sentinel                 40            536   1557  0   3149230   240 6/9/0     96  9  12/7   10/5   8  11 10 AC5(20) SRM2(50) SL
+2750  STN-3L Sentinel                 40            614   1650  369 3327030   240 6/9/0     88  9  10/7   8/5    8  10 10 UAC5(20) SSRM2(50) SL
+3050  STN-3M Sentinel                 40            655   1667  370 3360280   240 6/9/0     88  9  10/7   8/5    8  10 10 UAC5(20) ML SRM2(50)
+VR60  STN-C Sentinel                  40            586   1716  0   3581480   240 6/9/0     88  9  10/7   8/5    8  10 10 UAC5(20) SRM2(50) c3s
+FMCC  SYU-2B Sha Yu                   40    X E S D 1034  0     0   7859127   280 7/11/0        9  14/5   17/5   9  11 13 2xLL+ 2xML+ tag ecm
+SOL7  TS-P4 Tsunami                   40          D 925   2355  0   3760960   240 6/9/6     136 9  17/6   15/5   12 20 10 2xML SSRM2(50) 2xMG(200) ()
+3025  VL-2T Vulcan                    40            523   1768  376 3494100   240 6/9/6     80  8  10/6   8/4    6  10 10 AC2(45) ML FL MG(200)
+VR25  VL-5T Vulcan                    40            744   1949  377 3677100   240 6/9/6     112 9  15/6   12/4   11 14 12 4xML FL MG(200)
+3050  VT-5M Vulcan                    40      E   D 761   2371  381 3732100   240 6/9/6     80  8  10/6   8/4    6  10 11 LPL MPL FL MG(200)
+VR50  VT-5S Vulcan                    40    X   F   681   2098  382 7255500   240 6/9/6     90  8  10/6   10/5   6  12 10 UAC5(20) ML FL MG(200) () masc
+SRCH  WRW-LF-004 Werewolf             40    X   F D 702   2667  0   5358826   200 5/8/3     161 12 20/9   18/7   16 19 16 MPL 2xSPL SRM6(15) 2xMG(200)
+3055  WTC-4M Watchman                 40            865   2045  421 3109027   200 5/8/5     136 8  16/8   14/6   12 20 12 LL 2xML 2xMG(200) ()
+3025  WTH-1 Whitworth                 40            771   1884  384 2910933   160 4/6/4     128 9  16/7   12/6   12 18 10 3xML 2xLRM10(24)
+VR25  WTH-1S Whitworth                40            753   2030  385 2904533   160 4/6/4     128 9  16/7   12/6   12 18 14 3xML 2xSRM6(30)
+3050  WTH-2 Whitworth                 40            784   1942  386 3078933   160 4/6/4     128 9  16/7   12/6   12 18 10 ML 2xLRM10(24) artemis
+3060  BEO-12 Beowulf                  45    X   F D 1147  0     0   9180240   270 6/9/6     153 9  21/7   16/6   14 22 12 LPL 2xML+ beagle tag masc
+3025  BJ-1 Blackjack                  45            795   2003  303 3255863   180 4/6/4     136 9  18/9   15/6   12 17 11 2xAC2(45) 4xML
+VR25  BJ-1DB Blackjack                45            881   2299  304 3227338   180 4/6/4     120 9  16/7   14/5   11 14 17 2xLL 2xML
+VR25  BJ-1DC Blackjack                45            718   1880  305 3094663   180 4/6/0     136 9  18/9   15/6   12 17 12 2xAC2(45) 4xML 2xSL
+3050  BJ-2 Blackjack                  45          D 997   2642  403 3603975   180 4/6/4     136 9  18/9   15/6   12 17 11 2xLL+ 4xSSRM2(50)
+MERC  BJ-3 Blackjack                  45      E   D 1183  2851  0   3983875   180 4/6/4     152 9  18/9   16/6   14 22 11 2xPPC 4xML
+OR    BJ-3 Blackjack                  45          D 1110  2670  0   3882375   180 4/6/4     136 9  18/9   15/6   12 17 10 2xPPC 4xML
+3060  BSN-3K Bishamon                 45  Q X E   D 1089  0     0   8858340   315 7/11/0    168 9  21/6   17/5   22 22 10 MRM20(12) 2xML+ 2xMPL
+3060  BSN-4K Bishamon                 45  Q X E   D 997   0     0   10725215  315 7/11/0    168 9  21/6   17/5   22 22 10 MRM10(12) 2xSL+ 2xMPL c3m
+3060  BZK-F5 Hollander II             45      E F   1084  2117  0   3912390   225 5/8/0     108 8  15/7   13/6   10 10 10 GR(16) ML SSRM2(50)
+3060  CBR-02 Cobra                    45      E F D 994   2526  0   4160340   225 5/8/0     115 9  16/5   15/4   11 13 10 2xLRM15(32) 2xML
+SOL7  DAD-3C Daedlus                  45    X E   D 906   2934  0   8198228   270 6/9/6     128 8  20/8   16/6   11 13 10 LPL SL SRM6(15) 2xSRM4(25)

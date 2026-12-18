@@ -1,0 +1,26 @@
+SOURCE: https://www.sarna.net/files/data/ccg/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_index_20261218.html
+TITLE: Sarna.net Downloads: data/ccg index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+ccg
+Names
+Names and Descriptions
+Directories:
+card data
+8 files,
+97.09 KB
+checklists
+12 files,
+48.62 KB

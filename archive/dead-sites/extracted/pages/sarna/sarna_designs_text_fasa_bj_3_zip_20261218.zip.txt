@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/bj-3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_bj_3_zip_20261218.zip
+TITLE: bj-3.zip
+
+ZIP archive with 1 entries:
+  bj-3.txt (1117 bytes)
+
+--- Preview: bj-3.txt ---
+BJ-3 Blackjack                   45 tons
+
+Equipment                          Mass
+Internal Structure:    Endo        2.25
+Engine:                180          7
+   Walking MP: 4
+   Running MP: 6
+   Jumping MP: 4
+Heat Sinks:          11 [22]        1
+Gyro:                               2
+Cockpit:                            3
+Armor Factor:          184         9.5
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       14        18
+Center Torso (rear)          9
+R/L Torso          11        16
+R/L Torso (rear)             6
+R/L Arm            7         14
+R/L Leg            11        22
+
+Weapons and AmmoLocationCritical  Tonnage
+PPC                RA      3        7
+PPC                LA      3        7
+Medium Laser       RT      1        1
+Medium Laser       RT      1        1
+Medium Laser       LT      1        1
+Medium Laser       LT      1        1
+Jump Jets          RL      2        1
+Jump Jets          LL      2        1
+  
+  Cost & CV
+            Cost:  3,665,963 C-bills
+            Combat Value:  2851
+

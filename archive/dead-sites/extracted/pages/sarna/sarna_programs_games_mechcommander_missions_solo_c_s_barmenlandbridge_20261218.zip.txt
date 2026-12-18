@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_barmenlandbridge_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_barmenlandbridge_20261218.zip
+TITLE: c_s_barmenlandbridge_v1.zip
+
+ZIP archive with 2 entries:
+  BARMCOST.dpk (194297 bytes)
+  BARMCOST readme.txt (807 bytes)
+
+--- Preview: BARMCOST readme.txt ---
+E-Mail: Skuzzle123@hotmail.com
+
+Mission Title: Barmen Land Bridge (BARMCOST)
+
+Objevtives:  Capture Underground Bunker, Destroy Data Centers(2), Destroy HQ
+
+Planet: Cermak
+
+Mission Type: Solo
+
+Small Artillery: 2
+Large Artillery: 0
+Sensor Probes: 0 
+Camera Drones: 1
+Time Limit: None
+Resource Points: 0 rp
+Drop Weight: 70 Tons
+Tech.: IS
+Difficulty: Veteran/Elite
+
+I made this terrain when I first got the game, and then I went back to it after
+I downloaded the Tedlds hack.  I used the extender to make the mission a little 
+more interesting.  I don't read much battletech, but I am starting to now, so I 
+don't know if this is the kind of thing D.E.S.T. teams are used for.  Anyway, 
+I was getting bored making my campaign, so I made this mission...I hope you enjoy it!!
+
+-Shadowcat

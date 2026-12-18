@@ -1,0 +1,48 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_retake_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_retake_v2_zip_20261218.zip
+TITLE: pa_s_retake_v2.zip
+
+ZIP archive with 2 entries:
+  Retakev2.dpk (174855 bytes)
+  ReTakeV2.txt (1300 bytes)
+
+--- Preview: ReTakeV2.txt ---
+Author: Vereth
+Version: 1.0
+
+Email: Avalon@onramp.net
+
+Mission: Retake 
+
+Description: The IS have taken controll of muiltiple 
+                         clan orbital gun inplacements. 
+                        You will be set down with a limited strike team
+                         to nutralize the threat and recapture the guns.
+                        The IS have no feelings about destroying the guns 
+                        and we NEED them in deffense against there invasion.
+                        Act fast and get into position.
+                        Exspect Heavy and Assault class mechs to be in FORCE!!
+                        Medium and light mech on patroll. 
+                        Turret deffenses inplace all over this reigon. 
+
+
+Planet: Port Arther
+
+Mission Type: single player
+
+Primary Objective: Destroy underground bunker and feild office.
+                                     Capture fixed orbital guns (2)
+                                     Capture mobil orbital guns (3) 
+                                     Eliminate the hostil forces
+
+Small Artillery: 5
+Large Artillery: 3
+Sensor Probes:  5
+Camera Drones: 1
+Time Limit: 0:00
+Resource Points: 655000 
+Drop Weight:  600
+Technology Base: Clan
+
+Comments: Get ready for an A** woopen!!!!

@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/operationlasthope.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_operationlasthope_zip_20261218.zip
+TITLE: operationlasthope.zip
+
+ZIP archive with 4 entries:
+  OperationLastHope/OperationLastHope.map (19214 bytes)
+  OperationLastHope/OperationLastHope.tga (65580 bytes)
+  OperationLastHope/Readme.txt (1001 bytes)
+  OperationLastHope/ (0 bytes)
+
+--- Preview: OperationLastHope/Readme.txt ---
+This is the First mission in my mini-campaign for The Cappellan Solution: A total Conversion of CNC Generals.
+Don't expect much, it's pretty much the first thing i've made with world builder. 
+I'm assuming you know how to get the mission to play, I have no idea how... enjoy!
+Shadowwolf1
+shadowolf12001@yahoo.com
+
+
+Tactical Information:
+
+Overview: Some terrorists have begun an uprising, and are now attacking a SLDF/CapCon base 
+In a desert. We can only allot you two lances, because all other units are tied up. Your mission 
+is to destroy the terrorist command center before they can destroy the two command centers in our base.
+
+Objective 1: Protect the Command Centers (there will be base defenses and other units to assist you 
+on this objective)
+Objective 2: Destroy the enemy command center (we believe that defenses here are minimal, your main
+problem will be getting there. Once the partisans have forced the enemy aircraft to retreat, they will
+assist you in this endeavor)

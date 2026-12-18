@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/cc_generals/tcs/operation_liberty_s_dawn.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_cc_generals_tcs_operation_liberty_s_dawn_zip_20261218.zip
+TITLE: operation_liberty_s_dawn.zip
+
+ZIP archive with 4 entries:
+  Operation Liberty's Dawn/Operation Liberty's Dawn.map (138773 bytes)
+  Operation Liberty's Dawn/Operation Liberty's Dawn.tga (65580 bytes)
+  Operation Liberty's Dawn/Readme.txt (1869 bytes)
+  Operation Liberty's Dawn/ (0 bytes)
+
+--- Preview: Operation Liberty's Dawn/Readme.txt ---
+Operation: Liberty's Dawn
+
+This is the second mission in my mini-campaign (mission 1 is Operation: Last Hope, if you haven't played it), and i must say that it is a major improvement over the first.
+It is more tactically complex, challenging (I had a hard time completeing it myself, and i knew all of the secrets that aren't in this readme!), and attractive. The mission
+is played from the perspective of the St. Ives rebels. Check out the tactical info for more.
+Regards,
+Shadowwolf1
+shadowolf12001@yahoo.com
+
+Tactical Information
+Mission Name: Operation: Liberty's Dawn
+Info: General, we can stand the oppression of House Liao and the star league no longer. They have forced us to resort to nuclear weapons. We have constructed three near the planet's capital. 
+You must capture powerplants in the city to power them, and then destroy the two liao bases and kill the guards around the palace. We have dispatched three cells for this mission: the main cell, 
+charged with the defense of the nuclear weapons, the Secondary Cell, composed of suicide bombers and a hijacker, and a tertiary agent, dispatched to find a second base that we believe is still intact,
+despite the murder of it's occupants. The rebels in the main cell must stay alive.
+Objective 1: Keep the Rebels in Cell 1 alive
+Objective 2: Capture power for the Nukes
+Objective 3: Kill the guards around the palace (there is an agent dispatched near the palace to reveal it's position)
+Objective 4: Destroy the two liao bases by any means necessary. 
+
+Hints:
+1. There are rumors of a black market south of our main base in the mountains. You can capture it to solicit funds and Buy battlemechs and technology for our cause.
+2. The base the third cell was dispatched to may have an airfield.
+3. There are rumors of sabotage near the nukes, but we know nothing more. Be wary, general. 

@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/firestorm_ff1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_firestorm_ff1_zip_20261218.zip
+TITLE: firestorm_ff1.zip
+
+ZIP archive with 1 entries:
+  firestorm_ff1.txt (2321 bytes)
+
+--- Preview: firestorm_ff1.txt ---
+                          BattleMech Technical Readout
+
+Firestorm FF1
+
+Mass: 60 tons
+Chassis: Standard
+Power Plant: Magna 300 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5
+   Jump Capacity: 150 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #24, by Don Meyer
+1 ton underweight; jump jets unbalanced.
+
+Type: Firestorm FF1
+Technology Base: Clan Custom
+Tonnage: 60
+
+Equipment                                                Mass
+Internal Structure:                                       6.0
+Engine:               300 XL                              9.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            15 [30]                            5
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         202  FF                            10.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            20               32
+   Center Torso (Rear):                       8
+   R/L Torso:               14               22
+   R/L Torso (Rear):                          5
+   R/L Arm:                 10               20
+   R/L Leg:                 14               28
+
+  BV : 2457   Cost : 12229760
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER Large Laser                 H         1       12       4.0
+ER Large Laser                CT         1       12       4.0
+ER Medium Laser               LT         1        5       1.0
+ER Medium Laser               RT         1        5       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+ER Large Laser                CT         1       12       4.0
+Targeting Computer            RT         3        0       3.0
+*** ACTUATORS RA RH LA LH 
+*** HS RL1 LL1 RT1 
+*** FF LA1 LA1 LA1 LA1 RA1 RA1 RA1 
+ 
+*** END
+
+

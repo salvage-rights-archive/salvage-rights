@@ -1,0 +1,78 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/blst-a1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_blst_a1_zip_20261218.zip
+TITLE: blst-a1.zip
+
+ZIP archive with 1 entries:
+  blst-a1.txt (1887 bytes)
+
+--- Preview: blst-a1.txt ---
+________BLST-A1____________________________BALISTA________________________
+
+
+
+TONNAGE:							100
+
+INTERNAL STRUCTURE:						10
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	3
+	RUNNING MP:	5
+	JUMPING MP:	0
+
+HEAT SINKS:			12(24)				 2.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			280				17.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		31		45/10
+	Rt/Lt TORSO		21		31/9
+	Rt/Lt ARM		17		34
+	Rt/Lt LEG		21		34
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Long Range Missle 20 Rack	RA		5		10
+ AMMO (LRM) 12			RA		2		 2
+Long Range Missle 20 rack	RT		5		10
+ AMMO (LRM) 12			RT		2		 2
+CASE				RT		1		 0.5
+Long Range Missle 20 Rack	LA		5		10
+ AMMO (LRM) 12			LA		2		 2
+Long range Missle 20 rack	LT		5		10
+ AMMO (LRM) 12			LT		2		 2
+CASE				LT		1		 0.5
+Medium Laser			RT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			CT		1		 1.0
+Medium Laser			CT		1		 1.0
+Small Laser			RL		1		 0.5
+Small Laser			RL		1		 0.5
+Small Laser			LL		1		 0.5
+Small Laser			LL		1		 0.5
+
+
+
+	I realize that someone else has also made a mech by the same name, 
+so everyone is more than welcome to make suggestions for a new name to 
+avoid confusion.  This is the name I developed it under several years ago 
+when 3050 first came out, so I just left it.  
+	This mech is simply the best damn bombardment mech ever made.  I 
+have never been much taken by fear of LRM bombardment(unless of 
+course it is FASCAM; that is the most horrifying offensive weapon in 
+history if used correctly.... yes OFFENSIVE and why this mech was made).  
+But even I pause at the thought of 80 missles heading at me... not to 
+mention the lasers if you get too close.  Consider this, FASCAM loaded 
+and behind a ridge.  all you need is some speedy little bastard (like my 
+OCT-10K and indirect fire.... somebody's feets will be a'hurtin.
+
+Adam Kroger
+Kroger@knuth.mtsu.edu
+

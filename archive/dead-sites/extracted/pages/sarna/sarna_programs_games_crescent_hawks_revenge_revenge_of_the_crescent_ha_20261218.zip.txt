@@ -1,0 +1,153 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/crescent_hawks_revenge/revenge_of_the_crescent_hawks_file_guide.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_crescent_hawks_revenge_revenge_of_the_crescent_ha_20261218.zip
+TITLE: revenge_of_the_crescent_hawks_file_guide.zip
+
+ZIP archive with 1 entries:
+  Revenge of the Crescent Hawks - File Guide.txt (6379 bytes)
+
+--- Preview: Revenge of the Crescent Hawks - File Guide.txt ---
+Features in ROTCH - By J. Ozubko
+********************************
+
+Although I am busy with other things and cannot, at the momment, continue to 
+investigate the Revenge of the
+Crescent Hawks.  I have discovered several things about the game that fans 
+of the game with some hexing
+experience may want to follow up on.  I've found a lot out about the Revenge 
+of the Crescent Hawks, and I
+feel it is a waste to keep this information private, espescially if someone 
+out there has the time and know
+how to use this information to improve the game (even though its really old, 
+I would still play around with
+it if some utilities were made).
+
+SCENARIOS AND MAPS
+******************
+I haven't been able to find too much out about scenarios, probably because I 
+haven't looked much, but I
+have discovered a few points on .MAP's.  First off if you do make a custom 
+scenario, the scenario file
+cannot be larger than 2048 bytes.  If it is you will either get a window or 
+a prompt saying the scenario
+is too large.  Scenario's and Maps go hand in hand.  Scenario's seem to be a 
+compilation of triggers and
+customized speech for the level.  The triggers explain what forces each side 
+has and the mission.  The
+speech is simply what the pilots speak during the mission (as each scenario 
+pilots usually say different
+things depending on the enemy).  There is no string in the Scenario file 
+pointing to the map file to use
+so I believe that all map files are numbered internally (most likely map0 is 
+numbered 0, map1 is numbered
+1, etc.) and the map is chosen by the game.
+
+Map files are the actual terrain of the battlefield.  I did build a very 
+primitive editor once for the game
+but that was before I knew a few things about the map files and so it didnt 
+work very well.  The first byte
+in the map file is the width of the map.  This byte is followed by a zero 
+byte.  The next byte is the
+height of the file.  This too is followed by a zero byte.  Following that 
+are 8 bytes of data.  I suspect
+they describe the terrain tileset to use or something along those lines.  
+Following those 8 bytes is the
+actual map array.  Each byte describes a tile and is stored in an array that 
+is the size of (width*height).
+
+Each tile byte only describes to tile in reference to the tileset to use.  
+For example, in the forest
+tileset a tile numbered 3 may be grass and hence passable, but in the winter 
+tileset a 3 may be a mountain
+edge and hence, not passable.
+
+COL FILES
+*********
+Palettes.  They are 8-bit (256 color) palettes in order of RGB (I believe).  
+The first three bytes are the
+red, then blue, then green value of the first color, next 3 bytes are red 
+then blue then green value for
+the second color, etc, etc.
+
+MECHTYPE.DAT
+************
+All I know about this file is this.  The mechs in this file are NOT 
+labelled.  They ARE however numbered.
+Each number corrosponds to a mech name found in REVENGE.EXE at offset: 
+0x0003B056.  The mech names are
+strings terminiated with a period.  (Actually from what I've found, all 
+strings in the game are terminated
+with a period instead of a zero like in C).  The compilation of the mech's 
+data in MECHTYPE.DAT is unknown
+to me (as I've not taken the time to figure the variables out) however I do 
+know that each Mech entry is
+exactly 150 bytes long and there are 89 mech entries in the file.  Messing 
+with a mech would involve first
+finding what mech entry the mech you want is in accordance to the mech names 
+in REVENGE.EXE then finding
+the proper offset in the MECHTYPE.DAT file and editing what you wish.
+
+LOST FEATURES
+*************
+Yes, there were several features (that in my opinion shoulda been in the 
+game) that were never included for
+one reason or another.  Although I don't know exactly why Westwood held 
+back, the following is a list of
+lost features that I hope someone will one day figure out how to 
+re-activate.  (NOTE these are not
+speculation but I have actually found proof in the coding that these 
+features did exist and could exist
+again)
+
+Salvage - Thats right.  After each mission you could have been given X 
+amount of time to repair some mechs
+	  and toss some pilots in for the next battle.  Would've made the campaign 
+vs the Clans a lot more
+	  fun if you could've pilot some MadCats.
+Customizing Mechs - This is actually not entirely true as you had the option 
+to customize infantry (and
+		    probably vehicles too).  You could but BAP's, CASE, or even new 
+weapons on mechs.  You
+		    could've had your own custom mechs.
+Infantry Command - If you could customize Infantry, you would have had to 
+command them as well.  Well, I've
+		   got a little more proof than that, like the program talking about 
+loading infantry into
+		   APC's and such.  I always wanted to send some soldiers to fight an 
+atlas.
+Better Pacifica - Didn't you just get so bored playing the same Pacifica 
+mission at the end over and over?
+		  Given they DID let you choose your mechs, but still, it was always the 
+same.  I've found
+		  that you could've selected what mission you wanted to play.  So you 
+could basically play
+		  any part of the game again with the mechs of your choosing.  Damn that 
+Dieron city raid
+		  would've made a fun street brawl.
+Base Building? - Don't know how exactly it would've worked but certain parts 
+of the program point to placing
+		 "ground radar."  Maybe you could've placed radar towers or something 
+around a map when you
+                 were defending or something.
+Lost Weapons - Yes it appears that the Arrow IV and Infernos were in the 
+game.  Actually the weapons may not
+               be lost at all, just on mechs that are only availible at the 
+end and since we can't see what
+               weapons they carry, we just didnt know.
+Lost Commands - Just a few missing quirks I've found like Cease fire, Cease 
+Assault (whatever that means)
+		and such.
+
+
+Hope you found this an informative and worth while read.  As I've mentioned 
+before I have other things that
+I'm currently busy with and so cannot continue my work on the Revenge of the 
+Crescent Hawks, but I hope you
+will.  If you have any questions, comments, suggestions, or discoveries, 
+please email me.
+
+J. Ozubko
+Ozubkoj@hotmail.com
+
+http://pretendo.homepage,com/
+

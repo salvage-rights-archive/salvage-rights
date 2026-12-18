@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal/fasa/m-rs-2750.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_fasa_m_rs_2750_zip_20261218.zip
+TITLE: m-rs-2750.zip
+
+ZIP archive with 21 entries:
+  Exterminator EXT-4D (2750).hmp (5411 bytes)
+  Bombardier BMB-12D (2750).hmp (5574 bytes)
+  Champion CHP-1N (2750).hmp (3526 bytes)
+  Crab CRB-27 (2750).hmp (4929 bytes)
+  Crockett CRK-5003-1.hmp (5107 bytes)
+  Black Knight BL6-KNT (2750).hmp (2707 bytes)
+  Flashman FLS-8K (2750).hmp (4809 bytes)
+  Guillotine GLT-3N.hmp (4532 bytes)
+  Hermes HER-1S.hmp (4185 bytes)
+  Highlander HGN-732 (2750).hmp (3860 bytes)
+  Hussar HSR-200-D (2750).hmp (4095 bytes)
+  King Crab KGC-000 (2750).hmp (3377 bytes)
+  Kintaro KTO-19.hmp (5162 bytes)
+  Kintaro KTO-19-RS.hmp (5469 bytes)
+  Lancelot LNC25-01 (2750).hmp (4876 bytes)
+  Mercury MCY-99.hmp (4251 bytes)
+  Mongoose MON-66 (2750).hmp (3922 bytes)
+  Sentinel STN-3L.hmp (5748 bytes)
+  Thorn THE-N (2750).hmp (3639 bytes)
+  Thug THG-11E (2750).hmp (2867 bytes)
+  Wyvern WVE-5N (2750).hmp (3664 bytes)

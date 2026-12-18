@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/brz-mc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_brz_mc_zip_20261218.zip
+TITLE: brz-mc.zip
+
+ZIP archive with 1 entries:
+  brz-mc.txt (1124 bytes)
+
+--- Preview: brz-mc.txt ---
+GRZ-MC Grizzly [Solaris VII]     90 tons
+
+Equipment                          Mass
+Internal Structure:                 9
+Engine:                270         14.5
+   Walking MP: 3
+   Running MP: 5
+   Jumping MP: 3
+Heat Sinks:          10 [20]        0
+Gyro:                               3
+Cockpit:                            3
+Armor Factor:         278 FF       15.5
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       29        42
+Center Torso (rear)          15
+R/L Torso          19        28
+R/L Torso (rear)             10
+R/L Arm            15        30
+R/L Leg            19        38
+
+Weapons and AmmoLocationCritical  Tonnage
+LB 10-X            RT      6        11
+Ammo (LB 10-X) 20  RT      2        2
+CASE               RT      1       0.5
+LB 10-X            LT      6        11
+Ammo (LB 10-X) 20  LT      2        2
+CASE               LT      1       0.5
+Hatchet            RA      6        6
+Hatchet            LA      6        6
+  
+  Cost & CV
+            Cost:  7,354,710 C-bills
+            Combat Value:  5022
+

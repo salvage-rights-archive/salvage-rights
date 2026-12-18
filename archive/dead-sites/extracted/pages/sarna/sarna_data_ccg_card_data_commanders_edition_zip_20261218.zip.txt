@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/card_data/commanders_edition.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_card_data_commanders_edition_zip_20261218.zip
+TITLE: commanders_edition.zip
+
+ZIP archive with 1 entries:
+  commanders_edition.txt (132987 bytes)

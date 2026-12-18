@@ -1,0 +1,26 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_argepla_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_argepla_v_20261218.zip
+TITLE: pa_m_argepla_v2.zip
+
+ZIP archive with 2 entries:
+  Argepla.dpk (126219 bytes)
+  Argepla.txt (616 bytes)
+
+--- Preview: Argepla.txt ---
+Author: Vereth
+
+Email: Avalon@onramp.net
+
+Mission: Argepla
+
+Description: Islands abound and the emeny lurks take out the enemy. Turrets will help in your effort capture them. Artilary is also avalable, hidden stacks on secret Islans can be reveald by capturing turret controlls. Sensors will keep your forces one step ahead of the enemy, capture the senors controll to gain an advantage. Mech bays will keep your mechs running strong.
+
+
+Planet: Port Arther
+Mission Type: Multiplyer
+Primary Objective Team1: Kill all enemy Units
+Primary Objective Team2: Kill all enemy Units
+
+Rp: 550000
+Drop Limit: 990

@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/fle-19.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_fle_19_zip_20261218.zip
+TITLE: fle-19.zip
+
+ZIP archive with 1 entries:
+  fle-19.txt (1387 bytes)
+
+--- Preview: fle-19.txt ---
+________FLE-19_______________________________FLEA________________________
+
+
+
+TONNAGE:							20
+
+INTERNAL STRUCTURE:		endo steel			 1.0
+
+ENGINE:				200 XL				 4.25
+
+	WALKING MP:	10(20)
+	RUNNING MP:	15(20)
+	JUMPING MP:	 0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			69 ff				 4.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			3		 9
+	CENTER TORSO		6		9/3
+	Rt/Lt TORSO		5		8/2
+	Rt/Lt ARM		3		 6
+	Rt/Lt LEG		4		 8
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Small Laser			RT		1		 0.5
+Small Laser			RT		1		 0.5
+Small Laser			LT		1		 0.5
+Small laser			LT		1		 0.5
+Small Laser			LT		1		 0.5
+Small Laser			RA		1		 0.5
+Small Laser			RA		1		 0.5
+Small Laser			LA		1		 0.5
+Small Laser			LA		1		 0.5
+MASC				 H		1		 1.0
+
+	For those of you who still believe that the up-close and personal
+attack is still best then this is the light mech for you.  With its better
+than 200KPH speed the fle-19 is able to close the distance with almost any
+mech and unleash a volly of weapons fire that can destroy a crippled mech
+and could even take out a completely fresh one with a couple of lucky
+hits.  Then run away just as quickly.  This mech is especially deadly if
+it has some heavy woods to hide in, making it almost impossible to hit (-4
+fle-19's movement -2 woods = 12 at medium range).
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

@@ -1,0 +1,663 @@
+SOURCE: https://www.sarna.net/files/download/designs/battlemech_designer/fasa/fasa_designs.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_battlemech_designer_fasa_fasa_designs_zip_20261218.zip
+TITLE: fasa_designs.zip
+
+ZIP archive with 493 entries:
+  3055-58/Assault/BRZ-A3_Berserker.bmi (858 bytes)
+  3055-58/Assault/DVS-2_Devastator.bmi (733 bytes)
+  3055-58/Assault/DVS-3_Devastator.bmi (723 bytes)
+  3055-58/Assault/EMP-6A_Emperor.bmi (905 bytes)
+  3055-58/Assault/GRN-D-02_Grand_Crusader.bmi (813 bytes)
+  3055-58/Assault/GUN-1ERD_Gunslinger.bmi (905 bytes)
+  3055-58/Assault/LGB-7Q_Longbow.bmi (822 bytes)
+  3055-58/Assault/LGB-7V_Longbow.bmi (863 bytes)
+  3055-58/Assault/LGB-OW_Longbow.bmi (746 bytes)
+  3055-58/Assault/M5K-6S_Mackie.bmi (751 bytes)
+  3055-58/Assault/Marauder_IIC.bmc (649 bytes)
+  3055-58/Assault/MR-V2_Cerberus.bmi (822 bytes)
+  3055-58/Assault/NG-C3A_Naginata.bmi (723 bytes)
+  3055-58/Assault/Behemoth.bmc (597 bytes)
+  3055-58/Assault/NSR-9FC_Nightstar.bmi (656 bytes)
+  3055-58/Assault/NSR-9J_Nightstar.bmi (811 bytes)
+  3055-58/Assault/OBK-M10_O-Bakemono.bmi (688 bytes)
+  3055-58/Assault/Phoenix_Hawk_IIC.bmc (648 bytes)
+  3055-58/Assault/PPR-5S_Salamander.bmi (709 bytes)
+  3055-58/Assault/SD1-0_Sunder.bmi (3174 bytes)
+  3055-58/Assault/SPT-N2_Spartan.bmi (772 bytes)
+  3055-58/Assault/SPT-NF_Spartan.bmi (743 bytes)
+  3055-58/Assault/STC-2C_Striker.bmi (671 bytes)
+  3055-58/Assault/STC-2D_Striker.bmi (637 bytes)
+  3055-58/Assault/TDK-7KMA_Thunder_Hawk.bmi (741 bytes)
+  3055-58/Assault/TDK-7X_Thunder_Hawk.bmi (702 bytes)
+  3055-58/Assault/TDK-7Y_Thunder_Hawk.bmi (671 bytes)
+  3055-58/Assault/T-IT-N10M_Grand_Titan.bmi (984 bytes)
+  3055-58/Assault/Warhammer_IIC.bmc (688 bytes)
+  3055-58/Assault/MR-5M_Cerberus.bmi (843 bytes)
+  3055-58/Assault/Kingfisher.bmc (3215 bytes)
+  3055-58/Assault/Kodiak.bmc (695 bytes)
+  3055-58/Assault/Kraken.bmc (647 bytes)
+  3055-58/Assault/PLG-3Z_Pillager.bmi (803 bytes)
+  3055-58/Assault/Naga.bmc (3041 bytes)
+  3055-58/Assault/Supernova.bmc (593 bytes)
+  3055-58/Assault/Turkina.bmc (3340 bytes)
+  3055-58/Assault/ALB-3U_Albatross.bmi (837 bytes)
+  3055-58/Assault/GRN-D-01_Grand_Crusader.bmi (851 bytes)
+  3055-58/Heavy/AV1-O_Avatar.bmi (3186 bytes)
+  3055-58/Heavy/BNDR-01A_Bandersnatch.bmi (782 bytes)
+  3055-58/Heavy/BHKU-O_Black_Hawk_KU.bmi (3118 bytes)
+  3055-58/Heavy/CTS-6Y_Cestus.bmi (717 bytes)
+  3055-58/Heavy/CTS-6Z_Cestus.bmi (690 bytes)
+  3055-58/Heavy/DAI-01_Daikyu.bmi (784 bytes)
+  3055-58/Heavy/DGR-3F_Dragon_Fire.bmi (839 bytes)
+  3055-58/Heavy/EXC-B2_Excalibur.bmi (687 bytes)
+  3055-58/Heavy/EXC-C1_Excalibur.bmi (687 bytes)
+  3055-58/Heavy/FLC-8R_Falconer.bmi (780 bytes)
+  3055-58/Heavy/GAL-1GLS_Gallowglas.bmi (848 bytes)
+  3055-58/Heavy/GAL-2GLS_Gallowglas.bmi (772 bytes)
+  3055-58/Heavy/Gallowglas_WD.bmc (694 bytes)
+  3055-58/Heavy/MDG-1A_Rakshasa.bmi (935 bytes)
+  3055-58/Heavy/MLN-1A_Merlin.bmi (809 bytes)
+  3055-58/Heavy/MLN-1B_Merlin.bmi (767 bytes)
+  3055-58/Heavy/MTR-5K_Maelstrom.bmi (833 bytes)
+  3055-58/Heavy/Night_Gyr.bmc (3350 bytes)
+  3055-58/Heavy/Rifleman_IIC.bmc (713 bytes)
+  3055-58/Heavy/THR-1L_Thunder.bmi (679 bytes)
+  3055-58/Heavy/TMP-3M_Tempest.bmi (825 bytes)
+  3055-58/Heavy/WR-DG-02FC_War_Dog.bmi (979 bytes)
+  3055-58/Heavy/Cauldron-Born.bmc (3233 bytes)
+  3055-58/Heavy/Crossbow.bmc (2933 bytes)
+  3055-58/Heavy/Galahad.bmc (609 bytes)
+  3055-58/Heavy/HRC-LS-9000_Hercules.bmi (939 bytes)
+  3055-58/Heavy/Grizzly.bmc (629 bytes)
+  3055-58/Heavy/Linebacker.bmc (3280 bytes)
+  3055-58/Heavy/ST-8A_Shootist.bmi (757 bytes)
+  3055-58/Heavy/Thresher.bmc (699 bytes)
+  3055-58/Heavy/Viper.bmc (808 bytes)
+  3055-58/Heavy/ANV-3M_Anvil.bmi (755 bytes)
+  3055-58/Heavy/PTR-4D_Penetrator.bmi (750 bytes)
+  3055-58/Light/BH-K305_Battle_Hawk.bmi (765 bytes)
+  3055-58/Light/BZK-F3_Hollander.bmi (691 bytes)
+  3055-58/Light/BZK-G1_Hollander.bmi (759 bytes)
+  3055-58/Light/DRT-3S_Dart.bmi (573 bytes)
+  3055-58/Light/Fire_Falcon.bmc (3111 bytes)
+  3055-58/Light/NTK-2Q_Night_Hawk.bmi (647 bytes)
+  3055-58/Light/HM-1_Hitman.bmi (974 bytes)
+  3055-58/Light/HMR-3M_Hammer.bmi (786 bytes)
+  3055-58/Light/HMR-3S_Hammer.bmi (761 bytes)
+  3055-58/Light/JA-KL-1532_Jackal.bmi (763 bytes)
+  3055-58/Light/Jenner_IIC.bmc (624 bytes)
+  3055-58/Light/NXS1-A_Nexus.bmi (955 bytes)
+  3055-58/Light/OW-1_Owens.bmi (3087 bytes)
+  3055-58/Light/RTX1-O_Raptor.bmi (3359 bytes)
+  3055-58/Light/SCB-9A_Scarabus.bmi (855 bytes)
+  3055-58/Light/SDR-9K_Venom.bmi (741 bytes)
+  3055-58/Light/SPR-5F_Spector.bmi (887 bytes)
+  3055-58/Light/TLN-5W_Talon.bmi (627 bytes)
+  3055-58/Light/ZPH-1A_Tarantula.bmi (671 bytes)
+  3055-58/Light/FNHK-9K_Falcon_Hawk.bmi (775 bytes)
+  3055-58/Light/Baboon.bmc (560 bytes)
+  3055-58/Light/FNHK-9K1A_Falcon_Hawk.bmi (749 bytes)
+  3055-58/Light/Hankyu.bmc (3120 bytes)
+  3055-58/Light/Locust_IIC.bmc (671 bytes)
+  3055-58/Light/Peregrine.bmc (651 bytes)
+  3055-58/Light/Piranha.bmc (717 bytes)
+  3055-58/Light/Vixen.bmc (658 bytes)
+  3055-58/Light/ALM-7D_Fireball.bmi (691 bytes)
+  3055-58/Medium/Battle_Cobra.bmc (2967 bytes)
+  3055-58/Medium/Black_Lanner.bmc (3211 bytes)
+  3055-58/Medium/CLN-7V_Chameleon.bmi (757 bytes)
+  3055-58/Medium/CLN-7W_Chameleon.bmi (635 bytes)
+  3055-58/Medium/CLN-7Z_Chameleon.bmi (622 bytes)
+  3055-58/Medium/DMO-1K_Daimyo.bmi (736 bytes)
+  3055-58/Medium/END-6Q_Enfield.bmi (799 bytes)
+  3055-58/Medium/FS9-O_Firestarter.bmi (3291 bytes)
+  3055-58/Medium/Griffin_IIC.bmc (654 bytes)
+  3055-58/Medium/GRM-R-PR29_Grim_Reaper.bmi (797 bytes)
+  3055-58/Medium/HUR-WO-R4M_Huron_Warrior.bmi (919 bytes)
+  3055-58/Medium/KIM-2_Komodo.bmi (862 bytes)
+  3055-58/Medium/KIM-2A_Komodo.bmi (853 bytes)
+  3055-58/Medium/KW1-LH2_Lineholder.bmi (704 bytes)
+  3055-58/Medium/KW1-LH3_Lineholder.bmi (673 bytes)
+  3055-58/Medium/LNX-9C_Lynx.bmi (720 bytes)
+  3055-58/Medium/LNX-9Q_Lynx.bmi (745 bytes)
+  3055-58/Medium/LNX-9R_Lynx.bmi (701 bytes)
+  3055-58/Medium/NGS-4S_Nightsky.bmi (743 bytes)
+  3055-58/Medium/RJN101-A_Raijin.bmi (795 bytes)
+  3055-58/Medium/Shadow_Cat.bmc (3054 bytes)
+  3055-58/Medium/SR1-O_Strider.bmi (3210 bytes)
+  3055-58/Medium/STH-1D_Stealth.bmi (793 bytes)
+  3055-58/Medium/STY-3C_Starslayer.bmi (915 bytes)
+  3055-58/Medium/STY-3D_Starslayer.bmi (850 bytes)
+  3055-58/Medium/TR1_Wraith.bmi (792 bytes)
+  3055-58/Medium/WTC-4M_Watchman.bmi (766 bytes)
+  3055-58/Medium/BJ2-O_Blackjack.bmi (3460 bytes)
+  3055-58/Medium/BSW-X1_Bushwacker.bmi (803 bytes)
+  3055-58/Medium/Goshawk.bmc (827 bytes)
+  3055-58/Medium/Grendel.bmc (3122 bytes)
+  3055-58/Medium/Hunchback_IIC.bmc (609 bytes)
+  3055-58/Medium/Hellhound.bmc (662 bytes)
+  3055-58/Medium/Shadow_Hawk_IIC.bmc (725 bytes)
+  3055-58/Medium/Nobori-nin.bmc (3329 bytes)
+  3055-58/Medium/Phantom.bmc (3264 bytes)
+  3055-58/Medium/Pouncer.bmc (3278 bytes)
+  3055-58/Medium/SNK-1V_Snake.bmi (694 bytes)
+  3055-58/Medium/APL-1M_Apollo.bmi (663 bytes)
+  3055-58/Medium/HUR-WO-R4L_Huron_Warrior.bmi (925 bytes)
+  3050/Assault/CGR-3K_Charger.bmi (751 bytes)
+  3050/Assault/BLR-3M_Battlemaster.bmi (778 bytes)
+  3050/Assault/CP-11-A_Cyclops.bmi (717 bytes)
+  3050/Assault/HGN-732_Highlander.bmi (765 bytes)
+  3050/Assault/HTM-27U_Hatamoto-Hi.bmi (804 bytes)
+  3050/Assault/HTM-27V_Hatamoto-Kaze.bmi (783 bytes)
+  3050/Assault/HTM-27W_Hatamoto-Ku.bmi (765 bytes)
+  3050/Assault/HTM-27Y_Hatamoto-Mizo.bmi (779 bytes)
+  3050/Assault/IMP-2E_Imp.bmi (730 bytes)
+  3050/Assault/VTR-9K_Victor.bmi (892 bytes)
+  3050/Assault/ZEU-9S_Zeus.bmi (776 bytes)
+  3050/Assault/MAD-4A_Marauder_II.bmi (758 bytes)
+  3050/Assault/BLR-3S_Battlemaster.bmi (767 bytes)
+  3050/Assault/BNC-5S_Banshee.bmi (781 bytes)
+  3050/Assault/CRK-5003-2_Katana.bmi (794 bytes)
+  3050/Assault/GOL-3M_Goliath.bmi (731 bytes)
+  3050/Assault/SHG-2F_Shogun.bmi (783 bytes)
+  3050/Assault/STK-5M_Stalker.bmi (888 bytes)
+  3050/Assault/STK-5S_Stalker.bmi (865 bytes)
+  3050/Assault/THG-11E_Thug.bmi (706 bytes)
+  3050/Assault/CP-11-C_Cyclops.bmi (702 bytes)
+  3050/Assault/CRK-5003-1_Crockett.bmi (814 bytes)
+  3050/Assault/HTM-27T_Hatamoto-Chi.bmi (823 bytes)
+  3050/Assault/SHG-2E_Shogun.bmi (804 bytes)
+  3050/Assault/CGR-1A9_Charger.bmi (772 bytes)
+  3050/Assault/ANH-2A_Annihilator.bmi (715 bytes)
+  3050/Assault/AS7-K_Atlas.bmi (875 bytes)
+  3050/Assault/AS7-S_Atlas.bmi (815 bytes)
+  3050/Assault/AWS-9M_Awesome.bmi (759 bytes)
+  3050/Assault/IMP-3E_Imp.bmi (775 bytes)
+  3050/Assault/KGC-001_King_Crab.bmi (859 bytes)
+  3050/Assault/MAD-5A_Marauder_II.bmi (795 bytes)
+  3050/Assault/KGC-000_King_Crab.bmi (740 bytes)
+  3050/Assault/MAL-1R_Mauler.bmi (830 bytes)
+  3050/Assault/Daishi.bmc (3769 bytes)
+  3050/Assault/Man_O'_War.bmc (3118 bytes)
+  3050/Assault/Masakari.bmc (3188 bytes)
+  3050/Assault/Gladiator.bmc (3376 bytes)
+  3050/Assault/ANH-1A_Annihilator.bmi (718 bytes)
+  3050/Heavy/CHP-3N_Champion.bmi (796 bytes)
+  3050/Heavy/CPLT-C3_Catapult.bmi (686 bytes)
+  3050/Heavy/DRG-5N_Dragon.bmi (677 bytes)
+  3050/Heavy/EXT-4D_Exterminator.bmi (761 bytes)
+  3050/Heavy/Mad_Cat.bmc (3868 bytes)
+  3050/Heavy/OTL-5M_Ostol.bmi (720 bytes)
+  3050/Heavy/QKD-5K_Quickdraw.bmi (803 bytes)
+  3050/Heavy/QKD-5M_Quickdraw.bmi (749 bytes)
+  3050/Heavy/RFL-5M_Rifleman.bmi (676 bytes)
+  3050/Heavy/TDR-7M_Thunderbolt.bmi (912 bytes)
+  3050/Heavy/RGL-5D_Rifleman.bmi (760 bytes)
+  3050/Heavy/AXM-2N_Axman.bmi (850 bytes)
+  3050/Heavy/BL-6-KNT_Black_Knight.bmi (802 bytes)
+  3050/Heavy/CES-3R_Ceasar.bmi (727 bytes)
+  3050/Heavy/CRD-4D_Crusader.bmi (679 bytes)
+  3050/Heavy/CRD-4K_Crusader.bmi (623 bytes)
+  3050/Heavy/CRD-5M_Crusader.bmi (936 bytes)
+  3050/Heavy/CRD-5S_Crusader.bmi (687 bytes)
+  3050/Heavy/CTF-1X_Cataphract.bmi (724 bytes)
+  3050/Heavy/FLS-8K_Flashman.bmi (730 bytes)
+  3050/Heavy/LNC25-01_Lancelot.bmi (633 bytes)
+  3050/Heavy/TDR-9S_Thunderbolt.bmi (820 bytes)
+  3050/Heavy/TDR-9SE_Thunderbolt.bmi (724 bytes)
+  3050/Heavy/WHM-7M_Warhammer.bmi (804 bytes)
+  3050/Heavy/ARC-5R_Archer.bmi (755 bytes)
+  3050/Heavy/ARC-5S_Archer.bmi (819 bytes)
+  3050/Heavy/ARC-5W_Archer.bmi (798 bytes)
+  3050/Heavy/AXM-1N_Axman.bmi (791 bytes)
+  3050/Heavy/CHP-1N_Champion.bmi (709 bytes)
+  3050/Heavy/CTF-3D_Cataphract.bmi (766 bytes)
+  3050/Heavy/CTF-3L_Cataphract.bmi (720 bytes)
+  3050/Heavy/DRG-5K_Grand_Dragon.bmi (650 bytes)
+  3050/Heavy/GLT-3N_Guillotine.bmi (769 bytes)
+  3050/Heavy/GLT-5M_Guillotine.bmi (866 bytes)
+  3050/Heavy/JM6-DD_JagerMech.bmi (806 bytes)
+  3050/Heavy/WHM-7S_Warhammer.bmi (734 bytes)
+  3050/Heavy/BL-9-KNT_Black_Knight.bmi (883 bytes)
+  3050/Heavy/BMB-12D_Bombardier.bmi (644 bytes)
+  3050/Heavy/GHR-5J_Grasshopper.bmi (733 bytes)
+  3050/Heavy/MAD-5M_Marauder.bmi (776 bytes)
+  3050/Heavy/MAD-5S_Marauder.bmi (683 bytes)
+  3050/Heavy/ON1-M_Orion.bmi (887 bytes)
+  3050/Heavy/OSR-2D_Ostroc.bmi (639 bytes)
+  3050/Heavy/Vulture.bmc (3112 bytes)
+  3050/Heavy/Thor.bmc (3311 bytes)
+  3050/Heavy/Loki.bmc (3159 bytes)
+  3050/Heavy/ARC-4M_Archer.bmi (731 bytes)
+  3050/Heavy/MAD-5D_Marauder.bmi (771 bytes)
+  3050/Light/SDR-7M_Spider.bmi (685 bytes)
+  3050/Light/FFL-4B_Firefly.bmi (699 bytes)
+  3050/Light/FLC-4N_Falcon.bmi (743 bytes)
+  3050/Light/FLC-4P_Falcon.bmi (711 bytes)
+  3050/Light/FLE-15_Flea.bmi (727 bytes)
+  3050/Light/FLE-17_Flea.bmi (765 bytes)
+  3050/Light/FLE-4_Flea.bmi (646 bytes)
+  3050/Light/FS9-S_Firestarter.bmi (899 bytes)
+  3050/Light/FS9-S1_Firestarter.bmi (869 bytes)
+  3050/Light/HER-1S_Hermes.bmi (652 bytes)
+  3050/Light/HER-3S_Hermes.bmi (689 bytes)
+  3050/Light/HER-3S1_Hermes.bmi (689 bytes)
+  3050/Light/HER-3S2_Hermes.bmi (715 bytes)
+  3050/Light/HNT-151_Hornet.bmi (678 bytes)
+  3050/Light/HNT-171_Hornet.bmi (814 bytes)
+  3050/Light/HSR-200-D_Hussar.bmi (559 bytes)
+  3050/Light/HSR-400-D_Hussar.bmi (620 bytes)
+  3050/Light/JR7-K_Jenner.bmi (720 bytes)
+  3050/Light/JVN-10P_Javelin.bmi (657 bytes)
+  3050/Light/LCT-1L_Locust.bmi (599 bytes)
+  3050/Light/LCT-3D_Locust.bmi (609 bytes)
+  3050/Light/LCT-3M_Locust.bmi (820 bytes)
+  3050/Light/LCT-3S_Locust.bmi (648 bytes)
+  3050/Light/MCY-97_Mercury.bmi (652 bytes)
+  3050/Light/MCY-99_Mercury.bmi (643 bytes)
+  3050/Light/MON-66_Mongoose.bmi (696 bytes)
+  3050/Light/OTT-7K_Ostscout.bmi (536 bytes)
+  3050/Light/PNT-10K_Panther.bmi (764 bytes)
+  3050/Light/RVN-3L_Raven.bmi (850 bytes)
+  3050/Light/FFL-4A_Firefly.bmi (727 bytes)
+  3050/Light/STG-5M_Stinger.bmi (783 bytes)
+  3050/Light/THE-N_Thorn.bmi (634 bytes)
+  3050/Light/UM-R63_Urbanmech.bmi (673 bytes)
+  3050/Light/VLK-QD_Valkyrie.bmi (776 bytes)
+  3050/Light/WLF-1_Wolfhound.bmi (637 bytes)
+  3050/Light/WLF-2_Wolfhound.bmi (618 bytes)
+  3050/Light/Wolfhound_IIC.bmc (634 bytes)
+  3050/Light/WSP-3M_Wasp.bmi (796 bytes)
+  3050/Light/WSP-3W_Wasp.bmi (740 bytes)
+  3050/Light/Dasher.bmc (3217 bytes)
+  3050/Light/Puma.bmc (3145 bytes)
+  3050/Light/Koshi.bmc (3242 bytes)
+  3050/Light/Uller.bmc (3418 bytes)
+  3050/Light/WSP-1S_Wasp.bmi (762 bytes)
+  3050/Light/COM-5S_Commando.bmi (773 bytes)
+  3050/Medium/VT-5M_Vulcan.bmi (786 bytes)
+  3050/Medium/Black_Hawk.bmc (3393 bytes)
+  3050/Medium/CLNT-2-3U_Clint.bmi (653 bytes)
+  3050/Medium/CN9-D_Centurion.bmi (764 bytes)
+  3050/Medium/CN9-D3_Centurion.bmi (827 bytes)
+  3050/Medium/CRB-27_Crab.bmi (794 bytes)
+  3050/Medium/DV-7D_Dervish.bmi (852 bytes)
+  3050/Medium/ENF-5D_Enforcer.bmi (818 bytes)
+  3050/Medium/GRF-1DS_Griffin.bmi (736 bytes)
+  3050/Medium/GRF-3M_Griffin.bmi (725 bytes)
+  3050/Medium/HBK-5M_Hunchback.bmi (712 bytes)
+  3050/Medium/HBK-5N_Hunchback.bmi (705 bytes)
+  3050/Medium/HCT-5S_Hatchetman.bmi (790 bytes)
+  3050/Medium/HOP-4C_Hoplite.bmi (594 bytes)
+  3050/Medium/HOP-4D_Hoplite.bmi (589 bytes)
+  3050/Medium/KTO-19_Kintaro.bmi (710 bytes)
+  3050/Medium/KTO-20_Kintaro.bmi (703 bytes)
+  3050/Medium/PXH-3D_Phoenix_Hawk.bmi (821 bytes)
+  3050/Medium/PXH-3K_Phoenix_Hawk.bmi (804 bytes)
+  3050/Medium/PXH-3M_Phoenix_Hawk.bmi (839 bytes)
+  3050/Medium/PXH-3S_Phoenix_Hawk.bmi (849 bytes)
+  3050/Medium/SCP-10_Scorpion.bmi (547 bytes)
+  3050/Medium/SHD-5M_Shadow_Hawk.bmi (762 bytes)
+  3050/Medium/WTH-2_Whitworth.bmi (668 bytes)
+  3050/Medium/STN-3L_Sentinel.bmi (633 bytes)
+  3050/Medium/STN-3M_Sentinel.bmi (642 bytes)
+  3050/Medium/TBT-7M_Trebuchet.bmi (888 bytes)
+  3050/Medium/VND-3L_Vindicator.bmi (739 bytes)
+  3050/Medium/BJ-2_Blackjack.bmi (667 bytes)
+  3050/Medium/VT-5S_Vulcan.bmi (839 bytes)
+  3050/Medium/SHD-2D2_Shadow_Hawk.bmi (748 bytes)
+  3050/Medium/WFT-1_Wolf_Trap.bmi (692 bytes)
+  3050/Medium/WVE-5N_Wyvern.bmi (770 bytes)
+  3050/Medium/WVE-9N_Wyvern.bmi (824 bytes)
+  3050/Medium/WVR-7D_Wolverine.bmi (799 bytes)
+  3050/Medium/WVR-7K_Wolverine.bmi (749 bytes)
+  3050/Medium/WVR-7M_Wolverine.bmi (779 bytes)
+  3050/Medium/HER-5S_Hermes_II.bmi (705 bytes)
+  3050/Medium/CDA-3M_Cicada.bmi (646 bytes)
+  3050/Medium/Dragonfly.bmc (3261 bytes)
+  3050/Medium/Fenris.bmc (3155 bytes)
+  3050/Medium/Ryoken.bmc (3237 bytes)
+  3050/Medium/ASN-23_Assassin.bmi (613 bytes)
+  3025/Light/COM-3A_Commando.bmi (634 bytes)
+  3025/Light/FS9-H_Firestarter.bmi (723 bytes)
+  3025/Light/FS9-M_Firestarter.bmi (730 bytes)
+  3025/Light/HER-1A_Hermes.bmi (571 bytes)
+  3025/Light/JR7-D_Jenner.bmi (658 bytes)
+  3025/Light/JR7-F_Jenner.bmi (611 bytes)
+  3025/Light/JVN-10F_Javelin.bmi (634 bytes)
+  3025/Light/JVN-10N_Javelin.bmi (602 bytes)
+  3025/Light/LCT-1E_Locust.bmi (546 bytes)
+  3025/Light/LCT-1M_Locust.bmi (539 bytes)
+  3025/Light/LCT-1S_Locust.bmi (539 bytes)
+  3025/Light/LCT-1V_Locust.bmi (584 bytes)
+  3025/Light/LCT-3V_Locust.bmi (573 bytes)
+  3025/Light/MCY-98_Mercury.bmi (562 bytes)
+  3025/Light/MON-67_Mongoose.bmi (569 bytes)
+  3025/Light/OTT-7J_Ostscout.bmi (529 bytes)
+  3025/Light/PNT-9R_Panther.bmi (607 bytes)
+  3025/Light/SDR-5D_Spider.bmi (584 bytes)
+  3025/Light/SDR-5K_Spider.bmi (607 bytes)
+  3025/Light/SDR-5V_Spider.bmi (568 bytes)
+  3025/Light/STG-3G_Stinger.bmi (583 bytes)
+  3025/Light/STG-3R_Stinger.bmi (610 bytes)
+  3025/Light/THE-S_Thorn.bmi (564 bytes)
+  3025/Light/UM-R60_UrbanMech.bmi (614 bytes)
+  3025/Light/UM-R60L_UrbanMech.bmi (618 bytes)
+  3025/Light/VLK-QA_Valkyrie.bmi (637 bytes)
+  3025/Light/VLK-QF_Valkyrie.bmi (622 bytes)
+  3025/Light/WSP-1A_Wasp.bmi (633 bytes)
+  3025/Light/WSP-1D_Wasp.bmi (668 bytes)
+  3025/Light/WSP-1K_Wasp.bmi (657 bytes)
+  3025/Light/WSP-1L_Wasp.bmi (601 bytes)
+  3025/Light/WSP-1W_Wasp.bmi (656 bytes)
+  3025/Light/HSR-300-D_Hussar.bmi (510 bytes)
+  3025/Light/COM-2D_Commando.bmi (648 bytes)
+  3025/Medium/BJ-1_Blackjack.bmi (629 bytes)
+  3025/Medium/ASN-21_Assassin.bmi (606 bytes)
+  3025/Medium/BJ-1DC_Blackjack.bmi (642 bytes)
+  3025/Medium/BJC-1DB_Blackjack.bmi (591 bytes)
+  3025/Medium/CDA-2A_Cicada.bmi (531 bytes)
+  3025/Medium/CDA-2B_Cicada.bmi (524 bytes)
+  3025/Medium/CDA-2C_Cicada.bmi (530 bytes)
+  3025/Medium/CLNT-1-2R_Clint.bmi (571 bytes)
+  3025/Medium/CLNT-2-3T_Clint.bmi (642 bytes)
+  3025/Medium/CLNT-2-4T_Clint.bmi (566 bytes)
+  3025/Medium/CN9-A_Centurion.bmi (630 bytes)
+  3025/Medium/CN9-AH_Centurion.bmi (574 bytes)
+  3025/Medium/CN9-AL_Centurion.bmi (662 bytes)
+  3025/Medium/CN9-YLW_Centurion.bmi (664 bytes)
+  3025/Medium/DV-6M_Dervish.bmi (748 bytes)
+  3025/Medium/ENF-4R_Enforcer.bmi (668 bytes)
+  3025/Medium/GRF-1N_Griffin.bmi (599 bytes)
+  3025/Medium/HBK-4J_Hunchback.bmi (698 bytes)
+  3025/Medium/HBK-4G_Hunchback.bmi (658 bytes)
+  3025/Medium/HBK-4H_Hunchback.bmi (648 bytes)
+  3025/Medium/GRF-1S_Griffin.bmi (651 bytes)
+  3025/Medium/HBK-4N_Hunchback.bmi (693 bytes)
+  3025/Medium/HBK-4P_Hunchback.bmi (711 bytes)
+  3025/Medium/HBK-4SP_Hunchback.bmi (620 bytes)
+  3025/Medium/HER-2S_Hermes_II.bmi (586 bytes)
+  3025/Medium/HER-4K_Hermes_III.bmi (521 bytes)
+  3025/Medium/HTC-3F_Hatchetman.bmi (662 bytes)
+  3025/Medium/KTO-18_Kintaro.bmi (630 bytes)
+  3025/Medium/PXH-1D_Phoenix_Hawk.bmi (594 bytes)
+  3025/Medium/PXH-1K_Phoenix_Hawk.bmi (598 bytes)
+  3025/Medium/SCP-1N_Scorpion.bmi (542 bytes)
+  3025/Medium/SHD-2H_Shadow_Hawk.bmi (680 bytes)
+  3025/Medium/SHD-2K_Shadow_Hawk.bmi (613 bytes)
+  3025/Medium/HER-2M_Hermes_II.bmi (619 bytes)
+  3025/Medium/STN-3K_Sentinel.bmi (615 bytes)
+  3025/Medium/TBT-5J_Trebuchet.bmi (611 bytes)
+  3025/Medium/TBT-5N_Trebuchet.bmi (587 bytes)
+  3025/Medium/TBT-5S_Trebuchet.bmi (643 bytes)
+  3025/Medium/TBT-7K_Trebuchet.bmi (554 bytes)
+  3025/Medium/VL-2T_Vulcan.bmi (683 bytes)
+  3025/Medium/VL-5T_Vulcan.bmi (702 bytes)
+  3025/Medium/VND-1AA_Vindicator.bmi (721 bytes)
+  3025/Medium/VND-1R_Vindicator.bmi (695 bytes)
+  3025/Medium/WTH-1_Whitworth.bmi (638 bytes)
+  3025/Medium/WTH-1S_Whitworth.bmi (652 bytes)
+  3025/Medium/WVE-6N_Wyvern.bmi (722 bytes)
+  3025/Medium/WVR-6K_Wolverine.bmi (635 bytes)
+  3025/Medium/WVR-6M_Wolverine.bmi (658 bytes)
+  3025/Medium/WVR-6R_Wolverine.bmi (636 bytes)
+  3025/Medium/PXH-1_Phoenix_Hawk.bmi (626 bytes)
+  3025/Medium/SHD-2D_Shadow_Hawk.bmi (717 bytes)
+
+--- Preview: MTErrata.txt ---
+FASA's otherwise excellent publication, "Maximum Tech"
+has the usual quota of errors.  For the offical errata
+concerning rules and equipment, consult FASA's web site
+at http://www.FASA.com
+
+Maximum Tech does have a number of additional errors,
+however.  Some users of BattleMech Designer may notice
+that costs and battle values of certain official FASA
+BattleMech designs do not match those listed in the back
+of Maximum Tech.  By repeatedly computing the cost and
+BVs of these designs by computer, calculator, and hand,
+it is apparent that the errors are on FASA's part.  To
+the best of my knowledge, the values given by BattleMech
+Designer are correct.
+
+I have determined the most likely reason(s) for the
+errors listed in Maximum Tech and have described them
+below.  Most of these errors appear in 'Mechs with the
+new Inner Sphere Level 2 equipment, or in Clan 'Mechs
+that utilize targeting computers.  The "FASA" value
+refers to the incorrect MaxTech cost or BV, while the
+"BMD" value refers to the correct BattleMech Designer
+computation.
+
+Gary C. Gruber
+grubilator@ncwebsurfer.com
+www.ncwebsurfer.com/croutoncommand
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+HMR-3S Hammer
+
+FASA Battle Value:  526
+BMD Battle Value:  528
+
+There is no known reason for the 2 BV discrepency.  It
+could merely be a typo, or a difference in rounding.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+FS9-O Firestarter-F
+
+FASA cost:  10,130,063
+BMD cost:  10,440,454
+
+The FASA cost calculations do not appear to include the
+price of the two ER Medium Lasers or the ER Small Laser.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+BJ2-O Blackjack-E
+
+FASA cost:  8,468,751
+BMD cost:  9,080,471
+
+FASA Battle Value:  1134
+BMD Battle Value:  1158
+
+The FASA cost calculations do not appear to inlcude the
+price of the Light Gauss Rifle, the two tons of Light
+Gauss Rifle ammunition, or the ER Small Laser.
+
+The FASA BV calculations appear to count one too many
+tons of explosive ammunition (20 points for explosive
+ammunition, times the movement factor multiplier of 1.2
+equals 24, the exact difference between the FASA and BMD
+battle value calculations.)  In this case, the Light
+Gauss Rifle ammunition may have mistakenly been counted
+as being "explosive."
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+P1 Perseus Prime
+
+FASA cost:  19,526,719
+BMD cost:  20,303,829
+
+The FASA cost calculations do no appear to include the
+price of the four ER Medium Lasers, the ER Small Laser,
+or the two tons of Ultra AC/10 ammunition
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+P1 Perseus-B
+
+FASA Battle Value:  1398
+BMD Battle Value:  1446
+
+The FASA BV calculations appear to count two too many
+tons of explosive ammunition (40 points for explosive
+ammunition, times the movement factor multiplier of 1.2
+equals 48, the exact difference between the FASA and BMD
+battle value calculations.)  The only discernable reason
+for this may be due to the leg-mounted AMS ammunition,
+which FASA may have accidentally counted twice for the
+purposes of explosive ammo.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+P1 Perseus-C
+
+FASA cost:  18,179,219
+BMD cost:  19,472,032
+
+FASA Battle Value:  1463
+BMD Battle Value:  1487
+
+The FASA cost calculations do no appear to include the
+price of the Light Gauss Rifle, the two tons of Light
+Gauss Rifle ammunition, three tons of Ultra AC/10
+ammunition, and three ER Medium Lasers
+
+The FASA BV calculations appear to count one too many
+tons of explosive ammunition (20 points for explosive
+ammunition, times the movement factor multiplier of 1.2
+equals 24, the exact difference between the FASA and BMD
+battle value calculations.)  In this case, the Light
+Gauss Rifle ammunition may have mistakenly been counted
+as being "explosive."
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+AWS-9M Awesome
+
+FASA Battle Value:  1445
+BMD Battle Value:  1469
+
+The FASA BV calculations appear to count one too many
+tons of explosive ammunition (20 points for explosive
+ammunition, times the movement factor multiplier of 1.2
+equals 24, the exact difference between the FASA and BMD
+battle value calculations.)  The only discernable reason
+for this may be due to the leg-mounted Streak SRM-2
+ammunition, which FASA may have accidentally counted
+twice for the purposes of explosive ammo.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Turkina-C
+
+FASA Battle Value:  2464
+BMD Battle Value:  2501
+
+There is no known reason for the 37 BV discrepency.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+TDK-7KMA Thunder Hawk
+
+FASA Battle Value:  1562
+BMD Battle Value:  1610
+
+The FASA BV calculations appear to count two too many
+tons of explosive ammunition (40 points for explosive
+ammunition, times the movement factor multiplier of 1.2
+equals 48, the exact difference between the FASA and BMD
+battle value calculations.)  The only discernable reason
+for this may be due to the leg-mounted Arrow IV
+ammunition, which FASA may have accidentally counted
+twice for the purposes of explosive ammo.
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+The FASA cost calculations for the following Clan
+BattleMechs did not include the price of the targeting
+computer...
+
+Dasher-D
+
+FASA cost:  4,139,051
+BMD cost:  4,154,051
+
+Fire Falcon-B
+
+FASA cost:  4,509,117
+BMD cost:  4,540,367
+
+Puma Prime
+
+FASA cost:  6,971,063
+BMD cost:  7,021,688
+
+Phantom-C
+
+FASA cost:  10,377,325
+BMD cost:  10,394,825
+
+Pouncer Prime
+
+FASA cost:  8,703,189
+BMD cost:  8,755,689
+
+Pouncer-D
+
+FASA cost:  9,113,389
+BMD cost:  9,148,389
+
+Goshawk (Vapor Eagle)
+
+FASA cost:  12,181,295
+BMD cost:  12,227,795
+
+Loki Prime
+
+FASA cost:  19,012,815
+BMD cost:  19,074,690
+
+Thor-D
+
+FASA cost:  20,923,461
+BMD cost:  20,965,961
+
+Night Gyr-C
+
+FASA cost:  20,097,657
+BMD cost:  20,207,032
+
+Viper (Black Python)
+
+FASA cost:  18,768,750
+BMD cost:  18,838,750
+
+Masakari Prime
+
+FASA cost:  26,309,700
+BMD cost:  26,425,325
+
+Masakari-A
+
+FASA cost:  26,141,466
+BMD cost:  26,233,966
+
+Masakari-B
+
+FASA cost:  25,769,731
+BMD cost:  25,862,231
+
+Masakari-C
+
+FASA cost:  25,384,122
+BMD cost:  25,499,747
+
+Gladiator-C
+
+FASA cost:  36,163,158
+BMD cost:  36,236,283
+
+Turkina-B
+
+FASA cost:  25,360,969
+BMD cost:  25,507,219
+
+
+
+

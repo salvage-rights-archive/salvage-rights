@@ -1,0 +1,47 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/warfare/wdamm.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_warfare_wdamm_zip_20261218.zip
+TITLE: wdamm.zip
+
+ZIP archive with 4 entries:
+  setup.exe (142848 bytes)
+  SETUP.LST (5090 bytes)
+  WDAMM.CAB (1386696 bytes)
+  readme.txt (1229 bytes)
+
+--- Preview: readme.txt ---
+Greetings Mechwarrior,
+
+Dieses Programm ist sehr leicht und simpel gehalten,
+deswegen sollte es auch so zu bedienen sein.
+Hier erst einmal die Anleitung:
+Wenn Du das Programm zum ersten Mal startest, dann
+solltest Du unter Datei den Menüpunkt Konfiguration
+aufrufen. Dort stellst du dann ein, in welchem Verzeichniss
+das Warfare Demo Alpha liegt. Falls du eine größere
+Auswahl an Mechs haben willst, dann kopier sie in das
+Unterverzeichniss "configs" in Stammverzeichniss dieses
+Programmes, trage sie in der Konfigurationsmaske ein und fertig.
+WICHTIG:
+Der eingetragene Name muß dem der Datei entsprechen, in welcher
+die Daten des Mechs stehen, ohne ".txt".
+
+Der Rest des Programmes ist eigentlich selbsterklärend!
+
+Viel Spass bei Warfare Demo Alpha!
+
+
+
+23.06.2001: Anmerkung von Markus Kerlin
+Ein tolles Programm.
+Hier noch ein paar Details für die, die vielleicht 
+ähnliche Probleme beim installieren haben, wie ich hatte!!
+- Einfach das Setup aktivieren.
+- dann das Programm nach dem installieren öffnen und unter 
+Datei-->Konfiguration den Phad zur WarFare Version und zwar 
+nur den Ordner WarFare legen, also nicht WarFare/mechdata!!
+
+Dann sollte es funktionieren....
+
+Viel Spass damit ;-)
+

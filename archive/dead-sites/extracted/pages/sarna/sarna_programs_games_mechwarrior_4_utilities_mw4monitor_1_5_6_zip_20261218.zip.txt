@@ -1,0 +1,198 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/mw4monitor_1.5.6.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_mw4monitor_1_5_6_zip_20261218.zip
+TITLE: mw4monitor_1.5.6.zip
+
+ZIP archive with 9 entries:
+  Server.ini (9735 bytes)
+  MW4Monitor.exe (613376 bytes)
+  Readme.txt (19948 bytes)
+  EvilBot.ini (5657 bytes)
+  GermanServer.ini (9710 bytes)
+  Mapcycle.ini (4082 bytes)
+  MapcycleV-BK.ini (4543 bytes)
+  MapCycleEditor.exe (392192 bytes)
+  Start.bat (278 bytes)
+
+--- Preview: Readme.txt ---
+*******************************************************************************
+*** MW4 Monitor 1.5.6 open beta, readme file.                               ***
+*** Author: Giovanni "EvilCow" Di Sirio                                     ***
+***                                                                         ***
+*** E-Mail: herpes@ngi.it ICQ: 1302108                                      ***
+*** Developed with MekTek contribution: http://www.mektek.net               ***
+*** Homepage: http://mw4.ngi.it/evilbot                                     ***
+*** Open Beta Forum: http://www.mektek.net/forums/index.php?act=SF&f=12     ***
+*******************************************************************************
+
+This is a beta release of the MW4-Monitor, bugs are very possible.
+Bug reports and new ideas are really welcome.
+
+******************************
+*** MW4-Monitor background ***
+******************************
+
+MW4 games have a poor server support, this makes the life for server admins
+really hard at times. Other multiplayer games (Tribes as example) are really
+server feature rich compared to MW4.
+The DEV team acknowledged this and made the Win32 dedicated server, a step in
+the right direction but still poor compared to other popular games.
+The idea at the base of MW4-Monitor project is to bring some features of the
+Tribes dedicated server into MW4.
+
+******************************
+*** Basic list of features ***
+******************************
+
+- Players votes: map, kick, admin.
+- Warnings and auto-kicks for suicides, TKs, bad language.
+- Programmable taunt bot, this makes the players aware that something different
+  exists on the server, players feedback is usually positive.
+- Tournament mode, the maps don't cycle but are selected by players or by a
+  public admin (a player can become public admin by vote).
+- Telnet admin interface.
+- Integrated FTP server for remote server management.
+
+******************************
+*** Design choices         ***
+******************************
+
+- The monitor offers a limited GUI, all options must be set into the configuration
+  files, all operations are possible by inside the game or the telnet
+  interface. I prefer features over "easy to use" because usually server admins
+  are technically skilled people.
+- The monitor doesn't search for a started server, it starts the server by itself
+  and monitors it all the time, closing the monitor you shutdown the server too.
+- The monitor is designed for dedicated, remotely-operated servers not for the
+  usual desktop user.
+- The monitor is tested on W2K SP2 and XP. It **does not work** under W95, W98,
+  W98SE and WME, there are no plans to support those "operating systems".
+- The monitor is only tested on English and German versions of the games.
+
+******************************
+*** Installation           ***
+******************************
+
+- Unzip the files into your main game directory, no files will be overwritten.
+
+******************************
+*** Monitor setup          ***
+******************************
+
+- Edit Server.ini, insert you server configuration here, documentation is
+  inside the file as remarks.
+- If needed edit Mapcycle.ini with the Map Cycle Editor included with the
+  monitor. You don't have to do this unless you want a different mapcycle or
+  you modified your NFM files.
+
+******************************
+*** Server setup           ***
+******************************
+
+- Run your dedicated server manually and setup all required options, then close
+  it.
+
+******************************
+*** Server execution.      ***
+******************************
+
+Run the MW4Monitor.exe program, after that the following things will happen.
+
+1 - The monitor starts a dedicated server.
+2 - The monitor automatically cycles server setup screens.
+
+While the server is starting *do not* try to move or click the monitor or the
+server, this often stops the starting process.
+After the server started and the monitor goes into the "logging" state you can
+safely rearrange windows.
+
+******************************
+*** Multiple servers       ***
+******************************
+
+To run multiple servers within the same Mercs directory you can create multiple
+Server.ini files renaming them: Server1.ini, Server2.ini etc etc.
+After that you have to launch the monitor with the config file as command line
+parameter. I suggest to make 2 desktop shortcuts to MW4Monitor.exe and edit the
+properties to add the config files as parameter.
+Note that you can make different mapcycles and bots too.
+
+******************************
+*** REPORT A PROBLEM       ***
+******************************
+
+Send me a description of the problem (as detailed as possible) and following
+files:
+
+- Option.ini
+- Server.ini
+- Evilbot.ini
+- Mapcycle.ini
+- ErrorLog.txt
+
+herpes@ngi.it
+
+******************************
+*** Versions History       ***
+******************************
+
+Version 1.5.6
+- NEW FEATURE: Now it is possible to create unit taunts for those units that
+  have the tag at the end of the nickname.
+- NEW FEATURE: Added an option (Server.ini) to make admins immune to kick votes.
+- NEW FEATURE: Admin telnet command now accept player ID too.
+- Fixed a problem with map votes born in 1.5.5.
+- Fixed again the setting "Force 1st person perspective".
+- Fixed again the autokick for illegal chars in nicknames.
+- Modified the interface to plugins DLL to make useable more easly with other
+  languages, mainly C and C++, this mean you have to use the newer versions of
+  ServerScript.dll and AutoReboot.dll.
+- Fixed a bug that allowed players to not be recognized by the bot by using
+  duplicate nicknames. From this version duplicate nicknames can be kicked
+  automatically (strongly suggested).
+
+Version 1.5.5
+- NEW FEATURE: Randomize mode. This feature allows to change map settings
+  randomly. Affected settings are: Visibility, TimeOfDay, Weather, Stock mechs.
+  In MapCycle.ini there are settings to: enable/disable the feature and change
+  the probability that a setting is changed. New vote "-vote randomize on|off",
+  new admin command "-randomize on|off" and new telnet command
+  "randomize on|off".
+- NEW FEATURE: Stock Mechs and Radar setting for mapcycle.ini entries.
+- NEW FEATURE: MapCycleEditor updated to support Radar and Stock settings.
+- Fixed the setting "Force 1st person perspective", it never worked in Mercs PR1
+  because the string on the server GUI was different (they finally corrected
+  that "persion" in "person").
+- Fixed a bug in autokick for illegal chars in nicknames.
+
+Version 1.5.4
+- NEW FEATURE: Unit taunts. Now it is possible to define a taunts set for a
+  whole unit. The bot checks name prefixes, see the example in EvilBot.ini
+  file.
+- Fixed the chat command "-tournament on/off".
+- Fixed the bug that prevented to create custom taunts for nicknames containing
+  '[' or ']' chars.
+  This workaround must be used while defining custom taunts: write the '[' char
+  as '((' and the ']' char as '))' into the ini file section labels.
+  Example: write [((XYZ))Hammer] instead of [[XYZ]Hammer].
+- Removed the bot name from lines generated by "-list maps" and "-list players"
+  to reduce chat spam.
+
+Version 1.5.3
+- NEW FEATURE: Added settings in server.ini for AllowJoinInProgress and
+  JoinTimeLimit.
+- NEW FEATURE: Added optional command to start/stop tournament mode for public
+  admins.
+
+Version 1.5.2
+- Added support for Mercs PR1, it is gametype 3, remember to modify your
+  server.ini. The support for PR1 will be improved in next releases, this one
+  just makes it work. Support for CNR is needed and some modifications to the
+  MapCycleEditor and tournament commands too.
+
+Version 1.5.1
+- Fixed the problem that prevented votes, the classic < instead of >=...
+
+Version 1.5.0
+- NEW FEATURE: FTP Server (limited to game directory and subtree).
+- NEW FEATURE: Exp

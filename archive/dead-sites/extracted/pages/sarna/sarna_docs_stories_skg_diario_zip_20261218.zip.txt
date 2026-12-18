@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/docs/stories/skg_diario.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_stories_skg_diario_zip_20261218.zip
+TITLE: skg_diario.zip
+
+ZIP archive with 1 entries:
+  SKG Diario.txt (305196 bytes)

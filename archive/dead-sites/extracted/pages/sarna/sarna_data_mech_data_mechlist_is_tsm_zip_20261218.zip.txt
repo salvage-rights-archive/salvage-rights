@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/is-tsm.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_is_tsm_zip_20261218.zip
+TITLE: is-tsm.zip
+
+ZIP archive with 1 entries:
+  is-tsm.txt (1216 bytes)
+
+--- Preview: is-tsm.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+VR50  LCT-1L Locust                   20            364   772   138 1958800   160 8/12/0    64  8  10/2   8/2    4  8  10 ML 2xMG(200) tsm
+VR55  SCB-9T Scarabus                 30    X E F   820   0     0   6033820   300 10/15/0   99  9  12/6   10/4   9  13 10 2xML 2xSL hatchet ecm tag tsm
+VR50  CN9-D3 Centurion                50    X E     1018  2475  0   10921565  300 6/9/0     136 9  18/7   13/6   16 16 10 LB10(20) ML LRM10(24) ML* () artemis tsm
+VR60  CN9-YLW2 Yen-Lo-Wang            50    X E     1327  0     0   10191000  200 4/6/0     144 9  21/6   18/5   13 18 10 GR(16) 2xMPL MPL* tsm (Kai Allard-Liao)
+3060  TSG-9H Ti Ts'Ang                60    X E   D 1462  0     0   15368960  360 6/9/6     200 9  30/9   22/6   20 28 13 5xML+ 4xSL+ hatchet tag tsm
+3060  TSG-9J Ti Ts'Ang                60    X E   D 1464  0     0   15307360  360 6/9/6     200 9  30/9   22/6   20 28 12 LL+ 3xML+ 2xSL+ hatchet tsm
+FMDC  NDA-1K No-Dachi                 70    X E   D 1184  0     0   17628888  350 5/8/0     192 9  29/10  22/8   20 22 10 PPC+ SRM2(50) SRM4(25) ML 2xMRM20(12) sword tsm
+

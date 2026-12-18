@@ -1,0 +1,160 @@
+SOURCE: https://www.sarna.net/files/download/designs/mek_maker/fasa/3050_mechs_v3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_mek_maker_fasa_3050_mechs_v3_zip_20261218.zip
+TITLE: 3050_mechs_v3.zip
+
+ZIP archive with 58 entries:
+  3050+mechs/AV1O.MEP (2744 bytes)
+  3050+mechs/AV1OA.MEP (2413 bytes)
+  3050+mechs/AV1OB.MEP (2487 bytes)
+  3050+mechs/BCOBAPME.MEP (2238 bytes)
+  3050+mechs/BCOBRAA.MEP (2219 bytes)
+  3050+mechs/BCOBRAB.MEP (2211 bytes)
+  3050+mechs/BHAWKPME.MEP (1794 bytes)
+  3050+mechs/BSWS2.MEP (2500 bytes)
+  3050+mechs/BSWX1.MEP (2601 bytes)
+  3050+mechs/CHMX1.MEP (2567 bytes)
+  3050+mechs/COUGRPME.MEP (2210 bytes)
+  3050+mechs/DAISHIB.MEP (2500 bytes)
+  3050+mechs/DASHIPME.MEP (2529 bytes)
+  3050+mechs/DASIPROM.MEP (2288 bytes)
+  3050+mechs/DASIWMKR.MEP (2235 bytes)
+  3050+mechs/EMP6A.MEP (2342 bytes)
+  3050+mechs/HANKUA.MEP (2073 bytes)
+  3050+mechs/HANKUB.MEP (2284 bytes)
+  3050+mechs/HANKUC.MEP (2104 bytes)
+  3050+mechs/HANKUPME.MEP (2334 bytes)
+  3050+mechs/HBK2C.MEP (1866 bytes)
+  3050+mechs/KODIAK.MEP (2140 bytes)
+  3050+mechs/LOKIPME.MEP (3212 bytes)
+  3050+mechs/MADR2C.MEP (2106 bytes)
+  3050+mechs/MAL1R.MEP (2363 bytes)
+  3050+mechs/MASAPME.MEP (2214 bytes)
+  3050+mechs/MCATA.MEP (2319 bytes)
+  3050+mechs/MCATC.MEP (2648 bytes)
+  3050+mechs/MCATD.MEP (2271 bytes)
+  3050+mechs/MCATH.MEP (2305 bytes)
+  3050+mechs/MCATPME.MEP (2496 bytes)
+  3050+mechs/MCATPRYD.MEP (2317 bytes)
+  3050+mechs/MCATS.MEP (2487 bytes)
+  3050+mechs/MNOWRA.MEP (2479 bytes)
+  3050+mechs/MNOWRC.MEP (2356 bytes)
+  3050+mechs/MNOWRD.MEP (2466 bytes)
+  3050+mechs/MNOWRPME.MEP (2436 bytes)
+  3050+mechs/NOCATPME.MEP (2132 bytes)
+  3050+mechs/PUMAPME.MEP (2305 bytes)
+  3050+mechs/RIFLMN2C.MEP (2042 bytes)
+  3050+mechs/RYOKNPME.MEP (1864 bytes)
+  3050+mechs/SD1O.MEP (2417 bytes)
+  3050+mechs/SD1OB.MEP (2474 bytes)
+  3050+mechs/SD1OD.MEP (2164 bytes)
+  3050+mechs/SUPRNOVA.MEP (1913 bytes)
+  3050+mechs/THORPME.MEP (2578 bytes)
+  3050+mechs/TRKNAPME.MEP (2378 bytes)
+  3050+mechs/ULLERPME.MEP (2364 bytes)
+  3050+mechs/UZL4W.MEP (2654 bytes)
+  3050+mechs/VULTRPME.MEP (2323 bytes)
+  3050+mechs/WHM2C.MEP (2215 bytes)
+  3050+mechs/ZPH1A.MEP (1836 bytes)
+  3050+mechs/READ ME BEFORE USE!!!.txt (2916 bytes)
+  3050+mechs/ (0 bytes)
+  3050+mechs/KRAKEN.MEP (2303 bytes)
+  3050+mechs/VIXEN.MEP (2167 bytes)
+  3050+mechs/VIXEN2.MEP (2158 bytes)
+  3050+mechs/VIXEN3.MEP (2245 bytes)
+
+--- Preview: 3050+mechs/READ ME BEFORE USE!!!.txt ---
+3050+ 'MECHS v.3  4:58 PM 5/16/02
+
+Hello, you may know me as BATTLEMASTER, or Tim Vinni (either name is ok, but I prefer BATTLEMASTER).  The folder you've been sent or downloaded contains BattleMech Designs maded with Mech Engineer Pro.  These designs are 3050+ 'mechs used for play in MegaMek.  There are a few notes that I have for these 'mechs (especally for Clan 'Mechs):
+
+-The Clan Weapons (and some Inner Sphere Weapons), and equipment have been replaced with their Inner Sphere Level 1 counterparts.  Equipment (such as ECM, C3 Computer) has been removed entirely.
+
+-Some of the 'mech variants have not been featured because of the incompatibility of weapons in MegaMek (Ex.  Gauss Rifle).
+
+-Some 'mechs (mainly the Masakari) have had some systems replaced with more heatsinks, therefore, the heat dissapation ability might be better than the original design.
+
+<<<<<<INSTALLATION INSTRUCTIONS>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to MegaMek/Data.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/Mep, and paste the .mep files there.
+
+7.  Hop in the cockpit and start the Brawl!!!
+
+<<<<<<UPDATING YOUR 3050+ 'MECHS>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to MegaMek/Data.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/Mep, and paste the .mep files there.
+
+7.  Your PC will ask you if you want to replace the existing files.  Click on "Yes to All".  They will be replaced, and the new ones will be put in.
+
+8.  Hop in the cockpit and start the Brawl!!!
+
+
+<<<<<<'MECHS IN THIS FILE (IN THEIR FILE ORDER)>>>>>>
+
+AVO-1, AVO-1A, AVO-1B Avatar
+Battle Cobra PRIME, A, B
+Black Hawk PRIME
+BSW-S2, BSW-X1 Bushwacker
+CHM-X1 Chimera
+Cougar PRIME
+Daishi B
+Daishi PRIME
+Daishi Prometheus
+Daishi Widowmaker
+EMP-6A Emperor
+Hankyu A, B, C, PRIME
+Hunchback IIC
+Kodiak
+Kraken
+Loki PRIME
+Marauder IIC
+MAL-1R Mauler
+Masakari PRIME
+Mad Cat A, C, D, H, PRIME, PRYDE, S
+Man O' War A, C, D, PRIME
+Nova Cat PRIME
+Puma PRIME
+Rifleman IIC
+Ryoken PRIME
+SD1-O, SD1-0B, SD1-0D Sunder
+Supernova
+Thor PRIME
+Turkina PRIME
+Uller PRIME
+UZL-4W Uziel
+Vixen, 2, 3
+Vulture PRIME
+Warhammer IIC
+ZPH-1A Tarantula
+
+Any questions or comments?  Contact me at TVBattlemaster@cs.com, or post in the MechWarrior/BattleTech Forums at THE DARK KNIGHT MERCENARY FORUM, at http://battlemaster.proboards.com.  You have to be a member to post.  Sorry!!!
+
+I'd like to thank MaSaKaRi for hosting this download on his site, http://www.battletechmodproductions.com.  Thanks a lot:)
+
+You could find MegaMek at http://megamek.sourceforge.net.
+
+Thank you for showing your interest for these 'mechs:)
+
+BATTLEAMASTER (iKhan, Dark Knight Mercenary Corps)
+
+

@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/is-masc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_is_masc_zip_20261218.zip
+TITLE: is-masc.zip
+
+ZIP archive with 1 entries:
+  is-masc.txt (3438 bytes)
+
+--- Preview: is-masc.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3050  FLE-17 Flea                     20      E     371   834   114 1842000   120 6/9/0     48  5  8/3    5/3    4  4  10 2xMPL FL 2xSL* masc
+3050  MCY-97 Mercury                  20        F   380   894   146 2082700   160 8/12/0    54  5  7/4    6/2    5  6  10 ML SL beagle masc
+2750  MCY-99 Mercury                  20        F   471   881   147 1908040   160 8/12/0    54  5  7/4    6/2    5  6  10 2xML 2xSL masc
+3050  HER-3S Hermes                   30      E F   510   1309  120 3704871   270 9/14/0    45  5  6/2    6/2    4  4  10 2xML beagle masc
+VR50  HER-3S1 Hermes                  30      E F   572   1319  121 3483870   270 9/14/0    45  5  6/2    6/2    4  4  10 2xML ecm masc
+VR50  HER-3S2 Hermes                  30      E F   466   1338  122 3457870   270 9/14/0    45  5  6/2    6/2    4  4  10 ML ecm tag masc
+3055  HM-1 Hitman                     30    X E     704   1664  198 5576870   210 7/11/0    80  8  10/6   8/4    7  9  10 3xML LRM5(24) artemis ecm beagle tag masc
+SOL7  SA-MN Mantis                    30    X E F D 490   1765  0   5683600   270 9/14/0    89  9  14/6   7/4    8  11 12 ML 2xSL claw claw masc
+VR50  VT-5S Vulcan                    40    X   F   681   2098  382 7255500   240 6/9/6     90  8  10/6   10/5   6  12 10 UAC5(20) ML FL MG(200) () masc
+3060  BEO-12 Beowulf                  45    X   F D 1147  0     0   9180240   270 6/9/6     153 9  21/7   16/6   14 22 12 LPL 2xML+ beagle tag masc
+VR50  PXH-3S Phoenix Hawk             45    X   F D 1037  2898  358 8910540   270 6/9/6     143 7  21/5   17/4   14 20 10 LPL 2xML 2xMG(200) () ams(24) masc
+3055  STH-1D Stealth                  45    X E   D 1067  3002  424 10166240  315 7/11/7    144 9  21/6   17/5   12 20 10 2xML SRM6(15) SSRM2(50) beagle masc
+3060  MS1-O Men Shen-A                55  O X E   D 1347  0     0   16897906  330 6/9/0     176 9  26/7   20/6   17 24 10 LB10(20) 3xML+ tag beagle masc
+3060  MS1-O Men Shen-B                55  O X E   D 1155  0     0   16719656  330 6/9/0     176 9  26/7   20/6   17 24 10 2xLB2(45) 4xML+ beagle masc
+3060  MS1-O Men Shen-C                55  O X E   D 1064  0     0   16226079  330 6/9/0     176 9  26/7   20/6   17 24 11 2xLPL SL+ ecm beagle masc
+3060  MS1-O Men Shen-Primary          55  O X E   D 1197  0     0   16570469  330 6/9/0     176 9  26/7   20/6   17 24 10 LRM15(8) 4xMPL artemis beagle masc
+3050  WVR-7D Wolverine                55    X   F   1090  3122  391 11266182  275 5/8/5     179 9  24/8   20/6   18 25 13 UAC5(20) MPL SRM6(15) () masc
+VR50  WVR-7M Wolverine                55    X     D 1309  3772  393 11224919  275 5/8/5     160 9  23/8   20/6   16 18 12 2xLL+ 2xMPL SRM6(15) masc
+VR50  CTF-3L Cataphract               70    X     D 1294  4870  570 8673003   280 4/6/0     176 9  26/9   16/9   22 19 16 LB10(20) PPC+ 2xMPL 2xMPL* masc
+SOL7  CDG-1B Cudgel                   80    X E   D 1127  5363  0   9616441   400 5/8/0     232 9  35/10  26/8   25 30 16 SRM6(15) 2xSPL 10xMG(200) hatchet masc
+3055  BRZ-A3 Berserker                100   X E   D 1666  6944  793 32176333  400 4/6/0     296 9  46/15  31/10  34 38 16 PPC+ 2xLPL FL hatchet ams(12) ecm masc
+VR55  BRZ-B3 Berserker                100   X E   D 1659  0     0   32060334  400 4/6/0     296 9  46/15  31/10  34 38 16 PPC+ 2xLRM10(48) FL hatchet ams(12) ecm masc
+

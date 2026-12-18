@@ -1,0 +1,29 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_hanoi_v1-2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_hanoi_v1_2_zip_20261218.zip
+TITLE: pa_s_hanoi_v1-2.zip
+
+ZIP archive with 2 entries:
+  Hanoi.dpk (340712 bytes)
+  Hanoi Readme.txt (1757 bytes)
+
+--- Preview: Hanoi Readme.txt ---
+Maker: Swabb swabracer@aol.com
+Mission Name: Hanoi Hilton
+Type: Solo Seek and Destroy
+Tile Set: Port Aurthur
+Fire Support: Yes
+Time: None
+Difficulty: Elite, yet beatable
+Hacks: Yup
+Time To Build: about 4 hrs
+Tonnage: 750
+Cash: enough
+Current Version: 1.2
+
+Brief: Welcome to planet Indochi.  It was settled mainly by migrant farmers in the early days of the Terran Hegemony.  Many of these farmers were of southeast asian decent, so may of the land masses are named after ancient Terran political boundaries in southeast asia ie. Vietnam, Laos, Thailand, etc...  Well the Clanners have taken over this planet (Consider it on the edge of the Draconis Combine).  As a knock at ancient terran history, they have decided to set up a prison camp known as the Hanoi Hilton, which was a POW camp in Hanoi, the capital of Communist Vietnam during the mid 20th century, and the early 21st century.  Many of our brass here in comstar trace there routes back into the 20th century military of a nation on terra called the United States.  This origional Hanoi Hilton was not a well liked place.  War crimes, similar to those commited during the age of war beofre the formation of our blessed order, were commited in this place.  We believe political dissidents, and higher ranking military leaders of the Indochi Planetary Militia are being held here in conditions that go against everything the Ares Conventions, and the famous Geneva Conventions of ancient Terra, stand for.  Destory the Command Buildings in the POW camp, Destroy the Command Buildings at the Airbase, and capture the bunker at the airbase.
+
+Version History:
+1.0-Brainless Dummy Mechs
+1.1-Personal Test with Early Brains and Colors
+1.2-Current Issue, Nicely Brained Mechs, and Colors

@@ -1,0 +1,248 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/lct3ppcb.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_lct3ppcb_zip_20261218.zip
+TITLE: lct3ppcb.zip
+
+ZIP archive with 1 entries:
+  lct3ppcb.txt (4634 bytes)
+
+--- Preview: lct3ppcb.txt ---
+
+
+LCT-3PPCB LOCUST
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass: 20 Tons
+
+Chassis: Corean-II Delux Endo Steel
+
+Power Plant: 160 LTV XL
+
+Cruising Speed: 86.4 kph
+
+Maximum Speed: 129.6 kph
+
+Jump Jets: None
+
+ Jump Capacity: None
+
+Armour: Kallon FWL Special Ferro-Fibrous
+
+Armament:
+
+ 1 Lord's Light 2 Extended-Range Particle Beam Weapon
+
+ 1 Hotshot Flamer
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: Garret T10 B
+
+Targeting and Tracking System: Cat's Eyes 5
+
+
+
+MECH DATA
+
+
+
+Type:  LCT-3PPCB Locust                                      Tons
+
+Tonnage:                                                      20
+
+Internal Structure:  Endo Steel                                1
+
+Engine: 160 LTV XL                                             3
+
+ Walking MPs:  8
+
+ Running MPs: 12
+
+ Jumping MPs:  0
+
+Total Heat Sinks: 10 DHS [20]                                  0
+
+Gyro:                                                          2
+
+Cockpit:                                                       3
+
+Armor Factor: 54                                               3
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:          3                  8
+
+     Center Torso:          6                  6
+
+Rear Center Torso:                             2
+
+      Rt/Lt Torso:          5                  6
+
+ Rear Rt/Lt Torso:                             2
+
+        Rt/Lt Arm:          3                  4
+
+        RT/Lt Leg:          4                  7
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+
+
+ER PPC            RA   15    10   -   1-7   8-14 15-19     3      7
+
+Flamer            CT    3     2   -    1     2     3       1      1
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 Endo                     3 Cockpit          1  3 Endo
+
+   4   "                      4 FFA                 4   "
+
+   5 FFA                      5 Sensors             5 FFA
+
+   6  "                       6 Life Support        6  "
+
+
+
+   1  DHS                                           1 ER PPC
+
+   2   "                                            2  "  "
+
+2  3   "                                         2  3  "  "
+
+   4  FFA                                           4 DHS
+
+   5   "                                            5  "
+
+   6   "                                            6  "
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Endo                     1 Engine              1 Endo
+
+   2   "                      2 Engine              2   "
+
+1  3   "                   1  3 Engine           1  3   "
+
+   4  XL ENG                  4 Gyro                4  XL ENG
+
+   5   "  "                   5 Gyro                5   "  "
+
+   6   "  "                   6 Gyro                6   "  "
+
+
+
+   1 Endo                     1 Gyro                1 DHS
+
+   2 DHS                      2 Engine              2  "
+
+2  3  "                    2  3 Engine           2  3  "
+
+   4  "                       4 Engine              4 Endo
+
+   5 FFA                      5 Flamer              5 FFA
+
+   6  "                       6                     6  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 FFA                                            5 FFA
+
+   6 Endo                                           6 Endo
+
+
+
+                                    TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                       OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Due to the many complaits about LCT-3PPC Locust not having enough
+
+protection House Davion installed Endo Steel Internal Structure in
+
+the LCT-3PPCB allowing them to add an extra ton of Ferro-Fiberous
+
+Armor.
+
+
+
+Variants:
+
+
+
+1.  Replace Flamer with Med Laser (Liao)
+
+
+
+2.  Replace ER PPC & Flamer with ER Large Laser, 2 Med Lasers, and 1
+
+ton of FFA Armor (FWL)
+
+
+
+3.  As 2 but 1 ton armor replaced by C3 Slave (Kurita)
+
+
+
+4.  As 2 but ER Large Laser replaced by C3 Computer, All Arm
+
+actuators removed (Kurita)
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

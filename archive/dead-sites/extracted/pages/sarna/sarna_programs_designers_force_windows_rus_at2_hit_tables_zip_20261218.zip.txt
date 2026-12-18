@@ -1,0 +1,56 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_at2_hit_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_at2_hit_tables_zip_20261218.zip
+TITLE: rus_at2_hit_tables.zip
+
+ZIP archive with 11 entries:
+  Warship-Jumpship Hit Table Side.txt (209 bytes)
+  Dropship Hit Table Aft.txt (185 bytes)
+  Dropship Hit Table Nose.txt (187 bytes)
+  Dropship Hit Table Side.txt (161 bytes)
+  Fighter Hit Table Above-Below.txt (157 bytes)
+  Fighter Hit Table Aft.txt (181 bytes)
+  Fighter Hit Table Nose.txt (189 bytes)
+  Fighter Hit Table Side.txt (155 bytes)
+  Warship-Jumpship Hit Table Aft.txt (181 bytes)
+  Warship-Jumpship Hit Table Nose.txt (193 bytes)
+  Dropship Hit Table Above-Below.txt (161 bytes)
+
+--- Preview: Warship-Jumpship Hit Table Side.txt ---
+Nose/Weapon,1
+Nose/Avionics,2
+Front-Side/Grav Deck,3
+Front-Side/Weapon,4
+Front-Side/Docking Collar,5
+Front-Side/KF Drive,6
+Aft-Side/Cargo,5
+Aft-Side/Door,4
+Aft-Side/Weapon,3
+Aft/Weapon,2
+Aft/Engine,1
+
+--- Preview: Dropship Hit Table Aft.txt ---
+Aft/Life Support,1
+Aft/Control,2
+Right Side/Weapon,3
+Right Side/Door,4
+Aft/Engine,5
+Aft/Weapon,6
+Aft/Docking Collar,5
+Left Side/Door,4
+Left Side/Weapon,3
+Aft/Gear,2
+Aft/Fuel,1
+
+--- Preview: Dropship Hit Table Nose.txt ---
+Nose/Crew,1
+Nose/Avionics,2
+Right Side/Weapon,3
+Right Side/Thruster,4
+Nose/FCS,5
+Nose/Weapon,6
+Nose/Control,5
+Left Side/Thruster,4
+Left Side/Fuel,3
+Nose/Sensors,2
+Nose/KF Boom,1

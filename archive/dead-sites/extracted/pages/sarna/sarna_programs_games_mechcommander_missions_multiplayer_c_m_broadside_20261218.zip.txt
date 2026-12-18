@@ -1,0 +1,48 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/c_m_broadside_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_c_m_broadside_20261218.zip
+TITLE: c_m_broadside_v1.zip
+
+ZIP archive with 3 entries:
+  Broadside Settings.txt (951 bytes)
+  Broadside.dpk (191501 bytes)
+  Map by DYNAMO SUPREMO.bmp (151566 bytes)
+
+--- Preview: Broadside Settings.txt ---
+========================================================
+---------BROADSIDEv1 BY MAPMAKER DYNAMO SUPREMEO--------
+========================================================
+
+
+SETTINGS:
+Small Artillary: 0- Artillary Crates x4
+
+Large Artillary: 0- Artillary Crates x4
+
+Sensor Probes: 0- Artillary Crates x4
+
+Camera Drones: 0- Artillary Crates x4
+
+!!ARTILLARY CONTAINERS ARE ABUNDANT!!
+
+Time Limit: NONE
+
+Rescourse Points: 1,000,000
+
+Drop Limit: 990
+
+Drop Zones: 3 per player
+
+**>> THIS IS NOT A REGULAR MULTIPLAYER MISSION: THIS IS A WAR 
+MULTIPLAYER!! <<**
+
+AUTHOR'S NOTES:
+There will be four objectives; none will be easy,
+but you will find quite a few repair bays in this mission.
+Obj. #1 Capture Enemy mission control
+Obj. #2 Capture 3 enemy fighter bays
+Obj. #3 Destroy all enemy mechs & tanks
+Obj. #4 Capture Air & Turret control towers
+________________________________________________________
+>>End Transmission
+

@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_1.12/docs.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_1_12_docs_zip_20261218.zip
+TITLE: docs.zip
+
+ZIP archive with 4 entries:
+  MECHWAR.PS (243589 bytes)
+  MECHWAR.ASC (157657 bytes)
+  MECHWAR.EPS (175760 bytes)
+  MECHWAR.PRN (158689 bytes)

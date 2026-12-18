@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/shd-6d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_shd_6d_zip_20261218.zip
+TITLE: shd-6d.zip
+
+ZIP archive with 1 entries:
+  shd-6d.txt (2052 bytes)
+
+--- Preview: shd-6d.txt ---
+_____SHD-6D___________________________SHADOW_HAWK_____________________
+
+
+
+TONNAGE:							55
+
+INTERNAL STRUCTURE:						 2.75
+
+ENGINE:				275 XL				 7.75
+
+	WALKING MP:	5(10)
+	RUNNING MP:	8(10)
+	JUMPING MP:	5
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 4.0
+		
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			176				11.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		18		25/8
+	Rt/Lt TORSO		13		19/7
+	Rt/Lt ARMS		 9		20
+	Rt/Lt LEGS		13		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RA		2		 5.0
+Longe Range Missle 15 rack	RT		3		 7.0
+ AMMO (LRM) 8			RT		1		 1.0
+CASE				RT		1		 0.5
+Medium laser			LT		1		 1.0
+Medium Laser 			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+MASC				LT		2		 2.0
+MASC 				RT		1		 1.0
+Jump Jet			CT		1		 0.5
+Jump Jets			RT		2		 1.0
+Jump Jets			LT		2		 1.0
+
+	I had just finished compeating (and winning, had to brag) in a
+local tournament in which I had become partnered with a fool who happened
+to like the name "Shadow Hawk" so he chose one (3055 tech all book varients,
+everyone was restricted to medium mechs).  After racking my brains all day
+to try to come up with a workable stratagy for what seemed a 90% worthless
+mech (AC 5 and an LRM *sheesh*) I had to sit down and come up with a workable
+alternitive.  With the assistance of Robert Colson we developed this cute
+little monster, and I was very surprised.  The mix of Large and Medium
+Lasers and the LRM 15 combine to unleash impressive damage at all ranges
+and between the MASC and the standard Jump Jets a pilot is able to engage
+and withdraw almost at will.  I can honestly say that THIS is the only
+Shadow Hawk I would willingly drive into combat.  One will also notice
+that it is also one of the few mechs of my design that carry rear mounted
+weapons.  That is a basic premise/flaw/attitude of mine.  You aren't gonna
+get behind me unless I want you there.  So why waste the tonnage?
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

@@ -1,0 +1,26 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/freelancer/sovietskijsojuz.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_freelancer_sovietskijsojuz_zip_20261218.zip
+TITLE: sovietskijsojuz.zip
+
+ZIP archive with 20 entries:
+  data/ (0 bytes)
+  data/equipment/ (0 bytes)
+  data/equipment/goods.ini (89462 bytes)
+  data/equipment/weapon_good.ini (210752 bytes)
+  data/equipment/market_ships.ini (103750 bytes)
+  data/equipment/weapon_equip.ini (679273 bytes)
+  data/ships/ (0 bytes)
+  data/ships/Freespace/ (0 bytes)
+  data/ships/Freespace/sojuz.cmp (49804 bytes)
+  data/ships/Freespace/sojuz.mat (394212 bytes)
+  data/ships/Freespace/sojuz.sur (92652 bytes)
+  data/ships/shiparch.ini (430817 bytes)
+  data/cockpits/ (0 bytes)
+  data/cockpits/liberty/ (0 bytes)
+  data/cockpits/liberty/rh_bismarck.ini (259 bytes)
+  data/constants.ini (1263 bytes)
+  exe/ (0 bytes)
+  exe/freelancer.ini (12288 bytes)
+  exe/Bratislava.dll (328192 bytes)
+  sojuz.JPG (6304 bytes)

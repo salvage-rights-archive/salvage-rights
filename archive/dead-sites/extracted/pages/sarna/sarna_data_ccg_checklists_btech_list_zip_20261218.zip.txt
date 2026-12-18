@@ -1,0 +1,125 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/btech-list.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_btech_list_zip_20261218.zip
+TITLE: btech-list.zip
+
+ZIP archive with 1 entries:
+  btech-list.txt (22557 bytes)
+
+--- Preview: btech-list.txt ---
+==============================================================================
+ 
+Battletech                                                            01/02/97
+ 
+==============================================================================
+ 
+List by Stephen D'Angelo (dangelo@crystalkeep.com)
+
+The set consists of 293 cards.
+
+------------------------------------------------------------------------------
+'MECHS
+------------------------------------------------------------------------------
+ 
+                Name                             Cost        Spd At/Ar/St
+                -------------------------------- ----------- --- --------
+_____ _____  R  Atlas (AS7-K)                     7+2A+2L+1M  S   2/ 3/11
+_____ _____  R  Axman (AXM-1N)                    6           S   4/ 3/ 6
+_____ _____  R  Daishi A (Dire Wolf)             17+5A+5M+5L  S  12/ 4/11
+_____ _____  R  Dragonfly A (Viper)               6+3A+1M     F   4/ 1/ 5
+_____ _____  R  Firestarter (FS9-S)               1+1A        M   1/ 1/ 3
+_____ _____  R  Flashman (FLS-8K)                 8           M   4/ 2/ 8
+_____ _____  R  Gladiator B (Executioner)         8+1A+3M+1T  S   6/ 3/10
+_____ _____  R  Guillotine (GLT-5M)               4+2A        S   4/ 2/ 7
+_____ _____  R  Highlander (HGN-732)              6+1A        S   2/ 3/10
+_____ _____  R  Hoplite (HOP-4D)                  1+1A+1M     S   1/ 1/ 8
+_____ _____  R  Koshi A (Mist Lynx)               0           F   0/ 0/ 3
+_____ _____  R  Koshi C (Mist Lynx)               3+1A+1M+1T  F   3/ 0/ 3
+_____ _____  R  Lancelot (LNC25-01)               4+3A        M   4/ 2/ 5
+_____ _____  R  Mad Cat C (Timber Wolf)          11+4A+1M+1T  M   5/ 2/ 9
+_____ _____  R  Man O' War A (Gargoyle)          12+3M        M   6/ 3/ 7
+_____ _____  R  Man O' War B (Gargoyle)           5+2A        M   4/ 3/ 7
+_____ _____  R  Man O' War C (Gargoyle)          14+4M        M   9/ 3/ 7
+_____ _____  R  Masakari C (Warhawk)             13+3M+2L     S  10/ 3/10
+_____ _____  R  Masakari Prime (Warhawk)         13+3A+5M+3L  S  10/ 3/ 9
+_____ _____  R  Mauler (MAL-1R)                   4+1A+1M     S   3/ 2/ 7
+_____ _____  R  Orion (ON1-M)                     6+2A+1T     S   3/ 2/ 9
+_____ _____  R  Shogun (SHG-2F)                   5+2A+2T     S   3/ 3/ 8
+_____ _____  R  Thor B (Summoner)                12+1T+1L     M   3/ 2/ 6
+_____ _____  R  Uller C (Kit Fox)                 1+2A+1M+1T  M   2/ 1/ 3
+_____ _____  R  Vulture B (Mad Dog)              13+1A+1M     M   7/ 1/ 7
+_____ _____  R  Wyvern (WVE-5N)                   2+1A+1M     S   2/ 1/ 7
+
+_____ _____  U  Assassin (ASN-21)                 0+1A+1M     F   1/ 0/ 4
+_____ _____  U  Banshee (BNC-3E)                  4           S   2/ 3/ 9
+_____ _____  U  Black Knight (BL6-KNT)            5+2A        S   3/ 2/ 8
+_____ _____  U  Cataphract (CTF-3D)               5           S   4/ 2/ 6
+_____ _____  U  Centurion (CN9-D)                 2+2A        M   2/ 1/ 6
+_____ _____  U  Charger (CGR-1A1)                 1+1A+1P     M   1/ 1/ 7
+_____ _____  U  Clint (CLNT-2-3T)                 1+1A        M   2/ 1/ 3
+_____ _____  U  Clint (CLNT-2-3U)                 1+3A        M   2/ 1/ 3
+_____ _____  U  Crockett (CRK-5003-1)             7+2A        S   5/ 3/ 9
+_____ _____  U  Dasher C (Firemoth)               0+1A        F   0/ 0/ 2
+_____ _____  U  Dragonfly B (Viper)               4+1A        F   3/ 1/ 5
+_____ _____  U  Dragonfly C (Viper)               4+2A        F   3/ 1/ 5
+_____ _____  U  Dragonfly D (Viper)               5+1A        F   4/ 1/ 5
+_____ _____  U  Dragonfly Prime (Viper)           3+2A+1M+2T  F   3/ 1/ 5
+_____ _____  U  Exterminator (EXT-4D)             3+1A+1M     M   3/ 1/ 7
+_____ _____  U  Falcon (FLC-4P)                   0+1A+1M     M   1/ 1/ 3
+_____ _____  U  Fenris A (Ice Ferret)             3           F   2/ 1/ 6
+_____ _____  U  Flea (FLE-17)                     1+2L        M   1/ 0/ 2
+_____ _____  U  Gladiator A (Executioner)        12+2M+2L     S   8/ 3/10
+_____ _____  U  Gladiator C (Executioner)         8+1A+1M     S   6/ 3/10
+_____ _____  U  Hatamoto-Chi (HTM-27T)            4           S   3/ 3/ 8
+_____ _____  U  Hatchetman (HCT-5S)               2+3A        S   2/ 1/ 6
+_____ _____  U  Hornet (HNT-171)                  1+1L        M   1/ 0/ 3
+_____ _____  U  Hussar (HSR 200-D)                0+2L        F   1/ 0/ 1
+_____ _____  U  Imp (IMP-3E)                      7+1L        S   3/ 3/11
+_____ _____  U  Koshi D (Mist Lynx)               1+2A        F   2/ 0/ 3
+_____ _____  U  Loki A (Hellbringer)              8+3A+3T     M   5/ 1/ 5
+_____ _____  U  Loki B (Hellbringer)              5+1A+2M     M   6/ 1/ 5
+_____ _____  U  Loki Prime (Hellbringer)       12+1A+2L+2M+3T M   6/ 1/ 5
+_____ _____  U  Mad Cat A (Timber Wolf)          14           M   9/ 2/ 9
+_____ _____  U  Mad Cat B (Timber Wolf)           9+1A+1M     M   7/ 2/ 9
+_____ _____  U  Mad Cat D (Timber Wolf)          13+4A+4M     M   7/ 2/ 9
+_____ _____  U  Masakari B (Warhawk)             11+3A+3L     S   8/ 3/10
+_____ _____  U  Mercury (MCY-97)                  0+1A        F   1/ 0/ 3
+_____ _____  U  Mongoose (MON-66)                 1+3A        F   2/ 1/ 3
+_____ _____  U  Orion (ON1-K)                     4+1A        S   2/ 2/ 9
+_____ _____  U  Puma C (Adder)                    4+2A+2T     M   2/ 1/ 5
+_____ _____  U  Raven (RVN-3L)                    2+3T        M   2/ 0/ 3
+_____ _____  U  Ryoken A (Stormcrow)             11+3A+1M     M   7/ 2/ 7
+_____ _____  U  Ryoken D (Stormcrow)              6+3A        M   1/ 2/ 7
+_____ _____  U  Sentinel (STN-3M)                 0+2A+1M     M   2/ 1/ 3
+_____ _____  U  Spider (SDR-5V)                   1+1A+1L     F   1/ 0/ 3
+_____ _____  U  Stalker (STK-5M)                  9+2A+2M+1T  S   4/ 3/ 8
+_____ _____  U  Thor D (Summoner)                 6+1A+2M+1T  M   6/ 2/ 6
+_____ _____  U  Thug (THG-11E)                    6+1A        S   4/ 3/ 8
+_____ _____  U  Trebuchet (TBT-7M)                4+1A+2T     M   2/ 1/ 5
+_____ _____  U  Uller D (Kit Fox)                 2+1A        M   0/ 1/ 3
+
+_____ _____  C  Atlas (AS7-D)                     7+1L        S   3/ 3/11
+_____ _____  C  Awesome (AWS-8Q)                  6           S   4/ 3/10
+_____ _____  C  Awesome (AWS-9M)                  7+1A        S   4/ 3/10
+_____ _____  C  Banshee (BNC-5S)                  8+2A        S   5/ 3/ 9
+_____ _____  C  Black Hawk A (Nova)               7+1A+1M+1T  M   5/ 1/ 7
+_____ _____  C  Black Hawk B (Nova)               5           M   4/ 1/ 7
+_____ _____  C  Black Hawk D (Nova)               2+3A        M   0/ 1/ 7
+_____ _____  C  Black Hawk Prime (Nova)          13+2M+1L     M   7/ 1/ 7
+_____ _____  C  Blackjack (BJ2)                   3+2A        S   3/ 1/ 6
+_____ _____  C  Caesar (CES-3R)                   4+2A+1M     S   5/ 2/ 6
+_____ _____  C  Catapult (CPLT-C3)                5           S   3/ 2/ 6
+_____ _____  C  Centurion (CN9-A)                 2           S   2/ 1/ 6
+_____ _____  C  Cicada (CDA-2A)                   0+1A        F   1/ 0/ 3
+_____ _____  C  Cicada (CDA-3M)                   1+1A        F   2/ 0/ 3
+_____ _____  C  Commando (COM-2D)                 0+1A+1M     M   2/ 1/ 2
+_____ _____  C  Cyclops (CP 11-A)                 4+1A        S   4/ 1/ 7
+_____ _____  C  Dasher D (Fire Moth)              4+2A+1M+1T  F   3/ 0/ 2
+_____ _____  C  Dasher Prime (Fire Moth)          2+2A        F   3/ 0/ 2
+_____ _____  C  Dervish (DV-6M)                   3           M   1/ 1/ 5
+_____ _____  C  Dervish (DV-7D)                   3+1A        M   2/ 1/ 6
+_____ _____  C  Dragon (DRG-1N)                   2+1A        M   2/ 1/ 7
+_____ _____  C  Enforcer (ENF-4R)                 2+1A        S   2/ 1/ 6
+_____ _____  C  Enforcer (ENF-5D)                 2+1A+1M     M   2/ 1/ 7
+_____ _____  C  Fenris C (Ice Ferret)             2+3A        F   1/ 1/ 6
+_____ _____  C  Fenris D (Ice Ferret)             6+2A+1M+1T  F

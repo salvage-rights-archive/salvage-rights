@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/faqs/ccg_faq_mercenaries.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_faqs_ccg_faq_mercenaries_zip_20261218.zip
+TITLE: ccg_faq_mercenaries.zip
+
+ZIP archive with 1 entries:
+  ccg_faq_mercenaries.txt (1109 bytes)
+
+--- Preview: ccg_faq_mercenaries.txt ---
+Mercenaries Frequently-Asked Questions
+
+Q: What counts as a Mercenary card? Some cards let me search my stockpile or 
+   scrapheap for 'Mercenary' cards. Would that be any card from the 
+   Mercenaries expansion?
+A: In the context of the game, it's any card with the word Mercenary included
+   in the keywords, not any card from the Mercenaries expansion.
+
+Q: Is ComStar a house?
+A: No, it's a keyword, but not a house. You may put ComStar cards in any Inner
+   Sphere deck using the Universe Construction rules. Think of it as falling
+   into the same category as the keyword Omni for the Clan 'Mechs.
+
+Q: Is show the same as reveal? If I show a card that's scrapped when revealed,
+   is it scrapped?
+A: No, show is a different verb than reveal and effects that occur when a card
+   is revealed do not occur when a card is shown.
+
+Q: Can Assassination scrap a unique 'Mech?
+A: Yes, and Protection Racket will affect them as well.
+
+Q: What do deplete and depleted mean?
+A: It means to turn the card over as if it had been Alpha Striked. (See page 
+   39 of the BattleTech Rulebook.)
+
+

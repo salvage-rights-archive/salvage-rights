@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_reinforcements_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_reinforcements_v1_20261218.zip
+TITLE: c_s_reinforcements_v1.zip
+
+ZIP archive with 2 entries:
+  C_S_Reinforcements_v1.txt (879 bytes)
+  C_S_Reinforcements_v1.dpk (159523 bytes)
+
+--- Preview: C_S_Reinforcements_v1.txt ---
+Mission Name: Reinforcements
+Mission Type: Solo
+Mission Planet: Cermak
+Author: Advanced_Reaper
+e-mail: lizbebb@totalise.co.uk (soon to be changed)
+Date: 21.2.99
+File Size:  156K 
+Difficulty Level: Medium
+
+Objective:  
+Primary - Destroy all enemys
+
+Description:
+ An important base is going to be taken by us, but 2 lances of enemy heavy/assault mechs is coming to reinforce it. Destroy them any way possible.
+
+Tatical Warnings:
+ A Turkina has been spotted in the Assault/Heavy lances
+
+Tatical Notices:
+ There is a base further south which may prove useful.
+
+Artillery:  2 small, 0 large
+Sensor Probes: 0
+Camera Drones: 1
+Time Limit:  None
+RP Level:  400K
+Drop Weight:  70T
+Team:  Inner Sphere 
+
+Note from Auther: This is my first map so be forgiving. Also I have completed this map, with 2 stilletos and NO cheating. So don't complain it's impossible.

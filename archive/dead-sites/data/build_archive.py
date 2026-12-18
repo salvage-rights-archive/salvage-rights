@@ -190,11 +190,12 @@ SITES = [
     ('operation_lancaster', 'BattleTech: Operation Lancaster', 'https://battletechfanon.fandom.com/wiki/Operation_Lancaster', 'live, 514-page fan sourcebook (Dropbox)', 'archived 2026-12-18 (live copies)', 'Fan-made 514-page sourcebook and Technical Readout led by Devin Ramsey, with Donald Butler, Zach Schaffer and others; sourcebook V106 and Record Sheets PDFs downloaded from the author Dropbox links listed on the BattleTech Fanon Wiki.'),
     ('battletechfanon', 'BattleTech Fanon Wiki (direct fan files)', 'https://battletechfanon.fandom.com/', 'live, fan wiki', 'selected fan PDFs and wiki articles archived 2026-12-18 (live copies)', 'Independent BattleTech fanon wiki; seven linked fan PDFs (TRO Fan Council 3048, TRO 3062 Orion Aerospace Book 1 and Addendum, Army Report AFFS 3025, Field Manual: The Society, MechWarrior Second Edition Optional Rules and The Hexening Sector Atlas) and seven wiki articles saved.'),
     ('outworlds_wastes', 'BattleTech: Outworlds Wastes', 'https://outworlds-wastes.jeremylt.org/', 'live, fan campaign project', 'archived 2026-12-18 (live copies)', 'Fan narrative league and campaign framework by Jeremy L Thompson; rules PDF, Antallos scenario pack and introduction page saved from the project site and GitHub repository.'),
-         ('spawningpool', 'Spawningpool archive - BattleTech and mecha files', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', 'live, file archive', 'BattleTech and mecha magazines, RPG books, collections and the BattleTech [multi] library archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech and mecha tabletop material. BattleTech magazines: all eight issues of Fanzine Battletech (ed. Jeff), five issues of Argent Fire, BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts, Commando Quarterly, Future Wars, The Mech Factory / The Tech Factory, MechForce Quarterly and Shrapnel, with directory index pages. 2026-12-18 mecha pass: Mecha Press issue 11 (Ianus Publications) and mecha-based content from Vault 2.0 TTRPG-Gamebooks and Collections: the Anime & Cartoon RPG Mecha & Kaiju collection (50 files), Mekton, Robotech and Robotech (Palladium), Gundam, Evangelion, DragonMech, Armored Trooper Votoms, Mecha Hack, Mecha Crusade, Mecha vs Kaiju (True20 and FUDGE/FATE), Mechanical Dreams, The Mechanoids, Mechasys, Technoir/Mechnoir, Heavy Gear, Gear Krieg, Jovian Chronicles, Silhouette core rules, GURPS Mecha, BESM d20 Mecha and several mecha supplements, with 25 directory index pages. 2026-12-18 BattleTech [multi] pass: the full official BattleTech [multi] library (1,267 files, 12.6 GB: 1,013 PDFs, 176 EPUB novels, 62 JPG images, 6 7z archives, 2 PNG images, 2 JPEG images, 2 text files, 1 DOC, 1 XLS, 1 GIF and 1 MOBI) with 61 directory index pages, added at user request. Raw PDFs, archives, images, Office files, EPUB and MOBI files are kept in ignored folders for now.'),
+         ('spawningpool', 'Spawningpool archive - BattleTech and mecha files', 'https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/', 'live, file archive', 'BattleTech and mecha magazines, RPG books, collections, the BattleTech [multi] library and official BattleTech/MechWarrior book folders archived 2026-12-18 (live copies)', 'File archive hosting old BattleTech and mecha tabletop material. BattleTech magazines: all eight issues of Fanzine Battletech (ed. Jeff), five issues of Argent Fire, BattleTechnology issues 001-021, Issue Index, The Early Years, The Lost Issues PDF and RAR parts, Commando Quarterly, Future Wars, The Mech Factory / The Tech Factory, MechForce Quarterly and Shrapnel, with directory index pages. 2026-12-18 mecha pass: Mecha Press issue 11 (Ianus Publications) and mecha-based content from Vault 2.0 TTRPG-Gamebooks and Collections: the Anime & Cartoon RPG Mecha & Kaiju collection (50 files), Mekton, Robotech and Robotech (Palladium), Gundam, Evangelion, DragonMech, Armored Trooper Votoms, Mecha Hack, Mecha Crusade, Mecha vs Kaiju (True20 and FUDGE/FATE), Mechanical Dreams, The Mechanoids, Mechasys, Technoir/Mechnoir, Heavy Gear, Gear Krieg, Jovian Chronicles, Silhouette core rules, GURPS Mecha, BESM d20 Mecha and several mecha supplements, with 25 directory index pages. 2026-12-18 BattleTech [multi] pass: the full official BattleTech [multi] library (1,267 files, 12.6 GB: 1,013 PDFs, 176 EPUB novels, 62 JPG images, 6 7z archives, 2 PNG images, 2 JPEG images, 2 text files, 1 DOC, 1 XLS, 1 GIF and 1 MOBI) with 61 directory index pages, added at user request. 2026-12-18 continuing dig: the official BattleTech and Mechwarrior book folders (9 files: 7 PDFs and 2 RAR parts, including Total Warfare 7th Printing, MechWarrior Destiny, MechWarrior 3rd Edition, MechWarriors Guide to Solaris VII, MechWarriors Guide to the Clans and BattleTechnology Special Edition - The Lost Issues) with 5 directory index pages; 59 classic BattleTech novel EPUBs and the German audiobook Goldene Regel from the Fiction-and-audiobooks folder; and 2 BattleTech CCG PDFs from the Card-board-and-miniature-games folder, with 11 directory index pages. Raw PDFs, archives, images, Office files, EPUB and MOBI files are kept in ignored folders for now.'),
     ('jaredblando', 'Jared Blando - BattleTech', 'https://jaredblando.com/battletech', 'live, artist page', 'archived 2026-12-18 (live copies)', 'Artist page with free fan BattleTech Alpha Strike downloads; Narrative Campaign v1.4, fillable Infantry Detachment unit card and page saved.'),
     ('comstar_home_blog', 'ComStar blog - Betrayal of Ideas', 'https://comstar.home.blog/2021/07/10/a-chaos-campaign-guide-to-betrayal-of-ideas', 'live, fan blog', 'archived 2026-12-18 (live copies)', 'ComStar fan blog; article and A Chaos Campaign Guide to Betrayal of Ideas PDF by Stuart Marsh saved.'),
          ('lostastronaut', 'Lost Astronaut Studios - BattleTech maps', 'https://lostastronaut.com/bt/', 'live, page updated; old maps folder 404', 'all linked Creative Commons fan map PDFs and PNG images archived 2026-12-18 (live copies)', 'Lost Astronaut Studios BattleTech page saved with all three linked Creative Commons map PDFs (Deep Space Battle Platform, Mars: Proctor Crater Dunes and Mars: Danielson Crater) and all three PNG map images. The old maps folder returns 404 and no other old maps were found in Wayback. Raw PDFs and PNG images are kept in ignored folders for now.'),
     ('smallrealities', 'Small Realities BattleTech maps', 'https://smallrealities.com/index.php/battletech/23-battletech-maps', 'live, map gallery', 'archived 2026-12-18 (live copies)', 'Gallery of eight free print-and-play BattleTech map PDFs created in HeavyMetal Map by Jim Williamson (coastal hills, beach head, canyon, Desert Edge and River Valley maps); page and all eight PDFs saved.'),
+    ('sarna', 'Sarna.net Downloads (BattleTech file archive)', 'https://www.sarna.net/files/', 'live, active', '7,911 of 7,943 listed files and 408 directory index pages archived 2026-12-18 (live copies)', 'Download section of Sarna.net (BattleTechWiki): 7,943 listed files in five main folders (media 5,629 files, programs 1,008, docs 697, data 174, designs 435) covering fan sourcebooks, Technical Readouts, record sheets, guides, newsletters, stories, old magazines, cardstock, audio, video, images, unit designs, data files and old programs. 7,911 files and 408 directory index pages saved on 2026-12-18; 32 listed files return a 404 page at the source and have no Wayback capture (30 MechCommander solo mission and savegame zips, mechman.zip and is_&_clan_refits.zip). Some files have odd content at the source: 16 .mp3 files are WAV audio, 2 .pdf files are MacBinary, 1 .avi is ASF/WMV, 3 images do not match their extension, 4 images are 0 bytes and several files needed the direct file path because the download link failed; they are archived as-is with notes. Raw files are kept in ignored folders for now; extracts, index pages and manifest rows are tracked.'),
 ]
 
 PAGES = [
@@ -1436,6 +1437,7 @@ CHECKS = [
     ('smallrealities.com', 'https://smallrealities.com/index.php/battletech/23-battletech-maps', '200', 'live, map gallery', 'Eight map PDFs and gallery page archived 2026-12-18.'),
     ('pdfcoffee.com TRO 2866', 'https://pdfcoffee.com/technical-readout-tro-2866-rise-of-the-scavengers-fan-made-pdf-free.html', '403', 'blocked by Cloudflare', 'Downloaded the same fan PDF from the Sarna.net mirror.'),
     ('sarna.net TRO 2866 mirror', 'https://www.sarna.net/files/download/docs/fan/technical-readout-2866.pdf', '200', 'live, fan file mirror', 'Downloaded 2026-12-17 (50.6 MB) for the TRO 2866 fan PDF; raw PDF kept locally in an ignored folder for now.'),
+    ('www.sarna.net Downloads', 'https://www.sarna.net/files/', '200', 'live, active', 'Sarna.net Downloads file archive with 7,943 files (16.1 GB) in 408 directories archived 2026-12-18.'),
     ('docs.google.com TaupeLeader force builder', 'https://docs.google.com/spreadsheets/d/11A5dAp2ClIOsHd6oIrqYBD64dUTNFeMSkEFRAYSHVnU/edit?usp=sharing', '200', 'live, fan spreadsheet', 'Fan-made XLSX and CSV force builder exported 2026-12-17.'),
 ]
 
@@ -1830,14 +1832,58 @@ def extract_zip_text(path):
         return '\n'.join(lines)
 
 
+BINARY_PAGE_KINDS = {
+    '.mp3': ('mp3', 'MP3 audio file'),
+    '.wma': ('wma', 'WMA audio file'),
+    '.wav': ('wav', 'WAV audio file'),
+    '.avi': ('avi', 'AVI video file'),
+    '.mpg': ('mpg', 'MPEG video file'),
+    '.mpeg': ('mpg', 'MPEG video file'),
+    '.wmv': ('wmv', 'WMV video file'),
+    '.mov': ('mov', 'QuickTime video file'),
+    '.rm': ('rm', 'RealMedia file'),
+    '.asf': ('asf', 'ASF media file'),
+    '.exe': ('exe', 'Windows program'),
+    '.gz': ('gz', 'Gzip archive'),
+    '.tar': ('tar', 'TAR archive'),
+    '.tgz': ('gz', 'Gzip compressed TAR archive'),
+    '.sav': ('sav', 'Saved game file'),
+    '.lha': ('lha', 'LHA archive'),
+    '.lzh': ('lha', 'LZH archive'),
+    '.wsz': ('wsz', 'WindowBlinds skin archive'),
+    '.tga': ('tga', 'TGA image'),
+    '.pcx': ('pcx', 'PCX image'),
+    '.bmp': ('bmp', 'BMP image'),
+    '.tif': ('tif', 'TIFF image'),
+    '.tiff': ('tif', 'TIFF image'),
+    '.psd': ('psd', 'Photoshop image'),
+    '.eps': ('eps', 'Encapsulated PostScript file'),
+    '.bin': ('bin', 'Binary data file'),
+    '.zim': ('zim', 'ZIM archive'),
+    '.tsk': ('tsk', 'TSK data file'),
+    '.jar': ('jar', 'Java archive'),
+    '.hqx': ('hqx', 'Macintosh BinHex archive'),
+    '.flmod': ('flmod', 'FLMOD data file'),
+    '.otf': ('font', 'OpenType font'),
+    '.ttf': ('font', 'TrueType font'),
+    '.dmg': ('dmg', 'Mac disk image'),
+    '.mwo': ('mwo', 'MechWarrior Online data file'),
+    '.mwx': ('mwx', 'MechWarrior data file'),
+}
+
+
 def page_kind(filename):
     low = filename.lower()
     if low.endswith(('.html', '.htm', '.shtml', '.php', '.asp')):
         return 'html'
-    for ext, kind in (('.pdf', 'pdf'), ('.txt', 'txt'), ('.csv', 'csv'), ('.doc', 'doc'), ('.docx', 'docx'),
-                      ('.xls', 'xls'), ('.xlsx', 'xlsx'), ('.zip', 'zip'), ('.png', 'png'), ('.rar', 'rar'),
-                      ('.7z', '7z'), ('.rtf', 'rtf'), ('.cbr', 'cbr'), ('.epub', 'epub'),
-                      ('.jpg', 'jpg'), ('.jpeg', 'jpg'), ('.gif', 'gif'), ('.mobi', 'mobi')):
+    for ext, kind in (('.pdf', 'pdf'), ('.txt', 'txt'), ('.readme', 'txt'), ('.cfg', 'txt'), ('.csv', 'csv'),
+                      ('.doc', 'doc'), ('.docx', 'docx'), ('.xls', 'xls'), ('.xlsx', 'xlsx'),
+                      ('.zip', 'zip'), ('.png', 'png'), ('.rar', 'rar'), ('.7z', '7z'), ('.rtf', 'rtf'),
+                      ('.cbr', 'cbr'), ('.epub', 'epub'), ('.jpg', 'jpg'), ('.jpeg', 'jpg'), ('.gif', 'gif'),
+                      ('.mobi', 'mobi')):
+        if low.endswith(ext):
+            return kind
+    for ext, (kind, label) in BINARY_PAGE_KINDS.items():
         if low.endswith(ext):
             return kind
     return 'other'
@@ -1849,7 +1895,7 @@ def extract_page(raw_path, filename):
         return html_text(read_html(raw_path))
     if low_name.endswith('.pdf'):
         return extract_pdf_text(raw_path)
-    if low_name.endswith(('.txt', '.csv')):
+    if low_name.endswith(('.txt', '.readme', '.cfg', '.csv')):
         return extract_plain_text(raw_path)
     if low_name.endswith('.doc'):
         return extract_doc_text(raw_path)
@@ -1884,6 +1930,9 @@ def extract_page(raw_path, filename):
         return f'GIF image ({os.path.getsize(raw_path)} bytes).'
     if low_name.endswith('.mobi'):
         return f'MOBI e-book ({os.path.getsize(raw_path)} bytes).'
+    for ext, (kind, label) in BINARY_PAGE_KINDS.items():
+        if low_name.endswith(ext):
+            return f'{label} ({os.path.getsize(raw_path)} bytes).'
     return ''
 
 

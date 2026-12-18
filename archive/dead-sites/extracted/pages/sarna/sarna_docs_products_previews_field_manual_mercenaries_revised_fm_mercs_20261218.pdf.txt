@@ -1,0 +1,301 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/field_manual_mercenaries_revised/fm_mercs_rev_contents_1-4.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_field_manual_mercenaries_revised_fm_mercs_20261218.pdf
+TITLE: fm_mercs_rev_contents_1-4.pdf
+
+FANPRO
+
+
+                            FIELD MANUAL: MERCENARIES
+
+               TABLE OF CONTENTS
+
+PARTING SHOTS                      5      Uniforms                     35
+
+INTRODUCTION                       6      Dress Uniforms               35
+
+BOOM YEARS                         7      Medals and Decorations       35
+
+Twilight of the Clans              7      The Hound's Tooth            36
+
+War and Rejuvenation               7      The Blue Star                36
+
+The FedCom Civil War               8      Legion of Karsskhov          36
+
+The Jade Falcon Incursion          9      The Walls of Honor           36
+
+The Capellan Front                 9      The Shield of Valhalla       36
+
+The Chaos Front                    9      MERCENARY FORCE BRIEFS       37
+
+Whispers on the Rim                10     Always Faithful              38
+
+New Times, New Markets             10     The Arcadians                39
+
+The MRBC Angle                     10     Avanti's Angels              40
+
+THE MERCENARY'S ATLAS              11     Bannockburn's Bandits        41
+
+Outreach: The Mercenary System     11     Barret's Fusiliers           42
+
+The Warrior World                  11     Battle Magic                 43
+
+Mercenary Review and                      The Black Outlaws            44
+
+Bonding Commission                 12     The Blackhearts              45
+
+Mercenary Training on Outreach     13     Blue Star Irregulars         46
+
+Solaris VII: Trial by Fire         14     1894th Light Horse           47
+
+The Game World                     14     21st Rim Worlds              48
+
+Warrior Training                   16     Broadsword Legion            49
+
+The Solaris Games                  16     Bronson's Horde              50
+
+Arc-Royal: Mentors and Masters     16     Bullard's Armored Cavalry    51
+
+Old Connaught                      16     Burr's Black Cobras          52
+
+Clan Wolf (in-Exile)               17     Caesar's Cohorts             53
+
+The Mercenary Trade on Arc-Royal   17     Camacho's Caballeros         54
+
+Fletcher: Off the Record Books     18     Canopian Highlanders         55
+
+Royce                              18     21st Centauri Lancers        56
+
+The Mercenary Trade on Fletcher    18     Clean Kill                   57
+
+EMPLOYMENT AND CONTRACTS           19     Crimson Crusaders            58
+
+Job Markets                        19     51st Dark Panzer Jaegers     59
+
+Employers                          21     The Dioscuri                 60
+
+Contracts                          23     The Dismal Disinherited      61
+
+Mission Types                      23     First Dismal Disinherited    62
+
+Contractual Terms and Obligations  26     Second Dismal Disinherited   63
+
+Emergency Powers Clause            28     Third Dismal Disinherited    64
+
+Breach of Contract                 28     The Dragonslayers            65
+
+Mercenary Review and                      Federated Freemen            66
+
+Bonding Commission                 29     Fighting Intellectuals       67
+
+Non-MRBC Enforcement Practices     29     Fist of Mokal                68
+
+STANDARD OPERATING PROCEDURES      30     The Furies                   69
+
+BattleMech Assets                  30     The Green Machine            70
+
+BattleMech Organization            30     Greenburg's Godzillas        71
+
+Aerospace Assets                   30     Harcourts Destructors        72
+
+Aerospace Organization             31     Harlock's Warriors           73
+
+Armor Assets                       31     Hell's Black Aces            74
+
+Armor Organization                 31     Hsien Hotheads               75
+
+Infantry Assets                    32     Jacob's Juggernauts          76
+
+Infantry Force Organization        32     Kell Hounds                  77
+
+Technical and Medical Support      32     Unit Command Lance           78
+
+Rank Structures and Insignia       33     First Kell Hounds Regiment   79
+
+                                          Second Kell Hounds Regiment  80
+
+                                       2
+
+
+                                          TABLE OF CONTENTS
+
+      Khorsakhov's Cossacks               81      Assigning Pilots                              125
+      Killer Bees
+      Knights of St. Cameron              82      Mercenary Commands                            125
+      The Krushers
+      Langendorf Lancers                  83      Using Hidden Units Rules                      127
+      Lethal Injection
+      Lindon's Battalion                  84      Overlapping Abilities and Advantages          127
+      Lone Star Regiment
+      Longwood's Bluecoats                85      Banking Initiative                            127
+      Markson's Marauders
+      Mobile Fire                         86      Forcing the Initiative                        127
+      Narhal's Raiders
+      New Avalon Cavaliers                87      Off-Map Movement                              127
+      Olson's Rangers
+      Quint's Olympian Groundpounders     88      Overrun Combat                                127
+      Ramilie's Raiders
+      Romanov's Crusaders                 89      Equipment Ratings                             128
+      Rubinsky's Light Horse
+      Screaming Eagles                    90      Force-Specific Rules                          128
+      Simonson's Cutthroats
+      Smithson's Chinese Bandits          91      CREATING A MERCENARY FORCE                    137
+      Snord's Irregulars
+      Stalwart Support                    92      Force Creation                                137
+      Tooth of Ymir
+      Vandelay's Valkyries                93      Procedure Outline                             137
+      Vanguard Legion
+      12th Vegan Rangers                  94      Force Creation Basics                         137
+
+            Alpha Regiment                95      Step 1: Create a Leader                       139
+            Beta Regiment
+            Gamma Regiment                96      CBT: RPG Commander Generation                 139
+      Winfield's Regiment
+      Wolf's Dragoons                     97      Fast Commander Generation                     140
+            Alpha Regiment
+            Beta Regiment                 98      Step 2: Running the Paths                     141
+            Gamma Regiment
+            Delta Regiment                99      How the Paths Work                            141
+            Epsilon Regiment
+            Wolf Spider Battalion         100     Stage 1: Choose a Hiring Hall                 141
+            Zeta Battalion
+CLASSIC BATTLETECH RPG RULES              101     Stage 2: Recruiting                           142
+      Mercenary Affiliation
+      Additional Paths                    102     Stage 3: Combat Experience                    143
+            Events
+      Stage 1: Early Childhood            103     Step 3: Force Identification                  144
+            Stage 1: Born Mercenary Brat
+      Stage 3: Higher Education           104     Identifying Capabilities and Assignments 145
+            Stage 3: Arc-Royal Combat
+                                          105     Step 4: Determine Payroll, Maintenance Costs
+                  Training Program
+      Stage 4: Real Life                  106     and Support Requirements                      148
+
+            Tour of Duty: Mercenary       107     Payroll                                       149
+RULES
+                                          108     Equipment and Personnel Support               149
+      Unit Composition Tables
+            Assigning 'Mechs              109     Step 5: Finishing Touches                     151
+
+                                          110     Name                                          151
+
+                                          111     History                                       151
+
+                                          112     War Chest                                     151
+
+                                          114     RUNNING A MERCENARY FORCE                     153
+
+                                          115     Mercenary Rating                              153
+
+                                          116     Finding the Rating                            153
+
+                                          117     Contract Offers                               155
+
+                                          118     Number of Offers                              156
+
+                                          119     Determining Employer                          156
+
+                                          120     The Mission                                   156
+
+                                          121     Contract Negotiations                         157
+
+                                          121     Employer Contract Terms                       157
+
+                                          121     Bargaining System                             158
+
+                                          121     Leftover Bargaining Points                    167
+
+                                          121     Total Payment                                 169
+
+                                          121     Missions                                      169
+
+                                          122     Advances and Preparations                     169
+
+                                                  Transportation                                170
+
+                                          122     The Job                                       171
+
+                                          124     Maintenance and Logistics                     171
+
+                                          124     Logistics                                     171
+
+                                          125     Purchasing Supples                            171
+
+                                          125     Keeping Fit                                   176
+
+                                          125     Breakdowns and Medical Care                   177
+
+                                               3
+
+
+                                    TABLE OF CONTENTS
+
+Force Specialization                    178                          Special Thanks
+                                                                           To the usual proofchecking crew: Rich Cencarik, Jeff Morgan, David
+       Command Advantages and Disadvantages 178
+                                                                     L. McCulloch, Paul Sjardijn and �ystein Tvedten.
+Mission Failures and Contract Breaches  179                                To Bones for making all the Worksheets look so good!
+
+       Mission Failures                 179                          Herb Beas would like to thank:
+                                                                           To Randall for giving me this first crack at product development;
+       Contract Breach                  179
+                                                                     Loren Coleman for egging me on through it; all my fellow writers (listed
+Debt                                    180                          above) for coming up with quality work, relatively on time; the massive
+                                                                     playtester support apparatus (listed below) for brutally running the rules
+       Loans                            181                          through their paces; Randall Bills and Bryan Nystul for getting me into
+                                                                     (and keeping me into) BattleTech as more than a mere game; the folks at
+       "Company Store"                  181                          WizKids--particularly Randall Bills, Scott Hungerford, Will Littrell, and
+                                                                     Janna Silverstein, for getting me involved on that angle with MechWarrior:
+       Repaying Debts                   181                          Dark Age; Scott "Clutch" Taylor, Raymond Arriasta, Charles Wilson, and
+                                                                     Ted Wilson, as well as the vast membership and efforts of the
+WORKSHEETS                              182                          Commandos for their hard work and dedication with writing, producing
+                                                                     and carrying out the Lawyers, Guns and Money special event.
+INDEX                                   186
+                                                                           Peter Smith, Paul Sjardijn and Warner Doles for their enthusiastic
+CREDITS                                                              support; Tribble, Annie, Oscar, Meggie and Merlin--five feline "Herblets"
+                                                                     that kept me distracted lest I burn my eyes out during long hours of
+Original Field Manual:              BattleTech Line Developer        writing; and last, but certainly not least, my wife, Rebecca "Beckie" J
+   Mercenaries                             Randall N. Bills          Beas, for letting her husband pursue his dream.
+       Loren Coleman
+                                    Production Staff                 Playtesters
+Field Manual: Mercenaries,          Art Direction                          Joel Agee, Daniel M. Ball, Ron "Mad Newf" Barter, Dave Baughman,
+   Revised
+       Herbert A. Beas II                  Randall N. Bills          Andrew Bend, Paul "Blackhorse" Bowman, Robin "Havoc" Brush, Loren
+                                    Cover Art                        "Rumor" Coleman, Benjamin "Hawk" Disher, John Dzieniszewski, David
+Additional Writing: Mercenary                                        Ferguson, Bruce Ford, Johnathan Giese, Anthony "Shadhawk"
+   Force Briefs                            Doug Chaffee              Hardenburgh, Glenn Hopkins, Ken' Horner, Darryl Hunt, Michael Kehoe,
+       Daniel M. Ball               Cover Design                     Rod Klatt, Camille Klein, Michael "Konan" Koning, Peter La Casse, Nick
+       Herbert A. Beas II                                            "Gunslinger" Marsala, Buster "Banshee" McCall, David L. McCulloch,
+       Randall N. Bills                    Jason Vargas              Mike Miller, Jeff "Highlander" Morgan, Greg "Mauler" Mueller, Darrell
+       Loren Coleman                Layout                           "Flailing Death" Myers, Andrew Norris, Adam "I'm on Sabbatical" Olsen,
+       Warner Doles                                                  Amy LA Olsen, Nathaniel Olsen, Tim Piazzi, Martin "Scum" Plut, Robin
+       Chris Hartford                      Jason Vargas              "Shooter" Powers, Mark Reindl, Rick "Rick Steele" Remer, Alyson
+       Ken' Horner                  Illustrations                    Sjardijn, Paul Sjardijn, Chris "Fate's Toy" Snider, Joel Steverson, Lara
+       Camille Klein                                                 Harman-Steverson, Brian Stull, Roland "Ruger" Thigpen, �ystein
+       Nick "Gunslinger" Marsala           Tom Baxa                  Tvedten, Jason "Panzerfaust 150" Weiser, Scott "Crimson Marauder"
+       David L. McCulloch                  Joel Biske                Whitmarsh, Jon R. Wooldridge, Andreas Zuber, Steel City MechWarriors:
+       Paul Sjardijn                       John Bridegroom           Rich Cencarik, Rich Darr, Brian Golightly, Ben Rome.
+       Christoffer "Bones" Trossen         Jeff Laubenstein
+                                           Fred Hooper               � 2003 WizKids LLC. All Rights Reserved. Classic BattleTech Field
+Product Development                        Scott James               Manual: Mercenaries, Revised, Classic BattleTech, BattleTech, 'Mech,
+       Herbert A. Beas II                  Chris Lewis               BattleMech, Classic BattleTech RPG, AeroTech 2, and WK Games are
+                                           Larry Macdougall          registered trademarks and/or trademarks of WizKids, LLC in the United
+Development Assistance                     Mike Neilsen              States and/or other countries. No part of this work may be reproduced,
+       Randall N. Bills                    Roger Peterson            stored in a retrieval system, or transmitted in any form or by any
+                                           Loston Wallace            means, without the prior permission in writing of the Copyright Owner,
+Product Editing                     Color Section                    nor be otherwise circulated in any form other than that in which it is
+       Diane Piron-Gelman                  Liz Danforth              published. Printed in the USA.
+                                           Dave Martin
+                                           Mark Zug                  Published by FanPro LLC � 1608 N. Milwaukee � Suite 1005 � Chicago,
+                                           Franz Vohwinkel           IL 60647
+
+                                                                     Find us online:
+                                                                     Precentor_martial@classicbattletech.com (e-mail address for any
+                                                                     Classic BattleTech questions)
+                                                                     http://www.mechwarriordarkage.com (official MechWarrior: Dark Age
+                                                                     web pages)
+                                                                     http://www.classicbattletech.com (official Classic BattleTech web pages)
+                                                                     http://www.fanpro.com (FanPro web pages)
+                                                                     http://www.wizkidsgames.com (WizKids web pages)
+
+                                                               4

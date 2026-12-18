@@ -1,0 +1,88 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/battleforce2_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_battleforce2_errata_zip_20261218.zip
+TITLE: battleforce2_errata.zip
+
+ZIP archive with 1 entries:
+  battleforce2_errata.txt (3063 bytes)
+
+--- Preview: battleforce2_errata.txt ---
+BATTLEFORCE 2 
+ 
+ERRATA 1.0
+
+MILITARY ORGANIZATION
+
+Point (p. 10)
+The sentence should read, "A Point consists of one OmniMech (BattleMech), two vehicles, two aerospace fighters, five battle-armored Elementals or twenty-five standard infantry."
+
+Star (p. 10)
+The first sentence should read, "A Star consists of five Points (five OmniMechs or ten vehicles) under the command of a Star Commander."
+
+BATTLEFORCE
+
+Counters (p. 13-14)
+The Designations for the 'Mech and both vehicle counters on this page are incorrect. The 'Mech should be MA 1, the vehicle in the first column should be GH 1 and the vehicle in the second column should be GC 1.
+
+The Designations for the Command Counters on page 14 are incorrect. The two building counters should be B 1 and the Objectives and Headquarters counter should be 0 1.
+
+Record Sheets (p. 14)
+In the example of a typical record sheet, there should be an asterisk immediately after "Smith's Lance." Additionally the words, "Indirect fire," under the Zeus and Dervish should be shortened to "if."
+
+Skill Modifiers Table (p. 16)
+The bold face word 'Modifier,' in the left-side column, should replace the bold face word 'Level,' in the right-side column.
+
+BATTLEFORCE SCENARIO: CONVENTIONAL WISDOM
+
+Attacker (p.67)
+The Trinary Command, Alpha Star chain of command should be, "[MH10, MM14, MH11, IB6, FH3, MA5]."
+
+Defender (p. 68)
+The Delta Company, Command Lance chain of command should be, [MH1, MH6].
+
+PLANETARY ASSAULT
+
+Planetary Surface (p. 73)
+In the diagram, unit A should be one hex down and to the left.
+
+Unit Reference Table (p. 76)
+The following units should have double asterisks (**) in the Transport column: (This will also change the reference sheet in the back of the book. p. 150)
+
+Light 'Mech Trinary (C1)
+Med 'Mech Trinary (C1)
+Hvy 'Mech Trinary (C1)
+Assault 'Mech Trinary (C1)
+
+The Battle Board (p. 84)
+The diagram of the battle board should have the 9 central squares shaded in.
+
+Attack Resolution, diagram (p. 87)
+First, the 9 central squares should be shaded in. Next, the unit in the far left column, should be marked with a C. Finally, from top to bottom, the three units in the second column should be marked B, A and D.
+
+Unit Purchase Table: Clan (p. 90)
+The 'City' line, should have all of its column's tabbed over one to the right.
+
+APPENDICES
+
+Game Setup (p. 105)
+The two maps should have their long edges placed together, not short edges.
+
+BATTLEFORCE ROSTER
+
+Clan BattleMech Table (p. 130)
+The Battle Cobra Prime Damage stats should be (3/3/2) and should not have any over heat.
+
+The Black Lanner B Damage stats should be (3/2/2).
+
+Inner Sphere Battle Armor Table (p. 133)
+The Kanazuchi Damage stats should be (3/3/-).
+
+CLAN RECORD SHEET (P. 145)
+On the first Clan Record Sheet, the Damage and MP stats for the Elementals of 'ID: IB6' should be identical to that of 'ID: IB7.'
+
+REFERENCE SHEET
+
+Attack Modifier Table (p. 149)
+The bold faced word 'Modifier' across from Target should be tabbed one column to the right.
+ 
+

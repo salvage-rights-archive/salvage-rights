@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_keifeng_v1-2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_keifeng_v1_2_zip_20261218.zip
+TITLE: pa_s_keifeng_v1-2.zip
+
+ZIP archive with 2 entries:
+  Keifeng.dpk (190088 bytes)
+  Keifeng.txt (1006 bytes)
+
+--- Preview: Keifeng.txt ---
+"Kaifeng: Agricultural World and Rebellion Center" 
+"The planet of Kaifeng is a very important agricultural world. Unfortunately it is also the center of the Sarna rebellion against the Cappellan nation. The Warrior House Hiritsu has been dispatched to quell the rebellion and passify the world. Other worlds are rebelling also, but it has been determined that the loss of their food supplier will cause these other worlds to fold when their food runs out." 
+PortArthur tile set. 
+Solo mission 
+Four primary mission objectives. 
+1) Destroy main dropship base
+2) Destroy Comstar compound
+3&4) Destroy the 2 farms
+ 
+2 Small Arty, 1 Large, 0 Sensor Probes, 0 Camera Drones 
+400,000 RP 535 Tons 
+I have tested this map many times each time making small adjustments. I have made no attemps to change the colors. I will do this on the final version of this map. Winning this mission is not to hard, but I would advise making every RP count and keep your dependence on ammo weapons down to a minimal.
+

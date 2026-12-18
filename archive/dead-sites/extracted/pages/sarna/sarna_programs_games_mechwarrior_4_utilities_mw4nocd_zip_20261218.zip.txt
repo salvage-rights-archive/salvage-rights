@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/mw4nocd.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_mw4nocd_zip_20261218.zip
+TITLE: mw4nocd.zip
+
+ZIP archive with 2 entries:
+  mw4.exe (3497984 bytes)
+  readme.txt (115 bytes)
+
+--- Preview: readme.txt ---
+Just place in your mech4 dir and run, should work on all installs however maximum is recommended.
+
+www.MekTek.net

@@ -1,0 +1,175 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/ti-8x/ti_86_btech86.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_ti_8x_ti_86_btech86_zip_20261218.zip
+TITLE: ti_86_btech86.zip
+
+ZIP archive with 2 entries:
+  BTech86.txt (9965 bytes)
+  BTech86.86g (11105 bytes)
+
+--- Preview: BTech86.txt ---
+                             * BattleTech 1.86 *
+                                BETA   rev. b
+                        By Brian Conklin (DralthiAce)
+
+                            Last Updated 12/01/99
+	Thank you for taking interest in my game!  I've worked for over half
+a year trying to perfect it and I've finally come out with this, the first
+version to be released for download.  I also have BETA rev. a available, but
+it's not nearly as good.
+
+
+*1* Introduction
+
+        I know no one likes reading introductions, so I'll make it brief.
+This game is based on the BattleTech Universe.  For those of you not familiar
+with it...
+        It involves large 30 to 110 ton mechs that are 5 to 50 stories tall
+and pack enough firepower to level a city.  Then, they fight eachother.  Many
+computer games such as MECHWARRIOR 2 and Virtual World's BATTLETECH are
+modeled after this universe as well as board games and strategy games and
+card games, and now finally, calculator games.
+        So anyway, this game is created on and for the Texas Instruments TI-86
+Calculator using BASIC.  I have a TI-85 version but it's untested and
+unpredictable.  This version works, except that there is currently no end to
+the game.  You start fighting the last guys, but you just keep fighting.
+There's no plot and no finale (it's still in the making).  The controls are
+simply the five function keys at the top, and the enter key.  Well, that intro
+wasn't as short as I'd hoped, but oh well.
+
+
+*2* Object of the Game
+
+        The object of the game right now, is to kill and not be killed.  A
+plot to go with this is still being devised.
+
+
+*3* Getting Started
+
+        When you start the game for the first time, it will display the title
+and "Game has been reset".  Press ENTER to exit the game and ENTER again to
+restart it.  The title screen will be shown.  Press ENTER and the game will
+ask for your name.  Remember to use Alpha-lock when typing your name!  Press
+ENTER and it will ask for a password.  Choose anything, but remember it.
+Next, choose your clan.  Press the number corresponding to the clan with
+which you pledge your allegiance and loyalty.  Press ENTER to get to the stats
+screen and main menu.  From here, you can:
+1. Play a mission (also known as Dropping).
+2. Go to the repair shop.
+3. Shop for weaponry or mechs.
+4. Visit the Citadel (not available in BETA).
+5. Exit (your progress will be saved).
+
+The stats displayed to the screen at this point are:
+1. Your total money (displayed in C-Bills).
+2. Your armor or health (if this reaches 0, your toast).
+3. Repair Kits in your possession.
+4. Your current rank.
+5. Your honor (very important to your clan and used to obtain rank).
+
+
+*4* Missions/Dropping/Battle
+
+        To drop at this point is a very bad move.  For one, you will fight a
+mech twice your size (however small that may be) and two, you have no
+weapons (except your mech itself).  After purchasing at least a weapon, you
+will become a formidable opponent for your enemies.  Displayed on the screen
+will be:
+1. Your name and armor.
+2. Enemy name and armor.
+3. Your mech.
+4. Your weapon.
+5. A menu at the bottom.
+
+From here, you can do four things:
+1. Shoot (what else is there to say, you shoot).
+2. OvrHt (Over Heat).
+3. Jump  (use Jump Jets).
+4. Flee  (Coward!!).
+
+I will now explain each of these four options and what it does.
+- Shoot - What else is there to say, you shoot.
+- Over Heat (OvrHt) - This means that you fire every weapon uncontrollably
+over heating your mech's systems.  This action deals twice the damage to your
+opponent, but deals a small fraction of that damage to you as well.  It does
+not effect your chance to hit, only damage dealt.
+- Jump Jets (Jump) - This means that you use your jump jets to lift your mech
+off the ground and into the air.  This action does not take up your turn and
+gives you the option of performing another action.  Jumping slightly
+decreases your chance to hit as well as the damage you deal.  However, it
+drastically decreases the chance that your opponent will hit you.  If he does
+hit, however, the damage to you will be more severe.  Jumping also improves
+your chance to flee, however you lose more honor by jumping immediately
+before fleeing.
+- Fleeing (Flee) - If you flee successfully, you return to the dropship (the
+main menu) and you lose 0 - 4 honor (if you jumped right before fleeing, you
+lose 5 honor).  If your attempt to flee is unsuccessful, you return to battle,
+but you keep your turn because the enemy had to catch up to you and was not
+able to shoot.  You may now shoot, over heat, or jump (if you haven't already).
+You may not attempt to flee again until next turn.
+
+
+*5* Repair Shop
+
+        There are two divisions of the repair shop.  The actual mech repair
+garage (Repair), and the repair kit store (RKit).  In the repair garage, a
+rather rude man will give you a price quote on how much repairs to your mech
+will cost.  If you agree, your mech is repaired and the price is deducted
+from your C-Bill account.  There is no haggling and the price will not
+change if you're nice to the repair man.  The price is simply based on the work
+needed to fix your mech.  In the repair kit store, the shop keeper is much
+nicer and will often give you free samples.  Use them wisely.
+
+
+*6* The Other Shops
+
+        You will see two stores after you enter the shopping area.  A mech
+store, and a weapons store.  With in both stores, the shop keeper will tell
+you the merchandise that is currently available and quote you a price.  As in
+repairing, there is no haggling.  The prices are firm and don't change.
+mechs are quite expensive (and for good reason), but the weapons are fairly
+inexpensive and you can purchase one immediately upon entering the game.
+The product that is available will always be better than the product you have.
+There is no down grading (who would want to).
+
+
+*7* To Delete A Character
+
+	If for some reason you want to delete your mechwarrior and start from
+the beginning, all you need do is visit the Citadel.  When you get the message
+that says, "The Citadel is closed," press DEL on the keypad.  A confirmation
+message will apear.  Answer with a Yes and your character will be toast.
+
+
+*8* Notes On The Game Engine
+
+        BattleTech 1.86 uses many formulas to calculate chance to hit, damage,
+prices, rewards, etc.  It also uses modifiers.  For example, an ER Laser has
+much better range and accuracy than a Pulse Laser.  Therefore if you upgrade
+to an ER Laser, your chance to hit (accuracy) will improve.  Also, a larger
+mech is a stronger mech, but it's also a slower mech.  Therefore it would be
+much harder to successfully flee in a Dire Wolf than in a Fire Moth.  There is
+only one flaw that I have found in the game.  BattleTech 1.86 is based
+entirely on variables.  This means that it is incredibly easy to cheat.
+Please don't.  People who cheat only make the game boring and then the time
+I put into making it is wasted.  I can't stop you from cheating and even if
+I could, I wouldn't (it's fun sometimes), but please refrain from cheating.
+
+
+*9* Another IMPORTANT Note
+
+        PLEASE, don't edit the program.  I can't stop you, but if you do,
+please make it say "original game by D-Ace" or something like that.  I hate
+people who steal or lie and putting your name on something I worked so long
+and hard on is both stealing AND lying.  Thanx.
+
+
+*10* About The Author and The Making Of BTech 1.86
+
+        I'm Brian Conklin.  My callsign and screenname is DralthiAce (D-Ace
+for short).  I've spent my 10th grade year at high school creating this game
+on my TI-86 Calculator, usually on the bus ride home and at my grandma's cause
+there's nothing better to do.
+        The original idea for the game came from a TI-85 game called Dragon
+Quest.  It had a very similar format and interface, but it took place in a
+Dung

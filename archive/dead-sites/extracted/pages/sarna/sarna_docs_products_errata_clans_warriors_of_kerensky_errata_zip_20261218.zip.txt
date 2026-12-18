@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/clans_warriors_of_kerensky_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_clans_warriors_of_kerensky_errata_zip_20261218.zip
+TITLE: clans_warriors_of_kerensky_errata.zip
+
+ZIP archive with 1 entries:
+  clans_warriors_of_kerensky_errata.txt (462 bytes)
+
+--- Preview: clans_warriors_of_kerensky_errata.txt ---
+THE CLANS: Warriors of Kerensky 
+ 
+spacer 
+ERRATA 1.0
+
+Compiled Errata for the First and Second printings as of 10/1/00
+
+Clan-Space Worlds Table (p. 112)
+Replace the existing table information with the information below:
+
+Planet Name: X 
+ Y 
+ 
+Tamaron 43 
+ 91 
+ 
+Tathis 51 
+ 49 
+ 
+Tiber 52 
+ 119 
+ 
+Tokasha 74 
+ 41 
+ 
+Tranquil 97 
+ 14 
+ 
+
+
+Pentagon Worlds/The Kerensky Cluster map (p. 114)
+The Legend on this map is incorrect.
+ 
+

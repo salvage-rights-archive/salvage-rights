@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/vegas-mw4nbk-1.0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_vegas_mw4nbk_1_0_zip_20261218.zip
+TITLE: vegas-mw4nbk-1.0.zip
+
+ZIP archive with 11 entries:
+  resource/maps/ (0 bytes)
+  resource/maps/vegas.dep (7962 bytes)
+  resource/maps/vegas.mw4 (5248117 bytes)
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/vegas.tga (37676 bytes)
+  resource/UserMissions/vegas.mw4 (1776451 bytes)
+  resource/UserMissions/vegas.nfo (2510 bytes)
+  resource/UserMissions/vegas.nfx (4516 bytes)
+  resource/UserMissions/vegas.dep (12786 bytes)
+  resource/ (0 bytes)
+  resource/Vegas Readme.txt (498 bytes)
+
+--- Preview: resource/Vegas Readme.txt ---
+Map by MechTech
+email comments to Scifiprime@home.com
+
+Map supports 4 teams each with there own area of defense.
+game types are Attrittion, Destruction, Team Attrition, Team Destruction, King of the Hill, Team King of the Hill & Capture the Flag.
+Heat sink efficienty is set to .50
+
+simply unzip to your mw4 directory.
+
+
+Also now includes a NFX file for Black Knight playability.
+4 new game types are Goliaths, Absolute Attrition, Team Absolute Attrition & Clan vs InnerShere. 
+
+enjoy.

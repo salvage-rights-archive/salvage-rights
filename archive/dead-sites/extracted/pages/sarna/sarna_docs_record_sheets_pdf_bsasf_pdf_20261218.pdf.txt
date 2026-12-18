@@ -1,0 +1,110 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/bsasf.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_bsasf_pdf_20261218.pdf
+TITLE: bsasf.pdf
+
+BATTLESPACE                                                                                       Vessel Data
+
+     FIGHTER RECORD SHEET (DETAILED)                                                  Type: ____________________ Tonnage:_________
+
+                                                                                      Affiliation: __________
+
+                                                                                      Thrust:                       Technology Base :
+
+                                                                                      Safe Thrust: ______                  Clan
+
+ARMOR DIAGRAM                             Nose Armor                                  Maximum Thrust: ______               Inner Sphere
+
+                                          ___
+
+                                                                                      Weapons and Equipment Inventory
+
+                                                                                      Type        Loc. Heat SRV MRV LRV ERV
+
+                                                                                                                    (1-6) (7-12) (13-20) (21-25)
+
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+                                                                                      __________ ____ ____ ____ ____ ____ ____
+
+                                                                                       Bombs
+
+                                                                                      _________ __________ _________ _________
+                                                                                      _________ __________ _________ _________
+                                                                                      _________ __________ _________ _________
+                                                                                      _________ __________ _________ _________
+                                                                                      _________ __________ _________ _________
+
+Fuselage Armor                                                                        Total Heat Sinks: ___ (____)         Single
+           ___                                                                                                             Double
+
+                                                                                                   Pilot Data
+
+                                                                                      Name: _________________________________________
+
+                                                                                      Gunnery Skill: ____              Piloting Skill: ____
+
+                                              Critical Damage                         Hits Taken           123456
+
+                                          Avionics                                    Consciousness # 3 5 7 10 11 Dead
+                                          Engine
+                                          FCS Radar                                   Modifier             +1 +2 +3 +4 +5 Dead
+                                          Landing Gear
+                                                                                               # OF HEXES BEFORE
+                                          Life Support                                                  FREE TURN
+
+                                                                                                Speed               Hexes
+
+                                                                                                  1 TO 3            A  C
+                                                                                                  4 TO 6
+                                                                                                  7 TO 9            1  1
+                                                                                                10 TO 12
+                                                                                                                    2  1
+
+                                                                                                                    3  2
+
+                                                                                                                    4  3
+
+                         Left Wing Armor                       Right Wing Armor  1D6  Fore      Aft        L Side      R Side Above
+                                    ___                                     ___    1
+                                                                                   2
+Cost: _____                               Aft Damage Armor                         3  Nose      Aft        Nose        Nose            Nose
+                                                       ___                         4
+                                                                                   5  Nose      Aft        L Wing      R Wing L Wing
+                                                                                   6
+                                                                                      Nose      Aft        Fuselage    Fuselage Fuselage
+
+                                                                                      L Wing L Wing Fuselage           Fuselage Fuselage
+
+                                                                                      R Wing R Wing L Wing             R Wing R Wing
+
+                                                                                      Fuselage Fuselage        Aft         Aft         Aft
+
+Velocity Record                                                                       1D6      Nose        Wing            Aft   Fuselage
+   Turn #
+   Thrust              1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20             1        Weapon Weapon Weapon                    Pilot
+   Velocity
+   Effective Velocity                                                                 2        Weapon Weapon Weapon                    Gear
+   Altitude Level
+   Fuel                                                                               3        Weapon Weapon Control                   Fuel
+
+                                                                                      4         FCS        Control Engine Life Sup.
+
+                                                                                      5        No Crit. No Crit. Engine Avionics
+
+                                                                                      6        No Crit. No Crit. No Crit. No Crit
+
+                                          Version 0.8 - Copyright 2001 WizKids, LLC. BattleTech�,BattleSpace� and AeroTech 2 are trademarks of WizKids, LLC.

@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hct-m5sr.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hct_m5sr_zip_20261218.zip
+TITLE: hct-m5sr.zip
+
+ZIP archive with 1 entries:
+  hct-m5sr.txt (1729 bytes)
+
+--- Preview: hct-m5sr.txt ---
+____HCT-M5SR_____________________HATCHET_MASTAR_______________________
+
+
+
+TONNAGE:							45.0
+
+INTERNAL STRUCTURE:		endo steel			 2.25
+
+ENGINE:				GM 315 XL			10.75
+
+	WALKING MP:		7
+	RUNNING MP:		11
+	JUMPING MP:		7
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			144				 9.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3 		 9
+	CENTER TORSO		14		21/6
+	Rt/Lt TORSO		11		15/5
+	Rt/Lt ARM		 7		14
+	Rt/Lt LEG		11		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RT		2		 5.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LA		1		 1.0
+Small Laser			 H		1		 0.5
+Hatchet				RA		3		 3.0
+TS Myomer			RT		3		 0.0
+TS Myomer			LT		3		 0.0
+Jump Jet			RT		1		 0.5
+Jump Jet			CT		1		 0.5
+Jump Jet			LT		1		 0.5
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+
+	I have always been fond of the HatchetMan mech and this was one 
+of the first 3050 modifications I made.  I have so much improved this 
+mech that I had to change the name from Man to Master.  It is almost 
+twice as fast as it was in 3025 and 3050, and when at +9 heat it IS 
+twice  as fast. The balance of ER Large and 4 medium lasers allow, not only 
+excellent damage for a mech of its size, but also excellent heat 
+control.  In this mech's first field testing It single handedly took out 
+an Atlas! it also assisted in the destruction of another medium to heavy 
+mech.  Admittedly the person running the Atlas was and is not the best 
+tactician in the Inner Sphere but he isn't a complete idiot either.  It is 
+just really hard to hit someone who jumps 7 hexes into heavy woods at 
+medium range :)
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

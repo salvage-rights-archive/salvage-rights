@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/clnt-2-4l.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_clnt_2_4l_zip_20261218.zip
+TITLE: clnt-2-4l.zip
+
+ZIP archive with 1 entries:
+  clnt-2-4l.txt (1312 bytes)
+
+--- Preview: clnt-2-4l.txt ---
+_______CLNT-2-4L____________________________CLINT________________________
+
+
+
+TONNAGE:							40
+
+INTERNAL STRUCTURE:		endo steel			 2.0
+
+ENGINE:				240 XL				 5.75
+
+	WALKING MP:	6(12)
+	RUNNING MP:	9(12)
+	JUMPING MP:	6
+
+HEAT SINKS:			12(24)				 2.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			 137 ff				 8.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		12		20/4
+	Rt/Lt TORSO		10		17/3
+	Rt/Lt ARM		 6		12
+	Rt/Lt LEG		10		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RA		3		 7.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1 		 1.0
+MASC				CT		2		 2.0
+Jump Jet			RT		1		 0.5
+Jump Jet			LT		1		 0.5
+Jump jets			RL		2		 1.0
+Jump Jets 			LL		2		 1.0
+
+
+	In 3025 the clint was a nice mech but its lack of manuverability
+really crippled its usefullness.  This was never corrected in 3050 
+because, as the story goes, it is not being put back into production.  
+Maybe if the brain pools in the Inner Sphere could see this configuration 
+they might reconsider their decision about starting another production 
+line.  Fast and armored the 4L is also mounting an ER PPC for long range 
+combat along with 4 Medium Lasers for short range combat.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

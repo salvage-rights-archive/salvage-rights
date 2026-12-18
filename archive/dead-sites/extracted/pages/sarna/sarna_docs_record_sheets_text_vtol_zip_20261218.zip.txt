@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/vtol.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_vtol_zip_20261218.zip
+TITLE: vtol.zip
+
+ZIP archive with 1 entries:
+  vtol.txt (1432 bytes)
+
+--- Preview: vtol.txt ---
+VTOL Record Sheet
+Unit Type_______________
+Driving Skill__________Gunnery Skill__________
+Tonnage_____
+Cruising Speed_____
+Flank Speed_____
+Engine Rating_____Tonnage_____Fusion [ ]  I.C.E. [ ] 
+Control Tonnage_____Lift Equiptment_____Power Amp._____
+Heat Sinks_____
+Internal Structure__________
+Turret__________
+Armor:    Points         Total Tons_____
+Front     _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+L/R Side  _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Back      _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Turret    _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Propeller _____  OO
+Internal : Points
+Front     _____  OOOOOOOOOO
+L/R Side  _____  OOOOOOOOOO
+Back      _____  OOOOOOOOOO
+Turret    _____  OOOOOOOOOO
+Propeller _____  OO
+Weapons and Ammo            Turn      |  Elevation
+1.) ____________________    __________| __________
+2.) ____________________    __________| __________
+3.) ____________________    __________| __________
+4.) ____________________    __________| __________
+5.) ____________________    __________| __________
+6.) ____________________    __________| __________
+7.) ____________________    __________| __________
+8.) ____________________    __________| __________
+9.) ____________________    __________| __________
+10.) ____________________   __________| __________
+
+

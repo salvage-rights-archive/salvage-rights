@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/weapons/naval_weapons_-_clan.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_weapons_naval_weapons_clan_zip_20261218.zip
+TITLE: naval_weapons_-_clan.zip
+
+ZIP archive with 1 entries:
+  naval_weapons_-_clan.xls (48640 bytes)

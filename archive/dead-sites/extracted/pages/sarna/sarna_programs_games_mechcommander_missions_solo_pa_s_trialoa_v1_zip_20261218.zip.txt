@@ -1,0 +1,49 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_trialoa_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_trialoa_v1_zip_20261218.zip
+TITLE: pa_s_trialoa_v1.zip
+
+ZIP archive with 2 entries:
+  Trial.txt (1326 bytes)
+  TrialOA_SAv1.dpk (107554 bytes)
+
+--- Preview: Trial.txt ---
+Name - Thomas Phantom
+Callsign - Phantom
+Email - KingLadon@mailcity.com
+
+
+Solo Mission \ Port Arthur
+Mission Name - Trial of Annihilation
+
+Objective
+You are a Ghost Bear Mechwarrior who has been selected to attack and destroy a small Jaguar
+force calling themselves the Jaguars Fang.  They have taken one of our worlds in the Innersphere, and as we are stretched on resources,
+I have selected you to personally lead this assault. 
+
+Primary Objectives
+Destroy Administration Building
+Destroy Data Center
+Destroy Mechwarrior Barracks
+Defend Your Own Mech
+
+Artillery
+1 Large
+0 Small
+
+Sensor Probes - 2
+Camera Drones - 1
+RP - 650K
+Time Limit - 55 Minutes
+Drop Limit - 650 Tons
+Team - Clan Ghost Bear
+
+
+
+Comments
+This is a strategy based assault.  For most people this will prove to be extremely challenging.
+One aspect of this mission is the fact that you can't really complete this mission easily without
+at least a few jump capable mechs.  The main objectives are located on a hill that has a cliff that
+completely surrounds the hill.  So it is impossible to walk up the hill.  For the most part though, 
+it is a good mission.  I played it and find that it runs rather smoothly.  This mission is only for 
+advanced and experienced players.  I wouldn't recommend this mission for a beginner.

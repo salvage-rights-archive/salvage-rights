@@ -1,0 +1,717 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/megamek/megamek-media-20040628.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_megamek_megamek_media_20040628_zip_20261218.zip
+TITLE: megamek-media-20040628.zip
+
+ZIP archive with 1521 entries:
+  data/ (0 bytes)
+  data/boards/ (0 bytes)
+  data/camo/ (0 bytes)
+  data/hexes/ (0 bytes)
+  data/hexes/boring/ (0 bytes)
+  data/hexes/bridge/ (0 bytes)
+  data/hexes/fluff/ (0 bytes)
+  data/hexes/hardened/ (0 bytes)
+  data/hexes/heavy/ (0 bytes)
+  data/hexes/light/ (0 bytes)
+  data/hexes/limbs/ (0 bytes)
+  data/hexes/megaart/ (0 bytes)
+  data/hexes/singlehex/ (0 bytes)
+  data/hexes/swamp/ (0 bytes)
+  data/hexes/themes/ (0 bytes)
+  data/images/ (0 bytes)
+  data/mechfiles/ (0 bytes)
+  data/mechfiles/unsupported/ (0 bytes)
+  data/mechfiles/unsupported/infantry/ (0 bytes)
+  data/mechfiles/unsupported/infantry/Clan Infantry/ (0 bytes)
+  data/mechfiles/unsupported/infantry/Inner Sphere Infantry/ (0 bytes)
+  data/mechfiles/unsupported/mechs/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3025 IS/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3055 IS/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3058 clan/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3060 clan/ (0 bytes)
+  data/mechfiles/unsupported/vehicles/ (0 bytes)
+  data/mex/ (0 bytes)
+  data/mex/wrecks/ (0 bytes)
+  data/scenarios/ (0 bytes)
+  data/sounds/ (0 bytes)
+  data/widgets/ (0 bytes)
+  BMRr Feature List.txt (9362 bytes)
+  ai-readme.txt (4931 bytes)
+  contributors.txt (3637 bytes)
+  data/boards/_ReadMe.txt (1208 bytes)
+  data/boards/battleforce2.board (5140 bytes)
+  data/boards/battletech.board (4933 bytes)
+  data/boards/boxcanyon.board (4795 bytes)
+  data/boards/cityhillsresidential1.board (5743 bytes)
+  data/boards/cityhillsresidential2.board (5908 bytes)
+  data/boards/cityruins.board (5482 bytes)
+  data/boards/citystreet_grid_park1.board (5860 bytes)
+  data/boards/citystreet_grid_park2.board (5997 bytes)
+  data/boards/citytech.board (5436 bytes)
+  data/boards/deepcanyon1.board (4783 bytes)
+  data/boards/deepcanyon2.board (4755 bytes)
+  data/boards/deserthills.board (4744 bytes)
+  data/boards/desertmountain1.board (4983 bytes)
+  data/boards/desertmountain2.board (4976 bytes)
+  data/boards/desertsinkhole1.board (5146 bytes)
+  data/boards/desertsinkhole2.board (5081 bytes)
+  data/boards/heavyforest1.board (6102 bytes)
+  data/boards/heavyforest2.board (6186 bytes)
+  data/boards/lakearea.board (5087 bytes)
+  data/boards/largelakes1.board (5787 bytes)
+  data/boards/largelakes2.board (5528 bytes)
+  data/boards/largemountain1.board (4864 bytes)
+  data/boards/largemountain2.board (4941 bytes)
+  data/boards/moonscape1.board (5054 bytes)
+  data/boards/moonscape2.board (5056 bytes)
+  data/boards/mountainlake.board (5052 bytes)
+  data/boards/openterrain1.board (4779 bytes)
+  data/boards/openterrain2.board (4856 bytes)
+  data/boards/riverdelta1.board (6068 bytes)
+  data/boards/riverdelta2.board (6047 bytes)
+  data/boards/rivervalley.board (5445 bytes)
+  data/boards/rollinghills1.board (5017 bytes)
+  data/boards/rollinghills2.board (4905 bytes)
+  data/boards/scatteredwoods.board (5318 bytes)
+  data/boards/tallassia1_mountain_lake.board (5036 bytes)
+  data/boards/tallassia2_country_road.board (5570 bytes)
+  data/boards/tallassia3_rough_terrain.board (5027 bytes)
+  data/boards/tallassia4_shallow_lakes.board (5704 bytes)
+  data/boards/tallassia5_dead_ends.board (5633 bytes)
+  data/boards/tallassia6_hills_and_lakes.board (5354 bytes)
+  data/boards/tallassia7_big_hill.board (5130 bytes)
+  data/boards/tallassia8_swamp_road.board (5777 bytes)
+  data/boards/tallassia9_valley_lake.board (5249 bytes)
+  data/boards/tallassia_mapset.txt (444 bytes)
+  data/boards/wideriver.board (5353 bytes)
+  data/boards/woodland.board (5073 bytes)
+  data/camo/Desert1.jpg (7285 bytes)
+  data/camo/Desert2.jpg (7942 bytes)
+  data/camo/Flame.jpg (10191 bytes)
+  data/camo/Harlequin.jpg (3683 bytes)
+  data/camo/JollyRogers.jpg (1308 bytes)
+  data/camo/Nighthawk.jpg (3831 bytes)
+  data/camo/Sky.jpg (10971 bytes)
+  data/camo/Urban.jpg (8976 bytes)
+  data/camo/Winter.jpg (10007 bytes)
+  data/camo/Wood1.jpg (9638 bytes)
+  data/camo/Wood2.jpg (9189 bytes)
+  data/camo/Woodland.jpg (3389 bytes)
+  data/hexes/boring/beige_plains_0.gif (3041 bytes)
+  data/hexes/boring/beige_plains_1.gif (2952 bytes)
+  data/hexes/boring/beige_plains_10.gif (2975 bytes)
+  data/hexes/boring/beige_plains_2.gif (2973 bytes)
+  data/hexes/boring/beige_plains_3.gif (2985 bytes)
+  data/hexes/boring/beige_plains_4.gif (3003 bytes)
+  data/hexes/boring/beige_plains_5.gif (3023 bytes)
+  data/hexes/boring/beige_plains_6.gif (2931 bytes)
+  data/hexes/boring/beige_plains_7.gif (3018 bytes)
+  data/hexes/boring/beige_plains_8.gif (3033 bytes)
+  data/hexes/boring/beige_plains_9.gif (2928 bytes)
+  data/hexes/boring/beige_rough_0.gif (2789 bytes)
+  data/hexes/boring/beige_rough_1.gif (3551 bytes)
+  data/hexes/boring/beige_rough_3.gif (3870 bytes)
+  data/hexes/boring/beige_rough_5.gif (3630 bytes)
+  data/hexes/boring/beige_sinkhole_1.gif (3458 bytes)
+  data/hexes/boring/beige_sinkhole_2.gif (3603 bytes)
+  data/hexes/boring/beige_sinkhole_3.gif (2949 bytes)
+  data/hexes/boring/beige_sinkhole_rough_1.gif (3770 bytes)
+  data/hexes/boring/beige_sinkhole_rough_2.gif (3636 bytes)
+  data/hexes/boring/beige_sinkhole_rough_3.gif (3668 bytes)
+  data/hexes/boring/blue_water_1.gif (3517 bytes)
+  data/hexes/boring/blue_water_2.gif (3180 bytes)
+  data/hexes/boring/blue_water_3.gif (2515 bytes)
+  data/hexes/boring/blue_water_4.gif (2392 bytes)
+  data/hexes/boring/cropped_cannon_tower.png (2829 bytes)
+  data/hexes/boring/cropped_church.png (2998 bytes)
+  data/hexes/boring/cropped_farm.png (2301 bytes)
+  data/hexes/boring/cropped_mage_tower.png (2868 bytes)
+  data/hexes/boring/cropped_refinery.png (2646 bytes)
+  data/hexes/boring/fire.gif (2864 bytes)
+  data/hexes/boring/grey_pavement_0.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_1.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_2.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_3.gif (4115 bytes)
+  data/hexes/boring/grey_pavement_4.gif (4331 bytes)
+  data/hexes/boring/grey_pavement_5.gif (4225 bytes)
+  data/hexes/boring/grey_pavement_6.gif (1516 bytes)
+  data/hexes/boring/grey_pavement_7.gif (1112 bytes)
+  data/hexes/boring/grey_pavement_8.gif (912 bytes)
+  data/hexes/boring/heavy_forest_0.gif (3323 bytes)
+  data/hexes/boring/heavy_forest_1.gif (2260 bytes)
+  data/hexes/boring/heavysmoke.gif (2244 bytes)
+  data/hexes/boring/hf0.gif (3607 bytes)
+  data/hexes/boring/hf1.gif (3957 bytes)
+  data/hexes/boring/hf2.gif (4431 bytes)
+  data/hexes/boring/hf3.gif (4322 bytes)
+  data/hexes/boring/lf0.gif (2612 bytes)
+  data/hexes/boring/lf1.gif (2606 bytes)
+  data/hexes/boring/lf2.gif (2716 bytes)
+  data/hexes/boring/lf3.gif (2700 bytes)
+  data/hexes/boring/lf4.gif (2682 bytes)
+  data/hexes/boring/light_bldg.png (801 bytes)
+  data/hexes/boring/light_forest_0.gif (3443 bytes)
+  data/hexes/boring/light_forest_1.gif (3268 bytes)
+  data/hexes/boring/light_forest_2.gif (2338 bytes)
+  data/hexes/boring/road00.gif (1186 bytes)
+  data/hexes/boring/road01.gif (534 bytes)
+  data/hexes/boring/road02.gif (592 bytes)
+  data/hexes/boring/road03.gif (638 bytes)
+  data/hexes/boring/road04.gif (581 bytes)
+  data/hexes/boring/road05.gif (709 bytes)
+  data/hexes/boring/road06.gif (656 bytes)
+  data/hexes/boring/road07.gif (881 bytes)
+  data/hexes/boring/road08.gif (470 bytes)
+  data/hexes/boring/road09.gif (548 bytes)
+  data/hexes/boring/road10.gif (690 bytes)
+  data/hexes/boring/road11.gif (835 bytes)
+  data/hexes/boring/road12.gif (634 bytes)
+  data/hexes/boring/road13.gif (845 bytes)
+  data/hexes/boring/road14.gif (880 bytes)
+  data/hexes/boring/road15.gif (1001 bytes)
+  data/hexes/boring/road16.gif (558 bytes)
+  data/hexes/boring/road17.gif (711 bytes)
+  data/hexes/boring/road18.gif (724 bytes)
+  data/hexes/boring/road19.gif (951 bytes)
+  data/hexes/boring/road20.gif (729 bytes)
+  data/hexes/boring/road21.gif (895 bytes)
+  data/hexes/boring/road22.gif (946 bytes)
+  data/hexes/boring/road23.gif (1069 bytes)
+  data/hexes/boring/road24.gif (608 bytes)
+  data/hexes/boring/road25.gif (836 bytes)
+  data/hexes/boring/road26.gif (946 bytes)
+  data/hexes/boring/road27.gif (1042 bytes)
+  data/hexes/boring/road28.gif (889 bytes)
+  data/hexes/boring/road29.gif (1054 bytes)
+  data/hexes/boring/road30.gif (1062 bytes)
+  data/hexes/boring/road31.gif (1178 bytes)
+  data/hexes/boring/road32.gif (571 bytes)
+  data/hexes/boring/road33.gif (623 bytes)
+  data/hexes/boring/road34.gif (721 bytes)
+  data/hexes/boring/road35.gif (909 bytes)
+  data/hexes/boring/road36.gif (743 bytes)
+  data/hexes/boring/road37.gif (946 bytes)
+  data/hexes/boring/road38.gif (959 bytes)
+  data/hexes/boring/road39.gif (1054 bytes)
+  data/hexes/boring/road40.gif (716 bytes)
+  data/hexes/boring/road41.gif (836 bytes)
+  data/hexes/boring/road42.gif (900 bytes)
+  data/hexes/boring/road43.gif (1047 bytes)
+  data/hexes/boring/road44.gif (960 bytes)
+  data/hexes/boring/road45.gif (1066 bytes)
+  data/hexes/boring/road46.gif (1076 bytes)
+  data/hexes/boring/road47.gif (1188 bytes)
+  data/hexes/boring/road48.gif (624 bytes)
+  data/hexes/boring/road49.gif (885 bytes)
+  data/hexes/boring/road50.gif (954 bytes)
+  data/hexes/boring/road51.gif (1085 bytes)
+  data/hexes/boring/road52.gif (890 bytes)
+  data/hexes/boring/road53.gif (1081 bytes)
+  data/hexes/boring/road54.gif (1051 bytes)
+  data/hexes/boring/road55.gif (1261 bytes)
+  data/hexes/boring/road56.gif (871 bytes)
+  data/hexes/boring/road57.gif (1074 bytes)
+  data/hexes/boring/road58.gif (1062 bytes)
+  data/hexes/boring/road59.gif (1202 bytes)
+  data/hexes/boring/road60.gif (1085 bytes)
+  data/hexes/boring/road61.gif (1221 bytes)
+  data/hexes/boring/road62.gif (1232 bytes)
+  data/hexes/boring/road63.gif (1369 bytes)
+  data/hexes/boring/rubble.png (4819 bytes)
+  data/hexes/boring/rubble_hardened.gif (3602 bytes)
+  data/hexes/boring/rubble_heavy.gif (3614 bytes)
+  data/hexes/boring/rubble_light.gif (3024 bytes)
+  data/hexes/boring/rubble_medium.gif (3704 bytes)
+  data/hexes/boring/smoke.gif (1884 bytes)
+  data/hexes/bridge/bridge_00.gif (1619 bytes)
+  data/hexes/bridge/bridge_01.gif (1857 bytes)
+  data/hexes/bridge/bridge_02.gif (1904 bytes)
+  data/hexes/bridge/bridge_03.gif (1611 bytes)
+  data/hexes/bridge/bridge_04.gif (1960 bytes)
+  data/hexes/bridge/bridge_05.gif (1478 bytes)
+  data/hexes/bridge/bridge_06.gif (1626 bytes)
+  data/hexes/bridge/bridge_07.gif (1743 bytes)
+  data/hexes/bridge/bridge_08.gif (1843 bytes)
+  data/hexes/bridge/bridge_09.gif (1342 bytes)
+  data/hexes/bridge/bridge_10.gif (1437 bytes)
+  data/hexes/bridge/bridge_11.gif (1662 bytes)
+  data/hexes/bridge/bridge_12.gif (1606 bytes)
+  data/hexes/bridge/bridge_13.gif (1691 bytes)
+  data/hexes/bridge/bridge_14.gif (1712 bytes)
+  data/hexes/bridge/bridge_15.gif (1942 bytes)
+  data/hexes/bridge/bridge_16.gif (1938 bytes)
+  data/hexes/bridge/bridge_17.gif (1477 bytes)
+  data/hexes/bridge/bridge_18.gif (1459 bytes)
+  data/hexes/bridge/bridge_19.gif (1781 bytes)
+  data/hexes/bridge/bridge_20.gif (1441 bytes)
+  data/hexes/bridge/bridge_21.gif (1794 bytes)
+  data/hexes/bridge/bridge_22.gif (1774 bytes)
+  data/hexes/bridge/bridge_23.gif (2049 bytes)
+  data/hexes/bridge/bridge_24.gif (1607 bytes)
+  data/hexes/bridge/bridge_25.gif (1659 bytes)
+  data/hexes/bridge/bridge_26.gif (1753 bytes)
+  data/hexes/bridge/bridge_27.gif (1978 bytes)
+  data/hexes/bridge/bridge_28.gif (1706 bytes)
+  data/hexes/bridge/bridge_29.gif (2055 bytes)
+  data/hexes/bridge/bridge_30.gif (1979 bytes)
+  data/hexes/bridge/bridge_31.gif (2196 bytes)
+  data/hexes/bridge/bridge_32.gif (1959 bytes)
+  data/hexes/bridge/bridge_33.gif (1626 bytes)
+  data/hexes/bridge/bridge_34.gif (1442 bytes)
+  data/hexes/bridge/bridge_35.gif (1738 bytes)
+  data/hexes/bridge/bridge_36.gif (1478 bytes)
+  data/hexes/bridge/bridge_37.gif (1807 bytes)
+  data/hexes/bridge/bridge_38.gif (1817 bytes)
+  data/hexes/bridge/bridge_39.gif (2014 bytes)
+  data/hexes/bridge/bridge_40.gif (1471 bytes)
+  data/hexes/bridge/bridge_41.gif (1674 bytes)
+  data/hexes/bridge/bridge_42.gif (1785 bytes)
+  data/hexes/bridge/bridge_43.gif (2049 bytes)
+  data/hexes/bridge/bridge_44.gif (1803 bytes)
+  data/hexes/bridge/bridge_45.gif (2024 bytes)
+  data/hexes/bridge/bridge_46.gif (2055 bytes)
+  data/hexes/bridge/bridge_47.gif (2233 bytes)
+  data/hexes/bridge/bridge_48.gif (1611 bytes)
+  data/hexes/bridge/bridge_49.gif (1735 bytes)
+  data/hexes/bridge/bridge_50.gif (1772 bytes)
+  data/hexes/bridge/bridge_51.gif (1989 bytes)
+  data/hexes/bridge/bridge_52.gif (1728 bytes)
+  data/hexes/bridge/bridge_53.gif (2061 bytes)
+  data/hexes/bridge/bridge_54.gif (2000 bytes)
+  data/hexes/bridge/bridge_55.gif (2299 bytes)
+  data/hexes/bridge/bridge_56.gif (1709 bytes)
+  data/hexes/bridge/bridge_57.gif (2035 bytes)
+  data/hexes/bridge/bridge_58.gif (2037 bytes)
+  data/hexes/bridge/bridge_59.gif (2251 bytes)
+  data/hexes/bridge/bridge_60.gif (1999 bytes)
+  data/hexes/bridge/bridge_61.gif (2250 bytes)
+  data/hexes/bridge/bridge_62.gif (2251 bytes)
+  data/hexes/bridge/bridge_63.gif (2454 bytes)
+  data/hexes/bridge/bridge_destroyed_00.gif (126 bytes)
+  data/hexes/bridge/bridge_destroyed_01.gif (671 bytes)
+  data/hexes/bridge/bridge_destroyed_02.gif (594 bytes)
+  data/hexes/bridge/bridge_destroyed_03.gif (934 bytes)
+  data/hexes/bridge/bridge_destroyed_04.gif (587 bytes)
+  data/hexes/bridge/bridge_destroyed_05.gif (931 bytes)
+  data/hexes/bridge/bridge_destroyed_06.gif (856 bytes)
+  data/hexes/bridge/bridge_destroyed_07.gif (1184 bytes)
+  data/hexes/bridge/bridge_destroyed_08.gif (569 bytes)
+  data/hexes/bridge/bridge_destroyed_09.gif (906 bytes)
+  data/hexes/bridge/bridge_destroyed_10.gif (824 bytes)
+  data/hexes/bridge/bridge_destroyed_11.gif (1159 bytes)
+  data/hexes/bridge/bridge_destroyed_12.gif (829 bytes)
+  data/hexes/bridge/bridge_destroyed_13.gif (1164 bytes)
+  data/hexes/bridge/bridge_destroyed_14.gif (1085 bytes)
+  data/hexes/bridge/bridge_destroyed_15.gif (1397 bytes)
+  data/hexes/bridge/bridge_destroyed_16.gif (502 bytes)
+  data/hexes/bridge/bridge_destroyed_17.gif (850 bytes)
+  data/hexes/bridge/bridge_destroyed_18.gif (766 bytes)
+  data/hexes/bridge/bridge_destroyed_19.gif (1114 bytes)
+  data/hexes/bridge/bridge_destroyed_20.gif (781 bytes)
+  data/hexes/bridge/bridge_destroyed_21.gif (1111 bytes)
+  data/hexes/bridge/bridge_destroyed_22.gif (1036 bytes)
+  data/hexes/bridge/bridge_destroyed_23.gif (1349 bytes)
+  data/hexes/bridge/bridge_destroyed_24.gif (748 bytes)
+  data/hexes/bridge/bridge_destroyed_25.gif (1096 bytes)
+  data/hexes/bridge/bridge_destroyed_26.gif (1001 bytes)
+  data/hexes/bridge/bridge_destroyed_27.gif (1327 bytes)
+  data/hexes/bridge/bridge_destroyed_28.gif (1007 bytes)
+  data/hexes/bridge/bridge_destroyed_29.gif (1335 bytes)
+  data/hexes/bridge/bridge_destroyed_30.gif (1263 bytes)
+  data/hexes/bridge/bridge_destroyed_31.gif (1566 bytes)
+  data/hexes/bridge/bridge_destroyed_32.gif (609 bytes)
+  data/hexes/bridge/bridge_destroyed_33.gif (951 bytes)
+  data/hexes/bridge/bridge_destroyed_34.gif (880 bytes)
+  data/hexes/bridge/bridge_destroyed_35.gif (1207 bytes)
+  data/hexes/bridge/bridge_destroyed_36.gif (871 bytes)
+  data/hexes/bridge/bridge_destroyed_37.gif (1215 bytes)
+  data/hexes/bridge/bridge_destroyed_38.gif (1130 bytes)
+  data/hexes/bridge/bridge_destroyed_39.gif (1449 bytes)
+  data/hexes/bridge/bridge_destroyed_40.gif (845 bytes)
+  data/hexes/bridge/bridge_destroyed_41.gif (1184 bytes)
+  data/hexes/bridge/bridge_destroyed_42.gif (1095 bytes)
+  data/hexes/bridge/bridge_destroyed_43.gif (1426 bytes)
+  data/hexes/bridge/bridge_destroyed_44.gif (1106 bytes)
+  data/hexes/bridge/bridge_destroyed_45.gif (1426 bytes)
+  data/hexes/bridge/bridge_destroyed_46.gif (1346 bytes)
+  data/hexes/bridge/bridge_destroyed_47.gif (1674 bytes)
+  data/hexes/bridge/bridge_destroyed_48.gif (784 bytes)
+  data/hexes/bridge/bridge_destroyed_49.gif (1130 bytes)
+  data/hexes/bridge/bridge_destroyed_50.gif (1054 bytes)
+  data/hexes/bridge/bridge_destroyed_51.gif (1378 bytes)
+  data/hexes/bridge/bridge_destroyed_52.gif (1059 bytes)
+  data/hexes/bridge/bridge_destroyed_53.gif (1363 bytes)
+  data/hexes/bridge/bridge_destroyed_54.gif (1306 bytes)
+  data/hexes/bridge/bridge_destroyed_55.gif (1604 bytes)
+  data/hexes/bridge/bridge_destroyed_56.gif (1017 bytes)
+  data/hexes/bridge/bridge_destroyed_57.gif (1350 bytes)
+  data/hexes/bridge/bridge_destroyed_58.gif (1265 bytes)
+  data/hexes/bridge/bridge_destroyed_59.gif (1599 bytes)
+  data/hexes/bridge/bridge_destroyed_60.gif (1278 bytes)
+  data/hexes/bridge/bridge_destroyed_61.gif (1589 bytes)
+  data/hexes/bridge/bridge_destroyed_62.gif (1506 bytes)
+  data/hexes/bridge/bridge_destroyed_63.gif (1839 bytes)
+  data/hexes/defaulthexset.txt (36616 bytes)
+  data/hexes/defaultminimap.txt (499 bytes)
+  data/hexes/fluff/beacon1.gif (2101 bytes)
+  data/hexes/fluff/beacon2.gif (2402 bytes)
+  data/hexes/fluff/bevel1.gif (1441 bytes)
+  data/hexes/fluff/bevel2.gif (1600 bytes)
+  data/hexes/fluff/bevel3.gif (1663 bytes)
+  data/hexes/fluff/bevel4.gif (1555 bytes)
+  data/hexes/fluff/bevel5.gif (1644 bytes)
+  data/hexes/fluff/bevel6.gif (1574 bytes)
+  data/hexes/fluff/cars_1.gif (2632 bytes)
+  data/hexes/fluff/cars_2.gif (2216 bytes)
+  data/hexes/fluff/cars_2b.gif (2185 bytes)
+  data/hexes/fluff/cars_3.gif (1999 bytes)
+  data/hexes/fluff/cars_3b.gif (1547 bytes)
+  data/hexes/fluff/cars_4.gif (2662 bytes)
+  data/hexes/fluff/cars_5.gif (2288 bytes)
+  data/hexes/fluff/cars_6.gif (1734 bytes)
+  data/hexes/fluff/cars_7.gif (2742 bytes)
+  data/hexes/fluff/cars_8.gif (1911 bytes)
+  data/hexes/fluff/construction1.gif (2318 bytes)
+  data/hexes/fluff/construction2.gif (2620 bytes)
+  data/hexes/fluff/construction3.gif (2529 bytes)
+  data/hexes/fluff/garden1.gif (1475 bytes)
+  data/hexes/fluff/garden2.gif (1596 bytes)
+  data/hexes/fluff/garden3.gif (1597 bytes)
+  data/hexes/fluff/garden4.gif (1407 bytes)
+  data/hexes/fluff/garden5.gif (1596 bytes)
+  data/hexes/fluff/garden6.gif (1625 bytes)
+  data/hexes/fluff/heli1.gif (2078 bytes)
+  data/hexes/fluff/heli2.gif (2529 bytes)
+  data/hexes/fluff/heli3.gif (2221 bytes)
+  data/hexes/fluff/ledge1.gif (1336 bytes)
+  data/hexes/fluff/ledge2.gif (1508 bytes)
+  data/hexes/fluff/ledge3.gif (1508 bytes)
+  data/hexes/fluff/ledge4.gif (1363 bytes)
+  data/hexes/fluff/ledge5.gif (1520 bytes)
+  data/hexes/fluff/ledge6.gif (1453 bytes)
+  data/hexes/fluff/maglevstation1.gif (1589 bytes)
+  data/hexes/fluff/maglevstation2.gif (2198 bytes)
+  data/hexes/fluff/maglevstation3.gif (2110 bytes)
+  data/hexes/fluff/maglevtrack1.gif (390 bytes)
+  data/hexes/fluff/maglevtrack2.gif (1194 bytes)
+  data/hexes/fluff/maglevtrack3.gif (1151 bytes)
+  data/hexes/fluff/maglevtrain1.gif (1224 bytes)
+  data/hexes/fluff/maglevtrain2.gif (1681 bytes)
+  data/hexes/fluff/maglevtrain3.gif (1696 bytes)
+  data/hexes/fluff/maglevtrain4.gif (1769 bytes)
+  data/hexes/fluff/maglevtrain5.gif (2281 bytes)
+  data/hexes/fluff/maglevtrain6.gif (1647 bytes)
+  data/hexes/fluff/pillars1.gif (896 bytes)
+  data/hexes/fluff/pillars2.gif (851 bytes)
+
+--- Preview: BMRr Feature List.txt ---
+The Great MegaMek Feature list. 3nd June 2004.  MegaMek Version 29.36. Best viewed in 1024x768.
+
+Table format is Game Component - Implemented - Notes.
+
+Components (Units)
+
+- Battlemechs			Yes		None
+- Protomechs			Partial         Missing: Physicals, Bot support
+- Vehicles			Partial		No VTOL's or Naval Units.
+- Infantry			Yes		None
+
+Components (Mapsheets)
+
+- Clear				Yes		None
+- Light Woods			Yes		None
+- Heavy Woods			Yes		None
+- Rough				Yes 		None
+- Water				Yes		None
+- Pavement			Yes		None
+- Roads				Yes		None
+- Bridges			No		Cannot be collapsed; at same level as water.
+- Buildings			Partial		See Buildings Section below for more information.
+- Rubble			Yes		None
+- Fire				Yes		None
+- Smoke				Yes		None
+
+Playing The Game (Sequence)
+
+- Initiative Phase		Yes		Immobile Units count for initiative (unless turned off).
+- Movement Phase		Yes		Player can designate a movement for an immobile unit as stated on Page 14.
+- Weapon Attack Phase		Yes		None
+- Physical Attack Phase		Yes		None
+- Heat Phase			Yes		None
+- End Phase			Yes		None
+- Unequal No. of units		Yes		None
+
+Playing The Game (Warriors)
+
+- Skills			Yes		None
+- Skill Improvement		No		None
+- Damaging a mechwarrior	Yes		None
+- Consciousness Rolls		Yes		None
+
+Movement (Basics)
+
+- Movement Direction		Yes		None
+
+Movement (Modes)
+
+- Standing Still		Yes		None
+- Walking			Yes		None
+- Running			Yes		None
+- Jumping			Yes		None
+
+Movement (Actions)
+
+- Facing Change			Yes		When standing on board edge, use Shift key + Arrow key to face off the board.
+- Dropping to the Ground	Yes		None
+- Standing Up			Yes		None
+
+Movement (Stacking)		
+
+- Stacking			Yes		Only one unit per hex during deployment phase.
+- Accidental Violation		Yes
+
+Movement (Pavement)
+
+- Roads 			Yes		None
+- Bridge Movement		Partial		No CF for bridges. Cannot be attacked. No maximum capacity. Same level as water.
+- Skidding			Yes		Units may not step out of the way of a skidding unit.
+
+Movement (Piloting Skill Roles)
+
+- Making a PSR			Yes		None
+- Falling			Yes		None
+
+Combat (Attack Declaration)
+
+- Torso Twist/ Turret Rotation	Yes		None
+
+Combat (Line Of Sight)
+
+- Elevation			Yes		None
+- Intervening Terrain		Yes		None
+- Partial Cover			Yes		None
+- Water Hexes			
+
+Weapon Attacks
+
+- Ammunition Expenditure	Yes		None
+- Firing Arcs			Yes		None
+- Rotating the Firing Arcs	Yes		When standing on board edge cannot rotate to face off the board.
+
+Weapon Attacks (Firing Weapons)
+
+- Base To-Hit Number		Yes		None
+- To-Hit Modifiers		Yes		None
+- Prone Battlemechs		Yes		None
+- To-Hit Rolls			Yes		None
+- Hit Location			Yes		None
+
+Weapon Attacks (Damage)
+
+- Recording Damage		Yes		None
+- Damage Resolution		Yes		None
+- Transferring Damage		Yes		None
+
+Weapons Attacks (Critical Damage)
+
+- BattleMech Critical Hits	Yes		None
+- Critical Hit Effects		Yes		None
+
+Weapon Attacks (Destroying a Unit)
+
+- Battlemech			Yes		None
+- Protomechs			Yes             Fire declaration *is* as a point (report a bug if it's not).
+- Vehicles			Yes		None
+- Infantry			Yes		None
+
+Physical Attacks
+
+- Punch Attacks			Yes		None
+- Club Attacks			Yes		None
+- Hatchets and Swords		Yes		None
+- Push Attacks			Yes		None
+- Kick Attacks			Yes		None
+- Charge Attacks		Yes		Buildings may not be charged.
+- Death From Above		Yes		Buildings may not be DFA'd
+- Different Elevations		Yes		None
+- Prone Battlemechs		Yes		None
+- Protomech Physical            No              None
+
+Heat (Heat Points)
+
+- Building up heat		Yes		None
+
+Heat (Effects of Heat)
+
+- Movement effects		Yes		None
+- Weapon effects		Yes		None
+- Shutdown effects		Yes		None
+- Ammunition effects		Yes		None
+- Mechwarrior effects		Yes		None
+
+Buildings 
+
+- Building Types		Yes		None
+- Construction Factor		Yes		BMRr, page 50: every hex of a buildings shares a single CF
+- Building Elevations		Partial		Units may only occupy the ground floor of a building
+
+Buildings (Movement Effects)
+
+- Entering Buildings		Partial		Units may only enter a building on the ground floor. Units may not climb buildings.
+
+Buildings (Combat Effects)
+
+- Attacking Buildings		Yes		None
+- Attacking Units inside Bldgs	Yes             None
+- Combat Within Buildings	Partial		Needs to be debugged.
+- Collapse			Partial		Units may not climb buildings.
+
+Buildings (Basements)
+
+- Basements			No		None
+
+Building (Emplacements)
+
+- Gun Emplacements		No		None
+
+ProtoMechs
+
+- ProtoMechs			Partial		Missing: Physicals, Bot support
+
+ProtoMechs (Combat)
+
+- Weapon Attacks		Yes		None
+- Hit Locations			Yes		None
+- Damage			Yes		None
+- Physical Attacks		No		None
+
+Vehicles (Movement)
+
+- Movement			Yes		None
+- VTOL Movement			No		None
+- Naval Movement		No		None
+
+Vehicles (Combat)
+
+- Combat			Yes		None
+- VTOL Combat			No		None
+- Naval Combat			No		None
+
+Infantry (Movement)
+
+- Movement			Yes		Infantry cannot change floors in a building
+- Infantry Carriers		Yes		When Deploying infantry carriers, select "Load" to start Infantry inside.
+- Mechanised Battle Armor	Yes		When Delpoying OmniMechs, select "Load" to start BA squad attached to a Mech.
+
+Infantry (Combat)
+
+- Standard Infantry		Yes		None
+- Battle Armor			Yes		None
+
+Clan Battle Armor Variants
+
+- Gnome				Yes		None
+- Salamander			Yes		None
+- Slyph				No		Waiting on VTOL movement.
+- Undine			No		Waiting on underwater movement.
+
+Innersphere Battle Armor Variants
+
+- Achileus			Yes		None
+- Fa Shih			Partial		Cannot lay or clear minefields
+- Fenrir			Yes		None
+- Gray Death Light		Yes		None
+- Infiltrator			Yes		None
+- Infiltrator Mk II		Yes		None
+- Kage				Yes		None
+- Kanazuchi			Yes		None
+- Longinus			Yes		None
+- Purifier			Yes		None	
+- Sloth				Yes		None
+
+Special Case Rules (Anti Mech Infantry)
+
+- Leg Attacks			Yes		None
+- Swarm Attacks			Yes		None
+
+Special Case Rules (Artillery)
+
+- Setup				Partial		Need to designate 5 auto-hit hexes.  Offboard setup.
+- Targeting			Yes		None
+- Damage			Yes		None
+- Smoke Rounds			No		None
+- Onboard Artillery		Yes		None
+- Arrows IV Artillery		Partial		Only standard munitions available.
+- Arrows IV Munitions		No		Special munitions appear as standard.
+
+Special Case Rules (Miscellaneous)
+
+- Battlemech Lifting Capab.	No		None
+- Cargo Carriers		No		None
+- Clearing Woods		Yes		None
+- Dropping Troops		No		None
+- Dumping Ammo			Yes		None
+- Ejecting			Partial		No Auto-Ejecting. A Pilot who ejects is removed from the game.
+- Improved Positions		No 		Waiting on Hidden Units rule.
+- LRM Indirect Fire		Yes		To activate change LRM firing mode after designating a spotter.
+- Reversing Arms		Yes		None 
+
+Special Case Rules (Fire)
+
+- Buildings			Yes		None
+- Accidental Fires		Yes		None
+- Intentional Fires		Yes		None
+- Effects of Fire		Yes		None
+- Spreading Fires		Yes		None
+- Smoke				Yes		None
+
+Special Case Rules (Flak)
+
+- Artillery Flak		No		Waiting on VTOL implementation.
+- LB-X Cluster Flak		No		Waiting on VTOL implementation.
+
+Special Case Rules (Four Legged Battlemechs)
+
+- Movement			Yes		None
+- Combat			Yes		None
+- Heat				Yes		None
+
+Special Case Rules (Hidden Units)
+
+- Hidden Units			No		None
+- Point Blank Shots from HU.	No		None
+
+Special Case Rules (Hostile Environments)
+
+- Extreme Temperatures		Yes		Infantry can deploy in extreme temperatures, but dies at end of turn if not sheltered
+- Ice				Partial		Skiding on Ice has been simulated with pavement (*not* the same rules!!)
+- High /Low Gravity		Yes		None
+- Swamp				Partial		Swamp Hex tileset implemented.
+- Vacuum			No		Breach rules in place, but buggy.
+
+Special Case Rules (Minefields)
+
+- Conventional Minefields	Yes		None	
+- Command Detonated Minefields	No		None
+- Vibra Bomb Minefields		Yes		None
+- Clearing Minefields		Partial		The UI does not have a way of adding a ClearMinefieldAction.
+
+Special Case Rules (Night Combat)
+
+- Night Combat			No		None
+- Searchlights			No		None
+
+Special Case Rules (Scavenging and Repairs)
+
+- Technicians			No		None
+- Diagnosis			No		None
+- Replacement Parts		No		None
+- Scavenging			No		This is partially implemented in MegaMekNET
+- Repairs and Replacements	No		None
+- Customising and Retrofits	No		None
+
+Special Case Rules (Underwater Operations)
+
+- Movement			Yes		Buggy.
+- Line Of Si

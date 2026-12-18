@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/mw4_m_coolville_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_mw4_m_coolville_v2_zip_20261218.zip
+TITLE: mw4_m_coolville_v2.zip
+
+ZIP archive with 2 entries:
+  MW4_M_CoolVille_v2.exe (19890124 bytes)
+  CoolVille Readme.txt (2535 bytes)
+
+--- Preview: CoolVille Readme.txt ---
+This Installer will install CoolVille (version 2) using the default install path of MechWarrior Vengeance. If installed to a different path just point the installer (browse) to the location of your MechWarrior Vengeance folder.
+
+Author: Lightfoot (SK Harold)
+Mail to: skharold7@mindspring.com
+Mission Title: CoolVille
+Play Type: Multiplayer
+Map Style: Arctic
+Terrain Type: Mixed (Ridges, valleys, craters, city).
+Difficulty Level: Veteran
+Category: Attack/Defend
+Recommended Tonnage: Light, Medium, Heavy, fast Assault
+Multiplayer: Team Attrition, Team Destruction, Attrition, Destruction, King of the Hill, Team King of the Hill. 
+Map Size: 4x4
+
+Author's Notes:
+
+Greetings,
+
+CoolVille (v. 2) uses the base texture set, "coolsville_lft" (included in this installer). CoolVille supports Attrition, Destruction, Team Attrition, Team Destruction, King of the Hill and Team King of the Hill. (Hill error from original release is fixed.) I have included an *.NFO for camo skins for those who like a little flash for their 'mechs.
+
+CoolVille (v. 2) seems to work fine for most everyone and is likely the final version. There will be a single/multiplayer mission for the map base texture in the near future, but it will be under a different name and be a seperate download of around 1.5 MB. My goal is to only release final maps. This will reduce confusion about versions and unnecessary downloads. CoolVille is finished. (hopefully!)
+
+Use at your own risk. While I have tested CoolVille on a variety of computers with no problems, that is no guarentee that it will work for every system.
+
+CoolVille is primarily a team attrition, team destruction map. There is a Spaceport and Repair Ops at Nav Center. The two Dropzones and Nav Center are layed out like the points of a triangle. The obvious objective is to take and hold the twin repair bays, but can your team do it? Effective lance mobilty will be a factor as well as firepower and armor. Have fun with it. Bots move freely throughout the entire terrain and spaceport.
+
+The original CoolVille Terrain Map and Base Texture Map are Copyright 2001, by SK Harold (a.k.a. Lightfoot). They were created by me with the intent that they may be incorperated into any other MechWarrior 4 map or mission that is intended for free distribution to other MechWarrior 4 players. (A credit of authorship for the base texture set is asked for.) Other use of the CoolVille Base Texture/Terrain Map requires permission in writing from the author.
+
+
+Good Hunting,
+
+
+Lightfoot

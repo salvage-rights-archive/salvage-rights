@@ -1,0 +1,113 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/vehicle/windows/vehicle_editor_update_v1_1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_vehicle_windows_vehicle_editor_update_v1_1_zi_20261218.zip
+TITLE: vehicle_editor_update_v1_1.zip
+
+ZIP archive with 4 entries:
+  VehicleEditor.exe (311296 bytes)
+  Readme.html (3011 bytes)
+  Readme.txt (2511 bytes)
+  update_readme.txt (530 bytes)
+
+--- Preview: Readme.html ---
+<HTML>
+<HEAD>
+   <TITLE>IS Vehicle Editor Readme</TITLE>
+</HEAD>
+
+<body bgcolor="#000000" text="#FFFFFF" link="#FF9900" vlink="#FF9900" alink="#C0C0C0">
+
+<B>IS Vehicle Editor V. 1.1</B><BR><BR>
+
+<P>Originally distributed at <a href="http://www.dropshipcommand.com"><B>DropShipCommand</B></a>, one of the best sources for BattleTech, MechCommander, and MechWarrior information on the internet.  Please stop by and check out our forums and other resources.</P>
+
+<P><B>Fixes in 1.1:</B><BR>
+- Fixed a mistake in the cost calculations that were based on engine tonnage when they should have been based on total tonnage.<BR>
+- Fixed an HTML formatting bug that was causing the payload list to display incorrectly on some Netscape browsers.</P>
+
+<P><B>Hints:</B><BR>
+While changing the values for armor, tonnage, etc., hitting the Page Up/Page Down keys will jump the values by either 5 or 10 depending on the value being changed.</P>
+
+<B>Information:</B><BR>
+<P>This program was written for 2 reasons - to help me design a particular web site I am working on, and to practice my Visual Basic skills.  It is limited to Level 2, Inner Sphere, non-Omni vehicles ONLY.  <B>This will not be changed.</B>  If you would like to go further with your designs, then I would suggest the official FASA vehicle designer Heavy Metal Vee.  Please see <a href="http://www.heavymetalpro.com">http://www.heavymetalpro.com</a> for information about that software.</P>
+
+<P>Again, please do not e-mail me requesting updates to include Level 3 or Clan technology, as it will not be added.  Purchase HMVee or do it by hand.</P>
+
+<P><B>Things that may be changed in future updates:</B><BR></P>
+
+<P>1 - Interface improvements -<BR>
+-I know that some things are annoying, such as scrolling through the weapon lists or changing armor values.  This may be changed in the future, but it may not.  For now you will simply have to live with the software as-is.<BR></P>
+
+<P>2 - Printing -<BR>
+-Right now the only thing I can suggest if you'd like to print out your designs would be exporting them to HTML and printing them from whichever browser you are using.  I may be adding TRO and record sheet printouts at a future date, but I cannot guarantee it.</P>
+
+<P><B>Bug reporting:</B><BR>
+Please send bug reports to me at <a href="mailto:Perrin@DropShipCommand.Com">Perrin@DropShipCommand.Com</a>.</P>
+
+<P><B>Warning:</B><BR>
+This program has not been extensively tested on a variety of machines, so I cannot guarantee that it will work perfectly on yours.  Installation and use of this program is at your own risk.</P>
+
+<P><B>Legal:</B><BR>
+This program is distributed as freeware.  BattleTech, BattleMech, and 'Mech are all Trademarks of FASA.  This program is copyright Brian Brooks, 2001.</P>
+
+<P><B>Special Thanks:</B><BR>
+Billybones, Akula, Shrike, Snow Cheetah, Dave, Timberwolf, Phoenix-D - Testers<BR>
+Shrike - Help with the vehicle design rules.<BR>
+WolfCross - Programming hints<BR>
+
+
+</HTML>
+
+--- Preview: Readme.txt ---
+IS Vehicle Editor V. 1.1
+
+Originally distributed at DropShipCommand (http://www.dropshipcommand.com), one of the best sources for BattleTech, MechCommander, and MechWarrior information on the internet.  Please stop by and check out our forums and other resources.
+
+Fixes in 1.1:
+- Fixed a mistake in the cost calculations that were based on engine tonnage when they should have been based on total tonnage.
+- Fixed an HTML formatting bug that was causing the payload list to display incorrectly on some Netscape browsers.
+
+Hints:
+While changing the values for armor, tonnage, etc., hitting the Page Up/Page Down keys will jump the values by either 5 or 10 depending on the value being changed.
+
+Information:
+This program was written for 2 reasons - to help me design a particular web site I am working on, and to practice my Visual Basic skills.  It is limited to Level 2, Inner Sphere, non-Omni vehicles ONLY.  This will not be changed.  If you would like to go further with your designs, then I would suggest the official FASA vehicle designer Heavy Metal Vee.  Please see http://www.heavymetalpro.com for information about that software.
+
+Again, please do not e-mail me requesting updates to include Level 3 or Clan technology, as it will not be added.  Purchase HMVee or do it by hand.
+
+Things that may be changed in future updates:
+
+1 - Interface improvements -
+-I know that some things are annoying, such as scrolling through the weapon lists or changing armor values.  This may be changed in the future, but it may not.  For now you will simply have to live with the software as-is.
+
+2 - Printing -
+-Right now the only thing I can suggest if you'd like to print out your designs would be exporting them to HTML and printing them from whichever browser you are using.  I may be adding TRO and record sheet printouts at a future date, but I cannot guarantee it.
+
+Bug reporting:
+Please send bug reports to me at Perrin@DropShipCommand.Com.
+
+Warning:
+This program has not been extensively tested on a variety of machines, so I cannot guarantee that it will work perfectly on yours.  Installation and use of this program is at your own risk.
+
+Legal:
+This program is distributed as freeware.  BattleTech, BattleMech, and 'Mech are all Trademarks of FASA.  This program is copyright Brian Brooks, 2001.
+
+Special Thanks:
+Billybones, Akula, Shrike, Snow Cheetah, Dave, Timberwolf, Phoenix-D - Testers
+Shrike - Help with the vehicle design rules.
+WolfCross - Programming hints
+
+
+--- Preview: update_readme.txt ---
+4-1-2001
+
+This update contains the files necessary to update an earlier version of the DSC Vehicle Editor to 1.1.  Simply uncompress the file into your current Vehicle Editor directory and overwrite the existing files.
+
+Fixes in 1.1:
+- Fixed a mistake in the cost calculations that were based on engine tonnage when they should have been based on total tonnage.
+- Fixed an HTML formatting bug that was causing the payload list to display incorrectly on some Netscape browsers.
+
+
+
+Brian Brooks
+Perrin@DropShipCommand.Com

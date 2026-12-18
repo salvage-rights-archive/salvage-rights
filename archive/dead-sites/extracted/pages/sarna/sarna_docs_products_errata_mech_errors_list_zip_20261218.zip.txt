@@ -1,0 +1,139 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/mech_errors_list.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_mech_errors_list_zip_20261218.zip
+TITLE: mech_errors_list.zip
+
+ZIP archive with 1 entries:
+  mech_errors_list.txt (11149 bytes)
+
+--- Preview: mech_errors_list.txt ---
+BattleTech Record Sheets Errors List
+
+Please EMail additions and corrections to dlow@physics.adelaide.edu.au
+
+Steven D. Miller (smiller@cis.ohio-state.edu) February 1993
+
+David J. Low (dlow@physics.adelaide.edu.au) June 1993
+
+Last modified 6th September 1995 (DJL)
+
+---------------------------------------------------------------------------
+
+Mech Name   Code        Errors
+Archer       ARC-2R (C)  10 tons underweight
+Atlas        AS7-D (C)   6 tons underweight
+Atlas        AS7-S       CBV 6421 {not 4921 - forgot DSHS?}
+Awesome      AWS-9M      1/2 ton underweight
+Banshee      BNC-3E      Engine holds 15 Heat Sinks: delete 5 Heat Sinks from
+                            Critical Hit Table (should be 1 in CT);
+                            rear side-torso armor 10 {not 12}
+Banshee      BNC-3S      AC10 takes 7 slots {not 8}, CBV 5256 {not 4211}
+BattleMaster BLR-1G      Engine holds 13 Heat Sinks: delete 2 from the Right
+                            Torso and 1 from the Left Torso (Note: This was
+                            corrected on the record sheet from BattleTech 3rd
+                            Edition)
+BattleMaster BLR-3M      1 ton SRM ammo missing from Crit Table
+Blackhawk-D              1 ton underweight
+Blackjack    BJ-2        1 ton overweight, uses Double Heat Sinks
+Black Knight BL9-KNT     Add XL Engine to Side Torsos, move Endo Steel
+Cataphract   CTF-3L      Move MASC to the legs, Move Right Torso Heat Sink to
+                            the Left Torso, Add Heat Sink to Right Arm, Add
+                            XL Engine to Side Torsos, CT(R) armor 9 {not 8}
+Centurion    CN9-AH      Ammo in RT1&2 has 5 shots each {not 10} and LT3&4 are
+                            only 12 each
+Cerberus     MR-V2       remove 1pt CT armor
+Chameleon    TRC-4B      LL takes two critical spaces, no actuators shown,
+                            all HS are hidden in engine, move MG ammo to LT
+Champion     CHP-1N      Rear CT armor 8 {not 10}
+Charger      CGR-3K      1 ton LRM Ammo not allocated (2 tons total)
+Colossus     CL-P3       5 Tons underweight, JJs take 1 CS each {not 2}
+Crusader     CRD-5M      1/4 ton overweight (or 1/2 ton MG ammo {not 1 ton})
+Cudgel       CDG-1B      Speed 5/8/0 {not 4/6/0}, Heat Sinks 16 {not} 12,
+                            Delete v from Small Pulse Lasers @ LT25, swap armor
+                            diagram with Juggernaut
+Cyclops      CP10-HQ     17 tons underweight
+Cyclops      CP10-Z      Engine holds 14 Heat Sinks, remove all Heat Sinks
+                            from Critical Hit Table
+Daedalus     DAD-3C      add H2, CT6/4, LRT2/2, LRL2 to armor diagram,
+                            Endo Steel not shown
+Dragon       DRG-5N      AC/5 Ultra takes 5 spaces {not 4}
+Dragon       DRG-5K      LRM Ammo takes 2 spaces {not 1}
+Dragonfly-C              Change LT13 & LT14 to Ammo (MG) 200 {not 400}
+Epimetheus               Clan ER Large Lasers take 1 slot {not 2},
+                            Ultra AC/10 Ammo not shown (1 ton LT),
+                            Rear Torso Armor 13 {not 11}, Jump MP 0 {not 4},
+                            Engine hides all HS.
+Excalibur    EXC-B1      1 ton overweight
+Fenris-C                 Replace SPL with SL+
+Firestarter  FS9-M       Designator should be FS9-M {not FS-90M}
+Firestarter  FS9-S1      Critical Slots 5 & 6 are missing from LL
+Flea         FLE-14      2 tons overweight
+Gigger       GGR-4FC     only one ton STK4 ammo (remove second from inventory)
+Gladiator                R/LA armor 32 {not 34}
+Gladiator-C              Should have 18 loads of LRM20 ammo {not 12}
+Goliath      GOL-1H      MG Rounds blank (it has 200 shots), front legs have
+                            no lower table
+Grand Crusader (Comstar) 6.5 tons overweight
+Grand Titan  T-IT-N10M   Change LL5 & LL6 to Endo Steel {not Heat Sinks},
+                            change LT26 to Sm. Pulse Laser (R); RT/LT are
+                            over-armoured
+Griffin      GRF-3M      0.5 tons overweight
+Guillotine   GLT-3N      CT(R) armor 12 {not 14(sheet) or 2(TR2750)}
+Gunslinger   GUN-1ERD    Delete critical LT22; 0.5 tons underweight
+Hatamoto-Chi HTM-27T     Type HTM-27T {not HTO-11K}
+Hatchetman   HCT-3F      3 tons overweight {Hatchet not accounted for},
+                            Hatchet not indicated in Crit Table (or play as is,                             with no hatchet)
+Hatchetman   HCT-3NH     3 tons overweight {Hatchet not accounted for},
+                            Hatchet not indicated in Crit Table (or play as is,                             with no hatchet)
+Hatchetman   HCT-5S      XL Engine not indicated in Crit Table (move 3RT
+                            Ferro-Fibrous to LA)
+Hermes II    HER-2M      3 tons underweight
+Hermes III   HER-4K      1 ton overweight
+Highlander   HGN-732     Swap RA CASE with RT Ferro-Fibrous
+Hornet       HNT-171     AF 62 {not 63}, 48 loads of LRM5 ammo {not 24}
+Hussar       HSR-200D    There is only 1 ERLL (fix Weapons List)
+Imp          IMP-3E      LRM 15 takes 3 slots {not 2}, 1 ton of LRM Ammo not
+                            indicated (move LT16 to LA, add LT LRM Ammo),
+                            leg armor 42 {not 43}, CT(R) armor 22 {not 21}
+Juggernaut               Swap armor diagram with Cudgel
+Kintaro      KTO-19      1 ton underweight
+Koto         KT-P2       add XL Engine, Endo Steel, Ferro-Fibrous to critical
+                            table
+Linebacker-D             Change LA24 to Ammo_(SRM 6)_15, Fix Ammo List
+Longshot                 Add Narc Beacon to Weapons Inventory, remove 1pt from
+                            rear side torsos
+Mad Cat-C                Should have 24 loads of LRM5 ammo {not 16}
+Mauler       MAL-1R      LRM 15 take 3 spaces {not 2}
+Marauder     MAD-3D      R/LT armor 24 {not 23}
+Marauder     MAD-3R      Engine holds 12 Heat Sinks, delete the Heat Sinks in
+                            the Left and Right Torso (Note: This was corrected
+                            on the record sheet from BattleTech 3rd Edition)
+Marauder     MAD-3R (C)  3 tons underweight
+Marauder     MAD-3T      R/LL armor 32 {not 31}; RL internal 16 {not 15}
+Marauder II  MAD-4A      Engine holds 12 Heat Sinks, delete LT23 from Critical
+                            Hit Table, correct name should be Marauder II
+Masakari-A               LRM Ammo not indicated in ammo list
+Masakari-B               0.5 ton under weight
+Masakari-C               ER PPCs are labeled PPCs
+Mercury      MCY-99      Ferro-Fibrous Armor not indicated
+Morpheous    MR-P1       XL Engine not indicated in L/RT, RT11 Beagle Probe
+                            misspelled, there is only 1 RA MPL
+Nexus        NXS-1A      2 tons overweight
+Orion        ON1-K       1.5 tons of SRM4 ammo is illegal, strictly speaking.
+Orion        ON1-M       Should have 12 NARC loads {not 6}
+Orion        ON1-V       Add "LRM 15 (16)" to Ammo list
+Ostroc       OSR-2L      Remove "60" from Type:
+Ostroc       OSR-2D      Uses Double Heat Sinks
+Ostsol       OTL-5M      Remove single Heat Sinks from L/R Torso (LT15, RT15)
+Quickdraw    QKD-5M      1/2 ton underweight
+Phantom                  12 DHS, despite the "correction".  I can't see why
+                            it should only have 11....
+Phoenix Hawk IIC         add 2 internals to R/LT, remove 2 pts CT(R) armor
+Phoenix Hawk PXH-3S      1 ton overweight
+Pouncer                  Engine holds 9 Heat Sinks {not 8} - delete RA Heat Sink
+Pouncer-A                Engine holds 9 Heat Sinks {not 8} - delete RA Heat Sink
+Pouncer-B                Engine holds 9 Heat Sinks {not 8} - delete RA Heat Sink
+Pouncer-C                Engine holds 9 Heat Sinks {not 8} - delete LA Heat Sink
+Pouncer-D                Engine holds 9 Heat Sinks {not 8} - delete RA Heat Sink
+Prometheus               Clan LRM 15's take 2 slots, Life Support in LT is
+                            misspelled, 9 slots Ferro-Fibrous

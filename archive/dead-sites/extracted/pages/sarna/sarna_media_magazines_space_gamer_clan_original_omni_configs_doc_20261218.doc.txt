@@ -1,0 +1,688 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/space_gamer_clan_original_omni_configs.doc
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_space_gamer_clan_original_omni_configs_doc_20261218.doc
+TITLE: space_gamer_clan_original_omni_configs.doc
+
+
+    Close to the end of the first wave of the Clan invasion of the Inner
+ Sphere, many Clan Omnimechs underwent a major refit. Despite these changes
+   the Image of the original configurations still predominate in the media
+ despite said changes. The most easily recognized of these is on the Timber
+  Wolf/Mad Cat design, which originally mounted twin LRM-15's w/Artemis IV,
+ whereas the current design carries the cheaper and easier to maintain twin
+    LRM-20. To the best of my knowledge these designs were printed in an
+ article in 'Space Gamer' called 'The Clans are Coming' about three to four
+ months before the official release of clan tech, which included filled out
+  record sheets for the mechs, as well as ranges, damage and heat for clan
+    weapons (no tons or crits listed). It was just enough information to
+  playtest clantech without giving it all away at once. All designs present
+   match both the miniatures and most of the artwork. Why FASA changed the
+    designs in the official release is unknown, and my inquiries to FASA
+  regarding this have resulted in them claiming no knowledge of these ever
+ being printed in Space Gamer (then again, they also claim not to have heard
+    of Aaron Allston's review of 2nd edition that included new weapons he
+     devised including his own version of MRM's and some different Melee
+ weapons. Nice to know they follow their own media coverage. No wonder their
+ going belly up. Then again, I don't think that anyone that works there now
+  even worked for FASA back then). I suspect they made a lot of the changes
+ because they were uncomfortable with every single clan mech using all three
+   of the major technologies (XL,Endo,Ferrous), although some of the mechs
+    like the Timber Wolf the reason for the changes are harder to fathom.
+  If anyone out there has further information on this please contact me, as
+ all I have left of the article at this point is a photo-copy of the ranges
+  chart and four of the original record sheets (the rest I only have copies
+ of). There were two other mechs in the article, the Fire Moth and Kit Fox,
+   but if I remember correctly they were both 30 tonners??? In any case I
+   cannot currently find the record sheets for those. (I don't think they
+  actually changed anything on the Kit Fox, but being over ten years ago it
+  is hard to remember.) Also of interest is that the article refers to the
+    mechs by their clan designations, not the ones the Inner Sphere uses.
+
+
+
+
+
+
+Nova Mk I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                         Mass
+Internal Structure: - EndoSteel                   2.5
+Engine:                300 XL                     9.5
+    Walking MP:         6
+    Running MP:         9
+    Jumping MP:         6
+Heat Sinks:            19(38) - Double              9
+Gyro:                                               3
+Cockpit:                                            3
+Armor Factor:          154 - Ferro-Fibrous          8
+                     Internal    Armor
+                    Structure    Value
+Head                    3           9
+Center Torso           16          24
+Center Torso(rear)                  7
+R/L Torso              12          16
+R/L Torso(rear)                     4
+R/L Arm                 8          16
+R/L Leg                12          21
+Primary Configuration
+Weapons and Ammo             Location  Critical  Tonnage
+ER Medium Laser                 LA         1        1
+ER Medium Laser                 LA         1        1
+ER Medium Laser                 LA         1        1
+ER Medium Laser                 LA         1        1
+ER Medium Laser                 LA         1        1
+ER Medium Laser                 LA         1        1
+Jump Jet                        LT         1      0.5
+Jump Jet                        RT         3      0.5
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+Jump Jet                        CT         2      0.5
+Alternate Configuration A
+Weapons and Ammo             Location  Critical  Tonnage
+ER PPC                          LA         2        6
+AMS                             LT         1      0.5
+Medium Pulse Laser              LT         1        2
+Jump Jet                        LT         3      0.5
+AMS                             RT         1      0.5
+AMS Ammo                        RT         1        1
+Jump Jet                        RT         3      0.5
+ER PPC                          RA         2        6
+Alternate Configuration B
+Weapons and Ammo             Location  Critical  Tonnage
+Large Pulse Laser               LA         2        6
+Machine Gun                     LT         1     0.25
+Machine Gun                     LT         1     0.25
+Machine Gun Ammo (1/2 ton)      LT         1      0.5
+Jump Jet                        LT         2      0.5
+ER Medium Laser                 RT         1        1
+ER Medium Laser                 RT         1        1
+Jump Jet                        RT         2      0.5
+Ultra AC/5                      RA         3        7
+Ultra AC/5 Ammo                 RA         1        1
+Jump Jet                        CT         2      0.5
+Alternate Configuration C
+Weapons and Ammo             Location  Critical  Tonnage
+Gauss Rifle                     LA         6       12
+Gauss Rifle Ammo                LA         2        2
+Streak SRM 6                    LT         2        3
+Streak SRM 6 Ammo               LT         1        1
+ER Medium Laser                 RT         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+Alternate Configuration D
+Weapons and Ammo             Location  Critical  Tonnage
+LB 5-X AC                       LA         4        7
+LB 5-X AC Ammo - Cluster        LA         1        1
+Flamer                          LT         1      0.5
+Jump Jet                        LT         4      0.5
+LRM 15                          RT         2      3.5
+LRM 15 Ammo - Artemis IV        RT         2        2
+Artemis IV                      RT         1        1
+ER Large Laser                  RA         1        4
+Jump Jet                        CT         2      0.5
+
+
+Mad Dog Mk I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                           Mass
+Internal Structure:  EndoSteel                        3
+Engine:                360 XL                      16.5
+    Walking MP:         6
+    Running MP:         9
+    Jumping MP:         0
+Heat Sinks:            15(30) - Double                5
+Gyro:                                                 4
+Cockpit:                                              3
+Armor Factor:          183 - Ferro-Fibrous          9.5
+                     Internal     Armor
+                    Structure     Value
+Head                    3           9
+Center Torso           20          31
+Center Torso(rear)                  9
+R/L Torso              14          22
+R/L Torso(rear)                     6
+R/L Arm                10          16
+R/L Leg                14          23
+Primary Configuration
+Weapons and Ammo                Location  Critical  Tonnage
+ER Medium Laser                    LA         1        1
+Medium Pulse Laser                 LA         1        2
+LRM 15                             LT         2      3.5
+LRM 15 Ammo - Artemis IV           LT         3        3
+Artemis IV                         LT         1        1
+LRM 15                             RT         2      3.5
+LRM 15 Ammo - Artemis IV           RT         1        1
+Artemis IV                         RT         1        1
+ER Medium Laser                    RA         1        1
+Medium Pulse Laser                 RA         1        2
+Alternate Configuration A
+Weapons and Ammo                Location  Critical  Tonnage
+ER Large Laser                     LA         1        4
+Streak SRM 6                       LT         2        3
+Streak SRM 6                       LT         2        3
+Streak SRM 6 Ammo                  LT         1        1
+Streak SRM 6                       RT         2        3
+Streak SRM 6                       RT         2        3
+Streak SRM 6 Ammo                  RT         1        1
+ER Large Laser                     RA         1        4
+Alternate Configuration B
+Weapons and Ammo                Location  Critical  Tonnage
+ER Medium Laser                    LA         1        1
+Medium Pulse Laser                 LA         1        2
+ECM Suite                          LT         1        1
+LRM 15                             LT         2      3.5
+LRM 15 Ammo - Artemis IV           LT         2        2
+Artemis IV                         LT         1        1
+AMS Ammo                           RT         1        1
+Streak SRM 6                       RT         2        3
+Streak SRM 6                       RT         2        3
+Streak SRM 6 Ammo                  RT         1        1
+ER Medium Laser                    RA         1        1
+Medium Pulse Laser                 RA         1        2
+AMS                                 H         1      0.5
+
+
+Hellbringer MK I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                         Mass
+Internal Structure: - EndoSteel                   3.5
+Engine:                325 XL                      12
+    Walking MP:         5
+    Running MP:         8
+    Jumping MP:         0
+Heat Sinks:            13(26) - Double              3
+Gyro:                                               4
+Cockpit:                                            3
+Armor Factor:          202 - Ferro-Fibrous       10.5
+                     Internal    Armor
+                    Structure    Value
+Head                    3           9
+Center Torso           21          30
+Center Torso(rear)                 11
+R/L Torso              15          22
+R/L Torso(rear)                     8
+R/L Arm                10          20
+R/L Leg                15          26
+Primary Configuration
+Weapons and Ammo             Location  Critical  Tonnage
+ER PPC                          LA         2        6
+Machine Gun                     LA         1     0.25
+Machine Gun                     LA         1     0.25
+Active Probe                    LT         1        1
+ECM Suite                       LT         1        1
+ER Medium Laser                 LT         1        1
+ER Medium Laser                 LT         1        1
+ER Medium Laser                 LT         1        1
+A-Pod                           LL         1      0.5
+A-Pod                           LL         1      0.5
+A-Pod                           RL         1      0.5
+A-Pod                           RL         1      0.5
+AMS Ammo                        RT         1        1
+Machine Gun Ammo (1/2 ton)      RT         1      0.5
+Streak SRM 6 Ammo               RT         1        1
+Targeting Computer              RT         3        3
+ER PPC                          RA         2        6
+Machine Gun                     RA         1     0.25
+Machine Gun                     RA         1     0.25
+Streak SRM 6                    CT         2        3
+AMS                              H         1      0.5
+Alternate Configuration A
+Weapons and Ammo             Location  Critical  Tonnage
+ER Large Laser                  LA         1        4
+ER Large Laser                  LA         1        4
+Active Probe                    LT         1        1
+ECM Suite                       LT         1        1
+Machine Gun                     LT         1     0.25
+Machine Gun                     LT         1     0.25
+LRM 15                          RT         2      3.5
+LRM 15 Ammo - Artemis IV        RT         2        2
+Machine Gun Ammo (1/2 ton)      RT         1      0.5
+Artemis IV                      RT         1        1
+Ultra AC/5                      RA         3        7
+Ultra AC/5 Ammo                 RA         1        1
+Machine Gun                     CT         1     0.25
+Machine Gun                     CT         1     0.25
+ER Medium Laser                  H         1        1
+Alternate Configuration B
+Weapons and Ammo             Location  Critical  Tonnage
+LB 5-X AC                       LA         4        7
+LB 5-X AC Ammo - Cluster        LA         1        1
+Gauss Rifle Ammo                RT         1        1
+Streak SRM 6                    RT         2        3
+Streak SRM 6                    RT         2        3
+Streak SRM 6 Ammo               RT         1        1
+Gauss Rifle                     RA         6       12
+Gauss Rifle Ammo                RA         1        1
+
+
+Summoner Mk I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                         Mass
+Internal Structure: - EndoSteel                   3.5
+Engine:                350 XL                      15
+    Walking MP:         5
+    Running MP:         8
+    Jumping MP:         5
+Heat Sinks:            13(26) - Double              3
+Gyro:                                               4
+Cockpit:                                            3
+Armor Factor:          202 - Ferro-Fibrous       10.5
+                     Internal    Armor
+                    Structure    Value
+Head                    3           9
+Center Torso           22          30
+Center Torso(rear)                  9
+R/L Torso              15          24
+R/L Torso(rear)                     6
+R/L Arm                11          22
+R/L Leg                15          25
+Primary Configuration
+Weapons and Ammo              Location  Critical  Tonnage
+LB 10-X AC                       LA         5       10
+LB 10-X AC Ammo - Cluster        LA         1        1
+LB 10-X AC Ammo - Slug           LA         1        1
+Jump Jet                         LL         2        1
+Jump Jet                         RL         2        1
+LRM 15                           RT         2      3.5
+LRM 15 Ammo                      RT         2        2
+SRM 6 Ammo                       RT         1        1
+ER PPC                           RA         2        6
+SRM 6                            CT         1      1.5
+Jump Jet                         CT         1        1
+Alternate Configuration A
+Weapons and Ammo              Location  Critical  Tonnage
+Gauss Rifle                      LA         6       12
+Gauss Rifle Ammo                 LA         1        1
+Gauss Rifle Ammo                 LT         1        1
+Jump Jet                         LL         2        1
+Jump Jet                         RL         2        1
+LRM 15                           RT         2      3.5
+LRM 15 Ammo                      RT         1        1
+SRM 6 Ammo                       RT         1        1
+Large Pulse Laser                RA         2        6
+SRM 6                            CT         1      1.5
+Jump Jet                         CT         1        1
+Alternate Configuration B
+Weapons and Ammo              Location  Critical  Tonnage
+ER Medium Laser                  LA         1        1
+Streak SRM 6                     LA         2        3
+Streak SRM 6 Ammo                LA         1        1
+AMS Ammo                         LT         1        1
+LRM 15                           LT         2      3.5
+LRM 15 Ammo - Artemis IV         LT         2        2
+Artemis IV                       LT         1        1
+Jump Jet                         LL         2        1
+Jump Jet                         RL         2        1
+LRM 15                           RT         2      3.5
+LRM 15 Ammo - Artemis IV         RT         2        2
+Artemis IV                       RT         1        1
+ER Medium Laser                  RA         1        1
+Streak SRM 6                     RA         2        3
+Streak SRM 6 Ammo                RA         1        1
+AMS                              CT         1      0.5
+Jump Jet                         CT         1        1
+AMS                               H         1      0.5
+Alternate Configuration C
+Weapons and Ammo              Location  Critical  Tonnage
+ER Large Laser                   LA         1        4
+Streak SRM 4                     LT         1        2
+Streak SRM 4                     LT         1        2
+Streak SRM 4 Ammo                LT         1        1
+Jump Jet                         LT         3        1
+Jump Jet                         RT         2        1
+Ultra AC/20                    RA/RT       4/4      12
+Ultra AC/20 Ammo                 RA         3        3
+Alternate Configuration D
+Weapons and Ammo              Location  Critical  Tonnage
+AMS                              LA         1      0.5
+AMS Ammo                         LA         1        1
+ER Large Laser                   LA         1        4
+ER Medium Laser                  LA         1        1
+Machine Gun                      LA         1     0.25
+Machine Gun Ammo (1/2 ton)       LT         1      0.5
+Streak SRM 6                     LT         2        3
+Streak SRM 6 Ammo                LT         1        1
+Jump Jet                         LT         2        1
+ER Medium Laser                  RT         1        1
+Streak SRM 6                     RT         2        3
+Streak SRM 6 Ammo                RT         1        1
+Jump Jet                         RT         2        1
+ER Large Laser                   RA         1        4
+ER Medium Laser                  RA         1        1
+Machine Gun                      RA         1     0.25
+Machine Gun                      CT         1     0.25
+Jump Jet                         CT         1        1
+Machine Gun                       H         1     0.25
+
+
+Timber Wolf MK I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                         Mass
+Internal Structure: - EndoSteel                     4
+Engine:                375 XL                    19.5
+    Walking MP:         5
+    Running MP:         8
+    Jumping MP:         0
+Heat Sinks:            17(34) - Double              7
+Gyro:                                               4
+Cockpit:                                            3
+Armor Factor:          212 - Ferro-Fibrous         11
+                     Internal    Armor
+                    Structure    Value
+Head                    3           9
+Center Torso           23          31
+Center Torso(rear)                 12
+R/L Torso              16          24
+R/L Torso(rear)                     8
+R/L Arm                12          20
+R/L Leg                16          28
+Primary Configuration
+Weapons and Ammo             Location   Critical  Tonnage
+ER Large Laser                  LA          1        4
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LT          1        1
+LRM 15                          LT          2      3.5
+LRM 15 Ammo - Artemis IV        LT          2        2
+Machine Gun                     LT          1     0.25
+Machine Gun                     LT          1     0.25
+Machine Gun Ammo (1/2 ton)      LT          1      0.5
+Artemis IV                      LT          1        1
+ER Medium Laser                 RT          1        1
+LRM 15                          RT          2      3.5
+LRM 15 Ammo - Artemis IV        RT          2        2
+Machine Gun                     RT          1     0.25
+Machine Gun                     RT          1     0.25
+Artemis IV                      RT          1        1
+ER Large Laser                  RA          1        4
+ER Medium Laser                 RA          1        1
+Alternate Configuration A
+Weapons and Ammo             Location   Critical  Tonnage
+ER PPC                          LA          2        6
+Medium Pulse Laser              LT          1        2
+Medium Pulse Laser              LT          1        2
+Medium Pulse Laser              LT          1        2
+Streak SRM 6                    RT          2        3
+Streak SRM 6 Ammo               RT          1        1
+ER PPC                          RA          2        6
+Flamer                           H          1      0.5
+Alternate Configuration B
+Weapons and Ammo             Location   Critical  Tonnage
+Large Pulse Laser               LA          2        6
+Gauss Rifle Ammo                LT          2        2
+LRM 15                          LT          2      3.5
+Artemis IV                      LT          1        1
+Gauss Rifle                     RT          6       12
+LRM 15 Ammo - Artemis IV        RT          2        2
+Streak SRM 6 Ammo               RT          1        1
+Streak SRM 6                    RA          2        3
+ER Small Laser                  CT          1      0.5
+ER Small Laser                  CT          1      0.5
+Alternate Configuration C
+Weapons and Ammo             Location   Critical  Tonnage
+ER PPC                          LA          2        6
+AMS Ammo                        LT          1        1
+LRM 15                          LT          2      3.5
+LRM 15 Ammo - Artemis IV        LT          2        2
+Artemis IV                      LT          1        1
+LRM 15                          RT          2      3.5
+LRM 15 Ammo - Artemis IV        RT          2        2
+Artemis IV                      RT          1        1
+Ultra AC/5                      RA          3        7
+Ultra AC/5 Ammo                 RA          1        1
+AMS                              H          1      0.5
+Alternate Configuration D
+Weapons and Ammo             Location   Critical  Tonnage
+ER PPC                          LA          2        6
+AMS Ammo                        LT          1        1
+Streak SRM 6                    LT          2        3
+Streak SRM 6                    LT          2        3
+Streak SRM 6 Ammo               LT          1        1
+Streak SRM 6                    RT          2        3
+Streak SRM 6                    RT          2        3
+Streak SRM 6 Ammo               RT          1        1
+ER PPC                          RA          2        6
+AMS                              H          1      0.5
+
+
+Warhawk Mk I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                        Mass
+Internal Structure: - EndoSteel                   4.5
+Engine:                340 XL                    13.5
+    Walking MP:         4
+    Running MP:         6
+    Jumping MP:         0
+Heat Sinks:            26(52) - Double             16
+Gyro:                                               4
+Cockpit:                                            3
+Armor Factor:          256                         16
+                     Internal    Armor
+                    Structure    Value
+Head                    3           9
+Center Torso           27          41
+Center Torso(rear)                 12
+R/L Torso              18          28
+R/L Torso(rear)                     8
+R/L Arm                14          28
+R/L Leg                18          33
+Primary Configuration
+Weapons and Ammo             Location  Critical  Tonnage
+ER Large Laser                  LA         1        4
+ER Large Laser                  LA         1        4
+LRM 5 Ammo                      LT         1        1
+Streak SRM 6                    LT         2        3
+Streak SRM 6 Ammo               LT         1        1
+Medium Pulse Laser              RT         1        2
+Targeting Computer              RT         4        4
+ER Large Laser                  RA         1        4
+ER Large Laser                  RA         1        4
+LRM 5                            H         1        1
+Alternate Configuration A
+Weapons and Ammo             Location  Critical  Tonnage
+ER Large Laser                  LA         1        4
+ER Large Laser                  LA         1        4
+Streak SRM 6                    LT         2        3
+Targeting Computer              LT         4        4
+LRM 15                          RT         2      3.5
+LRM 15 Ammo - Artemis IV        RT         2        2
+Streak SRM 6 Ammo               RT         1        1
+Artemis IV                      RT         1        1
+LB 10-X AC                      RA         5       10
+LB 10-X AC Ammo - Cluster       RA         1        1
+LB 10-X AC Ammo - Slug          RA         1        1
+ER Small Laser                   H         1      0.5
+Alternate Configuration B
+Weapons and Ammo             Location  Critical  Tonnage
+Gauss Rifle                     LA         6       12
+Gauss Rifle Ammo                LT         2        2
+Streak SRM 6                    LT         2        3
+Targeting Computer              LT         3        3
+Streak SRM 6                    RT         2        3
+Streak SRM 6                    RT         2        3
+Streak SRM 6 Ammo               RT         3        3
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+ER Medium Laser                 RA         1        1
+Streak SRM 6                    CT         2        3
+Alternate Configuration C
+Weapons and Ammo             Location  Critical  Tonnage
+ER PPC                          LA         2        6
+Large Pulse Laser               LA         2        6
+Targeting Computer              RT         5        5
+ER PPC                          RA         2        6
+Large Pulse Laser               RA         2        6
+Flamer                          CT         1      0.5
+Flamer                          CT         1      0.5
+
+
+Gargoyle Mk I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                         Mass
+Internal Structure:   EndoSteel                      4
+Engine:                400 XL                     26.5
+    Walking MP:         5
+    Running MP:         8
+    Jumping MP:         0
+Heat Sinks:            10(20) - Double               0
+Gyro:                                                4
+Cockpit:                                             3
+Armor Factor:          240 - Ferro-Fibrous        12.5
+                     Internal     Armor
+                    Structure     Value
+Head                    3           9
+Center Torso           25          35
+Center Torso(rear)                 12
+R/L Torso              17          26
+R/L Torso(rear)                     8
+R/L Arm                13          26
+R/L Leg                17          32
+Primary Configuration
+Weapons and Ammo             Location   Critical  Tonnage
+LB 5-X AC                       LA          4        7
+Streak SRM 6                    LA          2        3
+LB 5-X AC Ammo - Cluster        LT          1        1
+Streak SRM 6 Ammo               LT          1        1
+LB 5-X AC Ammo - Cluster        RT          1        1
+Streak SRM 6 Ammo               RT          1        1
+LB 5-X AC                       RA          4        7
+Streak SRM 6                    RA          2        3
+Large Pulse Laser               CT          2        6
+Alternate Configuration A
+Weapons and Ammo             Location   Critical  Tonnage
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+Large Pulse Laser               LA          2        6
+ER PPC                          RA          2        6
+ER PPC                          RA          2        6
+Alternate Configuration B
+Weapons and Ammo             Location   Critical  Tonnage
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+Streak SRM 6                    LA          2        3
+Streak SRM 6 Ammo               LA          1        1
+AMS Ammo                        LT          1        1
+LRM 15                          LT          2      3.5
+LRM 15 Ammo - Artemis IV        LT          2        2
+Artemis IV                      LT          1        1
+Gauss Rifle Ammo                RT          2        2
+Gauss Rifle                     RA          6       12
+ECM Suite                       CT          1        1
+AMS                              H          1      0.5
+Alternate Configuration C
+Weapons and Ammo             Location   Critical  Tonnage
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+ER Medium Laser                 LA          1        1
+AMS Ammo                        LT          1        1
+A-Pod                           LL          1      0.5
+ECM Suite                       LL          1        1
+A-Pod                           RL          1      0.5
+A-Pod                           RL          1      0.5
+Ultra AC/20                   RA/RT        3/5      12
+Ultra AC/20 Ammo                RA          3        3
+AMS                              H          1      0.5
+
+
+Executioner MK I
+[pic]
+Technology Base: - Clan - Level 2 (Omni-Mech)
+Equipment                                          Mass
+Internal Structure: - EndoSteel                      5
+Engine:                380 XL                     20.5
+    Walking MP:         4[8]
+    Running MP:         6
+    Jumping MP:         4
+MASC (RT)                                            4
+Heat Sinks:            15(30) - Double               5
+Gyro:                                                4
+Cockpit:                                             3
+Armor Factor:          279 - Ferro-Fibrous        14.5
+                     Internal     Armor
+                    Structure     Value
+Head                    3           9
+Center Torso           30          43
+Center Torso(rear)                 15
+R/L Torso              20          30
+R/L Torso(rear)                    10
+R/L Arm                16          30
+R/L Leg                20          36
+Primary Configuration
+Weapons and Ammo              Location  Critical  Tonnage
+Gauss Rifle                      LA         6       12
+Gauss Rifle Ammo                 LT         2        2
+Jump Jet                         LL         2        2
+Jump Jet                         RL         2        2
+Targeting Computer               RT         5        5
+ER PPC                           RA         2        6
+ER PPC                           RA         2        6
+Alternate Configuration A
+Weapons and Ammo              Location  Critical  Tonnage
+Large Pulse Laser                LA         2        6
+Large Pulse Laser                LA         2        6
+Large Pulse Laser                LA         2        6
+Machine Gun                      LT         1     0.25
+Jump Jet                         LT         2        2
+Machine Gun                      RT         1     0.25
+Machine Gun Ammo (1/2 ton)       RT         1      0.5
+Jump Jet                         RT         2        2
+Medium Pulse Laser               RA         1        2
+Medium Pulse Laser               RA         1        2
+Medium Pulse Laser               RA         1        2
+Medium Pulse Laser               RA         1        2
+Alternate Configuration B
+Weapons and Ammo              Location  Critical  Tonnage
+Ultra AC/20                    LA/LT      3/5       12
+Ultra AC/20 Ammo                 LA         3        3
+Jump Jet                         LL         2        2
+Jump Jet                         RL         2        2
+AMS                              RT         1      0.5
+AMS Ammo                         RT         1        1
+ECM Suite                        RT         1        1
+Medium Pulse Laser               RT         1        2
+Medium Pulse Laser               RT         1        2
+ER PPC                           RA         2        6
+Flamer                            H         1      0.5
+Alternate Configuration C
+Weapons and Ammo              Location  Critical  Tonnage
+Ultra AC/20                   LA/LT      3/5       12
+Ultra AC/20 Ammo                 LA         3        3
+AMS Ammo                         RT         1        1
+ER PPC                           RT         2        6
+Jump Jet                         RT         2        2
+LRM 15                           RA         2      3.5
+LRM 15 Ammo - Artemis IV         RA         2        2
+Artemis IV                       RA         1        1
+Jump Jet                         CT         2        2
+AMS                               H         1      0.5
+Alternate Configuration D
+Weapons and Ammo             Location   Critical  Tonnage
+Streak SRM 6                    LA          2        3
+Streak SRM 6                    LA          2        3
+Streak SRM 6 Ammo               LA          2        2
+Medium Pulse Laser              LT          1        2
+Jump Jet                        LT          2        2
+Medium Pulse Laser              RT          1        2
+Jump Jet                        RT          2        2
+Large Pulse Laser               RA          2        6
+Medium Pulse Laser              RA          1        2
+Medium Pulse Laser              RA          1        2
+Medium Pulse Laser              RA          1        2
+Medium Pulse Laser              RA          1        2
+
+

@@ -1,0 +1,29 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_cityscape_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_cityscape_v2_zip_20261218.zip
+TITLE: pa_s_cityscape_v2.zip
+
+ZIP archive with 2 entries:
+  Cityscape.txt (396 bytes)
+  ctyscape.dpk (240142 bytes)
+
+--- Preview: Cityscape.txt ---
+OVERLORD100
+overlord100@usa.net
+
+Map Name: Cityscape
+Planet: Port Arthur
+Mission objectives:
+Primary: Move to area.
+Secondary:Destroy all enemies.
+	Capture buildings: Clan Admin building, Headquarters (2)
+	Destroy Buildings: Industrial Complex (3)
+Artillery: 
+Small: 3
+Large: 4
+Sensors: 5
+Resource Points: 85000
+Time Limit: NONE
+Drop Weight: 45T
+Camera Drones: 1
+Tech Base: Clan

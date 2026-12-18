@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_counterstrike_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_counterstrike_v1_20261218.zip
+TITLE: c_s_counterstrike_v1.zip
+
+ZIP archive with 2 entries:
+  COUNTERSTRIKE.dpk (210678 bytes)
+  COUNTERSTRIKE.txt (1144 bytes)
+
+--- Preview: COUNTERSTRIKE.txt ---
+Author: Furballer & AlienMind@gmx.net
+
+Date: 1999-09-20
+
+Title: COUNTERSTRIKE
+       (Solo-Mission)
+
+Planet: Cermak
+
+Mission Description: 
+- IS has taken over our territory. You have been given the honor of starting the attack on the enemies bases in this sector
+
+Objectives:
+1. Destroy the Dam which powers nearly the whole main base.
+2. Capture the Outpost-Headquarter
+3. Defend the Outpost.
+4. Destroy the Command-Station within the main base.
+
+Settings: Small artillery: 2
+          Large artillery: 1
+            Sensor probes: 0
+            Camera drones: 0
+               Time Limit: none
+          Resource points: 300.000 C-Bills
+	       Drop Limit: 300 Tons
+          Technology base: Clan
+
+Authors comments: 
+- Creation/Testing took us 4days (1day 'cus of crashing Map-Editor), so hopefully you like it.
+- Good ones should use "regular"-difficulty, 'cause that's the real Mechcommander-difficulty.
+"easy"-difficulty is for beginners only.
+- The map IS to master (we found it easy), you just need to know which tactic to use.
+
+-----------
+Man who purchases drowned cat, buys wet pussy
+-ShadowWarrior

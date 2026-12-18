@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_bayraid_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_bayraid_v2_zip_20261218.zip
+TITLE: pa_s_bayraid_v2.zip
+
+ZIP archive with 2 entries:
+  BayRaid2.dpk (223164 bytes)
+  bayraid.txt (1119 bytes)
+
+--- Preview: bayraid.txt ---
+Author: Doc Halloween
+
+Email: dochalloween@hotmail.com
+
+Title: Bay Raid V2
+
+File size: 216kb
+
+Description:
+This is a raid on a military port. There is new Inner Sphere technology
+that Clan HQ wants in there hand and out of the IS hands. Your drop 
+point is out of the way of sensors. Your units are to travel the coast 
+trying to be undetected as much as possible to you objectives. Time is 
+limited once you are discovered in the area. They will move the 
+technology to a safer place.
+
+Planet:Port Author
+Solo
+
+Primary Mission Objectives:
+1-Destroy Research Facility, Mech Bay, and Mission Control
+2-Capture Resource Warehouse
+3-Move to extraction point
+
+Mission Settings:
+Time limit: 25 min.
+3 Small Artillery
+1 Large Artillery
+No Probes
+No camera
+RP: 298100
+Tons: 230
+Clan Technology
+
+Comments: I am hoping that this mission will prove very challenging. 
+There is a time limit and stopping to fight every skirmish will eat 
+at your time. Choose your path and your skirmishes wisely. Also you 
+may need to bring Mechs capable of jump. It is  beatable, you have 
+to be creative.
+

@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/lightc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_lightc_zip_20261218.zip
+TITLE: lightc.zip
+
+ZIP archive with 1 entries:
+  lightc.txt (10816 bytes)
+
+--- Preview: lightc.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+UD93  RD-1R Roadrunner        RD-1R Roadrunner        15    X E F D 896   873   0   2758850   225 15/23/0   29  3  3/3    2/2    3  3  10 2xML+
+OM50  Fire Moth-A             Dasher-A                20  O X E F D 550   1313  103 4357300   200 10/15/0   38  5  5/2    4/2    3  4  10 SSRM4(25) ams(24) beagle tag masc
+OM50  Fire Moth-B             Dasher-B                20  O X E F D 840   1334  104 4096600   200 10/15/0   38  5  5/2    4/2    3  4  10 2xMPL MG(100) ecm apod masc
+OM50  Fire Moth-C             Dasher-C                20  O X E F D 636   1276  105 4057300   200 10/15/0   38  5  5/2    4/2    3  4  10 2xLRM5(48) ams(48) masc
+OM50  Fire Moth-D             Dasher-D                20  O X E F D 1446  1363  106 4171300   200 10/15/0   38  5  5/2    4/2    3  4  10 5xML+ FL tarcomp masc
+OM60  Fire Moth-H             Dasher-H                20  O X E F D 495   0     0   3971801   200 10/15/0   38  5  5/2    4/2    3  4  11 9xHSL tarcomp masc
+OM50  Fire Moth-Primary       Dasher-Primary          20  O X E F D 982   1311  107 4189300   200 10/15/0   38  5  5/2    4/2    3  4  10 2xML+ SRM6(15) SRM4(25) masc
+JFAL  Howler                  Baboon                  20      E F D 587   1182  205 1829840   140 7/11/0    58  7  9/2    7/2    5  6  10 3xLRM5(72)
+INVC  Piranha                 Piranha                 20    X E     801   1037  0   2660740   180 9/14/0    64  8  9/3    8/2    6  6  10 2xML+ SL+ 12xMG(200)
+2L60  Snow Fox                Snow Fox                20  Q     F   627   921   0   1820440   160 8/12/0    77  9  9/3    8/2    8  8  10 ML+ 2xSL+ masc
+2L60  Snow Fox 2              Snow Fox 2              20  Q     F   501   894   0   1877440   160 8/12/0    48  9  7/2    4/0    5  6  10 LRM10(12) masc
+2L60  Commando IIC            Commando IIC            25      E   D 816   1538  0   2372500   150 6/9/0     72  9  10/3   8/2    6  9  10 2xML+ SRM6(15) 3xSRM4(25)
+OM58  Fire Falcon-A           Fire Falcon-A           25  O X E F D 742   1499  0   4278520   200 8/12/0    77  9  11/3   9/2    6  10 10 UAC2(45) LRM10(12) SL+
+OM58  Fire Falcon-B           Fire Falcon-B           25  O X E F D 1275  1720  0   4550520   200 8/12/0    77  9  11/3   9/2    6  10 10 2xLL+ tarcomp
+OM58  Fire Falcon-C           Fire Falcon-C           25  O X E F D 930   1634  0   4651849   200 8/12/0    77  9  11/3   9/2    6  10 10 MPL SPL SL+ 2xSRM6(15) 4xMG(100) beagle
+OM58  Fire Falcon-D           Fire Falcon-D           25  O X E F D 745   1582  0   4507145   200 8/12/0    77  9  11/3   9/2    6  10 10 ML+ 2xSRM4(50) NARC(12) tag
+FMWC  Fire Falcon-E           Fire Falcon-E           25  O X E F D 0     0     0   0         200 8/12/0    77  9  11/3   9/2    6  10 10 ATM12(15)
+OM58  Fire Falcon-Primary     Fire Falcon-Primary     25  O X E F D 1281  1679  0   4608426   200 8/12/0    77  9  11/3   9/2    6  10 10 MPL 2xML+ 2xSL+ 2xSSRM4(25)
+2L60  Icestorm                Icestorm                25    X       619   1167  0   4423750   30012/18/0    56  6  8/2    6/1    6  7  10 ML+ SRM2(50) tag
+2L55  Locust IIC              Locust IIC              25      E F D 975   1388  203 2161979   200 8/12/0    77  8  10/3   8/2    8  10 10 MPL 8xSL+
+OM50  Myst Lynx-A             Koshi-A                 25  O X E F D 631   1769  132 4690182   175 7/11/6    67  9  10/6   7/5    4  5  10 FL MG(100) ams(72) ams beagle tag apod apod
+OM50  Myst Lynx-B             Koshi-B                 25  O X E F D 1141  1798  133 4742683   175 7/11/6    67  9  10/6   7/5    4  5  10 2xML+ SL+ 2xSRM6(30) beagle
+OM50  Myst Lynx-C             Koshi-C                 25  O X E F D 1362  1890  134 5003620   175 7/11/6    67  9  10/6   7/5    4  5  10 LL+ ML+ ams(24) ecm beagle
+OM50  Myst Lynx-D             Koshi-D                 25  O X E F D 861   1694  135 4580183   175 7/11/6    67  9  10/6   7/5    4  5  10 UAC2(45) ML+ SL+ beagle
+OM60  Myst Lynx-H             Koshi-H                 25  O X E F D 1002  0     0   5018230   175 7/11/6    67  9  10/6   7/5    4  5  10 HML 2xHSL SSRM6(15) ams(12) beagle
+OM60  Myst Lynx-P             Koshi-P                 25  O X E F D 1045  0     0   4811199   175 7/11/6    67  9  10/6   7/5    4  5  11 LL+ 4xER Micro, 3xMicro Pulse, beagle
+OM50  Myst Lynx-Primary       Koshi-Primary           25  O X E F D 895   1735  136 4510807   175 7/11/6    67  9  10/6   7/5    4  5  10 LRM10(12) SSRM4(25) MG(100) beagle
+LUTH  Hankyu-A                Hankyu-A                30  O X E F D 1148  1967  0   6432988   240 8/12/6    77  9  9/5    8/4    7  8  10 2xSSRM6(30) SPL FL
+LUTH  Hankyu-B                Hankyu-B                30  O X E F D 1094  1910  0   6375900   240 8/12/6    77  9  9/5    8/4    7  8  10 LB2(45) MPL ML+ FL
+LUTH  Hankyu-C                Hankyu-C                30  O X E F D 1627  2205  0   6948987   240 8/12/6    77  9  9/5    8/4    7  8  10 4xML+ 2xMPL FL beagle
+LUTH  Hankyu-Primary          Hankyu-Primary          30  O X E F D 1313  2157  0   7051737   240 8/12/6    77  9  9/5    8/4    7  8  10 2xML+ 2xLRM5(48) FL beagle ecm tag
+FMCC  Hellion-A               Hellion-A               30  O X E F D 1348  1881  0   6459375   210 7/11/0    105 9  15/5   10/4   10 14 10 3xLRM10(36) ML+ masc
+FMCC  Hellion-B               Hellion-B               30  O X E F D 1030  2419  0   6894875   210 7/11/0    105 9  15/5   10/4   10 14 13 HLL 4xHML HSL masc
+FMCC  Hellion-Primary         Hellion-Primary         30  O X E F D 1439  1927  0   6600425   210 7/11/0    105 9  15/5   10/4   10 14 10 4xML+ LRM10(12) 3xSSRM2(50) masc
+JFAL  Incubus                 Vixen                   30    X E F D 1422  1956  206 5436990   270 9/14/0    105 9  15/5   10/4   10 14 10 LPL 2xML+ 4xMG(100)
+2L55  Incubus 2               Vixen 2                 30    X E F D 1583  1985  0   5477290   270 9/14/0    105 9  15/5   10/4   10 14 10 PPC+ 2xML+ 4xMG(100)
+2L55  Incubus 3               Vixen 3                 30    X E F D 1229  1877  0   5326490   270 9/14/0    105 9  15/5   10/4   10 14 10 2xMPL SSRM6(15) 4xMG(100)
+OM50  Kit Fox-A               Uller-A                 30  O X E F D 1218  1939  168 5082837   180 6/9/0     77  9  9/5    8/4    7  8  10 GR(16) 2xML+
+OM50  Kit Fox-B               Uller-B                 30  O X E F D 1016  1999  169 5318462   180 6/9/0     77  9  9/5    8/4    7  8  10 UAC10(20) ML+ SL+ SRM6(15)
+OM50  Kit Fox-C               Uller-C                 30  O X E F D 1195  2165  170 5912237   180 6/9/0     77  9  9/5    8/4    7  8  10 LL+ SPL 2xMG(200) ams(96) ams ams ecm beagle tag apod apod
+OM50  Kit Fox-D               Uller-D                 30  O X E F D 1070  2049  171 5394837   180 6/9/0     77  9  9/5    8/4    7  8  10 2xLRM15(32) LRM5(24) NARC(6)
+OM60  Kit Fox-H               Uller-H                 30  O X E F D 1122  0     0   5311692   180 6/9/0     77  9  9/5    8/4    7  8  10 GR(16) 2xHML
+OM50  Kit Fox-Primary         Uller-Primary           30  O X E F D 1014  1922  172 5242088   180 6/9/0     77  9  9/5    8/4    7  8  10 LL+ SPL LB5(20) SSRM4(25)
+FS    Kit Fox-S               Uller-S                 30  O X E F D 1354  1922  172 5444400   180 6/9/6     77  9  9/5    8/4    7  8  10 LPL MPL SSRM4(25) SPL 2xMG(100)
+2L60  Mandrill                Mandrill                30    X E F D 1279  2145  0   3900065   120 4/6/4     96  8  14/6   10/4   10 10 10 2xLRM20(24) SL+
+2L60  Pack Hunter             Pack Hunter             30      E   D 1384  1954  0   3206840   210 7/11/7    64  7  10/3   6/2    6  8  10 PPC+
+UD93  TZ-1 Devil              TZ-1 Devil              30    X E F D 1367  1858  0   5476640   300 10/15/0   88  9  11/8   4/4    10 12 10 PPC+
+2L60  UrbanMech IIC           UrbanMech IIC           30            737   1555  0   1830725   90  3/5/3     96  9  11/8   8/4    10 12 10 UAC10(20) SL+
+OM50  Adder-A                 Puma-A                  35

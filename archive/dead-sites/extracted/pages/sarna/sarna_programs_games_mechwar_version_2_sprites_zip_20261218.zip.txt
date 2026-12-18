@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_2/sprites.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_2_sprites_zip_20261218.zip
+TITLE: sprites.zip
+
+ZIP archive with 7 entries:
+  MechWar/Sprites/Default/TAG.bmp (187378 bytes)
+  MechWar/Sprites/Default/Road.bmp (570894 bytes)
+  MechWar/Sprites/Default/Effects.bmp (570894 bytes)
+  MechWar/Sprites/Default/Mechs.bmp (570894 bytes)
+  MechWar/Sprites/Default/Height.bmp (570894 bytes)
+  MechWar/Sprites/Default/Ground.bmp (570894 bytes)
+  MechWar/Sprites/Default/River.bmp (570894 bytes)

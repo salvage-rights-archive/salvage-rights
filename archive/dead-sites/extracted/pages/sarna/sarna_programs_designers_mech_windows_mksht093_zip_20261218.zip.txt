@@ -1,0 +1,371 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/mksht093.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_mksht093_zip_20261218.zip
+TITLE: mksht093.zip
+
+ZIP archive with 114 entries:
+  MECHSHT.EXE (91152 bytes)
+  DATA/ (0 bytes)
+  MECHS/ (0 bytes)
+  FILE_ID.DIZ (276 bytes)
+  BASICSHT.GRA (900062 bytes)
+  MS_LOGO.BMP (18046 bytes)
+  README.TXT (4086 bytes)
+  MEKARMOR.INI (12464 bytes)
+  FEATURES.TXT (1191 bytes)
+  DATA/C_TINY.BMP (130 bytes)
+  DATA/C_SMALL.BMP (138 bytes)
+  DATA/C_MEDIUM.BMP (154 bytes)
+  DATA/C_LARGE.BMP (170 bytes)
+  DATA/DAT050.BMP (162 bytes)
+  DATA/DAT049.BMP (162 bytes)
+  DATA/DAT051.BMP (162 bytes)
+  DATA/DAT052.BMP (162 bytes)
+  DATA/DAT053.BMP (162 bytes)
+  DATA/DAT054.BMP (162 bytes)
+  DATA/DAT055.BMP (162 bytes)
+  DATA/DAT056.BMP (162 bytes)
+  DATA/DAT057.BMP (162 bytes)
+  DATA/DAT048.BMP (162 bytes)
+  DATA/DAT058.BMP (162 bytes)
+  DATA/DAT059.BMP (162 bytes)
+  DATA/DAT060.BMP (138 bytes)
+  DATA/DAT061.BMP (106 bytes)
+  DATA/DAT062.BMP (138 bytes)
+  DATA/DAT063.BMP (158 bytes)
+  DATA/DAT064.BMP (186 bytes)
+  DATA/DAT065.BMP (158 bytes)
+  DATA/DAT066.BMP (158 bytes)
+  DATA/DAT067.BMP (158 bytes)
+  DATA/DAT068.BMP (158 bytes)
+  DATA/DAT069.BMP (158 bytes)
+  DATA/DAT070.BMP (158 bytes)
+  DATA/DAT071.BMP (158 bytes)
+  DATA/DAT072.BMP (158 bytes)
+  DATA/DAT073.BMP (158 bytes)
+  DATA/DAT074.BMP (158 bytes)
+  DATA/DAT075.BMP (158 bytes)
+  DATA/DAT076.BMP (158 bytes)
+  DATA/DAT077.BMP (158 bytes)
+  DATA/DAT078.BMP (158 bytes)
+  DATA/DAT079.BMP (158 bytes)
+  DATA/DAT080.BMP (158 bytes)
+  DATA/DAT121.BMP (214 bytes)
+  DATA/DAT082.BMP (158 bytes)
+  DATA/DAT083.BMP (158 bytes)
+  DATA/DAT084.BMP (158 bytes)
+  DATA/DAT085.BMP (158 bytes)
+  DATA/DAT086.BMP (162 bytes)
+  DATA/DAT088.BMP (158 bytes)
+  DATA/DAT089.BMP (158 bytes)
+  DATA/DAT087.BMP (158 bytes)
+  DATA/DAT090.BMP (158 bytes)
+  DATA/DAT033.BMP (158 bytes)
+  DATA/DAT034.BMP (158 bytes)
+  DATA/DAT035.BMP (158 bytes)
+  DATA/DAT036.BMP (174 bytes)
+  DATA/DAT037.BMP (162 bytes)
+  DATA/DAT038.BMP (158 bytes)
+  DATA/DAT039.BMP (158 bytes)
+  DATA/DAT040.BMP (186 bytes)
+  DATA/DAT041.BMP (186 bytes)
+  DATA/DAT042.BMP (162 bytes)
+  DATA/DAT043.BMP (126 bytes)
+  DATA/DAT044.BMP (182 bytes)
+  DATA/DAT045.BMP (78 bytes)
+  DATA/DAT046.BMP (158 bytes)
+  DATA/DAT047.BMP (158 bytes)
+  DATA/DAT091.BMP (186 bytes)
+  DATA/DAT092.BMP (158 bytes)
+  DATA/DAT093.BMP (186 bytes)
+  DATA/DAT094.BMP (154 bytes)
+  DATA/DAT095.BMP (182 bytes)
+  DATA/DAT096.BMP (158 bytes)
+  DATA/DAT100.BMP (158 bytes)
+  DATA/DAT097.BMP (158 bytes)
+  DATA/DAT098.BMP (158 bytes)
+  DATA/DAT099.BMP (158 bytes)
+  DATA/DAT101.BMP (158 bytes)
+  DATA/DAT102.BMP (158 bytes)
+  DATA/DAT106.BMP (214 bytes)
+  DATA/DAT104.BMP (158 bytes)
+  DATA/DAT105.BMP (158 bytes)
+  DATA/DAT112.BMP (214 bytes)
+  DATA/DAT107.BMP (158 bytes)
+  DATA/DAT108.BMP (158 bytes)
+  DATA/DAT113.BMP (214 bytes)
+  DATA/DAT109.BMP (158 bytes)
+  DATA/DAT111.BMP (158 bytes)
+  DATA/DAT110.BMP (158 bytes)
+  DATA/DAT081.BMP (170 bytes)
+  DATA/DAT114.BMP (158 bytes)
+  DATA/DAT115.BMP (158 bytes)
+  DATA/DAT116.BMP (158 bytes)
+  DATA/DAT117.BMP (158 bytes)
+  DATA/DAT118.BMP (158 bytes)
+  DATA/DAT119.BMP (158 bytes)
+  DATA/DAT120.BMP (158 bytes)
+  DATA/CHECK.BMP (174 bytes)
+  DATA/DAT122.BMP (158 bytes)
+  DATA/DAT103.BMP (214 bytes)
+  MECHS/HER-3G.MEK (1455 bytes)
+  MECHS/OTL-4G.MEK (1535 bytes)
+  MECHS/GENERIC.MEK (5584 bytes)
+  MECHS/MAD-3R.MEK (1535 bytes)
+  MECHS/HKD-1A.MEK (1413 bytes)
+  MECHS/AS7-D.MEK (1778 bytes)
+  MECHS/AWS-3G.MEK (1649 bytes)
+  MECHS/MAD-3G.MEK (1585 bytes)
+  MECHS/WLF-1.MEK (1499 bytes)
+  MECHS/WOLF3.MEK (1542 bytes)
+
+--- Preview: README.TXT ---
+
+                           Welcome to MechSheet
+                               beta v0.93!
+                           ~~~~~~~~~~~~~~~~~~~~
+MechSheet is a DONATIONWARE; If you find this application usefull, please
+consider rewarding the author with a small donation of $10.
+
+What is MechSheet ?
+~~~~~~~~~~~~~~~~~~~
+MechSheet is a Windows 3.1 application which will create high quality record
+sheets for any BattleMech designs. Output is in the form of a 2400x3000 pixel
+bitmap which amounts to 300 dots per inches laser printer.
+
+Who is MechSheet for ?
+~~~~~~~~~~~~~~~~~~~~~~
+MechSheet is for those BattleTech fans who like to make their own designs.
+Preferably, you might want to purchase FASA's Battletech Compendium which
+lists the rules for BattleMech creation. Or, you can use an existing
+BattleMech designed software to flesh out your designs, then transfer the
+information to a .mek file so MechSheet can create a Record Sheet.
+
+Since you are _not_ restricted to weapons already in existance, MechSheet
+eliminates the limitation imposed by most mech designer softwares.
+
+How to install ?
+~~~~~~~~~~~~~~~~
+First of all, make sure you use the -d switch when you uncompressed the
+archive. This is necessary to create the needed directories:
+
+    > pkunzip -d mksht093.zip
+
+Once this is done, you can simply start Windows and use the File, Run and
+voila. If you wish, you can add MechSheet in one of your workgroups.
+
+How does MechSheet WORK !?
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+Basically, MechSheet will enable you to create BIPMAPS of ANY design of
+mech you wish. There are 2 modes of operation for MechSheet: Normal
+operation and MechWar 1.12 import.
+
+Normal Operations:
+~~~~~~~~~~~~~~~~~~
+Normal operation is:
+    - Select a .mek file
+    - Select a filename for the output bitmap (usually the name of the mech)
+    - <MechSheet works and creates the output bipmap>
+    - Print the bitmap (see below)
+
+Import MechWar 1.12:
+~~~~~~~~~~~~~~~~~~~~
+You can import Mechs from MechWar version 1.12
+To do this, select import mode, and you will be presented a box requesting
+you to tell MechSheet _where_ the MechWar database is. Go through your
+directories and select the MechWar database. One this is done, you will get
+a listing of all the mechs found in the database. Select the Mech you with
+to process, and MechSheet will then ask you the output bitmap name. Select
+a unique name, and MechSheet will create the output bitmap.
+
+How do I print the bitmap ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+You can use any good graphics application to print it. For instance, Corel
+Photopaint does an excellent job. You can find Sharewares which can also handle
+the bitmaps without problems (due to it's size). For example, ThumbsUp and
+Graphic Workshop for Windows work fairly well.
+
+Eventually I may add printing capability if MechSheet stirs enough interest.
+
+How do I create my own designs ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+If you wish to create your own personnal design, you can simply copy the
+file 'generic.mek' to the name of your new design (in the 'mechs' directory).
+Then, edit the file and follow the instructions for each section. If you make
+a mistake, MechSheet will report an error.
+
+Can I use a Ramdisk for the output Bitmap ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Yes indeed! As long as you make your Ramdisk large enough (1 Meg) you can
+save the output bitmap to the ramdisk. This will greatly increase the
+performance of MechSHeet!
+
+Where can I get MechSheet ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+I will maintain a WWW document at: http://step.polymtl.ca/ritz/mechsheet
+which will feature a downloadable version of MechSheet.
+
+I will also send it to ftp.csua.berkeley.edu and hpg.ncidod.cdc.gov.
+
+How can I reach the author ?
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+My home address is:
+    Richard Taillon
+    2840 Cr. Marquise
+    Brossard, Quebec CANADA
+    J4Y 1P4
+
+If you have comments, suggestions or ideas, you can send me electronic mail
+at: ritz@step.polymtl.ca
+
+Thank you.
+
+R. Taillon
+May 1995
+
+
+--- Preview: FEATURES.TXT ---
+                        Features of MechSheet v0.93
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+- Automatically places External and Internal armor points,
+- Automatically computes Engine Rating and Armor Factor,
+- Allows Single or Double heat sinks,
+- Combat value directly on the sheet,
+- Heat Scale includes Infernos
+- Automatic armor verification checks to avoid armor overflow
+- Support for Mechs from 10 tons to 100 tons
+- Supports up to 12 different weapons systems at different locations
+- Shows weapon statistics (heat, range, damage...),
+- Support for customizable weapon and ammunition systems,
+- Support for activation or desactivation of the ejection system,
+- 300 dots per inch output bitmap, laser quality.
+- Can import MechWar 1.12 mechs,
+- Easy to use '.mek' files.
+
+
+Possible future improvements:
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+- Add printing capability
+- Add support for import for other mech editors
+- Add an integrated mech designer
+
+History
+~~~~~~~
+- April 1995: First beta release v0.92
+- May 1995: Realeased v0.93
+    - Corrected the record sheet mistake for the Left Arm
+    - Syntax error in processing
+    - Compiled for 80386
+
+
+--- Preview: MECHS/HER-3G.MEK ---
+; .MEK file for use with MechSheet V 0.92 by RiTz@info.polymtl.ca
+
+[Mech Data]
+MechName = HER-3G Hermes III
+Tons = 40
+CV = 1645
+Heatsinks = 14
+HeatsinkType = Single
+JumpJets = 0
+Walk = 6
+
+[Mech Armor]
+Head = 9
+CenterTorso = 17
+RightTorso = 14
+LeftTorso = 14
+RightArm = 11
+LeftArm = 11
+RightLeg = 14
+leftLeg = 14
+CenterTorsoBack = 6
+RightTorsoBack = 5
+LeftTorsoBack = 5
+
+[CHT Head]
+loc01 = Heat Sink
+
+[CHT Center Torso]
+loc01 =
+loc02 =
+
+[CHT Left Arm]
+loc01 = Shoulder
+loc02 = Upper Arm Actuator
+loc03 = Lower Arm Actuator
+loc04 = Medium Laser
+loc05 =
+loc06 =
+loc07 =
+loc08 =
+loc09 =
+loc10 =
+loc11 =
+loc12 =
+
+[CHT Left Torso]
+loc01 = Heat Sink
+loc02 = Heat Sink
+loc03 =
+loc04 =
+loc05 =
+loc06 =
+loc07 =
+loc08 =
+loc09 =
+loc10 =
+loc11 =
+loc12 =
+
+[CHT Left Leg]
+loc01 =
+loc02 =
+
+[CHT Right Arm]
+loc01 = Shoulder
+loc02 = Upper Arm Actuator
+loc03 = Lower Arm Actuator
+loc04 = Hand Actuator
+loc05 = Medium Laser
+loc06 =
+loc07 =
+loc08 =
+loc09 =
+loc10 =
+loc11 =
+loc12 =
+
+[CHT Right Torso]
+loc01 = Large Laser
+loc02 = Large Laser
+loc03 = Heat Sink
+loc04 =
+loc05 =
+loc06 =
+loc07 =
+loc08 =
+loc09 =
+loc10 =
+loc11 =
+loc12 =
+
+[CHT Right Leg]
+loc01 =
+loc02 =
+
+[Weapons]
+loc01 = 1,Large Laser,RT,8,8,0,5,10,15,0
+loc02 = 1,Med. Laser,RA,3,5,0,3,6,9,0
+loc03 = 1,Med. Laser,LA,RA,3,5,0,3,6,9,0
+loc04 =
+loc05 =
+loc06 =
+loc07 =
+loc08 =
+loc09 =
+loc10 =
+loc11 =
+loc12 =
+
+

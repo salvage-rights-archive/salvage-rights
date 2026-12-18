@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/lists/ral_partha_mini_list.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_lists_ral_partha_mini_list_zip_20261218.zip
+TITLE: ral_partha_mini_list.zip
+
+ZIP archive with 1 entries:
+  ral_partha_mini_list.mdb (241664 bytes)

@@ -1,0 +1,56 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_blines_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_blines_v1_zip_20261218.zip
+TITLE: pa_s_blines_v1.zip
+
+ZIP archive with 2 entries:
+  BLines.txt (2180 bytes)
+  BLines.dpk (110454 bytes)
+
+--- Preview: BLines.txt ---
+Map made by Frozen_Warrior
+gavin@mc.net
+Solo Port Arthur Mission
+
+Behind the Lines
+(Veteran/Elite-Level Mission)
+
+*Mission Background:
+
+You take on the role of Scarab, a Raven Mechwarrior down on his luck. During a low-level insertion, you dropship was intercepted by a fighter lance and and had its engines destroyed. You barely correct your descent and manage to land deep behind enemy lines.
+
+Your unit has decided to pull out, but you're carrying valuable intelligence, so you're going to go out as well.
+
+The mission takes place just after you recieve a garbled transmission from the DropShip Warrior's Pride. You have to capture an HPG to signal the DropShip to land. You then have to destroy the air control tower so the DropShip can land safely. Finally, you have to get to the extraction point.
+
+*Mission Specifics:
+
+Drop Weight: 35 Tons
+Resource Points: 0 (That's right, Zero)
+Artillery Strikes: 2 Small, 1 Large, 2 Sensor Probes
+
+*Objectives:
+
+Capture HPG (Primary)
+Destroy Air Control Tower (Primary)
+Go to extraction point (Primary)
+Destroy Airbase Pwr Generators (Secondary)
+
+**Author's Notes**
+
+I did a bit of hacking in this one. Thanks go out to Wolfcross and Timberwolf for finding out what everything meant and telling us how to utilize it.
+
+This mission is not a cakewalk. You can't mod. You can't buy vehicles or mechs. You're up against 4 mechs and a mess of vehicles who would like to see nothing better than you dead. And you're in a puny Raven-W with no support.
+
+Well, not exactly "no support". You have a "generous amount" of arty strikes. At first I decided to go without any arty, but the mission was near-impossible, so I added them, along with a repair bay (yes, I tried this first without a repair bay and got my buns burned by a bunch of Armored Cars).
+
+I know the mission was a bit bridge heavy. You'll just have to be careful that you don't stumble onto any Arty turrets.
+
+**HintHintHintHintHint**
+*
+**
+***
+Do not destroy any gas tanks unless you know *exactly* what they blow up. You don't want to end up in a BBQ or cut off from your extraction point because you were too lazy to scout.
+
+7/10/00
+FW

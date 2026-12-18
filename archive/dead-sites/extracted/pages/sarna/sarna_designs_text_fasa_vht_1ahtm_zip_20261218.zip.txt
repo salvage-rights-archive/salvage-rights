@@ -1,0 +1,174 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/vht-1ahtm.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_vht_1ahtm_zip_20261218.zip
+TITLE: vht-1ahtm.zip
+
+ZIP archive with 1 entries:
+  vht-1ahtm.txt (7219 bytes)
+
+--- Preview: vht-1ahtm.txt ---
+Mech Name:     VHT-1AHTM  Vera-Hovertank
+Tonnage:       50 tons
+Engine Rating: 300 Extra Light
+Speed:         6-9-6   (Battlemech Mode) 
+               2-3-6   (Gun Emplacement Mode)
+               10-15-6 (Hovertank Mode) 
+Internals:     2.5 tons Endosteel
+Armor:         168 Points Standard 
+               10.5 tons. 
+Heat Sinks:    10(20) DHS
+Designer:      MUSCATech Advanced Systems
+Manufacturer:  None
+Com System:    Fuchima Satellite Linkup
+Targ System:   Computer Assisted Optics + TAG
+Num Produced:  0
+Tactical:      Rapid Interception
+                                     
+                       ARMOR ALLOCATION
+
+                
+                           
+               RIGHT       _______        LEFT
+                          /   9   \ 
+                          \  [3]  / 
+                     ______\     /______  
+                ____/      /\___/\      \____
+                \   |  19 |   26  | 19  |   / 
+           _   /    | [12]|  [16] |[12] |    \   _
+          | \_/    __\ (5) \ (6) / (5) /__    \_/ |
+          \      /    \_____\___/_____/    \     /
+           | 15 |       \___________/      | 15 |
+           | [8]|        |||||||||||       |[8] |
+           |    |       /           \      |    |
+            \___|       /\         /\      |___/ 
+             < |_      /  \_______/  \      _| > 
+              \_/     /   /       \   \     \_/ 
+                    _/___/         \___\_
+                  /      |_       _|     \
+                  |        \     /        |
+                   \      _/     \_      / 
+                  (   24  |       |  24   )       
+                  (  [12] |       | [12]  )
+                  (       \       /       )
+                  /________|     |________\
+                    /____\         /____\
+                   /______\       /______\
+
+
+ XX=Armor Points [XX]=Internal Points (XX)=Rear Location Points
+
+Weapons+Equip     Location      Tons Left     Crits Left
+-----------------------------------------------------------
+HTM Conv. Equip      --           22.5            27
+Extended Range PPC   RA           15.5            24
+3 Small Lasers       LA           14.0            21      
+Ultra AC-5           RA            5.0            16
+1 Ammo (U/AC-5)      RT            4.0            15
+TAG                   H            3.0            14
+6 Jump Jets      RT, CT, LT        0.0             8
+
+------------------------------------------------------------
+
+                        Critical Hit Table:
+
+Right Arm:              Head:            Left Arm:
+
+1.Shoulder             1.Life Support    1.Shoulder
+2.Upper Arm Actuator   2.Sensors         2.Upper Arm Actuator
+3.Lower Arm Actuator   3.Cockpit         3.Lower Arm Actuator
+4.Hand Actuator        4.TAG             4.Hand Actuator
+5.ER-PPC               5.Sensors         5.Small Laser
+6.ER-PPC               6.Life Support    6.Small Laser
+
+1.ER-PPC                                 1.Small Laser
+2.U/AC-5                                 2.Endosteel
+3.U/AC-5                                 3.Endosteel
+4.U/AC-5                                 4.Endosteel
+5.U/AC-5                                 5.Endosteel
+6.U/AC-5                                 6.Endosteel
+
+Right Torso:            Center Torso:    Left Torso:
+
+1.Extra-Light Engine   1.Engine          1.Extra-Light Engine
+2.Extra-Light Engine   2.Engine          2.Extra-Light Engine
+3.Extra-Light Engine   3.Engine          3.Extra-Light Engine
+4.Jump Jet             4.Gyro            4.Jump Jet
+5.Jump Jet             5.Gyro            5.Jump Jet
+6.Ammo (U/AC-5)        6.Gyro            6.Endosteel
+
+1.Endosteel            1.Gyro            1.Endosteel
+2.Endosteel            2.Engine          2.Endosteel
+3.Endosteel            3.Engine          3.Endosteel
+4.Endosteel            4.Engine          4.Endosteel
+5.                     5.Jump Jet        5.
+6.                     6.Jump Jet        6.
+
+Right Leg:                               Left Leg:
+
+1.Hip                                    1.Hip
+2.Upper Leg Actuator                     2.Upper Leg Actuator
+3.Lower Leg Actuator                     3.Lower Leg Actuator
+4.Foot Actuator                          4.Foot Actuator
+5.                                       5.
+6.                                       6.
+
+Comments:
+   The VHT-1AHTM is a HoverTank-Mech (HTM) designed with the
+aid of MUSCATech HoverTank Mech rules, (musca_HTM.txt on 
+soda.berkeley.edu /pub/btech/misc/). The Mech may convert 
+between three different modes: Battlemech, Gun Emplacement 
+(GE) and Hovertank (HT), each with different speeds as listed 
+earlier on this sheet. The GE mode gives the HTM -2 to hit 
+modifiers for all weapons. Both HT and GE modes allow all 
+weapons to be swiveled as if they were effectively on one 
+turret. 
+   This mech is designed to approximate a Southern Cross 
+(Robotech) Veri-Hover Tank. 
+   No production runs are scheduled for this mech, as it is 
+considered a low-efficiency concept-testbed vehicle for later 
+HTM projects. 
+
+Designer's Notes:
+   The VHT-1AHTM is a design brainstormed by MUSCATech 
+Advanced Systems engineers in response to the loss of Inner 
+Sphere LAM production capability, loosely based on conceptual 
+notes left in the computers of the UCCS Vergil prior to 
+launch. The engineers, recognizing a need for a new high-
+speed assault vehicle that could combine aircraft-like speeds 
+with the battlefield durability of a mech platform developed 
+a conversion system that allowed a mech, through a LAM-like 
+transformation, to convert into a Hovertank in order to use 
+its unique movement characteristics. The resulting mech (only 
+a small-scale prototype of which has been constructed) is 
+able to approach a battlezone at high speeds (Hovertank mode) 
+and then convert into a mech for conventional combat. The 
+intermediate form, the Gun Emplacement Mode, allows the VHT-
+1AHTM to fullfill a guardian/defense role once territory has 
+been occupied, where its stable firing platform allows it to 
+easily target and destroy fast moving scout mechs. 
+   The original design parameters of the VHT-1AHTM called for 
+a very general weapons compliment. The main cannon of the VHT 
+in HT mode was to be the powerful Extended Range PPC, able to 
+attack long-range targets with potent firepower with no 
+recoil. In GE mode, this weapon was to be complimented with a 
+Small laser triple cannon, mounted under a protective canopy 
+in the left arm, ideal for attacking infantry and small mechs 
+and benifitting from the GE mode's enhanced firing platform. 
+Finally, in Mech mode, the VHT's firepower would be rounded 
+out by a Ultra Autocannon-5 rifle carried in the right hand 
+(requiring stowage of the ER-PPC). In anticipation of the 
+VHT's rapid arrival on the battle-scene, a TAG unit was added 
+to the mech's head's sensor array to allow it to target for 
+first-wave artillery barrages. Equipped with two wide-range, 
+hard-hitting weapons the VHT would be able to engage targets 
+in a wide variety of conditions and terrains, especially 
+useful for the VHT's tactical mission as a long-range heavy 
+interceptor.   
+
+Game Notes:
+   Requires MUSCATech HTM rules. If HTM rules are 
+unavailable, this mech may be alternated as a LAM.
+
+
+
+

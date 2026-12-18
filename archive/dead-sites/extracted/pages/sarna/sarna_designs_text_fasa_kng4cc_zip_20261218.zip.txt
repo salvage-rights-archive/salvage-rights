@@ -1,0 +1,272 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/kng4cc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_kng4cc_zip_20261218.zip
+TITLE: kng4cc.zip
+
+ZIP archive with 1 entries:
+  kng4cc.txt (5767 bytes)
+
+--- Preview: kng4cc.txt ---
+
+
+KNG-4CC KANGA
+
+
+
+Tech Base:  3050
+
+
+
+Mass:  75 Tons
+
+Chassis: Technicron Type E
+
+Power Plant: 375 GM XL
+
+Cruising Speed: 54.0 kph
+
+Maximum Speed: 86.9 kph
+
+Jump Jets: None
+
+ Jump Capacity: 0
+
+Armour: StarShield A with CASE
+
+Armament:
+
+ 1 Shigunga LRM-15 Rack
+
+ 1 RAMTech 1200X ER Large Laser
+
+ 1 MainFire Point Defence Anti-Missile System
+
+ 1 Defiance B3S Small Laser
+
+
+
+Manufacturer: Luthien Armor Works (Luthien)
+
+Communications System: Scarborough Talky-2 with 2 C3 Masters
+
+Targeting and Tracking System: BlazeFire SightLock
+
+
+
+MECH DATA
+
+
+
+Type: KNG-4CC Kanga                                          Tons
+
+Tonnage:                                                       75
+
+Internal Structure:                                           7.5
+
+Engine:       375 GM XL                                     19.25
+
+ Walking MPs:  5
+
+ Running MPs:  8
+
+ Jumping MPs:  0
+
+Total Heat Sinks:    10 [20]
+
+Gyro:                                                           4
+
+Cockpit:                                                        3
+
+Armor Factor:                   176                            11
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          23                21
+
+Rear Center Torso:                            10
+
+      Rt/Lt Torso:          16                20
+
+ Rear Rt/Lt Torso:                             9
+
+        Rt/Lt Arm:          12                19
+
+        Rt/Lt Leg:          16                20
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+C3 Master Comp    RT                                        5      5
+
+C3 Master Comp    LT                                        5      5
+
+LRM-15            RA     5  1/m   6   1-7   8-14 15-21      3      7
+
+Ammo (LRM) 24     RT                                        3      3
+
+CASE              RT                                        1     .5
+
+Anti-Missile Sys   H     1                                  1     .5
+
+Ammo (AMS) 36     LT                                        3      3
+
+CASE              LT                                        1     .5
+
+ER Large Laser    LA    12    8       1-7   8-14 15-19      2      5
+
+Sm Laser          CT     1    3        1     2     3        1     .5
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Act
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Act
+
+   4 Hand Actuator            4 Anti-Missile Sys    4 Hand Actuator
+
+   5                          5 Sensors             5
+
+   6                          6 Life Support        6
+
+
+
+   1                                                1
+
+   2 ER Large Laser                                 2
+
+2  3  "   "     "                                2  3 LRM-15
+
+   4                                                4  "   "
+
+   5                                                5  "   "
+
+   6                                                6
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 XL ENG                   1 Engine              1 XL ENG
+
+   2  "  "                    2 Engine              2  "  "
+
+   3  "  "                    3 Engine              3  "  "
+
+1  4 Ammo (AMS) 12         1  4 Gyro             1  4 Ammo (LRM) 8
+
+   5 Ammo (AMS) 12            5 Gyro                5 Ammo (LRM) 8
+
+   6 Ammo (AMS) 12            6 Gyro                6 Ammo (LRM) 8
+
+
+
+   1 C3 Computer              1 Gyro                1 C3 Computer
+
+   2  "    "                  2 Engine              2  "    "
+
+2  3  "    "               2  3 Engine           2  3  "    "
+
+   4  "    "                  4 Engine              4  "    "
+
+   5  "    "                  5 Sm Laser            5  "    "
+
+   6 CASE                     6                     6 CASE
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Act
+
+   3 Lower Leg Actuator                             3 Lower Leg Act
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5                                                5
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Built as part of the Integrated Company Concept (ICC) by the
+
+Draconis Combine with material assistance from the Federated
+
+Commonwealth the KNG-4CC Kanga, along with the KNG-3RG and -5LC,
+
+forms the basis for the ICC.  The KNG-4CC, with its 2 C3 Master
+
+Computers, is to be used by the ICC Company Commander to coordinate
+
+the activities of his Company.
+
+
+
+Armed with a Shigunga LRM-15 Rack and the excellant RAMTech 1200X ER
+
+Large Laser the KNG-4CC is well enough armed to take care of itself
+
+and give some support where needed.  Although it mounts only a
+
+single Defiance B3S Small Laser as a secondary weapon its good armor
+
+and mobility should be able to keep it out of trouble until
+
+reinforcements arrive.  The KNG-4CC also mounts a MainFire Point
+
+Defence Anti-Missile System to reduce the effectiveness of enemy
+
+counter-battery fire.
+
+
+
+An ICC Company would normally consist of 3 ROO-1C's, 3 KNG-3RG's, 2
+
+KNG-5LC's, 1 KNG-4CC, and 3 LON-3A's.  Lance composition is left up
+
+to the Company Commander.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

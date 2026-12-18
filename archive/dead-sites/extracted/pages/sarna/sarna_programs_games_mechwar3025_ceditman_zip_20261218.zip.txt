@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar3025/ceditman.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar3025_ceditman_zip_20261218.zip
+TITLE: ceditman.zip
+
+ZIP archive with 1 entries:
+  ceditman.txt (1625 bytes)
+
+--- Preview: ceditman.txt ---
+CONFLICT EDIT ver.008
+
+1.1 What is it?
+1.2 How do I use it?
+1.3 What comes with it?
+2.1 Controls
+
+  What is it?
+  A quick, simple GUIed way to create missions for
+MechWar 3025.
+
+  How do I use it?
+  UnZip it to your MechWar3025 directory (or whatever
+you called it). 
+
+  Help is available by pressing F1, it should be
+fairly intuitive.
+
+  *Note : by saving (F5) you overwrite the old mission
+          file (Mission.dat)
+          If you want to save Mission.dat you can copy it
+          to a .SCN file in the SCEN (Scenarios) directory
+
+  What comes with it?
+
+  CEDIT.EXE - Conflict Editor program
+
+  CEDITMAN.TXT - This File
+
+  Check juton0.tripod.com for updates, you can also
+email juton@webave.com with any questions.
+
+
+2.1 Controls :
+    [ESC] Quit
+    [F1] Help
+    [F4] New Battle
+    [F5] Save Battle
+    [F6] Set Number of Maps
+    [F7] New Map
+    [1,3,5,7] Add mechs 1,2,3,4 for side 1
+    [2,4,6,8] Add mechs 1,2,3,4 for side 2
+    [Enter] Brings up menu to add units 1..32
+    [TAB] Change the current unit type to add
+    [DEL] Delete Mech
+    [A]   Choose Mech Control (AI/PLAYER)
+    [E]   Edit Mech Sprite / Pilot    
+
+
+    Setting Maps in multimap games :
+    The map is centred will be shown beside the X/Y, when you press F7
+    that is the map that will be changed.
+
+    Map Positions :
+
+    1 Map  - [1]
+    2 Maps - [1][2]
+    3 Maps - [1]
+             [2]
+             [3]
+    4 Maps - [1][3]
+             [2][4]
+    16 Maps- [ 1][ 5][ 9][13]
+             [ 2][ 6][10][14]
+             [ 3][ 7][11][15]
+             [ 4][ 8][12][16]
+

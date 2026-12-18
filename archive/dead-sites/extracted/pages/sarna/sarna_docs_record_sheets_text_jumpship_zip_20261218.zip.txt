@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/jumpship.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_jumpship_zip_20261218.zip
+TITLE: jumpship.zip
+
+ZIP archive with 1 entries:
+  jumpship.txt (3331 bytes)
+
+--- Preview: jumpship.txt ---
+Jumpship Record Sheet                                            Nose
+Type__________________                                 | |Com.  /--|--\ Com.
+Name__________________                                 |A|L. S.| \ */  |R. S.
+Thrust________________                                 | |     |  \/   |
+Overthrust____________                                 |R|      \__|__/
+Structeral Int._______                                 | |Cargo |  |  |Cargo
+o o o o o o o o o o                                    |M|Left  |  |  |Right
+o o o o o o o o o o                                    | |      |  |  |
+o o o o o o o o o o                  Weapons           |O|     /|__|__|\
+o o o o o o o o o o               Nose                 | |    / /\Eng/\ \
+Heat Sinks____________            Fire Factor___       |R|   /_/  |_|  \_\
+o o o o o o o o o o               ______________       -----------------------
+o o o o o o o o o o               ______________   
+o o o o o o o o o o               ______________
+o o o o o o o o o o               ______________
+o o o o o o o o o o               ______________
+o o o o o o o o o o Command Left                Command Right         
+o o o o o o o o o o Fire Factor___              Fire Factor___
+o o o o o o o o o o ______________              ______________
+                    ______________              ______________ 
+Cargo Left          ______________     Aft      ______________ Cargo Right 
+Fire Factor___      __________________________________________ Fire Factor___
+______________ Engine Left        ______________Engine Right   ______________
+______________ Fire Factor___     ______________Fire Factor___ ______________
+______________ ______________     ____________________________ ______________
+______________ ______________         Armor     ______________ ______________
+               ______________         Nose      ______________
+                               oooooooooooooooooooo
+                               oooooooooooooooooooo
+         Command Left          oooooooooooooooooooo         Command Right 
+     oooooooooooooooooooo      oooooooooooooooooooo      oooooooooooooooooooo
+     oooooooooooooooooooo      oooooooooooooooooooo      oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     Cargo Left                                          Cargo Right
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+                                    Engine              
+                               oooooooooooooooooooo     
+                               oooooooooooooooooooo     
+                               oooooooooooooooooooo    
+                               oooooooooooooooooooo    
+                               oooooooooooooooooooo
+
+                               
+

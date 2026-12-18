@@ -1,0 +1,149 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/mwda/faction_rosters.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_mwda_faction_rosters_pdf_20261218.pdf
+TITLE: faction_rosters.pdf
+
+BANNSON'S RAIDERS
+
+FIGURE                       RANK     POINT COST
+Agro Mech                    Green           62
+Agro Mech MOD                Veteran         84
+Condor Tank                  Green           37
+Construction Mech            Veteran         81
+Construction Mech MOD        Elite           87
+DI Schmitt Tank              Green           84
+Fox Armored Car              Elite           21
+JES Missle Carrier           Veteran         38
+JI100 Recovery Vehicle       Elite           22
+M1 Marksman Tank             Green           78
+Meghann Tenclay (Catapult)   Unique         193
+Peasant Company              Green            4
+Pyro Peterson (Firestarter)  Unique         120
+Standard Foot                Green            7
+
+
+DRAGON'S FURY
+
+FIGURE                  RANK     POINT COST
+AgroMech                Veteran         69
+Black Hawk              Veteran        156
+Centurion               Elite          153
+Clan Battle Armor       Green           14
+Condor Tank             Veteran         39
+DI Schmidt Tank         Elite           94
+Erin Johnson (Jupiter)  Unique         289
+Forestry Mech           Veteran         93
+Forestry Mech MOD       Green          100
+Gnome Battle Armor      Elite           20
+JES Missle Carrier      Green           35
+JES II Missle Carrier   Veteran         76
+M1 Marksman Tank        Elite           90
+Miguel V (Pack Hunter)  Unique         121
+MIT23 M.A.S.H. Vehicle  Green           19
+Peasant Company         Elite            6
+Purifier Battle Armor   Veteran         14
+Scimitar MKII           Veteran         26
+Shandra Scout Vehicle   Elite           21
+Spider                  Green           93
+Standard Foot           Veteran         10
+W1 Ranger               Veteran         21
+
+
+HIGHLANDERS
+
+FIGURE                       RANK     POINT COST
+BE701 Joust Tank             Veteran         41
+Caden Senn (Ryoken II)       Unique         191
+Centurion                    Green          139
+Construction Mech MOD        Veteran         77
+DI Schmidt Tank              Veteran         89
+Fox Armored Car              Veteran         19
+Gnome Battle Armor           Green           18
+Hauberk Battle Armor         Elite           27
+Hoverbike Squad              Veteran         14
+JES Missle Carrier           Elite           41
+JI100 Recovery Vehicle       Veteran         19
+Koshi                        Green           98
+Leena Cochrane (Hatchetman)  Unique         136
+M1 Marksman Tank             Veteran         84
+Mining Mech                  Veteran         80
+Mining Mech MOD              Elite           82
+Mobile HQ                    Veteran         25
+Peasant Company              Veteran          5
+Purifier Battle Armor        Elite           15
+SM1 Tank Destroyer           Green           36
+Spider                       Veteran         95
+W1 Ranger                    Green           19
+
+
+SPIRIT CATS
+
+FIGURE                     RANK     POINT COST
+Agro Mech MOD              Green           76
+BE701 Joust Tank           Green           39
+Behemoth II Tank           Green           90
+Black Hawk                 Green          147
+Clan Battle Armor          Elite           17
+Demon Medium Tank          Elite           41
+Forestry Mech MOD          Elite          107
+Hoverbike Squad            Green           13
+Janis Nova Cat (Arbalest)  Unique         122
+JI100 Recovery Vehicle     Green           16
+Koshi                      Veteran        109
+Mining Mech MOD            Veteran         75
+Mobile HQ                  Elite           26
+Scimitar MKII              Green           24
+
+
+STEEL WOLVES
+
+FIGURE                            RANK     POINT COST
+Behemoth II Tank                  Elite          101
+Black Hawk                        Elite          160
+Cavalier Battle Armor             Veteran         16
+Cavalier Battle Armor             Green           14
+Clan Battle Armor                 Veteran         15
+Condor Tank                       Elite           37
+Construction Mech                 Green           67
+Construction Mech MOD             Green           71
+Demon Medium Tank                 Green           31
+Forestry Mech                     Green           80
+Forestry Mech MOD                 Veteran        104
+Fox Armored Car                   Green           18
+Hauberk Battle Armor              Veteran         24
+JES II Missle Carrier             Elite           80
+Kendrick Fetladral (Mad Cat III)  Unique         129
+Koshi                             Elite          116
+Kriya Wolf (Tundra Wolf)          Unique         206
+MIT23 M.A.S.H. Vehicle            Veteran         20
+Scimitar MKII                     Elite           27
+Shandra Scout Vehicle             Green           15
+SM1 Tank Destroyer                Veteran         40
+Standard Foot                     Elite           13
+
+
+SWORDSWORN
+
+FIGURE                          RANK     POINT COST
+Agro Mech MOD                   Elite           87
+BE701 Joust Tank                Elite           42
+Behemoth II Tank                Veteran         96
+Cavalier Battle Armor           Elite           17
+Centurion                       Veteran        146
+Demon Medium Tank               Veteran         36
+Dereck Hasbani (Atlas)          Unique         286
+Fetanet Eryaman (Panther)       Unique          97
+Gnome Battle Armor              Veteran         19
+Hauberk Battle Armor            Green           21
+Hoverbike Squad                 Elite           15
+Jaqueline Tadaka (Legionnaire)  Unique         124
+JES II Missle Carrier           Green           74
+Mining Mech                     Green           66
+Mining Mech MOD                 Green           66
+MIT23 M.A.S.H. Vehicle          Elite           21
+Mobile HQ                       Green           24
+Purifier Battle Armor           Green           13
+Shandra Scout Vehicle           Veteran         17
+SM1 Tank Destroyer              Elite           43
+Spider                          Elite           97
+W1 Ranger                       Elite           23

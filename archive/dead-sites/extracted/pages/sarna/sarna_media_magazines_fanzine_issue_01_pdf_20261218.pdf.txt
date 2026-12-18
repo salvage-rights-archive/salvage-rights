@@ -1,0 +1,1616 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/fanzine_issue_01.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_fanzine_issue_01_pdf_20261218.pdf
+TITLE: fanzine_issue_01.pdf
+
+fanzine                                                            NUM 1
+
+ POR Y PARA JUGADORES
+
+NOTICIAS
+ESCENARIOS
+REGLAS
+ARMAMENTO
+Y MUCHO M�S
+
+                                                                 1
+
+
+ Secciones:
+
+  - Editorial
+  - Noticias del Universo
+  - Preview
+  - El Hangar
+  - Escuela Militar de Cerignola
+  - Conociendo a...
+  - Hobby
+  - Cierre
+
+                       EDITORIAL
+
+Saludos estimado lector. Lo que tienes ante tus ojos pretende ser un fanzine de tirada
+habitual (trimestral o cuatrimestral, depende de la acogida) sobre el universo que nos
+apasiona y nos une. Entre estas p�ginas podr�s encontrar desde historia y trasfondo del
+universo de battletech, tanto canon como fanmade, hasta reportajes sobre las �ltimas
+novedades publicadas por Catalyst Game Labs.
+En Noticias del Universo podr�s leer una breve cronolog�a y enterarte de lo que ocurre
+en la Esfera Interior en una �poca determinada, permitiendo a�adir algo m�s de trasfon-
+do a tus partidas o simplemente disfrutar de algo de lectura cuando vayas... . A donde
+t� quieras.
+La secci�n Preview desgranado las �ltimas novedades salidas al mercado desde el pun-
+to de vista de los fans, para que tengas una idea m�s precisa de que es lo que puedes
+encontrar en un producto y si merece o no la pena invertir tu dinero en �l.
+La Escuela Militar de Cerignola abordar� las reglas del juego, desde las m�s b�sicas
+hasta algunas m�s elaboradas, e incluiremos, siempre que sea posible, escenarios para
+que puedas reproducirlos con tu grupo de juego habitual.
+En el Hangar podr�s conocer los Battlemech m�s ic�nicos del juego, sus variantes y las
+piezas de equipo m�s comunes del juego, en que momento usarlos y sus puntos m�s
+fuertes.
+En la secci�n de Hobby hablaremos de lo relacionado con nuestro juego favorito, des-
+
+                                                         2
+
+
+de t�cnicas de pintura hasta modelismo, pasando por convenciones, torneos, p�ginas
+web...Con reportajes hechos por aficionados como t�, explic�ndonos sus trucos y mos-
+trando su talento.
+Conociendo a... Pretende acercarnos a esos aficionados, empresas y particulares que
+han hecho de este Hobby su pasi�n, y que forman parte, de una u otra manera de la
+comunidad internacional de battletech.
+Ahora que sab�is que pod�is encontrar dentro de sus p�ginas, dejadme que hable un
+poco m�s de este proyecto.
+Este proyecto no es una idea de BTRH, ni del Foro Punto Nadir, ni de los m�ltiples gru-
+pos de Facebook o clubes de rol. Este proyecto esta hecho por fans y para fans, y como
+tal, eres libre de colaborar con nosotros cuando quieras. Es gratuito, y probablemente,
+su difusi�n sea limitada, no esperes enriquecerte materialmente.
+La idea original no es s�lo mantenernos al d�a de las novedades, o ayudar a facilitar
+la jugabilidad y el conocimiento de las reglas o el trasfondo, tanto a nuevos jugado-
+res como a otros no tan nuevos. Tambi�n es llenar ese vac�o del que adolece nuestra
+comunidad desde hace m�s de dos d�cadas, la falta de productos en nuestra lengua.
+Quiz� no lleguen nunca a ser parte de la historia oficial del Universo de Battletech, pero
+esperamos que lleguen a ser tan importantes y relevantes en nuestra comunidad, la
+hispanohablante, como los productos oficiales.
+Permitidme que haga una aclaraci�n, Catalyst Game Labs da su benepl�cito a la crea-
+ci�n y difusi�n de productos fanmade siempre y cuando no haya lucro econ�mico, por
+tanto, en ning�n momento estamos cometiendo ninguna irregularidad. �Por qu� digo
+esto? Por que si quieres colaborar con esta publicaci�n (enviando tus trabajos a los co-
+rreos que aparecen m�s adelante), antes deber�n pasar el filtro de la Editorial.
+Por �ltimo, aqu� ten�is el correo en el que pod�is dejar vuestros art�culos y reportajes.
+Fanzineeditorial@gmail.com.
+
+Este n�mero ha sido posible gracias a (esperamos ver vuestros nombres en los siguien-
+tes):
+
+         Lu�s "De Lezo"
+         Rub�n "Alter Ego"
+Ilustraci�n de portada William Richardson, www.wilrichardson.com
+
+Classic BattleTech, BattleTech, 'Mech, BattleMech and MechWarrior and all associated logos
+are copyright and/or registered trademarks of The Topps Company, Inc in the United States and
+other countries. Catalyst Game Labs is a trademark of InMediaRes Productions, LLC. All Battle-
+Tech characters and character names, and the distinctive likenesses thereof, are trademarks of
+The Topps Company, Inc. Use of The Topps Company's trademarks and copyrighted materials
+should not be construed as a challenge to those trademarks or copyrights.
+
+                                                          3
+
+
+             NOTICIAS DEL UNIVERSO
+
+Para este primer art�culo de Noticias del Universo hemos cre�do conveniente que m�s que
+centrarnos en un solo hecho ser�a m�s interesante y �til hacer un r�pido recorrido cronol�gico
+desde el comienzo del siglo XXXI hasta mediados del mismo, justo coincidiendo con el tras-
+fondo hist�rico que se inicia con el esperado Kickstarter.
+
+3000:                                              ques en las regiones de la Mancomunidad
+                                                   de Lira y el Condominio Draconis. La inten-
+-Aunque el nivel de beligerancia a descen-         ci�n no es otra que aumentar la tensi�n y lo-
+dido dr�sticamente en la Esfera Interior en        grar un recrudecimiento de las hostilidades
+los �ltimos a�os, el nuevo milenio comien-         entre ambos reinos.
+za con dos grandes batallas. La Duod�cima
+Batalla por Hesperus II enfrent� a la Manco-       3002:
+munidad de Lira, defendiendo nuevamente
+uno de sus recursos industriales m�s im-           -Aprovechando la err�nea estrategia de
+portantes, frente a sus archienemigos del          Debilidades Concentradas de la Manco-
+Condominio Draconis. Aunque los liranos            munidad de Lira (b�sicamente, dejar sin
+se apa�aron para repeler el ataque su mala         protecci�n varios planetas fronterizos, con-
+gesti�n y trato, hizo que una de las unidades      centrando las defensas en puntos muy con-
+mercenarias m�s afamadas y reputadas, la           cretos) la Liga de Mundos Libres comienza
+Caballer�a Ligera de Eridani, cambiara de          una ofensiva en planetas como Loric y So-
+patr�n en los meses posteriores.                   laris VII. Sin embargo, las propias divisiones
+                                                   y enfrentamientos en el seno de las Fuerzas
+-Si bien Hesperus pudo repeler el asalto y         Armadas de la Liga convierten la ofensiva
+continuar con su producci�n armament�sti-          en un fracaso. Willis Crawford, amigo intimo
+ca, Kalidasa, en la Liga de Mundos Libres,         de Anton Marik, es juzgado por el fracaso de
+no tuvo tanta suerte, aunque los da�os fue-        la ofensiva en Solaris y condenado a muer-
+ron escasos, la producci�n de Kali Yama fue        te. �sta fue la primera ejecuci�n por un fra-
+totalmente saqueada por, supuestamente,            caso militar en m�s de cien a�os, y cre� una
+asaltantes pertenecientes a la Federaci�n          profunda separaci�n entre ambos herma-
+de Soles.                                          nos. Para Anton, la ejecuci�n de su amigo
+                                                   por parte de Janos Marik, fue solo una ma-
+-Por otra parte, la Orden de Comstar em-           niobra para salvar su puesto como Capit�n
+prendi� un ambicioso proyecto de expansi�n         General de la Liga de Mundos Libres.
+y reclutamiento en las regiones de la perife-
+ria. El alto n�mero de nuevos reclutas logr�       3004:
+mejorar la imagen y las inversiones de la Or-
+den, no solo en los estados de la Periferia        -Varias de las bandas Jolly Roger se rebelan
+y los planetas independientes, sino tambi�n        contra Comstar, llegando a asaltar varias
+en muchos de los planetas m�s lim�trofes y         estaciones GHP de la Orden en represalia
+apartados de los estados sucesores.                por la muerte de algunos lideres piratas. La
+                                                   Milicia de Comstar se enfrenta a dichas ban-
+3001:                                              das y aunque consigue derrotarlas en un
+                                                   planeta no registrado, el n�mero de bajas
+-Comstar emprende el que seria conocido            sufridas es alarmante. �ste ser�a el primer
+como Esc�ndalo Jolly Roger. Tras equipar           enfrentamiento oficial de la rama armada de
+y sufragar varias bandas piratas y corsarias       la Orden.
+en la periferia, comienza a suministrar infor-
+maci�n a las mismas y coordinar sus ata-
+
+                                                4
+
+
+-Hohiro Kurita es asesinado por uno de sus        3008:
+guardias personales. Takashi Kurita es nom-
+brado Coordinador del Condominio Draco-           -Comienza la Batalla de Nueva Arag�n. M�s
+nis.                                              de una veintena de regimientos tomar�n
+                                                  parte, entre ellos, los Dragones de Wolf por
+3005:                                             un lado y los Ranger de Waco por el otro,
+                                                  dando origen a la m�tica rivalidad y ansia de
+-Los Dragones de Wolf, una unidad hasta           venganza de estos �ltimos al morir el hijo de
+ese momento desconocida, entran al servi-         su comandante aplastado por un mech de
+cio de la Federaci�n de Soles tras presen-        los Dragones de Wolf.
+tarse con cinco regimientos de battlemech,
+veh�culos de combate, naves de descenso           3010:
+y de salto suficientes y en perfecto estado
+de funcionamiento en la �rbita de Delos IV.       -Los Dragones de Wolf entran al servicio
+                                                  con la Confederaci�n de Capela.
+-La Heredera del Arcontado Lirano, Katrina        -Muere Arthur Luvon, marido de Katrina
+Steiner, desaparece en el planeta Poulsbo         Steiner.
+tras frustrar un intento de asesinato sobre       -Fundaci�n de los Demonios de Kell.
+su persona.
+                                                  3013:
+3006:
+                                                  -El Pr�ncipe Ian Davion muere en la Batalla
+-La Mancomunidad de Lira sufre numerosas          del Mundo de Mallory a manos de Yorinaga
+incursiones debido al nefasto gobierno y es-      Kurita. Los Demonios de Kell se enfrentaron
+trategia de Alessandro Steiner. Para finales      a �l para evitar que el cuerpo del pr�ncipe
+de a�o, Katrina Steiner volver� a reaparecer,     ca�do fuera capturado, dando lugar al m�ti-
+cuestionando el liderazgo de su t�o y recla-      co enfrentamiento entre Yorinaga y Morgan
+mando el gobierno de la Mancomunidad.             Kell. Ambos mechwarrior quedar�an trauma-
+                                                  tizados tras su enfrentamiento, exili�ndose
+-Juli�n Tiepolo es nombrado nuevo Primus          ambos, por distintos motivos, en sendos
+de Comstar.                                       monasterios. Los Demonios de Kell reduci-
+                                                  r�an su tama�o de regimiento a batall�n con
+-Los Dragones de Wolf comienzan su con-           la partida de su Coronel.
+trato enfrent�ndose en numerosas ocasio-
+nes a la Brigada Acorazada de MacArron,           -Hanse Davion es nombrado Pr�ncipe de la
+una unidad mercenaria al servicio de la           Federaci�n de Soles.
+Confederaci�n Capelense. Su rivalidad ser�
+legendaria. La Brigada ser�a uno de los po-       3014:
+cos rivales dignos de la Confederaci�n. La
+mayor�a de las unidades que se enfrenta-          -Anton Marik se revela contra su hermano,
+r�an a estos reci�n llegados acabar�an de-        comenzando la Guerra Civil Marik. Apoyado
+rrotados.                                         por los Dragones de Wolf y otras unidades
+                                                  mercenarias, la rebeli�n que esperaba con-
+3007:                                             tra su hermano no llega a producirse, dando
+                                                  se m�s por la neutralidad que por el parti-
+-Fundaci�n de los Irregulares de Snord.           dismo en los diversos ducados, principados
+Una compa��a vinculada a los Dragones de          y pactos que conforman la Liga de Mundos
+Wolf, con un especial inter�s por las anti-       Libres. La amenaza de la mancomunidad de
+g�edades.                                         Lira o de las incursiones de las naciones pe-
+                                                  rif�ricas es usada como excusa para evitar
+-Katrina Steiner es nombrada Arcontesa de         tomar parte en el conflicto.
+la Mancomunidad de Lira.
+
+                                               5
+
+
+3015:                                             mienza su infame incursi�n de castigo de
+                                                  dos a�os que ser�a conocida como la Lar-
+-Tras filtrarse que Anton Marik esta sien-        ga Marcha. Varios planetas ser�n atacados,
+do poyado por Maximilian Liao, su revuel-         destruyendo varios regimientos y causando
+ta pierde apoyos. Tras intentar obligar a         graves p�rdidas materiales y monetarias en
+los Dragones de Wolf a aceptar su mando           la Marca Capelense.
+secuestrando y ejecutando a parte de sus
+dependientes, la revuelta finaliza cuando los     -Se firman los Acuerdos de la Mancomuni-
+mercenarios ejecutan al l�der golpista y a lo     dad Federada y su contrapartida del Con-
+que quedaba de sus seguidores.                    cordato de Kapteyn.
+
+-La Compa��a Lindon es fundada con los            3023:
+supervivientes de una unidad traicionada
+por el Condominio Draconis.                       -Los Dragones de Wolf entran al servicio del
+                                                  Condominio Draconis.
+-Comienza la construcci�n del Instituto de
+Ciencias de Nueva Avalon.                         3024:
+
+3016:                                             -Los Comandos de Carlyle son destruidos
+                                                  en Trellwan, renaciendo como la Legi�n de
+-Los Dragones de Wolf comienzan su con-           la Muerte Gris (o de Gray).
+trato con la Liga de Mundos Libres.
+                                                  -Se celebran en New Earth los Primeros
+3019:                                             Juegos de la Alianza. Una serie de ejerci-
+                                                  cios militares entre las fuerzas armadas de
+-La D�cimo Tercera Batalla por Hesperus           la Mancomunidad de Lira y la Federaci�n de
+enfrenta a los Dragones de Wolf con los           Soles.
+Centauros de Hansen, entre otros. El rendi-
+miento de los primeros impresiona a Katrina       3025:
+Steiner, que formaliza un contrato con Jai-
+me Wolf y su unidad.                              -El canciller Maximiliam Liao de la Confede-
+                                                  raci�n de Capela pone en marcha la Opera-
+3020:                                             ci�n Doppleganger, un complot para sustituir
+                                                  al Pr�ncipe Hanse Davion por un doble. Sin
+-Tras varios a�os como planeta disputado,         embargo, el plan fracasa en ultima estancia
+la Mancomunidad de Lira organiza una gran         por la intervenci�n e insistencia de Ardan
+fuerza mercenaria para liberar Alexandr�a.        Sortek, amigo de la infancia del Pr�ncipe.
+Aunque las fuerzas del Condominio son ex-
+pulsadas, varios incidentes empa�an la vic-       -Comienza la Batalla de Galtor. Lo que em-
+toria.                                            pieza siendo una estratagema acaba con-
+                                                  virti�ndose en una "picadora de carne" por
+-Katrina Steiner hace un llamamiento a la         la posesi�n de varios recursos de perditec-
+paz a los lideres de las grandes casas. Solo      nica.
+Hanse Davion acepta, comenzando una se-
+rie de reuniones diplom�ticas que culmina-        -Finaliza la Tercera Guerra de Sucesi�n.
+r�an con el matrimonio concertado entre le
+Pr�ncipe de la Federaci�n de Soles y la He-       -Comstar publica el Manual de Referencia
+redera del Arcontado de la Mancomunidad           T�cnica: 3025.
+de Lira.
+                                                  3026:
+3022:
+                                                  -Tiene lugar la Operaci�n Galahad. Una
+-La Brigada Acorazada de MacArron co-             evoluci�n de los Juegos de la Alianza, don-
+                                                  de los ejercicios y maniobras abarcan varios
+                                                  planetas y sistemas. La Operaci�n Galahad
+
+                                               6
+
+
+solo involucra unidades de la Federaci�n de        escalada de tensi�n, que les obligan a refu-
+Soles. Agentes diplom�ticos informan a los         giarse en sus propias dependencias y llevar
+estados vecinos de la realizaci�n de los mis-      a cabo una operaci�n de evacuaci�n de sus
+mos para evitar malentendidos.                     familias. El enfrentamiento es inevitable, y
+                                                   los Dragones deben luchar para abandonar
+-La Ryuken, una unidad creada por el Con-          el Condominio, enfrent�ndose a sus pupilos
+dominio Draconis e instruida por los Drago-        de la Ryuken en el planeta Misery.
+nes de Wolf, alcanza su tama�o m�ximo de
+cinco regimientos.                                 -La Legi�n de la Muerte Gris haya un viejo
+                                                   deposito inform�tico de la Liga Estelar en el
+3027:                                              planeta Helm. Tras combatir por su super-
+                                                   vivencia, har�n llegar una copia del mismo
+-Justin Xiang Allard es juzgado por traici�n       a todos los estados sucesores, permitiendo
+tras un incidente meses atr�s en Kittery, y        en los a�os sucesivos un resurgimiento tec-
+obligado a abandonar la Federaci�n de So-          nol�gico en todos los �mbitos.
+les. Acaba exili�ndose en Solaris VII.
+                                                   -Hanse Davion y Melissa Steiner contraen
+-Se repiten los ejercicios de la Operaci�n         matrimonio en la Tierra con todos los gran-
+Galahad. La Mancomunidad de Lira lleva a           des dirigentes como testigos.
+cabo su versi�n de los mismos (Operaci�n
+Thor)                                              -Comienza la Cuarta Guerra de Sucesi�n
+                                                   coincidiendo con el enlace matrimonial.
+-Incidente de la Silver Eagle. La nave de
+descenso en la que viajaba una delegaci�n          3029:
+diplom�tica de la Mancomunidad de Lira
+rumbo a la Federaci�n de Soles es secues-          -Morgan Kell y Yorinaga Kurita vuelven a
+trada. Extraoficialmente, se filtra que en di-     enfrentarse. Tras ser nuevamente derrotado
+cha nave viajaba la heredera del arconta-          por el mercenario, Yorinaga cometer� se-
+do. Los Demonios de Kell se enfrentan a la         ppuku.
+Genyosha durante la operaci�n de rescate.
+Yorinaga Kurita mata a Patrick Kell.               -Tras numerosas derrotas, la Confederaci�n
+                                                   de Capela comienza a desmoronarse. Se
+-Tras conocer que Yorinaga ha abandonado           independizan los estados del Pacto de Saint
+su retiro y el fallecimiento de su hermano a       Ives y la Republica Libre de Tikonov.
+manos de �ste, Morgan Kell retorna de su
+exilio. Los Demonios de Kell vuelven a ex-         -El Condominio Draconis evita mayores p�r-
+pandir sus fuerzas hasta alcanzar el tama�o        didas gracias al liderazgo de Theodore Ku-
+regimiento.                                        rita, heredero del Condominio. El Coordina-
+                                                   dor lo acabar� nombrando Gunjin no Kanrei
+-Se comunica oficialmente el enlace entre          (Delegado de Asuntos Militares) dada la
+el pr�ncipe de la Federaci�n de Soles y la         popularidad y la lealtad que obtendr� de
+heredera del Arcontado. Todos los grandes          muchas unidades y su enfoque filos�fico y
+dirigentes y dignatarios de la esfera interior     militar.
+son invitados a la celebraci�n, que tendr�
+lugar unos meses despu�s.                          3030:
+
+3028:                                              -Finaliza la Cuarta Guerra de Sucesi�n. La
+                                                   Confederaci�n de Capela es, con diferen-
+-Debido a la ambici�n de varios se�ores de         cia, la mayor perjudicada del conflicto. Maxi-
+la Guerra del Condominio Draconis, los Dra-        miliam Liao acaba perdiendo la cordura y es
+gones de Wolf finalizan su contrato con una        sucedido por su inestable hija Romano, des-
+
+                                                7
+
+
+pu�s de que la mayor de sus hijas, Candan-       aliados te�ricos.
+ce, secesionase el Pacto de Saint Ives y su
+hijo Tormana fuera capturado por las tropas      -Primera Rebeli�n de Skye. Tropas Fede-
+de la Federaci�n de Soles.                       rales causan centenares de muertos repri-
+                                                 miendo las protestas. Ryan Steiner, l�der del
+-La Republica libre de Tikonov es anexiona-      movimiento separatista de Skye negocia la
+da por la Federaci�n de Soles, creando la        finalizaci�n de las revueltas.
+Marca de Sarna.
+                                                 3035:
+-El Ducado de Andurien se independiza de         -Janos Marik muere en un atentado y Tho-
+la Liga de Mundos Libres, debido a su extra-     mas resulta malherido. La autor�a del mis-
+�a alianza con sus enemigos tradicionales        mo recae en los secesionistas de Andurien.
+y ante la incompetencia de Janos Marik du-       Duncan Marik es elegido Capit�n General,
+rante el conflicto.                              recrudeciendo el conflicto.
+
+3031:                                            3037:
+                                                 -Duncan Marik muere en Xanthe III com-
+-El Ducado de Andurien y la Magistratura de      batiendo a los secesionistas de Andurien.
+Canopus se al�an para invadir lo que queda       Thomas Marik toma el control de la Liga de
+de la Confederaci�n de Capela. Aunque ob-        Mundos Libres implementando algunas re-
+tienen �xitos iniciales, el contraataque Ca-     formas.
+pelense es brutal y sangriento.
+
+-Janos Marik sufre un infarto. Thomas Marik
+act�a como regente tras abandonar tempo-
+ralmente el servicio en Comstar.
+
+3032:                                            3039:
+-Los Dragones de Wolf abren un Centro de
+Contrataci�n en Outreach, planeta otorgado       -La Mancomunidad de Lira y la Federaci�n
+por Hanse Davion a la unidad en pago a sus       de Soles emprenden una ofensiva contra
+servicios durante la Cuarta Guerra de Su-        el Condominio Draconis. Aunque el inicio
+cesi�n.                                          empieza con �xitos abrumadores para los
+                                                 atacantes, el Condominio sorprende des-
+3033:                                            plegando mech con tecnolog�a avanzada,
+-Theodore Kurita llega a un acuerdo con la       deteniendo los avances y haciendo peligrar
+Yakuza para la formaci�n de los Regimien-        las posesiones de la coalici�n. En solo unos
+tos Fantasma.                                    meses, se firma la paz.
+
+                                                 3040:
+
+3034:                                            -El Ducado de Andurien es finalmente ane-
+                                                 xionado por la Liga de Mundos Libres.
+-Tras largas negociaciones entre el Con-
+dominio Draconis, Comstar y el Movimien-         -Fallece Katrina Steiner, Arcontesa de la
+to Free Rasalhague, la republica Libre de        Mancomunidad de Lira.
+Rasalhague obtiene su independencia. Al-
+gunas unidades del Condominio se revelan         3041-3047:
+dando comienzo a la Guerra Ronin. Por pri-       -Comienza una �poca de desarrollo indus-
+mera vez en siglos, el Condominio Draconis,      trial y armament�stico mientras se van des-
+la Mancomunidad de Lira y la Federaci�n de       velando los secretos del N�cleo de Memoria
+Soles combaten a un enemigo com�n como           de Helm. Los conflictos vuelven a reducirse
+                                                 a peque�as escaramuzas fronterizas, y la
+
+                                              8
+
+
+mayor parte de la atenci�n militar de los es-     3048:
+tados sucesores se enfoca en sus fronteras
+perif�ricas, llevando a cabo, ocasionalmen-       -Se pierde el contacto con las estaciones
+te, alguna incursi�n en los estados perif�ri-     GHP de la Periferia Profunda. Comstar esta
+cos.                                              demasiado ocupada desplegando fuerzas
+                                                  de protecci�n en la esfera interior como
+                                                  para tomar medidas.
+
+(Fuente: Sarna.net)
+
+                                               9
+
+
+                          PREVIEW
+
+�Qu� trae ese nuevo manual? �Esa caja merece la pena? Esas peque�as inquietudes que
+nos surgen cuando o�mos que hay un nuevo producto en el mercado, trataremos de resolver-
+las en este apartado. Nuestros consumidores m�s empedernidos desentra�ar�n las noveda-
+des m�s llamativas y verter�n su opini�n sobre su contenido. Y en este primer ejemplar, las
+novedades son infinitas...as� que hemos seleccionado algunas de ellas.
+
+                                                             10
+
+
+TECHNICAL READOUT: GOLDEN CENTURY
+
+Uno de los primeros productos con los que han saciado nuestra ansia de conocimiento y de
+profundizar en el universo de Battletech siempre han sido los Technical Readout o Manuales
+de Referencia T�cnica en lengua Cervantina. Todos recordamos aquel primer Manual que
+Dise�os Orbitales tradujo a nuestra lengua, el Decano de todos, el 3025. Casi dos docenas
+m�s le siguieron, contando a aquellos que eran anecd�ticos (los Experimentales), los que
+inclu�an alguna nueva regla o tecnolog�a (desde el 2750 hasta el 3060, pasando por el 3057,
+exclusivo de material aeroespacial o el 3026 original, centrado en los veh�culos y el combate
+personal). Tambi�n surgieron algunos con un tono m�s jocoso, como el 1945 o el Fantasy Ro-
+yale. Y aunque Catalyst ha hecho algunas cosas buenas con la reedici�n de varios manuales
+desfasados, de un tiempo a esta parte, se est�n cubriendo de gloria con todo lo que publi-
+can nuevo. Si bien los tres que precedieron a �ste que nos ocupa (el Sucession Wars, Clan
+Invasion y Jihad, por orden tanto de aparici�n como cronol�gico) no eran m�s que un corta
+y pega de im�genes, con contadas excepciones, estad�sticas e historia, �ste �ltimo tiene la
+�nica salvedad de incluir alg�n dise�o nuevo (no m�s de un par), y mucho trasfondo de una
+�poca que apenas se hab�a explotado en el trasfondo del universo. Los a�os de bonanza y
+expansi�n de los clanes.
+
+Pero no nos llevemos a enga�os, las historias son peque�os relatos, leves pinceladas, pues
+no deja de ser un manual de referencia. Muchas de las estad�sticas que se describen son de
+supuestos mech predecesores de los Omnimech y prototipos, pero.... Las im�genes de los
+mismos vuelven a salir de manuales antiguos. Bien, acepto que sean versiones actualizadas
+a tecnolog�a de los clanes de mech de la Liga Estelar (que no es el caso de todos), pero reuti-
+lizar la misma imagen de hace dos d�cadas, como m�nimo, y que no se corresponde en nada
+con las estad�sticas de la m�quina, ni que decir con el trasfondo....
+
+Algunas de las cosas buenas, la inclusi�n de las fichas de los elementos mostrados en el
+manual, desde armaduras de combate hasta naves de guerra, la inclusi�n, finalmente, de
+modelos que han sido nombrados m�ltiples veces en el trasfondo pero que carec�an tanto de
+estad�sticas como de imagen oficial, y por supuesto, las horas de entretenimiento leyendo su
+contenido (pluralizo lo de horas, que traducirlo de la lengua de Shakespeare lleva su tiempo).
+
+Opini�n Personal: Sinceramente, desde hace tiempo, la pol�tica de Catalyst me tiene decep-
+cionado, y este manual no ha contribuido a cambiar este sentimiento. Aunque nuestra afici�n
+y juego se empe�en en decir que esta muerto algunos fanboys, posee dos recursos que ya
+quisieran otros juegos. Sarna.net y MechFactory. �Y eso que tiene que ver? Os preguntareis.
+Bueno, la comunidad yanki paga gustosa estos productos, y a nosotros, los hispanohablantes,
+que nos tienen olvidados, no nos sobra el dinero. Y no me gastar�a el m�o en un Manual como
+�ste cuando puedo enterarme de su contenido de manera gratuita en las paginas menciona-
+das anteriormente.
+
+RECOGNITION GUIDE: ILCLAN
+
+Un producto exclusivamente online, y lanzado justo con la campa�a del Kickstarter son los
+Recognition Guide:Ilclan. Antes de hablar del producto en s�, voy a transmitir lo que le ha pa-
+
+                                                             11
+
+
+recido a muchos nuevos fans... ��Qu� es esta...?.
+
+Si lo pensamos desde el punto de vista de una empresa, este producto es una jugada maestra
+al estilo revista espor�dica. No es la primera vez que CGL hace algo as�. Mientras se escrib�a
+y desarrollaba la Dark Age (la era previa a la que comienza a ra�z de este suplemento y mu-
+chos otros que se est�n publicando), vendieron por facciones los TRO (abreviatura de Techni-
+cal Readout) de 3145 y 3150, y despu�s, acabada la l�nea argumental, vendieron los mismos
+completos en pdf o en impresi�n bajo demanda. �Valido? Si. �Me gusta? No.
+
+Pero al menos, en aquellos d�as, aunque carentes de imaginaci�n (Varias versiones del Mad
+Cat, Vulture, Thor y Ryoken), las im�genes eran nuevas, las estad�sticas y el trasfondo entero.
+Vamos, un nuevo producto con todas sus letras. A�n no se hab�a optado por incluir las fichas
+en el manual, pero tampoco parec�a necesario, dado el gran volumen de material que inclu�a.
+
+Sin embargo, cualquier fan, nuevo o viejo, sab�a de que iba el producto.
+
+Ahora, en mitad de un Kickstarter centrado en una era muy caracter�stica del universo de Ba-
+ttletech, sacas este producto, anunci�ndoselo a todos los inversores del mismo... Y muchos
+de ellos son viejos jugadores que han vuelto o nuevos reclutas dispuestos a recorrer la esfera
+interior. Es decir, conocimiento de trasfondo, escaso. Que esta muy bien que retomes el hilo
+argumental y contin�es la historia, pero no mezclemos churras con merinas, que se me des-
+pista la academia.
+
+Dicho esto, que era m�s una opini�n personal que un an�lisis del producto, vamos a meternos
+en harina. Esta serie de suplementos suele incluir un mech nuevo de la era ilclan (3151 en
+adelante), y el resto son dos a cuatro mech desde la era de las guerras de sucesi�n hasta la
+susodicha nueva era, algunos modelos incluso profundizan m�s all�. La mayor�a son modelos
+que aparecer�n con el Kickstarter, pero ya digo, rara vez incluyen las estad�sticas de m�s de
+un quinteto. Algunas pinceladas de informaci�n tanto de estos como de otros mech caracter�s-
+ticos y notables.... Y las consabidas fichas.... Y en un alarde de generosidad y grandeza, aqu�
+se incluyen la mayor�a de variantes oficiales de los modelos en que se centra cada volumen.
+
+Ojo, nada de informaci�n relevante a la era Ilclan. Puesto que a�n se esta desarrollando como
+tal, pero si mucha informaci�n de pilotos notables, de batallas donde los modelos en cuesti�n
+tuvieron especial relevancia, aunque escueto.
+
+Opini�n Personal: Aunque en el producto que nos ocupa he dado m�s opini�n que an�lisis
+del mismo, no podr�a terminar sin decir que no es algo que sea necesario. Antes que llenar mi
+m�vil o mi disco duro con cada volumen que va apareciendo, ser�a m�s �til tener el producto
+finalizado. Evidentemente, es una forma de sufragar futuros gastos, pero al menos, el produc-
+to tiene algo m�s de cuidado y cari�o que, por ejemplo, el TRO descrito m�s arriba. Todas las
+im�genes son nuevas, e incluso se a�ade alg�n dato interesante. Desde luego, no gastar�a
+ni un euro en este producto, pero no me importar�a invertir en el producto final para tener mi
+propia copia en f�sico. Hoy por hoy, agradezco a mis fuentes que me suministran mi dosis de
+frikismo de manera altruista y gratuita.
+
+                                                             12
+
+
+MECHWARRIOR: DESTINY
+
+Antes de ganarme el estigma de "hater", voy a hablaros de algo que, en una primera impre-
+si�n, no termin� de convencerme. Battletech siempre ha tenido una peque�a espina clavada.
+La falta de un buen sistema de Rol.
+
+Soy de la firme opini�n que para jugar a Battletech juego a Classic, si voy a jugar a Rol, no
+quiero ver mech, porque el universo es tan basto y tan lleno de posibilidades que interpretar a
+un mechwarrior en una cabina es como ir a un buffet libre y comer solo croquetas de pollo. S�,
+quitan el hambre, pero te dejas muchas cosas por probar.
+
+Pudiendo interpretar a un agente ROM de Comstar, un contrabandista de la Hegemon�a Ma-
+riana o un comando de los DEST, �por qu� conformarte con un mechwarrior?.
+
+Pero la triste realidad es que los sistemas de juego (cinco con �ste �ltimo que nos ocupa),
+nunca han estado a la altura de las expectativas. Todos adolec�an de varios fallos, principal-
+mente en el combate personal (o eras muy fr�gil o eras un superh�roe inmortal...a pesar de
+ser el barrendero de cubierta). Los personajes no pod�an hacer grandes cosas, por lo limitado
+del sistema de habilidades, recurriendo a tiradas m�s azarosas de atributo.
+
+El tercer sistema, Classic Battletech RPG, no termin� de cuajar, a pesar de mejorar varios
+fallos anteriores.
+
+Y entonces surgi� A Time of War. La pen�ltima versi�n tiene dos fallos a mi parecer... la prime-
+ra, que esta ambientado en la Jihad, por lo que se han eliminado varias facciones, aunque so-
+lucionaron estos problemas en suplementos posteriores, incluyendo peque�os apartados de
+reglas donde jugar antes de dicho periodo o con facciones que no estaban en el libro b�sico.
+
+La segunda.... Hacer la ficha de un personaje lleva toda una tarde... Imaginaos si vuestra
+mesa esta compuesta por cuatro o cinco personas. S�, puedes jugar con personajes prege-
+nerados... Pero pierde su encanto. Afortunadamente, la comunidad de fans solucion� este
+problema con un generador de fichas en formato Excel, y la tarea se hace en poco m�s de
+una hora.
+
+El sistema es sencillo, tirada de 2d6 + bonos por habilidad, atributo y cualquier modificador
+que el DJ considere oportuno. Si superas la dificultad lo haces, si fallas, pues a sufrir las iras
+del destino. Un juego de rol al uso.
+
+Entonces �Por qu� sacar un nuevo sistema de rol?
+
+Sencillo.
+
+Pasta, todo se hace por ello, esta claro.
+
+Pero por una vez, no es un simple producto sacacuartos como los �ltimos a los que nos tienen
+acostumbrados.
+
+�Qu� cosas buenas tiene el Destiny? Primeramente, no se empantana en tediosas reglas de
+combate, como les suced�a a sus predecesores. El sistema es sencillo, para los combates
+con mech, tanto que hasta a mi me ha planteado la duda de, no solo usarlo para jugar, sino
+incluirlos en mis partidas, como para el combate entre personajes.
+
+Esta centrado m�s en la narraci�n, con uno de esos sistemas nuevos de otros juegos que
+tanta controversia han creado. Aunque para ser del todo sincero, no controlo mucho este mun-
+
+                                                             13
+
+
+do, pero el sistema del Destiny estar�a m�s cerca de los Pbta que de otros sistemas, aunque
+manteniendo algunas mec�nicas tradicionales de los sistemas anteriores.
+El Manual en s� esta editado buscando converger ambos mundos, estos son, los viejunos cas-
+carrabias como yo y las nuevas incorporaciones, y vaya, no lo hace del todo mal.
+Aunque hay varias maneras de interpretar el libro, desde usarlo lo m�s narrativo posible, al
+sistema m�s tradicional, da bastantes indicaciones y sugerencias para poder disfrutar de se-
+siones amenas tanto con jugadores veteranos como con noveles.
+La secci�n de material y equipo ha sido simplificada para que la historia no se atasque en
+c�lculos tediosos, primando m�s la acci�n y la interactuaci�n de los personajes que una larga
+tirada de dados y varios minutos calculando modificadores.
+Aunque el inicio del libro nos sumerge de lleno en la esfera interior del 3025, han tenido el
+detalle de incluir las reglas para poder avanzar en la cronolog�a e incluir personajes y equipo
+de eras m�s avanzadas, principalmente, era de los clanes y pre-Jihad.
+Con todo, en sus primeras p�ginas, dejan claro que el AToW sigue siendo un sistema en uso
+y que seguir�n produciendo suplementos para este sistema de juego.
+Opini�n Personal: Donde dije digo.... Si bien hace unos meses tiraba por tierra este producto
+en uno de los episodios de Long Tom, hoy por hoy reconozco que tengo inter�s por llevarlo a
+mesa. Creo que es un juego r�pido e interesante para narrar historias donde no tienes porque
+limitar a tus jugadores. De hecho, creo que esta pensado y enfocado, como alg�n que otro
+producto, para poder llevar a cabo campa�as, pues parece integrarse muy bien con juegos
+como Alpha Strike e incluso nuestro Classic.
+Si bien seguir� usando el AToW para dar profundidad a los personajes m�s importantes de
+futuros suplementos o m�dulos, veo una gran utilidad a este sistema para narrar aventuras
+de corte pol�tico, acci�n o incluso ambientadas en Solaris y permitir a mis jugadores que se
+jueguen el tipo en las Arenas del Mundo del Juego.
+�ste, no me importar�a tenerlo en f�sico, como tengo el AToW. Y no dej�is que la lengua de
+los descendientes de Shakespeare os eche para atr�s. Con San Google y las tecnolog�as
+disponibles, todo es posible.
+
+                                                             14
+
+
+                        EL HANGAR
+
+En esta secci�n, desentra�aremos las cualidades y caracter�sticas, as� como las variantes
+de algunos de los mech, cazas y veh�culos m�s famosos o comunes del juego. Sin embargo,
+para este primer n�mero hemos pensado hacer un repaso, as� como una explicaci�n (a nivel
+de reglas y construcci�n) de los materiales redescubiertos en el N�cleo de Memoria de Helm.
+Recuperado a principios de 3028 por la Legi�n de la Muerte Gris, aunque los datos tecnol�gi-
+cos almacenados abarcaban desde t�cnicas avanzadas agr�colas hasta avances medicinales,
+quiz� el descubrimiento que lo hizo famoso fue la recuperaci�n de la tecnolog�a armament�s-
+tica est�ndar de las fuerzas de defensa de la Liga Estelar, permitiendo que lo que otrora fuera
+recordado por los Estados Sucesores como algo avanzado y sin parang�n, se convirtiera en
+tecnolog�a cotidiana y de uso habitual en tan solo unas cuantas d�cadas.
+Sin embargo, una cosa es desentra�ar los secretos del N�cleo y otra muy distinta es llevarlos
+a producci�n. Tras el esfuerzo econ�mico y el desgaste producido por la Cuarta Guerra de
+Sucesi�n, la esfera interior se encontraba exhausta militar y econ�micamente hablando. Los
+primeros avances se produjeron en campos que facilitaron la recuperaci�n econ�mica, dejan-
+do el desarrollo militar en un segundo plano. Es por ello que, a comienzos de la invasi�n de
+los Clanes, estos materiales son dif�ciles de hallar en las unidades de la Esfera Interior, siendo
+muchos de ellos prototipos o pruebas de producci�n. Hist�ricamente hablando, solo Comstar
+y algunas unidades de �lite de los Estados Sucesores, usaron materiales como los que descri-
+biremos a continuaci�n durante los primeros meses de la Invasi�n, de manera habitual. Para
+los mandos militares y el combatiente medio de la esfera, a�n desconocen las maneras m�s
+eficaces de usar los nuevos adelantos tecnol�gicos, y esto se ir� reflejando tambi�n en los
+primeros productos militares que vayan saliendo de las l�neas de producci�n. Mientras que en
+los primeros meses los dise�os solo incluyen algunos materiales avanzados de manera casi
+t�mida, a partir de la Tregua de Tukkayyid, los ingenieros comienzan a experimentar tanto con
+los materiales recuperados como con los nuevos inventos desarrollados por los cient�ficos,
+tales como las Computadoras C3 o los Miomeros de Triple Fuerza.
+Quiz� azuzados por el enemigo exterior, nuevos dise�os y materiales ir�n aumentando el
+arsenal de la esfera interior, primero cubriendo la diferencia tecnol�gica entre ambos bandos,
+despu�s desarrollando nuevos conceptos, obligando a sus enemigos a adaptarse y mantener-
+se en la carrera armament�stica o perecer en la competici�n.
+El N�cleo de Helm no ser� el �nico n�cleo recuperado por la esfera interior, pero si ser� el
+que cambi� el concepto t�ctico y estrat�gico, devolver� protagonismo a otras ramas militares
+y cambiar� para siempre la realidad del universo.
+
+Hemos divido los hallazgos en distintos bloques para que est� todo m�s ordenado.
+
+                                                             15
+
+
+MATERIALES DE CONSTRUCCI�N:
+
+- Estructura Interna de Endo-Acero (Endo steel):
+La estructura interna de endo-acero es una aleaci�n que, aunque m�s voluminosa que la es-
+t�ndar, es la mitad de pesada, permitiendo que el peso liberado sea empleado en aumentar el
+blindaje o a�adir otros componentes que de otra forma seria imposible.
+Implementaci�n en el juego:
+- Solo en battlemech.
+- Mitad de peso de la estructura interna est�ndar (redondeando hacia arriba).
+- Ocupa 14 l�neas de espacio cr�ticos.
+- En caso de impacto cr�tico, repetir la tirada, hasta impactar en otro componente susceptible
+de ser da�ado.
+
+- Blindaje Ferro-Fibroso (Ferro Fibrous armor):
+Al igual que el Endo Acero, el blindaje ferro fibroso es un adelanto industrial, que mediante
+t�cnicas de ingenier�a aumenta la densidad del blindaje, otorgando mayor protecci�n a costa
+de un aumento de su voluminosidad.
+Implementaci�n en el juego:
+- Battlemech, veh�culos y cazas (estos �ltimos usan el ferro aluminio).
+- 17�92 puntos de blindaje por tonelada.
+- Ocupa 14/2/2 lineas de espacios criticos (battlemech/veh�culos/cazas).
+- En caso de impacto critico, repetir la tirada, hasta impactar en otro componente susceptible
+de ser da�ado.
+
+- Reactores Extra Ligeros o Reactores XL (XL Engine):
+Como la mayor�a de los componentes de construcci�n redescubiertos, la reducci�n de peso,
+conlleva un aumento de volumen. Aunque lo reactores XL permiten la misma potencia y au-
+tonom�a que un reactor est�ndar, el riesgo de la unidad es una mayor fragilidad a la hora de
+recibir da�os internos.
+Implementaci�n en el juego:
+- Solo en battlemech.
+- Mitad de peso que reactor est�ndar (redondear arriba)
+- Ocupa 3 lineas de espacio cr�tico adicional en el torso derecho y otras 3 en el torso izquier-
+do.
+- La destrucci�n de la estructura interna de cualquier torso destruye la unidad.
+
+- Radiadores Dobles (Double heat sink):
+Aunque mucho m�s voluminosos que los radiadores est�ndar, los Radiadores Dobles han
+sido, con diferencia el componente m�s utilizado e implementado en los dise�os de la esfe-
+
+                                                             16
+
+
+ra interior. Aun con su exagerado volumen, la ventaja t�ctica que proporcionan ha llevado a
+muchas fabricas a incluirlos de serie, siendo el componente m�s utilizado y estandarizado de
+todos los redescubiertos.
+Implementaci�n en el juego:
+- Solo en battlemech.
+- Doble capacidad de disipaci�n por radiador.
+- Cada radiador ocupa 3 lineas de espacio cr�tico.
+- Un impacto destruye el componente (aunque deje de disipar calor, a�n pueden ser impacta-
+das el resto de lineas de equipo).
+
+-Dispositivo de Almacenamiento Celular para la Munici�n D.A.C.M. (CASE):
+El DACM es esencialmente una estructura de contenedor especializada para albergar mu-
+nici�n y redirige la fuerza explosiva en caso de que esta explote. Si bien �sto lo hace inva-
+luable para prevenir un da�o interno excesivo, el DACM en realidad no detiene la explosi�n,
+simplemente contiene y redirige la fuerza explosiva, por lo que despu�s de una explosi�n, las
+unidades probablemente quedar�n inutilizadas o no funcionar�n, aunque no se destruir�n por
+completo.
+Implementaci�n en el juego:
+- En battlemech y veh�culos.
+- 0�5 tonelada y 1 espacio cr�tico por dispositivo.
+- En los battlemech puede instalarse unicamente en los torsos (derecho o izquierdo)
+- En los carros, solo puede instalarse un dacm.
+- Un impacto en la munici�n aplicar� las reglas de manera habitual, sin embargo, si la localiza-
+ci�n dispone de dacm, el da�o de exceso, una vez tachados los puntos de estructura interna
+de la localizaci�n, es redirigido al blindaje posterior (en los torsos en el caso de los battlemech,
+en el blindaje posterior propiamente dicho en los veh�culos) si a�n quedara da�o por aplicar
+una vez destruido el blindaje posterior, se ignora.
+- En caso de impacto cr�tico en el dacm, repetir la tirada, hasta impactar en otro componente
+susceptible de ser da�ado.
+
+COMPONENTES ELECTR�NICOS:
+
+-Circuito Acelerador de la Se�al de Miomero, C.A.S.M. (MASC):
+El CASM (T.W. p�g. 137) es un dispositivo que aumenta los impulsos electromagn�ticos que
+estimulan la musculatura del mech, proporcion�ndole un aumento de velocidad por un tiempo
+limitado. Sin embargo, el uso de dicho dispositivo no est� exento de riesgos, dado que los
+haces de Miomero son muy sensibles y podr�an romperse por el estr�s generado.
+Implementaci�n en el juego:
+- Solo en battlemech.
+
+                                                             17
+
+
+- Peso y espacio igual al peso en toneladas del mech/20.
+- Las l�neas de cr�ticos del CASM deben estar desplegados juntos, como si fueran un com-
+ponente de equipo �nico (como el armamento). un impacto en una de sus lineas destruye el
+CASM.
+- Cuando un jugador activa el CASM por primera vez, tira 2d6 con un resultado de 3+, el
+dispositivo funciona normalmente. Con un 2, los actuadores de las piernas del mech sufrir�n
+da�os. El jugador deber� marcar un impacto critico en cada pierna del mech. El segundo
+turno consecutivo que se use el CASM, el numero objetivo para que funcione correctamente
+aumentar� en dos, a 5. En el tercer turno, la dificultad ser� a siete, y as� sucesivamente. Si un
+jugador deja de usar el CASM, la dificultad se reducir� en dos.
+- Por cada fallo, agregar da�os a los actuadores de las piernas. (Empezando desde actuador
+pie y subiendo hacia arriba) antes de que el mech mueva. Recalcular la velocidad (por los
+da�os causados en los actuadores) y aplicar los modificadores a los chequeos de pilotaje
+pertinentes.
+- Cuando se activa con �xito, el CASM permite que el mech mueva al doble de su velocidad
+andando. La velocidad que posea en el momento de activar el CASM, no la que viniera de fa-
+brica, es decir, si la unidad ha sufrido da�os que ralenticen su movimiento, el CASM duplicar�
+esa nueva velocidad.
+
+-Sonda activa beagle (Beagle active probe BAP):
+La sonda activa beagle es un dispositivo que aumenta la capacidad de detecci�n y reconoci-
+miento de los sensores de las unidades donde va incorporada.
+Implementaci�n en el juego:
+- Battlemech, veh�culos y cazas.
+- 1�5 toneladas, 2 espacios cr�ticos (battlemech).
+- Detecta cualquier unidad oculta (excepto infanter�a convencional) dentro de su alcance (4
+hex�gonos) y la revela si hay l�nea de visi�n entre ambas.
+- Informa (aunque no detecta) cuando esta siendo interferida.
+
+- Contra medidas electr�nicas guardian CME (ECM):
+Las contramedidas electr�nicas son un complemento muy �til en los campos de batalla mo-
+dernos, pudiendo ser usados de manera defensiva como ofensiva. En las primeras etapas de
+su desarrollo las CME est�n aun infravaloradas y no han llegado a ser ampliamente usadas,
+sin embargo, con el aumento de materiales electr�nicos en desarrollo y distribuci�n, esta pie-
+za de equipo acabar� convirti�ndose en algo indispensable.
+Implementaci�n en el juego:
+- Battlemech, veh�culos y cazas
+- 1�5 toneladas, 2 espacios cr�ticos (battlemech).
+- Anula otros equipos electr�nicos dentro de su alcance (5 hex�gonos) tales como el sct Arte-
+mis, la computadora c3, computadoras de tiro, sondas activas (estas �ltimas informar�n que
+est�n siendo interferidas), misiles radiobaliza, otras ecms.
+
+                                                             18
+
+
+- Permite a su portador iniciar escenarios usando la regla de despliegue oculto si la misi�n o
+ambos jugadores lo permiten. Cualquier unidad bajo su radio de acci�n tambi�n puede bene-
+ficiarse de esta regla.
+
+-Sistema de Control de Tiro Artemis IV:
+El Artemis IV es un sistema de gu�a de misiles, tanto de corto como de largo alcance, que
+aumenta su fiabilidad y precisi�n a costa de un incremento en el precio de los mismos. Aun-
+que sensibles a ser interferidos por los equipos CME, los beneficios que aporta compensan el
+riego y el coste.
+Implementaci�n en el juego:
+- Battlemech, veh�culos y cazas
+- 1 tonelada, 1 espacio critico (por afuste de misiles)
+- A�ade un +2 al resultado de la tirada en la tabla de misiles que impactan al objetivo
+- Debe incluirse un sistema Artemis IV por cada afuste de misiles. No es compatible con los
+afustes focales (streak) ni con municiones alternativas como los THUNDER o SWARM.
+- Compatibles con AMCA, AMLA y afustes desechables (0ne-shot)
+- El sistema Artemis debe ir en la misma localizaci�n que el afuste al que esta asignado, como
+si fuera una l�nea de equipo m�s del mismo. Si el sistema Artemis es impactado, el afuste
+podr� seguir funcionando, pero sin obtener los bonificadores.
+- El fuego indirecto no se beneficia del +2
+
+-Misil Radiobaliza Narc (NARC misil beacon):
+El misil radiobaliza Narc es en s� mismo un afuste lanzamisiles con un misil que se adhiere
+al objetivo, enviando una se�al para los proyectiles compatibles con dicha munici�n, aumen-
+tando su fiabilidad y precisi�n. Aunque tiene varias ventajas respecto al SCT Artemis, como el
+hecho de que el resto de componentes de una compa��a no necesitan tener su propio afuste
+para beneficiarse de los modificadores del misil, su corto alcance y su limitada munici�n, ade-
+m�s de la necesidad de impactar antes en el objetivo lo hacen muy especializado y poco �til
+para la unidad portadora, provocando que en los a�os venideros se investigara la manera de
+mejorar su rendimiento.
+Implementaci�n en el juego:
+- Battlemech, veh�culos y cazas
+- 3 toneladas, 2 espacios cr�ticos (battlemech).
+- Mismo alcance que un afuste de misiles de corto alcance (1-3, 4-6, 7-9).
+6 misiles por tonelada de munici�n
+- A�ade un +2 al resultado de la tirada en la tabla de misiles que impactan al objetivo. Una
+vez marcado el objetivo, el modificador se mantiene hasta que sea destruido o la zona donde
+impacto el misil sea amputada.
+- Compatibles con AMCA, AMLA y afustes desechables (0ne-shot)
+- Dado que los misiles usados son una munici�n alternativa en s� mismos, no es compatible
+con otros tipos de munici�n alternativa (SWARM, inferno, THUNDER)
+
+                                                             19
+
+
+MUNICIONES ALTERNATIVAS:
+
+-Misiles de Largo Alcance SWARM (LRM SWARM):
+Ideados para dispersar formaciones enemigas de veh�culos y battlemech, los Misiles SWARM
+liberan cientos de submuniciones como si de un enjambre se trataran, saturando una zona
+limitada de terreno, aumentando la posibilidad de causar da�os en m�ltiples objetivos. Des-
+graciadamente, estos pueden ser amigos o enemigos.
+Implementaci�n en el juego:
+- Munici�n alternativa para afustes de misiles de largo alcance.
+- Adquirida por toneladas.
+- Al efectuar un ataque sobre un objetivo, los misiles que fallen el blanco tienen la posibilidad
+de impactar a otros objetivos en el mismo hex�gono o en los adyacentes. Sean estos amigos
+o enemigos.
+- Recalcula la TPI (tirada para impactar) en base a los modificadores del nuevo objetivo, em-
+pezando por aquellos que ocupen el mismo hex�gono que el objetivo original.
+- Utiliza la tabla de misiles m�s cercana (redondeando hacia abajo) al n�mero de misiles res-
+tantes. Continuar hasta que no queden objetivos o todos los misiles hayan impactado.
+
+-Misiles de Largo Alcance THUNDER (LRM THUNDER):
+Los Misiles de Largo Alcance THUNDER son munici�n del estilo MIDACA (Minas disemina-
+das por artiller�a de campa�a) ideados para saturar grandes zonas de terreno con campos de
+minas convencionales, un gran recurso en defensiva o para cubrir una retirada imprevista.
+Implementaci�n en el juego:
+- Munici�n alternativa para afustes de misiles de largo alcance.
+- Adquirida por toneladas.
+- Los ataques se efect�an sobre hex�gonos de terreno en lugar de unidades. -4 al impactar
+por objetivo inm�vil aplicable.
+- En caso de fallo, el ataque se dispersa como un disparo de artiller�a.
+- Crea un campo minado con un valor de da�o igual al tama�o del afuste, un AMLA 5 crear�
+un campo de 5 puntos, mientras un AMLA 20 lo crear� de 20 puntos.
+- Pueden combinarse distintos afustes para aumentar el tama�o del campo minado, hasta un
+m�ximo de 30.
+- Todos los da�os se aplican en las patas del mech, en grupos de 5.
+- Los campos de minas se pueden eliminar usando AMLA 20 y sacando 5+ con 2D6.
+- Los misiles se activaran en funci�n de la densidad del campo:
+
+     Campo de 5 o 10 misiles se activa a 9+
+     Campo de 15 o 20 misiles se activa a 8+
+     Campo de 25 o 30 misiles se activa a7+
+-Para el resto de reglas consultar las p�ginas 207-208 del Tactical Operations.
+
+                                                             20
+
+
+-Misiles Buscador Arrow IV (Arrow IV Homming Missile):
+
+Los Misiles Buscadores para Arrow IV son una munici�n especial dise�ada para el sistema de
+artiller�a hom�nimo. Aunque necesitan de un observador equipado con el invaluable Equipo
+de Adquisici�n de Blancos (descrito m�s adelante), su letalidad y fiabilidad quedaron m�s que
+patentes en los tiempos de la liga estelar.
+
+Implementaci�n en el juego�:
+
+- Munici�n alternativa para pieza de artiller�a Arrow iv
+
+- Adquirida por toneladas (5 disparos por tonelada)
+
+- El turno que llegan al tablero, deben haber adquirido un objetivo con el EAB (TAG). En caso
+contrario, el misil no causar� da�o.
+
+- El ataque impactar� al mech objetivo con un resultado de 4+ en 2d6. Si el ataque es exitoso,
+causar� 20 puntos de da�o al objetivo y 5 a cualquier otra unidad que ocupe el mismo hex�-
+gono. En caso de fallo todos los ocupantes del hex�gono recibir�n 5 puntos de da�o.
+
+- Mismo alcance que la munici�n est�ndar del Arrow iv.
+
+- Utiliza el angulo desde donde ha sido marcado el objetivo para resolver el ataque.
+
+VIEJO NUEVO ARMAMENTO:
+
+- Afuste Focal de Misiles de Corto Alcance (Streak SRM): Los Afustes de misiles Focales tie-
+nen un equipo de adquisici�n de blancos mejorado. Si el arma impacta, todos los misiles im-
+pactar�n en el blanco. En caso de fallar, el arma anular� el disparo, evitando el calentamiento
+y el consumo de munici�n. Pueden usar municiones alternativas tales como Misiles Inferno,
+lacrim�genos, etc.
+
+- Arrow IV: El Arrow IV es una pieza de artiller�a que tiene una facilidad mucho mayor de utilizar
+municiones alternativas como los Misiles Buscadores, proyectiles fum�genos o iluminantes.
+
+- Ca��n Ultra (Ultra AC): Los ca�ones Ultra pueden disparar en cadencia normal o doble. En
+ambos casos se efect�a una �nica TPI. Si se decide emplear el ca��n a cadencia doble, y el
+resultado de la TPI es un 2, el arma habr� quedado encasquillada e inutilizable por el resto de
+la partida. Al usarse en cadencia doble causar� el doble de calor y consumir� el doble de mu-
+nici�n. Si el ataque tiene �xito, se efectuar� una tirada en la tabla de Misiles que Impactan al
+Blanco, en la columna del 2. El resultado ser� el numero de impactos que recibe el objetivo.
+
+- Ca��n LB-X (LB-X Autocannons): Utiliza dos tipos distintos de municiones, est�ndar y de
+Racimo. La de Racimo confiere un -1 al impactar y tira en la tabla de misiles para ver cuantas
+submuniciones impactan en el blanco. Al contrario que con los misiles, el da�o no se agrupa,
+efectuando una tirada por cada punto de da�o infligido para resolver la localizaci�n.
+
+- Equipo de Adquisici�n de Blancos (T.A.G): Se usa en conjunci�n con los misiles buscadores
+del Sistema Arrow IV. No causa da�o propiamente, pero debe calcularse la Tirada para im-
+pactar como si se tratase de un arma convencional. En caso de "impactar" el objetivo habr�
+quedado marcado. Un mismo E.A.B puede ser utilizado para distintos Misiles.
+
+- L�seres de Impulsos (Pulse Lasers): otorgan un bonificador de -2 a la TPI.
+
+- Rifle Gauss (Gauss Rifle): El rifle, o ca��n, Gauss, es un arma que impulsa proyectiles s�li-
+dos por electro-imanes. Por ello, si la munici�n es impactada, no se producir� una explosi�n.
+Si lo har� si se impacta al arma, causando 20 puntos de da�o en la estructura interna si el
+arma esta activada (puede declararse que se desconecta en la fase final de cualquier turno).
+
+                                                             21
+
+
+- Sistema Anti-Misil: Aunque incluido en el grupo de armas el Sistema Antimisil es un arma
+puramente defensiva. Cada vez que un mech o veh�culo que porte uno o m�s SAMs es impac-
+tado por una salva de misiles (o arma que use misiles, como el NARC o el Arrow) el jugador
+podr� elegir contra que ataque entrar� en acci�n el SAM, siempre que dicho ataque proceda
+de un �ngulo cubierto por el sistema y a�n posea munici�n. Un sistema antimisil solo puede
+actuar contra un ataque exitoso de misiles, aunque el jugador haya sido impactado por m�s
+de un ataque de dicho tipo, aunque el defensor siempre elegir� contra que ataque activa el
+SAM. Pueden montarse m�s de un Sistema Antimisiles. El sistema se activa antes de efectuar
+la tirada en la Tabla de Misiles que Impactan al Blanco.
+
+Cuando un ataque con misiles impacte en la unidad equipada con SAM, el atacante aplicar�
+un -4 al resultado de la tirada en la Tabla de Misiles que Impactan el Blanco (el resultado m�-
+nimo siempre ser� un dos). Por ejemplo: un resultado de 11 en la tabla del 20 son 20 misiles
+que impactan al blanco. Si el objetivo activ� un SAM, el resultado modificado y aplicable ser�
+de 7 (solo 12 misiles impactar�n al objetivo).
+
+Si el Ataque fue efectuado con un afuste focal se considerar� que el resultado sin modificar era
+de 11 en la tabla de misiles, procediendo a aplicar el -4 y resolver los impactos pertinentes.
+
+Si el ataque fue efectuado con un arma de un solo misil (Arrow, NARC) el jugador objetivo
+efectuar� una tirada de 1D6, con un resultado de 1 a 3, el misil habr� sido destruido. Con un
+resultado de 4 a 6 el misil impactar� al blanco.
+
+Cada uso gasta un proyectil de munici�n. En caso de impacto critico en la misma, causar� 2
+puntos de da�os por proyectil restante.
+
+- Afuste Desechable de Misiles de Corto Alcance (One Shot SRM): Quiz� la tecnolog�a recu-
+perada que m�s controversia ha generado sean los afustes desechables o de un solo uso.
+Con un peso aumentado en media tonelada con respecto a los modelos del mismo calibre
+est�ndar, los afustes de un solo uso llevan �nicamente una sola salva. Aunque en los veh�-
+culos y battlemech no ha causado gran acogida, algunos pilotos aeroespaciales consideran
+estas armas recomendables para misiones de reconocimiento y superioridad a�rea, donde la
+velocidad prima sobre la potencia de fuego.
+
+        Arma       Calor  Da�o   M�nimo  Corto Medio Largo      Peso Cr�tico Muni.
+AMCA/2 FOCAL         2      *        -
+Arrow IV            10               -   1-3  4-6         7-9   1,5  1   50
+CA/5 ULTRA           1    20/10      2
+LB-X 10              2      5        -        8 TABLEROS        15   15  5
+CPP AE (ER CPP)     15     10        -
+EAB (TAG)            -     10        -   1-6  7-13 14-20        9    5   20
+Lanzador NARC        0      -        -
+L�ser Pesado AE     12      0        -   1-6  7-12 13-18        11   6   10
+L�ser Pesado Imp.   10      8        -
+L�ser Medio Imp.     4      9        -   1-7  8-14 15-23        7    3   -
+L�ser Ligero Imp.    2      6        -
+Rifle Gauss          1      3        2   1-5  6-10 11-15        1    1   -
+SAM                  1     15        -
+                            *            1-3  4-6         7-9   3    2   6
+
+                                         1-7  8-14 15-19        5    2   -
+
+                                         1-3  4-7         8-10  7    2   -
+
+                                         1-2  3-4         5-6   2    1   -
+
+                                         1    2           3     1    1
+
+                                         1-7  8-15 16-22        15   7   8
+
+                                         -    -           -     0,5  1   12
+
+                                         22
+
+
+      ESCUELA MILITAR DE CERIGNOLA
+
+Llegados a este punto, supondr� que vuestro conocimiento tanto de los battlemechs que vais
+a dirigir como del terrenos que os encontrar�is en el campo de batalla es b�sico, por lo que
+empezar� por un repaso general.
+
+Los battlemechs, esas enormes m�quinas de guerra de aspecto humanoide en algunos ca-
+sos, en otros no tanto, disponen de dos formas de movimiento, andar (walk) y correr (run), solo
+ciertos `mechs tambi�n tienen retrorreactores, que les permiten saltar.
+
+Para desplazarse por el terreno los `mechs usan los puntos de movimiento de los que dispo-
+nen, andando, corriendo o saltando. Dependiendo del n�mero de hex�gonos que nos despla-
+cemos y el modo de hacerlo ser� m�s o menos f�cil disparar y que nos disparen.
+
+Cuando queremos desplazarnos por el mapa, tenemos que decidir si lo hacemos andando,
+corriendo o saltando.
+
+Avanzar un hex�gono en terreno abierto, cuesta 1 PM. En girar, cambiar de encaramiento,
+invertimos tambi�n 1 PM por cada cara de hex�gono que giremos. Podemos hacer tantos
+cambios de encaramiento como queramos mientras dispongamos de PM. Se pueden combi-
+nar avanzar o retroceder con cambio de encaramiento.
+
+Saltar no tiene esa restricci�n, para ir de un punto a otro del tablero, se gastan tantos puntos
+de movimiento como hex�gonos recorramos, sin exceder la capacidad de salto del battle-
+mech. Al finalizar el salto, caemos encarados hacia donde queramos sin que por ello tenga-
+mos que invertir ning�n punto de movimiento. El salto siempre ser� por el camino m�s corto
+al hex�gono de destino, no se pueden dar rodeos para aumentar el n�mero de hex�gonos re-
+corridos. El salto se puede realizar en cualquiera de las 6 direcciones del hex�gono en el que
+se encuentra el battlemech, no importa hacia donde est� encarado. Un mech que empiece su
+turno de movimiento en el suelo no puede saltar, ya que para levantarse andar�/correr� y no
+se pueden mezclar ambos tipos de movimiento.
+
+Es posible andar hacia adelante y luego retroceder (y viceversa, andar hacia atr�s y luego
+avanzar) siempre que no se excedan los puntos de movimiento de andar del battlemech, ya
+que no se puede correr hacia atr�s. Tampoco se puede andar hacia atr�s y luego correr hacia
+adelante.
+
+Hay una restricci�n m�s para el salto y es que no se puede saltar un obst�culo m�s alto que la
+capacidad de salto de nuestro battlemech (el n�mero de hex�gonos que puede desplazarse).
+Pero esta restricci�n la veremos m�s adelante.
+
+Aunque parecen muchas restricciones en realidad, pocas veces m�s podr� decir esto, es
+solo usar el sentido com�n. Andando no hay restricciones al movimiento, al menos mientras
+estemos en terreno despejado, corriendo no se puede ir hacia atr�s, y saltando no se puede
+si empieza el turno en el suelo.
+
+Existen multitud de restricciones al movimiento por el terreno por el que nos desplazamos o
+por los da�os recibidos, pero esas las iremos viendo poco a poco.
+
+Conocer el terreno por el que nos movemos es igual o m�s importante que conocer nuestro
+
+                                                             23
+
+
+propio battlemech. Los principales tipos son:
+
+     - Terreno "abierto" es el m�s normal de los terrenos y es el suelo sin m�s, moverse por �l
+s�lo cuesta 1 punto de movimiento (PM) y no afecta para nada m�s.
+
+     - Bosque ligero (light wood), como su nombre indica es una peque�a agrupaci�n de �rbo-
+les que entorpece la visi�n y el movimiento de los mechs. Disparar a trav�s de ellos penaliza
+con un +1, pero no desde ellos, que no penaliza. Pasar a trav�s de un hex�gono de bosque
+cuesta otro punto de movimiento, en total gastas 2PM por cada hex�gono en el que en-
+tres. Es un buen terreno para no moverte y disparar si es un `mech relativamente lento, no lo
+hag�is con un `mech ligero, salvo el urbanmech, ya que con la capacidad de movimiento de
+un `mech ligero el bonificador por movimiento ser� mayor que el que ofrece el bosque.
+
+     - Bosque denso (heavy wood), igual que el ligero pero ya es una masa de �rboles consi-
+derable. Disparar a trav�s de ellos penaliza con un +2, y al igual que en el ligero, no penaliza
+si disparas desde �l. En este caso gastas 2 PM extras por entrar en un hex�gono de �ste tipo,
+total 3 PM por cada hex�gono. Es un terreno fant�stico para no moverte y disparar, no tienes
+penalizador y el bosque te da un +2 para darte
+
+Aunque no es muy ecol�gico, los hex�gonos de bosque se pueden limpiar y convertirlos en
+terreno abrupto. Un hex�gono de bosque ligero tiene 50 puntos de "vida" si hacemos ese
+da�o al bosque lo convertimos en hex�gono abrupto, un hex�gono de bosque denso tiene 90
+puntos, pero cuando se le hacen 40 puntos de da�o se convierte en bosque ligero, y de ah�
+los otros 50 puntos de da�o para hacer los 90.
+
+La penalizaci�n de PM s�lo es al entrar nunca al salir o cambiar de encaramiento.
+
+Si hay 3 bosques ligeros o un ligero y un denso entre el atacante y el objetivo, no hay l�nea de
+visi�n (LOS) y no se puede disparar, pero si uno de esos bosques es d�nde se encuentra uno
+de los dos mechs (objetivo o atacante) s� se puede y se aplican los modificadores de todos
+los bosques.
+
+     - Terreno abrupto (rough), digamos que es un terreno lleno de piedras sueltas, grandes
+piedras, penaliza 1PM, igual que un bosque ligero, entrar en uno de estos hex�gonos cuesta
+un total de 2PM. No tiene penalizaci�n al disparo ni como atacante ni como objetivo.
+
+     - Terreno de escombros (rubble), suelen ser restos de edificios, mismo penalizador que el
+abrupto, pero adem�s hay que hacer un chequeo de pilotaje para entrar en ese hex�gono.
+
+     - Agua (water), es un terreno complicado de manejar t�cticamente, ya que tiene sus venta-
+jas, los radiadores en las piernas duplican su efectividad y otorga cobertura parcial. En contra
+si te caes en agua puedes quedar destruido, total o parcialmente. Y cualquier zona sin blindaje
+que quede expuesta al agua queda inutilizada, por lo que si entras en agua con una pierna sin
+blindaje, autom�ticamente queda inundada y por lo tanto estropeada. Hay distintos niveles de
+profundidad, nivel 0 es un r�o normal que no supone impedimento para un battlemech, nivel
+1, estamos hablando de un r�o caudaloso y profundo, digamos que de 4 a 6 metros, nivel dos
+
+                                                             24
+
+
+que ya cubre por completo a un `mech y de ah� en adelante, nivel 3, 4... se considera combate
+submarino, que ya veremos en ep�grafe.
+Entrar en nivel 1cuesta 1PM extra, en nivel 2 cuesta 3PM adicionales, no se puede entrar a
+un nivel 3 o superior directamente, ni salir del agua desde un nivel 3. Entrar se puede hacer
+andando o saltando, nunca corriendo y siempre hay que hacer chequeo de pilotaje. Salir se
+puede hacer andando, corriendo, s�lo si estamos adyacentes a un hex�gono de tierra (terreno
+abierto, bosque, abrupto...) o saltando siempre que los retrorreactores no est�n en las pier-
+nas, que entonces no funcionan.
+
+     - Distintas elevaciones (level x, donde x indica el nivel de la elevaci�n), no son propiamen-
+te una forma de terreno, pero es muy importante manejarse con ellos. Subir un nivel (medio
+mech de altura) cuesta 1PM extra, subir dos niveles 2PM, y salvo saltando no se puede subir
+m�s niveles, es decir no se puede subir de nivel 0 a nivel 3 o superior.
+Si est�s adyacente (pegado al hex�gono) a un nivel superior al tuyo te proporciona cobertura
+parcial, +1 a dispararte y si te dan en las piernas se pierde el disparo, pero cuidado, que si hay
+un mech en el hex�gono elevado no hay cobertura y las patadas impactan en la parte superior
+del cuerpo. Si el mech rival est� m�s alto no hay cobertura parcial aunque est�s adyacente
+al hex�gono.
+Si est�s adyacente a un hex�gono dos niveles m�s alto al tuyo no hay LOS, salvo que el mech
+enemigo est� adyacente a tu hex�gono.
+
+Hay otros tipos de terrenos, ci�nagas, hex�gonos incendiados, edificios, pero los vamos a
+dejar para m�s adelante.
+
+                                                             25
+
+
+                    CONOCIENDO A...
+
+Es hora de que salg�is de las sombras y os deis a conocer. En esta secci�n, clubes, asocia-
+ciones, tiendas, canales de YouTube, cualquiera que se dedique a difundir la Palabra de Blake
+en lengua Cervantina tiene cabida en esta secci�n.
+Y para este primer n�mero hemos pensado compartir las direcciones y una breve descripci�n
+de los recursos que pod�is encontrar en RRSS e internet vinculados a este Universo.
+
+Pues vamos a empezar con los decanos de las RRSS. El Foro Punto Nadir, refugio y punto
+de encuentro de los aficionados de battletech durante muchos a�os, y de los pocos que a�n
+se mantienen en pie.
+Aunque adolece del desorden ordenado de los foros y la falta de una manera de conversaci�n
+a tiempo real, amen de ser m�s complicado aquello de subir fotos que en otros recursos, es
+uno de los foros m�s completos en castellano, y siempre obtienes respuesta a las dudas que
+puedas plantear o ayuda desinteresada por parte de sus miembros. En este foro se han lle-
+vado a cabo muchos proyectos Fanmade y traducciones por parte de los aficionados, y toca
+todos los palos, desde juego de tablero a escenograf�a, pasando por juegos de ordenador e
+impresoras 3d.
+(puntonadir.foroactivo.com)
+
+Battletech Espa�a es uno de los grupos de Facebook de habla hispana y que en poco m�s de
+un a�o y medio a alcanzado los 330 miembros. Aunque muchos son nuevos reclutas, se ven
+caras conocidas y veteranos de este juego compartiendo an�cdotas y ofreciendo consejos a
+las nuevas generaciones.
+(https://www.facebook.com/groups/797245633968593/)
+
+                                                             26
+
+
+Un grupo de Facebook tambi�n pero centrado en partidas y escenarios a trav�s de la plata-
+forma Megamek. �Qu� no sabes lo que es? No te preocupes, su administrador te lo explica
+de manera personalizada, para que disfrutes de partidas en red con la comunidad del grupo,
+donde prima un ambiente de camarader�a y sana rivalidad. Muy recomendable para matar el
+gusanillo de fundir blindaje y no dispones del tiempo o el espacio necesario.
+( https://www.facebook.com/groups/1490657324429103)
+
+Telegram tambi�n tiene una comunidad muy activa de jugadores y aficionados. Tanto viejunos
+del juego como novatos reci�n llegados pueden charlar de cualquier tema relacionado con
+nuestro hobby como de las recetas m�s comunes de semana santa... Normalmente, en este
+canal, se suele compartir fotos de las partidas, resolver dudas durante una partida (sabes que
+siempre habr� alguien activo y dispuesto a contestar antes de que termine el enfrentamiento).
+Se est�n gestionando actualmente algunos proyectos conjuntos, quedadas y otras activida-
+des.
+(tg://join?invite=HHigOlJnhsYVPcEV6MWkUQ)
+
+He dejado a estos para lo �ltimo.... No podr�a ser imparcial hablando de este grupo, ya que yo
+soy uno de los administradores del mismo. Solo puedo decir que el 24 de septiembre hace 5
+a�os que se cre�. Naci� como Battletech y Rol Madrid, pero cambi� de nombre el a�o pasado,
+tras organizar las primeras jornadas monotem�ticas de battletech. Entre sus miembros hay
+
+                                                             27
+
+
+gente de todas partes del mundo, gente a la que he tenido el placer de conocer personalmente
+y que nos ha llevado a emprender proyectos como el Iberian Pride Sourcebook o el que estas
+leyendo actualmente.
+(https://www.facebook.com/groups/973370296047711/)
+Evidentemente hay muchos m�s recursos en internet, desde el grupo argentino (Battletech/
+Mechwarrior en CABA) donde el ambiente es m�s distendido, y sus publicaciones est�n m�s
+centradas en era postguerra civil pero donde podr�is conocer a verdaderos manitas con las 3d
+o con una imaginaci�n desbordante a la hora de crear tramas y trasfondos, hasta los canales
+de YouTube de Disc�pulos de Armitage, donde podr�is disfrutar de un tutorial en su secci�n
+Academia de Mechwarriors o Battletricks, con sus campa�as/tutoriales de Alpha Strike o su
+Webcast Long Tom.
+
+                                                             28
+
+
+                            HOBBY
+
+Esta secci�n estar� dedicada, complementada y dirigida por vosotros, los lectores, aqu� a�adi-
+remos desde escenarios hasta consejos de pintura. Cualquier cosa que nos mand�is, relatos,
+t�cnicas de modelismo, que hagan una mayor profundizaci�n en nuestra afici�n com�n. En
+este n�mero 1, hemos querido a�adir una serie de escenarios que parte de nuestra editorial
+tiene mucho cari�o y aprecio. Esperemos que os gusten y los pong�is en pr�ctica, y lo que es
+m�s importante, que nos cont�is que tal se os di.
+
+                                       CADETES
+
+-Muy bien, se�ores, hoy tendr�n la oportunidad de pilotar un battlemech con retrorreactores.
+Como en sus anteriores ejercicios, la munici�n ha sido sustituida por proyectiles de instrucci�n
+y sus armas energ�ticas han sido reducidas de potencia, aun as�, una mala maniobra o alguna
+estupidez a los mandos de su m�quina podr�a costarles muy caro. - Advirti� la ruda voz del
+sargento McGregor. - Cadete Doohan, hoy estar� a los mandos de un Wolverine. Arranque su
+m�quina y d�game que sabe de ella.
+
+Bruce Doohan sudaba a raudales en el reducido espacio de su cabina. Comenz� las manio-
+bras de arranque y not� como el reactor de fusi�n comenzaba a suministrar energ�a a cada
+uno de los sistemas de la m�quina de guerra.
+Desde que ten�a uso de conocimiento, el sue�o de Bruce hab�a sido convertirse en me-
+chwarrior, siguiendo la tradici�n familiar. Sin embargo, el periodo de instrucci�n hab�a resul-
+tado m�s duro de lo que esperaba, y se encontraba entre los �ltimos de su promoci�n. Cab�a
+la posibilidad de que no superase el periodo de instrucci�n, o que lo superase con unas notas
+tan bajas que acabase sus d�as en una roca olvidada de la mano de dios.
+Trat� de relajarse y responder al sargento instructor, sab�a qu� maquina pilotaba y de lo que
+era capaz.
+Conmut� la radio en la frecuencia t�ctica asignada para el ejercicio. M�s de media docena de
+explosiones evitaron que Bruce pudiera responder.
+-Cadetes, estamos bajo ataque. Esto no es parte del ejercicio ni un simulacro. Algunos piratas
+han atacado la regi�n. Arranquen sus m�quinas, p�nganse en movimiento, y traten de mante-
+nerse con vida mientras tratamos de devolverle la potencia a sus armas. - Rugi� el sargento
+instructor.
+
+Bruce abandon� el hangar en busca de los piratas. Al abandonar el edificio, su pantalla se
+llen� de objetivos. Pudo contar al menos media docena de bandidos en las instalaciones. Sen-
+dos misiles de corto alcance golpearon la pierna derecha de su Wolverine.
+La posibilidad de suspender dej� de preocuparle.
+
+                                                             29
+
+
+SITUACI�N
+En la esfera interior no todos los mechwarrior pueden graduarse en una prestigiosa academia.
+Para muchos, los batallones de instrucci�n o el aprendizaje de generaci�n en generaci�n es
+la �nica manera de convertirse en pilotos cualificados. Dado el glamour y la reputaci�n que
+acarrea ser un mechwarrior, muchos planetas tienen su propio programa de instrucci�n para
+j�venes cadetes, normalmente impartidos por los oficiales m�s veteranos de las fuerzas de
+defensa o por alg�n noble menor. Estas academias improvisadas suelen ser objetivos bastan-
+te apetecibles para piratas, bandidos y mercenarios, pues ven a los cadetes como ni�os a los
+que arrebatarles un jugoso caramelo; sus monturas.
+
+PREPARACI�N DEL JUEGO
+Utiliza dos planos de la caja b�sica para este escenario. Selecciona uno de los bordes del
+tablero como borde Norte.
+
+DEFENSOR
+Las fuerzas del defensor representan a los cadetes sorprendidos durante sus maniobras. Es-
+t�n sujetos a reglas especiales. (Ver m�s adelante)
+
+Cadete Bruce Doohan (Pilotaje 6/ Disparo 5) Wolverine WVM-6M
+Cadete Margaret Mallory (Pilotaje 5/ Disparo 5) Griffin GRF-1S
+
+Despliegan a tres hex�gonos del borde Norte del �rea de juego.
+
+ATACANTE
+Los atacantes son una peque�a fuerza pirata �vida de capturar m�quinas m�s grandes.
+
+Lord Hessenclever (Pilotaje 4/ Disparo 3) Commando COM-2D
+Mw Austin Silver (Pilotaje 5/ Disparo 4) Commando COM-2D
+Mw Karen Sullivan (Pilotaje 5/ Disparo 4) Commando COM-2D
+Mw Trevor Reed (Pilotaje 5/ Disparo 4) Locust LCT-1E
+Mw Thomas Grey (Pilotaje 5/ Disparo 4) Locust LCT-1M
+Mw Kristen Killjoy (Pilotaje 5/ Disparo 4) Locust LCT-1M
+
+Los atacantes despliegan a tres hex�gonos de cualquier borde del �rea de juego exceptuando
+el Norte.
+
+                                                             30
+
+
+REGLAS ESPECIALES
+Los cadetes empiezan el escenario sin posibilidad de hacer uso de sus armas, pues est�n
+configuradas para el ejercicio de adiestramiento que iban a realizar. A partir del tercer turno,
+los instructores habr�n devuelto la potencia a sus armas energ�ticas y podr�n hacer uso de
+ellas a su discreci�n.
+La regla especial de da�o incapacitante solo afectar� a los atacantes.
+
+CONDICIONES DE VICTORIA
+Los piratas obtendr�n una victoria aplastante si consiguen destruir los Mech de los cadetes
+antes de la fase final del d�cimo turno. Si solo logran destruir un Mech, habr�n obtenido una
+Victoria P�rrica. Todo ello sin perder la mitad de su fuerza.
+Los cadetes obtendr�n una victoria aplastante si sobreviven diez turnos y logran destruir o ha-
+cer huir a la mitad de las fuerzas piratas. Si solo un Mech sobrevive con m�s de la mitad de los
+piratas destruidos u obligados a retirarse, ser� una victoria marginal. Cualquier otro resultado
+ser� considerado un empate.
+
+                                                             31
+
+
+                                  PERDITECNICA
+
+El teniente Francis Ryan otro el horizonte con sus prism�ticos... Una densa columna de humo
+se divisaba en la lejan�a. Parec�a que, tras varias horas de guardia, finalmente el convoy esta-
+ba a punto de llegar. Deseaba que todo aquel embrollo terminara pronto. �l era un profesional,
+un guerrero adiestrado, no la ni�era de un grupo de civiles que les gustaba hacer agujeros en
+el suelo. Desconoc�a qu� diablos escond�an aquellos contenedores que le hab�an ordenado
+proteger, pero a su modo de ver, el alto mando estaba desperdiciando su talento.
+
+-Centinela 1 aqu� centinela 3. Parece que tenemos compa��a. -Restall� la emisora de su Ca-
+tapult.
+-Recibido 3. Es el convoy de recogida. - Respondi� desganado.
+-Negativo. Mis sensores indican que son objetivos m�s pesados que unos simples veh�culos.
+-Aqu� centinela 4. Tengo contacto visual con los objetivos. Cuento al menos seis. Todos batt-
+lemech. A la espera de instrucciones. -Intervino Kaminsky.
+
+Ryan not� el subid�n de adrenalina mientras se introduc�a de nuevo en la cabina de su Mech.
+Los dos exploradores que hab�a apostado en vanguardia dec�an la verdad. Al menos media
+docena de battlemech se dirig�an hacia su posici�n a m�xima velocidad. Los m�s avanzados
+hab�an comenzado a disparar hacia los Locust que se reportaban.
+-Base Tango, aqu� Centinela. Tenemos un grupo de incursi�n hostil en la posici�n. La zona es
+peligrosa para el personal de recuperaci�n. Solicito instrucciones.
+-Aqu� Base Tango. Recibido Centinela. Enviamos QRF, tiempo estimado de llegada, dos mi-
+nutos. Mantengan la posici�n y eviten por todos los medios que los contenedores caigan en
+su poder.
+
+Mientras comenzaba a repartir instrucciones entre su gente, Francis maldijo su suerte, jugarse
+la vida protegiendo unas cajas que seguramente carecer�an de valor.
+
+SITUACI�N
+Tras varios siglos de guerra intermitente, la tecnolog�a de la esfera interior ha deca�do hasta
+el punto de que muchos equipos y componentes en uso no tienen manera de repararse o
+sustituirse por falta de conocimientos. De cuando en cuando, alguna expedici�n cient�fica, una
+misi�n militar o simplemente una casualidad devuelve a la luz materiales, archivos o equipos
+de �pocas pret�ritas donde el conocimiento y la ciencia estaban en su punto �lgido. Estos
+objetos, conocidos com�nmente como Perditecnica, tienen un valor incalculable, capaces de
+movilizar ej�rcitos enteros solo para tener la oportunidad de hacerse con ellos.
+
+                                                             32
+
+
+PREPARACI�N DEL JUEGO
+Utiliza dos planos de la caja b�sica para este escenario. Selecciona uno de los bordes del
+tablero como borde Norte. Coloca media docena de marcadores en la zona central del �rea
+de juego. Estos marcadores representan los contenedores de Perditecnica (ver Reglas Espe-
+ciales)
+
+DEFENSOR
+Las fuerzas del defensor representan a la escolta de la expedici�n cient�fica.
+
+Teniente Francis Ryan (Pilotaje 4/ Disparo 3) Catapult CPLT-C1
+Mw Siobhan McNaab (Pilotaje 5/ Disparo 4) Awesome AWM-8Q
+Mw Thomas Grendel (Pilotaje 5/ Disparo 4) Locust LCT-1E
+Mw Richard Kaminsky (Pilotaje 5/ Disparo 4) Locust LCT-1S
+
+Despliegan en el centro del �rea de juego a tres hex�gonos de cualquier marcador de objeti-
+vo.
+
+ATACANTE
+Los atacantes son una peque�a fuerza incursora, atra�da por el bot�n de Perditecnica.
+
+Capit�n Herman Schmidt (Pilotaje 4/ Disparo 3) THUNDERbolt TDR-5S
+Mw Travis Wendall (Pilotaje 5/ Disparo 4) Wolverine WVM-6R
+Mw Yvonne Brown (Pilotaje 5/ Disparo 4) Griffin GRF-1N
+Mw Einar Miranda (Pilotaje 5/ Disparo 4) Shadow Hawk SHD-2D
+Mw David Bull (Pilotaje 5/ Disparo 4) Commando COM-2D
+Mw Friedrich Luppi (Pilotaje 5/ Disparo 4) Commando COM-2D
+
+Los atacantes acceden al �rea de juego por cualquier borde en la fase de movimiento del
+primer turno.
+
+REGLAS ESPECIALES
+El escenario tendr� una duraci�n m�xima de doce turnos.
+La misi�n de los defensores es proteger los contenedores de material diseminados por el cen-
+tro del tablero de juego. Los atacantes, por su parte, deber�n hacerse con ellos y sacarlos del
+
+                                                             33
+
+
+tablero de juego. Para ello deber�n ocupar el hex�gono en el que se encuentra el marcador
+de bot�n e invertir un punto de movimiento para acarrearlo. El Mech que captur� un marcador
+deber� tener todos los actuadores de los brazos operativos, de otro modo, le ser� imposible
+manejar la carga. Mientras porten los contenedores, los atacantes solo podr�n moverse an-
+dando y solo podr�n disparar las armas ubicadas en la cabeza o en las piernas. Cualquier
+Mech puede decidir desprenderse de la carga invirtiendo un PM, con lo que el bot�n quedar�
+en el hex�gono que ocupe la miniatura.
+Para cumplir las condiciones de victoria, los Mech atacantes deben abandonar el tablero de
+juego con un contenedor y sin estar sujetos a la regla de retirada forzosa por da�o incapaci-
+tante.
+La regla especial de da�o incapacitante estar� en vigor durante todo el escenario para ambos
+bandos.
+
+CONDICIONES DE VICTORIA
+Los defensores conseguir�n la victoria si logran sobrevivir hasta el turno 12 y evitan que los
+atacantes capturen m�s de tres contenedores.
+Los atacantes ganar�n el escenario si abandonan el tablero de juego con cuatro o m�s conte-
+nedores y destruyen, al menos, un Mech defensor.
+
+                                                             34
+
+
+                       EL ENEMIGO DE MI ENEMIGO...
+
+Joe Leclerc forceje� con los mandos de su Mech mientras atravesaba los densos matorrales
+del p�ramo. Hac�a meses que sospechaba que Cabra Loca McCloud planeaba traicionarme.
+McCloud era un tipo rudo y violento, el t�pico estereotipo de pirata. Sin apenas perspectiva o
+imaginaci�n. Como alguno de sus hombres hab�a dicho, ten�a las neuronas justas para pasar
+el d�a.
+No entend�a de estrategias ni de infraestructuras. Para �l todo se limitaba a incursiones, ven-
+der el bot�n y gastarlo en borracheras y otros vicios.
+Joe ten�a otros planes. Le hab�a costado mucho cohesionar a los hombres y mujeres que for-
+maban su banda pirata. Sab�a que necesitaba unas m�nimas infraestructuras para sobrevivir
+y prosperar, y el taller de Moriarty les hab�a otorgado la posibilidad de contar con t�cnicos
+cualificados que manten�an sus m�quinas y reparaban sus equipos.
+Sin embargo, despu�s de tanto trabajo, aquella cabeza hueca de McCloud hab�a decidido
+dar un golpe de estado y reclamar el control de la banda para s�. Su primer movimiento hab�a
+sido capturar el taller, aprovechando la ausencia de Joe mientras investigaba unos contactos
+sospechosos en el radar.
+Hab�a tenido que decidir entre averiguar que era ese misterioso contacto o restablecer el or-
+den entre sus filas.
+Tres haces de luz de sendos CPP le recibieron a escasos metros del taller. Parec�a que no
+habr�a mucha conversaci�n entre ellos. Mejor. Ya se hab�a cansado de aquel bruto sin imagi-
+naci�n.
+
+A varios centenares de metros, el teniente Ikeda observ� a los Mech piratas enfrent�ndose
+entre ellos en torno a un trio de edificios desvencijados.
+- �Dejamos que se maten entre ellos?
+-Iie, Nishi-kun. No habr�a ning�n honor en esa acci�n, y el Drag�n quiere transmitir un men-
+saje a los bandidos. -Respondi� Ikeda mientras marcaba los edificios como objetivos -Lanza
+Tengu, parece que esos edificios tienen alg�n valor para el enemigo. Destruy�moslos.
+
+SITUACI�N
+En los planetas subdesarrollados de la Periferia cualquier ventaja o comodidad tecnol�gica
+tiene un valor incalculable. La posesi�n de una depuradora de agua o un taller pueden signi-
+ficar la diferencia entre la vida y la muerte. Adem�s de permitir la subsistencia de peque�os
+asentamientos, son un activo importante para muchas de las peque�as bandas de piratas y
+bandidos que operan en la zona. La posesi�n de uno de estos enclaves atrae a m�s segui-
+dores y permite ciertas comodidades, por lo que es frecuente que su posesi�n sea motivo de
+disputa incluso entre los miembros de una misma banda. Sin embargo, pelear por las migas,
+
+                                                             35
+
+
+a veces hace perder la perspectiva del banquete. Cuando un tercero en discordia, general-
+mente, una expedici�n de castigo de alg�n estado sucesor, no siempre se suman esfuerzos
+contra el enemigo com�n.
+
+PREPARACI�N DEL JUEGO
+Utiliza dos planos de la caja b�sica para este escenario. Selecciona uno de los bordes del
+tablero como borde Norte. Coloca tres edificios de FC 40 en el centro del �rea de juego. Estos
+edificios representan un peque�o taller de reparaciones y sus almacenes anexos, por los que
+combaten ambos defensores
+
+DEFENSOR 1
+Las fuerzas del defensor 1 representan a una de las facciones piratas que pretenden reclamar
+el control de las instalaciones. Est�n sujetos a reglas especiales. (Ver m�s adelante)
+
+Mad Goat McCloud (Pilotaje 4/ Disparo 3) Awesome AWM-8Q
+�scar "Oddball" Randall (Pilotaje 5/ Disparo 4) Shadow Hawk SHD-2H
+
+Despliegan a seis hex�gonos del borde Este del �rea de juego.
+
+DEFENSOR 2
+El defensor dos est� formado por una banda rival de piratas deseosos de poseer el materia y
+el taller.
+
+Joe "Big Joe" Leclerc (Pilotaje 4/ Disparo 3) Battlemaster BLR-1G
+Jhon "Litttle Joe" Fitzgerald (Pilotaje 5/ Disparo 4) Wolverine WVM-6R
+
+Despliegan a seis hex�gonos del borde Oeste del �rea de juego.
+
+ATACANTE
+Los atacantes son una peque�a fuerza de castigo de una de las grandes casas.
+
+Chu-i Takeda Inazuma (Pilotaje 4/ Disparo 3) THUNDERbolt TDR-5S
+Mw Toshiro Nishi (Pilotaje 5/ Disparo 4) Catapult CPLT-C1
+Mw Raiko Kobayashi (Pilotaje 4/ Disparo 3) Wolverine WVM-6K
+Mw Ayame Takahasi (Pilotaje 5/ Disparo 4) Shadow Hawk SHD-2K
+
+                                                             36
+
+
+Los atacantes acceden al �rea de juego por el borde Sur del tablero en la fase de movimiento
+del tercer turno.
+
+REGLAS ESPECIALES
+Durante los dos primeros turnos del juego, ambos defensores se enfrentar�n el uno al otro por
+la posesi�n de las instalaciones. Est�n informados de una fuerza que se acerca, pero desco-
+nocen si son amigos o enemigos, por lo que es comprensible que no pongan mucho entusias-
+mo a la hora de efectuar disparos. A partir de la entrada de los atacantes, tanto el jugador que
+controla a Big Joe como a Mad Goat deber�n efectuar una tirada de animosidad al inicio de
+cada turno. Tirar�n 2d6. Si el resultado es 7 o m�s, habr�n superado las diferencias que los
+separan y enfocar�n sus esfuerzos en los nuevos enemigos. Si el resultado es inferior a 7 se
+centrar�n en acabar con su rival m�s que en la nueva amenaza. Puede darse el caso de que
+un jugador la supere y el otro no. En ese caso, el jugador que super� la tirada de animosidad
+no estar� obligado a atacar a su rival, aunque ser� libre de hacerlo en defensa propia (es de-
+cir, si es atacado por su adversario). Los compa�eros de ambos l�deres piratas estar�n sujetos
+al resultado que obtengan sus superiores.
+
+La regla especial de da�o incapacitante solo afectar� a los atacantes.
+
+CONDICIONES DE VICTORIA
+Los atacantes obtendr�n una victoria aplastante si destruyen los tres edificios y la mitad de los
+Mech enemigos. Destruir �nicamente los edificios les otorgar� un empate siempre y cuando
+no pierdan ning�n Mech propio en el proceso. Cualquier otro resultado ser� una derrota.
+
+El defensor uno obtendr� una victoria aplastante si logra destruir el Battlemaster, conservar
+los edificios y obligar a los atacantes a retirarse.
+Si el Battlemaster sobrevive, pero los edificios se mantienen en pie y destruye u obliga a reti-
+rarse a los atacantes, habr� obtenido una victoria marginal.
+El defensor dos conseguir� una victoria aplastante si el Awesome es destruido, logra derrotar
+a los atacantes y los edificios se mantienen en pie.
+Si el Awesome sobrevive, pero se mantienen en pie los edificios y destruye u obliga a huir a
+los atacantes, obtendr� una victoria marginal.
+Si ambos Mech de mando piratas se mantienen en pie, pero los edificios son destruidos cuan-
+do los atacantes se retiren ser� considerado un empate si logran causar, al menos, una baja
+entre los atacantes.
+
+                                                             37
+
+
+                              JUEGOS DE GUERRA
+
+El bunker estaba atestado de gente. Altos mandos militares, nobles, empresarios, equipos de
+prensa...
+Todos esperaban con ansiedad el inicio de las actividades programadas. Tras varios siglos de
+guerras, unas maniobras militares hab�an adquirido una importancia inesperada. Los Juegos
+de la Alianza.
+No era ya solo el hecho de que dos naciones hubiesen llegado a un acuerdo de no agresi�n,
+colaboraci�n comercial e intercambio tecnol�gico. Aquella era la primera vez desde que ca-
+yera la Liga Estelar en que dos naciones hab�an tomado por mutuo acuerdo la decisi�n de
+colaborar contra sus enemigos comunes.
+Sin embargo, en el bunker se pod�a palpar la desconfianza y la reticencia de algunos militares.
+Tanto tiempo enfrentados por el trono de la Liga Estelar, aunque si bien es cierto que hac�a
+siglos que sus ej�rcitos no se hab�an visto cara a cara, estaba pasando factura a las mejores
+intenciones de sus dirigentes.
+-�Qu� piensas?- Pregunto Nick Braddog, c�mara de Solaris Broadcasting Corporation, a su
+reportera.
+-Demasiada testosterona. -Respondi� abstra�da Meghan Hersen.- Como no hagamos algo
+pronto, habr� m�s sangre dentro de este bunker que en el campo de maniobras...
+-Tengo una idea...-Dijo Nick sacando su billetera. - �Se�ores! El orgullo Lirano ha sido vapu-
+leado en estos juegos... Pero �Y si dejamos que la flor y nata del Nagelring se enfrente a lo
+mejor de Albi�n?
+- �Y que han estado haciendo durante estos d�as? -Pregunt� ir�nico un joven oficial Federa-
+do.
+Varios hombres estallaron en carcajadas, todos federados.
+-Oh, s�, pero han jugado seg�n sus normas... �Que tal un cl�sico ejercicio de "atrapa la bande-
+ra"?... A menos, claro que tengan miedo. Apuesto quinientos billetes C por el orgullo Lirano.
+En menos de un minuto, liranos y federados comenzaron a vaciar sus bolsillos, cada uno
+apostando por sus respectivos reinos.
+- �Sabes que es probable que pierdas tu dinero? -Susurro Meghan.
+- �Bromeas? -Respondi� Nick. En cuanto emitamos el enfrentamiento recuperar� mi dinero
+con creces...
+Quiz� aquella alianza saliera bien despu�s de todo, pens� Meghan.
+
+                                                             38
+
+
+SITUACI�N
+Los Juegos de la Alianza fueron una serie de maniobras entre la Mancomunidad de Lira y la
+Federaci�n de Soles para pulir y mejorar las doctrinas militares de ambos reinos. Los Liranos
+sufrieron una humillante derrota tras otra durante los ejercicios, lo que provoc� m�s de un
+altercado entre los soldados durante los descansos. La situaci�n se volvi� tan tensa que el
+mismo pr�ncipe de la federaci�n tuvo que pedir a algunos de sus consejeros que intervinieran.
+Sin embargo, la v�lvula de escape que liber� las tensiones se la proporcion� un an�nimo co-
+rresponsal de Solaris VII.
+
+PREPARACI�N DEL JUEGO
+Utiliza dos planos de la caja b�sica para este escenario, uni�ndolos por los bordes m�s cor-
+tos. Selecciona uno de ellos como borde Norte.
+
+DEFENSOR
+Las fuerzas del defensor representan a los mechwarriors de la Federaci�n de Soles.
+
+Capit�n Richard Dekker (Pilotaje 4/ Disparo 3) Wolverine WVM-6R
+Andrew Stryker (Pilotaje 5/ Disparo 4) Griffin GRF-1N
+David Brown (Pilotaje 4/ Disparo 4) Shadow Hawk SHD-2H
+
+Despliegan en el borde Norte del tablero, a tres hex�gonos de su bandera.
+
+ATACANTE
+Los atacantes son miembros del Decimo de Guardias Liranos.
+
+Hauptman Viktor Schneider (Pilotaje 4/ Disparo 3) THUNDERbolt TDR-5SS
+Leftenant Barbara Hoggarth (Pilotaje 5/ Disparo 4) Battlemaster BLR-1G
+Amanda Fulton (Pilotaje 4/ Disparo 4) Commando COM-2D
+
+Despliegan en el borde sur del area de juego, a tres hex�gonos de su bandera.
+
+REGLAS ESPECIALES
+Cada jugador colocar� un marcador a no m�s de tres hex�gonos de su borde de despliegue.
+
+                                                             39
+
+
+Este marcador representar� la bandera de su unidad. No podr�n coger su propia bandera
+para evitar que sea capturada.
+Para capturar la bandera adversaria, deber� ocuparse el hex�gono objetivo e invertir un punto
+de movimiento para arrancar el m�stil.
+El mech que porte la bandera no podr� efectuar disparos con uno de sus brazos. Si es "des-
+truido", el m�stil caer� en el hex�gono que ocupaba el mech.
+Dado que todo el da�o es simulado y controlado por ordenador, ninguno de los dos bandos
+estar� sujeto a las reglas de retirada forzosa por da�o incapacitante.
+CONDICIONES DE VICTORIA
+El bando que consiga llevar la bandera adversaria hacia su �rea de despliegue sin perder la
+propia ser� el vencedor.
+
+                                                             40
+
+
+                           CIERRE
+
+Hasta aqu� llega el contenido de nuestro primer n�mero. Se nos quedan muchas cosas en la
+rec�mara, como una secci�n dedicada a las unidades m�s caracter�sticas del universo de Ba-
+ttletech (Canon y Fanmade) que llamaremos Dossier, una serie de escenarios y relatos cuyo
+nombre provisional es Vientos de Guerra o un Manual T�cnico propio con dise�os Fanmade o
+variantes de dise�os Canon. La idea es que cada n�mero del fanzine vaya incluyendo nuevas
+secciones con lo que demanda el p�blico y con lo que nos vay�is enviando. Sin una estructura
+r�gida pero con habitualidad.
+La asiduidad de la publicaci�n depender� de la acogida, as� como de la maldita vida real que
+es la que nos marca los tiempos y los horarios.
+Os animamos a que form�is parte de ello, a que os un�is a los grupos y la comunidad hispa-
+nohablante. No s�lo por compartir an�cdotas, sino porqu�, al menos para m�, este universo,
+este mundo, siempre ha sido un refugio, un lugar donde siempre he hallado buenos momen-
+tos y gente a�n mejor. Solo puedo deciros que haciendo este proyecto he disfrutado como un
+ni�o con zapatos nuevos y que seguiremos llenando vuestros cerebros de datos frikis mien-
+tras el cuerpo aguante.
+Hasta nuestro pr�ximo n�mero, seguiremos en contacto en los grupos de Facebook, en el
+grupo de Telegram, en los correos electr�nicos o en la estancia GHP m�s cercana. Cuidaos
+mucho y seguir fundiendo blindaje.
+Fanzineeditorial@gmail.com
+
+                                                             41
+
+
+42

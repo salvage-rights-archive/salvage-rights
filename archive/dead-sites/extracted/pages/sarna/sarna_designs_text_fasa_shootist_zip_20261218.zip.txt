@@ -1,0 +1,145 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/shootist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_shootist_zip_20261218.zip
+TITLE: shootist.zip
+
+ZIP archive with 1 entries:
+  shootist.txt (5877 bytes)
+
+--- Preview: shootist.txt ---
+From taia_a@kosmos.wcc.govt.nz Wed Sep 22 23:42:54 PDT 1993
+
+>Does anyone have the stats for the Shootist mentioned in the Btech novel
+>The Main Event?
+>It was Jeremiah Rose's mech when he was in ComStar, and it was a one of a kind
+
+ I'm sorry to say that it is not one-of-a-kind! Here the mech from the pages of
+MECH! magazine for all to see.
+
+ This is the infamous Shootist from Comstar, it's not that impressive, but as
+_The Main Event_ by Jim Long who is also the President for Mechforce North
+America had Jeremiah Rose piloting one in the book, it's of interest to you
+all. Note this is a mech from Mechforce and so I should include the usual
+acknowledgement that the copyright is FASAs etc etc etc.
+ Enjoy and remember a good Clan is a dead Clan.
+
+Comstar's Shootist			70 Tons
+			Crits	Locations	Tons	 CVs
+IS	Standard	 -	 -		 7.0	 107
+Vox 280	Standard	 -	 -		16.0	 210
+ Walk:	4
+ Run:	6
+ Jump:	0
+Gyro			 -	 -		 3.0	 140
+Cockpit			 -	 -		 3.0	 280
+Heat Sinks:	13(26)	 6	LA/RA		 3.0	1820
+Armour	Ferro	215	14	4LA/2LL/2RL/6RT	12.0     215
+		Internal	Armour
+ Head		 3		 9
+ Centre Torso	22		34
+    "     "  (R)		10
+ R/L Torso	15		24
+  "    "     (R)		 5
+ R/L Arm	11		22
+ R/L Leg	15		30
+
+AC/20			10	LT		14.0	 123
+Ammo (AC/20) 10		 2	RT		 2.0	   0
+CASE			 1	RT		 0.5	  20
+ER Large Laser		 2	RA		 5.0	 108
+Medium Pulse Laser	 1	LA		 2.0	  32
+Medium Pulse Laser	 1	CT		 2.0	  32
+Small Laser		 1	H		 0.5	   6
+All 16 Actuators, has hands etc			 0.0	1120
+			---			----	----
+			38			70.0	4213
+Overview:
+ Initially tagged as a command Mech by it's Star League creators, this design's
+electronic equipment was soon passed by with the creation of a new generation
+of active probes and electronic counter measures. The delivery systems,
+however, remained reliable and the unit was just entering full production which
+promoted the Star League to continue the mech's existance in a redefined role.
+ With good speed for its size and an ample weapons bay, the Shootist was
+assigned to provide maximum firepower for heavy lances engaged in close-in
+fighting. Shootist pilots were, and are, expected to seek the largest opponent
+and engage as quickly as possible.
+ Although an old design, the Shootist never appeared in great numbers due to
+its combat mission. Even during the height of production, construction barely
+managed to keep up with combat losses. It is small wonder the design was
+unknown to the Inner Sphere prior to the mech's reactivation by Comstar in the
+battle for Tukayyid.
+
+Capabilities:
+ Rather than being designed around a weapon system, as are most other mechs,
+this design was actually constructed for maximum armour protection. In its
+initial role as a command vehicle, the design was suppossed to protect the unit
+commander and provide a combat vehicle to direct a fulid battlefield
+enviroment. When the role of the mech shifted, the heavy armour was expected to
+protect the pilot againist a heavier foe. To that end, the design carries
+twelve tons of Ferro-Fibrous armour around a standard frame. Every location is
+well armoured, however, like most other mechs, the back torso can be breached
+with a single concentrated salvo.
+
+Weaponry:
+ The main weapon of the Shootist is the Deathgiver Autocannon/20. Devastating
+at close range, the weapon easily lives up to its reputation as a demolisher.
+Those that know the mech, however, understand the Extended Range Laser is the
+Shootist's cliam to fame. Accurate at all ranges, the weapon is capable of
+savaging an opponent as the Shootist closes the distance. As a command mech,
+the accuracy of this weapon gave the mech its name. Finally the two primary
+weapons are backed with a duo of Medium Pulse Lasers and a Head Mounted Small
+Laser. Pulse technology was newly developed when the Shootist went into
+production and the Shootist took advantage of the emerging technology. Now
+after a long absence, these weapons are reemerging on Inner Sphere
+battlefields.
+
+Deployment:
+ The Shootist is almost exclusively deployed with heavy and command lances.
+Especially paranoid commanders have been known to attach a Shootist to the
+headquarters lance as a personal bodyguard. Shootists work well together, but
+their limited availability makes that occurance less and less likely.
+ Just as in the days of the Star League, however, these mechs can be seen
+leading the charge of heavy lances, only this time they provide the vanguard
+for Comstar as these units engage the Clans.
+
+Stats:
+ Mass:			70 tons
+ Chassis:		Dennenbach-Mitchell Mark IV
+ Power Plant:		VOX 280
+ Cruising Speed:	43.2 kph
+ Maximum Speed:		64.8 kph
+ Jump Jets:		None
+ Jump Capacity:		0 metres
+ Armour:		Ferro-Fibrous
+
+ Armament:
+  1 Deathgiver Autocannon/20
+  1 Blankenburg 25 Large Laser
+  2 Blankenburg Medium Pulse Lasers
+  1 Dinatech Mark III Small Laser
+
+ Manufacturer:		Mitchell Vehicles
+ Communication Systems:	Dornman Echo II
+ Target & Track System:	Wayne Marksman
+
+>Captain Jeremiah Rose
+>CO Black Thorns
+>3056 MUSE
+
+ You're welcome. Courtesy of the Open Combine Communication Network.
+See the Combine is your friend, we are nice to sellswords, I mean
+mercenaries and we want to send you all on a long trip to where no
+Inner Spherer has gone before and met new friends and new civilisations,
+and when you get there kick some serious butt on those Clan scum!
+ Want to know more? Call 1-800-STRANA-MECHTY for more information on this
+once in a lifetime offer! Hurry now, seats are limited!
+
+This has been....      (: Copyright Toni Taia 1993, the ideas are all mine  :)
+  TAIA_A@kosmos.wcc.govt.nz  (Chu-sa of the Second Genyosha, raiding Irece)
+   Battletech MUSE 3056, Draconis Combine. Want in? Recruiting NOW! MAIL ME!
+3056-3067:So little time, so many Clan meks to kill! Pandas&Cats 1/2 price :)
+#BTW I get an average of about 20 mail messages a day, so don't expect me to#
+#get back to you immediately! They take time and time is a finite resource! #
+
+
+

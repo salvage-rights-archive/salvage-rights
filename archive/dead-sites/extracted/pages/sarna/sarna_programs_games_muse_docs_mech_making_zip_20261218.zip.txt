@@ -1,0 +1,70 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/docs/mech_making.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_docs_mech_making_zip_20261218.zip
+TITLE: mech_making.zip
+
+ZIP archive with 1 entries:
+  mech_making.txt (3559 bytes)
+
+--- Preview: mech_making.txt ---
+mechmaking
+===============================================================================
+                                  Mechmaking
+-------------------------------------------------------------------------------
+	So, you wanna make a mech, do ya?  Well, it's pretty easy as long as 
+you follow a few simple steps.
+	1.)	First of all, you need to be atleast an admin. We don't want just 
+anyone making their own person army of munch mechs.  So, if you are, head into 
+the Main Control Room (@tel #21).  
+	2.)	When you get there, you'll see a mech making device.  This is the
+syntax to use it:  makemech <name> <code>, where <name> is the mech's name and 
+<code> is the mech's reference (ex - STK-5M for the Stalker).  Once you type this
+in, you'll notice the mech sitting in the room as an object who's name is MECH
+<name>, where the <name> is the same on as before.
+	2.)  	Now, it's time to start working on it.  First of all, type
+settarget <#>, where <#> is that object that you just created's ref #.  This will
+change the target to the mech ya want to work on.
+	3.)	Ok, time to start entering data.  For each location on the mech,
+you'll need to enter the armor values.  Use SETARMOR <LOC> <AVAL> <IVAL> <RVAL>.
+Loc is the location by it's 2 letter reference (ie - LA), and the following
+3 parms are the outter, inner and rear armor values respectively.
+
+continued in mechmaking2
+mechmaking2
+===============================================================================
+                                Mechmaking (Part 2)
+-------------------------------------------------------------------------------
+	4.)	Now here's the tricky part.  You have to add the weapons, but
+you have to know the EXACT location of their crits also!  If you goof, you might
+overright an important part of the mech's system.  The syntax is: 
+ADDWEAP <NAME> <LOC> <CRIT SECS> [RT].  The name can be seen if you type a bad name
+for them>  Generally, all IS weaps start w/ IS. then the weapon name, and clan are
+CL.<weapon>.  The location is the 2 letter code, and crit sects is the crit location
+by number.  If you wanna make sure you're not overriding any crit section, you can
+type DISPLAY <loc> to see what's there.
+	5.)	Now you have to add specials (jj's, hs's, etc).  To do this, use
+ADDSP <ITEM> <LOC> <SUBSECT> [<DATA>].  It's pretty self-explanitory, and the list
+of 'specials' can be seen if ya specify something wrong.  I have no idea what
+<SUBSECT> and [<DATA>] are.
+	6.)	Use ADDTECH to add:  clan_tech, is_tech, double_hs or flipable_arms.
+	7.)	Use settons <tons> to set the mech's tonnage.
+	8.) 	Use SETTYPE <MECH | GROUND | VTOL | NAVAL>.
+
+continued in mechmaking3
+mechmaking3
+===============================================================================
+                                Mechmaking (Part 2)
+-------------------------------------------------------------------------------
+	9.)	Use SETMOVE <TRACK | WHEEL | HOVER | VTOL | HULL | FOIL>
+	8.)	Use SETMAXSPEED <SPEED> which is the mechs' running MP
+	9.)	Use SETHEATSINKS <NUM> (Note: If double, put the # of heatsinks
+ and use addtech double_hs
+	10.)	Use SETJUMPSPEED <NUM>
+	11.)  	Finally, use SETLRSRANGE <NUM>, SETTACRANGE <NUM> and 
+SETSCANRANG <NUM> to set their ranges, which should be about 20.
+	12.)	Finally, use SAVENEW <ref> to save your mech.  You're all set!
+Please feel free to @destroy the mech after you're done since it's saved to
+a file as a template.
+
+Any questions/corrections/etc should goto Slayer (djansma@voyager.net).
+

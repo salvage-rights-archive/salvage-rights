@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/cm-ambush.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_cm_ambush_zip_20261218.zip
+TITLE: cm-ambush.zip
+
+ZIP archive with 12 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/cm-ambush.dep (13396 bytes)
+  resource/UserMissions/cm-ambush.mw4 (1261505 bytes)
+  resource/UserMissions/CM-Ambush.nfo (604 bytes)
+  resource/UserMissions/CM-Ambush.tga (37650 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/ambush.dep (8691 bytes)
+  resource/maps/ambush.mw4 (3359065 bytes)
+  resource/ (0 bytes)
+  resource/UserMissions/CM-Ambush.nfx (605 bytes)
+  CM-Ambush.txt (2799 bytes)
+  Clouds Instructions.txt (1207 bytes)
+
+--- Preview: CM-Ambush.txt ---
+CM_Ambush is a mountainious map with deep water coving the lower parts of the map. This map has underwater and above water fighting. Team one base is located in the NE corner of the map, and Team 2 is located in the SW corner. The Center Base is owned by the RoughRiders. Each base has turret defenses, mech bays, and hogarth dropships. There is 2 destroyers , one for team one and one for team two. 6 Harrasers per team are setup as well. The center base is AI controled with Turrets,Dropship,mechbays, and 4 AI mechs all allied with the RoughRiders. The Center Area is the High ground and worth trying to get control of. Jump jets are required to navigate this map due to the steap cliffs and deep water. There are also ambush pits about the map good for hidding in :) (these pits need jets to get out of them). This map has been going through alot of beta testing amounst CM. Been taking suggestions and taking more time with this map to bring out a better looking map with a different playing style and layout. Snow footfalls work. Turrets work (but aren't quite a many as on my previous maps). Dropships bounce a bit on client side, but aren't bounching badly and can be shot and shoot back. Destroyers will travel the map this time if the water is deep enough :). Harrashers travel this map ok as well. Bots do ok traveling this map in Attrition gameplay, but not very well in Team Attrition (Yes another player map folks, hate it when the lattice won't cooperate with the server bots.). This map has trees as well. Its graphical look is far better than my other maps. The underwater battles are fun as well. All player styles can come into effect with this map as well. This map is set for Attrition and Team Attrition (2 Team). This map could be mission roll played by leagues if they so chose as well. Unfortunatly the only AI in MW4 that can be seen on Client side radar is the AI mechs and server bots ( I really hope this issue gets resolved soon :( ) This map has a mini map as well (shift M).Lighting has been ajusted and moving items will cast a shadow :)  An NFX file has been added in this zip for those of you who play Black Knight. All AI can bee seen on client side radar in Black Knight and turrets will fire normally. Most AI return fire on you can be seen as well. So this map plays more to design in Black Knight. 
+Copy the CM-Ambush/resource/maps files to your MW4 resource/maps folder
+Copy the CM-Ambush/resource/usermissions file to your MW4 resource/usermissions folder
+After doing the above, CM-Ambush should work for you in MW4 and Black Knight. Hope you enjoy this map as well.
+This map brought to you and made by Silver Cloud -Commander of Cloud's Mercs -Team Mercenary Unit for MW4.
+CM-Website
+http://members.home.net/windtaz1
+check us out :)
+Cloud - out
+
+
+
+--- Preview: Clouds Instructions.txt ---
+It has come to my attention that the reason that many players can't get onto CM servers is because they have the CM Maps incorrectly installed. All CM maps are ziped using winzip. I create sub folders within the zip, but winzip will make a folder with the map name and the subfolders are within these folders. So in order for CM maps to be installed correctly you will have to unzip the zip files to a seperate folder and then copy files in the subfolders (named map and usermissions) to their corrisponding subfolder in MW4/BK. There is only one zip file that has an self installing exe zipped within the folder and that is CM-BlackHills. It to must be extracted to a seperate folder and then click on the exe and when the installation begins tell the installer where your MW4 is located. DO NOT EXTRACT CM MADE MAPS DIRECTLY TO YOUR MW4/BK DIRECTORY AS IT WILL NOT WORK !! Also CM-BlackHills and CM-Gauntlet were made before the release of Black Knight and will have to have nfx files made for them in order to play them in BK. I hope this clearifies how to install CM Made Maps and that we may see more players on our servers playing on our maps as well
+
+Silver Cloud - Commander of Cloud's Mercs - out

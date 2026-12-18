@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_cityaslt_v1.12.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_cityaslt_20261218.zip
+TITLE: pa_m_cityaslt_v1.12.zip
+
+ZIP archive with 2 entries:
+  CityAslt.dpk (203421 bytes)
+  readme.txt (958 bytes)
+
+--- Preview: readme.txt ---
+Title: City Assault
+Description: Capture all 3 Headquaters buildings before your opponent. One is located at the Space port (team 1's drop point), One in the city center at the hyper pulse genrators, and the final base is at the City's military base(team 2's drop point). 
+Planet: Port Arthur
+Mutliplayer mission
+Primary op: Capture all headquarters buildings
+Settings:
+Small arty : 0
+large arty: 0
+Sensor probes:0
+time limit: none
+RP: 700000
+drop weight 990 tons
+notes: there are 4 arty crates 2 within the city and one on each hill top. Movement in the city can be difficult due to narrow streets, careful control of your mechs is required for successful piloting through the city. Waypoint use is highly suggested. This map took 27 hours to initially complete and was extensively revised and tested for bugs and fairness over a 2 week period. This final version is actually version 1.12.
+Creator, M-JEST3R
+created with SL league play in mind

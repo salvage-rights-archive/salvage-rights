@@ -1,0 +1,229 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/mechengpro1.3b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_mechengpro1_3b_zip_20261218.zip
+TITLE: mechengpro1.3b.zip
+
+ZIP archive with 4 entries:
+  leemeMEP13b.txt (2649 bytes)
+  Me_b66.bmp (97166 bytes)
+  Mep13b.exe (642112 bytes)
+  readmeMEP13b-EN.txt (2534 bytes)
+
+--- Preview: leemeMEP13b.txt ---
+********************************************
+*                                          *
+* Mech Engineer Pro 1.3beta (Por LokkenJP) *
+*                                          *
+*                                          *
+********************************************
+*       email: lokkenJP@terra.es           *
+********************************************
+
+
+Introducción:
+-------------
+
+  Esta nueva versión pretende actualizar
+a los últimos datos oficiales disponibles de FASA 
+las armas ya existentes en MechEngineer Pro 1.2.
+  Sólo se actualizarán las características, no el
+Battle Value de las mismas.
+
+  No se ha añadido equipamiento nuevo.
+
+  Por favor, si encuentras algún error mándame
+un email a la dirección de arriba. 
+
+
+
+Correcciones versión 1.3b:
+--------------------------
+
+Inner Sphere:
+
+Caseless AC10  Slots  6 -> 7
+Caseless AC20  Slots  9 -> 10
+
+Ultra AC 2     Tons   6 -> 7
+Ultra AC 10    Tons   12 -> 13
+
+BloodHound Probe  Tons  5 -> 2
+BloodHound Probe  Slots 2 -> 3
+
+Angel ECM      Tons   1.5 -> 2
+
+
+Los rangos de LB-X 2, 5 y 20 se han actualizado
+Los rangos de Ultra AC 2, 10 y 20 se han actualizado
+
+Especificada Distancia de accion de BloodHound Probe  (8).
+Especificada Distancia de accion de Beagle Probe  (4).
+
+
+Clan:
+
+Arrow IV       Tons   12 -> 15
+Arrow IV       Slots  12 -> 15
+
+Marcado como variable el peso y los slots del Targeting Computer, (clan).
+
+
+Nuevo:
+
+ * En las hojas impresas ahora aparece una cadena identificativa
+   de la versión del programa que generó dicha hoja.
+
+ * Nuevo BMP con el dibujo del Mech, con líneas más nítidas
+   y el diagrama de transferencia de daños más claro.
+
+ * Nuevo numero de versión en la ventana de Acerca De.
+
+ * Eliminada la dirección de Email del programador, (ya
+   no es funcional, aunque sigue disponible en el archivo
+   de ayuda). He intentado contactar con el para pedir
+   permiso para alterar el programa, pero sin éxito.
+   En su lugar aparece mi información de Update.
+
+
+
+Correcciones v. 1.3 Alpha:
+--------------------------
+
+
+Inner Sphere:
+
+LB-X AC 2       Slots  8 -> 4
+LB-X AC 2       Ammo   40 -> 45
+LB-X AC 5       Slots  6 -> 5
+LB-X AC 5       Ammo   16 -> 20
+LB-X AC 20      Ammo   4 -> 5
+
+Ultra AC 20     Heat   10 -> 8
+Ultra AC 20     Slots  11 -> 10
+
+Caseless AC 2   Ammo   67 -> 90
+Caseless AC 5   Ammo   30 -> 40
+Caseless AC 10  Ammo   15 -> 20
+Caseless AC 20  Ammo   8 -> 10
+
+Streak SRM 6    Slots  3 -> 2
+
+Thunderbolt 10  Tons   6 -> 7
+Thunderbolt 15  Tons   8 -> 11
+Thunderbolt 20  Tons   11 -> 15
+
+
+Clan:
+
+LB-X AC 20      Heat   6 -> 5
+
+
+
+--- Preview: readmeMEP13b-EN.txt ---
+********************************************
+*                                          *
+* Mech Engineer Pro 1.3beta (By LokkenJP)  *
+*                                          *
+*                                          *
+********************************************
+*       email: lokkenJP@terra.es           *
+********************************************
+
+
+Intro:
+------
+
+  This new version for Mech Engineer Pro updates
+weapon statics to the most recent FASA specs.
+  The Battle Value of the equipment has not been
+updated.
+
+  Also, no new equipment items have been added.
+
+  Please, contact me if you notice any other 
+outdated data within the program.
+
+
+Updates. Version 1.3b:
+----------------------
+
+Inner Sphere:
+
+Caseless AC10  Slots  6 -> 7
+Caseless AC20  Slots  9 -> 10
+
+Ultra AC 2     Tons   6 -> 7
+Ultra AC 10    Tons   12 -> 13
+
+BloodHound Probe  Tons  5 -> 2
+BloodHound Probe  Slots 2 -> 3
+
+Angel ECM      Tons   1.5 -> 2
+
+
+Ranges for LB-X 2, 5 y 20 AC's have been updated
+Ranges for Ultra AC 2, 10 y 20 have been updated
+
+Stated the maximum working distance for BloodHound Probe  (8).
+Stated the maximum working distance for Beagle Probe  (4).
+
+
+Clan:
+
+Arrow IV       Tons   12 -> 15
+Arrow IV       Slots  12 -> 15
+
+Marked as Variable(*) both Weight and Slots for Targeting Computer.
+
+
+New:
+
+ * Now the current version of the program is printed in the 
+   Mech Record Sheets.
+
+ * New improved BMP for mech Armor, clearer and with better
+   damage transference diagram.
+
+ * Updated the new version number in the 'About...' window.
+
+ * Changed the author's Email for my own credits. That email is
+   not fuctional now, nevertheless it is still included
+   in the Help File.
+   I've tryed to contact the author for allowing me to
+   perform the update, but with no success. Please, contact me
+   at the above email if you know about him.
+
+
+
+Updates v. 1.3 Alpha:
+---------------------
+
+
+Inner Sphere:
+
+LB-X AC 2       Slots  8 -> 4
+LB-X AC 2       Ammo   40 -> 45
+LB-X AC 5       Slots  6 -> 5
+LB-X AC 5       Ammo   16 -> 20
+LB-X AC 20      Ammo   4 -> 5
+
+Ultra AC 20     Heat   10 -> 8
+Ultra AC 20     Slots  11 -> 10
+
+Caseless AC 2   Ammo   67 -> 90
+Caseless AC 5   Ammo   30 -> 40
+Caseless AC 10  Ammo   15 -> 20
+Caseless AC 20  Ammo   8 -> 10
+
+Streak SRM 6    Slots  3 -> 2
+
+Thunderbolt 10  Tons   6 -> 7
+Thunderbolt 15  Tons   8 -> 11
+Thunderbolt 20  Tons   11 -> 15
+
+
+Clan:
+
+LB-X AC 20      Heat   6 -> 5
+
+

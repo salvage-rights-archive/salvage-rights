@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/whm-5j.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_whm_5j_zip_20261218.zip
+TITLE: whm-5j.zip
+
+ZIP archive with 1 entries:
+  whm-5j.txt (1945 bytes)
+
+--- Preview: whm-5j.txt ---
+______________WHM-5J_________________________WARHAMMER______________________
+
+
+
+TONNAGE:							70.0
+
+INTERNAL STRUCTURE:		endo steel			 3.5
+
+ENGINE:				350 XL				14.75
+
+	WALKING MP:	5
+	RUNNING MP:	8
+	JUMPING MP:	5
+
+HEAT SINKS:			16(32)				 6.0
+
+GYRO:								 4.0
+							
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			217				14.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		22		32/12
+	Rt/Lt TORSO		15		20/10
+	Rt/Lt ARM		11		 22
+	Rt/Lt LEG		15		 30
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RA		3		 7.0
+ER PPC				LA		3		 7.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium Laser			CT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Small Laser			 H		1		 0.5
+Jump Jet			CT		1		 1.0
+Jump Jets			RL		2		 2.0
+Jump Jets			LL		2		 2.0
+
+
+	This mech was custom designed with a friend of mine in mind. 
+Chris Colson has always been partial to the Warhammer and has driven one
+to more sucesses than I care to think of.  he has stumbled back to the
+drop ship on one leg and in even worse shape on occasions.  He always
+complained about not being able to move fast enough and not having quite
+enough armor or heat sinks to stay in a hot battle (though he rarely died
+he did shut down a few times).  Unfortunatly this wonderful mech got a bit
+of the shaft when 3050 technology arrived and FASA apparently felt why
+mess with a good thing.  well here is why.  This version through the new
+technology of endo steel construction and an XL engine saved enough weight
+to increase the engine size and add jump jets for unmatched manuverability
+in a mech so powerful.  With its 36 heat sinks overheating becomes much
+less of a concern.  I feel these advantages outway the disadvantege of
+risking shutdown in each torso from the XL engine.  I have yet to loose
+this varient in battle and it has brought down at least its share of enemy.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

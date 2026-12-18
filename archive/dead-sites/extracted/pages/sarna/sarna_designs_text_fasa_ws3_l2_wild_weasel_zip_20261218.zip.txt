@@ -1,0 +1,72 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/ws3-l2_wild_weasel.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_ws3_l2_wild_weasel_zip_20261218.zip
+TITLE: ws3-l2_wild_weasel.zip
+
+ZIP archive with 1 entries:
+  ws3-l2_wild_weasel.txt (2138 bytes)
+
+--- Preview: ws3-l2_wild_weasel.txt ---
+                          BattleMech Technical Readout
+
+WS3-L2 Wild Weasel
+
+Mass: 25 tons
+Chassis: Endo Steel
+Power Plant: Magna 250 XL
+Cruising Speed: 108.0 km/h
+Maximum Speed: 162.0 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+BattleTechnology #16
+Overweight by 1 ton.
+
+Type: WS3-L2 Wild Weasel
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 25
+
+Equipment                                                Mass
+Internal Structure: ES                                    1.5
+Engine:               250 XL                              6.5
+   Walking MP:         10
+   Running MP:         15 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:          80                                 5.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:             8               11
+   Center Torso (Rear):                       5
+   R/L Torso:                6                7
+   R/L Torso (Rear):                          4
+   R/L Arm:                  4                6
+   R/L Leg:                  6               10
+
+  BV : 568   Cost : 4561147
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                  CT         1        3       1.0
+Small Laser                   RA         1        1       0.5
+Small Laser                   LA         1        1       0.5
+Beagle Active Probe           LT         2        0       1.5
+Anti-Missile System           RT         1        1       0.5
+CASE                          RT         1        0       0.5
+@Anti-Missile System (12)     RT         1        0       1.0
+Guardian ECM Suite            RT         2        0       1.5
+*** ACTUATORS RA RH LA LH 
+*** ES RL1 LL1 RL1 LL1 RT1 LT1 RT1 LT1 RA1 LA1 RT1 LT1 RA1 LA1 
+ 
+*** END
+
+

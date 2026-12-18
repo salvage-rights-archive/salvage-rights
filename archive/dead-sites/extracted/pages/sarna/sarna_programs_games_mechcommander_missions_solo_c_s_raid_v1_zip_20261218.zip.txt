@@ -1,0 +1,48 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_raid_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_raid_v1_zip_20261218.zip
+TITLE: c_s_raid_v1.zip
+
+ZIP archive with 2 entries:
+  Raid.dpk (223937 bytes)
+  Raid.txt (1128 bytes)
+
+--- Preview: Raid.txt ---
+Author:			 Napalm
+
+Email address:		 napalmxx@yahoo.com
+
+Mission title:		 Wolf Raid
+
+Mission description:	The raid is important to avoid the trial of absorption by other clans and
+			 also to prevent the Jade Falcon to relaunch the invasion. As the Khan of
+			Jade Falcons is about choose between invasion or a Trial of Absorption.
+			Either way the Khan of Jade Falcon will have face 'Heigra' in coventry
+			and lose the facilities.
+			
+
+Planet:			 Cermak
+
+Solo or Multiplayer mission:	 Solo
+
+Primary Mission objective: 1- Destroy aerospace training grounds and the obtial guns.
+			   2- Destroy the command center and the excavation site.
+			   3- Capture the Research facilities and the Components Vaults.
+			   4- Destroy all defenders.
+                         
+Mission settings:
+			Small Arty: 2
+			Large Arty: 1
+			Sensor Probe: 2
+			Camera Drone: 1
+			Time Limit: NT
+			RP: 750,000
+			Drop Weight: 720
+			Tech: Clan
+
+Author comments: Use caution when approaching the base. A slow approach will help and have 
+		lotsa of fun. My first attemp to map making. Pleaz comment on my map.
+
+
+
+

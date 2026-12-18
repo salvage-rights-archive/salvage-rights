@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_engagement_v3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_engagement_v3_zi_20261218.zip
+TITLE: pa_s_engagement_v3.zip
+
+ZIP archive with 2 entries:
+  Engage.dpk (164918 bytes)
+  readmefirst.txt (1361 bytes)
+
+--- Preview: readmefirst.txt ---
+Not part of Operation Salamander!
+
+Side: Inner Sphere
+RP: 400,000
+Drop Weight: 420 tons
+Objectives: Destroy all enemy mechs.
+            Defend Recently captured Clan HQ
+Artillery: 4 Light, 2 Heavy
+Camera: 0
+Sensors: 0
+
+This is a fast pace engagement, in which you support several computer controlled mechs against 
+a superior clan foe.  It is very easy to get interested in the action around you so be careful.
+
+
+Version 2 Changes
+1.) Upped dropped tonnage to 360
+
+2.) Moved Masakari back a bit
+
+3.) Put an 8 sec. delay on the clan mechs
+
+4.) Heavily altered the terrain.  Forest is replaced by a Rural farming community.
+
+
+Version 3 Changes
+1.) Moved the clan and IS lines back a bit, and moving the drop zone back a small ammount.
+
+2.) Changed arty to 4 Small and 2 Large
+
+3.) Cut clan delay to 4 Seconds.
+
+4.) Changed the colors of the southern binary(Navy and Red).
+
+5.) Added a Second Drop Zone
+
+6.) Added a Secondary(Guard Building) Objective.
+
+7.) Made drop tonnage 420
+
+8.) IS has 24 mechs now, Added a Turkina, with a Destroy building order.
+
+9.) Made the terrain more interesting(Industrial park in the south w/fuel tanks, docks etc.)
+
+10.) Added a some hills, one has a Raven on top which spots enemy forces for you.
+
+Author: Marc Birdsell aka Birdman
+E-mail: mbirdman@micron.net for ideas and comments

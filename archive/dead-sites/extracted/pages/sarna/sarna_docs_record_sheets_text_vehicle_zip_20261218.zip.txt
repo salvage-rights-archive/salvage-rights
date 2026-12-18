@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/vehicle.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_vehicle_zip_20261218.zip
+TITLE: vehicle.zip
+
+ZIP archive with 1 entries:
+  vehicle.txt (1100 bytes)
+
+--- Preview: vehicle.txt ---
+Vehicle Record Sheet
+Unit Type_______________
+Driving Skill__________Gunnery Skill__________
+Tonnage_____
+Cruising Speed_____
+Flank Speed_____
+Engine Rating_____Tonnage_____Fusion [ ]  I.C.E. [ ] 
+Control Tonnage_____Lift Equiptment_____Power Amp._____
+Heat Sinks_____
+Internal Structure__________
+Turret__________
+Armor:    Points         Total Tons_____
+Front     _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+L/R Side  _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Back      _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Turret    _____  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Internal : Points
+Front     _____  OOOOOOOOOO
+L/R Side  _____  OOOOOOOOOO
+Back      _____  OOOOOOOOOO
+Turret    _____  OOOOOOOOOO
+Weapons and Ammo
+1.) ____________________
+2.) ____________________
+3.) ____________________
+4.) ____________________
+5.) ____________________
+6.) ____________________
+7.) ____________________
+8.) ____________________
+9.) ____________________
+10.) ____________________
+
+

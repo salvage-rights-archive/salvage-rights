@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/factions/innersphere/armed_foces_of_the_federated_suns.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_factions_innersphere_armed_foces_of_the_federated_suns_zip_20261218.zip
+TITLE: armed_foces_of_the_federated_suns.zip
+
+ZIP archive with 1 entries:
+  armed_foces_of_the_federated_suns.xls (82944 bytes)

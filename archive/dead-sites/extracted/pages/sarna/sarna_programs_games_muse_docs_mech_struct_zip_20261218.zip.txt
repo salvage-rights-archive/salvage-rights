@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/docs/mech_struct.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_docs_mech_struct_zip_20261218.zip
+TITLE: mech_struct.zip
+
+ZIP archive with 1 entries:
+  mech_struct.txt (778 bytes)
+
+--- Preview: mech_struct.txt ---
+Compiled by Nic Jansma (nicjansma@sarna.net)
+
+MUSE Mech Data Structure
+[Tons] [TAC] [LRS] [SCAN] [HS] [RUN SPEED (kph)] [Jump Speed (kph)] [SPECIALS]
+(Each Section (LA, RA, LT, RT, CT, LL, RL, H))
+{
+[Armor] [Internal] [Rear] [CASE/Etc]
+(Each Crit)
+{
+[Type] [Ammo/Etc] [Rear/Ultra/Etc]
+}
+}
+[Type=0] [Move=0]
+
+MEP Mech Data Structure
+MEP1
+Name:[Name]
+??
+??
+??
+??
+??
+[CV]
+[Clan/InnerSphere]
+[Year]
+[Type]
+[ Tons]
+[Engine Type]
+[HS Type]
+[IS Armor Type]
+[Outter Armor Type]
+[Walk]
+[Jump]
+[HS]
+[Curr. Weap Table]
+[Armor Count]
+[Armor]
+[Armor]
+HD[#]MAX[#]INT[#]
+LA12MAX12INT06
+LF12MAX16INT08
+LB04
+CF16MAX22INT11
+CB06
+RF12MAX16INT08
+RB04
+RA12MAX12INT06
+LL14MAX16INT08
+RL14MAX16INT08
+
+
+
+LA, RA, LT, RT, CT, LL, RL, H
+LA, RA, LT, RT, 

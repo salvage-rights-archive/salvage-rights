@@ -1,0 +1,388 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar3025/mwver043src.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar3025_mwver043src_zip_20261218.zip
+TITLE: mwver043src.zip
+
+ZIP archive with 170 entries:
+  ASCII.TXT (2527 bytes)
+  LOADA.CPP (5340 bytes)
+  MECHPHAS.CPP (26645 bytes)
+  FUNCS.CPP (37173 bytes)
+  PHASES.CPP (10054 bytes)
+  DRAW.CPP (25462 bytes)
+  STRUCT.CPP (19082 bytes)
+  MACRO.CPP (88 bytes)
+  INFFUNC.CPP (39797 bytes)
+  READOPTS.CPP (25114 bytes)
+  MECHFUNC.CPP (126660 bytes)
+  AIMOVE.CPP (37154 bytes)
+  AI.CPP (8453 bytes)
+  AIWEAP.CPP (6931 bytes)
+  AIRAD.CPP (5318 bytes)
+  INIT.CPP (1626 bytes)
+  ELM/ (0 bytes)
+  ELM/KANAZUCH.ELM (54 bytes)
+  ELM/RAIDEN.ELM (45 bytes)
+  ELM/CAVALERF.ELM (52 bytes)
+  ELM/ELEMENT.ELM (53 bytes)
+  INF/ (0 bytes)
+  INF/MECRIFLE.INF (74 bytes)
+  INF/MECSRM.INF (68 bytes)
+  INF/JMPSRM.INF (68 bytes)
+  INF/MECMRM.INF (68 bytes)
+  INF/MECLRM.INF (68 bytes)
+  MAP/ (0 bytes)
+  MAP/BASIC2.MAP (584 bytes)
+  MAP/RIVER.MAP (584 bytes)
+  MAP/NULL.MAP (584 bytes)
+  MAP/ISLAND.MAP (584 bytes)
+  MAP/BASIC.MAP (584 bytes)
+  MAP/CRAG.MAP (584 bytes)
+  MAP/VALLEY.MAP (584 bytes)
+  MAP/BASICP.MAP (898 bytes)
+  MAP/SAVE.MAP (584 bytes)
+  MAP/TRENCH.MAP (584 bytes)
+  MAP/RIVER2.MAP (584 bytes)
+  MAP/BASIC2.MSK (584 bytes)
+  MAP/BASIC.MSK (584 bytes)
+  MAP/SAVE.MSK (584 bytes)
+  MAP/TRENCH.MSK (584 bytes)
+  MAP/RIVER2.MSK (584 bytes)
+  MAP/NULL.MSK (584 bytes)
+  MAP/FOREST.MAP (584 bytes)
+  MAP/FOREST2.MAP (584 bytes)
+  MEC/ (0 bytes)
+  MEC/AS7-K.MEC (330 bytes)
+  MEC/AV1-0.MEC (275 bytes)
+  MEC/AWS-8Q.MEC (299 bytes)
+  MEC/AXM-1N.MEC (293 bytes)
+  MEC/VULTURE.MEC (256 bytes)
+  MEC/BL9-KNT.MEC (360 bytes)
+  MEC/MADCAT.MEC (303 bytes)
+  MEC/CHP-1N.MEC (248 bytes)
+  MEC/RYOKEN.MEC (348 bytes)
+  MEC/HGN-732.MEC (345 bytes)
+  MEC/JR7-D.MEC (251 bytes)
+  MEC/KGC-001.MEC (354 bytes)
+  MEC/MAD-5S.MEC (282 bytes)
+  MEC/MAL-1R.MEC (366 bytes)
+  MEC/SHD-2H.MEC (267 bytes)
+  MEC/WHM-6R.MEC (295 bytes)
+  MEC/LOKI.MEC (301 bytes)
+  MEC/THOR.MEC (288 bytes)
+  MEC/PXH-1.MEC (273 bytes)
+  MEC/TDR-5S.MEC (299 bytes)
+  MEC/SCP-1R.MEC (296 bytes)
+  MEC/STG-3A.MEC (269 bytes)
+  MEC/AS7-D.MEC (302 bytes)
+  MEC/WSP-1A.MEC (268 bytes)
+  MANUAL.TXT (21407 bytes)
+  MECHLOAD.CPP (5190 bytes)
+  LOS7.CPP (11166 bytes)
+  WEAPON.DAT (25153 bytes)
+  AMMO.DAT (9117 bytes)
+  MECHSPR1.PCX (12909 bytes)
+  SPRITE2A.PCX (151851 bytes)
+  MEP/ (0 bytes)
+  MEP/AWS-8Q.MEP (2343 bytes)
+  MEP/AS7-S.MEP (2588 bytes)
+  MECH7.CPP (15682 bytes)
+  PLT/ (0 bytes)
+  PLT/REGULAR.PLT (23 bytes)
+  PLT/VETRAN.PLT (22 bytes)
+  PLT/PLTFRM.TXT (45 bytes)
+  PLT/ELITE.PLT (21 bytes)
+  PLT/BRAWN.PLT (21 bytes)
+  PLT/QUICK.PLT (21 bytes)
+  PLT/GREEN.PLT (21 bytes)
+  PLT/SAMURAI.PLT (23 bytes)
+  PLT/RECRUIT.PLT (23 bytes)
+  PLT/CIVILIAN.PLT (25 bytes)
+  PLT/LEGEND.PLT (22 bytes)
+  SCEN/ (0 bytes)
+  SCEN/TEST1.BRF (357 bytes)
+  SCEN/TEST1.OPT (2540 bytes)
+  SCEN/TEST1.SCN (572 bytes)
+  DATA1.CPP (19175 bytes)
+  WEAPDAT2.CPP (8717 bytes)
+  MECHAI.CPP (8442 bytes)
+  MECHAIWP.CPP (10919 bytes)
+  SPR/ (0 bytes)
+  SPR/INF/ (0 bytes)
+  SPR/INF/GREYINF.PCX (4156 bytes)
+  SPR/INF/redinf.pcx (3480 bytes)
+  SPR/INF/blueinf.pcx (3480 bytes)
+  SPR/INF/blackinf.pcx (4156 bytes)
+  SPR/VEC/ (0 bytes)
+  SPR/VEC/greytank.pcx (4088 bytes)
+  SPR/VEC/darktank.pcx (4088 bytes)
+  SPR/VEC/greypnzr.pcx (4395 bytes)
+  SPR/VEC/BLUEVEC.PCX (2899 bytes)
+  SPR/VEC/REDVEC.PCX (2816 bytes)
+  SPR/VEC/GREYVEC.PCX (4452 bytes)
+  SPR/ELM/ (0 bytes)
+  SPR/ELM/Blackelm.pcx (2679 bytes)
+  SPR/ELM/Blueelm.pcx (2679 bytes)
+  SPR/ELM/Greyelm.pcx (4694 bytes)
+  SPR/ELM/Redelm.pcx (2679 bytes)
+  SPR/MEC/ (0 bytes)
+  SPR/MEC/Blackwar.pcx (5563 bytes)
+  SPR/MEC/BlueWar.pcx (4982 bytes)
+  SPR/MEC/darkmcat.pcx (6504 bytes)
+  SPR/MEC/darkvult.pcx (6955 bytes)
+  SPR/MEC/DEFAULT.PCX (5610 bytes)
+  SPR/MEC/GrayJen.pcx (5831 bytes)
+  SPR/MEC/GREYGOL.PCX (6967 bytes)
+  SPR/MEC/GREYJEN.PCX (5831 bytes)
+  SPR/MEC/GREYMAR.PCX (4935 bytes)
+  SPR/MEC/greyshd.pcx (5599 bytes)
+  SPR/MEC/GREYTBLT.PCX (5256 bytes)
+  SPR/MEC/GreyWar.pcx (5613 bytes)
+  SPR/MEC/RedWar.pcx (4445 bytes)
+  SPR/MEC/ARC1WASP.pcx (5593 bytes)
+  SPR/MEC/BLDATLAS.pcx (7009 bytes)
+  ROT2.PCX (14997 bytes)
+  OPTIONS.DAT (2542 bytes)
+  EXTRAS.CPP (279 bytes)
+  INFLOAD.CPP (2173 bytes)
+  EFFECTS.PCX (1540 bytes)
+  VEC/ (0 bytes)
+  VEC/SCORPION.VEC (88 bytes)
+  VEC/HUNTER.VEC (84 bytes)
+  VEC/MANTCORE.VEC (93 bytes)
+  32X36.PCX (1188 bytes)
+  ABOUT.TXT (2882 bytes)
+  manifest.txt (3093 bytes)
+  INFPHAS.CPP (8078 bytes)
+  ELMLOAD.CPP (2202 bytes)
+  INFAI.CPP (1962 bytes)
+  INFAIWP.CPP (1440 bytes)
+  ARMLOAD.CPP (2234 bytes)
+  ELMPHAS.CPP (7902 bytes)
+  ELMFUNC.CPP (44179 bytes)
+  ELMAI.CPP (1963 bytes)
+  ELMAIWP.CPP (1442 bytes)
+  VECLOAD.CPP (3734 bytes)
+  VECPHAS.CPP (7464 bytes)
+  VECFUNC.CPP (47110 bytes)
+  VECAI.CPP (1960 bytes)
+  VECAIWP.CPP (1471 bytes)
+  Makefile.win (494 bytes)
+  mw.dev (232 bytes)
+  UPDATE.TXT (437 bytes)
+  MEPDATA.CPP (15113 bytes)
+  MEPLOAD.CPP (22963 bytes)
+  MISSION.DAT (753 bytes)
+  license.txt (18353 bytes)
+
+--- Preview: ASCII.TXT ---
+������������������������������������������������������������������������������
+                Regular ASCII Chart (character codes 0 - 127)
+  000   (nul)   016  (dle)   032 sp   048 0   064 @   080 P   096 `   112 p
+  001  (soh)   017  (dc1)   033 !    049 1   065 A   081 Q   097 a   113 q
+  002  (stx)   018  (dc2)   034 "    050 2   066 B   082 R   098 b   114 r
+  003  (etx)   019  (dc3)   035 #    051 3   067 C   083 S   099 c   115 s
+  004  (eot)   020  (dc4)   036 $    052 4   068 D   084 T   100 d   116 t
+  005  (enq)   021  (nak)   037 %    053 5   069 E   085 U   101 e   117 u
+  006  (ack)   022  (syn)   038 &    054 6   070 F   086 V   102 f   118 v
+  007  (bel)   023  (etb)   039 '    055 7   071 G   087 W   103 g   119 w
+  008  (bs)    024  (can)   040 (    056 8   072 H   088 X   104 h   120 x
+  009   (tab)   025  (em)    041 )    057 9   073 I   089 Y   105 i   121 y
+  010   (lf)    026   (eof)   042 *    058 :   074 J   090 Z   106 j   122 z
+  011  (vt)    027  (esc)   043 +    059 ;   075 K   091 [   107 k   123 {
+  012  (np)    028  (fs)    044 ,    060 <   076 L   092 \   108 l   124 |
+  013   (cr)    029  (gs)    045 -    061 =   077 M   093 ]   109 m   125 }
+  014  (so)    030  (rs)    046 .    062 >   078 N   094 ^   110 n   126 ~
+  015  (si)    031  (us)    047 /    063 ?   079 O   095 _   111 o   127 
+
+               Extended ASCII Chart (character codes 128 - 255)
+    128 �   143 �   158 �   172 �   186 �   200 �   214 �   228 �   242 �
+    129 �   144 �   159 �   173 �   187 �   201 �   215 �   229 �   243 �
+    130 �   145 �   160 �   174 �   188 �   202 �   216 �   230 �   244 �
+    131 �   146 �   161 �   175 �   189 �   203 �   217 �   231 �   245 �
+    132 �   147 �   162 �   176 �   190 �   204 �   218 �   232 �   246 �
+    133 �   148 �   163 �   177 �   191 �   205 �   219 �   233 �   247 �
+    134 �   149 �   164 �   178 �   192 �   206 �   220 �   234 �   248 �
+    135 �   150 �   165 �   179 �   193 �   207 �   221 �   235 �   249 �
+    136 �   151 �   166 �   180 �   194 �   208 �   222 �   236 �   250 �
+    137 �   152 �   167 �   181 �   195 �   209 �   223 �   237 �   251 �
+    138 �   153 �   168 �   182 �   196 �   210 �   224 �   238 �   252 �
+    139 �   154 �   169 �   183 �   197 �   211 �   225 �   239 �   253 �
+    140 �   155 �   170 �   184 �   198 �   212 �   226 �   240 �   254 �
+    141 �   156 �   171 �   185 �   199 �   213 �   227 �   241 �   255
+    142 �   157 �
+
+
+
+--- Preview: MANUAL.TXT ---
+------------------------------------------------------------------------------
+MechWar ver.043 Alpha Manual
+April 24th 2001
+contact juton@webave.com
+------------------------------------------------------------------------------
+Sections :
+1.1   What is BattleTech?
+1.2   Credits
+1.3   About
+1.4   Copyright and Liscence
+1.5   Compiling
+
+2.0   Phases
+2.1   Initiative Phase
+2.2   Movement Phase
+2.2.1 Movement Options
+2.3   Reaction Phase
+2.4   Weapon Phase
+2.5   Physical Phase
+2.6   Heat Phase
+2.7   End Phase
+
+3.0   General Rules
+3.1   Movement
+3.1.1 Stacking
+3.2   Trees and LOS
+3.3   Falling and going prone
+3.4   Damage
+3.5   Critical Hits
+3.6   Pilot Damage
+3.7   Heat
+3.7.1 Fire
+
+3.8   Universal Keys
+
+4.0   AI
+
+5.0   Editing
+5.0.1 Note
+5.1   Mission.dat
+5.1.1 Options.dat
+5.2   MechFiles (.MEC)
+5.3   MapFiles  (.MAP)
+5.4   *MaskFiles(.MSK)
+5.5   Sprites   (Sprite1.pcx)
+5.6   Pilot Files
+5.7   Mech Sprites
+5.7.1 Fire Mask
+ What new.
+------------------------------------------------------------------------------
+
+1.1 What is BattleTech?
+
+BattleTech is a turn based war game set in the 31st century, where
+the primary combatants are 40-foot tall BattleMechs. BattleMechs are
+vaguely humanoid shaped walking tanks armed with a mixture of missiles,
+autocannons and lasers.
+
+The RPG (Role Playing Game) set in the BattleTech universe is called
+Mechwarrior and is its third Version.
+
+Battletech has also spawned several (official) video games :
+Crescent Hawks Inception
+Crescent Hawks Revenge
+Mechwarrior
+Mechwarrior II, Ghost Bears Legacy, Mercenaries
+Mechwarrior III, Pirates Moon
+Mechwarrior IV, Black Knight
+MechCommander
+MechCommander II
+
+it has also given insperation to a number of fan made games
+MechWar 1.12 / MechWar 1.2 (Klaus Breuer)
+BattleTech Mercenaries     (Jason Ozubko)
+Neveron                  http://www3.neveron.com
+Titans of Steel          http://www.titansofsteel.de
+
+and In development
+MechWar 2                http://www.redshift.com/~harlidobib/Mechwar
+MechWar 3D               http://www.mechwar3d.virtualave.com/
+BattleTech Total Control http://bttotalcontrol.sourceforge.net/
+MegaMek                  http://megamek.sourceforge.net/
+Warfare (German)         http://www.mechforce.de/computer/warfare/warfare.html
+
+and of course MechWar 3025
+
+If you want to find out more about BattleTech you can check out
+classicbattletech.com, sarna.net or rec.games.mecha.
+
+1.2 Credits
+
+So far all the programming, webdesign, and graphics where done by :
+Gregg Henry (juton@webave.com)
+
+BattleTech, Mech, BattleMech and MechWarrior are Registered Trademarks of 
+WizKids, LLC.  Original BattleTech material Copyright by  WizKids, LLC.  
+All Rights Reserved.  Used without permission.
+
+The game is developed with :
+Borland's Turbo C++ v4.5 : Once Commercial, now free software package
+DJGPP   : Dos port of GCC, Available from delorie.com
+RHIDE   : C++ IDE, Available from delorie.com
+ALLEGRO : Freeware graphics library, available from allegro.net
+
+Special thanks goes out to :
+Klaus Breuer         : The programmer of MechWar 1.12
+Howling Moon Studios : Creators of the .MEP files
+
+Also thanks goes out to some 'testers' :
+Ben Sisson
+Marc Jones
+Brad Misterek
+Joseph Tyx
+garfy@gmx.net
+Brian Schulz
+
+1.3 About
+
+This program is an attempt to recreate BattleTech on the
+PC, and will include full Level 1 and Level 2 rules.
+Level 3 will be partially implemented, due to some
+of the overarching complexities that a full Level 3
+rule set would demand.
+
+This game is currently FREEWARE, you are free to copy, use
+and distribute to any private individual. This game is not
+to be sold.
+
+Once the basic program has been completed, the code will also be
+released free to the public under a public liscence to be
+decided latter.
+
+The Alpha phase will continue for a few more months untill
+the framework for all the desired features has been added.
+
+The Beta phase should start around July 2002, it will
+mainly concern improving playability/appeareance/functionality.
+The game will resemble the final version near the end of
+development.
+
+Once I add the larger features (Enhanced AI and multiplayer) the 
+code will be open sourced so that the Battle-tech community can 
+take it and run with it. At this point only some bug fixes shoul be needed.
+
+
+1.4 COPYRIGHT AND LICENSE INFORMATION
+
+MechWar 3025 - Copyright (C) 2002 Gregg Henry (juton@webave.com)
+  
+This program is free software; you can redistribute it and/or modify it 
+under the terms of the GNU General Public License as published by the Free 
+Software Foundation; either version 2 of the License, or (at your option) 
+any later version.
+  
+This program is distributed in the hope that it will be useful, but 
+WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY 
+or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License 
+for more details.
+
+BattleTech, Mech, BattleMech and MechWarrior are Registered Trademarks of 
+WizKids, LLC.  Original BattleTech material Copyright by  WizKids, LLC.  
+All Rights Reserved.  Used without permission.
+
+1.5 Compiling
+
+All versions of MechWar 3025 use Allegro, a free open source game 
+library available from http://allegro.cc . You will need to get
+allegro and compile it for you system and compiler. I've only
+tested it with the statically linked library.
+
+For DOS,

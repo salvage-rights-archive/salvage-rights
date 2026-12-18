@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/media/audio/sounds_mw2snds.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_audio_sounds_mw2snds_zip_20261218.zip
+TITLE: sounds_mw2snds.zip
+
+ZIP archive with 9 entries:
+  INCMSG2.WAV (54972 bytes)
+  INCOMSG.WAV (66830 bytes)
+  INSPTSUC.WAV (53378 bytes)
+  LASERHIT.WAV (11044 bytes)
+  MECHSTRT.WAV (143196 bytes)
+  MSLAUNCH.WAV (51708 bytes)
+  MSSLLOCK.WAV (77768 bytes)
+  SHTDWN2.WAV (38214 bytes)
+  MW2SNDS.TXT (596 bytes)
+
+--- Preview: MW2SNDS.TXT ---
+Here are the wav files included in mw2snds.zip
+ filename       Size       What it sounds like
+INCMSG2  WAV   54,972  Incoming msg..training command
+INCOMSG  WAV   66,830  same as above with a little more pause
+INSPTSUC WAV   53,378  Inspection successful
+LASERHIT WAV   11,044  Sound of a laser hitting your mech
+MECHSTRT WAV  143,196  The cool sound of your mech powering up.
+MSLAUNCH WAV   51,708  A missle launch
+MSSLLOCK WAV   77,768  Your weapons computer gets a missle lock
+SHTDWN2  WAV   38,214  The cool sound of your mech shutting down.
+    8 file(s) 497,110 bytes
+         
+

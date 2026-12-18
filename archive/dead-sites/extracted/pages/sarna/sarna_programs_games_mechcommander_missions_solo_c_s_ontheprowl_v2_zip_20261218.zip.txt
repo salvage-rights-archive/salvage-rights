@@ -1,0 +1,53 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_ontheprowl_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_ontheprowl_v2_zip_20261218.zip
+TITLE: c_s_ontheprowl_v2.zip
+
+ZIP archive with 2 entries:
+  OnTheProwl.txt (1655 bytes)
+  Prowl.dpk (203892 bytes)
+
+--- Preview: OnTheProwl.txt ---
+On the Prowl v1.1 information
+
+Author:Peregrine
+
+email:canal@alltel.net
+
+Title:C_S_On the Prowl_v1. 
+
+Mission Description: This mission takes place
+after the initial defeat of the Jaguars.  Several Renegade factions
+split up, here is one of the factions, causing trouble. 
+Clan Smoke Jaguar, as dishonorable as they are (remember they were digging
+up nukes) Attacked a Jade Falcon world and took the Falcon's genetic
+material, it is imperative that you rescue both giftakes from their
+Component Vault and HeadQuarters building.  The Broken Clan of the Jaguar
+are not very powerful, but with the facilities to train MechWarriors, they
+can train more fighters.  Destroy the Barracks and level all the enemy units
+they will pay for Stealing Falcon Genetic Material!
+
+Planet: Cermak 
+
+Primary objective: Rescue the Stolen Giftakes and Destroy the MechWarrior
+Barracks.  Eliminate all resistance.
+
+Mission settings: Small artillery: 3
+		  Large artillery:1
+                  Sensor probes: 2
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 430000
+                  Drop limit: 320
+                  Technology Base: Clan
+
+New things: Deleted one mech repair bay, added another enemy mech.
+
+
+Author's Comments:Please note this is my first mission I think it was pretty good, there
+is strategy involved, and multiple ways to accomplish your goals.  One 
+thing I might change in a future version is the fact that Shadow Cats
+do not have missiles and I have a few patrolling in a wooded area, not
+a biggie.  (Might Change them to Cougars)
+
+have fun and good hunting

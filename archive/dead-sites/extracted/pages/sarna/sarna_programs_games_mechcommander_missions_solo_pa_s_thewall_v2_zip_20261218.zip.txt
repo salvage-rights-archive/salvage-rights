@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_thewall_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_thewall_v2_zip_20261218.zip
+TITLE: pa_s_thewall_v2.zip
+
+ZIP archive with 2 entries:
+  TheWall.txt (1130 bytes)
+  TheWall.dpk (189795 bytes)
+
+--- Preview: TheWall.txt ---
+Author: Doc Halloween
+
+Email: dochalloween@hotmail.com
+
+Mission Title: The Wall
+
+Version: V2
+
+Note: This is the revised version after review by fellow Mech Commander Gold players &
+offical Dropship Command mission testers.
+
+Description: 
+Your team is a spear-head for a second front on planet. 
+All enemy forces have been sent to the Northern sectors of the planet leaving a back door 
+fairly defenseless. Command has spent considerable time and money to get you undetected around 
+orbital sensors to this Southern sector. It is your teams job to breech the three walls making 
+way for more lances to exploit. With our forces to the North and South we will sandwich the Clan 
+in the Middle.
+
+Planet: Port Author
+
+Type: Solo
+
+Primary Objectives:
+Breech Defensive Wall; Destroy Sensor Tower, Sensor Control, & Underground Bunker; Find way 
+through the natural defensive  mountain chain; Destroy Large Gate, HeadQuarters, and Auxilary 
+Power
+
+Mission Settings:
+Artillery 0, Sensor Probes 0, Camera Drones 0, Time Limit None, RP levels 140000, Team Inner 
+Sphere, Drop Weight 200 
+
+File size: 186KB
+
+

@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/warfare/menuwarfare.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_warfare_menuwarfare_zip_20261218.zip
+TITLE: menuwarfare.zip
+
+ZIP archive with 2 entries:
+  Readme.txt (931 bytes)
+  WarMenu.exe (334336 bytes)
+
+--- Preview: Readme.txt ---
+Folgende Mechs sind schon eingebaut
+
+Leicht				      DATEN  	      BILD
+   # CMD-2D Commando    (25t)		X				
+   # SDR-5V Spider      (30t)
+   # JR7-D Jenner       (35t)		X		X
+   # PNT-9R Panther     (35t)		X
+   # WTH-1 Withworth    (40t)
+   # ASN-21 Assassin    (40t)		X		X
+   # CLNT-2-3T Clint    (40t)		X		X
+   # HER-2S Hermes II   (40t)
+   # CDA-2D Cicada      (40t)		X
+Mittlere
+   # VND-1R Vindicator  (45t)
+   # HBK-4G Hunchback   (50t)		X		X
+   # TBT-5N Trebuchet   (50t)		X
+   # ENF-4R Enforcer    (50t)
+   # DV-6M Dervish      (55t)		X		X
+Schwer
+   # DRG-1N Dragon      (60t)		X
+   # QKD-4G Quickdraw   (60t)		X		X
+   # JM6-S Jägermech    (65t)
+   # CPLT-C1 Catapult   (65t)
+   # GHR-5H Grashopper  (70t)
+
+Überschwer
+   # AWS-8Q Awesome     (80t) 		X
+   # ZEU-80 Zeus        (80t) 
+   # CP-10-Z Cyclops    (90t) 
+   # BNC-3E Banshee     (95t) 		X		X
+   # AS7-D Atlas       (100t)		X		X
+
+
+
+

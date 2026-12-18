@@ -1,0 +1,54 @@
+SOURCE: https://www.sarna.net/files/download/designs/btech_3.1b/fasa/3058.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_btech_3_1b_fasa_3058_zip_20261218.zip
+TITLE: 3058.zip
+
+ZIP archive with 3 entries:
+  IS3058.MEC (19338 bytes)
+  CLAN3058.MEC (16115 bytes)
+  3058.TXT (644 bytes)
+
+--- Preview: 3058.TXT ---
+This is the IS3058.MEC and CLAN3058.MEC files for Todd A Andersons
+
+Windows based Mech Editor.
+
+
+
+
+
+The following mechs has been altered:
+
+
+
+EXC-B2 Excalibur
+
+	CASE removed from both torsos to fit into the right weight class.
+
+
+
+CTS-6Y Cestus
+
+	Removed 1 ton of Gauss Rifle ammo from the Center Torso. Again
+
+	the mech was overweight.
+
+
+
+Turkina - C
+
+	Removed one double heat sink, because there was not enough
+
+	Critical Hit Locations and added another ton of LB 20-X ammo.
+
+
+
+Nobori-nin - C
+
+	Has been left out due to errors in the Technical Readout.
+
+
+
+If you find any errors please let me know.
+
+jnw@gpu.srv.ualberta.ca

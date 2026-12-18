@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_vee/fasa/v-rs-da-vehicles.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_vee_fasa_v_rs_da_vehicles_zip_20261218.zip
+TITLE: v-rs-da-vehicles.zip
+
+ZIP archive with 16 entries:
+  M.A.S.H. Vehicle MIT23.hmv (4267 bytes)
+  Marksman Tank M1.hmv (4372 bytes)
+  Mobile Tactical Command HQ.hmv (1106 bytes)
+  Ranger Infantry Fighting Vehicle VV1.hmv (4728 bytes)
+  Scimitar Hover Combat Vehicle MK2.hmv (1976 bytes)
+  Shandra Advanced Scout Vehicle.hmv (1087 bytes)
+  Strategic Missile Carrier JESII.hmv (3536 bytes)
+  Tactical Missile Carrier JES.hmv (4481 bytes)
+  Tank Destroyer SM1.hmv (4679 bytes)
+  Transportable Field Repair JI100.hmv (4123 bytes)
+  Behemoth IITank.hmv (4629 bytes)
+  Condor Multi-Purpose Tank.hmv (6544 bytes)
+  Demon Medium Tank.hmv (4595 bytes)
+  DI Schmitt Tank.hmv (3669 bytes)
+  Fox Armored Car.hmv (4006 bytes)
+  Joust Medium Tank BE701.hmv (6138 bytes)

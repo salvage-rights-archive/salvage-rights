@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/cm-gauntlet.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_cm_gauntlet_zip_20261218.zip
+TITLE: cm-gauntlet.zip
+
+ZIP archive with 10 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/cm-gauntlet.dep (13663 bytes)
+  resource/UserMissions/cm-gauntlet.mw4 (1513980 bytes)
+  resource/UserMissions/CM-Gauntlet.nfo (612 bytes)
+  resource/UserMissions/CM-Gauntlet.tga (37650 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/sctest2.dep (8892 bytes)
+  resource/maps/sctest2.mw4 (4355690 bytes)
+  resource/ (0 bytes)
+  cm-gauntlet.txt (1083 bytes)
+
+--- Preview: cm-gauntlet.txt ---
+CM-Gauntlet is a true maze map. The bots don't work well with this map in Team Attrition, but do ok in Attrition. They still won't travel across the map though. So this map is really recommended for Player play. There are 8 pirate mechs who will kill anything. 8 Merc mechs setup 4 to each team around team mechbays. 5 Bays on this map. Turrets are set on ridges around each team area. Mini-map will show you the layout. Radar will show the mechs on both server and client side. Mines are hidden under the water, so watch your step (even I forget where they are). More of a water desert combo terrain. It offers a real challange with a full load of players. This is the 2nd map Done by Commander Silver Cloud of Cloud's Mercs. Look for more CM-Made maps to come. Screenshots of this map can be viewed on the Cloud's Mercs website at http://members.home.net/windtaz1
+Just make sure you put the resource/map files in MW4's resource/map directory and you put the resource/usermissions files in MW4's resource/usermissions directory. Do that and you're all set to play it :)
+Cloud- out

@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mnt-1r.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mnt_1r_zip_20261218.zip
+TITLE: mnt-1r.zip
+
+ZIP archive with 1 entries:
+  mnt-1r.txt (1680 bytes)
+
+--- Preview: mnt-1r.txt ---
+_________MNT-1R________________________MANTICORE________________________
+
+
+
+TONNAGE:							45
+
+INTERNAL STRUCTURE:		endo steel			 2.25
+
+ENGINE:				315 XL				10.75
+
+	WALKING MP:	 7(8)
+	RUNNING MP:	11(12)
+	JUMPING MP:	 7
+
+HEAT SINKS:			12(24)				 2.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			153
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		14		25/3
+	Rt/Lt TORSO		11		20/2
+	Rt/Lt ARM		 7		14
+	Rt/Lt LEG		11		22
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Beagle Active Probe		CT		1		 1.5
+Medium Laser			LT		1 		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Target Aquisition Gear		 H		1		 1.0
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+Jump Jet			RT		1		 0.5
+Jump Jet			CT		1		 0.5
+Jump Jet			LT		1		 0.5
+TS Myomer			RA		2		 0.0
+TS Myomer			LA		2		 0.0
+TS Myomer			RT		1		 0.0
+TS Myomer			LT		1		 0.0
+
+
+	The Manticore is a Medium Mech whose prime role is as a heavy 
+scout mech.  It has the speed and firepower to acomplish this role as 
+well as beinng a premiere raiding mech.  The combat survivability of this
+mech is directly proportional to the amount of terain it has available.  
+In its first combat test this mech was the sole survivor of a Shadow Hawk 
+and Hunchback 3-way (My Shadow Hawk and Hunchback).  The first to fall 
+was the Hunchback due almost entirely to damage inflicted by the 
+Manticore. After the Hunchback fell the Shadow hawk was easy pickings due 
+to damage inflicted by the Hunchback in the very beginning of the 
+combat.  I was impressed.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

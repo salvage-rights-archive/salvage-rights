@@ -1,0 +1,28 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/meklunar_run.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_meklunar_run_zip_20261218.zip
+TITLE: meklunar_run.zip
+
+ZIP archive with 7 entries:
+  Mek-Lunar Run/User Missions/ (0 bytes)
+  Mek-Lunar Run/User Missions/lunar run.dep (9026 bytes)
+  Mek-Lunar Run/User Missions/lunar run.mw4 (927314 bytes)
+  Mek-Lunar Run/User Missions/lunar run.nfo (1664 bytes)
+  Mek-Lunar Run/User Missions/lunar run.tga (37650 bytes)
+  Mek-Lunar Run/Lunar Run Read Me.txt (588 bytes)
+  Mek-Lunar Run/ (0 bytes)
+
+--- Preview: Mek-Lunar Run/Lunar Run Read Me.txt ---
+Map Made by MechTech, Member of the MekTek Gaming Staff
+www.mektek.net
+created date 09-22-01
+
+Mission based on two units fighting for control of a lunar weapons factory while the base defends it self from the attackers.
+
+Map supports Attrition, Destruction, King of the Hill & Single Player, also 2 teams for Capture the Flag, Team Attrition, Team Destruction, Team King of the Hill.
+
+Many suprises await you once on the map, enjoy and post comments at the MekTek mw4 finished map forums.
+
+TO INSTALL;
+
+Place the four files contained into mw4/resources/usermissions and enjoy.

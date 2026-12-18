@@ -1,0 +1,85 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/pix-3_pixie.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_pix_3_pixie_zip_20261218.zip
+TITLE: pix-3_pixie.zip
+
+ZIP archive with 1 entries:
+  pix-3_pixie.txt (2617 bytes)
+
+--- Preview: pix-3_pixie.txt ---
+                          BattleMech Technical Readout
+
+PIX-3 Pixie
+
+Mass: 35 tons
+Chassis: Standard
+Power Plant: Magna 245
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: None
+   Jump Capacity: 210 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 13
+Tech Factory #6
+This 'Mech is designed to counter enemy
+recon mechs. Not only does it have
+heavy armor, but with it's three medium
+lasers, it also outguns most smaller recon
+'Mechs. While a bit slower than the
+Spider, the Pixie has 50% more firepower
+and almost double the armor. The Pixie
+was a very popular unit with the military
+commanders, who hoped to keep their
+movements obscured. Yet it was not
+constructed in large numbers due to its'
+high production cost.
+
+Type: PIX-3 Pixie
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 35
+
+Equipment                                                Mass
+Internal Structure:                                       3.5
+Engine:               245                                12.0
+   Walking MP:          7
+   Running MP:         11 
+   Jumping MP:          7
+Heat Sinks:            10                                 0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         112                                 7.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            11               16
+   Center Torso (Rear):                       5
+   R/L Torso:                8               11
+   R/L Torso (Rear):                          5
+   R/L Arm:                  6               10
+   R/L Leg:                  8               15
+
+  BV : 747   Cost : 3306511
+Weapons and Ammo          Location   Critical   Heat     Mass
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LL         1        0       0.5
+Jump Jet(s)                   RL         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+Medium Laser                   H         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS CT1 
+ 
+*** END
+
+

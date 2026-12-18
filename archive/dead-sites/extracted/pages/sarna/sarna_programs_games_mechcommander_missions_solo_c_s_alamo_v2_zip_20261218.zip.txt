@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_alamo_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_alamo_v2_zip_20261218.zip
+TITLE: c_s_alamo_v2.zip
+
+ZIP archive with 2 entries:
+  Alamo.dpk (186381 bytes)
+  Alamo.txt (916 bytes)
+
+--- Preview: Alamo.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: C_S_Alemo_v1
+
+Mission Description: Assist allied forces in defending 
+outposts and primary base.
+
+Planet: Cermak 
+
+Primary objective: Destroy all Clan forces
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 411000
+                  Drop limit: 360
+                  Tech. Base: Inner Sphere
+
+Author coments: The three insertion points are at the three outposts. 
+Each outpost has allied mechs and turrets. There are 34 clan heavy 
+mechs that attack the outposts with the intention of overunning those 
+positions to destroy the primary base. Some clan mechs usually remain 
+at one or more outpost while the others continue on to attack the main 
+base. You will have to retake the outposts.

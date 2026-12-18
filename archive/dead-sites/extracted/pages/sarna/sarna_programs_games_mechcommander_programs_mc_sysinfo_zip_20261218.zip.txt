@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/programs/mc_sysinfo.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_programs_mc_sysinfo_zip_20261218.zip
+TITLE: mc_sysinfo.zip
+
+ZIP archive with 1 entries:
+  sysinfo.exe (264192 bytes)

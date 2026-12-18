@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/dropship.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_dropship_zip_20261218.zip
+TITLE: dropship.zip
+
+ZIP archive with 1 entries:
+  dropship.txt (925 bytes)
+
+--- Preview: dropship.txt ---
+Dropship Record Sheet
+Unit Designation____________________  Class___________________________________
+Affilitaion_________________________  Name____________________________________
+| Armor |
+Fore  Total _____   Left _____
+Aft  Total _____   Left _____
+Left  Total _____   Left _____
+Right  Total _____   Left _____
+| Weapons | Heat Arc SH MD LG EXT | Bay Contents |
+___________ ____ ___ __ __ __ __  1
+___________ ____ ___ __ __ __ __  2
+___________ ____ ___ __ __ __ __  3
+___________ ____ ___ __ __ __ __  | Craft Information |              
+___________ ____ ___ __ __ __ __  Safe Thrust_____                  
+___________ ____ ___ __ __ __ __  Max Thrust_____                   
+___________ ____ ___ __ __ __ __  Heat Sinks_____
+___________ ____ ___ __ __ __ __  Initial Fuel_____
+___________ ____ ___ __ __ __ __  Current Fuel_____
+___________ ____ ___ __ __ __ __  Fighter_____
+Marine Points_____
+
+
+

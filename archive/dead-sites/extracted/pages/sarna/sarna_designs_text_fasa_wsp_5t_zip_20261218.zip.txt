@@ -1,0 +1,122 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/wsp-5t.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_wsp_5t_zip_20261218.zip
+TITLE: wsp-5t.zip
+
+ZIP archive with 1 entries:
+  wsp-5t.txt (3220 bytes)
+
+--- Preview: wsp-5t.txt ---
+Mass: 20 tons
+
+Chassis: 1A Type 3
+
+Power Plant: Magna 100 I.C.E
+
+Cruising Speed: 54.0 kph
+
+Maximum Speed: 86.4 kph
+
+Jump Jets: None
+
+      Jump Capacity: None
+
+Armor: StarSlab-3
+
+Armament:
+
+      1 Martell Medium Laser
+
+      1 SperryBrowning Machine Gun
+
+Manufacturer: Taurus Territorial Industries
+
+      Primary Factory: Taurus
+
+Communications System: Garret T10B
+
+Targeting and Tracking System: RCA Instatrac Mark XII
+
+
+
+Type: WSP-5T Wasp
+
+
+
+Equipment                                                                 Mass
+
+Internal Structure:                                                        2
+
+Engine:                                100 ICE                             6
+
+      Walking MPs: 5
+
+      Running MPs: 8
+
+      Jumping MPs: 0
+
+Heat Sinks:                            3                                   3
+
+Power Amplifiers:                                                          .1
+
+Gyro:                                                                      1
+
+Cockpit:                                                                   3
+
+Armor Factor:                          48                                  3
+
+                                        Internal            Armor
+
+                                       Structure           Factor
+
+      Head:                             3                   4
+
+      Center Torso                      6                   6/4
+
+      Rt./Lt. Torso                     5                   6/2
+
+      Rt./Lt. Arm                       3                   4
+
+      Rt./Lt. Leg                       4                   5
+
+
+
+Weapons and Ammo
+
+Type                                Loc.              Critical 
+
+Medium Laser                        RA                    1               1
+
+Machine Gun                         LT                    1               .5
+
+Ammo (MG) 80                        LT                    1               .4
+
+
+
+OVERVIEW
+
+      The WSP-5T is the Taurian Concordat's attempt to free up it's valuable fusion powered 'Mechs 
+
+for more important duties, by producing a cheap battlemech for menial garrison, and riot suppression
+
+duties. Taking the basic Wasp design, they've replaced the fusion power plant, with a bulkier, but less 
+
+powerful internal combustion engine. This conversion has cost the 'Mech some speed, firepower, and 
+
+it's ability to jump, but has also signifigantly reduced the cost of production, and ease of mantainance.
+
+      It's main armament, the Martell medium laser, though not as advanced as the weapons now being
+
+ fielded in the Inner Sphere, is a thoroughly battle tested and proven weapon. This is supplemented by 
+
+a SperryBrowning machine gun for anti-personel use. All in all, the weapon systems are adequete for 
+
+it's intended role.
+
+      In addition to use in the Taurian Concordat, Taurus Territorial Indrustries has begun exported thier
+
+'Mech to other worlds and governments in the Periphery, various mercenary, and pirate organizations, 
+
+and even to the Successor States, who have purchased the 'Mech to help free up some of thier own 
+
+front line forces to conduct operations in Chaos March and against the Invading Clans.

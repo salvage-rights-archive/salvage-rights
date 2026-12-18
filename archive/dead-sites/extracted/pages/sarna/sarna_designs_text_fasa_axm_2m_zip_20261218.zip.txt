@@ -1,0 +1,68 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/axm-2m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_axm_2m_zip_20261218.zip
+TITLE: axm-2m.zip
+
+ZIP archive with 1 entries:
+  axm-2m.txt (1544 bytes)
+
+--- Preview: axm-2m.txt ---
+__________AXM-2M__________________________AXMAN____________________________
+
+
+
+TONNAGE:							65
+
+INTERNAL STRUCTURE:		endo steel			 3.25
+
+ENGINE:				260 XL				 6.75
+
+	WALKING MP:	4(5)
+	RUNNING MP:	6(8)
+	JUMPING MP:	4
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			208				13.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		21		30/9
+	Rt/Lt TORSO		15		24/6
+	Rt/Lt ARM		10		20
+	Rt/Lt LEG		15		30
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			RT		7		15.0
+ AMMO (GAUSS) 16		CT		2		 2.0
+ER PPC				LT		3		 7.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Pulse Laser		LT		1		 2.0
+Hatchet				RA		4		 4.0
+Jump Jets			RL		2		 2.0
+Jump Jets			LL		2		 2.0
+TS Myomer			RT		3		 0.0
+TS Myomer			LT		3		 0.0
+
+
+	I am still not 100% satisfied with this design as it seems to be
+too slow for its purpose though at least changing out the large pulse and
+AC 20 for a Gauss and ER PPC solves the mech's major problem of not being
+able to fight at range because noone is willing to close with that axe. 
+Especially with the TS Myomer putting out a 26 point hit to anyone foolish
+or careless enough to get near it.  The major drawback(besides its speed)
+is the fact that it has to use the Gauss Riffle for fine heat control so
+that the mech can ride the +9 heat level.  It really needs a small laser
+but I can't figure out a way to add it without causing a new weakness.  At
+leats you have 16 rounds.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

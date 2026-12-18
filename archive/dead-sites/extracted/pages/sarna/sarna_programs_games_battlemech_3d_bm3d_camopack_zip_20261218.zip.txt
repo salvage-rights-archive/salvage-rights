@@ -1,0 +1,161 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battlemech_3d/bm3d_camopack.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battlemech_3d_bm3d_camopack_zip_20261218.zip
+TITLE: bm3d_camopack.zip
+
+ZIP archive with 20 entries:
+  ds2.bmp (12342 bytes)
+  arc_str.bmp (12342 bytes)
+  arc2.bmp (12342 bytes)
+  arc2_str.bmp (12342 bytes)
+  ds.bmp (12342 bytes)
+  ds_str.bmp (12342 bytes)
+  arc.bmp (12342 bytes)
+  ds2_str.bmp (12342 bytes)
+  readme_deutsch.txt (5299 bytes)
+  readme_english.txt (4137 bytes)
+  tree_neu.bmp (3126 bytes)
+  urb.bmp (12342 bytes)
+  urb_str.bmp (12342 bytes)
+  urb2.bmp (12342 bytes)
+  urb2_str.bmp (12342 bytes)
+  wd.bmp (12342 bytes)
+  wd_str.bmp (12342 bytes)
+  wd2.bmp (12342 bytes)
+  wd2_str.bmp (12342 bytes)
+  wiese_neu.bmp (12342 bytes)
+
+--- Preview: readme_deutsch.txt ---
+Im CamoPack befinden sich 16 Tarnmustertexturen und zwei Geländetexturen.
+
+arc.bmp (Arctic Camo)
+arc_str.bmp (Arctic Camo, strukturiert)
+arc2.bmp (Arctic Camo Typ 2)
+arc2_str.bmp (Arctic Camo Typ 2, strukturiert)
+ds.bmp (Desert Camo)
+ds_str.bmp (Desert Camo, strukturiert)
+ds2.bmp (Desert Camo Typ 2)
+ds_str.bmp (Desert Camo Typ 2, strukturiert)
+urb.bmp (Urban Camo)
+urb_str.bmp (Urban Camo, struktuiert)
+urb2.bmp (Urban Camo Typ 2)
+urb2_str.bmp (Urban Camo Typ 2, struktuiert)
+wd.bmp (Woodland Camo)
+wd_str.bmp (Woodland Camo, strukturiert)
+wd2.bmp (Woodland Camo Typ 2)
+wd2_str.bmp (Woodland Camo Typ 2, strukturiert)
+
+wiese_neu.bmp (Bodentextur Grass/Ebene)
+tree_neu.bmp (Baumtextur)
+
+Die Verwendung der Texturen benötigt zwei Schritte; erstens den Import mit dem Ressourcen Editor, und
+dann die Zuweisung der Grafiken.
+
+A. Import
+- Entpacken sie alle *.bmp Dateien aus dem CamoPack in ein Verzeichnis
+- Starten sie den Ressourcen Editor (Ressource.exe)
+- Klicken sie auf die Lasche 'Objekttexturen'
+- In den Bereichen "Zeige" und "Texturtyp" wählen sie jeweils den Typ "Einheitentexturen"
+- Klicken Sie auf die Schaltfläche "Durchsuchen" (oben rechts) und lokalisieren sie das Verzeichnis mit den Tarntexturen
+- Wählen sie die erste Textur aus; sie wird nun unten links grafisch angezeigt.
+- Klicken sie auf die Schaltfläche "Import ohne Alphamap", um die Textur als Ressource zu laden
+- Verfahren sie so mit allen anderen Tarntexturen (ausser wiese_neu und tree_neu!)
+- Alle Tarntexturen sind nun integriert, fehlt nur noch die wiese und der tree.
+- In den Bereichen "Zeige" und "Texturtyp" wählen sie jetzt jeweils den Typ "Objekttexturen"
+- Finden sie in der Dateiliste (in der Mitte) den Eintrag "tree2" und klicken sie ihn an. Es wird die momentane Baumtextur dargestellt.
+- Klicken sie auf die Schaltfläche "Durchsuchen" (oben rechts) und wählen sie die Datei tree_neu.bmp aus
+- Klicken sie auf "Import mit Alphamap". Die Baumtextur ist nun importiert.
+- In den Bereichen "Zeige" und "Texturtyp" wählen sie jetzt jeweils den Typ "Bodentexturen"
+- Klicken sie auf die Schaltfläche "Durchsuchen" (oben rechts) und wählen sie die Datei wiese_neu.bmp aus
+- Klicken sie auf die Schaltfläche "Import ohne Alphamap"
+
+B1. Zuweisen der Tarntexturen
+
+Nehmen wir an, das nächste Szenario spielt in der Wüste, und die Einheiten sollen daher mit 'Desert Camo' versehen werden.
+
+- Starten sie den Ressourcen Editor (Ressource.exe)
+- Klicken sie auf die Lasche 'Objekttexturen'
+- In den Bereichen "Zeige" und "Texturtyp" wählen sie jeweils den Typ "Einheitentexturen"
+- In der Dateiliste in der Mitte lokalisieren sie den Eintrag "Tarnblau.bmp". Klicken sie den Eintrag an.
+- In der oberen Eingabezeile ('Bitmap') steht nun der Name "Tarnblau.bmp". Geben sie der Datei einen anderen Namen, z.B. tb_alt.bmp und klicken sie dann auf die Schaltfläche "Umbenennen".
+- In der Dateiliste in der Mitte lokalisieren sie nun den Eintrag "ds.bmp". Klicken sie den Eintrag an.
+- In der oberen Eingabezeile ('Bitmap') steht nun der Name "ds.bmp". Ändern sie den Namen in "Tarnblau.bmp" (alles natürlich ohne Anführungszeichen!) und klicken sie dann auf die Schaltfläche "Umbenennen".
+- In der Dateiliste in der Mitte lokalisieren sie den Eintrag "Tarnblau_strukt.bmp". Klicken sie den Eintrag an.
+- In der oberen Eingabezeile ('Bitmap') steht nun der Name "Tarnblau_strukt.bmp". Geben sie der Datei einen anderen Namen, z.B. tbs_alt.bmp und klicken sie dann auf die Schaltfläche "Umbenennen".
+- In der Dateiliste in der Mitte lokalisieren sie nun den Eintrag "ds_str.bmp". Klicken sie den Eintrag an.
+- In der oberen Eingabezeile ('Bitmap') steht nun der Name "ds_str.bmp". Ändern sie den Namen in "Tarnblau_strukt.bmp" (alles natürlich ohne Anführungszeichen!) und klicken sie dann auf die Schaltfläche "Umbenennen".
+-Die Einheiten des Spielers 1 (Blau) erscheinen nun in der gewünschten Tarnbemalung.
+- Für die Einheiten des Spielers 2 (Grün) verfahren sie äquivalent; d.h. sie ändern zuerst die Namen von Tarngruen.bmp und Tarngruen_strukt.bmp und geben dann den Dateien ds2.bmp und ds2_str.bmp die Namen Tarngruen.bmp, bzw. Tarngruen_strukt.bmp.
+-Beenden sie den Ressourceneditor und starten sie das Szenario. Die Einheiten von Spieler 1 und 2 haben nun die Wüstentarnung.
+
+B2. Baum-/Grasstextur zuweisen
+- Starten sie den Ressourcen Editor (Ressource.exe)
+- Klicken sie auf die Lasche 'Objekttexturen'
+- In den Bereichen "Zeige" und "Texturtyp" wählen sie jeweils den Typ "Objekttexturen"
+- In der Dateiliste in der Mitte lokalisieren sie den Eintrag "tree2.bmp"
+- Geben sie der Datei einen anderen Namen, z.B. t2_alt
+- In der Dateiliste lokalisieren sie nun den Eintrag "tree_neu.bmp" und benennen die Datei in "tree2.bmp"
+- Soviel zum Baum. In den Bereichen "Zeige" und "Texturtyp" wählen sie jetzt jeweils den Typ "Bodentexturen"
+- Finden sie in der Dateiliste die Datei "wiese.bmp" und geben sie der Datei einen anderen Namen, z.B. wiese_alt.bmp
+-Finden sie in der Dateiliste die Datei "wiese_neu.bmp" und geben sie der Datei den Namen "wiese.bmp" (die Umbenennung wird erst mit dem Klick auf die Schaltfläche "Umbenennen" durchgeführt).
+Verlassen sie den Ressourcen Editor. Die Texturen werden nun im Spiel verwendet.
+
+
+Fred Hartig
+
+--- Preview: readme_english.txt ---
+In the CamoPack you will find 16 camo schemes and two terrain textures.
+
+arc.bmp (Arctic Camo)
+arc_str.bmp (Arctic Camo, structured)
+arc2.bmp (Arctic Camo Type 2)
+arc2_str.bmp (Arctic Camo Type 2, structured)
+ds.bmp (Desert Camo)
+ds_str.bmp (Desert Camo, structured)
+ds2.bmp (Desert Camo Type 2)
+ds_str.bmp (Desert Camo Type 2, structured)
+urb.bmp (Urban Camo)
+urb_str.bmp (Urban Camo, structured)
+urb2.bmp (Urban Camo Type 2)
+urb2_str.bmp (Urban Camo Type 2, structured)
+wd.bmp (Woodland Camo)
+wd_str.bmp (Woodland Camo, structured)
+wd2.bmp (Woodland Camo Type 2)
+wd2_str.bmp (Woodland Camo Type 2, structured)
+
+wiese_neu.bmp (ground texture grass/plains)
+tree_neu.bmp (tree texture)
+
+Two steps are neccessary to use the textures; first is importing them with the ressource editor and then assigning the textures to the units.
+
+A. Import
+- Unpack all *.bmp files from the CamoPack
+- Start the ressource editor (Ressource.exe)
+- Click the 'Objekttexturen' tab
+- In the areas "Zeige" and "Texturtyp" choose "Einheitentexturen"
+- Click the "Durchsuchen" button (upper right) and find the dirctory with the camo textures.
+- Choose the first file; it will be shown in the lower left area of the editor.
+- Click the "Import ohne Alphamap" button, to load the texture as a resource.
+- Repeat this with all other texture files (except wiese_neu und tree_neu!)
+- All camo textures are imported now
+- Now,  in the areas "Zeige" and "Texturtyp" choose "Objekttexturen"
+- In the filelist (center area) find the file "tree2" and click it. You will see the current tree texture
+- Click the "Durchsuchen" button and choose the file tree_neu.bmp
+- Now, click the "Import mit Alphamap" button. The tree texture is now loaded
+- In the areas "Zeige" and "Texturtyp" choose "Bodentexturen"
+- Click the "Durchsuchen" button (upper right) and choose the file wiese_neu.bmp
+- Click the  "Import ohne Alphamap" button
+
+B1. Assigning the textures
+
+Lets presume, the next scenario is on a desert world and therefore you want the units to have desert camo.
+
+- Start the ressource editor (Ressource.exe)
+- Click the 'Objekttexturen' tab
+- In the areas "Zeige" and "Texturtyp" choose "Einheitentexturen"
+- In the filelist (center area) click the enty "Tarnblau.bmp"
+-The name is now in the upper entry line  area ('Bitmap'). Change the name to e.g. tb_old.bmp and then click the 
+"Umbenennen" button to actually rename it
+- In the filelist (center area) click the enty "ds.bmp"
+-The name is now in the upper entry line  area ('Bitmap'). Change the name to Tarnblau.bmp and then click the "Umbenennen" button
+- In the filelist (center area) click the enty "Tarnblau_strukt.bmp

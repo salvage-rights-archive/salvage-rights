@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cda-4m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cda_4m_zip_20261218.zip
+TITLE: cda-4m.zip
+
+ZIP archive with 1 entries:
+  cda-4m.txt (1087 bytes)
+
+--- Preview: cda-4m.txt ---
+________CDA-4M__________________________CICADA__________________________
+
+
+
+TONNAGE:							40
+
+INTERNAL STRUCTURE:		endo steel			 2.0
+
+ENGINE:				320 XL				11.25
+
+	WALKING MP:	 8(16)
+	RUNNING MP:	12(16)
+	JUMPING MP:	 0
+
+HEAT SINKS:			11(22)				 1.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			134 ff				 7.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		12		18/5
+	Rt/Lt TORSO		10		15/5
+	Rt/Lt ARM		 6		11
+	Rt/Lt LEG		10		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RT		3		 7.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT 		1		 1.0
+MASC				CT		2		 2.0
+
+
+	A new philosophy in light mech combat: "If the mech can't take 
+damage; don't get it hit."  Up till now that also ment not getting the 
+mech into combat.  However, now with the newer tech, it is possible to 
+mount longer range weapons in lighter mechs.  This version is carying 
+around an ER PPC and with a range out to 23 hexes and a top speed of 
+172.8 KPH this mech would be one of the hardest to kill.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+
+

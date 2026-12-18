@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_free_worlds_league_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_free_worlds_league_errata_zip_20261218.zip
+TITLE: fm_free_worlds_league_errata.zip
+
+ZIP archive with 1 entries:
+  fm_free_worlds_league_errata.txt (1095 bytes)
+
+--- Preview: fm_free_worlds_league_errata.txt ---
+Field Manual Free Worlds League 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+League Forces (p. 15)
+In the final sentence of the first column, change "garrisons" to "holds."
+
+4th Free Worlds Legionnaires (pp. 39-40)
+The header Fifth Free Worlds under the Tactics section should be at the top of page 39.
+
+7th Legion, Beta Infantry Regiment (p. 42)
+There should be an 'infantry' symbol in front of 7th Legion, Beta Infantry Regiment.
+
+The White Sabers (p. 52)
+Insert the words 12th Atrean Dragoons: at the top of the page before The White Sabers.
+
+Falcons (p. 89)
+Delete the word Gryphons from under the Tactics section.
+
+2nd Regulan Hussars: The Penitents (pp. 107-108)
+The header 4th Regulan Hussars: The under the Tactics section should be at the top of page 108.
+
+P1C Perseus Record Sheet (p. 157)
+Under Weapons Inventory, on the Ultra AC/10 'row' of the 'Location' column, replace "RT" with "RA."
+
+Color Section
+The rank insignia for Captain (Lieutenant Commander) is missing; the current rank insignia is for Lieutenant (Senior Grade). 
+

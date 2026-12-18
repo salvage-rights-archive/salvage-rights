@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/assault.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_assault_zip_20261218.zip
+TITLE: assault.zip
+
+ZIP archive with 1 entries:
+  assault.txt (22636 bytes)
+
+--- Preview: assault.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3025  AWS-8Q Awesome                  80            1358  4778  716 6727770   240 3/5/0     240 9  30/19  24/10  24 33 28 3xPPC SL
+VR25  AWS-8R Awesome                  80            1283  4778  717 6457770   240 3/5/0     240 9  30/19  24/10  24 33 28 2xLRM15(16) LL SL
+VR25  AWS-8T Awesome                  80            1312  4454  718 6619770   240 3/5/0     240 9  30/19  24/10  24 33 23 2xLRM15(16) 2xLL SL
+VR25  AWS-8V Awesome                  80            1323  4801  719 6502770   240 3/5/0     240 9  30/19  24/10  24 33 28 PPC LRM15(16) LL SL
+3050  AWS-9M Awesome                  80    X     D 1445  6147  720 18111450  320 4/6/0     247 9  30/20  24/10  26 34 20 3xPPC+ MPL SL 2xSSRM2(50)
+1SS   AWS-9MA Awesome                 80    X     D 1703  6203  0   18156451  320 4/6/0     247 9  30/20  24/10  26 34 20 3xPPC+ SL ecm CC  (Adam Steiner)
+VR60  AWS-9Q Awesome                  80          D 1623  5755  0   7456050   240 3/5/0     247 9  31/19  24/10  26 34 19 4xPPC SL ecm
+SOL7  CDG-1B Cudgel                   80    X E   D 1127  5363  0   9616441   400 5/8/0     232 9  35/10  26/8   25 30 16 SRM6(15) 2xSPL 10xMG(200) hatchet masc
+3025  CGR-1A1 Charger                 80            1274  5363  0   10097041  400 5/8/0     160 9  25/6   20/5   15 20 10 5xSL
+BPSW  CGR-1A5 Charger                 80            820   3032  730 7649970   320 4/6/0     240 9  39/10  26/8   24 33 13 AC20(10) ML SL 2xSRM6(15)
+VR50  CGR-1A9 Charger                 80            1315  4529  0   8032891   320 4/6/4     160 9  25/6   20/5   15 20 22 LRM20(12) 4xML SL
+VR25  CGR-1L Charger                  80            1315  3148  0   8021371   400 5/8/0     88  8  10/6   9/5    7  11 10 LL 2xML
+3050  CGR-3K Charger                  80    X   F D 1485  5106  733 21250320  400 5/8/5     179 9  27/7   24/7   15 22 12 LRM20(12) 4xMPL () artemis
+VR60  CGR-C Charger                   80    X   F D 1459  5234  0   21678719  400 5/8/5     179 9  27/7   24/7   15 22 12 LRM20(12) 3xMPL () artemis c3s (1 ton under)
+VR25  CGR-SB Charger                  80            772   3068  731 7791720   240 3/5/0     247 9  40/10  24/10  26 34 28 4xLL ML
+MTBW  Charger - Storr's               80            1357  4548  0   6368040   240 3/5/0     247 9  40/10  24/10  26 34 25 3xLL ML
+UNB   Epimetheus                      80    X E F D 1330  4864  732 5636520   400 5/8/0     221 7  35/15  21/13  21 27 13 UAC10(10) 2xLL+ 2xMPL tarcomp torpit <=CLAN TECH (Burke Kale)
+3025  GOL-1H Goliath                  80  Q         1200  5612  0   7616641   320 4/6/0     232 9  30/19  20/13  24 30 17 PPC 2xLRM10(24) 2xMG(200)
+3050  GOL-3M Goliath                  80  Q X       1200  3944  739 7636440   320 4/6/0     240 9  30/19  21/13  26 31 17 GR(8) 2xLRM10(24) 2xMG(400) ()
+COMS  GRN-D-01 Grand Crusader         80    X E   D 1310  4330  740 17131440  320 4/6/0     248 9  34/15  28/10  27 30 11 2xLRM20(30) 2xLPL 2xMPL ams(12) artemis ---6 tons LRM ammo
+3058  GRN-D-01 Grand Crusader         80    X E   D 1208  4707  0   15266200  240 3/5/0     247 9  35/15  24/10  26 34 10 2xLRM20(36) 2xLPL 2xMPL ams(24) artemis
+VR58  GRN-D-02 Grand Crusader         80    X E   D 1211  4694  0   15714000  240 3/5/0     240 9  34/15  24/10  26 31 10 2xLRM20(36) 2xLPL 2xLRM5(24) artemis
+3050  HTM-27T Hatamoto-Chi            80      E     1270  4213  741 8269320   320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC 2xSRM6(30) ()
+VR50  HTM-27U Hatamoto-Hi             80      E     1251  4279  742 8251320   320 4/6/0     247 9  34/16  25/9   26 34 19 2xPPC 4xMPL
+VR50  HTM-27V Hatamoto-Kaze           80      E     1302  4169  743 7909320   320 4/6/0     247 9  34/16  25/9   26 34 19 2xPPC 2xLRM5(96) ()
+VR50  HTM-27W Hatamoto-Ku             80      E     1285  4122  744 8026320   320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC AC5(20)
+VR50  HTM-27Y Hatamoto-Mizo           80      E     1311  4499  745 8175720   320 4/6/0     247 9  34/16  25/9   26 34 22 2xPPC LL+
+VR60  HTM-C Hatamoto-Hi               80      E     1237  4359  0   8553721   320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC 4xMPL c3s
+VR60  HTM-CM Hatamoto-Hi              80      E     1395  4375  0   10587721  320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC 2xMPL c3m
+3058  OBK-M10 O-Bakemono              80    X     D 1027  4474  0   18045449  320 4/6/0     224 9  37/10  25/9   26 24 10 2xARROW(30) 2xML SL ()
+3055  PPR-5S Salamander               80    X E   D 1381  4704  788 18050520  320 4/6/0     247 9  42/8   28/6   26 34 10 3xLRM20(54) 2xML ()
+VR55  PPR-5T Salamander               80    X E   D 1352  4533  0   20783939  400 5/8/0     216 9  33/8   25/6   24 28 10 3xLRM15(48) 2xSL ()
+VR55  PPR-6S Salamander               80    X E   D 1424  5220  0   19209721  320 4/6/0     247 9  42/8   28/6   26 34 14 2xLRM20(48) SRM6(15) 2xMPL artemis ()
+VR55  PPR-6T Salamander               80    X E   D 1381  5068  0   18050520  320 4/6/0     247 9  42/8   28/6   26 34 14 2xLRM20(48) LPL 2xMPL ()
+RIRR  SPT-N1 Spartan                  80    X       1225  3998  784 20423039  400 5/8/0     224 9  31/12  26/8   26 26 13 PPC+ 3xMPL 2xSSRM2(100) ams(24) tag
+3058  SPT-N2 Spartan                  80    X     D 1294  5158  0   20463039  400 5/8/0     224 9  31/12  26/8   26 26 13 PPC+ 3xMPL 2xSSRM2(100) ams(24) tag
+VR58  SPT-NF Spartan                  80    X     D 1294  5028  0   20642639  400 5/8/0     224 9  31/12  26/8   26 26 13 PPC+ 3xMPL 2xSSRM2(100) ams(24) ()
+TBWC  STC-2C Striker                  80            1154  3868  0   7729139   320 4/6/0     216 9  35/10  25/8   22 26 15 PPC AC5(20) LL 3xML
+VR58  STC-2D Striker                  80          D 1329  4456  0   8037299   320 4/6/0     247 9  40/10  26/8   26 34 12 PPC+ AC5(20) LL 2xMPL
+3025  THG-10E Thug                    80            1203  4162  0   7760639   320 4/6/0     232 9  33/10  24/8   25 33 19 2xPPC SRM4(25) SRM4
+2750  THG-11E Thug                    80      E   D 1450  5733  710 8446440   320 4/6/0     247 9  34/16  25/9   26 34 18 2xPPC SRM6(30) SRM6 ()
+FMCS  THG-12E Thug                    80      E   D 0     0     0   0         320 4/6/0     251 9  28/12  26/8   26 36 17 2xPPC+ 2xSRM6(15) c3i ()
+VR25  VTR-9A Victor                   80            971   3847  761 8203620   320 4/6/4     136 9  18/9   12/6   12 20 15 AC20(15) 2xML SRM4(25) 2xFL MG(100)
+VR25  VTR-9A1 Victor                  80            1110  3865  762 8053320   320 4/6/4     160 9  25/12  15/7   15 20 15 AC20(15) 2xML SRM4(25) 2xMG(100)
+3025  VTR-9B Victor                   80            1165  3885  763 8071320   320 4/6/4     184 9  30/15  20/10  15 20 15 AC20(15) 2xML SRM4(25)
+MERC  VTR-9D Victor                   80      E   D 1815  4714  0   8719901   320 4/6/4     240 9  32/15  24/10  25 33 10 GR(16) 3xMPL 2xSL SRM4(25) ()
+3050  VTR-9K Victor                   80      E     1634  4234  765 8503320   320 4/6/4     200 9  34/15  23/10  18 20 15 GR(16) 2xMPL SRM4(25) ()
+VR25  VTR-9S Victor                   80            1140  3886  764 8089320   320 4/6/4     168 9  28/11  17/8   15 20 15 AC20(15) 2xML SRM6(15)
+VR60  VTR-C Victor                    80      E     1601  4330  0   8951521   320 4/6/4     200 9  34/15  23/10  18 20 14 GR(16) 2xMPL SRM4(25) () c3s
+3025  ZEU-6S Zeus                     80            1148  3782  766 7685400   320 4/6/0     184 9  26/9   18/6   22 24 17 LL 2xML AC5(20) LRM15(8)
+VR25  ZEU-6T Zeus                     80            1170  4001  767 7827600   320 4/6/0     184 9  26/9   18/6   22 24 19 PPC LRM15(8) LL 2xML*
+3050  ZEU-9S Zeus                     80        F D 1419  5294  768 8689800   320 4/6/0     197 9  26/8   25/6   22 24 17 PPC+ LRM15(8) LL+ 2xMPL* ()
+NWH   BKW-7R Black Watch              85      E   D 1826  0     0   8918018   255 3/5/3     238 9  37/12  27/9   24 30 10 LGR(16) UAC10(20) MRM40(12) c3s ()
+VR25  BLR-1D

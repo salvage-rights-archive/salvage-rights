@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/c_m_circles_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_c_m_circles_v1_20261218.zip
+TITLE: c_m_circles_v1.zip
+
+ZIP archive with 2 entries:
+  Circles.dpk (113806 bytes)
+  Circles.txt (488 bytes)
+
+--- Preview: Circles.txt ---
+Circles
+
+Author:			 Arc2055
+
+Email address:		 ARC2055@aol.com
+
+Homepage:		 http://www.neobe.comprojectdreamstuff
+
+Mission title:		 Circles
+
+Mission description:		 Same as Capbase
+
+Planet:			 Cermak
+
+Solo or Multiplayer mission:	 Multi
+
+Primary Mission objective:	 1-Capture Enemy Command Station
+
+Mission settings:
+
+			Small Arty: 0
+			Large Arty: 0
+			Sensor Probe: 0
+			Camera Drone: 0
+			Time Limit: NT
+			RP: 100000
+			Drop Weight: 990
+			Tech: n/a
+
+Arc -

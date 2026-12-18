@@ -1,0 +1,150 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/mw4logostore.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_mw4logostore_zip_20261218.zip
+TITLE: mw4logostore.zip
+
+ZIP archive with 116 entries:
+  MW4Logostore/cyberwolf.tga (4140 bytes)
+  MW4Logostore/42.tga (4140 bytes)
+  MW4Logostore/leeme.txt (723 bytes)
+  MW4Logostore/13th_wolf_guards_.tga (4140 bytes)
+  MW4Logostore/ddcrest.tga (4140 bytes)
+  MW4Logostore/gorrino.tga (4140 bytes)
+  MW4Logostore/onix_salamanders.tga (4140 bytes)
+  MW4Logostore/wmpatch.tga (4140 bytes)
+  MW4Logostore/494tfs.tga (4140 bytes)
+  MW4Logostore/af8painted.tga (4140 bytes)
+  MW4Logostore/archer_bt.tga (4140 bytes)
+  MW4Logostore/archer1.tga (4140 bytes)
+  MW4Logostore/archer2.tga (4140 bytes)
+  MW4Logostore/archer3.tga (4140 bytes)
+  MW4Logostore/archer4.tga (4140 bytes)
+  MW4Logostore/boot1.tga (4140 bytes)
+  MW4Logostore/boot2.tga (4140 bytes)
+  MW4Logostore/boot3.tga (4140 bytes)
+  MW4Logostore/bullseye.tga (4140 bytes)
+  MW4Logostore/chain.tga (4140 bytes)
+  MW4Logostore/chswolf.tga (4140 bytes)
+  MW4Logostore/construction.tga (4140 bytes)
+  MW4Logostore/crusader.tga (4140 bytes)
+  MW4Logostore/darklionssym2.tga (4114 bytes)
+  MW4Logostore/Darkman_Warhammer.tga (4140 bytes)
+  MW4Logostore/descent_hostage.tga (4140 bytes)
+  MW4Logostore/dontpanic2.tga (4140 bytes)
+  MW4Logostore/dsc_logo1.tga (4140 bytes)
+  MW4Logostore/dsc_logo2.tga (4140 bytes)
+  MW4Logostore/earth.tga (4140 bytes)
+  MW4Logostore/earth2.tga (4140 bytes)
+  MW4Logostore/eyes1.tga (4140 bytes)
+  MW4Logostore/f14triangle.tga (4140 bytes)
+  MW4Logostore/f16.tga (4140 bytes)
+  MW4Logostore/FlagUS.tga (4140 bytes)
+  MW4Logostore/FT1st.tga (4140 bytes)
+  MW4Logostore/FT23rd.tga (4140 bytes)
+  MW4Logostore/gladius2.tga (4140 bytes)
+  MW4Logostore/GrimReaper.tga (4140 bytes)
+  MW4Logostore/helmet.tga (4140 bytes)
+  MW4Logostore/kali.tga (4140 bytes)
+  MW4Logostore/ladypirate.tga (4140 bytes)
+  MW4Logostore/lancers1.tga (4140 bytes)
+  MW4Logostore/lavalamp.tga (4140 bytes)
+  MW4Logostore/lightning.tga (4140 bytes)
+  MW4Logostore/old_book.tga (4140 bytes)
+  MW4Logostore/patience.tga (4140 bytes)
+  MW4Logostore/pub_decal1.tga (4140 bytes)
+  MW4Logostore/radiation.tga (4140 bytes)
+  MW4Logostore/rampqueen.tga (4140 bytes)
+  MW4Logostore/rifleman.tga (4140 bytes)
+  MW4Logostore/rifts-bc.tga (4140 bytes)
+  MW4Logostore/s_warders1.tga (4140 bytes)
+  MW4Logostore/s_warders2.tga (4140 bytes)
+  MW4Logostore/scholar1.tga (4140 bytes)
+  MW4Logostore/shark.tga (2081 bytes)
+  MW4Logostore/sllar1.tga (4140 bytes)
+  MW4Logostore/spartan.tga (4140 bytes)
+  MW4Logostore/stinger.tga (4140 bytes)
+  MW4Logostore/tophat.tga (4140 bytes)
+  MW4Logostore/us_flag.tga (4140 bytes)
+  MW4Logostore/vf84.tga (4140 bytes)
+  MW4Logostore/warhammer.tga (4140 bytes)
+  MW4Logostore/warhammer2.tga (4140 bytes)
+  MW4Logostore/bandofdam.tga (4114 bytes)
+  MW4Logostore/2-rw.tga (4114 bytes)
+  MW4Logostore/3-rw.tga (4114 bytes)
+  MW4Logostore/4-rw.tga (4114 bytes)
+  MW4Logostore/5-rw.tga (4114 bytes)
+  MW4Logostore/6-rw.tga (4114 bytes)
+  MW4Logostore/7-rw.tga (4114 bytes)
+  MW4Logostore/8-rw.tga (4114 bytes)
+  MW4Logostore/9-rw.tga (4114 bytes)
+  MW4Logostore/aim-here.tga (4114 bytes)
+  MW4Logostore/archer.tga (4114 bytes)
+  MW4Logostore/b-cutlass.tga (4114 bytes)
+  MW4Logostore/blue-red1.tga (4114 bytes)
+  MW4Logostore/bolt.tga (4114 bytes)
+  MW4Logostore/clawmarks.tga (4114 bytes)
+  MW4Logostore/demon-skull.tga (4114 bytes)
+  MW4Logostore/die!.tga (4114 bytes)
+  MW4Logostore/doa.tga (4114 bytes)
+  MW4Logostore/face-combat.tga (4114 bytes)
+  MW4Logostore/face-dead.tga (4114 bytes)
+  MW4Logostore/face-pirate.tga (4114 bytes)
+  MW4Logostore/face-smile.tga (4114 bytes)
+  MW4Logostore/kill.tga (4114 bytes)
+  MW4Logostore/knife1.tga (4114 bytes)
+  MW4Logostore/knife2.tga (4114 bytes)
+  MW4Logostore/penant-blue.tga (4114 bytes)
+  MW4Logostore/penant-gold.tga (4114 bytes)
+  MW4Logostore/penant-gray.tga (4114 bytes)
+  MW4Logostore/penant-green.tga (4114 bytes)
+  MW4Logostore/penant-purple.tga (4114 bytes)
+  MW4Logostore/penant-red.tga (4114 bytes)
+  MW4Logostore/penant-white.tga (4114 bytes)
+  MW4Logostore/penant-yellow.tga (4114 bytes)
+  MW4Logostore/pirate.tga (4114 bytes)
+  MW4Logostore/skull1.tga (4114 bytes)
+  MW4Logostore/star1-y.tga (4114 bytes)
+  MW4Logostore/target-g.tga (4114 bytes)
+  MW4Logostore/target-r.tga (4114 bytes)
+  MW4Logostore/target-twolf.tga (4114 bytes)
+  MW4Logostore/threeblades.tga (4114 bytes)
+  MW4Logostore/1-rw.tga (4114 bytes)
+  MW4Logostore/banditking.tga (4114 bytes)
+  MW4Logostore/ccnew.tga (4114 bytes)
+  MW4Logostore/marianheg.tga (4114 bytes)
+  MW4Logostore/newbpirates.tga (4114 bytes)
+  MW4Logostore/oberon.tga (4114 bytes)
+  MW4Logostore/rimworlds.tga (4114 bytes)
+  MW4Logostore/tortuga.tga (4114 bytes)
+  MW4Logostore/widowmaker.tga (4114 bytes)
+  MW4Logostore/wob.tga (4114 bytes)
+  MW4Logostore/wolverine.tga (4114 bytes)
+  MW4Logostore/ (0 bytes)
+
+--- Preview: MW4Logostore/leeme.txt ---
+               ----------------------------
+               ONIX SALAMANDERS PRODUCTIONS
+               ----------presenta----------
+
+El pack de Logos de las casa y los clanes conocidos del mundo
+de MechaWarrior.
+
+Poco a poco iremos ampliando este numero, para que todo el
+mundo pueda disfrutar de todos los logos de las casas y
+clanes.
+
+Los logos van el la carpeta:
+
+               C:\MW4TEST\CONTENT\TEXTURES\CUSTOMDECALS\
+
+               ----------------------------
+
+Cualquier duda o logo podeis remitirla a:
+
+               LOGOSTORE MW4
+               http://www.pagina.de/logostore/
+               logostore@pagina.de
+
+Gracias por su colaboracion.
+
+               -------Fin de mensaje-------

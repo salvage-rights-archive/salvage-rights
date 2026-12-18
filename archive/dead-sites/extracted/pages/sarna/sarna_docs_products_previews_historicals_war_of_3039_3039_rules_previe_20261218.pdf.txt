@@ -1,0 +1,177 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/historicals_war_of_3039/3039_rules_preview.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_historicals_war_of_3039_3039_rules_previe_20261218.pdf
+TITLE: 3039_rules_preview.pdf
+
+RULES ANNEX
+
+     The information presented in this section can
+
+be used to create scenarios for Classic                ADVANCED COMPONENTS: 3039 TABLE
+BattleTech, AeroTech, BattleForce or Classic
+
+BattleTech RPG games set in the War of 3039.           State             Scarcity (Cost Multiplier)  Minimum Rating  Max Per Lance
+      Players should possess the core rulebooks
+                                                       Federated Suns/Lyran Commonwealth                       A              9
+for each type of game system they wish to play--                                                               A              1
+BattleTech Master Rules, Revised (BMR);                Double Heat Sink        x5                              A              1
+AeroTech 2, Revised (AT2); BattleForce 2 (BF2);
+                                                       LB-10-X (X)             x5
+
+                                                       UAC/5 (X)               x5
+
+and the Classic BattleTech RPG (CBT: RPG; also         CASE                    x2                    B               2
+
+known as MechWarrior Third Edition), all published     ECM                     x2                    B               1
+
+by FASA Corporation and/or FanPro, LLC--in addi-       Endo Steel (X)          x3                    A               2
+
+tion to any other add-on products they may want to     Ferro-Fibrous Armor (X) x3                    B               2
+
+use. Complete record sheets for all BattleMechs,       Gauss Rifle (X)         x4                    A               1
+vehicles and aerospace craft that players can use
+to recreate War of 3039 scenarios appear in            ER Large Laser (X)      x5                    B               1
+Classic BattleTech Record Sheets: 3025 & 3026,
+3050 and AeroTech 2: Record Sheets (all pub-           Medium Pulse Laser (X) x5                     B               1
+lished by FASA Corporation and/or FanPro, LLC).
+Illustrations and game statistics for most of these    NARC                    x3                    A               1
+units appear in the various BattleTech Technical
+Readouts (published by FASA Corporation and/or         TAG                     x3                    A               0.5
+FanPro, LLC.) In addition, Combat Operations (pub-
+                                                       TSM                     x1.5                  C               2
+
+                                                       Draconis Combine
+
+                                                       Double Heat Sink        x7                    A               5
+
+                                                       Active Probe            x2                    A               1
+
+                                                       CASE                    x2                    B               2
+
+                                                       ECM                     x2                    A               1
+
+lished by FanPro, LLC) contains BattleTech             Endo Steel (X)          x3                    B               2
+
+Strategic Game: The Inner Sphere in Flames rules,      Ferro-Fibrous Armor (X) x3                    B               2
+
+for use with The Inner Sphere in Flames: War of        ER Large Laser (X)      x4                    A               2
+
+3039 Annex beginning on p. 153. For those inter-       Medium Pulse Laser (X) x4                     A               2
+
+ested in running Classic BattleTech RPG games,         NARC                    x3                    A               1
+the Classic BattleTech Companion (published by
+FanPro, LLC) includes details of factions, life paths  TAG                     x4                    A               1
+and skills that can apply to War of 3039-era cam-
+paigns with minimal adaptation.                        Free Worlds League
+
+      Finally, players and gamemasters may use         CASE                    x3                    B               1
+HeavyMetal Pro, HeavyMetal Vee, HeavyMetal
+Lite and HeavyMetal Plus software packages             ECM                     x2.5                  A               1
+(available from RCW Enterprises) to print their
+own BattleTech and BattleForce record sheets.          NARC                    x4                    A               0.5
+
+                                                       TAG                     x3                    A               1
+
+                                                       Capellan Confederation
+
+                                                       Double Heat Sink        x6                    A               7
+
+                                                       CASE                    x2                    A               2
+
+                                                       TSM                     x2                    B               1
+
+The HeavyMetal Aero package allows players to
+
+print their own AeroTech record sheets.
+
+      As always, the following rules supplement                         seems inappropriate for their campaign and/or for the era. All of
+existing rules. They add variety to and enhance game play, but          these rules are considered Level 3 rules and may not be used in
+should not give unfair advantage, and so gamemasters and play-          tournament play.
+ers should all agree on any supplemental rules before using them
+in play. Similarly, players should feel free to modify any rule that          Terminology: The following section uses the term unit as it
+                                                                        is used in the BMR, to refer to a single battlefield unit such as a
+
+                                                                        'Mech or vehicle. Force denotes a large combat formation such
+
+                                                                        as a regiment.
+
+     EQUIPMENT RATINGS TABLE
+
+Rating       Description                         Example                PROTOTYPES AND
+A*      Highest; some lostech                 First Genyosha            DEVELOPMENTAL DEAD
+A                                         Davion Heavy Guards           ENDS
+B              Top Priority              Eighth Arcturan Guards
+C                  Good                    Sixth Arkab Legion                 The War of 3039 offers a wide range of opportunities for
+                   Poor                                                 Classic BattleTech players. The last of the large-scale Inner
+                                                                        Sphere wars, it was fought predominantly with Level One tech-
+
+142
+
+
+143
+
+
+nology but also saw the first use of recovered Star League (Level      Though less effective than its successors (Listen-Kill was
+Two) technology on the battlefield. The following rules describe       extremely vulnerable to jamming), the system provided the allies
+the new technologies used exclusively in the War of 3039 and           with a decisive edge in the early weeks of the War of 3039. The
+also the experimental systems employed by the participants dur-        Draconis Combine eventually replicated this technology and
+ing the development of the armaments and defensive equipment           turned it against the LCAF and AFFS, prompting countermeasures
+that would come to the fore in the 3050s.                              that negated the system's advantages within a few years.
+
+      When choosing 'Mechs and vehicles for use in the War of          Game Rules
+3039, or modifying existing designs, all units must conform to               Listen-Kill warheads are missile munitions (see p. 141,
+Level One rules (except for Level Two units on any Assignment
+Table found in these rules) as presented in the Classic BattleTech     BMR) and unless specifically stated otherwise, can be used in
+box set (for example, no Level Two weapons and equipment).             any size LRM or SRM launcher.
+However, the allies and the DCMS were experimenting with new
+systems and thus may use limited quantities of advanced or pro-              Listen-Kill missile munitions cost 1.1x the normal SRM or
+totype technologies. The Advanced Component Table lists the            LRM cost of the appropriate launcher size, and grant the attack-
+Level Two technologies available to each power and their relative      er +1 on all To-Hit rolls from a missile launcher so equipped.
+scarcity (as a cost multiplier). Some systems are considered           Attacks against targets protected by ECM (either directly or
+experimental, denoted by an (X) after the name; these technolo-        because the missiles must pass through an ECM "bubble") do
+gies are more fully explained in the Prototype Systems section         not gain this +1 bonus.
+below. Likewise, some systems tested by the combatants in the
+War of 3039 were subsequently abandoned or rendered obsolete                 In addition, jamming kits employed by the DCMS beginning in
+by other advances (as happened with Listen-Kill Missiles).             the summer of 3039 slowly negate the to-hit advantage of the
+                                                                       Listen-Kill system. From 1 July 3039, A-rated DCMS forces are
+      Equipment Rating: The weapons and equipment in this sec-         immune to Listen-Kill attacks. The same jamming technology
+tion were assigned to forces in the War of 3039 based on each          becomes available to lesser forces in the following months; B-
+force's status, with elite and/or well-connected forces receiving      rated forces may use it starting on 1 August, C-rated forces from
+access to such equipment exclusively or earlier than veteran and       1 September and so on. AFFS and LCAF forces are not equipped
+regular forces. A force's equipment rating reflects this distribution  with appropriate jamming pods until January 3040, and so cannot
+pattern (see Equipment Ratings Table, below). The letter A refers      employ countermeasures for battles that occur before that date.
+to an elite force with excellent connections, B to a veteran force
+and C to regular forces. One final rating, A*, applies to certain            All LCAF and AFFS forces may use Listen-Kill missile muni-
+elite DCMS forces and indicates exceptionally swift access to the      tions from the start of the war. A-rated forces in the DCMS may
+best technology available. (For more information, see Assigning        use Listen-Kill after 1 July 3039, and the munitions become more
+DCMS Forces, p. 146.)                                                  widely available in subsequent months (usable by B-rated forces
+                                                                       from 1 August, by C-rated from 1 September and so on, in the
+      Availability Restrictions: Much of the new equipment has a       same manner as jamming pods).
+minimum Equipment Rating, indicated by the Minimum Rating col-
+umn on the Advanced Components: 3039 Table, meaning that                     Clans: Listen-Kill missiles do not work against units built with
+only forces with that rating or better can use it. These minimum       Clan technology
+ratings may differ from realm to realm. For example, ECM has a
+B-rating in the Federated Suns, which means that FedSuns forces              Equipment: Listen-Kill missiles cannot be combined with any
+with an A or B rating can use it. In the Draconis Combine, by con-     other type of equipment or weapons (Artemis, Narc, other missile
+trast, ECM has a minimum A rating, limiting its use to the best-       submunitions and so on).
+equipped, A-rated forces.
+                                                                       PROTOTYPE SYSTEMS
+      Additionally, a maximum number applies to each technology              The following systems were employed by one or more fac-
+that a force can employ, indicated by the Max Per Lance column.
+Where a lance can use more than one of an item, the items may          tions involved in the War of 3039. Players should keep in mind
+be in a single 'Mech or vehicle or can be distributed among sev-       that prototype versions lack many of the refinements of the final
+eral 'Mechs or vehicles. Where a fraction appears under Max Per        product (as described in the BMR) or suffer from side effects.
+Lance--as with TAG in the Federated Suns/Lyran Alliance--a
+force must contain enough lances to make up 1 before they can                For purposes of Classic BattleTech games, all of the follow-
+use that technology.                                                   ing weapons and equipment are considered Level 3.
+
+LISTEN-KILL MISSILES                                                   Double Heat Sinks (Freezers)
+      The late 3030s saw intense competition in the field of                 Unlike many technologies fielded during the War of 3039, the
+
+weapons development. One of the earliest and simplest systems          rediscovered Star League-era double heat sinks were not extract-
+employed by the allies was the Listen-Kill missile seeker-head,        ed from the Helm Memory Core. Instead, Davion scientists first
+placed on short- and long-range missiles to improve accuracy.          debuted an experimental double heat sink during the battle for
+                                                                       Hoff, in 3022. In 3030, toward the end of the Fourth Succession
+144                                                                    War, the St. Ives Compact fielded several BJ-3 Blackjacks that
+                                                                       showcased double heat sinks; a supposed case of simultaneous
+                                                                       development, but more likely a result of corporate espionage.

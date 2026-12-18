@@ -1,0 +1,15 @@
+SOURCE: https://www.sarna.net/files/download/designs/drawing_board/fasa/tdb_clan_mk1_omnis.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_drawing_board_fasa_tdb_clan_mk1_omnis_zip_20261218.zip
+TITLE: tdb_clan_mk1_omnis.zip
+
+ZIP archive with 9 entries:
+  Original Omni Timber Wolf.dbm (19998 bytes)
+  Original Omni Warhawk.dbm (32959 bytes)
+  Original Omni Executioner.dbm (16623 bytes)
+  Original Omni Gargoyle.dbm (17477 bytes)
+  Original Omni Hellbringer.dbm (14342 bytes)
+  Original Omni Mad Dog.dbm (13426 bytes)
+  Original Omni Nova.dbm (18725 bytes)
+  Original Omni Stormcrow.dbm (18854 bytes)
+  Original Omni Summoner.dbm (15803 bytes)

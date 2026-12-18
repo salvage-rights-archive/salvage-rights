@@ -1,0 +1,116 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/cyclone.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_cyclone_zip_20261218.zip
+TITLE: cyclone.zip
+
+ZIP archive with 1 entries:
+  cyclone.txt (4081 bytes)
+
+--- Preview: cyclone.txt ---
+                          BattleMech Technical Readout
+
+Cyclone
+
+Mass: 75 tons
+Chassis: Endo Steel
+Power Plant: GM 375 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 9
+Tech Factory #11
+
+In all variants, head-mounted medium laser can be
+replaced with a C3 Slave.
+
+In variant A, 5 medium Lasers in RT can be replaced by
+one C3 Master.
+
+(1/2 ton over; 1/4 ton round-up rule ignored)
+
+Type: Cyclone
+Technology Base: Inner Sphere Level 2 Omni Custom
+Tonnage: 75
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.0
+Engine:               375 XL                             19.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            15 [30]                            5
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         224                                14.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            23               37
+   Center Torso (Rear):                       8
+   R/L Torso:               16               25
+   R/L Torso (Rear):                          7
+   R/L Arm:                 12               22
+   R/L Leg:                 16               31
+
+Fixed Configuration
+  BV : 896   Cost : 21354375
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                   H         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+*** ES LA1 LA1 LA1 RA1 RA1 RA1 RA1 RA1 RA1 RA1 LA1 LA1 LA1 LA1 
+ 
+Primary Configuration
+  BV : 1823   Cost : 23807657
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER PPC                        LA         3       15       7.0
+ER PPC                        RA         3       15       7.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+Jump Jet(s)                   RL         1        0       1.0
+Jump Jet(s)                   RL         1        0       1.0
+Jump Jet(s)                   LL         1        0       1.0
+Jump Jet(s)                   LL         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+Dbl Heat Sink(s)              RT         3        0       1.0
+Medium Laser                  LT         1        3       1.0
+ 
+Alternate Configuration A
+  BV : 1853   Cost : 22710625
+Weapons and Ammo          Location   Critical   Heat     Mass
+Gauss Rifle                   LT         7        1      15.0
+@Gauss Rifle (8)              RL         1        0       1.0
+@Gauss Rifle (8)              LL         1        0       1.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+Alternate Configuration B
+  BV : 1485   Cost : 22907500
+Weapons and Ammo          Location   Critical   Heat     Mass
+LRM-15                        LT         3        5       7.0
+LRM-15                        RT         3        5       7.0
+@LRM-15 (16)                  RL         2        0       2.0
+@LRM-15 (16)                  LL         2        0       2.0
+ER Large Laser                CT         2       12       5.0
+Medium Laser                  LT         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

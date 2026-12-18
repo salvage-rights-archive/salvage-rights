@@ -1,0 +1,445 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/dragon_magazine_131.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_dragon_magazine_131_pdf_20261218.pdf
+TITLE: dragon_magazine_131.pdf
+
+CONTENTS
+
+   Issue #131                                 SPECIAL ATTRACTIONS
+                                        21 The Realm Below:
+Vol. XII, No. 10
+  March 1988                                    In the Underdark, no one can see you scream.
+
+Assistant editor          Publisher     2 2 To the Center of the Oerth  Vic Broquard
+  Robin Jenkins          Mike Cook              A streamlined system for creating caverns and tunnels of every kind.
+
+                              Editor    3 2 The Folk of the Underworld  Eric Oppen
+                  Roger E. Moore                Practical jokes with a dark twist: the svirfneblins point of view.
+
+                     Fiction editor     3 6 The Ecology of the Aholeth  Brandon Crist
+                  Patrick L. Price              The masters of the subterranean world have masters of their own.
+
+Eileen Lucas      Editorial assistants  4 0 Lords & Legends  Steve Seguin and Christopher Jones
+                   Barbara G. Young             Two mountain dwarves who made the big time.
+
+                   Art director         4 2 The Ecology of the Hook Horror  Michael Persinger
+                  Roger Raupp                   Even the fungus-eaters of Deepearth are dangerous.
+
+Marilyn Favaro    Production Staff      4 7 The Chasm Bridge  Desmond P. Varady
+                          Lori Svikel
+                                                A special underworld encounter from DUNGEON Adventures!
+Subscriptions        Advertising
+    Pat Schulz    Sheila Meehan               OTHER FEATURES
+
+Ed Greenwood      Creative editors      1 0 The Role of Books  John C. Bunnell
+                         Jeff Grubb             Wizards in New York, technology vs. sorcery, and a musical interlude.
+
+                                        1 6 Illusory Solutions  Matt Battison
+                                                An 8th-level illusionist can cast a 30-HD fireball! Or can he?
+
+                                        1 8 Fantasy First Class  Michael Gray
+                                                The Alamaze universe lives in your mailbox.
+
+                                        6 4 Mutations Unlimited  Kim Eastland
+                                                Ever want eyes in the back of your head? Now you can have them!
+
+                                        6 8 The Game Wizards  Douglas Niles
+                                                Just declassified: further word on the TOP SECRET/S.I. game.
+
+                                        7 0 Role-playing Reviews  Jim Bambra
+                                                The Death Star meets the interstellar French Empire and the BattleMech brigades.
+
+                                        7 8 The Role of Computers  Hartley, Patricia, and Kirk Lesser
+                                                Pilot a Harrier, build an empire, or brave the horrors of the Galactic Museum.
+
+                                        8 8 The Marvel�-Phile  Jeff Grubb
+                                                Trouble comes in threes  in this case, the Warriors Three.
+
+                                            DEPARTMENTS         60 Gamers Guide  92 Convention         Calendar
+
+                                          3 Letters             62 Index to Advertisers 98 SnarfQuest
+                                          4 World Gamers Guide
+                                                                62 Sage Advice   101 Wormy
+                                          6 Forum
+                                        5 9 TSR Previews        90 Dragonmirth
+
+                                        COVER
+
+                                          Our cover is entitled: What Geraldo Rivera wished he had found in Al Capones
+                                        vault, which just about says it all. This painting won an award at the 1987
+                                        Norwescons Altercon convention, and is the combined work of two artists:
+                                        Rodayne Esmay and David Kern. Rodayne says he and David are charter members
+                                        of the Happy Valley Space Academy (a local artists group). Thanks, guys!
+
+2 MARCH 1988
+
+
+                                                                                               But maybe you prefer a game where
+                                                                                             brains are more important than hardware;
+                                                                                             where everything that happens is based
+                                                                                             on sound, scientific facts; where the tech-
+                                                                                             nology, although impressive, seems plausi-
+                                                                                             ble  i.e., a hard science-fiction game.
+
+                                                                                               Sure, Einstein always seems to be forgot-
+                                                                                             ten; youve got to have interstellar travel
+                                                                                             or else no one ever gets out of the Solar
+                                                                                             System. But the rest feels realistic, like a
+                                                                                             future projection of present-day technol-
+                                                                                             ogy with a few imaginative twists thrown
+                                                                                             in to spice things up. The aliens feel right
+                                                                                             too. No green, bug-eyed monsters here;
+                                                                                             aliens have realistic societies and cultures,
+                                                                                             and proper motivations to boot. They may
+                                                                                             not be very nice, but they tick in all the
+                                                                                             right ways.
+
+                                                                                               In the hard science-fiction genre, you
+                                                                                             surrender if someone points a laser at you.
+                                                                                             In real life, you wouldnt expect to make a
+                                                                                             break for it and escape unscathed. The
+                                                                                             hard science-fiction genre oozes realism.
+                                                                                             To deal with the problems thrown at you
+                                                                                             by the uncaring universe, brains are
+                                                                                             needed more than blasters.
+
+                                                                                               Then again, science-fiction games may
+                                                                                             conjure up visions of gigantic robots stalk-
+                                                                                             ing the landscape, armed with such a vast
+                                                                                             array of lethal weapons that a modern-day
+                                                                                             armored division is as effective against
+                                                                                             them as a group of ants against a human.
+                                                                                             Hardened warriors encased in tons of
+                                                                                             protective armor stride across alien land-
+                                                                                             scapes, blasting all they see with the im-
+                                                                                             pressive array of weapons at their
+                                                                                             command. This is an age where militarism
+                                                                                             is the norm, and the way of the warrior
+                                                                                             has transcended such weapons as swords
+                                                                                             in favor of huge, metallic constructs.
+
+                                                                                               While closely related to space opera, the
+                                                                                             giant-robot genre also steals liberally from
+                                                                                             hard science fiction. The robot warriors
+                                                                                             are tough and efficient, but so is the oppo-
+                                                                                             sition. Those robots dont run forever;
+                                                                                             they must be repaired and maintained. If a
+                                                                                             critical hit blows the robot to bits, theres a
+                                                                                             good chance the pilot is going to be
+                                                                                             smeared halfway across the planet.
+
+                                                                                             STAR WARS�: The Roleplaying Game
+                                                                                             Science-fiction role-playing game
+                                                                                             West End Games
+                                                                                             Design: Greg Costikyan             $14.95
+
+                                                                                             Editing: Eric Goldberg, Paul Murphy, Bill
+                                                                                             Slavicsek
+                                              mor, throw away your +3 sword, and             Art direction: Stephen Crane
+�1988 by Jim Bambra                           pick up a trusty blaster. Swap laser blasts    "Rebel Breakout" adventure: Curtis Smith
+                                              with the best that the evil galactic empire    Solo adventure and adventure ideas: Ken
+  Looking for a science-fiction role-playing  can throw against you. Zip around the          Rolston
+game? Well, what kind do you want? Sci-       universe in your customized starship in
+ence fiction is a vast genre: it has space,   search of adventure and epic battles.            Who can forget the impact of the open-
+the final frontier, high-tech gadgetry, and                                                  ing scenes of the movie Star Wars: a star-
+faster-than-light spaceships  but are you       Space opera is a genre where the heroes      ship futilely trying to outrun and outgun a
+after space opera, hard science fiction, or   always escape from the jaws of death, and      pursuing vessel that made its prey look
+giant robots blasting each other into slag?   none of the oppositions megadeath-dealing      like a one-man fighter? The pursuer was
+                                              machines ever seem to hit the good guys.       big  real big! It promised action on a big
+  Space opera bears more than a passing       The laws of science are cheerfully plun-       scale. Blasters zapped down the corridor
+resemblance to the ideals of heroic fan-      dered to come up with impressive-looking       as storm troopers broke their way into the
+tasy. Fans of swords and sorcery, where       gadgetry. If so-called scientific theory gets  ship. Then he appeared  tall, dark, and
+larger-than-life heroes deal with all comers  in the way of a good adventure, throw it       sinister. Darth Vader was larger than life
+in a suitably heroic fashion, feel right at   out and come up with some suitably grand       and utterly ruthless, a megavillain who
+home here. Just peel off your magic ar-       alternative.
+70 MARCH 1988
+
+
+made your average fantasy megalomaniac          you can perform an action, you bounce           are rated similarly to skills and function in
+look like a wimp.                               your dice on the table and total the score.     the same manner. With these powers, its
+                                                This is compared to the difficulty factor of    possible to read minds, resist extremes of
+  The movie moved at a scorching pace as        the action  5 for very easy actions and         temperature, absorb incoming blaster
+the heroes took on impossible odds and          30 for nearly impossible actions.               bolts, and generally act like a Jedi or Darth
+won. TIE fighters screamed across the                                                           Vader. However, youve got to be good, or
+screen as rebel X-wings desperately at-            Ever wonder how the heroes in the Star       else you slip over to the Dark Side.
+tempted to hit the Death Stars vulnerable       Wars movies can climb up a line to an
+point. This was classic stuff indeed, and it    Imperial AT-AT walker, slice the hatch            GMs tips: STAR WARS: The RPG excels
+didnt end there. In The Empire Strikes          open, toss in a grenade, then scoot back        in providing GMs with suggestions on how
+Back and The Return of the Jedi, the char-      down in one fluid motion? Or why the            to get the best out of the game. After
+acters and plot developed until we all          Imperial storm troopers can hit everything      reading this book, GMs should be able to
+knew about the Jedi and the Force, the          but those heroes? Most game systems cant        present colorful and fast-moving adven-
+relationships between the characters, and       handle these maneuvers. Characters are          tures. Whether its speaking in character,
+the depth of George Lucass vision.              usually restricted to one action, or are        making funny noises, setting the scene,
+                                                expected to spend and keep track of action      pacing the adventure, or simply handling
+  Now, with STAR WARS: The Roleplaying          points in the process, interrupting the         the mechanics, its all there. Lots of staging
+Game, players can experience the thrill of
+battling the Empire. This game has it all:      flow of the game. How can the heroes get        tips are given, and sample dialogues pro-
+nifty rules, fast, heroic action, star-         around in STAR WARS: The RPG?                   vide colorful examples of play.
+spanning conflicts, and lots of fun.
+                                                   The answer is simple: The heroes are            The GM is encouraged to improvise in
+  Background: Have you seen the mov-            heroes, and heroes can do the truly he-         situations not covered by the rules and to
+ies? Then you already know the back-            roic. The game system reflects this level of    shamelessly fudge the games mechanics
+ground. Bright images fly into the mind         action neatly and convincingly; a character     for dramatic effect. The emphasis is on
+from each page of the rules. Characters         can carry out any number of actions a           keeping the action moving, not on getting
+and scenes from the movies come to life in      round. The only restriction is the number       bogged down in rules discussions. If the
+game terms in a most effective and pleas-       of dice available for the skills. The first     rules are about to ruin the adventure,
+ing manner.                                     action is carried out using the stated num-     ignore or alter them to keep the action
+                                                ber of dice for the skill; the second action    flowing. The message is to have fun, and
+  Presentation: STAR WARS: The RPG is           uses one fewer die; the third action uses       you are clearly shown how to do it.
+a 144-page hardbound book, complete             two fewer dice, and so on. Sooner or later,
+with neat color plates. All the essentials      youll run out of dice and actions.                Introductory adventure: A short
+are included: character generation, com-                                                        solo adventure teaches the rules and gets
+bat systems, skills, space travel, the Force,      And if somebody shoots at you, you           across the feel of the game in a lively and
+hardware, game masters tips, and an             dodge. Roll your dodge skill and add it to      entertaining manner. In the adventure for
+introductory adventure. Of special note         the difficulty factor of the firer. This costs  group play, a script read by the players
+are the advertisements which appear             you one die from your next action, but it       and GM summarizes why the PCs are
+throughout the book, offering a great           sure beats being blasted. What could be         there and dumps them right into a fight
+career in the Imperial Navy or a four-          simpler?                                        with Imperial storm troopers. There is no
+week, grand-galactic tour. Maybe you                                                            way to back out of this situation and no
+want hardware: How about a handy R2                Fast action without cumbersome calcula-      problems with whining, recalcitrant play-
+astromech droid or a T-65 X-wing                tions means the game moves at the pace of       ers. (But I dont want to go there. Too
+fighter?                                        the movies. This system covers everything       late; youre in. What are you going to do?)
+                                                in the game, whether its a shootout in the      The adventure is linear, although the GM
+  Character design: This is simple and          space port, zapping the Death Star with         is encouraged to expand it if desired. Still,
+fast. There are 24 character types to           your X-wing, or programming a computer.         since the scenario describes a chase
+choose from, each one presented as a                                                            through an abandoned mine, expansions
+template to be customized by the player.           During adventures, characters earn skill
+The templates cover such diverse charac-        points that are spent to improve skills. The    arent really going to alter its linear as-
+ters as smuggler, bounty hunter, failed         number of dice currently rolled for the         pects. Even so, the scenario is a fun
+Jedi, quixotic Jedi, the Kid, the armchair      skill equals the number of skill points         dungeon bash that moves at a rapid pace
+historian, the Wookie, and the Ewok.            required for an improvement. To take            and contains some excellent staging.
+There are lots of nice stereotypes, and the     your blaster from 5d6 + 2 to 6d6 costs 5
+ambitious can even design a droid to play.      points. The higher the skill, the more you         Ten outlines for designing your own
+                                                have to pay. Given time, you can end up         adventures round out the package. These
+  Each character comes with a colorful          with a very fast-moving, fast-acting, and       provide plenty of hooks and enough stag-
+background, personality, and an in-             truly impressive character (without the         ing tips to make it easy to turn them into
+character quote. There are no problems          complicated book-work offered by other          fully fledged adventures.
+here; simply grab your character type,          systems).
+read the background, and youre away. If                                                           Evaluation: STAR WARS: The RPG is an
+you dont like the background, you can              Of course, theres the Force. Every char-     excellent action-oriented game which
+always change it.                               acter starts with one Force point, and this     perfectly captures the flavor of the mov-
+                                                can be spent to double the dice rating of       ies. Its colorful background and planet-
+  This flexibility and color is apparent in     all skills for one round (for example, rais-    busting Death Stars rank it as one of the
+the customization process. Each character       ing a blaster rating from 5d6 to 10d6 and a     greatest space operas of all time. While an
+is defined by six general skill areas, each     dodge rating from 3d6 to 6d6). Force            emphasis on action may not be everyones
+represented by a number of dice showing         Points can be used for good or evil pur-        idea of science-fiction adventure, STAR
+how proficient the character is. By spend-      poses, or to simply save your hide. Using       WARS: The RPG certainly delivers in the
+ing an additional seven dice, characters        the Force for evil earns a Dark Side point.     thrills department. This is available from:
+can increase specific skills. For example,      This is bad news; too many of these and         West End Games, Inc., 251 West 30th
+the Smuggler has a Dexterity of 3d6 + 1.        you go over to the Dark Side, becoming an       Street, New York NY 10001, USA.
+This means that when using any Dexterity-       NPC under the control of the game master
+related skill, he rolls 3d6 and adds 1 to the   (GM). On the other hand, using the Force        TRAVELLER: 2300 game
+score. By spending dice, the player can         in a heroic and dramatic way may earn
+increase his blaster skill (a Dexterity skill)  you an extra Force point at the end of the      Science-fiction role-playing game
+to 4d6 + 1 or 5d6 + 1. This is all very nice,   adventure.
+but how does it work?                                                                           Game Designers Workshop            $20.00
+                                                   Jedi and other students of the Force         Design: Marc W. Miller, Frank Chadwick,
+  Game mechanics: To find out whether           have a wide range of Force powers. These
+                                                                                                  Timothy B. Browne
+                                                                                                Additional material: Loren Wiseman, Gary
+
+                                                                                                                         DRAGON 71
+
+
+  Thomas, Joe Fugate, John Harshman,          map and dice, this game appears complete.     ters; a combination of luck and player
+  Matt Renner, Kevin Brown, Steve Ven-        Its layout is neat and effective. The books   decision makes it more than an exercise in
+  ters, Bryan Gibson                          are ordered in a logical fashion, but suffer  random dice rolling, giving players some
+Art director: Barbie Pratt                    from a lack of examples. While everything     control over their PCs destinies.
+  While STAR WARS: The RPG espouses           is covered, it is sometimes difficult to
+swashbuckling space opera at its best, the    understand the designers intentions from        Game mechanics: The core rules
+TRAVELLER: 2300 game is firmly rooted in      a single reading.                             revolve around an elegant task-resolution
+the school of hard science fiction, based                                                   system. To succeed at a task, whether its
+on realistic, hard science rules, not the       Character design: Character design is       shooting a gun or breaking a computers
+pseudoscience of pulp magazines.              complete and relatively straightforward. It   security, the referee assesses the difficulty
+  Background: The TRAVELLER: 2300             involves a large amount of player decision,   of the task by giving it a rating between
+game takes place in the 24th century.         but also uses dice to determine the results.  Simple (3+) and Impossible (19+). From
+Earth has been shattered by the Third         Characters are first defined by the type of   this, he determines which skills, attributes,
+World War; nuclear warheads leveled           world they come from, considering factors     and tools are required. Success is deter-
+large areas of the planet; governments        such as whether they come from Core or        mined by rolling 1d10 and adding applica-
+collapsed; pestilence, famine, and anarchy    Frontier worlds, and what sort of gravity     ble modifiers. If the number is achieved,
+took control. During the 21st century, the    was present there. These considerations       the task is successfully completed. If the
+world began to rebuild, and France em-        affect the type of body a character pos-      result is a failure, a table is checked to see
+erged as the major power on the globe.        sesses: mesomorphic (muscular and             the extent of failure. Failure is measured
+  National rivalries continue. Although       husky), ectomorphic (tall and slender),       by degree, ranging from wasting time to
+political factions refrain from the use of    endomorphic (short and stocky), or nor-       doing something seriously wrong. I like
+nukes, minor wars are still fought on         mal. Each provides certain benefits and       this system; its neat, expandable, and
+Earth. This rivalry extends into space and    affects the rest of the character generation  flexible. Any situation is easily handled by
+manifests itself in struggles for new         process.                                      the rules, which generate a feeling of
+worlds and resources. Early in the 22nd                                                     realism without delving into the realms of
+century, the star drive allowed humanity        As in most RPGs, attributes are ran-        unfathomable complication.
+to reach out into the universe.               domly generated. These are then adjusted
+  Presentation: Consisting of two 48-         according to the characters background          However, the TRAVELLER: 2300 rules
+page booklets (Referee's and Players Man-     and body type. A career is then chosen,       lack any kind of character experience
+uals), three B-page booklets (introductory    and skill points from initial training are    system. A character can survive for years
+adventure, a forms booklet, and a list of     spent. Careers come from seven basic          in this game, but he doesnt improve with
+nearby stars), plus a large, full-color star  areas: military, exploratory, academic,       age or experience; he stays the same for-
+                                              colonial, government and civilian, ship       ever. Sure, the PC can get more hardware,
+72 MARCH 1988                                 crew, and extralegal (e.g., pirates). The     more influence, and so on, but he never
+                                              process turns out well-rounded charac-        gets any better at solving tasks. To many
+                                                                                            players, character improvement is essen-
+                                                                                            tial: It shows youre winning, doesnt it?
+                                                                                            Why go on adventures if youre not going
+                                                                                            to get better as a person? In TRAVELLER:
+                                                                                            2300 games, adventuring is its own re-
+                                                                                            ward  but is this satisfactory? Rather
+                                                                                            than letting a PC chug along at the same
+                                                                                            level, he could be awarded skill points at
+                                                                                            the end of each adventure. This would
+                                                                                            allow the character gradual improvement
+                                                                                            and would satisfy the players desire for
+                                                                                            that character to become better at what
+                                                                                            he does. The skill system present could
+                                                                                            handle it with no bother, making its ab-
+                                                                                            sence very strange, indeed.
+
+                                                                                              The universe of the future is not a kind
+                                                                                            place for the would-be gunslinger. Those
+                                                                                            who live by the gun also die by it (unless
+                                                                                            they are equipped with the latest in high-
+                                                                                            tech armor). Even then, these characters
+                                                                                            are not likely to come out of gunplay
+                                                                                            unscathed. The combat system is relatively
+                                                                                            fast-paced, but lacks the swashbuckling
+                                                                                            elements of STAR WARS: The RPG. The
+                                                                                            TRAVELLER: 2300 game covers all the
+                                                                                            usual tactical options and is complete in its
+                                                                                            handling of vehicle combats, missiles, and
+                                                                                            explosives, allowing all manner of military
+                                                                                            engagements to be conducted.
+
+                                                                                              Space combat is rooted in board-game
+                                                                                            design. Ships and missiles are maneuvered
+                                                                                            on a hexagonal grid which regulates move-
+                                                                                            ment and firing. The system has little role-
+                                                                                            playing feel to it, and I cringe at the
+                                                                                            thought of PCs being randomly killed
+                                                                                            when a shot hits a spaceship.
+
+                                                                                              While characters do get to perform
+                                                                                            tasks, these are mechanical actions fre-
+                                                                                            quently found in board games. (Okay,
+
+
+your engines have been hit; make a roll to    adventure provides no colorful NPCs or            G. Brown, William John Wheeler, L. Ross
+see if you can repair them.) Here, the task   statistics for use during the game. The GM       Babcock III, Samuel B. Baker II, James R.
+system has not been used to its best effect.  is even expected to prepare maps and             Kellar
+By allowing PCs to influence piloting and     encounters for the adventure, either be-       Background: Patrick Larkin, Hero Games
+have more options in combat, this could       forehand or during game play. While the        Production managers: Jordan K. Weisman,
+have been a much better system.               more experienced GMs will probably be            Karen Vander Mey
+                                              able to do so, newcomers may find this         Art director: Dana Knutson
+  GMs tips: Apart from an interesting         adventure tricky to run. All in all, this
+                                              adventure comes across as an underdevel-       MECHWARRIOR� game book
+and effective NPC characterization system,    oped scenario, reminiscent of the early
+the TRAVELLER: 2300 game is very light        days of RPG adventure design.                  Role-playing supplement for the BATTLE-
+in the GM-guidance department. The                                                           TECH game
+motivations of NPCs are viewed, but few         Evaluation: The TRAVELLER: 2300              FASA Corporation
+hints are given on how to effectively stage   game, with its excellent character genera-                                 $12.00
+their actions. The system is clearly written  tion and task resolution system, certainly     Design: Richard K. Meyer, Walter H. Hunt,
+for the experienced GM who has learned        has a realistic feel. To anyone looking for a
+all he can about the GMs art and is simply    science-fiction game, it provides a plausi-    Evan Jamieson, L. Ross Babcock III,
+after a set of rules. Unfortunately, I know   ble background and opportunities to ad-        Kevin Stein, Jordan K. Weisman, Patrick
+no one who fits this category. Even the       venture in the dawn of humanitys stellar       Larkin, William H. Keith Jr., David Boyle,
+most seasoned GM can benefit from seeing      exploration. Experienced GMs will have
+how designers feel their games should be      few problems with the games less-than-           D. Brad Frazee, Lisa M. Hunt
+run. It also helps the GM in picking up       satisfactory handling of adventure staging     Editorial staff: L. Ross Babcock III, Donna
+new tricks with which to amuse the play-      and description, but novices should look
+ers. Unfortunately, GMs are on their own      elsewhere for their first science-fiction        Ippolito, Todd Huettel
+in this regard.                               RPG. This is available from: Game Design-      Production managers: Jordan K. Weisman,
+
+  Introductory adventure: The philos-         ers Workshop, P.O. Box 1646, Bloomington         Karen Vander Mey
+ophy just described becomes apparent in       IL 61702-1646, USA.                            Art director: Dana Knutson
+the introductory adventure, The Tricol-
+ors Shadow. Although this adventure           BATTLETECH� game                                 Background: Huge BattleMechs tower
+makes good use of its background, this is                                                    above the battlefields of the future, deal-
+not a detailed adventure; it is merely an     Science-fiction board game                     ing out death and destruction on a grand
+outline for the GM to flesh out. There are                                                   scale. Developed by Terran scientists more
+no tips on how to stage encounters, build     FASA Corporation                    $20.00     than 500 years ago (by campaign time),
+atmosphere, or how to guide the PCs           Design: Jordan K. Weisman and L.R.             BattleMechs are big, mean, and deadly.
+through adventures. The introductory          Butch Leeper                                   Armed with lasers, particle beams, auto-
+                                                                                             cannons and missiles, BattleMechs are
+                                              Development: L.R. Butch Leeper, Forest         capable of destroying anything that stands
+                                                                                             in their path. But BattleMechs are not
+
+74 MARCH 1988
+
+
+simply high-powered, fully automated            portray the badges, uniforms, and equip-       mechanics are complete and fairly simple
+death machines; humans are required to          ment of the Successor States. The BATTLE-      to handle. The mechanics are rather weak
+pilot them. At the heart of every Battle-       TECH game sidebars have been replaced          in the nonviolent interactions between PCs
+Mech sits a vulnerable creature of flesh        with more traditional background sections      and NPCs. Here, some examples would
+and blood.                                      that are useful for finding information        have been useful to show how MechWar-
+                                                during game, but not as easily digestible as   riors can deal with life without gunplay.
+  At first, this pilot was simply a two-        sidebars. Nevertheless, these chapters add
+dimensional character capable of actions        flesh to the bare bones of BATTLETECH            For the BattleMech combat system, the
+resolved only through the BattleMech            games. Lacking in explicit staging tips, the   BATTLETECH game is essential. MECH-
+itself. The origins of the BattleMech pilot     background is aimed more at providing a        WARRIOR rules do contain amendments
+lay in the BATTLETECH� board game  a            detailed insight into the motivations and      and additions to this system but are in-
+slick set of rules for pitting BattleMechs      actions of the powers of the future.           complete in themselves. The small-arms
+against each other. With the addition of                                                       system uses a variation of the BattleMech
+MECHWARRIOR� game book, this pilot has            Character design: This element of the        combat system, relying on hex grids and
+now come to life and can function outside       MECHWARRIOR supplement is firmly               movement points to regulate the action.
+of his BattleMech. The MECHWARRIOR              rooted in the BATTLETECH game; working
+book is not a role-playing game in its own      within this limitation, the designers have        Experience points earned by player
+right but a supplement for the BATTLE-          done a good job. Characters are created by     characters during adventures are spent to
+TECH board game. Thus, before looking at        spending a set number of points on attrib-     increase skills and abilities. The more
+the MECHWARRIOR supplement, a quick             utes, skills, and BattleMechs. The main        proficient you are at a skill, the more it
+examination of the board game is needed.        thrust of the design process is aimed at       costs to improve it. The system is not as
+                                                the MechWarriors, but it does include          fluid as STAR WARS: The RPG, but it does
+  The BATTLETECH game is a brilliantly          design sequences for techs (general repair-    its job. Experience points can also be spent
+conceived and presented game of robotic         men), aerospace pilots, and scouts (infor-     to create abstract contacts and purchase
+combat set in the war-torn universe of the      mation gatherers and forward observers).       titles (another case of game balance gain-
+Successor States. The Golden Age of the         The system creates characters with a wide      ing precedence over role-playing).
+Star League is over. Before its fall, a united  range of skills, ranging from BattleMech
+humanity journeyed to the stars; now, five      gunnery to diplomacy. MECHWARRIOR                GMs tips: The MECHWARRIOR books
+Successor States vie with each other for        rules mesh directly with BATTLETECH            greatest strength is in allowing BATTLE-
+power and control in a new dark age.            rules, allowing the characters to be used      TECH campaigns to be set up and run.
+With the passing of the Star League went        without modifications between systems.         With MECHWARRIOR rules, players can
+many of its greatest achievements; tech-                                                       design and run their own characters in
+nology has regressed, states struggle to           The size of your BattleMech depends         battle after battle. Tables are provided for
+maintain their aging BattleMechs, and only      partially on how many points you are           generating typical assignments and for
+a limited number of factories are capable                                                      detailing events, either on a local, day-to-
+of building new ones. It is the age of the      prepared to spend on it; it doesnt guaran-     day basis or on a larger scale. By using
+MechWarrior, where battles are fought for       tee a big BattleMech, but it helps. Conse-     these tables, a GM can easily keep the
+the necessities of life and to bring glory to   quently, characters in the big BattleMechs     MechWarriors occupied. Whether scav-
+the victors.                                    dont have the high attributes or skill         enging enemy BattleMechs for spare parts
+                                                levels that the pilots of the smaller ma-      or dealing with a guerilla raid by a bounty
+  Presentation: The BATTLETECH game             chines have. While obviously a device for      hunter, the system covers it all.
+box contains two full-color terrain maps,       game balance, its use in campaign terms is
+48 colorful stand-up BattleMech counters,       hard to justify.                                 Introductory adventure: The ab-
+four sheets of playing markers, plastic                                                        sence of an introductory scenario shows
+counter stands, dice, and a rule book. The         This design consideration has also influ-   how closely the supplement is tied to the
+production of this game is of very high         enced the shape of the game. In most           BATTLETECH rules. The GM assigns the
+quality.                                        RPGs, players take on the role of one          PCs a mission and generates the opposi-
+                                                character; in MECHWARRIOR games,               tion. The outcome of the first conflict
+  Starting with a simple training exercise,     players have to play at least two charac-      determines the next part of the campaign.
+the rule book builds the games complexity       ters and sometimes more. The reason is         For example, a defeat for the PCs or a
+in a systematic and easy-to-absorb manner.      simple: A BattleMech unit requires sup-        costly victory might see them running for
+By the end of the book, players are de-         port staff, as well as warriors. While the     cover or being forced to adventure outside
+stroying both the terrain and enemy Battle-     warriors are fighting, the support staff sits  of their BattleMechs.
+Mechs with ease. The BATTLETECH game            around behind the scenes (a sure recipe
+system requires tactical thinking and           for boredom).                                    Evaluation: Not being a game in its
+detailed combat resolution, without be-                                                        own right puts the MECHWARRIOR sup-
+coming too mechanically complicated. Add           Once characters have been created, its      plement in a strange position. As an expan-
+in the background which appears in side-        time to get the BattleMech unit together.      sion to the BATTLETECH rules, it does a
+bars throughout the book, and you have a        These units vary in size from a lance (four    good job. The MECHWARRIOR systems
+very good game rich in depth and techni-        mechs) up to a company (12 mechs). As it       abstract mechanics can either be taken as
+cal information.                                is possible for two players to end up run-     they are or simply ignored. No one is
+                                                ning a company between them (plus its          going to make you use them. For anyone
+  The MECHWARRIOR supplement builds             support staff in the form of techs, etc.),     without the BATTLETECH rules, MECH-
+on the BATTLETECH system, transforming          this can lead to the situation in which        WARRIOR cannot be recommended. I do
+it from a set of combat rules into a role-      players are either running two or three        suggest, however, that you do try the
+playing game. This is one of the supple-                                                       BATTLETECH game. If you like it, it might
+ments strengths  and one of its                 MechWarriors or the GM has to handle a         inspire you to form your own BattleMech
+weaknesses. Caught smack dab in the             large number of NPCs  not a bad thing in       unit and battle your way across the Suc-
+middle of the BATTLETECH game set-up,           itself, but it does cut down on individual     cessor States. These rules are available
+the MECHWARRIOR supplement must                 characterization. An easy-to-use system to     from: FASA Corporation, P.O. Box 6930,
+accommodate combat-heavy board-game                                                            Chicago IL 60680, USA.
+features not usually found in a role-           generate personalities would go a long
+playing game.                                   way toward overcoming this problem.            Short and sweet
+                                                 Game mechanics: As can be expected,              IM3 The Best of Intentions, By Ken Rol-
+  The MECHWARRIOR supplement comes              the game mechanics center on the prob-
+as 144-page softback book. The layout is        lems of keeping a BattleMech unit func-        ston. TSR, Inc., $5.95. How would you like
+more utilitarian than striking. This is         tional and the kinds of rewards and            to be an Immortal: bigger, tougher, and
+offset by 16 color plates which graphically     obstacles likely to be encountered by a        smarter than those low-lifes on the Prime
+                                                BattleMech unit. In this regard, the game
+76 MARCH 1988

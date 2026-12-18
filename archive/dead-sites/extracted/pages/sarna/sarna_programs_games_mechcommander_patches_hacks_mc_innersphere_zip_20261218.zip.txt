@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/patches/hacks/mc_innersphere.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_patches_hacks_mc_innersphere_zip_20261218.zip
+TITLE: mc_innersphere.zip
+
+ZIP archive with 2 entries:
+  IS start0.pkk (68472 bytes)
+  IS.txt (782 bytes)
+
+--- Preview: IS.txt ---
+The Inner Sphere
+
+Instructions: Rename the file 'The Clans start0.pkk' included with the zip file to
+'start0.pkk'. Make a backup of the old 'start0.pkk' first. Then copy the new file into the 
+Mechcommander folder '...\data\savegame' Run Mechcommander and have fun!
+
+What's new: With this file, you will be able to buy any type of Inner Sphere mech you want. If you don't have enough money, just sell some expensive weapons (they sell for as much as a mech almost!). You also have Elite Pilots and a full Inventory. Any mech over 35 tons will be invisible because their sprite files weren't included in the demo. The Mechs that you can see are the Commando, Firestarter, and Raven.
+
+You may edit the file to your needs in Notepad.
+
+Legend Slayer
+legend_slayer@hotmail.com

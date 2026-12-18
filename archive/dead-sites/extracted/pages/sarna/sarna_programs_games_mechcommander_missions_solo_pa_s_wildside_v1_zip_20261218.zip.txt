@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_wildside_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_wildside_v1_zip_20261218.zip
+TITLE: pa_s_wildside_v1.zip
+
+ZIP archive with 2 entries:
+  Program Files/MicroProse/MCX/WildSide.dpk (400064 bytes)
+  Program Files/MicroProse/MCX/WildSide.txt (979 bytes)
+
+--- Preview: Program Files/MicroProse/MCX/WildSide.txt ---
+Author: WolfCross
+
+Date: 10/1/1999
+
+E-Mail: WolfCross0@hotmail.com
+
+Mission Title: WildSide
+
+Description (brief): Capture Western Clan HQ (timed: 2 minutes, 15 seconds),
+Destroy 3 Orbital Guns, Destroy Air Control Tower, Eliminate 3 Ace Pilots
+
+Planet: Port Author
+
+Mission Type: Solo
+
+Small Artillery: 2
+Large Artillery: 0
+Sensor Probes: 3
+Camera Drones: 0
+Time Limit: None (except for first objective)
+Resource Points: 0
+Load Tonnage: 385
+Technology Base: Inner Sphere
+
+Author Comments:  WildSide took me a long time complete for some reason.
+I worked hard to find the brains and to adjust some of the default ones.
+The Tactical Warning says "Guerilla Warfare" .... expect the unexpected.
+
+Author's Special Note:  Unfortunately I do not know the original author
+of the Operation 5 Mission 2 map.  He/She (They) did a wonderful job on
+the original and my thanks go to the MC design crew who created the original
+map that my map is derived from. 
+

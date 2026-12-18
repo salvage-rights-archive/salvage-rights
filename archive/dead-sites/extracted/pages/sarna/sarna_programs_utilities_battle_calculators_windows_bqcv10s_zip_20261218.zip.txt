@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/windows/bqcv10s.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_windows_bqcv10s_zip_20261218.zip
+TITLE: bqcv10s.zip
+
+ZIP archive with 4 entries:
+  README.RTF (1467 bytes)
+  ICON.ICO (1974 bytes)
+  BQC_1_0S.HLP (16780 bytes)
+  BQC_1_0S.EXE (95712 bytes)

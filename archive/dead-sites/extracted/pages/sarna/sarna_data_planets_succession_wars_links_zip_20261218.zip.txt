@@ -1,0 +1,109 @@
+SOURCE: https://www.sarna.net/files/download/data/planets/succession_wars_links.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_planets_succession_wars_links_zip_20261218.zip
+TITLE: succession_wars_links.zip
+
+ZIP archive with 1 entries:
+  succession_wars_links.txt (6194 bytes)
+
+--- Preview: succession_wars_links.txt ---
+ 1 - Achemar - Almach, Emerson, Kabah, Kestrel, New Avalon, Ozawa, Robinson
+ 2 - Acrux - Bella, Buena, Denebola, Donegal, Megrez
+ 3 - Acula - Almach, Daniels, Emerson, Sarna, Tikonov
+ 4 - Algenib - Buena, Canal, Donegal, Virtue
+ 5 - Almach - Achemar, Acula, Emerson, Ozawa, Tikonov
+ 6 - Alshain - Arkab, Benjamin, Jarett, Lothan, Luthien, Rasalhague
+ 7 - An Ting - Chian, Delacruz, Fallon, Galedon, Robinson
+ 8 - Anjin Muerto - Boondock, Broken Wheel, Point Barrow, Tsamma
+ 9 - Arkab - Alshain, Benjamin, Chian, Luthien, Matar, Yumesa
+10 - Atreus - Bella, Danais, Megrez, Regulus, Tellman's Mistake, Westover
+11 - Barcelona - Deia, Tamar, The Bandit Kingdoms, Waldorf, Winter
+12 - Bella - Acrux, Atreus, Buena, Landfall, Megrez, Sierra, Westover
+13 - Bellatrix - Betelgeuse, Sax, Sian, Sirdir, St. Ives
+14 - Benjamin - Alshain, Arkab, Dieron, Kessel, Lothan, Matar
+15 - Betelgeuse - Bellatrix, Furud, Oriente, Sax, Sian
+16 - Bolan - Danais, Hesperus, Tharkad, York
+17 - Boondock - Anjin Muerto, Delos, Fallon, Tancredi, Tsamma
+18 - Broken Wheel - Anjin Muerto, Kearny, Point Barrow, Remagen
+19 - Buena - Acrux, Algenib, Bella, Donegal, Sierra, The Circinus Federation
+20 - Calloway - Furud, Oceana, Oriente, Regulus, Xanthe
+21 - Canal - Algenib, Duran, Virtue, Winter
+22 - Capella - Daniels, Oriente, Ryerson, Sarna, Sian, St. Ives
+23 - Chian - An Ting, Arkab, Kentares, Matar, Robinson, Yumesa
+24 - Danais - Atreus, Bolan, Hesperus, Marik, Megrez, Oceana, Regulus
+25 - Daniels - Acula, Capella, New Syrtis, Sirdir, St. Ives
+26 - Deia - Barcelona, Duran, Tharkad, Waldorf, Winter
+27 - Delacruz - An Ting, Fallon, Galedon, New Samarkand, The Outworlds Alliance
+28 - Delos - Boondock, Tancredi, The Outworlds Alliance
+29 - Denebola - Acrux, Donegal, Duran, Megrez, York
+30 - Dieron - Benjamin, Kentares, Kessel, Matar, Ozawa, Terra
+31 - Donegal - Acrux, Algenib, Buena, Denebola, Duran, Virtue
+32 - Duran - Canal, Deia, Denebola, Donegal, Virtue, Winter, York
+33 - Echo - Kabah, Nowhere, Pesht
+34 - Emerson - Achemar, Acula, Almach, Daniels, Hubbs, New Avalon, New Syrtis
+35 - Fallon - An Ting, Boondock, Delacruz, Sakhara, Tancredi, Tsamma
+36 - Furud - Betelgeuse, Calloway, Oriente, Sax, Wisconsin, Xanthe
+37 - Galedon - An Ting, Delacruz, Land's End, New Samarkand, Pesht, Yumesa
+38 - Hesperus - Bolan, Danais, Marik, Odessa, Sakhalin, Skye, Tharkad
+39 - Hubbs - Emerson, Islamabad, New Avalon, New Syrtis, Pleiades, Remagen
+40 - Islamabad - Hubbs, Kearny, Pleiades, Remagen
+41 - Jarett - Alshain, Kabah, Luthien, Rasalhague
+42 - Kabah - Echo, Jarett, Luthien, Pesht
+43 - Kearny - Broken Wheel, Islamabad, Remagen
+44 - Kentares - Achemar, Chian, Dieron, Matar, Ozawa, Robinson
+45 - Kessel - Benjamin, Dieron, Lothan, Sakhalin, Skye, Terra
+46 - Kestrel - Achemar, New Avalon, Point Barrow, Robinson, Sakhara, Tsamma
+47 - Land's End - Galedon, New Samarkand, Nowhere, Pesht
+48 - Landfall - Bella, Sierra, Westover
+49 - Liao - Marik, Ozawa, Ryerson, Tikonov, Terra
+50 - Lothan - Alshain, Benjamin, Kessel, Rasalhague, Rastaban, Sakhalin, St. John, Tamar
+51 - Luthien - Alshain, Arkab, Jarett, Kabah, Pesht, Yumesa
+52 - Marik - Danais, Hesperus, Liao, Oceana, Ryerson, Skye, Terra
+53 - Matar - Arkab, Benjamin, Chian, Dieron, Kentares
+54 - Megrez - Acrux, Atreus, Bella, Danais, Denebola, York
+55 - New Avalon - Achemar, Emerson, Hubbs, Kestrel, Point Barrow, Remagen
+56 - New Samarkand - Delacruz, Galedon, Land's End, The Outworlds Alliance
+57 - New Syrtis - Daniels, Emerson, Hubbs, Pleiades, Sirdir
+58 - Nowhere - Echo, Land's End, Pesht
+59 - Oceana - Calloway, Danais, Marik, Oriente, Regulus, Ryerson
+60 - Odessa - Hesperus, Rastaban, Sakhalin, Tharkad, Waldorf
+61 - Oriente - Betelgeuse, Calloway, Capella, Furud, Oceana, Ryerson, Sian
+62 - Ozawa - Achemar, Almach, Dieron, Kentares, Liao, Tikonov, Terra
+63 - Pesht - Echo, Galedon, Kabah, Land's End, Luthien, Nowhere, Yumesa
+64 - Pleiades - Hubbs, Islamabad, New Syrtis, Sirdir
+65 - Point Barrow - Anjin Muerto, Broken Wheel, Kestrel, New Avalon, Remagen, Tsamma
+66 - Rasalhague - Alshain, Jarett, Lothan, St. John, The Bandit Kingdoms
+67 - Rastaban - Lothan, Odessa, Sakhalin, Tamar, Waldorf
+68 - Regulus - Atreus, Calloway, Danais, Oceana, Tellman's Mistake, Wisconsin, Xanthe
+69 - Remagen - Broken Wheel, Hubbs, Islamabad, Kearny, New Avalon, Point Barrow
+70 - Robinson - Achemar, An Ting, Chian, Kentares, Kestrel, Sakhara
+71 - Ryerson - Capella, Liao, Marik, Oceana, Oriente, Sarna, Tikonov
+72 - Sakhalin - Hesperus, Kessel, Lothan, Odessa, Rastaban, Skye
+73 - Sakhara - Fallon, Kestrel, Robinson, Tsamma
+74 - Sarna - Acula, Capella, Ryerson, Tikonov
+75 - Sax - Bellatrix, Betelgeuse, Furud
+76 - Sian - Bellatrix, Betelgeuse, Capella, Oriente, St. Ives
+77 - Sierra - Bella, Buena, Landfall, The Circinus Federation
+78 - Sirdir - Bellatrix, Daniels, New Syrtis, Pleiades, St. Ives
+79 - Skye - Hesperus, Kessel, Marik, Sakhalin, Terra
+80 - St. Ives - Bellatrix, Capella, Daniels, Sian, Sirdir
+81 - St. John - Lothan, Rasalhague, Tamar, The Bandit Kingdoms
+82 - Tamar - Barcelona, Lothan, Rastaban, St. John, The Bandit Kingdoms, Waldorf
+83 - Tancredi - Boondock, Delos, Fallon, The Outworlds Alliance
+84 - Tellman's Mistake - Atreus, Regulus, Westover, Wisconsin
+85 - Terra - Dieron, Kessel, Liao, Marik, Ozawa, Skye
+86 - Tharkad - Bolan, Deia, Duran, Hesperus, Odessa, Waldorf, York
+87 - The Bandit Kingdoms - Barcelona, Rasalhague, St. John, Tamar
+88 - The Circinus Federation - Buena, Sierra
+89 - The Outworlds Alliance - Delacruz, Delos, New Samarkand, Tancredi
+90 - Tikonov - Acula, Almach, Liao, Ozawa, Ryerson, Sarna
+91 - Tsamma - Anjin Muerto, Boondock, Fallon, Kestrel, Point Barrow, Sakhara
+92 - Virtue - Algenib, Canal, Donegal, Duran
+93 - Waldorf - Barcelona, Deia, Odessa, Rastaban, Tamar, Tharkad
+94 - Westover - Atreus, Bella, Landfall, Tellman's Mistake
+95 - Winter - Barcelona, Canal, Deia, Duran
+96 - Wisconsin - Furud, Regulus, Tellman's Mistake, Xanthe
+97 - Xanthe - Calloway, Furud, Regulus, Wisconsin
+98 - York - Bolan, Denebola, Duran, Megrez, Tharkad
+99 - Yumesa - An Ting, Arkab, Chian, Galedon, Luthien, Pesht
+

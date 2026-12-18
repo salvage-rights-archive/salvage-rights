@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/pinnacle_mission.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_pinnacle_mission_zip_20261218.zip
+TITLE: pinnacle_mission.zip
+
+ZIP archive with 3 entries:
+  pinnacle.exe (2560000 bytes)
+  pinnacle.c00 (2109710 bytes)
+  Pinnacle.zip (1772725 bytes)

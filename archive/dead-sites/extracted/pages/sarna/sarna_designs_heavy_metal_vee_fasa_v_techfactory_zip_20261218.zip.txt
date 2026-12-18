@@ -1,0 +1,19 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_vee/fasa/v-techfactory.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_vee_fasa_v_techfactory_zip_20261218.zip
+TITLE: v-techfactory.zip
+
+ZIP archive with 13 entries:
+  Caravan Hovertank T-100.hmv (583 bytes)
+  Assault Hovercraft.hmv (394 bytes)
+  Battleship Missouri.hmv (1998 bytes)
+  Albemarle Hydrofoil.hmv (1264 bytes)
+  LRM Hovertank.hmv (388 bytes)
+  Missouri VTOL.hmv (809 bytes)
+  Mountain Lion Armored Car.hmv (421 bytes)
+  NarcMaster.hmv (562 bytes)
+  Ranger R-3065.hmv (502 bytes)
+  Sniper Attack Submarine V1.hmv (397 bytes)
+  Sniper Attack Submarine V2.hmv (397 bytes)
+  Stormhawk.hmv (405 bytes)
+  Tecumseh Monitor.hmv (1370 bytes)

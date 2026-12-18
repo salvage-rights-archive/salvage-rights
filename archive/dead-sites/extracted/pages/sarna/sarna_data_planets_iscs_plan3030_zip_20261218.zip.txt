@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/planets/iscs/plan3030.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_planets_iscs_plan3030_zip_20261218.zip
+TITLE: plan3030.zip
+
+ZIP archive with 1 entries:
+  plan3030.txt (87390 bytes)

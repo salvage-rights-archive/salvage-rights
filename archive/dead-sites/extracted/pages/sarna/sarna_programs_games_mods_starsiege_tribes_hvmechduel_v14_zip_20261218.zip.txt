@@ -1,0 +1,124 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/starsiege_tribes/hvmechduel-v14.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_starsiege_tribes_hvmechduel_v14_zip_20261218.zip
+TITLE: hvmechduel-v14.zip
+
+ZIP archive with 15 entries:
+  hvMechDuel-v14 Install.txt (1864 bytes)
+  DuelMOD.cs (79595 bytes)
+  hvTINAKA-duel.txt (723 bytes)
+  hvALEGEDI-duel.txt (717 bytes)
+  hvTINACA-duel.dsc (505 bytes)
+  hvALEGEDI-duel.dsc (517 bytes)
+  hvALEGEDI-duel.mis (23001 bytes)
+  hvTINACA-duel.mis (17960 bytes)
+  duelexcellent.wav (15870 bytes)
+  duelflawless.wav (38192 bytes)
+  duelfinishim.wav (26310 bytes)
+  duelfinisher.wav (22707 bytes)
+  duelfight.wav (20223 bytes)
+  duelfatality.wav (25030 bytes)
+  dueloutstanding.wav (25562 bytes)
+
+--- Preview: hvMechDuel-v14 Install.txt ---
+    hvMechDuel-v14 mod
+	     by
+      hvPALANTIRION                                   dated: 11/12/00
+---------------------------------------------------------------------
+Installation of hvMechDuel-v14
+------------------------------
+1)Download and install the hvMechWarrior-v14 mod
+
+2)Unzip all .wav files and the DuelMOD.cs file in your hvMechDuel-v14 
+directory
+
+3)Unzip all Dueling and hvMechDuel map files into your Tribes\Base\Missions
+directory
+
+4)Run hvMechWarrior and select "Duel" from the map options on the Hosting
+Menu
+
+4b)To run a dedicated server:
+	a)Run hvMechWarrior and select "Duel" from the map options on the
+Hosting Menu
+	b)Select "Host Game"
+	c)Shut down Tribes and then run Tribes from your "Dedicated Server"
+desktop shortcut
+
+4c)To run a dedicated server using Infinate Spawn:
+	a)Run hvMechWarrior and select "Duel" from the map options on the
+Hosting Menu
+	b)Select "Host Game"
+	c)Shut down Tribes and then run Tribes from your "Infinate Spawn"
+desktop shortcut
+
+Note: hvMechDuel can be used with any Duel maps, although offical 
+hvMechduel maps are most ideally suited.
+
+----------------------------------------------------------------------
+Credits
+-------
+  The hvMechDuel-v14 mod would not have been possible without the 
+contributions of the author of the Base Dueling mod, whose code I used
+as the backbone of hvMechDuel-v14
+
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@housevagoroth.com
+      . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.housevagoroth.com
+     HV Mods at . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown
+
+--- Preview: hvTINAKA-duel.txt ---
+
+   Map Name:   hvTINAKA-duel
+   Author: hvPALANTIRION
+   Type: Duel
+   SS/CS:   SS
+   Terrain:   Mud
+   Size:   Small
+   Altitude:   Ground
+   Time of Day:   Night
+   Visibility: Clear and raining
+   Description: This is my first Duel map. I optimized it for hvMechDuel, but you can use it with Base Duel, or any other Dueling mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown
+
+--- Preview: hvALEGEDI-duel.txt ---
+
+   Map Name:   hvALEGEDI-duel
+   Author: hvPALANTIRION
+   Type: Duel
+   SS/CS:   SS
+   Terrain:   Desert
+   Size:   Large
+   Altitude:   Ground
+   Time of Day:   Morning
+   Visibility: Hazy
+   Description: This is my second Duel map. I optimized it for hvMechDuel, but you can use it with Base Duel, or any other Dueling mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown

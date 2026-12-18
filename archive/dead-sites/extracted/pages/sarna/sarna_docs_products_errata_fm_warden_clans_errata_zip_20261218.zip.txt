@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_warden_clans_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_warden_clans_errata_zip_20261218.zip
+TITLE: fm_warden_clans_errata.zip
+
+ZIP archive with 1 entries:
+  fm_warden_clans_errata.txt (1183 bytes)
+
+--- Preview: fm_warden_clans_errata.txt ---
+Field Manual Warden Clans 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+Clusters (p 51)
+All five Clusters still have [M] before the Cluster names-delete them all.
+
+Insignia (p. 68)
+The 21st Combined Assault Cluster (Nagasawa's Sharks) has two symbols-a 'Mech and an aerospace figher. The 'Mech symbol should be deleted.
+
+Clusters (p. 71)
+All three Clusters still have either the '[M],' or '[A]' before the Cluster names-delete them all.
+
+Rho Spina Command Cluster (Opal Skate) (p. 72)
+The header for Rho Spina Command Cluster (Opal Skate), is out of place.
+
+Cluster (Page 112)
+The '[I],' before the Cluster name of the 1st Cateran Cluster (Heartvenom) needs to be deleted. Additionally, the symbol in front of that Cluster should be changed from a ''Mech' to an 'Infantryman.'
+
+4th Scorpion Cuirassiers (Adamantine Hearts) (p. 116)
+The header for 4th Scorpion Cuirassiers (Adamantine Hearts) is out of place.
+
+Storm Corw Naval Pursuit Star (p. 129)
+The header for Storm Crow Naval Pursuit Star is out of place.
+
+93rd Assault Cluster (The Moccasins) (p. 151)
+The header for 93rd Assault Cluster (The Moccasins) is out of place.
+ 
+

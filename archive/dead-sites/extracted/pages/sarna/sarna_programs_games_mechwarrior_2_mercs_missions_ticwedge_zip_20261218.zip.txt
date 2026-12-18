@@ -1,0 +1,91 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/ticwedge.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_ticwedge_zip_20261218.zip
+TITLE: ticwedge.zip
+
+ZIP archive with 5 entries:
+  WEDGE.EXE (10985 bytes)
+  FRAME.TXT (2977 bytes)
+  TIC.BAT (22 bytes)
+  GAMEKEY.MAP (4344 bytes)
+  README.TXT (568 bytes)
+
+--- Preview: FRAME.TXT ---
+OK, here comes the frame rate counter recipe for DOS...
+
+I was originally planning on waiting for the Mercenaries 1.05 patch which 
+was supposedly going to make the frame rate counter an easier option to 
+use, but I just noticed that the feature also exists in good old 
+Mechwarrior II and I suppose (though I haven't checked that yet), in Ghost 
+Bear's Legacy, so I think this recipe might still be useful even after the 
+patch is released.
+
+In the MW2 games (including Mercs 1.00), activating the frame rate counter 
+requires a few contortions... First, you have to define a key mapping to 
+toggle it on/off (it is always off at the start of a mission). You do this 
+by editing the GAMEKEY.MAP file  to add a line as follows (you can use the 
+Windows Notepad, or EDIT under DOS for that purpose):
+
+TOGGLE_FRAMERATE_MAIN    CTRL+SHIFT+f
+
+The second thing is that the frame rate counter is only available when the 
+SIM is launched with a "-x" argument. Note that the "SIM" is not the 
+program you initially run when you start MECH2, GBL or MERCS. This is 
+referred to as the "SHELL". The SIM is embodied by the file MW2.EXE (there 
+is a different one in each MW2 game) which is started by the SHELL when 
+you launch a mission.
+The problem here is that the SHELL does not pass the "-x" argument to the 
+SIM and, unless you know how to cobble together the files needed for a 
+mission, you cannot run the SIM from the DOS prompt. To the rescue comes 
+the "WEDGE", a small program I wrote and attached (uuencoded) to this 
+post.
+To install the WEDGE, do as follows after uudecoding it:
+
+1- Go to the directory where your Mechwarrior II, Ghost Bear's Legacy or 
+Mercenaries game is installed.
+
+2- Rename the MW2.EXE file to WEDGED.EXE
+
+3- Copy WEDGE.EXE and rename it MW2.EXE
+
+With the WEDGE thus installed, you can play normally. To activate the "-x" 
+option, you just enter the following command at the DOS prompt, before 
+starting the game:
+
+SET WEDGEARGUMENT=-x
+
+Now, when you start the game and then launch a mission, you should notice 
+a  text displayed for a few seconds that gives some memory and filename 
+info. Just ignore that... If you depress the control, shift and "f" keys 
+together and wait a second, the frame rate counter will appear in the 
+upper left of the screen and it will then update itself regularly.
+
+Deactivating the "-x" option can be performed by entering the following 
+command at the DOS prompt before starting the game:
+
+SET WEDGEARGUMENT=
+
+Note that in Mercenaries 1.00, using the "-x" option has a couple of side 
+effects: it causes some surfaces (parts of vehicles, buildings or 
+landscape) to be colored bright yellow (this can be quite annoying at 
+times). Also, when you finish (or fail) a mission, the SIM does not 
+automatically exit, you have to terminate the mission yourself (press 
+Escape, "1" and "1" again). If the mission was successful, it will still 
+be counted as such.
+
+
+--- Preview: README.TXT ---
+OK I tried to make this as simple as possible...
+
+
+copy the gamekey.map included in this ZIP over the one in your mercs
+directory.  Then rename mw2.exe to wedged.exe and rename wedge.exe to
+mw2.exe. After you do this run TIC.BAT and it will set the neccesary
+environment variable needed to make wedge.exe pass the correct extra
+argument.  You will need to run tic.bat every time you restart your
+computer but you only need to do it 1 time.  While in the sim you just
+hit CTRL+LSHFT+F and a frame rate counter will be in the top left side
+of the screen.
+
+
+

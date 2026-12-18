@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/faction_playing_system_addition.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_faction_playing_system_addition_zip_20261218.zip
+TITLE: faction_playing_system_addition.zip
+
+ZIP archive with 1 entries:
+  faction_playing_system_addition.txt (4229 bytes)
+
+--- Preview: faction_playing_system_addition.txt ---
+Other Clarifications/Ideas:
+
+Independant Worlds
+Several independant world should exist inside the Chaos March, if these are able to be active I would think that they could be assigned garrision forces and by operated by a player’s whos factions are unmoving, have no faction, or just want to play.  For obvious reasons allowing a player from the same faction thats attacking, to be allowed to play the roll of the defenders.
+
+Example:  Sarna’s NPC garrision force consists of two lances of mechs, and one of tanks.  <insert faction here> isnt attacking, or being attacked this turn, and so has players with available time to play, they take over the defense of the world, and fight whatever faction happens to be attacking it.
+
+Manage Ammo, Armor, and Actuators
+This is the idea that people would like to keep it realistic, but sacrificing time to do so.  Ammo, Armor, and Actuators pretty much sums the idea up.  You keep inventory of each item, and what planet its located on, then use it to reequip your units when you need them.
+
+Example:  Star of Krakens(LRM loadout) goes into a fight, wastes the opposition, takes light armor damage, and spends its ammo.  Returns do dropship/repair bay, refills the ammo, patches the armor, those amounts are subtracted from supplies on hand, and heads out to hunt again.
+
+Campaigns(really small manueverings)(will only take 10 minutes to a few hours)
+(if the units on both sides are decided to stay around, then they may switch into a “day” mode for the month, this allows days to pass, in which repairs may be made.
+
+Example:  A hostile force lands, the defender attacks, but is mauled, the attacker is also severly hurt, they limp back to their respected repair bays.  Both sides agree to switch into Day Mode(Night and Day).  They may then proceed with repairs to their mechs.  When one decides to begin taking hostile actions, then the battle will continue.  If the month runs out..
+
+Mercenaries 
+Mercenaries are a necessary evil and all that stuff.  They will continue the role of selling their service to the highest bidder, with the occasional cause.  Those that have a planet, should be granted one, 
+
+Example:  An Faction(IS) lacking lacking members, or adequate defenders may purchase the services of the Black Thorns(Company) for Three months, for $24 Million, or whatever they decide is necessary, maybe $15 Million($5 per lance), then doubled if they go into combat..ect..
+
+Clan Starting Funds
+The Clan’s lack of funds means they will need another form of income, such as a BV allotment.  The House faction recieves $200 Million to build its starting five lances, and $15 Million for each additional.  The Clans could receive 60,000 BV points and use them as they see fit, then convert, 1k BV to 7Million?, the excess into Cbills.  An additional $21 Million(3,000 BV), will be provided to found new stars when members join.
+
+	Example:
+			Construct 5 Stars, take the leftovers and convert to cash.
+
+Aerojocks
+Aerospace fighters and conventional ones, will support ground operations.  If a following of pilots develops, this can be expanded to space battles and such.
+
+Example:	Like strafing a series of hexes during a battle, harassing defenders of an installation..ect..
+
+Pilot Skills
+The ghost members of a player’s lance start as regulars, the actual player starts as a veteran, every 4 kills, the level of experience increases by one, when an elite mechwarrior wants to improve, it doubles for each level of improvement.  
+
+	Example:	Regular   4/5	= Base
+			Veteran   3/4	= +4 Kills
+			Elite(1st)  2/3    = +4 More Kills (8 Total)
+			Elite(2nd) 1/2	=+8 More Kills (16 Total)
+			Elite(3rd)  0/1	=+16 More Kills(32 Total)
+	=and so on…
+
+Supply Availablitiy
+	This is basically, you cant get what u want all the time.  Some kind of table being setup for it, old 3025ish tech being easily acquireable.  3050ish being semi-harder, and clan tech being more difficult to obtain.  MaxTech Level 2 Equipment being in there somewhere..  Paying extra $$ for an item, or pre-ordering it would also be options…let me know if this is worth doing.
+
+
+A thanks to everyone who produced their ideas that in some way effected how this came out
+

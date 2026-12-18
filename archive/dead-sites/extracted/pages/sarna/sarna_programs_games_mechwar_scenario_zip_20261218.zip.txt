@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/scenario.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_scenario_zip_20261218.zip
+TITLE: scenario.zip
+
+ZIP archive with 8 entries:
+  BREBANE.MWC (660 bytes)
+  TRAPPED.MWC (1003 bytes)
+  DUEL.MWC (648 bytes)
+  FLYSWAT.MWC (689 bytes)
+  SURPRISE.MWC (980 bytes)
+  TOM1.MWC (872 bytes)
+  TOM2.MWC (1625 bytes)
+  TOM3.MWC (490 bytes)

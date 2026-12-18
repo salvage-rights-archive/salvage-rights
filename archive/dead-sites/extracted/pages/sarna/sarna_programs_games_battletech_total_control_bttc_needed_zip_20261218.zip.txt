@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battletech_total_control/bttc-needed.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battletech_total_control_bttc_needed_zip_20261218.zip
+TITLE: bttc-needed.zip
+
+ZIP archive with 7 entries:
+  Numeric-20.3.win32-py2.1.exe (402083 bytes)
+  PyOpenGL-2.0.0.44.win32-py2.1.exe (1571045 bytes)
+  PyQt-2.5-Qt-NC.exe (4888039 bytes)
+  Python-2.1.1.exe (6310277 bytes)
+  QtWin230-NonCommercial.exe (10808757 bytes)
+  README (433 bytes)
+  py21-pil-1.1.2-20010910.exe (321095 bytes)

@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/highlands.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_highlands_zip_20261218.zip
+TITLE: highlands.zip
+
+ZIP archive with 4 entries:
+  Highlands.nfo (1400 bytes)
+  highlands.mw4 (182390 bytes)
+  highlands.dep (4735 bytes)
+  Highlands.tga (37676 bytes)

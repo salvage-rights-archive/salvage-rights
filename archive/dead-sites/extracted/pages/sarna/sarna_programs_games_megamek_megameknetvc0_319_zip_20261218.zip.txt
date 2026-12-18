@@ -1,0 +1,602 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/megamek/megameknetvc0.319.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_megamek_megameknetvc0_319_zip_20261218.zip
+TITLE: megameknetvc0.319.zip
+
+ZIP archive with 1288 entries:
+  web/applet.jsp (2074 bytes)
+  web/client.html (971 bytes)
+  web/client.jsp (893 bytes)
+  web/CVS/ (0 bytes)
+  web/CVS/Entries (433 bytes)
+  web/CVS/Repository (16 bytes)
+  web/CVS/Root (66 bytes)
+  web/embedded.html (981 bytes)
+  web/flash/ (0 bytes)
+  web/flash/CVS/ (0 bytes)
+  web/flash/CVS/Entries (305 bytes)
+  web/flash/CVS/Repository (22 bytes)
+  web/flash/CVS/Root (66 bytes)
+  web/flash/index.html (13387 bytes)
+  web/flash/nfc.html (750 bytes)
+  web/flash/nfcEngine.fla (80371 bytes)
+  web/flash/nfcEngine.swf (12410 bytes)
+  web/flash/nfcUI.fla (72266 bytes)
+  web/flash/nfcUI.swf (17231 bytes)
+  web/index.jsp (52 bytes)
+  web/launcher.jsp (2732 bytes)
+  web/resources/ (0 bytes)
+  web/resources/blank.gif (925 bytes)
+  web/resources/commandProcessors.properties (1905 bytes)
+  web/resources/CVS/ (0 bytes)
+  web/resources/CVS/Entries (875 bytes)
+  web/resources/CVS/Repository (26 bytes)
+  web/resources/CVS/Root (66 bytes)
+  web/resources/emote.gif (663 bytes)
+  web/resources/error.au (3101 bytes)
+  web/resources/help.gif (887 bytes)
+  web/resources/messages.german.properties (4754 bytes)
+  web/resources/messages.italian.properties (4843 bytes)
+  web/resources/messages.jive.properties (4747 bytes)
+  web/resources/messages.properties (4562 bytes)
+  web/resources/pemote.gif (1703 bytes)
+  web/resources/ping.gif (633 bytes)
+  web/resources/private.au (6404 bytes)
+  web/resources/private.gif (1410 bytes)
+  web/resources/stats.gif (654 bytes)
+  web/resources/userCommands.properties (1112 bytes)
+  web/resources/whois.gif (659 bytes)
+  web/status.jsp (2240 bytes)
+  web/swing.jsp (542 bytes)
+  web/WEB-INF/ (0 bytes)
+  web/WEB-INF/CVS/ (0 bytes)
+  web/WEB-INF/CVS/Entries (48 bytes)
+  web/WEB-INF/CVS/Repository (24 bytes)
+  web/WEB-INF/CVS/Root (66 bytes)
+  web/WEB-INF/web.xml (489 bytes)
+  web/ (0 bytes)
+  data/blk/ (0 bytes)
+  data/blk/CVS/ (0 bytes)
+  data/blk/CVS/Entries (2 bytes)
+  data/blk/CVS/Repository (17 bytes)
+  data/blk/CVS/Root (64 bytes)
+  data/boards/ (0 bytes)
+  data/boards/battleforce2.board (5140 bytes)
+  data/boards/battletech.board (4933 bytes)
+  data/boards/canyoncrossing.board (11589 bytes)
+  data/boards/canyoncrossing2.board (11617 bytes)
+  data/boards/crateredhighway.board (5473 bytes)
+  data/boards/Craters.board (5085 bytes)
+  data/boards/CVS/ (0 bytes)
+  data/boards/CVS/Entries (1585 bytes)
+  data/boards/CVS/Repository (20 bytes)
+  data/boards/CVS/Root (64 bytes)
+  data/boards/Desertcrossroads.board (5378 bytes)
+  data/boards/deserthills.board (4744 bytes)
+  data/boards/desertmountain1.board (4709 bytes)
+  data/boards/desertmountain2.board (4716 bytes)
+  data/boards/desertsinkhole1.board (4872 bytes)
+  data/boards/desertsinkhole2.board (4807 bytes)
+  data/boards/devilsrun.board (4913 bytes)
+  data/boards/Island.board (5606 bytes)
+  data/boards/lakearea.board (5087 bytes)
+  data/boards/largelakes2.board (5528 bytes)
+  data/boards/moonscape 1.board (5054 bytes)
+  data/boards/moonscape 2.board (5056 bytes)
+  data/boards/mountainlake.board (5052 bytes)
+  data/boards/oasis.board (5095 bytes)
+  data/boards/openterrain1.board (4779 bytes)
+  data/boards/openterrain2.board (4856 bytes)
+  data/boards/Rapids.board (5368 bytes)
+  data/boards/Rivercanyon.board (5396 bytes)
+  data/boards/rivervalley.board (5171 bytes)
+  data/boards/rollinghills1.board (5017 bytes)
+  data/boards/rollinghills2.board (4905 bytes)
+  data/boards/scatteredwoods.board (5318 bytes)
+  data/boards/smalllake.board (5253 bytes)
+  data/boards/wideriver.board (5353 bytes)
+  data/boards/woodland.board (5073 bytes)
+  data/boards/_ReadMe.txt (1208 bytes)
+  data/CVS/ (0 bytes)
+  data/CVS/Entries (2 bytes)
+  data/CVS/Entries.Log (116 bytes)
+  data/CVS/Repository (13 bytes)
+  data/CVS/Root (64 bytes)
+  data/hexes/ (0 bytes)
+  data/hexes/boring/ (0 bytes)
+  data/hexes/boring/beige_plains_0.gif (3041 bytes)
+  data/hexes/boring/beige_plains_1.gif (2952 bytes)
+  data/hexes/boring/beige_plains_10.gif (2975 bytes)
+  data/hexes/boring/beige_plains_2.gif (2973 bytes)
+  data/hexes/boring/beige_plains_3.gif (2985 bytes)
+  data/hexes/boring/beige_plains_4.gif (3003 bytes)
+  data/hexes/boring/beige_plains_5.gif (3023 bytes)
+  data/hexes/boring/beige_plains_6.gif (2931 bytes)
+  data/hexes/boring/beige_plains_7.gif (3018 bytes)
+  data/hexes/boring/beige_plains_8.gif (3033 bytes)
+  data/hexes/boring/beige_plains_9.gif (2928 bytes)
+  data/hexes/boring/beige_rough_0.gif (2789 bytes)
+  data/hexes/boring/beige_rough_1.gif (3551 bytes)
+  data/hexes/boring/beige_rough_3.gif (3870 bytes)
+  data/hexes/boring/beige_rough_5.gif (3630 bytes)
+  data/hexes/boring/beige_sinkhole_1.gif (3458 bytes)
+  data/hexes/boring/beige_sinkhole_2.gif (3603 bytes)
+  data/hexes/boring/beige_sinkhole_3.gif (2949 bytes)
+  data/hexes/boring/beige_sinkhole_rough_1.gif (3770 bytes)
+  data/hexes/boring/beige_sinkhole_rough_2.gif (3636 bytes)
+  data/hexes/boring/beige_sinkhole_rough_3.gif (3668 bytes)
+  data/hexes/boring/blue_water_1.gif (3517 bytes)
+  data/hexes/boring/blue_water_2.gif (3180 bytes)
+  data/hexes/boring/blue_water_3.gif (2515 bytes)
+  data/hexes/boring/blue_water_4.gif (2392 bytes)
+  data/hexes/boring/boring.txt (2240 bytes)
+  data/hexes/boring/cropped_cannon_tower.png (2829 bytes)
+  data/hexes/boring/cropped_church.png (2998 bytes)
+  data/hexes/boring/cropped_farm.png (2301 bytes)
+  data/hexes/boring/cropped_mage_tower.png (2868 bytes)
+  data/hexes/boring/cropped_refinery.png (2646 bytes)
+  data/hexes/boring/CVS/ (0 bytes)
+  data/hexes/boring/CVS/Entries (5773 bytes)
+  data/hexes/boring/CVS/Repository (26 bytes)
+  data/hexes/boring/CVS/Root (64 bytes)
+  data/hexes/boring/fire.gif (2864 bytes)
+  data/hexes/boring/grey_pavement_0.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_1.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_2.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_3.gif (4115 bytes)
+  data/hexes/boring/grey_pavement_4.gif (4331 bytes)
+  data/hexes/boring/grey_pavement_5.gif (4225 bytes)
+  data/hexes/boring/grey_pavement_6.gif (1516 bytes)
+  data/hexes/boring/grey_pavement_7.gif (1112 bytes)
+  data/hexes/boring/grey_pavement_8.gif (912 bytes)
+  data/hexes/boring/heavy_forest_0.gif (3323 bytes)
+  data/hexes/boring/heavy_forest_1.gif (2260 bytes)
+  data/hexes/boring/light_bldg.png (801 bytes)
+  data/hexes/boring/light_forest_0.gif (3443 bytes)
+  data/hexes/boring/light_forest_1.gif (3268 bytes)
+  data/hexes/boring/light_forest_2.gif (2338 bytes)
+  data/hexes/boring/road00.gif (1186 bytes)
+  data/hexes/boring/road01.gif (534 bytes)
+  data/hexes/boring/road02.gif (592 bytes)
+  data/hexes/boring/road03.gif (638 bytes)
+  data/hexes/boring/road04.gif (581 bytes)
+  data/hexes/boring/road05.gif (709 bytes)
+  data/hexes/boring/road06.gif (656 bytes)
+  data/hexes/boring/road07.gif (881 bytes)
+  data/hexes/boring/road08.gif (470 bytes)
+  data/hexes/boring/road09.gif (548 bytes)
+  data/hexes/boring/road10.gif (690 bytes)
+  data/hexes/boring/road11.gif (835 bytes)
+  data/hexes/boring/road12.gif (634 bytes)
+  data/hexes/boring/road13.gif (845 bytes)
+  data/hexes/boring/road14.gif (880 bytes)
+  data/hexes/boring/road15.gif (1001 bytes)
+  data/hexes/boring/road16.gif (558 bytes)
+  data/hexes/boring/road17.gif (711 bytes)
+  data/hexes/boring/road18.gif (724 bytes)
+  data/hexes/boring/road19.gif (951 bytes)
+  data/hexes/boring/road20.gif (729 bytes)
+  data/hexes/boring/road21.gif (895 bytes)
+  data/hexes/boring/road22.gif (946 bytes)
+  data/hexes/boring/road23.gif (1069 bytes)
+  data/hexes/boring/road24.gif (608 bytes)
+  data/hexes/boring/road25.gif (836 bytes)
+  data/hexes/boring/road26.gif (946 bytes)
+  data/hexes/boring/road27.gif (1042 bytes)
+  data/hexes/boring/road28.gif (889 bytes)
+  data/hexes/boring/road29.gif (1054 bytes)
+  data/hexes/boring/road30.gif (1062 bytes)
+  data/hexes/boring/road31.gif (1178 bytes)
+  data/hexes/boring/road32.gif (571 bytes)
+  data/hexes/boring/road33.gif (623 bytes)
+  data/hexes/boring/road34.gif (721 bytes)
+  data/hexes/boring/road35.gif (909 bytes)
+  data/hexes/boring/road36.gif (743 bytes)
+  data/hexes/boring/road37.gif (946 bytes)
+  data/hexes/boring/road38.gif (959 bytes)
+  data/hexes/boring/road39.gif (1054 bytes)
+  data/hexes/boring/road40.gif (716 bytes)
+  data/hexes/boring/road41.gif (836 bytes)
+  data/hexes/boring/road42.gif (900 bytes)
+  data/hexes/boring/road43.gif (1047 bytes)
+  data/hexes/boring/road44.gif (960 bytes)
+  data/hexes/boring/road45.gif (1066 bytes)
+  data/hexes/boring/road46.gif (1076 bytes)
+  data/hexes/boring/road47.gif (1188 bytes)
+  data/hexes/boring/road48.gif (624 bytes)
+  data/hexes/boring/road49.gif (885 bytes)
+  data/hexes/boring/road50.gif (954 bytes)
+  data/hexes/boring/road51.gif (1085 bytes)
+  data/hexes/boring/road52.gif (890 bytes)
+  data/hexes/boring/road53.gif (1081 bytes)
+  data/hexes/boring/road54.gif (1051 bytes)
+  data/hexes/boring/road55.gif (1261 bytes)
+  data/hexes/boring/road56.gif (871 bytes)
+  data/hexes/boring/road57.gif (1074 bytes)
+  data/hexes/boring/road58.gif (1062 bytes)
+  data/hexes/boring/road59.gif (1202 bytes)
+  data/hexes/boring/road60.gif (1085 bytes)
+  data/hexes/boring/road61.gif (1221 bytes)
+  data/hexes/boring/road62.gif (1232 bytes)
+  data/hexes/boring/road63.gif (1369 bytes)
+  data/hexes/boring/rubble.png (4819 bytes)
+  data/hexes/boring/rubble_hardened.gif (3602 bytes)
+  data/hexes/boring/rubble_heavy.gif (3614 bytes)
+  data/hexes/boring/rubble_light.gif (3024 bytes)
+  data/hexes/boring/rubble_medium.gif (3704 bytes)
+  data/hexes/boring/smoke.gif (1884 bytes)
+  data/hexes/CVS/ (0 bytes)
+  data/hexes/CVS/Entries (148 bytes)
+  data/hexes/CVS/Entries.Log (137 bytes)
+  data/hexes/CVS/Repository (19 bytes)
+  data/hexes/CVS/Root (64 bytes)
+  data/hexes/defaulthexset.txt (30268 bytes)
+  data/hexes/fire2.gif (2864 bytes)
+  data/hexes/fluff/ (0 bytes)
+  data/hexes/fluff/beacon1.gif (2101 bytes)
+  data/hexes/fluff/beacon2.gif (2402 bytes)
+  data/hexes/fluff/bevel1.gif (1441 bytes)
+  data/hexes/fluff/bevel2.gif (1600 bytes)
+  data/hexes/fluff/bevel3.gif (1663 bytes)
+  data/hexes/fluff/bevel4.gif (1555 bytes)
+  data/hexes/fluff/bevel5.gif (1644 bytes)
+  data/hexes/fluff/bevel6.gif (1574 bytes)
+  data/hexes/fluff/cars_1.gif (2632 bytes)
+  data/hexes/fluff/cars_2.gif (2216 bytes)
+  data/hexes/fluff/cars_2b.gif (2185 bytes)
+  data/hexes/fluff/cars_3.gif (1999 bytes)
+  data/hexes/fluff/cars_3b.gif (1547 bytes)
+  data/hexes/fluff/cars_4.gif (2662 bytes)
+  data/hexes/fluff/cars_5.gif (2288 bytes)
+  data/hexes/fluff/cars_6.gif (1734 bytes)
+  data/hexes/fluff/cars_7.gif (2742 bytes)
+  data/hexes/fluff/cars_8.gif (1911 bytes)
+  data/hexes/fluff/construction1.gif (2318 bytes)
+  data/hexes/fluff/construction2.gif (2620 bytes)
+  data/hexes/fluff/construction3.gif (2529 bytes)
+  data/hexes/fluff/CVS/ (0 bytes)
+  data/hexes/fluff/CVS/Entries (7034 bytes)
+  data/hexes/fluff/CVS/Repository (25 bytes)
+  data/hexes/fluff/CVS/Root (64 bytes)
+  data/hexes/fluff/garden1.gif (1475 bytes)
+  data/hexes/fluff/garden2.gif (1596 bytes)
+  data/hexes/fluff/garden3.gif (1597 bytes)
+  data/hexes/fluff/garden4.gif (1407 bytes)
+  data/hexes/fluff/garden5.gif (1596 bytes)
+  data/hexes/fluff/garden6.gif (1625 bytes)
+  data/hexes/fluff/heli1.gif (2078 bytes)
+  data/hexes/fluff/heli2.gif (2529 bytes)
+  data/hexes/fluff/heli3.gif (2221 bytes)
+  data/hexes/fluff/ledge1.gif (1336 bytes)
+  data/hexes/fluff/ledge2.gif (1508 bytes)
+  data/hexes/fluff/ledge3.gif (1508 bytes)
+  data/hexes/fluff/ledge4.gif (1363 bytes)
+  data/hexes/fluff/ledge5.gif (1520 bytes)
+  data/hexes/fluff/ledge6.gif (1453 bytes)
+  data/hexes/fluff/maglevstation1.gif (1589 bytes)
+  data/hexes/fluff/maglevstation2.gif (2198 bytes)
+  data/hexes/fluff/maglevstation3.gif (2110 bytes)
+  data/hexes/fluff/maglevtrack1.gif (390 bytes)
+  data/hexes/fluff/maglevtrack2.gif (1194 bytes)
+  data/hexes/fluff/maglevtrack3.gif (1151 bytes)
+  data/hexes/fluff/maglevtrain1.gif (1224 bytes)
+  data/hexes/fluff/maglevtrain2.gif (1681 bytes)
+  data/hexes/fluff/maglevtrain3.gif (1696 bytes)
+  data/hexes/fluff/maglevtrain4.gif (1769 bytes)
+  data/hexes/fluff/maglevtrain5.gif (2281 bytes)
+  data/hexes/fluff/maglevtrain6.gif (1647 bytes)
+  data/hexes/fluff/pillars1.gif (896 bytes)
+  data/hexes/fluff/pillars2.gif (851 bytes)
+  data/hexes/fluff/pillars3.gif (861 bytes)
+  data/hexes/fluff/pillars4.gif (894 bytes)
+  data/hexes/fluff/pillars5.gif (1629 bytes)
+  data/hexes/fluff/pillars6.gif (873 bytes)
+  data/hexes/fluff/pool1.gif (2285 bytes)
+  data/hexes/fluff/road_trees_00.gif (2998 bytes)
+  data/hexes/fluff/road_trees_01.gif (1717 bytes)
+  data/hexes/fluff/road_trees_02.gif (1798 bytes)
+  data/hexes/fluff/road_trees_03.gif (2198 bytes)
+  data/hexes/fluff/road_trees_04.gif (1781 bytes)
+  data/hexes/fluff/road_trees_05.gif (2494 bytes)
+  data/hexes/fluff/road_trees_06.gif (2201 bytes)
+  data/hexes/fluff/road_trees_07.gif (2632 bytes)
+  data/hexes/fluff/road_trees_08.gif (1651 bytes)
+  data/hexes/fluff/road_trees_09.gif (2448 bytes)
+  data/hexes/fluff/road_trees_10.gif (2477 bytes)
+  data/hexes/fluff/road_trees_11.gif (2781 bytes)
+  data/hexes/fluff/road_trees_12.gif (2196 bytes)
+  data/hexes/fluff/road_trees_13.gif (2793 bytes)
+  data/hexes/fluff/road_trees_14.gif (2664 bytes)
+  data/hexes/fluff/road_trees_15.gif (2971 bytes)
+  data/hexes/fluff/road_trees_16.gif (1755 bytes)
+  data/hexes/fluff/road_trees_17.gif (2468 bytes)
+  data/hexes/fluff/road_trees_18.gif (2686 bytes)
+  data/hexes/fluff/road_trees_19.gif (2881 bytes)
+  data/hexes/fluff/road_trees_20.gif (2509 bytes)
+  data/hexes/fluff/road_trees_21.gif (3342 bytes)
+  data/hexes/fluff/road_trees_22.gif (2926 bytes)
+  data/hexes/fluff/road_trees_23.gif (3021 bytes)
+  data/hexes/fluff/road_trees_24.gif (2149 bytes)
+  data/hexes/fluff/road_trees_25.gif (2609 bytes)
+  data/hexes/fluff/road_trees_26.gif (2910 bytes)
+  data/hexes/fluff/road_trees_27.gif (3031 bytes)
+  data/hexes/fluff/road_trees_28.gif (2700 bytes)
+  data/hexes/fluff/road_trees_29.gif (3024 bytes)
+  data/hexes/fluff/road_trees_30.gif (3033 bytes)
+  data/hexes/fluff/road_trees_31.gif (3133 bytes)
+  data/hexes/fluff/road_trees_32.gif (1780 bytes)
+  data/hexes/fluff/road_trees_33.gif (2165 bytes)
+  data/hexes/fluff/road_trees_34.gif (2517 bytes)
+  data/hexes/fluff/road_trees_35.gif (2686 bytes)
+  data/hexes/fluff/road_trees_36.gif (2720 bytes)
+  data/hexes/fluff/road_trees_37.gif (2938 bytes)
+  data/hexes/fluff/road_trees_38.gif (2929 bytes)
+  data/hexes/fluff/road_trees_39.gif (3040 bytes)
+  data/hexes/fluff/road_trees_40.gif (2492 bytes)
+  data/hexes/fluff/road_trees_41.gif (2779 bytes)
+  data/hexes/fluff/road_trees_42.gif (2878 bytes)
+  data/hexes/fluff/road_trees_43.gif (3032 bytes)
+  data/hexes/fluff/road_trees_44.gif (2943 bytes)
+  data/hexes/fluff/road_trees_45.gif (3010 bytes)
+  data/hexes/fluff/road_trees_46.gif (3047 bytes)
+  data/hexes/fluff/road_trees_47.gif (3146 bytes)
+  data/hexes/fluff/road_trees_48.gif (2172 bytes)
+  data/hexes/fluff/road_trees_49.gif (2665 bytes)
+  data/hexes/fluff/road_trees_50.gif (2910 bytes)
+  data/hexes/fluff/road_trees_51.gif (3024 bytes)
+  data/hexes/fluff/road_trees_52.gif (2872 bytes)
+  data/hexes/fluff/road_trees_53.gif (3061 bytes)
+  data/hexes/fluff/road_trees_54.gif (3391 bytes)
+  data/hexes/fluff/road_trees_55.gif (3249 bytes)
+  data/hexes/fluff/road_trees_56.gif (2651 bytes)
+  data/hexes/fluff/road_trees_57.gif (2992 bytes)
+  data/hexes/fluff/road_trees_58.gif (3031 bytes)
+  data/hexes/fluff/road_trees_59.gif (3187 bytes)
+  data/hexes/fluff/road_trees_60.gif (3064 bytes)
+  data/hexes/fluff/road_trees_61.gif (3189 bytes)
+  data/hexes/fluff/road_trees_62.gif (3226 bytes)
+  data/hexes/fluff/road_trees_63.gif (3255 bytes)
+  data/hexes/fluff/skylight1.gif (1784 bytes)
+  data/hexes/fluff/skylight2.gif (1983 bytes)
+  data/hexes/fluff/skylight3.gif (1977 bytes)
+  data/hexes/fluff/skylight4.gif (1781 bytes)
+  data/hexes/fluff/skylight5.gif (2018 bytes)
+  data/hexes/fluff/skylight6.gif (1979 bytes)
+  data/hexes/fluff/square1.gif (5056 bytes)
+  data/hexes/fluff/square2.gif (2622 bytes)
+  data/hexes/fluff/square3.gif (2633 bytes)
+  data/hexes/fluff/square4.gif (2300 bytes)
+  data/hexes/fluff/square5.gif (2504 bytes)
+  data/hexes/fluff/square6.gif (2450 bytes)
+  data/hexes/fluff/stack1.gif (1492 bytes)
+  data/hexes/fluff/stack2.gif (1531 bytes)
+  data/hexes/fluff/stack3.gif (1526 bytes)
+  data/hexes/fluff/stack4.gif (1493 bytes)
+  data/hexes/fluff/stack5.gif (1541 bytes)
+  data/hexes/fluff/stack6.gif (1551 bytes)
+  data/hexes/fluff/suburb1.gif (1791 bytes)
+  data/hexes/fluff/suburb2.gif (1779 bytes)
+  data/hexes/fluff/suburb3.gif (1523 bytes)
+  data/hexes/fog.gif (263 bytes)
+  data/hexes/hardened/ (0 bytes)
+  data/hexes/hardened/CVS/ (0 bytes)
+  data/hexes/hardened/CVS/Entries (3522 bytes)
+  data/hexes/hardened/CVS/Repository (28 bytes)
+  data/hexes/hardened/CVS/Root (64 bytes)
+  data/hexes/hardened/hardened_roof00.gif (2783 bytes)
+  data/hexes/hardened/hardened_roof01.gif (2373 bytes)
+  data/hexes/hardened/hardened_roof02.gif (2660 bytes)
+  data/hexes/hardened/hardened_roof03.gif (1640 bytes)
+  data/hexes/hardened/hardened_roof04.gif (2589 bytes)
+  data/hexes/hardened/hardened_roof05.gif (2711 bytes)
+  data/hexes/hardened/hardened_roof06.gif (2198 bytes)
+  data/hexes/hardened/hardened_roof07.gif (2663 bytes)
+  data/hexes/hardened/hardened_roof08.gif (2353 bytes)
+  data/hexes/hardened/hardened_roof09.gif (2391 bytes)
+  data/hexes/hardened/hardened_roof10.gif (2648 bytes)
+  data/hexes/hardened/hardened_roof11.gif (2949 bytes)
+  data/hexes/hardened/hardened_roof12.gif (1625 bytes)
+  data/hexes/hardened/hardened_roof13.gif (2952 bytes)
+  data/hexes/hardened/hardened_roof14.gif (2703 bytes)
+  data/hexes/hardened/hardened_roof15.gif (3249 bytes)
+  data/hexes/hardened/hardened_roof16.gif (2591 bytes)
+  data/hexes/hardened/hardened_roof17.gif (2730 bytes)
+  data/hexes/hardened/hardened_roof18.gif (2894 bytes)
+  data/hexes/hardened/hardened_roof19.gif (3383 bytes)
+  data/hexes/hardened/hardened_roof20.gif (2865 bytes)
+
+--- Preview: web/client.html ---
+<html>
+<head><title>NFC Chat</title></head>
+<body bgcolor="#ffffff" text="#000000">
+
+<table border="0">
+  <tr>
+    <td align="center"><font size="+2"><b>NFC Chat Demo</b></font></td>
+  </tr>	
+  <tr>
+    <td>
+      <applet code="com.lyrisoft.chat.client.ChatClientApplet"
+	archive="chatclient_awt.jar"
+        width="400"
+        height="150">
+      <param name="port" value="7777">
+      <param name="guiFactory" value="com.lyrisoft.chat.client.gui.awt102.AppletGUIFactory">
+      <param name="bgColor" value="6299CD">
+      <param name="userColor" value="0000FF">
+      <param name="errorColor" value="FF0000">
+      <param name="messages" value="messages.properties">
+      </applet>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <small>Powered by <a href="http://nfcchat.sourceforge.net/">NFC</a></small><br>
+      <small>Copyright (c) 2000-2002 Lyrisoft Solutions, Inc.</small>
+    </td>
+  </tr>	
+</table>  
+
+</body>
+</html>
+
+
+--- Preview: web/embedded.html ---
+<html>
+<head><title>NFC Chat</title></head>
+<body bgcolor="#ffffff" text="#000000">
+
+<table border="0">
+  <tr>
+    <td align="center"><font size="+2"><b>NFC Chat Demo</b></font></td>
+  </tr>	
+  <tr>
+    <td>
+      <applet code="com.lyrisoft.chat.client.ChatClientApplet"
+        archive="chatclient_awt.jar"
+        width="600"
+        height="400">
+      <param name="port" value="7777">
+      <param name="guiFactory" value="com.lyrisoft.chat.client.gui.awt102.EmbeddedAppletGUIFactory">
+      <param name="bgColor" value="384CC7">
+      <param name="userColor" value="0000FF">
+      <param name="errorColor" value="FF0000">
+      <param name="messages" value="messages.properties">
+      </applet>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <small>Powered by <a href="http://nfcchat.sourceforge.net/">NFC</a></small><br>
+      <small>Copyright (c) 2000 Lyrisoft Solutions, Inc.</small>
+    </td>
+  </tr>	
+</table>  
+
+</body>
+</html>
+
+
+--- Preview: web/flash/index.html ---
+<HTML>
+<head>
+<title>ajdigital - NFC Flash Chat</title>
+<link rel=stylesheet type="text/css" href="/ajdigital.css">
+</head>
+
+<body>
+
+<h1>NFC Flash Chat</h1>
+
+<P>
+While I am not a big "chatter," building a chat application was a nice way to play with some of the new Flash 5 features and prototype some new ideas I've had about designing applications with Flash. This framework can be used to build other real-time, multiuser Flash applications. I'm interested to hear what you think of all this and am happy to answer questions. Send email to <a href="mailto:alon@ajdigital.com">alon@ajdigital.com</a>.
+</p>
+
+<table border=0>
+<tr valign="top">
+<td width=300>
+
+<UL>
+<li><a href="#overview">Overview</a>
+<li><a href="#engine">Using the Chat Engine</a>
+<li><a href="#thoughts">Thoughts</a>
+<li><a href="#bugs">Bugs</a>
+<li><a href="#server">The Chat Server</a>
+<li><a href="#download">Download</a>
+<li><a href="#license">License</a>
+</td>
+<td align="right">
+<P>
+<OBJECT classid="clsid:D27CDB6E-AE6D-11cf-96B8-444553540000"
+ 		codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=5,0,0,0"
+ 		WIDTH=440 
+		HEIGHT=330>
+ <PARAM NAME=movie VALUE="nfcUI.swf"> 
+ <PARAM NAME=quality VALUE=high> 
+ <PARAM NAME=bgcolor VALUE=#FFFFFF> 
+ <EMBED src="http://www.ajdigital.com/nfcchat/flash/nfcUI.swf" 
+ 		quality=high 
+		bgcolor=#FFFFF  
+		WIDTH=440 
+		HEIGHT=330 
+		TYPE="application/x-shockwave-flash" 
+		PLUGINSPAGE="http://www.macromedia.com/shockwave/download/index.cgi?P1_Prod_Version=ShockwaveFlash">
+</EMBED>
+</OBJECT>
+</td>
+</tr>
+</table>
+</P>
+
+<a name="overview"></a>
+<h2>Overview</h2>
+<P>
+This is a Flash chat client for the Java chat server NFC Chat, located at <A href="http://nfcchat.sourceforge.net">http://nfcchat.sourceforge.net</a>. It is available for you to download, pull apart and use. There are three main pieces to this Flash application:
+</P>
+
+<ul>
+<li> <b>the chat engine</b><br>
+The file <a href="#download">nfcEngine.fla</a> provides all the functionality needed to send a recieve messages with the chat server using XML socket communication (Flash 5 only). There are no visual elements to this implementation. You can do what you want with this file, but you can use it as is to implement your own chat interface. You should load nfcEngine.swf in to your own Flash movie that provides all your interface elements. 
+<P>
+
+<li> <b>the interface</b><br>
+The file <a href="#download">nfcUI.fla</a> is an implementation of an interface that uses the chat engine. It supports most but not all of the messages that you can send and receive. Feel free to modify and use this file to create your own interface.
+<P>
+<li> <b>the chat server</b><br>
+The <a href="#server">chat server</a> is running NFC Chat (<A href="http://nfcchat.sourceforge.net">http://nfcchat.sourceforge.net</a>) with some additional code to support sending and receiving XML messages.
+</ul>
+
+<a name="engine"></a>
+<h2>Using the ChatEngine</h2>
+<P>
+You should load nfcEngine.swf in to your own Flash movie that provides all your interface elements. It does not matter where you load this movie as it will set a variable <tt>_root._ChatEngine</tt> when it loads that points to itself. The interface should only reference the engine through this variable, as in <tt>_root._ChatEngine.sendSignOn(username,password);</tt>
+<P>
+Likewise, your interface file should set a variable at the root that points to the location of the Handler clip:<BR>
+<tt><b>_root._ChatInterface = this;</b></tt><BR>
+The chat engine uses this variable to communicate with the interface. nfcUI.fla does this on the first frame of the movie.
+
+<a name="sending"></a>
+<h3>Sending messages</h3>
+
+When you call a function in the chat engine to send a message, the engine builds the appropriate message format, creates an XML document object and sends it through the socket it has opened with the server. None of these functions have return values. All messages sent back from the server must be received and processed using the <a href="#receiving">available handlers</a>. You just need to call the functions:
+<P>
+<dl>
+<dt><tt><b>_root._ChatEngine.sendSignon(username, password)</b></tt>
+<dd> Connect and login in to the server. Password not required.
+<dt><tt><b>_root._ChatEngine.sendSignoff()</b></tt>
+<dd> Log off.
+<dt><tt><b>_root._ChatEngine.sendStats()</b></tt>
+<dd> Request server stats
+<dt><tt><b>_root._ChatEngine.sendGetRoomsList()</b></tt>
+<dd> Request list of all rooms 
+<dt><tt><b>_root._ChatEngine.sendJoinRoom(room)</b></tt>
+<dd> Request to join a room
+<dt><tt><b>_root._ChatEngine.sendUserInfo(username)</b></tt>
+<dd> Request user stats
+<dt><tt><b>_root._ChatEngine.sendGetUserList()</b></tt>
+<dd> Request list of all users
+<dt><tt><b>_root._ChatEngine.sendRoomMessage(room,message)</b></tt>
+<dd> Send message to a room
+<dt><tt><b>_root._ChatEngine.sendRequestUsersInRoom(room)</b></tt>
+<dd> Request list of users in a room
+<dt><tt><b>_root._ChatEngine.sendPartRoom(room)</b></tt>
+<dd> Leave a room
+<dt><tt><b>_root._ChatEngine.sendSayToUserMessage()</b></tt>
+<dd> Send a private message to a user
+<dt><tt><b>_root._ChatEngine.sendEmoteToRoomMessage()</b></tt>
+<dd> Emote to a room
+<dt><tt><b>_root._ChatEngine.sendEmoteToUserMessage()</b></tt>
+<dd> Emote privately to a user
+<dt><tt><b>_root._ChatEngine.sendHelpMessage(command)</b></tt>
+<dd> Not very useful - request help info on an NFCChat command
+<dt><tt><b>_root._ChatEngine.sendVersionMessage(version)</b></tt>
+<dd> Not very useful but nice to do - tell the server what kind of client you are
+<dt><tt><b>_root._ChatEngine.sendKillMessage(user,message)</b></tt>
+<dd> Kill a user - not sure what this actually does
+<dt><tt><b>_root._ChatEngine.sendIgnoreMessage(username)</b></tt>
+<dd> Tell server to not send messages from a specifc user to us
+<dt><tt><b>_root._ChatEngine.sendUnIgnoreMessage(username)</b></tt>
+<dd> Tell server to start sending messages from a specifc user
+</dl>
+
+<

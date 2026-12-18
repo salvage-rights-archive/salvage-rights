@@ -1,0 +1,488 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/runit.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_runit_zip_20261218.zip
+TITLE: runit.zip
+
+ZIP archive with 3 entries:
+  RandomUint.exe (74752 bytes)
+  Readme.txt (1547 bytes)
+  Tables.dat (8038 bytes)
+
+--- Preview: Readme.txt ---
+Random Unit Generator v1.0
+copywright 2000 Aaron Port
+
+This code is copywritten, but the program is free to be distributed for no cost without 
+any changes unless it is declared illegal by FASA corp.
+
+BattleMech, BattleTech, Mech, and all names contained in Tables.dat are copywritten by FASA
+corp and are used without permission.
+
+If anyone from FASA wishes me to discontiune distribution, contact me at Comport14@AOL.com
+
+There.  Now I am done with legal stuff.
+
+This program uses the tabes found in BattleTech Master Rules to generate a random unit of
+Mechs and/or Vehicles.  Just select an option from each of the pull-down menus and press
+the "Generate" button.  To save the list of 'Mechs, type a file name in the small text
+box (with extension, please) and press "To File".  It may take several seconds to generate
+a regement or galaxy on slower systems, but be patient.
+
+If the program stops for a long time, just press Ctrl-Alt-Delete and bring up the task
+manager and close RandomUnit (No, that will not reset your comp).
+
+Known bugs in v1.0:
+
+	Using the "Random" settings for Weight or Experience cause the program to go into
+	an infinite loop if generating more than a company/trinary.  The rest of the randoms 	and Weight and Experience settings work fine though.
+
+	Sometimes a few Mechs will not have a Piloting or Gunnery skill when a regement
+	or galaxy is generated.  Roll for your own.
+
+If you find any bugs not mentioned above please contact me at Comport14@AOL.com as soon as
+you can.  Thank you.
+
+--- Preview: Tables.dat ---
+Kurita
+Light
+HM-1 Hitman
+JR7-D Jenner
+OW-1 Owens
+PNT-10K Panther
+RTX1-OC Raptor
+RTX1-O Raptor
+PNT-10K Panther
+JR-7K Jenner
+SDR-7M Spider
+SDR-9K Venom
+PNT-9R Panther
+Medium
+KTO-2O Kintaro
+WFT-1 Wolf Trap
+DMO-1K Daimyo
+SR1-O Strider
+BJ2-O Blackjack
+FS9-O Firestarter
+SR1-OD Strider
+KIM-2 Komodo
+WFT-1 Wolf Trap
+BJ2-OA Blackjack
+LNX-9C Lynx
+Heavy
+DGR-3F Dragon Fire
+AV1-OA Avatar
+DRG-5K Grand Dragon
+BHKU-O Black Hawk-KU
+DAI-O1 Daikyu
+DRG-5K Grand Dragon
+QKD-5K Quickdraw
+COLT-K2 Catapult
+MTR-5K Maelstrom
+AV1-O Avatar
+NDA-1K No Dachi
+Assault
+OBK-M10 O-Bakemono
+NG-C3A Naginata
+HTM-27T Hatamoto-chi
+SD1-O Sunder
+AS7-K Atlas
+HTM-27T Hatamoto-chi
+MAL-1R Mauler
+CRK5003-2 Katana
+CGR-3K Charger
+SD1-OB Sunder
+AKU-1X Akuma
+Liao
+Light
+JA-KL-1532 Jackal
+JR7-D Jener
+RVN-3L Raven
+UM-R63 UrbanMech
+FS-9S Firestarter
+RVN-3L Raven
+SDR-5V Spider
+UM-R63 UrbanMech
+ZPH-1A Tarantula
+JVN-10N Javelin
+UM-R60 UrbanMech
+Medium
+BJ2-OE Blackjack
+SNK-1V Snake
+HUR-WO-R4L Huron Warrior
+VND-3L Vindicator
+DV-7D Dervish
+VND-3L Vindicator
+BJ-2 Blackjack
+CLNT-2-3U Clint
+SNK-1V Snake
+HUR-WO-R4L Huron Warrior
+BJ-2E Blackjack
+Heavy
+THR-1L Thunder
+ON1-K Orion
+CPLT-C1 Catapult
+CTF-3L Cataphract
+CPLT-C3 Catapult
+CTF-3L Cataphract
+GHR-5J Grasshopper
+CPLT-C3 Catapult
+ANV-3M Anvil
+GHR-5H Grasshopper
+WR-DG-O2FC War Dog
+Assault
+STC-2D Striker
+ASW-9M Awesome
+MR-V2 Cerberus
+AS7-K Atlas
+EMP-6A Emperor
+STK-3F Stalker
+STK-5M Stalker
+AS7-K Atlas
+SWA-8Q Awesome
+CP-11-A Cyclops
+T-IT-N10M Grand Titan
+Marik
+Light
+ZPH-1A Tarantula
+ZPH-1A Tarantula
+JA-KL-1532 Jackal
+HER-3S Hermes
+SDR-7M Spider
+HMR-3M Hammer
+HMR-3M Hammer
+JR7-D Jenner
+HER-3S Hermes
+FNHK-9K Falcon Hawk
+ZPH-1A Tarantula
+Medium
+FS9-OF Firestarter
+APL-1M Apollo
+CDA-3M Cicada
+HER-2S Hermes II
+TBT-7M Trebuchet
+HER-5S Hermes II
+HBK-5M Hunchback
+HER-5S Hermes II
+TBT-5M Trebuchet
+TR1 Trebuchet
+TR1 Wraith
+BJ2-OE Blackjack
+Heavy
+ANV-3M Anvil
+WR-DG-O2-FC War Dog
+GLT-5M Guillotine
+TMP-3M Tempest
+ON1-M Orion
+ON1-M Orion
+CPLT-C1
+GLT-5M Guillotine
+TMP-3M Tempest
+HRC-LS-9000 Hercules
+P1 Perseus
+Assault
+ALB-3U Albatross
+CGR-1A1 Charger
+T-IT-N10M Grand Titan
+STK-5M Stalker
+AS7-D Atlas
+AWS-9M Awesome
+AWS-9M Awesome
+AS7-K Atlas
+MR-V2 Cerberus
+LGB-7Q Longbow
+GRN-D-01 Grand Crusader
+Davion
+Light
+RTX1-O Raptor
+HNT-171 Hornet
+ALM-7D Fireball
+JVN-10P Javelin
+WLF-2 Wolfhound
+JVN-10P Javelin
+COM-5S Commando
+JR7-D Jenner
+DRT-3S Dart
+BH-305 Battle Hawk
+SPR-5F Spector
+Medium
+FS9-O Firestarter
+ASN-23 Assassin
+STH-1D Stealth
+BJ-2 Blackjack
+WTH-2 Whitworth
+ENF-5D Enforcer
+HCT-5S Hatchetman
+CN-9D Centurion
+NGS-4S Nightsky
+SR1-O Strider
+Heavy
+FLC-8R Falconer
+MDG-1A Rakshasa
+AXM-1N Axman
+BNDR-O1A Bandersnatch
+CES-3R Ceasar
+JM6-DD JagerMech
+FLC-8R Falconer
+JM6-DD JagerMech
+MDG-1A Rakshasa
+CTF-3D Cataphract
+PTR-4D Penetrator
+Assault
+DVS-2 Devastator
+CP-11-A Cyclops
+GUN-1ERD Gunslinger
+AWS-8Q Awesome
+VTR-9K Victor
+VTR-9K Victor
+AS7-S Atlas
+VTR-9B Victor
+AS7-K Atlas
+BNC-5S Banshee
+LGB-7Q Longbow
+Steiner
+Light
+NTK-2Q Night Hawk
+WLF-2 WolfHound
+BZK-F3 Hollander
+SDR-5V Spider
+COM-5S Commando
+FS-9S Firestarter
+COM-5S Commando
+JVN-10P Javelin
+JR7-D Jenner
+COM-2D Commando
+TLN-5W Talon
+Medium
+END-6Q Enfield
+ENF-5D Enforcer
+HCT-5S Hatchetman
+CLNT-2-3U Clint
+VL-5S Vulcan
+HCT-3F Hatchetman
+NGS-4S Nightsky
+VL-5S Vulcan
+CN9-D Centurion
+BSW-X1 Buxhwacker
+STY-3C Starslayer
+Heavy
+CTS-6Y Cestus
+GHR-5J Grasshopper
+CES-3R Caesar
+GAL-1GLS GallowGlass
+PTR-4D Penetrator
+CES-3R Caesar
+WR-DG-O2FC War Dog
+AXM-1N Axman
+GAL-1GLS Gallowglass
+MTR-5K Maelstrom
+DGR-3F Dragon Fire
+Assault
+STC-2C Striker
+STK-5S Stalker
+PPR-5S Salamander
+STK-4F Stalker
+ZEU-9S Zeus
+ZEU-9S Zeus
+BNC-5S Banshee
+AS7-S Atlas
+BRZ-A3 Berserker
+ZEU-6S Zeus
+EMP-6A Emporer
+ComStar
+Light
+HSR-400-D Hauser
+UM-R63 UrbanMech
+THE-N Thorn
+MON-66 Mongoose
+MCY-99 Mercury
+MCY-99 Mercury
+HER-1S Hermes II
+THE-N Thorn
+HSR-200-D Hauser
+MON-66 Mongoose
+NXS1-A Nexus
+Medium
+WVE-9N Wyvern
+CLT-2-3U Clint
+STN-3L Sentinel
+GRM-R-PR29 Grim Reaper
+CRB-27 Crab
+CRB-27 Crab
+WVE-5N Wyvern
+HBK-5N Hunchback
+ASN-23 Assassin
+KTO-19 Kintaro
+RJN101-A Raijin
+Heavy
+BL-9-KNT Black Knight
+CHP-3N Champion
+BMB-12D Bombardier
+BL-6-KNT Black Knight
+LNC25-01 Lancelot
+GLT-3n Guillotine
+FLS-8K Flashman
+CHP-1N Champion
+EXT-4D Exterminator
+ST-8A Shootist
+EXC-B2 Excalibur
+Assault
+KGC-001 King Crab
+STK-5M Stalker
+CRK-5003-1 Crockett
+THG-11E Thug
+HGN-732 Highlander
+HGN-732 Highlander
+CRK-5003-1 Crockett
+AS7-K Atlas
+KGC-000 King Crab
+CP-11-A Cyclops
+SPT-N2 Spartan
+Jade Falcon
+Light
+Vixen
+Fire Falcon Prime
+Cougar C
+Uller B
+Fire Falcon A
+Uller Prime
+Cougar Prime
+Uller A
+Uller D
+Fire Falcon B
+Baboon
+Medium
+Hellhound
+Ryoken Prime
+Fenris A
+Dragonfly A
+Black Lanner C
+Black Lanner Prime
+Ryoken B
+Black Hawk A
+Black Lanner A
+Black Lanner B
+Hunchback IIC
+Heavy
+Night Gyr D
+Thor B
+Loki A
+Night Gyr Prime
+Thor A
+Loki Prime
+Thor Prime
+Thor D
+Night Gyr A
+Loki B
+Night Gyr C
+Assault
+Kraken
+Turkina B
+Gladiator C
+Masakari Prime
+Turkina A
+Turkina Prime
+Daishi Prime
+Masakari B
+Turkina C
+Masakari A
+Man O' War A
+Wolf
+Light
+Jenner IIC
+Puma A
+Koshi B
+Puma B
+Dasher A
+Puma Prime
+Uller C
+Puma C
+Puma D
+Koshi A
+Jenner IIc
+Medium
+Hunchback IIC
+Fenris C
+Phantom Prime
+Fenris D
+Phantom C
+Fenris B
+Fenris Prime
+Ryoken Prime
+Pouncer Prime
+Black Hawk Prime
+Pouncer A
+Heavy
+Linbacker Prime
+Mad Cat D
+Vulture Prime
+Mad Cat B
+Loki Prime
+Mad Cat Prime
+Mad Cat A
+Thor Prime
+Mad Cat C
+Vulture A
+Galahad
+Assault
+Naga Prime
+Man O' War B
+Masakari A
+Gladiator D
+Man O' War C
+Man O' War Prime
+Gladiator Prime
+Man O' War A
+Daishi Prime
+Masakari Prime
+Supernova
+Ghost Bear
+Light
+Jenner IIC
+Dasher C
+Dasher D
+Puma Prime
+Dasher B
+Dasehr Prime
+Puma A
+Uller A
+Koshi B
+Dasher A
+Peregrine
+Medium
+Black Hawk A
+Ryoken Prime
+Fenris Prime
+Dragonfly A
+Black Hawk Prime
+Dragonfly Prime
+Dragonfly B
+Ryoken C
+Dragonfly D
+Dragonfly C
+Hunchback IIC
+Heavy
+Grizzly
+Loki Prime
+Vulture A
+Thor A
+Mad Cat Prime
+Vulture Prime
+Vulture C
+Thor Prime
+Vulture B
+Mad Cat A
+Loki B
+Assault
+Supernova
+Man O' War Prime
+Gladiator B
+Kingfisher Prime
+Daishi Prime
+Gladiator Prime
+Masakari B
+Gladiator A
+Masakari Prime
+Gladiator D
+Kodiak
+Smoke Jaguar
+Ligh

@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/designs/vehicle_factory/fasa/vf_bm_3025.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_vehicle_factory_fasa_vf_bm_3025_zip_20261218.zip
+TITLE: vf_bm_3025.zip
+
+ZIP archive with 2 entries:
+  3025/vf3_3025.vfd (9000 bytes)
+  3025/ (0 bytes)

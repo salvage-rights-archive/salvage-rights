@@ -1,0 +1,61 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/um-2ah.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_um_2ah_zip_20261218.zip
+TITLE: um-2ah.zip
+
+ZIP archive with 1 entries:
+  um-2ah.txt (1329 bytes)
+
+--- Preview: um-2ah.txt ---
+_________UM-2AH___________________________URBANMECH_____________________
+
+
+
+TONNAGE:							30
+
+INTERNAL STRUCTURE:		endo steel			 1.5
+
+ENGINE:				180 XL				 3.5
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	0
+
+HEAT SINKS:			10				 0.0
+
+GYRO:								 2
+
+COCKPIT:							 3
+
+ARMOR FACTOR:			72 ff				 4
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		  4
+	CENTER TORSO		10		10/4
+	Rt/Lt TORSO 		 7		 7/2
+	Rt/Lt ARM		 5		  5
+	Rt/Lt LEG		 7		  8
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+AutoCannon 20			RA		10		14.0
+Ammo (AC20) 10			CT		 2		 2.0
+
+
+						*** ARMS FLIP ***
+
+	A blast (a big blast) from the past.  With the recovery of Star
+League quality technology the poor forgotten Urbanmech can maybe be given
+new life.  With the addition of an XL engine that rediculus (what
+brain-dead fool came up with that) 2/3/2 movement can be forgotten. 
+Although this version lacks jump jets it is more intended as a mobile city
+defense unit supported by more mobile units.  All wise, and many foolish,
+mechwarriors wake up in terror at the thought of an AC 20 shooting at them
+over the top of a building. "Honest St. Peter... I never even saw the
+muzzle flash" The first and last thought an enemy pilot would have is
+"Weapon lock?!?! WHO? WHAT? *bang* WHER..."
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

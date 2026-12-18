@@ -1,0 +1,44 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_tukkayid_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_tukkayid_v1_zip_20261218.zip
+TITLE: pa_s_tukkayid_v1.zip
+
+ZIP archive with 2 entries:
+  T_S_ISTukDef_v1.dpk (298024 bytes)
+  IS Defence of Tukkayid readme.txt (1360 bytes)
+
+--- Preview: IS Defence of Tukkayid readme.txt ---
+Author: Midnight
+
+email address: sam@licorne.demon.co.uk
+
+Mission Title: IS Defence of Tukkayid
+
+Mission Description:
+ 
+	Your two lances and a company of ComStar units have to defend the HQ in your base until all the Clanners lie dead (or at least have ejected). If they are all killed before the HQ is knocked out, you win, but if they destroy the HQ first, you lose.
+
+Planet: 
+
+	Historically, Tukkayid, but as that is not supported I just used Port Arthur.
+
+Mission Type: Solo
+
+Mission Objectives: 1. Defend the HQ (Primary)
+		    2. Destroy all enemy units (Primary)
+
+Settings: Small Artillery - 0
+	  Large Artillery - 0
+	  Sensor Probes - 2
+	  Camera Drones - 0
+	  Time Limit - none
+	  RPs - 500,000
+	  Drop Weight - 440 tons
+	  Tech base - Inner Sphere
+
+Author Comments:
+
+	Please be kind when reviewing this mission, as it is the first one I have ever done (goodness knows why I'm sending it to you I'm sure it's rubbish), although I am quite proud of it.
+	The map is one from the original MechCommander campaign - Operation 3, Mission 5, to be exact, so please don't hassle me about copying a map - I'm just not very good at making my own (I always scrap them, because I think they're useless).
+
+	PS Say thanks for me to Swabb, for his MechCommander Gold Editor patch, and to WolfCross, for his mission hacking 'lessons'.

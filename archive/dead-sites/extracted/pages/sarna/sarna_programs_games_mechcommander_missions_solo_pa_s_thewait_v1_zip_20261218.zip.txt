@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_thewait_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_thewait_v1_zip_20261218.zip
+TITLE: pa_s_thewait_v1.zip
+
+ZIP archive with 2 entries:
+  TheWait.txt (643 bytes)
+  TheWait.dpk (158502 bytes)
+
+--- Preview: TheWait.txt ---
+Author:  Blackthorn
+Email:  Blackthorn668@yahoo.com
+Mission Name:  The Wait
+Description:  Having pulled off a succesful raid a Smoke Jaguar Base your lance has made it to the
+Extraction point only to learn the dropship is not waiting for you as expected. Now you must keep your 
+self and the captured clan tech in one peace tell the dropship does arrive. Let the wait begin....
+  
+Planet:  Port Arthur
+Type:  Solo
+Mission Objectives:  1) Proctect the Hanger
+Small Arty:  3
+Large Arty:  1
+Camera Drones: 
+Sensor Probes: 1
+RP:  250K
+Drop Limit:  300 tons
+Tech Base:  IS
+
+Comments:  Please email me with any comments. Have fun
+

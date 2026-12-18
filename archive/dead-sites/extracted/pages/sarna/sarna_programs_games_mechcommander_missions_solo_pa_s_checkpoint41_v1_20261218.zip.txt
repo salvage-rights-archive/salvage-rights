@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_checkpoint41_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_checkpoint41_v1_20261218.zip
+TITLE: pa_s_checkpoint41_v1.zip
+
+ZIP archive with 2 entries:
+  ChkPt4c.dpk (183616 bytes)
+  Chkpt41.txt (759 bytes)
+
+--- Preview: Chkpt41.txt ---
+Author: MaddMaxx
+
+E-mail:MaddMaxx@istar.ca
+
+Mission Title:CheckPoint 44
+
+Date: April 13/00
+
+Mission Description:  Penetrate the enemies CheckPoints and destroy their
+facitlities and extract.  Pick up will be in 24 minutes.
+
+Planet: Port Arthur
+
+Solo or MP: Solo
+
+Primary Mission Objectives:  Seek and destroy 2 Uplinks, a Data
+Center and 3 Natural gas towers and extract.  
+
+Mission Settings: The enemy controls the whole sector.  We have it on good Intel that the enemy resistance is tank based.  No mechs have been spotted. DO not waste to much time enjoying the scenery.
+
+Small artillery strikes =0
+Large artillery strikes =0
+Sensor probe =0
+Camera drone =0
+Drop Weight = 330t tons
+RP = 275,000
+Technology Base = InnerSphere
+
+
+

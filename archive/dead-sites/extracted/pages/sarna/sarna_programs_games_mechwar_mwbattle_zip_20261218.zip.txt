@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/mwbattle.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_mwbattle_zip_20261218.zip
+TITLE: mwbattle.zip
+
+ZIP archive with 19 entries:
+  battle01.mwc (810 bytes)
+  battle02.mwc (796 bytes)
+  battle03.mwc (803 bytes)
+  battle04.mwc (762 bytes)
+  battle05.mwc (854 bytes)
+  battle06.mwc (806 bytes)
+  battle07.mwc (913 bytes)
+  battle08.mwc (905 bytes)
+  battle09.mwc (919 bytes)
+  battle10.mwc (745 bytes)
+  crosroad.map (832 bytes)
+  estuary.map (832 bytes)
+  hilwater.map (832 bytes)
+  impcity.map (832 bytes)
+  island.map (832 bytes)
+  lake.map (832 bytes)
+  refuge.map (832 bytes)
+  rough.map (832 bytes)
+  valley.map (832 bytes)

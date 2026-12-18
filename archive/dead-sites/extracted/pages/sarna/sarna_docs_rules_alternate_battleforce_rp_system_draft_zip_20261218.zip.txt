@@ -1,0 +1,56 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/battleforce_rp_system_draft.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_battleforce_rp_system_draft_zip_20261218.zip
+TITLE: battleforce_rp_system_draft.zip
+
+ZIP archive with 1 entries:
+  battleforce_rp_system_draft.txt (3473 bytes)
+
+--- Preview: battleforce_rp_system_draft.txt ---
+BattleForce RPG Proposal
+
+
+Objective:
+To provide a structured, rational, playable RPG structure for factionalized play on the BattleForce Server.
+
+Administrative Resources Necessary:
+1: ComStar (Rules Adjucation)
+2: ilKhan (Clan to Merc/House and Clan vs Clan event arrangement)
+3: Mercenary Review Board (Merc to House/Clan and Merc vs Merc event and contract arrangement)
+4: House Lords (Would arrange their own campaigns and hiring of Mercenaries from the MRB)
+
+Levels of Combat:
+1: House/Clan Level Combat
+2: Mercenary/Small Unit Level Combat
+*Note: Mercenary Units of sufficient size may participate as a minor power.
+
+Turn Based Combat:
+Each turn in the system will encompass 1 month of time in real life.  Within the game setting, each week of real time is translated into 1 month of game time.  During a turn, a House/Clan may achieve multiple missions.  A Mercenary Unit may only achieve one mission.  A Merc unit may achieve multiple objectives within that mission time though.
+
+Description of Combat Levels:
+House/Clan:
+Combat is on mass scale.  Objectives in missions are achieved serially.  Planetary Assault is a mission possibility.  Each House/Clan/Periphery State is assigned a certain number of planets to administrate.  Revenues are drawn in the form of RESOURCE POINTS.  RP's are used for maintenence of current status quo, purchasing of services/bartering, and hiring of mercenaries.  (Conversion of RP's to monetary units will be covered under the Resource Point section.)
+
+Mercenary/Small Unit:
+Combat is on a regular BattleTech Scale.  Objectives in missions are achieved serially.  Units may join House forces for Planetary Assault, but may not initiate it on their own unless participating under the House/Clan Level as a minor power.
+
+Resource Points:
+There are 3 types of Resource Points.
+1: Industrial (Produces Materiel for war and construction)
+2: Scientific (Produces technological levels necessary to construct weapons/construction types.)
+3: Agricultural (Produces support for campaigns and stockpiles)
+
+Resource Points can be traded between Clans/Houses/Mercenary Units.  Trade is on a barter system.
+Resource Points can be converted to cash to pay mercenary units.  At the following rates:
+1 Industrial RP (IRP) converts to 100,000 C-Bills in service.
+1 Scientific RP (SRP) converts to 50,000 C-Bills in service.
+1 Agricultural RP (ARP) converts to 70,000 C-Bills in service.
+
+Accumulation of Resource Points:
+Each planet produces 2 points of RP's in one of the three areas (IRP, SRP, ARP) per turn.
+If the planet is initally part of a faction's holdings, then, while that faction holds that planet, it produces an extra RP every turn.
+CAPITALS: Each Clan/House faction has one planet they designate their capital.  This planet produces 3 RP's normally (plus the extra one that comes from the faction owning it).  It also has a secondary Resource market..  This RP market produces 1 point of RP in another category.  If another faction takes a world, this +1 to the primary market is lost to the conqueror.  If the capital planet is taken, the secondary market is lost to the conqueror also.
+
+Command Structures:
+Each participant will be the commander of a lance/star of mechs.  Individual command chains over and above that are determined within the faction.  Only the participant is actually a real person, the other mechs in the lance/star are NPC's under the control of the participant.
+

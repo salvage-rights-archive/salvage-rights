@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/programs/games/mechwarrior_4_mercs/patches/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_mercs_patches_index_20261218.html
+TITLE: Sarna.net Downloads: programs/games/mechwarrior_4_mercs/patches index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+programs /
+games /
+mechwarrior_4_mercs /
+patches
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+mercpr1.exe
+|
+5.38 MB |
+696 |
+MW4: Mercs Patch 1 |
+|
+mercpr1de.exe
+|
+5.68 MB |
+350 |
+MW4: Mercs Patch 1 DE |
+|
+mercsgermanaudiopatch.exe
+|
+630.85 KB |
+277 |
+MW4: Mercs German Audio Patch |

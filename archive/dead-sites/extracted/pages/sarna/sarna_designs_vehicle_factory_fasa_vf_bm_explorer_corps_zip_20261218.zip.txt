@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/designs/vehicle_factory/fasa/vf_bm_explorer_corps.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_vehicle_factory_fasa_vf_bm_explorer_corps_zip_20261218.zip
+TITLE: vf_bm_explorer_corps.zip
+
+ZIP archive with 2 entries:
+  explorer corps/vfp_explorer corps.VFD (1396 bytes)
+  explorer corps/ (0 bytes)

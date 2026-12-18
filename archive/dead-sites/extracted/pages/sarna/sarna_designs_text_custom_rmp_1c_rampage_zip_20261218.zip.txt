@@ -1,0 +1,86 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/rmp-1c_rampage.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_rmp_1c_rampage_zip_20261218.zip
+TITLE: rmp-1c_rampage.zip
+
+ZIP archive with 1 entries:
+  rmp-1c_rampage.txt (2920 bytes)
+
+--- Preview: rmp-1c_rampage.txt ---
+                          BattleMech Technical Readout
+
+RMP-1C Rampage
+
+Mass: 100 tons
+Chassis: Standard
+Power Plant: Nissan 200
+Cruising Speed: 21.6 km/h
+Maximum Speed: 32.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 5
+BattleTechnology #14
+The LB10X is split between LT and CT, 4/2.  Overweight 
+by 1/2 ton.  The TSM on the Rampage is the original 
+flawed version that Davion scientists sabotaged and sold 
+to the Capellans.
+
+Type: RMP-1C Rampage
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 100
+
+Equipment                                                Mass
+Internal Structure:                                      10.0
+Engine:               200                                 8.5
+   Walking MP:          2
+   Running MP:          3 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     2
+Cockpit:                                                  3
+Armor Factor:         288                                18.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            31               40
+   Center Torso (Rear):                      15
+   R/L Torso:               21               30
+   R/L Torso (Rear):                         12
+   R/L Arm:                 17               34
+   R/L Leg:                 21               34
+
+  BV : 2069   Cost : 11734668
+Weapons and Ammo          Location   Critical   Heat     Mass
+Large Laser                   LA         2        8       5.0
+Gauss Rifle                   LA         7        1      15.0
+Gauss Rifle                   RA         7        1      15.0
+@Gauss Rifle (8)              LT         1        0       1.0
+@Gauss Rifle (8)              LT         1        0       1.0
+@Gauss Rifle (8)              RT         1        0       1.0
+@Gauss Rifle (8)              RT         1        0       1.0
+Large Laser                   RA         2        8       5.0
+LB 10-X AC                 LT/CT       4/2        2      11.0
+@LB 10-X AC (10)              RT         1        0       1.0
+@LB 10-X AC (10)              RT         1        0       1.0
+Guardian ECM Suite            RT         2        0       1.5
+3x Myomer                     RL         1        0       0.0
+3x Myomer                     LL         1        0       0.0
+3x Myomer                     RL         1        0       0.0
+3x Myomer                     LL         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+3x Myomer                     RT         1        0       0.0
+CASE                          RT         1        0       0.5
+*** ACTUATORS RA LA 
+*** HS LT1 RT1 
+ 
+*** END
+
+

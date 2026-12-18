@@ -1,0 +1,79 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/crusade_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_crusade_checklist_zip_20261218.zip
+TITLE: crusade_checklist.zip
+
+ZIP archive with 1 entries:
+  crusade_checklist.txt (13430 bytes)
+
+--- Preview: crusade_checklist.txt ---
+Crusade[TM] Checklist
+Wizards of the Coast, Inc.
+(Released November 19, 1998)
+
+Annihilator (ANH-1A)                Unit - 'Mech - Inner Sphere                                Samuel C. Duy          U
+Arc-Royal Defense Cordon            Command - Alliance                                         John Hanley            R
+Aris Sung                           Command - Pilot - Unique - Inner Sphere - Liao             Lawrence Snelly        R
+Avatar (AV1-OB)                     Unit - 'Mech - Omni - Inner Sphere - Kurita                Joel Biske             U
+Backing of the Grand Council        Command - Resource - Clan                                  John Hanley            C
+Battle Attrition                    Command                                                    William Simpson        R
+Battle Cobra A                      Unit - 'Mech - Omni - Clan - Steel Viper                   Jeff Miracola          C
+Battle Cobra B                      Unit - 'Mech - Omni - Clan - Steel Viper                   Steve Rabin            U
+Battle Cobra Prime                  Unit - 'Mech - Omni - Clan                                 Jason Hill             C
+Black Hawk-KU (BHKU-O)              Unit - 'Mech - Omni - Inner Sphere                         Scott M. Fischer       C
+Black Hawk-KU (BHKU-OC)             Unit - 'Mech - Omni - Inner Sphere - Kurita - Steiner      Scott M. Fischer       U
+Black Lanner D                      Unit - 'Mech - Omni - Clan - Jade Falcon                   Pat Gerrity            R
+Black Watch (BKW-7R)                Unit - 'Mech - Inner Sphere                                Ian Miller             U
+Blackjack (BJ2-OA)                  Unit - 'Mech - Omni - Inner Sphere                         Scott M. Fischer       C
+Blackjack (BJ-3)                    Unit - 'Mech - Inner Sphere - Davion - St. Ives            Ian Miller             C
+Blaze of Glory                      Mission                                                    Franz Vohwinkel        U
+Breaking the Envelope               Mission                                                    David Seeley           R
+Cataphract (CTF-1X)                 Unit - 'Mech - Inner Sphere - Liao                         Joel Biske             C
+Cerberus (MR-5M)                    Unit - 'Mech - Inner Sphere - Marik                        Allen Higgins          R
+Cestus (CTS-6Y)                     Unit - 'Mech - Inner Sphere - Davion - Steiner             Scott M. Fischer       U
+Champion (CHP-2N)                   Unit - 'Mech - Inner Sphere - ComStar                      Robert McLees          C
+Charger (CGR-1A5)                   Unit - 'Mech - Inner Sphere - Liao                         Joel Biske             C
+Charger (CGR-1L)                    Unit - 'Mech - Inner Sphere - Liao                         Mark Bernal            U
+Close Formation                     Mission                                                    Paolo Parente          C
+Conquer                             Mission                                                    Paolo Parente          R
+Coup de Grâce                       Mission - Clan - Steel Viper                               Franz Vohwinkel        U
+Crossbow A                          Unit - 'Mech - Omni - Clan - Steel Viper                   Jeff Miracola          C
+Crossbow B                          Unit - 'Mech - Omni - Clan - Steel Viper                   Jeff Miracola          C
+Cyclops (CP-11-C)                   Unit - 'Mech - Inner Sphere                                Samuel C. Day          U
+DEST Commando Sabotage              Command - Inner Sphere - Kurita                            Joel Biske             U
+Enfield (END-6Q)                    Unit - 'Mech - Inner Sphere - Davion                       Allen Higgins          C
+Entrenched Holdings                 Command - Enhancement - Terrain                            William Simpson        U
+Entropy-Based Warfare               Command - Inner Sphere                                     Lawrence Snelly        C
+Exterminator (EXT-4A)               Unit - 'Mech - Inner Sphere - ComStar                      Robert McLees          C
+Falsified Maps                      Mission                                                    William Simpson        R
+Fast Deployment                     Command                                                    Joel Biske             C
+Fire Falcon B                       Unit - 'Mech - Omni - Clan - Jade Falcon                   Pat Gerrity            C
+Fire Falcon D                       Unit - 'Mech - Omni - Clan - Jade Falcon                   Pat Gerrity            U
+Fire From Partial Cover             Mission                                                    Paolo Parente          C
+Firestarter (FS9-OF)                Unit - 'Mech - Omni - Inner Sphere - Marik                 Jack Scott Hill        C
+Force of Will                       Mission                                                    Hannibal King          R
+Fury                                Command Vehicle - Unit - Vehicle - Inner Sphere            Iam Miller             C
+Goshawk (Vapor Eagle)               Unit - 'Mech - Clan - Steel Viper                          Allen Higgins          R
+Grand Crusader (GRN-D-01)           Unit - 'Mech - Inner Sphere - ComStar                      Allen Higgins          R
+Grendel B                           Unit - 'Mech - Omni - Clan - Smoke Jaguar                  Pat Gerrity            U
+Grendel C                           Unit - 'Mech - Omni - Clan - Smoke Jaguar                  Scott Hill             C
+Hankyu C                            Unit - 'Mech - Omni - Clan                                 Doug Keith             U
+Hankyu Prime                        Unit - 'Mech - Omni - Clan                                 Doug Keith             C
+Hasty Alliance                      Command - Inner Sphere                                     William Simpson        R
+Heat of Battle                      Command                                                    Scott Hill             C
+Heat Sink Destruction               Command - Enhancement                                      John Matson            U
+Hollander (BZK-F3)                  Unit - 'Mech - Inner Sphere - Steiner                      Tom Kyffin             U
+Huron Warrior (HUR-W0-R4M)          Unit - 'Mech - Inner Sphere - Marik                        Joel Biske             C
+Icy Terrain                         Command - Enhancement - Terrain                            William Simpson        C
+Improved Construction Facilities    Command - Resource                                         David Seeley           C
+Indiscriminate Terrorism            Command - Inner Sphere                                     Scott M. Fischer       R
+Intimidation Tactics                Mission - Inner Sphere                                     Franz Vohwinkel        U
+Isolated Forces                     Command                                                    Paolo Parente          R
+It's a Trap!                        Command - Subterfuge                                       Richard Thomas         U
+Judith Faber                        Command - Unique - Inner Sphere - ComStar                  David Seeley           R
+Khan Vlad Ward                      Command - Unique - Clan - Wolf                             D. Alexander Gregory   R
+Knights of the Inner Sphere         Command - Unique - Inner Sphere - Marik                    Joel Biske             R
+Kraken 2 (Bane)                     Unit - 'Mech - Clan - Jade Falcon                          James Allen Higgins    R
+Loose Cannon                        Command - Pilot                                            D. Alexander Gregory   R
+Marthe Pryde                        Command - Pilot - Unique - Clan - Jade Falcon              D. Alexander Gregory   R
+Maskirovka Sabotage                 Mission - Inner 

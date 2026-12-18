@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/windows/mw_kompanie.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_windows_mw_kompanie_zip_20261218.zip
+TITLE: mw_kompanie.zip
+
+ZIP archive with 3 entries:
+  COPIEREN/BRENNEN/PROGRAM/BTECH/BTECH.zip (330140 bytes)
+  COPIEREN/BRENNEN/PROGRAM/BTECH/Btechdoc.zip (210091 bytes)
+  COPIEREN/BRENNEN/PROGRAM/BTECH/Missons.zip (201049 bytes)

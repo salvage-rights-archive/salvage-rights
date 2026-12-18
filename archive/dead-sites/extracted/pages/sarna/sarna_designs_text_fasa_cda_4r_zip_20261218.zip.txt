@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cda-4r.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cda_4r_zip_20261218.zip
+TITLE: cda-4r.zip
+
+ZIP archive with 1 entries:
+  cda-4r.txt (1686 bytes)
+
+--- Preview: cda-4r.txt ---
+________CDA-4M__________________________CICADA__________________________
+
+
+
+TONNAGE:							40
+
+INTERNAL STRUCTURE:		endo steel			 2.0
+
+ENGINE:				320 XL				11.25
+
+	WALKING MP:	 8(16)
+	RUNNING MP:	12(16)
+	JUMPING MP:	 0
+
+HEAT SINKS:			11(22)				 1.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			134 ff				 7.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		12		18/5
+	Rt/Lt TORSO		10		15/5
+	Rt/Lt ARM		 6		11
+	Rt/Lt LEG		10		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Small Pulse Laser		RT		1		 1.0
+Small Pulse Laser		RT		1		 1.0
+Small Pulse Laser		LT		1		 1.0
+Small Pulse Laser		LT		1		 1.0
+Small Laser			RA		1		 0.5
+Small Laser			RA		1		 0.5
+Small Laser			RA		1		 0.5
+Small Laser			RA		1 		 0.5
+Small Laser			RA		1		 0.5
+Small Laser			LA		1		 0.5
+Small Laser			LA		1		 0.5
+Small Laser			LA		1		 0.5
+Small Laser			LA		1		 0.5
+Small Laser			LA		1		 0.5
+MASC				CT		2		 2.0
+
+	The ability to close at will.  A damage curve that is larger than 
+this mech's tonnage.  Hmmmmm maybe it isn't a mistake at all. Always 
+remember, "If you have a 1 in 36 chance to do something, it will happen 
+once in every 36 times." At least mathmatically.  So why not just do it 36 
+times?  The 4R has 14 weapons, that IS close. This is one of the first 
+"can opener" or "vulture" mechs I designed.  They recieved that name 
+because they are extremely good at destroying partially damaged mechs 
+because of the number of attacks they are launching.  As for the "can 
+opener" title, imagine what this mech would be like with its speed and 
+sitting on your mech's back bumper.  It makes me shiver.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

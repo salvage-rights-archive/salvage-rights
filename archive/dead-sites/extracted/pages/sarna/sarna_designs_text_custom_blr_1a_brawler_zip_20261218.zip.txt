@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/blr-1a_brawler.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_blr_1a_brawler_zip_20261218.zip
+TITLE: blr-1a_brawler.zip
+
+ZIP archive with 1 entries:
+  blr-1a_brawler.txt (2327 bytes)
+
+--- Preview: blr-1a_brawler.txt ---
+                          BattleMech Technical Readout
+
+BLR-1A Brawler
+
+Mass: 80 tons
+Chassis: Endo Steel
+Power Plant: LTV 400 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+BattleTechnology #13
+No, I don't know the stats for the Myomer Whip.  Yes, 
+internal cargo space in mechs is illegal.
+
+Type: BLR-1A Brawler
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 80
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.0
+Engine:               400 XL                             26.5
+   Walking MP:          5
+   Running MP:          8 [10]
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         208                                13.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            25               30
+   Center Torso (Rear):                      11
+   R/L Torso:               17               22
+   R/L Torso (Rear):                          8
+   R/L Arm:                 13               24
+   R/L Leg:                 17               25
+
+  BV : 1117   Cost : 22604642
+Weapons and Ammo          Location   Critical   Heat     Mass
+4 MASC                      RL/T       2/ 2       0       4.0
+Medium Pulse Laser            RA         1        4       2.0
+Streak SRM-2                  LA         1        2       1.5
+@Streak SRM-2 (50)            LT         1        0       1.0
+Large Laser                   LT         2        8       5.0
+LRM-5 (OS)                    CT         1        2       2.5
+Myomer Whip (stats estimated) RA         4        0	  3.5
+Foot Infantry                 RA         3        0       3.0
+Foot Infantry                 LA         3        0       3.0
+Jump Infantry                 RT         4        0       4.0
+*** ACTUATORS RA RH LA LH 
+*** ES H1 RT1 LT1 LA1 RT1 LT1 LA1 RT1 LT1 LA1 CT1 RT1 LT1 LA1 
+ 
+*** END
+
+

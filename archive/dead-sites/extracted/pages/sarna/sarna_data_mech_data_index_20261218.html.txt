@@ -1,0 +1,107 @@
+SOURCE: https://www.sarna.net/files/data/mech_data/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_index_20261218.html
+TITLE: Sarna.net Downloads: data/mech_data index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+mech_data
+Names
+Names and Descriptions
+Directories:
+mechlist
+25 files,
+428.69 KB
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+3025_mech_list.zip
+|
+6.04 KB |
+1,875 |
+3025 mech list |
+|
+3055_mech_differences.zip
+|
+6.96 KB |
+1,039 |
+3055 mech quirks |
+|
+battlevalue_tables_3.0.pdf
+|
+108.74 KB |
+1,748 |
+Complete BV list |
+|
+bv_list.zip
+|
+106.2 KB |
+575 |
+BV list |
+|
+complete_mech_bv_list.zip
+|
+32.69 KB |
+1,385 |
+Mech BV list |
+|
+complete_vehicle_bv_list.zip
+|
+10.35 KB |
+730 |
+Vehicle BV list |
+|
+house_listings.zip
+|
+8.53 KB |
+1,065 |
+Mech availability by house |
+|
+mech_availability.zip
+|
+10.02 KB |
+1,244 |
+Mech availability by house |
+|
+mech_cev.zip
+|
+14.91 KB |
+618 |
+Mech CEV list |
+|
+mech_design_table.zip
+|
+8.85 KB |
+1,250 |
+Mech design list |
+|
+mech_prices.zip
+|
+14.88 KB |
+920 |
+Mech price table |
+|
+mechlist_2.5.zip
+|
+26.28 KB |
+621 |
+MechList (dlow) 2.5 |
+|
+mechlist_3.0a.zip
+|
+26.42 KB |
+1,338 |
+MechList (dlow) 3.0a |

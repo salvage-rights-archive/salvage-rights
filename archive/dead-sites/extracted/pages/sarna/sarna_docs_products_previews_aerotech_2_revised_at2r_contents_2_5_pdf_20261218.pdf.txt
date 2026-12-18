@@ -1,0 +1,347 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/aerotech_2_revised/at2r_contents_2-5.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_aerotech_2_revised_at2r_contents_2_5_pdf_20261218.pdf
+TITLE: at2r_contents_2-5.pdf
+
+TABLE OF CONTENTS
+
+                          TABLE OF CONTENTS
+
+HOMECOMING                 7     COMBAT                   23   Attacking the Jump Sail  48
+
+INTRODUCTION               9     Scale                    23   Called Shots             48
+
+COMPONENTS                 10    Large Vessel                  Debris                   48
+
+Units                      10            Weapon Bays      23   Docking                  48
+
+      Conventional               Line of Sight            23   Dropping 'Mechs and
+
+            Fighters and         Firing Arcs              23            Battle Armor    49
+
+            Small Craft    10    Range                    23   Ejection and Abandoning
+
+      Aerospace Fighters   10    Making the Attack        24            Ship            49
+
+      DropShips            10    Angle of Attack          24   Fighters                 49
+
+      JumpShips            11    Special-case Weapons 25       Large Craft              50
+
+      WarShips             11    Damage                   26   Fighter Squadrons        50
+
+      Space Stations       11    Hit Location             26   Fuel Consumption         51
+
+Counters                   12    Armor                    26   Tactical Fuel
+
+Record Sheets              13    Structural Damage        28            Efficiency      51
+
+Mapsheets                  13    Critical Hits            28   Strategic Fuel
+
+Dice                       13    Critical Hit Effects     29            Efficiency      51
+
+Game Terms                 13    Unit Destruction         30   Refueling                51
+
+      Skills               13    Collisions and Ramming   30   Hyperspace Travel        52
+
+      Margin of                  Deliberate Attacks       30   Making a Jump            52
+
+            Success/Failure 13   Damage from                   Damage to Nearby
+
+      Crew/Pilot Status    13            Collisions       30            Units           52
+
+      Large Craft          13    Effects of the Atmosphere 31  Individual Weapons       52
+
+PLAYING THE GAME           14    LOW-ALTITUDE OPS         33   Landing and Liftoff      52
+
+Sequence of Play           14    Terrain and Altitude     33   Landing                  53
+
+      Initiative Phase     14    Crashes                  33   Liftoff                  54
+
+      Movement Phase       14    Time Scale and Turn           Launching/Recovering
+
+      Combat Phase         14            Sequence         33            Small Craft     54
+
+      End Phase            14    Movement                 33   OmniFighter Pods         55
+
+MOVEMENT                   15    Facing Change            34   Orbit-to-Surface Fire    55
+
+Facing                     15    Spheroid DropShips       34   Repair                   57
+
+Stacking                   15    Special Maneuvers        34   Diagnosis                57
+
+Thrust Points              15    Combat                   34   Component Status         57
+
+      Using Thrust Points  15    Air-to-Ground Fire       35   Armor and SI             57
+
+      Changing Velocity    15    Ground-to-Air Fire       39   Screen Launchers         57
+
+      Facing Change        15    Air-to-Air Combat        39   Space Bombers            57
+
+      Evade                16    Aerospace Units and           Surface-to-Orbit Fire    58
+
+      Roll                 16            BattleTech       40   Capital Missiles         58
+
+      Moving               16    Aerospace on                  Tele-Operated Missiles   58
+
+High-G Maneuvers           16            BattleTech Maps 40    Variable Damage
+
+Control Rolls              17    Abstract Ground Support  41            Thresholds      59
+
+      Out-of-Control Effects 17  The Radar Map            41   CONSTRUCTION             60
+
+Atmospheric Operations on        Abstract Air-to-Air           Overview                 60
+
+            the Space Map  18            Combat           43   1. Determine
+
+      Space/Atmosphere           OPTIONAL RULES           44            Technology Base 60
+
+            Interface      18    Advanced AA              44   2. Determine
+
+      Atmospheric                Advanced Movement        44            Vessel Class    60
+
+            Movement       19    Advanced Initiative      45   3. Choose Hull Size      60
+
+      Gravity              19    Advanced Point Defense        4. Install Engines       61
+
+HEAT                       20            Weapons          46   5. Select Structural
+
+Fighters and Small Craft   20    Ammunition Expenditure   46            Integrity       62
+
+      Heat Buildup         20    Ammo Criticals           46   6. Add Control
+
+      Effects of Heat      20    Rearming                 47            Components      62
+
+Large Craft                22    Asteroids                47
+
+                                                2
+
+
+                                TABLE OF CONTENTS
+
+7. Add Other Equipment 62       Stage 3: Higher Education 92    Double Jumping         118
+
+8. Add Heat Sinks,              Naval Academy              92   Non-Standard
+
+        Crew Quarters,          Additional Occupational         Jump Points            118
+
+        and Cargo         67              Fields           93   The Crazy Jane
+
+9. Complete Record              AEROSPACE                       Maneuver               119
+
+        Sheet             69    TECHNOLOGY                 97   Objects Within a
+
+Converting Craft          72    DropShips                  97   K-F Field              119
+
+AeroTech to                     DropShip Systems           97   Drive Charging         119
+
+        AeroTech 2        72    JumpShips                 100   Internal Atmosphere
+
+BattleSpace to                  JumpShip Systems          102   / Environment          120
+
+        AeroTech 2        72    WarShips                  103   Psychological Effects  120
+
+Weapon and                      Fighters                  105   Isolation/Routine      120
+
+Equipment Tables          73    The Mechanics of Assault 105    Phobias                120
+
+Costs                     77    JumpShips                 105   General Tensions       120
+
+Battle Values             81    Jump Points               105   Ship Status            121
+
+Step 1: Calculate Defensive     DropShips                 107   Docked/Code Blue       121
+
+        Battle Rating     81    Standard Campaign               Stable/Code Green      121
+
+Step 2: Calculate Offensive               Timetable       108   Maneuvering/Code
+
+        Battle Rating     81    Naval Warfare             107   Amber                  121
+
+Step 3: Calculate               Boarding Actions          110   Battle-Stations/Code
+
+        Final BV          81    Planetary Combat                Red                    121
+
+ROLEPLAYING RULES 85                      Operations      111   Jump                   121
+
+Traits                    85    Communications            112   Collision Alert        121
+
+Combat Paralysis                Internal                        Signatures and Detection 121
+
+        and Combat                        Communications 112    JumpShip Signatures 121
+
+        Sense (Expanded) 85     External                        DropShip Signatures 121
+
+G-Tolerance (Expanded) 85                 Communications 112    Radar Signatures       122
+
+Poor Vision (Expanded) 85       HPG Networks              112   Radio and HPG
+
+Transit Disorientation          Daily Routine             113   Signatures             122
+
+        Syndrome (Expanded)85   Watch Cycle and Drills 113      Neutrino Signatures 122
+
+Vehicle (Expanded)        85    Food                      114   System Transit         122
+
+Skills                    85    Recreation and                  BATTLE VALUE TABLES 123
+
+Skill Specialization      85              Exercise        114   FIGHTER GAME
+
+Artillery (Expanded)      85    Quarters                  114   STATISTICS             130
+
+Bombing (Expanded) 85           Docking                   114   Conventional Fighters  130
+
+Gunnery/Orbital Bombardment     Smaller Craft                   Light Aerospace Fighters 131
+
+        (New, Difficult)  86              Maneuvering     114   Medium Aerospace Fighters 137
+
+Piloting (Expanded)       86    Larger Craft                    Heavy Aerospace Fighters 142
+
+Tactics/Air Support                       Maneuvering     114   RECORD SHEETS          149
+
+        (New, Difficult)  86    Rendezvous                114
+
+Zero-G Operations               Undocking                 115
+
+        (Expanded)        86    Emergency Evacuation
+
+Using CBT:RPG Characters 86               Systems         115
+
+Initiative                86    Gravitational Effects     115
+
+Warriors                  86    Microgravity              115
+
+Case-Specific CBT:RPG Rules 86  Effects and
+
+Jump Points               86              Countereffects  115
+
+Charging the Drive        88    Movement Methods 115
+
+Moving Cargo              90    High Gravity              116
+
+Buying and Selling              Adverse Health Effects of
+
+        a Large Craft     90              Hyperspace Jumps 116
+
+Additional Life Paths     91    Hyperspace Procedures
+
+Events                    91              and Principles  116
+
+Stage 2: Late Childhood   91    Basic Jump Procedure 117
+
+Spacer Family             91    Lagrange Points           117
+
+                                               3
+
+
+CREDITS                               CREDITS
+
+AEROTECH 2                                             Production Staff
+ORIGINAL EDITION                                            Art Director
+                                                                   Jim Nelson
+Writing & Design                                            Assistant Art director
+      Chris Hartford                                               Fred Hooper
+                                                            Project Manager
+Based on AeroTech and BattleSpace by                               Brian Maslouski
+      L. Ross Babcock III                                   Cover Art
+      Chris Hartford                                               Doug Chaffee
+      Clare W. Hess                                         Cover Design
+      Sam Lewis                                                    Brian Maslouski
+      Jordan Weisman                                        Illustrations
+                                                                   Mathew Plog
+Project Development                                                John Paul Lona
+      Bryan Nystul                                                 Scott James
+     Development Assistance                                        Doug Chaffee
+            Randall N. Bills                                       Duane Loose
+                                                                   Dana Knutson
+Project Editing                                                    Jim Nelson
+      Sharon Turner Mulvihill                                      Mike Nielson
+      Jean Rabe                                             Graphic Design
+      Davidson Cole                                                Jim Nelson
+                                                            Layout
+BattleTech Line Developer                                          Brian Maslouski
+      Bryan Nystul
+                                                       Special Thanks To:
+Editorial Staff                                              Bryan for letting me write this book (only took five years
+     Editorial Director
+            Donna Ippolito                             of pestering) for keeping me on the right track and for his
+     Managing Editor                                   patience when I overran.
+            Sharon Turner Mulvihill
+     Associate Editor                                        Randall and Flake for producing all the variant designs.
+            Robert Boyle                                     The RGM crew (too many to mention individually) for their
+     Assistant Editor                                  suggestions and advice.
+            Davidson Cole                                    My colleagues at TRBI for attempting to give me a life
+                                                       away from a word processor (even if I had to turn down the
+                                                       dinner invites, sorry Claire).
+                                                             And as always, the gaming gang (Neil, Daren, Mike and
+                                                       Simon) for advice on rules and technical matters. Enjoy the
+                                                       land of sheep and penguins, D.
+
+                                                       Authors Dedication:
+                                                             To the new generation of gamers:
+                                                             Arthur Merriman and Alexander Moss
+
+                                      4
+
+
+AEROTECH 2                           CREDITS
+REVISED EDITION
+                                                      Special Thanks
+Design and Writing                                          In addition to the playtest crew (who came up with many
+      Chris "Sherherazade" Hartford
+                                                      fine suggestions and refinements) and those who helped out
+Playtesting and Design Assistance                     with HeavyMetal Aero, I'd like to thank everyone--sorry,
+      Warner "Old Man" Doles                          you're too numerous to mention individually--who contributed
+      David "MacAttack" McCulloch                     to this project by suggesting corrections, either on the Classic
+      Michael Miller                                  BattleTech forums or via e-mail. I wasn't able to include every-
+      Rick "Dr. Rick" Raisley                         thing but hopefully most of the bases have been covered.
+      Christopher "Goose" Searls
+                                                            Details on HeavyMetal Aero can be found at
+WarShip Fleet Color Schemes                           http://www.heavymetalpro.com.
+      David McCulloch
+                                                            To the usual proofing crowd: Rich Cencarik, Peter La
+Product Development                                   Casse, Jeff Morgan, Max Prohaska, Ben Rome, �ystein
+      Randall N. Bills                                Tvedten, Christopher K. Searls, Paul Sjardijn.
+
+Product Editing                                            To Drew Williams, who once again came through under
+      Jason M. Hardy                                  amazing deadlines to provide the fantastic painted miniatures
+                                                      that comprise the color section of this book; you get the Order
+BattleTech Line Developer                             of the Star for helping to advance BattleTech in all its forms.
+      Randall N. Bills                                Thanks for coming through and making my last minute idea
+                                                      into reality.
+Production Staff
+Art Direction                                              To Iron Wind Metals (especially Mike Noe), who puts up
+                                                      with my constant demands on their and Drew's time, and of
+      Randall N. Bills                                course for being so receptive to the idea of starting up an
+Cover Art                                             AeroTech 2 line of miniatures in the first place.
+
+      Doug Chaffee                                    � 2004 WizKids LLC. All Rights Reserved.
+Cover Design                                          AeroTech 2, Revised, Classic BattleTech, BattleTech, 'Mech,
+                                                      BattleMech, Classic BattleTech RPG, MechWarrior, and WK
+      Jason Vargas                                    Games are registered trademarks and/or trademarks of
+Layout                                                WizKids, LLC in the United States and/or other countries.
+                                                      No part of this work may be reproduced, stored in a retrieval
+      David M. Stansel-Garner                         system, or transmitted in any form or by any means, without
+Record Sheets                                         the prior permission in writing of the Copyright Owner, nor be
+                                                      otherwise circulated in any form other than that in which it
+      David McCulloch                                 is published.
+Illustrations                                         Printed in the USA.
+
+      Doug Chaffee                                               Published by FanPro LLC � 1608 N. Milwaukee
+      Earl Geier                                                          Suite 1005 � Chicago, IL 60647
+      Scott James
+      Dana Knutson                                    Find us online:
+      Chris Lewis                                     Precentor_martial@classicbattletech.com
+      John Paul Lona
+      Duane Loose                                          (e-mail address for any Classic BattleTech questions)
+      Jim Nelson                                      http://www.mechwarriordarkage.com
+      Mike Nielson
+      Mathew Plog                                          (official MechWarrior: Dark Age web pages)
+      Peter Scanlon                                   http://www.classicbattletech.com
+Miniature Painting and Photography
+      Drew Williams                                        (official Classic BattleTech web pages)
+      Robin "Shooter" Powers                          http://www.fanpro.com
+      Brian "Cache" Benzing
+                                                           (FanPro web pages)
+                                                      http://www.wizkidsgames.com
+
+                                                           (WizKids web pages)
+
+                                          5

@@ -1,0 +1,100 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/utilities/sound_ex.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_utilities_sound_ex_zip_20261218.zip
+TITLE: sound_ex.zip
+
+ZIP archive with 2 entries:
+  Mw4w.exe (444416 bytes)
+  ReadMe.txt (2611 bytes)
+
+--- Preview: ReadMe.txt ---
+Mechwarrior 4 Music Extractor      February 6th, 2001
+                                        Version 1.0.2
+
+This program is copyright (C)2001, Thomas Turn Jensen
+
+   This program is Freeware. You may distribute it
+       as long as all files are kept unaltered
+
+      Questions, bugs or just general feedback:
+                   thomas@turn.dk
+           For the latest version look at:
+               http://www.turn.dk/mw4
+
+
+Contents:
+
+Version history
+How To Use This Program
+About
+Credits
+Disclaimer
+
+
+-----------------------------------------------------
+
+
+Version history:
+
+1.0.2: First public release. Thanks goes to The_Real
+  for invaluable assisistance in understanding the
+  MechWarrior 4 Ressource storage format
+
+
+-----------------------------------------------------
+
+
+How To Use This Program:
+
+Upon execution you will see a screen asking where to save MechWarrior 4 Soundtrack. Click Browse to find an existing directory and/or click New folder to create a folder in the currently selected folder.
+
+When ready click Next to start the actual extraction process.
+
+While the music is being extracted you will see a progressbar filling up from left to right. If you wish to abort during this process click Cancel, and the program will break off when the active file has been completed.
+
+When the extraction has finished, click Next (this button will not be enabled until the extraction has finished.)
+
+Click Finish to terminate the program after reading the short notice on the final page of the Extracter.
+
+
+-----------------------------------------------------
+
+
+About:
+
+This program is the work of Thomas Turn Jensen.
+I made the MechWarrior 3 Sound F/X Workshop well over
+a year ago (Check out http://www.turn.dk/mw3) and
+hope that I will be able to make a similiar program
+for MechWarrior 4 soon. The format of MechWarrior 4
+is somehwat more complex so there is no guarantee I
+will succeed.
+
+Any progress as well as possible comments by me will
+be accessible from http://www.turn.dk/mw4.
+
+
+-----------------------------------------------------
+
+
+Credits:
+
+Thanks goes to The_Real without whom this project
+would have never come this far!
+The_Real also took part in the initial groundwork
+behind the MechWarrior 3 Sound F/X Workshop.
+
+
+-----------------------------------------------------
+
+
+Disclaimer:
+
+THE AUTHOR OF THIS PROGRAM TAKES
+NO RESPONSIBILITY WHATSOEVER.
+
+
+-----------------------------------------------------
+                 Thomas Turn Jensen
+     +Mukke \ MSN Gaming Zone Sysop / TSC_Mukke
+

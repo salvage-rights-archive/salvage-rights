@@ -1,0 +1,167 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/clan_trial_of_position.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_clan_trial_of_position_zip_20261218.zip
+TITLE: clan_trial_of_position.zip
+
+ZIP archive with 1 entries:
+  clan_trial_of_position.txt (6995 bytes)
+
+--- Preview: clan_trial_of_position.txt ---
+        Clan "Trial of Position" Rules (for MFNA Ranked Battles)
+        ========================================================
+
+***
+David J. Low (dlow@physics.adelaide.edu.au), November 1993
+***
+
+1) Background
+   ----------
+
+	When a Clan warrior cadet completes training, she is required to
+compete in a live-fire final practical examination in Mech combat.  Over the
+years, this exam has been codified by the Clans into a ritual Trial.  The
+cadet meets three opponents one after the other, each one a more difficult
+challenge than the last.  Defeating the first opponent gains the cadet a
+position in a line military unit; defeating two opponents is rewarded with a
+lance leader's (Star Commander) commission; while the extremely rare defeat
+of all three opponents allows entry at the company command (Star Captain)
+level.  
+
+2) Game Restrictions
+   -----------------
+	 
+	 In novels set in the BattleTech universe, heroes find it
+advantageous to engage all three opponents at once, resulting in an element
+of surprise, confusion, etc...  For game purposes, this is suicidal.  The
+only possible reason for allowing all three enemy 'Mechs to gang up on you
+is hoping that they block each other's line of sight (if you play with that
+interpretation in the Solaris VII duelling rules).  If anyone can come up
+with a good reason for doing it, let me know.
+
+	 For a roleplaying situation, anything goes.  
+
+3) General Rules
+   -------------
+
+	 The Solaris VII duelling rules, expanded from the BattleTech
+Compendium.  Decide what optional rules to use - I suggest all of them, with
+the possible exception of Fire.  Certainly, all Solaris optional rules
+should be in play.
+
+4) 'Mech Choice
+   ------------
+
+	 One player is chosen to attempt the Trial first (players will
+reverse positions after completion of the first Trial), and is referred to
+as the Candidate.  Her opponent is the Tester.  The Candidate chooses
+two OmniMechs of either Medium or Heavy weight class, and the Tester decides 
+which one will actually be used.
+
+[NB: not second line, not refits - OMNIMechs!  The same rules
+     can be used for battles not using Omnis, but it really isn't a Trial of
+     Position then....]
+
+[NB: it is a matter of debate at the moment as to whether all classes of Omnis 
+     should be allowed as a choice, or if Heavies should be the only 
+     possibility, etc.] 
+
+The Tester then chooses four OmniMechs to the following criteria:
+
+     1) One must weigh between five and fifteen tons less than the
+        Candidate's Omni;
+
+     2) The second must be a variant configuration of the first;
+
+     3) The third must weigh between five and fifteen tons more than the
+        Candidate's Omni;
+
+     4) The fourth must bring the total weight of Omnis 1, 3 and 4 to three
+        and a half (3.5) times the weight of the Candidate's Omni;
+
+     5) There must be three different chassis chosen - that is, Omnis 3 and
+        4 cannot be of the same type, nor can they be the same type as Omnis
+	1 and 2.
+
+The Candidate then eliminates one of Omnis 1 and 2 from the Tester's force.
+
+5) Terrain
+   -------
+
+	   The Candidate chooses two maps from any BattleTech map set as the
+terrain.  The Tester arranges the maps in some regular form (either long
+edges joining, or short edges joining) and nominates the starting sides
+(opposite long or short ends).  
+
+6) Game Play!
+   ----------
+
+	   Roll for placement initiative, with the loser placing first in
+one of the hexes on their starting side.  The Tester starts the game using
+his lowest weight Omni.  Movement and firing alternates (remember we are
+using the Expanded Initiative optional rule), until one Omni is destroyed.
+If it was the Candidate, this side of the scenario ends, and the damage to
+the Tester is recorded in the MFNA manner.  If, as is likely, it was the
+Tester, his second Omni enters the battle on the very next round, from any
+hex on his starting side, to continue the fight.  If this Omni is destroyed,
+and the Candidate is still functional, the Tester's third and final Omni
+enters the game in exactly the same way.
+
+	   One possible variation is for the Tester to set up all three of
+his Omnis on his starting edge, so they are already on the field of play.
+When called into action, they are already on the board.  I prefer this
+method.
+
+	   Record the conditions at the end of this side of the scenario.
+Now, repeat the whole process with the players swapping roles.  Your aim
+should be to do better as the Candidate than your opponent.
+
+7) Scoring
+   -------
+
+	    The only Omnis to get listed on the Battle Report are those that
+actually took part in the battle.  If the Tester's third Omni did not enter
+the game (because his second Omni destroyed the Candidate), it is NOT
+recorded.  It is in the Candidate's best interests to force the entry of the
+third Omni, since this pushes the apparent opposition force to a much higher
+level.  For MFNA ranked battles, record both sides of the scenario on the
+one BRM.  
+
+	    In simple terms, the "winner" is the player who inflicted more
+net damage on their opponent.  This can be quantified by the MFNA point 
+system - your "score" is equal to:
+
+	     {Damage Inflicted} - {Damage Taken}
+	     ---------------------------------- * 100
+		  {Your Total Force Value}
+
+where your total force value includes ALL the Omnis under your control that
+entered the game.  
+
+8) Example
+   -------
+
+	    A simple example should suffice.  Jeremy plays Dale, with Jeremy
+as the Candidate to begin with.  Jeremy chooses a Ryoken-A and a MadCat-C,
+and Dale eliminates the MadCat.  Jeremy will test out in a Ryoken-A (55 tons).
+Dale now chooses four Omnis - BlackHawk (50), BlackHawk-A (50), Thor-A (70), 
+and Thor-B (70).  Note that (3.5)*(55) = 192.5, so Dale did not have enough
+tonnage left to choose a MadCat (75) as his third Omni.  Jeremy eliminates
+the BlackHawk, meaning that he will face (in order) a BlackHawk-A, Thor-A,
+and Thor-B.
+
+	     Jeremy chooses two maps, Dale arranges them and chooses the
+starting sides.  Jeremy loses the placement initiative and places on board
+first, then Dale places his BlackHawk-A.  The battle commences.  In time,
+Jeremy destroys the BlackHawk-A, but has lost his Left Arm in the process
+(if you know a Ryoken-A, you'll know this is bad!).  Dale's Thor-A enters on
+the very next turn, and faces the badly under-weaponed Ryoken-A, which is
+rapidly destroyed for minimal damage (115 points in the MFNA system).
+Dale's Thor-B played no part in the battle, and is not counted for anything
+whatsoever.
+
+	     Dale now become the Candidate.  Ignoring the preamble (rechoose
+Omnis, maps, etc...), his Linebacker-D destroys Jeremy's Ryoken-C and Thor, 
+damaging the Masakari-C in a minor way (4 points) before being destroyed
+itself.  The final washup looks like this:
+
+Jeremy:                       Dal

@@ -1,0 +1,88 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/dos/btcc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_dos_btcc_zip_20261218.zip
+TITLE: btcc.zip
+
+ZIP archive with 5 entries:
+  BTCC.EXE (33012 bytes)
+  README95.TXT (1154 bytes)
+  VERINFO.TXT (391 bytes)
+  README.TXT (2682 bytes)
+  BTCCMAN.TXT (16269 bytes)
+
+--- Preview: README95.TXT ---
+    BTCC is a tool designed for players of the Battletech board game.
+It is designed to complement the game, not as a replacement.
+Furthermore, it is a tool, as useful as the user who uses the program.
+My intention with this program was to automate the many various dice
+rolls necessary to determine the results of many common combat tasks,
+especially around tournaments where time is limited.
+    BTCC is designed to be run from the command line - it takes
+information from the command used to invoke the program.  It can also
+take its input from files with common weapon configurations of different
+'mechs.  It is NOT a windows application, nor is there any interaction
+between this program and Windows.  A shell is in development for use
+around this program for Win95, however, it may take away from some of
+the potential of the program.
+    It is highly recommend that, if one is not familiar with MS-DOS, to
+become familiar with the MS-DOS prompt before using this program.
+Limited documentation is available for using the DOS prompt in the
+accompanying README file, sufficient for performing simple tasks and
+running the program.
+
+
+--- Preview: VERINFO.TXT ---
+1.0  (4/29/1998)
+       First public release of the program.  Many minor revisions went
+on before this release while it was in development, but those were made
+to add features and remove bugs as they popped up.  Up to this date, I
+never kept a formal revision history, except in the massive comment at
+the beginning of my code!  I'm debating if I should remove the massive
+comment...
+
+
+--- Preview: README.TXT ---
+    BTCC is a tool designed for players of the Battletech board game.
+It is designed to complement the game, not as a replacement.
+Furthermore, it is a tool, as useful as the user who uses the program.
+My intention with this program was to automate the many various dice
+rolls necessary to determine the results of many common combat tasks,
+especially around tournaments where time is limited.
+    BTCC - Battletech Combat Computer copyright (C) 1998 by Jason
+Kircher.  Based on Battletech by FASA, Inc.  This program is being
+distributed freely - you are encouraged to distribute this program,
+provided that you keep all documentation associated with the program,
+including this notice.  No charge is to be associated directly with the
+distribution of this program.  You may distribute this program on
+physical media, provided that only a minimal charge is provided for
+distribution costs.  (Walnut Creek and other CD-ROM vendors, take
+note.)  This program may be bundled in a package with other programs,
+provided that this program is uniquely identifiable as its own program,
+and that all documentation is distributed with it, including this
+notice.
+    Battletech is a registered trademark of FASA, Inc.  This program is
+NOT associated in any way with FASA Inc., nor should any such be
+inferred.  Any problems with the program should be addressed to the
+author, which will be given below.
+    This program utilizes equipment rules found in the Battletech
+Compendium: The Rules of Warfare and select parts out of Maximum Tech.
+If there are any questions about possible rules deviances, please check
+the rulebooks before contacting me.  If you conclude if this program is
+in contradiction to the rules, please be specific and give page numbers
+to whichever rules and/or procedures are in question.
+    Special note - I haven't implemented Hardened Armor as a target
+equipment - I'm holding that on the back burner while I work on the
+Win95 shell.
+    On the side, I've also compiled my program using the GNU C program.
+It compiled successfully on an Intel Linux machine, as well as on an
+Alpha.  If you're interested in compiling my program on other UNIX
+platforms or simply want to experiment with this on a Unix, let me know
+and I'll send you the source.  I'm not familiar with how to write a MAN
+page - if someone wants to take my documentation and do so for me,
+you're more than welcome to!  Just send a copy to me so I can include it
+in a future distribution.
+    Any questions/problems/suggestions may be addressed to
+jkircher@home.com.  I hope you enjoy using this program.
+
+                                        -Jason Kircher
+

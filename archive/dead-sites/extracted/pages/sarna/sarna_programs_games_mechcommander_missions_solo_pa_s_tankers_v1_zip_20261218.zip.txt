@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_tankers_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_tankers_v1_zip_20261218.zip
+TITLE: pa_s_tankers_v1.zip
+
+ZIP archive with 2 entries:
+  TANKERS.dpk (188608 bytes)
+  Tankers.txt (689 bytes)
+
+--- Preview: Tankers.txt ---
+Author: Vereth
+
+Email: Avalon@onramp.net
+Date: 12/10/99
+Mission title: TANKERS
+
+
+Description: The tanke crews are getting soft. Take out our tanks on this next mission and tear it up. A few mechs have been alloted but we see no need for them, take them if you wish.
+
+Primary Objectives: 1. Capture industrial complexes. (3)
+                                       2. Move to LZ
+Secondary Objectives: 1. Capture supply Depot support building.
+                                           2. Destroy all enmies.
+
+Small Artillery: 1
+Large Artillery: 1
+Sensor Probes:  3
+Camera Drones: 1
+Time Limit: 0:00
+Resource Points: max
+Drop Weight: 990 
+Technology Base: Inner Sphere
+

@@ -1,0 +1,1702 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/mechforce_na_quarterly_v5_1.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_mechforce_na_quarterly_v5_1_pdf_20261218.pdf
+TITLE: mechforce_na_quarterly_v5_1.pdf
+
+! MECHFORCE GUARTERLV
+
+;  VOLUME 5, ISSUE 1
+
+CONTENTS                                                         ATTENTION WEB USERS
+                                                                       In the near future, the all-new MechForce portion of
+Roleplaying ' Mech� Combat, p. 3
+An exclusive sneak peek at MechWarrior�'s Guide to Solaris VII.  the FASA website will be operational. This section will
+                                                                 include boards that allow BT fans to post their own sto-
+Death From Above, by Jean Rabe, p. 4                             ries, scenarios and designs, and contact other players.
+Conventions, contributors and submissions, oh my!                Other features will include files for all published record
+                                                                 sheets that you can download, and the capability to input
+Decipher to Purchase FASA, p. 5                                  your ranked battles on-line. New members will also be
+Read the official version of the news.                           able to sign up on the website.
+
+Discontinued 'Mech Miniatures List, p. 6                               When the website activates, all current MechForce
+Find out which 'Mechs you need to have!                          members will receive passcodes for the site. If you are
+                                                                 currently active on-line, you can help us send your pass-
+Quantum Bandits, by Mark "Jaeger" Garlauskas, p. 7               word bye-mailing your full name and MNA# to
+Let's take a fresh look at an old MechForce chapter.             fasamna@aol.com.
+
+Origins and Gen Con Conventions, p. 10                           ATTENTION MAIL ORDER
+Take a look at the winners of these tournaments!                       The VWE-produced patches are no longer avai lable for
+
+Star Dogs, by Janet Pack, p. 13                                  order. In addition, we have only limited supplies of all Tyco toys .
+A washed-out MechWarrior discovers his chance to be a hero-
+with the help of his four-footed friends.                        NOTE
+                                                                       Most of the contents of each MechForce Quarterly are cre-
+The Hidden Wars, p.17
+The BattleTech developers take to the field.                     ated by BattleTech fans. By necessity, this information cannot
+                                                                 undergo the same rigorous continuity checking as FASA 's
+News Flash , by Warner Doles, p. 18                              sourcebooks. Because we wish articles to appear as they are
+Our correspondent report s on an exciting Internet s lugfest     written, we make no attempt to bring them into line with the
+between the FASA crew and the BattleForce IRC Strike Force.      published continuity.
+
+MWII to MW3 Conversions, p. 20                                         Unless otherwise stated, none of the material that appears
+Rules for converting your MechWarrior II characters to the new   in MechForce Quarterly is considered part of the BattleTech uni-
+version of the MechWarrior roleplaying game.                     verse. Also unless otherwise noted, all game rules, weapons and
+                                                                 equipment in the MechForce Quarterly are considered Leve l 3 .
+Mountains from Styrofoam, by Melvin Frank Darbe, p. 24
+Don't want to shell out the big bucks for prepackaged terrain?   MECHFORCE          GUARTERLV CREDITS
+Buy some Styrofoam and make your own mountains and lakes.        Precentor Tau Ill        Jean Rabe, Editor
+                                                                 Precentor Chi Ill        Stacy Nielsen
+The Fifth Succession War Continues, p. 26                        Design and Layout        John Bridegroom
+What has occurred in the Inner Sphere in the past 3 months?      Primus                   Bryan Nystul
+                                                                 Precentor Martial        Randall N. Bills
+MechForce Top 50, p. 29                                          Precentor ROM            Dan "Flake" Grendel!
+The top 50 ranked BattleTech players ... are you on the list?    Cover Art                Mark Gibbons
+
+Roll Call, p. 30
+Where are the chapters?
+
+BattleTech Licensee Release Schedule, p. 31
+Find out what is new under the sun for BattleTech.
+
+MechForce�, BattleTech�, MechWarrior�, CityTech�, BattleForce�, AeroTech� and 'Mech� are registered trademarks of FASA Corporation. All Rights Reserved . �1999
+FASA Corporation. FASA Corporation , 1100 W. Cermak, Suite 8305 , Chicago, IL 60608. E-mail us at FASAMNA @ AOL.com or visit us on the World Wide Web at
+(www. FASA. com). Also check out (www.FASAinteractive.com). GEN CON� Game Fair is a registered trademark of TSR. Ong1ns� IS a registered trademark of Andon
+Unlimited Inc.
+
+                                           2
+
+
+MECHWARRICR,S GUIDE TO
+      SCLARIS VII PREVIEW
+
+ROLEPLAYING                                                               tional vehicles, it will either be self-explanatory (tanks have no
+1MECH COMBAT                                                              arms to damage, so critical damage rules for arm actuators do
+                                                                          not apply) or the rules will specifically say so. In any cases
+      What would a trip to Solaris VII be without a visit to the          where it seems to be unclear, assume the rule applies to both
+BattleMech duels, either as a participant or a spectator? Well,           groups unless it cannot.
+the fo llowing rules add BattleMech combat to the MechWarrior,
+Third Edit ion game with enough danger and excitement to keep             A Note to BattleTech Players
+any ' Mech duel fan coming back for more!                                       BattleTech players should be aware that these rules are not
+
+      These rules fully integrate BattleMechs and other vehicles          a direct and literal translation of the BattleTech board game.
+into MechWa rri or, Third Edition play. Note that, unlike the             Certain elements have been altered or simplified to play more
+Vehicular Combat rules found in MW3, these rules are based on             easily and work more smoothly with the MW3 system, as well as
+the MW3 game system rather than the BattleTech system , and               to offer more options for roleplaying. Differences between the
+as such the BattleTech game is not needed to play. All you need           two systems are intentional and were included with good rea-
+is a BattleTech record sheet for each 'Mech and vehicle in the            son. If you want to play standard BattleTech using MechWarrior
+game.                                                                     characters, then continue to use the Vehicular Combat rules
+                                                                          found on page 126 of the MW3 rulebook.
+      By adding BattleTech-scale units to the MechWardor game ,
+all units in play-from characters on the ground to pilots in their              Certain rules and equipment were left out of these rules for
+'Mechs-can participate using the same rules. This streamlines             simplicity's sake, most notably the various kinds of special mis-
+and simplifies play, and the gamemaster can run a combat in               sile munitions. Enterprising gamemasters should have no trou-
+gigantic Battl eMechs or tanks the same way he would run per-             ble adapting these rules for use with MW3 following the exam-
+sonal combat, with or without miniatures and hexmaps.                     ple set by the rules here and in the BattleTech Master Rules.
+
+      It is important to note that these rules are not intended to               Note that none of the rules in this section should be viewed
+replace BattleTech as a tactical combat game. Just as the MW3             as official BattleTech rules. Players who adapt some of the rules
+rules are not real ly an infantry-level tactical combat game, these       herein for BattleTech play should consider them Level 3 optional
+rules are most appropriate for those times when the characters            rules.
+are engaged in a brief skirmi sh inside veh icles, or when vehicles
+are part of the opposition. A " stand-up fight" is probably best
+resol ved using the BattleTec h rules and the MechWarrior conver-
+sions found in t he ma in ruleboo k.
+
+      Using this system , combat is re solved using the MW3 rules
+and played as a roleplaying situation : the gamemaster establish-
+es the scene , often wi t h only a brief descri ption of the area and
+the opposition . Then , battle is joined, but it flows as a sort of
+narrative , rather than a strict simulation of the battle as in
+BattleTech . The exact positions of ' Mechs and characters on the
+battlefield need not be tracked , but rather the general positions
+stated either verbally or sketched out on a sheet of paper, show-
+ing available terrain and other features. Rather than determining
+line-of-sight fol lowing strict rules and using a measuring tape, a
+player can simply state that his 'Mech is "taking cover behind
+those rocks. "
+
+       As in personal combat, it is up to the gamemaster to adju-
+dicate such situations and keep the game moving along. There
+will be some cases where the gamemaster will have to adjudi-
+cate special situations, since we don't have space to cover
+every eventuality here (after all, we already have a 160-page
+book on ' Mech combat: it's called the BattleTech Master Rules).
+
+       Simply put, use these rules to run ' Mech combat like per-
+sonal combat. Use the BattleTech rules if you want to run 'Mech
+combat more like a wargame.
+
+Common Terms
+       Nearly all rules that apply to BattleMechs apply equally to
+
+conventional vehicles such as tanks. For clarity, the rules refer
+to 'Mechs throughout, even when a rule applies to 'Mechs as
+well as vehicles. If a rule applies only to BattleMechs or conven-
+
+                                                                       3
+
+
+CONVENTIONS ARE                                                        times demanding cats. She's the author of dozens of published
+GOOD FOR THE SOUL                                                      short stories in the DragonLance line for TSR Books, in Andre
+                                                                       Norton's Cat Fantastic anthologies, and in DAW Books ' antholo-
+I'm convinced of that-conventions being good for the soul.             gies. She 's a chef, a costume designer, an actress in local the-
+                                                                       ater productions, and she's a fan of Mike Stackpole ' s
+My husband and I help put on a convention each June called             BattleTech novels.
+
+Milwaukee Summer Revel. Aside from it being a chance to                      Warner Doles : He has played BattleTech since the game
+                                                                       came out way back when. (He still has the original books, too!)
+essentially throw a grand gaming party for all of our far-flung        He lives in Burlington, NC , and has been married to a lovely lady
+                                                                       named Patty for the past ten years . They have one daughter.
+friends, it's a chance to do some good, and feel good in the           Warner is in Loren Coleman 's next BattleTech novel as himself,
+                                                                       as he won the charity auction last year.
+process. This past Summer Revel we offered a variety of charity
+                                                                             Markus Garlauskas: He 's an Army ROTC Cadet and a senior
+events and held a charity auction.                                     at Kent State University. His hobbies include military history,
+                                                                       competitive shooting, writing, and wargaming.
+The end result?
+                                                                             Jason Schmetzer: Jason is a student at Ball State
+We raised more than $3,300 for the Humane Society of                   University in Indiana, studying creative writing. He lives with his
+                                                                       wife, Adrienne, and tries to persuade people to buy his scrib-
+Wisconsin and the Kenosha County Humane Society. Pretty                bling. So far he 's been somewhat successful.
+
+impressive given that our con is small, drawing a mere 125 role-             The next time you submit something to MechForce, include
+                                                                       a paragraph about yourself so the rest of the membership can
+players , board garners, and miniature fans.  ,                        meet you.
+
+Presenting the checks made our day. It was a treat to                  Submissions
+                                                                              I've been taking submissions over the Internet for several
+watch the shelter workers ' eyes pop open and stammer their
+                                                                       months, and things have been going relatively smoothly.
+"thank yous ." There are few things better to do with your free        However, several contributors are still missing an important ele-
+                                                                       ment-their name.
+time than helping worthy organizations while having fun.
+                                                                             When I get a submission with no name attached-frequent-
+We'll try to do it again next year-raise money at our con-             ly E-mail addresses such as Word-0-Biake-13 and Atlas don't
+                                                                       provide a clue-1 am forced to delete them. I can't print some-
+vention . Maybe we'll even make one of our BattleTech events           thing unless I know who wrote it.
+
+keyed to our charity. Hmmmmm .                                                Sometimes submissions come in as attachments, which is
+                                                                       the most preferable. However-here comes that wonderful
+If you are involved in putting on a convention, consider help-         three-syllable word again-the attachments don't have the
+                                                                       authors ' names on them . Please, Please, PLEASE, if you want
+ing a local organization. It's easy. Just designate a tournament       your submissions to be considered put your name and address
+                                                                       within the E-mail message and your name as a byline on the
+or two as a "benefit event," and the money you collect is turned       submission attachment. It's just a few extra keystrokes and it
+                                                                       could mean the difference between getting published and get-
+over to your charity. Conventions across the country do this,          ting deleted.
+
+including one in Denver, Colorado called BenCon. All of its prof-             On a humorous note: I recently received an E-mail submis-
+                                                                       sion from an author who apologized for not having time to spell-
+its are divided between a couple of organizations. This summer         check his submission. He said I'd have to live with his mis-
+                                                                       spellings. Yeah , right. MechForce receives many quality submis-
+they raised more than $9,000.                                          sions, too many to have to " live with " laziness.
+
+Aside from "doing good," conventions are great for seeing                     Use your name. And a spellchecker or a dictionary. Those
+                                                                       things take you farther faster.
+friends. I got to meet several MechForce contributors at Origins,
+                                                                       Take Care ,
+held in Columbus, Ohio over the Fourth of July weekend. And I
+                                                                       Jean
+got to watch several BattleTech games. The dealer's room was
+
+rather impressive, and there was a nice display from Ral Partha.
+
+I got a chance to chat at length with Ral Partha employees and
+
+to thank them for sponsoring a painting competition at Summer
+
+Revel . It was also an opportunity to pick up a well-dressed troll
+
+figure for Shadowrun .
+
+Okay, enough of conventions. How about some of you guys
+
+write in with your own con experiences?
+
+MechForce Contributors
+      I've started asking authors to include a bit about them-
+
+selves with their submissions, and several have complied.
+Here's some information on a few of this month's contributors.
+
+      Melvin Frank Darbe: He's a retired Navy Petty Officer, work-
+ing fu ll time as a Software
+Manual writer for mips DATALINE America, Inc. He has written
+all of their software manuals since 1993. Additionally, he won
+the 1996 Fiction Writer's Award at Mesa College and published
+a short Story " Resurrection Man" in Visions, a magazine printed
+by San Diego City Mesa College.
+
+      Janet Pack: She lives near picturesque Lake Geneva,
+Wisconsin, and shares a home with two adorable and some-
+
+                                                                    4
+
+
+
+
+DISCONTINUED MINIATURES
+
+      All of the 'Mech miniatures on this list will become unavail-     20- 824 Davion Infantry (8mm) 84 pieces
+able from Ral Partha as of October 1st, 1999. They will be res-         20-828 Savannah Master Hovercraft (4)
+culpted and re-released as time goes on.                                20- 845 AS7-D Atl as
+                                                                        20-847 AWS-8Q Awesome
+20-636 BSW-X1 Bushwacker                                                20-848 ON1-K Orion
+20-644 PTR- 4D Penetrator                                               20-849 CN9-A Centurion
+20-648 DM0- 1K Daimyo                                                   20-850 FS9-H Firestarter
+20- 651 Hunchback IIC                                                   20-852 CPLT-C1 Cat apult
+20-652 Kraken                                                           20- 853 PNT- 9R Panther
+20- 656 APL- 1M Apollo                                                  20- 854 HBK- 4G Hunchback
+20- 668 DRT- 3S Dart                                                    20-856 ZEU-6S Zeus
+20- 672 Shadow Cat (Omni)                                               20-857 UM-R60 UrbanMech
+20-701 SPR-H5 Sparrowhawk                                               20- 860 VTR-9B Victor
+20-702 CSR- V12 Corsair                                                 20-861 JM6-S JagerMech
+20- 703 STU- K5 Stuka                                                   20- 862 STK-3F Stalker
+20- 770 AXM- 1M Axman                                                   20- 863 CP-10-Z Cyclops
+20- 772 CES- 3R Caesar                                                  20- 864 HCT- 3F Hatchetman
+20- 774 BL-7-KNT Black Knight                                           20- 865 COM-2D Commando
+20- 797 WR-DG-02FC War Dog                                              20-866 JVN-10N Javelin
+20- 799 Flight Bases (6)                                                20- 867 ENF-4R Enforcer
+20- 805 FLE- 15 Flea                                                    20-868 DRG- 1N Dragon
+20- 806 Hunter Missile Tank (2)                                         20-869 JR7-D Jenner
+20- 807 Striker Armored Car (2)                                         20-871 VND-1R Vindicator
+20- 808 Pegasus Light Hover Tank (2)                                    20- 873 SDR- 5V Spider
+20- 809 MAL- 1R Mauler                                                  20- 8 75 ASN- 21 Assassin
+20- 810 HTM- 27T Hatamato-Chi                                           20- 876 DV- 6 M Dervish
+20-812 RVN-3L Raven                                                     20-882 BNC- 3E (BNC-S) Banshee
+20- 822 Demolisher Super Heavy Tank (2)                                 20-888 GHR- 5H Grasshopper
+20-823 Kurita Infantry (8mm) 84 pieces                                  20- 891 WLF-1 Wolfhound
+                                                                        20- 896 HGN-732 Highlander
+
+                                                                     G
+
+
+             THE GUANTUIVI BANDITS
+
+A NEW LOOK AT AN OLO CHAPTER
+
+by Mark "Jaeger" Garlaus kas
+
+The Quantum Bandits Regiment is a Battle Tech players� organi-
+zation that has recen tly reestab lis hed its chapter membership in
+MechForce. Some of the Quantum Bandits fictional exploits
+were featured in Issue 1, Volume 2 of MechForce Quarterly in a
+short story called "Night of the Red Star." MFQ had an opportu-
+nity to interview the Chapter leader of th e Bandits, Markus
+"Jaege r" Garlauskas . recently. The fo llowing is a summary of
+that interview.
+
+MFQ : The Quantum Band its is one of those chapters whose
+meeting place is on the Internet. Is it true most of you r mem-
+bers have not met each other in person?
+
+Jaeger: Yes. that's right. We have several loca l subgro ups that
+gath er for games. and we do try to meet other Bandits whe n we
+travel to con ventions near the ir homes . However, mo st of us
+have never met in person . We are spread over eleven states, so
+it is a little difficult!
+
+MFQ: So. how many Ba ndits are there?
+
+Jaeger: I'm sorry, that's classi fied. (Laughs .) Actu al ly, we have
+nineteen who are currently act ive, and another fi ve or so in the
+�reserves" wllo are less invo lved. Most of the latter aren't
+MechForce members . but we 're working on that.
+
+MFQ: With so many members in so many places , how do you
+keep in touch and play games?
+
+Jaeger: Our main means of commu ni cation is our web page. The
+page contains a wealth of info rmat ion on th e Quantum Bandit s,
+our structu re. and our history . Th is gives us a real sense of
+unity. The page also has two message forums, one for planning
+and conducting games and anothe r for general ro le-playing, sto-
+rytel ling, and shooting the breeze. We also use E-ma il for run -
+ning t he operation s of the unit. Most of our actu al gaming is
+done on IRC (Internet Relay Chat). In the past, we've also played
+games on AOL chat. Gam eStorm , and GEnie . Way back whe n we
+started , we used the bulletin boards of Prodigy. That was when
+Internet E-mail was just coming into use.
+
+MFQ: That means your organizat ion has bee n around for quite a
+while. When was it formed?
+
+Jaeger : The exact date is "lost in the mists of ant iqu ity, " but it
+was so metime in the winter of 1991. Unfortun ate ly. none of the
+founding members are still aro und to tell us exactly when . I did-
+n't j oin th e unit myself until the ea rly summer of 1992.
+
+MFQ: That 's nea rly eight years , quite a lo ng time for such an
+organization to last . To what do you attribute your longevity?
+
+                                                7
+
+
+Jaeger: Dedicated members . Most of our success has been due             Jaeger: It works , not always perfectly, but it works. It 's certainly
+to a core group of people who love the unit and the game of              a lot better than putting all the responsibil ity on one leader, or
+BattleTech. Sometimes a member of that core group drops out              just letting the proverbial chips fall where they may. An organiza-
+of sight for a while, but we al l keep coming back. There's a lot        t ion the size of the Quantum Bandits is not a simple th ing to
+more to it than that. though. We're a tight group.                       run. It helps that many of our core people have some kind of
+                                                                         real military experience-either in ROTC or on active duty. The
+MFQ: What do you mean?                                                   rest usually get brought up to speed pretty quickly. Teaching
+                                                                         each other is a big part of what we do.
+Jaeger: We're not just a bunch of people who happen to play
+BattleTech . We have come to know each other pretty well, espe-          MFQ: So, do you recommend this approach for other groups?
+cially those who have been around for the past seven years. We
+also have a different kind of organization . Notice I keep calling       Jaeger: Well, it has its strong points and its weaknesses. I think
+us a " unit."                                                            it requires a certain kind of people, and it is uniquely suited to
+                                                                         the BattleTech experience we enjoy. If you want to do more in
+MFQ : Could you exp lain why?                                            the BattleTech universe than just play the game, I recommend
+                                                                         it. If you want to get some of the positive experience of being in
+Jaeger: That's what we are. We function like an Internet version         a combat unit without actually getting shot at. there's nothing
+of a real military unit . The Regiment is broken down into               better. However, I wi ll admi~ that some people do not like the
+Companies and Lances, each with its own commandEir. Every                restrictions it puts on them . Bandits are expected to make it to
+member of the Bandits is assigned to a position in one of those          meetings and function under a chain of command. Some say
+units on our tab le of organization. The remaining slots are fi lled     this is not fun. I disagree. I see the Bandits like a weekend
+with fictional non-player characters (NPCs) . Every person in the        sports team. You have to show up for practice regularly and lis-
+Bandits also holds a rank commensurate with his or her respon-           ten to what the coach tells you if you want to play in the big
+sibilities and experience, and has an opportunity to earn promo-         game. The QB is no different .
+tions . We even run an Officer Candidate School to prepare peo-
+ple to be leaders in the Bandits.                                        MFQ: What sorts of activities does your unit participate in?
+
+MFQ: So what's the point of having these positions and ranks?            Jaeger: Besides recruiting, publicizing, and the administrative
+What do they actually mean other than nifty sounding titles?             things that keep the QB moving, we have a variety of activities
+                                                                         designed to be fun and rewarding for our members . We do a lot
+Jaeger: Well , they relate to the members of the unit in two ways ,      of role-playing, writing, and gaming. Our most common activities
+in the sense of the fictional Quantum Banditsi mercenary unit.           are " sims�� or small scale BattleTech sk irm ishes fought over IRC
+and in the sense of the Quantum Bandits as a gaming group. In            between two or a few players.
+the first sense , they're a very important aspect of role-playing
+and writing the history of the Quantum Bandits. Our structure            MFQ: Anything involving the entire unit at once?
+gives everyone a point of reference for role-playing how their
+character fits into the Bandits and relates to everyone else.            Jaeger: Yes, but tlley' re less common because it is a lot more
+They also play a big part in who is responsible for what in our          involved to get twenty-some people together on something. We
+games. The commanders are really responsible for lead ing their          have a "Regimental Formation" about once a month on IRC,
+companies in combat, for example. The company commanders                 where we plan our activities, evaluate the past month, and rec-
+also have less glorious jobs, like picking what spare parts and          ognize outstanding achievements. The senior staff also meets
+ammo to take on a mission.                                               on a week ly basis for more administrative matters. At both
+                                                                         meetings, we end them by adjourning to the Regimental Tavern
+MFQ: Int eresting. How do those pos itions relate to the real -world     to shoot the bull. These meetings he lp keep us feeling like a
+Quantum Bandits?                                                         un it and give us a chance to get to know eacll other.
+
+Jaeger: The command structure is an efficient means to keep              MFQ: What about actual games with the who le unit?
+the unit moving forward. Most volunteer organizations are pretty
+disorganized and rely on a handful of folks to do most of the            Jaeger: We try to hold a large-sca le game invo lving the entire
+work. Not in the Quantum Bandits. In the Bandits, the senior             Regiment , or at least most of it. about every three or four
+officers do the higher-level plann ing-they write the rules by           months. These games are carefully recorded and become a part
+which we are run , coordinate everyone's efforts, and keep every-        of the " historical"" information on the Quantum Bandits in the
+one motivated . The junior officers and the enlisted personnel           BattleTech universe.
+take care of the details , like choosing 'Mechs for t heir units ,
+and working on their Companyis own .web pages. Information is                   In the past , we've played some play-by-E-mail games and
+also easier to distribute through this chain of command .                post-by-turn games on our message forum. Tiley get tedious
+                                                                         after a while when it takes weeks to finisll a fight , so we try to
+MFQ: Sounds complicated. Does it really work?                            stick wi t h IRC games or more freeform role -playing on the
+                                                                         forums . In our role-playing on the forum , we try to concentrate
+
+                                                                      8
+
+
+on player decisions, storytelling, and keeping the action moving.        MFQ: If our readers are interesting in checking out t he Quantu m
+These things are more important than the details.                        Bandits, how would they go about finding out more information?
+                                                                         Are you accepting applications?
+MFQ: Sounds interesting. What was the most unusual thing
+you've ever done with the Quantum Bandits?                               Jaeger: Our web page address is http:/ j www .ida.netjbizjice-
+                                                                         manj index. htm. The page contains a wealth of inform ation on
+Jaeger: I once game-mastered a re ally fun training battle               the QB. We welcome all MechForce members to stop by and
+between our 2nd and 3rd Battalions on IRC. We used a system              check us out, even if they're not interested in joining.
+loosely based on BattleForce, with each player commanding a              Applications can be directed to me at JaegerQB@aol.com or to
+lance of their battalion. To add realism and an element of the           our Executive Officer, lceman@ida .net.
+chaos, I ran it as a double-blind game, and kept it moving as
+fast as possible . Players were forced to make decisions rapidly,
+often based on what turned out to be incomplete knowledge.
+The result was phenomenal. It ended up as a six-hour slugfest
+lasting into the wee hours of the morning. But it was great fun
+and everyone learned a lot about the importance of good recon-
+naissance, communications, and maintaining a reserve . It was
+also a great morale booster for t he units involved .
+
+MFQ: Sounds li ke it! So , what does t he future hold for t he
+Quantum Bandits? Any more big games coming up?
+
+Jaeger: Well , we are a little bit behind the FASA time line, and
+we want to get caught up. The Regiment is about to participate
+in Operation Bulldog. Welve been assigned a role in t he attack
+on Hanover, and itls going to make for the largest game we have
+ever had . It wi ll be a com plex, integrated campaign , using
+MechWarrior, BattleSpace, BattleForce 2, and BattleTech. We
+are going to use E-mail and the message forums to determine
+t he big picture, and then when units actually get into action, we
+are goi ng to game it out on IRC.
+
+MFQ: Any pl ans for more submiss ions to MFQ?
+
+Jaeger: We've got a few projects in the works, and a few already
+submitted. In the past, we found a lot of our material was too
+long for t he MFQ format or required knowledge of the QB to be
+meaningful , so we had a hard time shoehorning our work into
+submissions. Most of these pieces have been posted on our
+web page or pri nted in our own newsletter instead. I think we've
+learned the best way to write fo r MFQ is to write for MFQ, not t o
+t ake what you've already written and adapt it. So, expect to see
+more f rom us.
+
+MFQ: Can you offer any other advice for other online chapters?
+
+Jaeger: Certain ly. The most important thing I wou ld say is to
+keep in touch with each other. Plan activities on a regul ar basis .
+As with any organization , if you' re not communicating or meeting
+to do something fun regularly, interest can die very quickly.
+That's especially true on the Internet .
+
+      The best sort of games to run are ones that include both
+bulletin-board type segments and "live" games over a chat sys-
+tem. The bul letin board segments keep everyone involved and
+interest ed between games in planning and rol e-playing, while
+the speed of "live" games is much more satisfying to players
+than slow turn-by-turn games.
+
+       Most of all , just remember that it is supposed to be fun for
+everybody. Get �into t he role-pl aying, an d be sure to spread
+around the recognition- everyone likes to be the hero.
+
+                                                                      9
+
+
+ORIGINS AND GEN CON
+
+      The Origins convention went well for FASA. We released           on the ;;econd turn! Needless to say , it did not go well from
+both the BattleTech Field Manual: ComStar and Wings Over               there, but Dave was a very gracious winner. And of course, as
+Manhattan (for Crimson Skies). We also ran the tra'ditional            always, many other games were run by non-FASA-affiliated
+BattleTech Open, which had 50 participants. This was the first         groups-thanks to all those unsung heroes!
+year that we allowed vehicles to be used in the Open. Not only
+did many people avail themselves of this opportunity, the winner             With the new tournament rules, we saw both vehicles and
+of the Open used a vehicle in every round!                             some unusual 'Mechs. For me, the highlights were two
+                                                                       Gunslinger games , where a Bishamon and Ti Ts'ang both defeat-
+      Gen Con is the "grandaddy" of gaming conventions and this        ed a Wraith! It's always good to see some of the more unknown
+year it lived up to its title. We released VOR: The Maelstrom, a       ' Mechs do well against the classics.
+new sci-fi table-top miniatures game , Shadowrun Quick-Start
+Rules and MechWarrior, Third Edition. With all this, we ran more             In the end, whether it was the air conditioning, the players
+demo games at our booth then any previous year in FASA's his-          or the JUdges-most likely a good combination of all three-the
+tory: BattleTech; MechWarrior, Third Edition; Shadowrun;               tournaments ran more smoothly than any previous time I can
+Crimson Skies and VOR: The Maelstrom. Of course, this                  remember. I would personally like to thank the judges of the
+required us to build another terrain table-a river valley-to           FASA BattleTech tournaments-Christoffer Trossen, Christopher
+demo BattleTech; the Factory demo table was used to demo               Smith, Brian Gruber, Dan " Flake " Grendel!, Rich Cencarik and
+MechWarrior. In addition , people got their first look at the          Andrew Bethke-as well as all the players. Thanks for making
+Palisades BattleTech collectible toys-which will be on sale by         this my best Gen Con yet. Hope to see you all next year!
+Christmas-and Armorcast's resin Mad Cat (Timber Wolf)-
+already on sale-and the prototype of the Vulture (Mad Dog).            Randall N. Bills
+And to top it off, for the first time since 1992, we had a new         Precentor Martial
+backdrop: several crimson-coated growlers-huge beasts from
+the VOR game-loping towards the viewer with outstretched                   GEN CON
+claws. Needless to say, with the backdrop measuring 25 x 50                TOURNAMENT WINNERS
+feet, this left an indelible impression on every attendee.
+                                                                           BattleTech Open
+      Of course, you can 't talk about Gen Con, without mention-           1st Place: Stephan Watts
+ing the tournaments. As many of you know, last year the minia-             2nd Place: Jesse Stockwell
+tures were located in what most players described as "The                  3rd Place: Alan Gopin
+Hole." Located in the basement of one of the arenas, it was
+small, hot and very loud. However, this year the miniatures were           Gunslinger
+given the entire floor of Bruce Hall, where there was plenty of
+room and a lot of air conditioning-! actually found myself                 Scott Hopkins
+chilled several times. And next year, we hear that the miniatures
+area might actually be included in the main hall! Imagine that!            Trial of Bloodright
+
+      As for how many, what was run and so on, here we go. The             Frank Crull
+BattleTech Open had 56 participants and the Grand Melee had
+20. As usual, both the Gunslinger and Trial of Bloodright tourna-          MechForce Challenge
+ments filled their 32 slots, and this year we also ran 2 ToyTech
+games-in p1�evious years the first game had filled quickly, leav-          Dave Low
+ing a number of people unable to play. The fourth annual
+MechForce Challenge also took place, with Dave Low winning                 ToyTech
+the right to: face Bryan. Bryan's "big blue dice" failed him,              1st Game: Holly Locurito
+though, as Dave chopped the head off of Bryan's Grasshopper                2nd Game: Michael Dingeldey
+
+                                                                   10
+
+
+                                                               ORIGINS
+                                                               BATTLETECH
+                                                               OPEN
+                                                               WINNERS
+
+                                                               From left to right:
+                                                               Third Place:
+
+                                                                     Brent Jacobs
+                                                               First Place:
+
+                                                                     AI Dos Santos
+                                                               Second Place:
+
+                                                                     Dave Low
+                                                                     Bryan Nystul
+
+GEN CON BATTLETECH OPEN WINNERS                                GUNSLINGER WINNER
+              From left to right: First Place: Stephan Watts,                 Scott Hopkins
+              Second Place: Jesse Stockwell (not shown) ,
+               Third Place: Alan Gopin, with Bryan Nystul.
+
+                                            11
+
+
+FASA GEN CON BOOTH AND GROWLER BACKDROP
+
+FASA TOURNAMENT TROPHIES                 FRED, THE ELEMENTAL
+
+                                  12
+
+
+STAR DOGS
+
+UNCOVERING INTRIGUE ON KHALTEN                                                    Pete loved his dogs, as on ly a sensitive individual who'd
+                                                                            known battle training without amenities of family or pets cou ld.
+by Janet Pack                                                               And within the sanctuary of his heart he knew they loved him in
+                                                                            return. That knowledge was his soul's treasure , a jewel gleam-
+      " Hell dogs, Mama! "                                                  ing with in an otherwise harsh life.
+      Pete Rekion's dark eyes leapt from the placid view of his
+five hulking associates' backs to the source of the scream. The                   Peace Keeper Kulshaw had reared his own pups since their
+boy stood outside a shelter made from pieces of broken stee lex             weaning, and cla im ed his dogs would soon savage or kill him.
+stolen from t he recycle pile behind one section of the nearby              Severit had been crippled by two of his: Damian , the Vo ice of
+'Mech factory. The child's fist now stuffed his mouth, muffling             the Zaling-Doremy ruler brats, had forcib ly retired him from trav-
+his terrified mewling.                                                      eli ng as unfit for the job. Severit now limped through tile boring
+      "Nah, yo ungling, these ' re star dogs," Rekion grated in a           regimen in the Kennels at the capita l city Lu rcy where young
+voice that the twenty-nine other Peace Keepers on the continent             Garimbul TarJun , Selvernong, and Kaxia breeding bitches
+of Lurthiol li kened to the rasp of sliding a charge cartridge into a       brought higher prices than any Peace Keeper claimed for a life-
+blaster. He wanted to say more to comfort the child, but as                 time's work.
+usual the words faltered and died .
+      The Ga rimbul Tarjun canines, ears pricked toward the boy ,                 Any of the breeds could be devious and mean. Rekion fig-
+dug their thick paws against the pocked, cracked service road               ured himself lucky. Hi s Garimbuls were intelligent, even some-
+that lanced from the factory through the forcefield gate, crossed           what thoughtful , with an unusual curiou s streak that made them
+a redolent bog locals called a stream , then bisected the fungus-           poke their muzzles into every avai lab le cranny and investigate
+like slum where the boy stood. It term inated further on at the             every stone they passed. As far as he was concerned, his
+tiny shuttleport where the few supp li es needed by the factory             friends were a cut above the norm.
+were flown in.
+       Five sets of massive shoulders and hindquarters prepared                   That his dogs didn't abuse him or each other gave Pete
+to drive the dogs toward the intriguing sound in a rush that                peculiar standing among the other Keepers . During the few
+threatened to drag their Keeper along despite his muscled bulk.             weeks of each year he made his required sojourn at the Royal
+The boy wailed louder, volume increased by the regard of the                Kennels for updates and retraining , he tried to ignore whispers
+pairs of large , intent eyes. The Garimbuls whined chorus to his            and taunts about himself and his inquisitive companions. That
+screech. Pete touc hed each tether one by one and spoke softly,             was difficu lt for him. Peace Keepers were supposed to be steel-
+controlling and calming.                                                    hard , quick to anger, and im mune to banal emotions like curiosi-
+       "Quiet there. hush, back now , there's no threat , " he              ty, love, and hurt. They form ed the backbone of the Royal's
+crooned to his quadruped friends. Seeing the beast's ears flick             ground security forces, rootin g out crim ina ls and delivering them
+backward in response to his rough tones always caused a stir of             to puppet courts spaced around Lu rthiol for the inevitable swift
+wonder in his mind . Despite not hand-raising a single pup in this          justice of the death penalty . The Za ling-Doremy regime tolerated
+bunch, his quintet all liked and respected him. It showed in their          no pleas for mercy.
+attitudes, in their behavior. This alone caused the other Peace
+Keepers puzzlement and some jealousy.                                              Pete wrinkled his broad copper-hued brow. He himself pos-
+       After not quite making the final cut as a Mech Warrior,              sessed cu riosity and affection like th e animals surrounding him.
+Rekion had been assigned to his home world of Khalten, where                Perhaps he was different from other Keepers, just as his dogs
+the Wolf Clan governed the continent ca ll ed Caluny and the                exhibited traits slightly different from others of their breed. He
+Zaling-Doremy Dynasty ran the other , named Lurthiol. Because               put that thought away to wo rry at another time- his dogs were
+of his combat t rain ing and his affinity for animals, Pete had             still restive and demanded his attention.
+been assigned to the Peace Keepers, a security unit made up of
+men like himself from Caluny who were �' loaned" semi-perma-                       "Quiet, Valis. Hush, Zeth and Quinty, " he muttered . "We're
+nently to the royal siblings in return for the rights to build three        just supposed to pass through th is place. Make an impres-
+factories near natural resources in Lurthiol.                               sion." He sm il ed gr imly, an ugly expression matc hin g his
+       After assignment, Rekio n had taken the time to walk the             cracked vo ice. " You know, the usual intimidation procedure. I'll
+kennels again and again searching for young animals with a cer-             have to report these shelters. Probably built last night, and no
+tain tilt to their heads, a peculiar curious expression, just that          one ' s had time to do anything about them yet ."
+lift to their ears. He didn't understand why he needed dogs with
+those traits, still wasn't certain why he had in sisted on them .                  Such slums sprang up between one eyeblink and the next
+But he was very satisfied with his associates: each dog from a              on access road s to factories, outside town boundaries, any-
+different litter, eac h dog dissimilar in coloration. Of all the Peace      where dispossessed people cou ld bring attention to their plight.
+Keepers now working in Lurthiol, he and his cadre formed the                Those injured on the job , fired , or accused of various infractions
+only true team .                                                            constantly wandered the country if they were able; others died
+                                                                            of starvation , disease or often both. Rekion hated this part of
+                                                                            his job. He reported the slums to the Royal Beautification
+                                                                            Project. The ir thugs moved in with 'dozers and bl asters, eradi-
+                                                                            cating life forms within a given perimeter as well as the tempo-
+                                                                            rary settlement itse lf.
+
+                                                                        13
+
+
+      He tugged stee l-gray Quinty back into line by his leash and           the thi ck leads. With a grunt of satisfaction , the ferocious-look-
+receive d a snort of protest. Pete and his Garimbul Tarjuns con-             ing Garim bul faced fo rward again, content now to pace bes ide
+tinued down the road, all inhab it ants of the slum except th e              his companions.
+youngster having gaped and fled.
+                                                                                   Th e Keeper nodded . The animals surround ing him would
+      " My boy!" the mother shrill ed, darting from the shelter, an          assist if he served in a war against l.urthiol's rulers . He relish ed
+ill-fitting factory uniform flapping about her bony frame. "Those            a vision of his dogs running down and dis patching the deposed
+dogs eat child ren !" The unhealthy-looking fern ale snatched th e           royalty. A f itti ng end to a dynasty of brother and sister who con-
+child inside, halting his howl. Rekion caught the gli nt of her fear-        sidered the continent th ei r toy, never kept their contracts , and
+ful eyes peering at hirn from a crack. He spa red her a look. Th e           treated the Wolf Clan wors e than the gilt and embroi d ered
+eyes van ished.                                                              footrests beneath their thrones .
+
+      The Peace Keepe r hid a brittle smi le. Tho ugh he owned a                   " Hey , Sanzen!" Rekio n tried to correct a dog pulling to one
+fearsome titl e and co ul d paralyze most Lu rthio lans with a scowl ,       side. "C orne on! " The anima l insisted , his rust-co lored head hid-
+he was little more to the Zaling- Doremy rulers than an ugly dog             de n behind th e slum's centra l woodpile , long thick tail held in a
+himself. Much of his and his can ines' savage reputation was                 taut curl quivering with curiosity . He growled , then wh ined and
+rumor created by thei r Information Commi ss ion mainly to incite            set his feet, pulling the others out of lin e .
+fear. The thought made him spit forcibly between the space in
+his upper fro nt teeth. It splattered against another ramshackl e                   "What?" Pete leaned forward as he rounded the stacked
+shelte r and dripped into the recentl y-disturbed dirt bene ath. He          wood and jerked back in surprise. "What 're .. . uh . . " As
+did n't want to be respons ible for the deat hs of the poo ~ people          usual , words atrop hied before he cou ld spea k them .
+in the slum.
+                                                                                   Un afraid , a pretty gold-and-cream woma n of about his own
+       " Damn ed Zaling-Do remy s, " he cursed , hoping he wou ldn 't        age regarded th e dog, then him. "Is it all right to give him a
+have to pay later in some manner for tak ing the ru lers ' names in          scratch?" she asked.
+va in. Stories of such always made their way back to the ca pitol
+of Lurcy. Punishments we re meted from there too, sometimes                        Re kion stared . She knew enough about worki ng dogs to ask
+years later, long after he who uttered the curse had fo rgotten.             permission' He cocked an ear tow ard his four- legged associ-
+" Earthquakes and storms on their House ."                                   ates. Their growls were short and in the upper register, givi ng
+                                                                             him only warning of a strange r. His dogs fe lt no threat from th is
+       He wo uld like to meet some of the people who ran f rom               wo man and obviously wante d her attentio n.
+hirn , tell them that his dogs were nosy instead of bloodthirsty.
+But he didn ' t know how to qu e ll people's fri gh t. He'd been                    "Uil , ye ah. Sure. All ri gllt. Be ge ntle , dogs. " He loosened
+taught only fighting as a boy, and the ca re of dogs since failing           his hold on their leads.
+the selection process for MechWarrio rs fi ve years ago when he
+turn ed ninetee n . Pete Rekion had little kn ow ledge of the words                She reached lo ng fi nge rs towa rd Sanzen and sc rubbed his
+that might ease fear from th ose who f led from th e sight of him            chin. Th e animal sighed with pleasure and closed his eye s as
+and his canines.                                                             the rest of t he dogs crowded arou nd her. Seated on th e ground
+                                                                             and le aning against the woodpile, she laughed softly with delight
+       Another thought thinned and lifted hi s lips , an expression          while trying to sllare ll er attenti on between five monsters.
+much like a snarl. He'd gleaned t idb its of inte rest in rebe llion
+from careful conversations with otller Keepers as they passed                      Six including himself, Pete thought .
+on t heir ro utes. Somed ay soon whe n a leader th ey could trust                   "We ll rnet, " t he female gave an old-fashioned greet ing that
+surfaced , they'd overthrow the spoiled Za ling-Doremy in favor of           slid naturally f rom her tongue. Her laugh reminded the Keeper
+the Wolf Clan. Th e Peace Keepers might even st art th e battl e             of a scintillating wate rfall spangled by a rainbow he'd seen once
+th emselves . After all , they knew intimate ly what laye rs of securi-      on Caluny duri ng t raining in th e mountains . "Always wanted a
+ty the rulers kept wra pped around t ll emselves-Keepers had                 big dog. Yo u' ve got five of them." She lifted sky-eyes to his,
+des igned those protect ive tiers , and constantly tested th em and          lean ing her head against Val is ' s fla nk and gaz ing directly at a
+the fighters picked for the position s .                                     man few dared to view. " If I had just one th is big, then I could
+                                                                             maybe ride in a cart . Ca n't afford a scooter right now. "
+       For an instant Re kion visualized himself as the leader of                   He tore his eyes from her unusuall y open face, a rare thing
+the insurrectio n, lle and his hounds giving guidance and co urage           in Lurthiol, and glanced down the rest of her body. A well-worn
+t o others in the fray against th e grasping rul ers. The n the big          coverall, probably discarded by so meone at t he factory, bagged
+man shook his head. True , lle was th e only Keeper on speaking              over most of her thi n figure. Deform ed fe et and ankles were
+terms with most of the others, but that gave him neith e r the               bare. Rekion looked at t he near-shapeless lumps with the eye of
+abi lity nor th e li cense to cons ider himsel f their com mander . He       a warrio r trained t o assess battle injuries : crushed bones that
+didn't want the position anyway: t hose who changed thin gs had              hadn 't had th e benefit of medica l expertise. Likely nothing had
+to make un co mfortable dec isions, and got head aches from ten-             been done except wrap ping them in cloth. His gut lu rche d when
+sions no one person was meant to bear . He'd seen that happen                he thought about the pain she 'd had to endure.
+often enough to Tanglear in Lurcy. Head of the Za li ng-Doremy                      And here she sat among feared Garimbul Tarju ns talking to
+security forc e, form erl y the Coordinator of Peace Keepers , tllat         a Peace Keeper, smiling and speaki ng as though he we re a fe l-
+man always seemed to be on the verge of an im plosion.                       low factory worker she 'd known for months. Pete felt his usua l
+                                                                             ret icence buckl e under her dis arming wa rmth and dign ity.
+       Val is pulled his leash and stopped, head t urned to loo k                   "Yo u're not afraid. " It was a statement rather th an a ques-
+b ack over one sho uld er. Pet e met the do g's li qui d eyes.               tion.
+Understand ing passed between them. Th e anim al had needed                         She shoo k her bright head. "Not of your group. Other dogs
+direct contact with his ma ste r rather th an finger twitch es along         and Keepers wou ld be a... a different matter."
+                                                                                    "You know us? "
+
+                                                                         14
+
+
+      "By reputation." She looked s ideways at him . "And an                  " Happen here?" He nodded toward the ' Mech factory, think-
+unusually good reputation it is, considering the others."               ing that her supervisor had screwed up badly not to give t his
+                                                                        woman even minimum treatment after such trauma.
+      "Your feet. Industrial accident?" he asked, then flogged his
+mind f or being so blunt about a poss ibly sensit ive subject .               "No. At the Lurthio l arm s factory." She frowned but he r
+"Sorry."                                                                eyes sparkled, allowing him the see the beginnings of many
+                                                                        secrets. "Bet you didn 't know about that."
+      She nodded, affected by the quest ion but conquering her
+qualms. "Yeah. Little more than a year ago."
+
+                                                                    15
+
+
+      Rekion shook his head slowly, feeling stunned as if he 'd                     " I've been lucky," she continued . "A person associated with
+run head-on into a steelex wall. He 'd been sweetly and properly             a group who wa nts to depose the royal brats found out where I
+set up. By whom he didn't yet know, but that name or names                   was , and allowed me to join. " The woman took another smaller
+wou ld come if he was patient. His curiosity howled after more               bite, then carefu lly wrapped the remainder of the rations for
+information .                                                                later. She tucked it in her left sleeve pocket, the one wit hout a
+                                                                             hole. " My information , if taken to the right peo ple, will start a
+      "We could talk in my truck ," th e Peace Keeper said quietly,          war. I' m important now. I have been eating a little when the
+watching as she scratched his dogs. Bauri stepped in her lap,                group fi nds throwaways or is smuggled some excess , but no
+and she laughed again, hugging the barre l ribcage fu rred with              unwanted person in Lurthiol eats regu larly."
+brown and amber. The dog turned and slapped a soggy kiss on
+her ear.                                                                            "Do you know of a grave around here wit h a woman's body
+                                                                             about your size?" Pete's mind whirl ed with plans. If he could
+      " Right here is better." Fendi ng the insistent animals off            just get her or her information to Maquis, t he head of Wolf Cl an
+with her hands, t he woman declined her head toward the facto-               in Ca luny. That would mobilize t hem, give the Clan an advan-
+ry. " Eyes and ears belonging to security in there are likely from           tage . He and his Ga rimbu ls wou ld be the first team in line to vol�
+Caluny." She squinted up at him . " I trust them more t han                  unt eer, bringi ng war and hopefully an end t o t he Zaling-Doremy
+Lurthiolans . And I think you understand why."                               Dynasty.
+
+      " I do, " he agreed , beginn ing to get an inkling of the im port            The woman 's eyes widened into hi s, th en she followed his
+of th is matter. "The .dogs are confusing the scene ."                       reasoning and re laxed. " You want a McGuffin from the body
+                                                                             hill s . Yes, there are several. "
+      " Good, you're a quick study. I figured you'd be, told the oth-
+ers so . Those leads will be a t angle when we fini sh. Loo~ stern,                 "Anything closer to the shuttleport?"
+as if you' re collecting d ata about my injurie s. " She duc ked                    "Sure. I'll show you-"
+Zeth 's whi pping black t ail and took a moment to gather her                       Re kion stopped her with a gesture, called his dogs to heel,
+thoughts.                                                                    and began untangling their leads . Reluctantly the can in es
+                                                                             padded away from the woman ' s unstinting attention as the
+       " I used to work for the Za ling-Doremy sibs," she st ated flat-      Peace Keeper lowered his voice. " I'm going to carry. you to my
+ly. Rekion could hardly hear her over the activity of his dogs. " In         vehicle . Act like you're growing weaker, but remember to tell me
+the Info rm ation Commission ."                                              where t hat grave is. I'll dig up a woman , then bury her remains
+                                                                             instead of yours when you 'die .� There 's a storm front that' ll be
+      He winced . "Known as propaganda anywhere else ."                      here in a few hours and should hide the evidence. You can ride
+       "Tru e. Leave it t o those royal pains to come up with an             in Zeth's travel crate with a blanket over it in the back of the
+unassumi ng euphemism for a misinformation service. I worked                 truck unt il we can get your info rmation and return to the shuttle-
+there for a couple of years and loved it. At the tim e, I loved the          port. I've got fri ends there who' ll help us get to Ca luny. The
+Royals, too. Then I got too close to some deta il s they didn't              crate' II be cramped, but it's the best I can do. "
+want anyone except a chosen few to see . Like how t hey were                        She nodded. " I've had experience hiding in small places. "
+setting up a secret underground ammunition plant with t he even-                    "You 're a brave woman ." Pete couldn't believe he said that.
+tu al goal of decimating the Wolf Clan and taking over Caluny for            The words had leapt from his mouth before he realized he 'd
+themselves . The old Manifest Destiny excuse ."                              said them aloud .
+       "Can you prove this?" Pete felt as though a portable can-                    " I'm on ly doing wh at�s necessary." The suns hi ne of her
+non had gone off close t o his ears. They rang, and he wasn 't               smile warmed him , even as clouds massed above. " You ' re the
+certain of what he 'd just heard.                                            brave one, and your dogs, too. " Sanzen stretched his neck from
+       "Of course. I kept copies . They're in a safe place ... sever-        behind his mast er and gave her hand a slurp that soaked th e
+al safe places. Just in case." She moved one foot beyond                     cuff of her coverall. "The information is-"
+Quinty's questing nose and winced . "But it cost me my feet. I                      "No. Tell me only what you have to, just in case. " He squat-
+was betrayed when a friend found out what I'd done and report-               ted, gathering the woman against his chest. She fe lt no heavier
+ed me. When the Roya l rascals found out what I knew, th ey                  th an the light hand cannon he'd once trained with . Her bones
+threw me into the work force the re as an ammunition packer.                 lay sharp against his arm. her head felt feather-light against his
+The accident was staged , I'm certain. After that, I was 'retired ,'         shoulder. "Just point me in the right direction. "
+thrown out, and left to starve."                                                    She laughed quietly. "South for now. We chose well , we out-
+       "And you are. St arving, I mean. " Pete f ished a ration bar          casts did. Not only a brave man, but a wise one, too. There is
+from the pocket of hi s dark gray j acket, held it out to her. "This         one th ing you might like to know before we go any farther. "
+isn't much, but th ey're not bad. "                                                 Pete started walking toward his veh icle with the woman in
+      The wom an sucked in a deep controll ing breath of air laden           his arms and the huge dogs pacing ahead, feeling more excited
+with the scents of mud and rot and th e dogs� humid panting. " If            and fu lfill ed than he had since he'd tested to beco m e a
+it doesn 't short your own ration ."                                         MechWarrior. The right future was f inally beginning fo r him and
+       " I've got more in the truck. Water, too ."                           his best friends . "What 's th at?"
+       "Thank you ." She took th e bar. Rekion watched her hands                    "My name's Tirylli a," she whi spered. "Tiry for short. "
+shake as she tore off the wrappi ng and bit off a chunk of food.
+Her f ace. turn ed toward t he s un in ecsta sy as s he chewed.
+" Better th an fa ll is meat baked in brandy. " She took her tim e
+swallowin g, making t he food last as long as poss ible. Pete
+hoped he looked patient.
+
+                                                                         18
+
+
+THE HIDDEN WARS
+
+Clockwise st arting bottom center: Scott Johnson, Randall Bills, Rob Feehan, Jeff Morgan, Bryan Nystul ,  THE SUCCESSION
+                                               Christopher Smith and Rich Cencarik                        WARS
+
+                (Not shown: Christoffer Trossen taking picture, Rick Remer and Theodore Penn).                  As gray traces of dawn t inged the
+                                                                                                          eastern sky, 5 players-m en of
+BRYAN AND RANDALL                                                                                         BattleTech-emerge from the building's
+ACTUALLY PLAY GAMES!                                                                                      shadow. Such was the state of affairs at
+by Randall N. Bil ls                                                                                      6:30 am on August 8th, as Bryan, Steve,
+                                                                                                          Flake, Troy and I finish ed up an almost 7
+                                                                                                          hour game of The Succession Wars.
+                                                                                                          Though f inal victory was not achieved,
+                                                                                                          House Li ao had showed its usual
+                                                                                                          propensity for devilish cunning, allowing
+                                                                                                          Houses Steiner and Marik t o capt ure
+                                                                                                          each other's capitals, while Houses
+                                                                                                          Kurita and Davion battered each other
+                                                                                                          senseless, before making its move. At
+                                                                                                          6:30 AM , it was pretty obv ious that
+                                                                                                          unless the f ates were kind, House Liao
+                                                                                                          would be victorious. For Bryan and I, it
+                                                                                                          was deja vu, as we had first met in
+                                                                                                          Arizona at the Hexacon game convention
+                                                                                                          du rin g t he s ummer of '95 and had
+                                                                                                          played an al l night Succession Wars vari-
+                                                                                                          ant that I had created. It was a great
+                                                                                                          game , and something that none of the
+                                                                                                          players had done in years, but I doubt it
+                                                                                                          will occur again for at least anot her four!
+
+BATTLETECH                                    Clockwise starting bottom center: Randall "Precentor Martial" Bills, Stevebob Pitcher,
+      On Saturday, July 3 rd , following the           Troy "Trashborn " Allen, Dan "Flake" Grendel! and Bryan "Primus" Nystul
+                                                                           (Christoffer "Bones" Trossen taking picture).
+completion of the BattleTech Open at the
+Origins convention in Columbus OH, 10
+players- including Bryan and !-ensconced
+ourselves in a large hotel su ite around
+11:00 PM. After some discussion, the
+teams were organized and 2 Stars of
+' Mechs clashed across 4 mapsheets. Early
+on, Team 1-Bryan, Randal l, Jeff, Chris
+and Chris-had incredible luck, as we
+chose our first DL (Designated Locust) for
+concentrated fire and landed most of the
+Star's firepower on the CT of the
+Stormcrow E. Needless to say, Theodore's
+' Mech fell quickly. In t he cou rse of t he
+game, however, Team 2- Scott, Rob ,
+Theodore, Rich and Rick-made a good
+comeback and it was a brutal fight to the
+end. But when the dust settled, Team 1
+walked away with 2 'Mechs still functional.
+It was one of t he most enjoyable BT games
+I have played in recent memory and I hope
+to have a repeat next year. Thanks guys!
+
+                                              17
+
+
+NE\NS FLASH ...
+
+FASA CLASHES WITH BATTLEFORCE IRC                                         hole in its center torso, and metal was fragged in a few other
+                                                                          locations, including its head.
+by Warner Doles
+                                                                                 In retaliation , the Cobra and BlackJack fired on the Orion,
+      Tempest Stryker here , senior reporter for ComStar's News           but missed and wasted their ammunition. The Nightstar and
+& Record for the BattleForce News Reporting Bureau.                       Albatross opened up on their targets-the Nightstar on the
+                                                                          Cobra, and the Albatross on the Blackjack. Both scored some
+       I recently witnessed a battle between the elite warriors of        hits, but nothing that would drop their enemies.
+FASA 's assault team and the BattleForce IRC Strike Force. It
+was waged on the obscure planet of Styk in the Chaos March                       Meanwhile, on the right flank of the mercenaries' line the
+and was JOined at 19:00 hours Saturday and bitterly fought until          Wraith and the Men Shen were engaging the Scarabus and the
+the early morning hours on Sunday.                                        Helios .
+
+       This is how the clash progressed.                                        The Helios opened fire from about six hundred meters on
+       FASA's defending force s were elements of the ComGuards            the Men Shen , but to no avail. At the same time , the Scarabus
+and St. lves Compact militaries . They were up against a newly-           moved to attack the Men Shen with support from the wou nded
+formed mercenary unit called Stryker's Strike Fo rce under con-           Bishamon and the He lios . After some maneuvering from both
+tract from the Capellan Confederation.                                    sides, �neither could gain the advantage, and both exchanged
+       After making a high run from the jump point, the Union             fire causing minimum damage.
+Class DropShip Bull Run, carrying the Strike Force, made planet
+fa ll about 18:45. The mercenaries rushed out of the ' Mech bays                 Using their heavy units , the mercenaries moved forward,
+looking for targets of opportunity. This team consisted of a              shortening their battle lin e and drawing the defenders into the
+mixed force of BattleMechs. Alpha Lance consisted of an ON1-              open . At the same time, they posi t ioned their left wing up and
+1M Orion, NSR-FC Nightstar, WLF-2 Wolfhound, and a TR-1                   forced the defender's lighter units to move to the right of the
+Wraith. Bravo Lance consisted of a VTR-9B Victor , TR-1 Wraith,           Strike Force . Only the Raptor and Cobra stayed their ground.
+MS1-0C Men Shen, and an ALB-3U Albatross.
+       As they entered the valley of Salwain, the combatants                     The Strike Force engaged, forcing the defenders to either
+maneuvered into position. Arrayed across from the mercenaries             move or be destroyed.
+were some old 'Mechs that had been upgraded , and a few that
+were right off the assembly line. Lance Able cons isted of an                   The Wraith and Wolfhound, supported by the Nightstar, jock-
+AWS-9Q Awesome, BTZ-3F Blitzkrieg, CBR-02 Cobra, and a SCB-               eyed to the northeast in an attempt to cut off the Cobra and
+9T Scarabus. Lance Baker was made up of a HEL-30 Helios ,                 Raptor. And once the mercenary forces closed, the fireworks
+BJ2-0F Blackjack, RTX-OF Raptor, and a BSN-3K Bishamon.                   began.
+       The mercenaries came in from the south, formed a line,
+and advanced as one-having placed their heavy and assault                        The Cobra turned its fangs toward the Wolfhound, with sup-
+'Mechs in the middle and their light and medium ' Mechs on the            port from the Raptor and the Blitzkrieg that had come across the
+wings.                                                                    field to stop their forces from being cut off. The Wolfhound had
+       The FASA forces held the northern part of the field , hugging      suffered horrendous fire, but had survived only on luck and the
+the mountains and placing two 'Mechs-the Cobra and the                    determination of its pilot.
+Awesome-at the ir highest peaks for fire support. Then they
+deployed most of their forces behind the mountains for cover,                    The Wraith and Nightstar attacked the Cobra, causing minor
+and sent out the Raptor and Bishamon to scout out the                     damage and making the pilot rea lize there were other targets
+approaching mercenaries.                                                  out there. Meanwhile , the Wolfhound returned fire as it was
+       Seeing what the defenders were planning, the mercenaries           being ventilated by the Blitzkrieg.
+executed a left oblique maneuver, having the Men Shen , Wraith,
+and Victor anchor the right flank of the force. The Wraith and                   The right flank of the Strike Force was turning into a stale-
+Wolfhound of Alpha Lance moved up on the left to within range             mate until the Men Shen moved up to assault the Scarabus and
+of the enemy and began receiving fire from the Cobra perched              burned nearly a ton of armor from it. Then the Awesome
+on the peak about six hundred meters away. The Wolfhound was              unloaded on the Men Sh<On from its lofty perch.
+also struck, receiving minor damage. In the cente r of the line,
+the Orion, Nightstar, and Albatross occupied a small cluster of                  Amid the smoke and fire , the Wraith trundled back to allow
+hills, with the Orion on the highest ground.                              the Men Shen to withdraw to a more defensible position. And
+       The Orion soon had range on the Bishamon that had begun            the Scarabus moved in to take advantage of what it thought was
+scouting for the heavier units hanging back. The Orion opened             a wounded 'Mecll. It caught a fusillade of hate from the Wraith
+fired and scored two solid hits from its LRM 20 and LB-10X.               and the Men Shen for its trouble. The Scarabus had intended to
+After the smoke cleared, it was evident that the Bishamon had             use its axe on the Wraith-and though it did strike with the
+suffered some critical damage to its engine. There was a gaping           blade, the trouble it received for this action nearly cost its arm.
+
+                                                                                 It was becoming apparent that the battle would be won or
+                                                                          lost in the middle of the line . The Albatross had been assaulted
+                                                                          with combined fire from the He lios that had moved up to sup-
+                                                                          port the Blackjack and the woun ded Bishamon. The Albatross
+                                                                          faltered , but regained its feet and returned fire on the Blackjack,
+                                                                          unleashing its entire arsenal of long range weapons and nearly
+                                                                          destroying the Blackjack's gyro.
+
+                                                                                 The Strike Force pressed the defende rs using the we ight of
+                                                                          their 'Mechs, herding them into the northwest part of the val ley.
+
+                                                                      18
+
+
+The biggest clash came on the far right of t he mercenaries ' line.             Th e above battle was the first online combat waged by
+Th e Wraith and the Men Shen had caught th e Scarabus in a                FASA and Battl e Forc e, and it drew quite an Intern et crowd.
+murderous cross fire, and the Albat ross having maneuvered                Than ks to the following folks for participating:
+closer added its barrage to support the two embattled medium
+'Mec hs. The fi re was too muc h for t he Scarabus.                       Strikers Strike Force: Phil Benton, Chas Borne r, Cam ille Klein,
+                                                                          Dave Smith, Frank Tillm an, Orkin Man, Dere k Evans , Archer ,
+      The defende rs suffered maJor damage on two more of th eir          KaliYama, Paul Sjardijn, and Ben Brown.
+' Mechs, with some light damage on t he rest. The mercenaries
+sustained major damage on the Wo lfhound and th e Albatross-              FASA Force: Bryan Nystul, Chris " Bones, " Rand all Bills , Dan
+though neither ' Mechs were knocked out of action.                        " Fla ke" Grende l! , and Herb .
+
+      In the end, both sides withdrew-ne ither claim ing victory. It
+was this type of battle that was go ing on throughout the Chaos
+March since the spl it in the Federated Commonwealth.
+
+                                                                      19
+
+
+MV\111 TO MW3 CONVERSIONS
+
+      Guidelines for converting your MechWarrior", Second                  During the Fini sh ing Touches stage of the process , you may add
+Edition characters to MechWarrior, Third Edition                           additional Skills in excess of the usual li mits (with the
+                                                                           gamemaster's permission).
+      There are two ways to make MechWarrior, Third Edition
+(MW3) versions of your favorite MechWarrior, Second Edition                DIRECT CONVERSION
+(MWII ) characters. The best way is described in Using tile Life
+Path, while a less fun method (but perhaps quicker and more                      A less " organic " method than using the Life Path system is
+"accurate ") is to make a Direct Conversion. Regardless of the             to directly convert Attributes, Skills and so on from MWII terms
+system used, equipment is easy enough to convert . Simply use              to MW3 terms . Th e MW3 game system is significantly different
+the MW3 rules for the same equ ipment, rather than the MWII                from its predecessor. As such, an exacting mathematical con-
+rules. If there are no wles yet for a particular piece of gear, the        version between them is not possible. However, using the fol-
+gamemaster can base its abil iti es on a sim il ar item from the           lowing guidelines and the gamemaster's judgment, you can
+Equipment section (MW3 , pp. 129 to 157).                                  update your MWII characters to MW3 terms.
+
+      We assume that by this point you have already read the               AFFILIATION
+new Game Concepts and Character Creation rules (MW3 , pp. 13                     Every character in MW3 must choose an Affiliation. It
+to 61), so you should have a pretty good idea how the'new sys-
+tem works and know what the Attributes, Ski ll s and Traits repre-         should be a relatively simple matter to choose an appropriate
+sent. (If you haven't read that yet, go back and read it now; we ' ll      one for each character based on his background. Make a note
+wait.)                                                                     of any Bonus Traits or other factors related to the chosen
+                                                                           Affiliation (MW3 , pp. 26 to 32).
+      Gamemasters should note that this conversion material is
+intended to provide guidelines only, not hard-and-fast rules. The          ATTRIBUTES
+goal of converting your players' characters into the new game                    The range of normal human Attributes changed from 1 to 6
+should be to preserve their abi lities and flavor as they make the
+transition into the new editio n. Please feel free to alter these          in MWII to 1 to 9 in MW3. In addition, the number of Attributes
+guidelines as you see fit in order to accomplish these goals for           increased from five to nine , and there are no longer any
+your players.                                                              Characteristics.
+
+USING THE LIFE PATH                                                              First, find the MWII Attribute used as the source for the new
+                                                                           Attribute on the Attribute Equivalency Table (use the average of
+      The recommended way to bring your MWII characters into               RFL and ITN , rounded up, to find the source for Reflexes). Th en,
+the new edition is to use the MW3 system as it was intended,               cross-reference the MWII Attribute rating to find the MW3
+using the Life Path to create Attributes, Traits and Skills appro-         Attribute value on the Attribute Value Conversion Table. For
+priate to the character's background and previous gaming expe-             exceptions to this procedure, see the following two sections.
+rience.
+                                                                           ATTRIBUTE EQUIVALENCY TABLE
+       Starting with the appropriate Affiliation, run each character
+through the standard character generation system, with the fol-            MW3 Attribute         MWII Source
+lowing exceptions.
+                                                                           Strength                     BLD*
+PATH LIMITS
+       Unlike the usual starting character, you can continue to            Body                         BLD*
+
+choose Paths beyond the normal limit of eight in order to dupli-           De xterity                   RFL
+cate as closely as possible the character's actua l gaming expe-
+rience during MWII play. Continue to choose Paths that match               Reflexes              (RFL + ITN ) -o- 2
+the character's career until the gamemaster and player agree
+that the Life Path and ending age match (as closely as possible)           Intelligence                 LRN
+the character's history.
+                                                                           Willpower                    ITN
+       Note that the abilities gene rated in this way will replace
+advances gained through AP and Skill Point expenditure.                    Charisma                     CHA
+
+EVENTS                                                                     Edge                         *
+       Because an existing character has a pre-defined back-
+                                                                           Social Standing              *
+ground story, it doesn't make sense to generate Events random-
+ ly. Instead , the player may simply choose an appropriate Event           * See specia l rules
+for each Path (with the gamemaster's permission, of course ).
+                                                                           ATTRIBUTE VALUE CONVERSION TABLE
+TRAITS AND SKILLS
+       Using the Life Path may not grant the character all the             MWII Rating           MW3 Value
+
+Traits and Skills that he needs to match his abil iti es from MWII.              1                      2
+
+                                                                                 2                      3
+
+                                                                                 3                      5
+
+                                                                                 4                      6
+
+                                                                                 5                      7
+
+                                                                                 6                      8
+
+                                                                                 7                      9
+
+                                                                                 8                      10
+
+                                                                       20
+
+
+Strength and Body                                                             the skill. This is done by adding 10 to the Skill Target, and then
+       Both these Attributes are derived from the MW\1 Build                  subtracting the Skill Level. Find the result on the Skill Bonus
+                                                                              Conversion Table to find the MW3 Skill Bonus. If the character
+Attribute , but not using the same direct conversion as other                 had Natural Aptitude with the skill in MW\1, add 1 to the final
+Attributes. You can choose to take both Attributes at 1 point                 Skill Bonus. (Do not apply this if the character gained Natural
+ lower than listed on the Attribute Value Conversion Tab le , or one          Aptitude after being converted, such as trueborn Clan charac-
+ at the listed value and one at 2 points lower than listed . For              ters.)
+example , a character with BLD 5 (which converts to 7 in MW3)
+co uld choose to have both Strength and Body of 6, or cou ld                        For example, a character with Acrobatics at Skill Level 3
+choose to have one at 7 and the other at 5 .                                  with a Skill Target of (6+) would have a MW3 Skill Bonus of +1
+                                                                              (10 + 6- 3 = 13, which results in a +1 on the table) .
+ Edge and Social Standing
+       Neither of these Attributes have direct equivalents in MW\1.           SKILL EQUIVALENCY TABLE
+
+ The gamemaster will have to use the Attribute Table (MW3, p.                 MWII Skill                  Equivalent MW3 Skill(s)
+ 55) and his best judgment to arrive at reasonable levels for
+ t hese. In the case of Edge, the character's MW\1 Edge can be                Alternate Identity          Alternate Identity (Trait)
+ used at least in part to determine the Edge Attribute; because
+ the re is no upper limit to MW\1 Edge, a direct conversion is not            Blade                       Blades; Staffs; Whips
+ possible. Compare all the characters' Edges in the group, and
+ give the characters with the most Edge higher Edge Attributes .              DrivejGrou�nd               Piloting/Hover, Tracked ,
+
+ TRAITS                                                                                                   Wheeled
+       All of the Advantages in MW\1 can be converted directly into
+                                                                              DrivejNaval                 Piloting/Naval , Sub
+ positive Traits from MW3, though the gamemaster will have to
+ determ ine the exact level of each Trait (note that MW\1                     Gunneryj Aerospace          Bombing; Gunnery/Aero*
+ Reputation converts to Good Reputation).                                                                 Artillery
+                                                                              GunneryI Artillery
+       There are far more Traits in MW3 than there were
+� Advantages in MW\1. The player and gamemaster will have to                  GunneryjBattleMech          Gunnery/Humanoid*
+ work together to decide if the character should have any of the
+ new Traits (positive or negative) based on his background and                Gunnery/Battlesuit          Gunnery/Humanoid *
+ experiences.
+                                                                              Gunnery/ Conventional       GunneryjConv. *
+ SKILLS
+                                                                              Gunnery/Spacecraft          Gunnery/Space*
+       Converting your character's skills is probably the most diffi-
+ cult part of this process, and will require a healthy dose of judg-          Impersonation               Acting
+ ment on the part of the gamemaster and plenty of cooperation
+ fro m the player. It is unlikely you wi ll feel your character's skil l      Medtech                     First Aid; MedTech; Surgery*
+ list is precisely the same after the conversion process.
+ MechWarrior, Third Edition is a different game, so this discrep-             Navigation                  Navigation/ Jump Drive *
+ ancy is only natural. The point here is to get the two versions of
+ the character as close as possible without worrying too much                 Piloting (any)*             Sensor Operations*
+ about making an exact replica. Because the game works differ-
+ ently, you probably don't need an exact replica anyway.                      Piloting;Aerospace          Piloting/ Aero, Aircraft, VTOL
+
+       The first step is to determine into which MW3 skill (or                Pilotingj BattleMech        Pilotingj' Mech, Quad
+ skills) each of your MW\1 skills will convert. The Skill Equivalency
+ Table lists skills that have changed from MW\1 and their equiva-             Piloting/Spacecraft         PilotingjAero, Jump, Spheroid
+ lents in MW3. Note that if a skill has the identical name and
+ function in both games, it has not been included on the table .              Small Arms                  Pistols; Rifles; Shotguns;
+
+        Many skills now have integral subskills which did not exist                                       Submachine Guns
+ before, including Bureaucracy, Protocol , Streetwise and Tactics .
+ Choose appropriate subski\\s based on the character's back-                  Special Interests           Academics; Arts; Interests;
+ ground and experience.
+                                                                                                          Languages *
+       There are several new skills that have no equ ival ent in
+ MW\1. These include Animal Handling, Fast Talk, Free Fall ,                  Technician/Aerospace        Technician/ Aeronautics, Fusion,
+ Intimidation and Sensor Operation . In these cases , the
+ gamemaster should decide if a character should continue to                                               Jet, Mechanics, Support*
+ have these skills or not. (See the Sensor Operation Skill,
+ below).                                                                      Technician j BattleMech     Technician / Fusion, Mechanics,
+
+        Once you have determined the skill to which an existing                                           Myomer, Support, Fusion*
+ skill will convert, you then determ ine the MW3 Skill Bonus for
+                                                                              Technician jBatt\esuit      Technician/ Mechanics,
+
+                                                                                                          Myomer, Support*
+
+                                                                              Technician/ Electronics     Technicianj Comms,
+
+                                                                                                          Electronics *
+
+                                                                              Technician/Mechanic         Technician / ICE, Mechanics,
+
+                                                                                                          Rotor, Support*
+
+                                                                              Technician/Spacecraft       Technician / Aeronautics, Fusion ,
+
+                                                                                                          Interplanetary, Jump Drive,
+
+                                                                                                          Support*
+
+                                                                              Technician/ Weapons         Gunsmith ;
+
+                                                                                                          Technician / Ballistics , Lasers ,
+
+                                                                                                          Missile *
+
+                                                                              Tinker                      Engineering
+
+                                                                              Unarmed Combat              Brawling; Martial Arts *
+
+                                                                              * See special rules below.
+
+                                                                          21
+
+
+22
+
+
+SKILL BONUS CONVERSION TABLE                                                acter's converted Skill Bonus in Engineering would be +1 but his
+                                                                            Skill Bonus in Tinker converted to +2, the actual Skill Bonus in
+10 + MWII Skill Target                                                      the MW3 Engineering Skill would be +2 (the higher of the two).
+
+minus MWII Skill Level MW3 Skill Bonus*                                     SPECIAL SKILLS
+                                                                                  Some skills are unusual and require a bit of additional
+15 or higher                  +0
+                                                                            explanation to help you conve rt th em accurately.
+13 to 14                      +1
+                                                                            Gunnery
+11 to 12                      +2                                                  Th ere are actually three distinct Gunnery Skil ls in MW3:
+
+9 to 10                       +3                                            Ballistic, Lase r and Missile. These are further divided into veh i-
+                                                                            cle-specific subskills as shown on the Skill Equivalency Table.
+8                             +4                                            Use the Dividing Skills rule (above) to determine you r charac-
+                                                                            ter's Skill Bonus with these three skills for each of your charac-
+7                             +5                                            ter's Gunne ry Skills.
+
+6                             +6                                            Navigation
+                                                                                  The Navigation Skill in MWII was exclusive ly used for calcu-
+5                             +7
+                                                                            lating hyperspace jump points. In MW3, there are Navigation
+4                             +8                                            subskills for air, land, water and interplanetary space as well.
+                                                                            There was no equiva lent skill to these in MWII , so the gamemas-
+3                             +9                                            ter shou ld decide if the characte r should llave any of th ese sub-
+                                                                            skills. Use the Occupational Fie lds List (MW3, pp. 53 to 54) as
+2 or lower                    +10                                           a guide depending on the character's job and training.
+
+x Add 1 to the Skill Bonus if the character had Natu ral Aptitude           Piloting and Sensor Operations
+                                                                                  Sensor Operations is a new skill that has no MWII eq uiva-
+in MWI I.
+                                                                            lent, but it is vi tal to the operation of any advanced vehicle ,
+OIVIOING SKILLS                                                             including a BattleMech. If a character has any Piloting Skills,
+      Most of the skill names stayed the same from one etlition             also give him the Sensor Operations Skill with a Skill Bonus .
+                                                                            equal to the lowest Piloting Skill Bonu s among them.
+to the next , but in some cases what was once one skill has
+become several skills in MW3. For example, the Small Arms                   Special Interests
+Skill has essentially fragmented into the Pistols , Rifle s,                      What was once the Special Interests Skill is now divided
+Shotguns and Submachine Guns Skills. This will be a fairly easy
+trans ition if your group was using the Specializations rules from          into four categories. It shou ld be a simple matter to decide in
+th e MechWarrior Companion (MWC, p. 13).                                    which category a skill belongs. For exam ple , a character who
+                                                                            had SI/Oil Painting would now have Art/Oil Painting. Do not
+      The way to handle this is to take the Skill Bonus for the             divide the Special Interest Skills as you would other skills that
+skill and divide it amo ng the multiple skills that are found in            show multiple MW3 equivalents , unless you feel the skill should
+MW3 , using your Specialization (if any) as a guide .                       be divided for some reason.
+
+      If you simp ly want t o choose a s ingle ski ll from among            Technician
+those available, convert it normally. Your character does not                     There are several more subskills for the Technician Skill ,
+have any of the other skills. If you want more than one of the
+skills listed, the Skill Bonus is reduced by one for each skil l cho-       and they are now divided by task , rather than vehicle type. Use
+se n after the first.                                                       the Dividing Skills rul es to determine Techn ician Skil ls, but also
+                                                                            apply your judgment; some characters might need a few extra
+      For example , a characte r needs to convert the Small Arms            points of Skill Bonus to accu ratel y reflect their technical skills.
+Skil l. ~e has figured that hi s Skill Bonus would be +3 . If he
+wa nts to choose only one of the four skills li sted under Small            Unarmed Combat
+Arms, such as Rifles, he simply has a +3 Skill Bonus with                          Unarmed combat abil ity has been divided into the Brawling
+Rifles. Instead , he can choose to have a +2 Skill Bonus with two
+of the skills instead, or a +1 Bon us with three of them , or a +0          and Martial Arts skills , and Martial Arts is furth er divided into
+bon us with all fo ur.                                                      several subskills to reflect specific styles. You should choose
+                                                                            an appropriate subskill from among these to fit your character's
+      Of course, this is a very coarse conversion, and the gamemas-         background and training: formall y trained fighters should have
+ter is welcome to alter it in any way lle feels is fair to the player.      some form of Marti al Art. while those who learned to fight
+                                                                            through the school of hard knocks should have Brawling,
+       Medtech is a special case, because each skill is progres-            instead. Rarel y should a character have both, or multiple Martial
+sively more complicated; rare ly wou ld a character have Surgery            Arts subskills, unless the gamemaster feels it is appropriate . In
+and not First Aid. To represent this, the skill is converted as             that case, use the Di viding Skills rule.
+First Aid. If you want MedTech Skill, add that skill first (redu cing
+the Skill Bonus for both by 1). If you want Surgery, take that sec-
+ond (reducing all three Skill Bonuses by 2). Note this means you
+can not choose to have Surgery Skill unless your Skill Bonu s in
+Medtech was at least +2.
+
+       Note that Special Interests are not divided using these
+ru les (see Special Skills , below).
+
+COMBINING SKILLS
+      If you have multiple skills that equate to the same MW3
+
+sk ill , use only the highest resulting Skill Bonu s from among all
+such skills.
+
+      For example, if a character ha s both Engineering and Tin ker
+in MWII, these both con vert to Enginee ring in MW3. If the char-
+
+                                                                        23
+
+
+MOUNTAINS FROM STYROFOAM
+
+BUILCING TERRAIN                                                           terrain feature to make and can be use effectively in any battle.
+FOR BATTLETECH SKIRMISHES                                                  Five or six hi lls of different types are all that are necessary.
+
+by Melvin Frank Darbe                                                            Hill s are made easily with layers of Styrofoam, pa inted
+                                                                           green and covered with grass from any railroad or model shop.
+      BattleTech is essentially a boardgame played out on a hex
+grid map. And the hex grid makes it easy to set up a game any-             Light and Heavy Forests
+where. The natu re of the game, however, has always lent itself                  BattleTech forests are commonly in the " light" and " heavy"
+to playing on a 3-D miniature layout. The BattleTech
+Compendium introduced a simple set of miniature rules, while               varieties. Forests are second only to hills in versatility. They can
+the release of BattleTech Master Rules expanded the mini ature             be used to break line of sight and force units to move around
+section , allowing for full-blown miniature combat.                        them or slow a unit and make it easy to pick off. Whether light
+                                                                           or heavy, there must be enough room between trunks to move a
+      Of course, miniature combat can be expansive and expensive.          miniatu re and its base (one inch).
+      Elaborate terrain pieces sold by various companies can be
+quite costly in comparison to a set of hex maps. However, the                    Trees can be made by hand with wood and lichen--avai l-
+rea l advantages of using terrain pieces far outweigh 'the prob-           able in. bags from railroad and hobby stores. The process is of
+lems. And if you make the pieces yourself, you'll save time and            making trees is time consuming, and if you're in a hu rry, you
+have something to be proud of. Although you can mix and match              might want to simply buy pac kages of trees from ra ilroad or
+hex maps , the pieces themselves remain the same. However,                 modeling stores.
+by using a half-dozen simple terrain pieces- such as hills, for-
+est, water and rough terrain- you can vary your 3-D map so that                  Tree stands can be made with t hick cardboard, or half-inch
+no two battles are ever fougl1t on precisely the same battlefield .        thick Styrofoam cut in irregular shapes. Light forest stands have
+Add pavement. roads, bridges and buildings, and you can make               trees glued three inches apart. Heavy forest stands can be
+terrain a critical part of tactical planning.                              made by glu ing trees one inch apart.
+       Many of you might be familiar with model railroading.
+Similar techniques are used to make the miniature terrain there,           Water Features
+though there are important differences. A model railroad is a                     These come in many different forms- rivers, streams,
+static display made to look as real as possible . Though trains
+run around the features, those features are not designed to be             lakes, ponds, swamps and oceans . Swamps and other level-0
+touched or handled.                                                        water features can be built up with thin layers of foam or card-
+       Miniature terrain, on the other hand, must be made for              board, then painted in muddy greens and blues. Deeper water
+ease of hand lin g- with the idea that the sections wi ll be               features, such as ponds, rivers, and lakes, must be fashioned
+touched, used, and have heavy miniatures moved across their                so that the depth of the water can be read at a glance. Paint the
+surfaces . The absolute realism of model railroad terrain is not           leve ls of wate r in different colors of blue. You can also model a
+desired, because it is not practical. Making a piece of terrain            river, pond or lake with layers of thick cardstock or half-inch
+look good, while easing play, is the ideal fo r miniatures' terrain.       foam. Cut a hole in several cardboard or Styrofoam sheets and
+                                                                           glue them together. Extra detail can be added by creating under-
+Scale and Terrain Types                                                    water features, such as kelp forests , rough hexes, and even
+       As stated on page 92 of the Master Rules , the scale for            submerged buildings.
+
+miniature combat is "1 inch = 15 meters," with each level of               Roads and Bridges
+elevation equal to six meters. The type of terrain found in minia-                Roads and bridges can often be used to advantage in com-
+ture combat is the same as you would see on a hex map.
+                                                                           bat and movement. Thick cardstock or half-inch Styrofoam, cut
+Clear                                                                      to the right length with the edges sloped, ma kes excellent
+       Clear terrain is simply the flat surface of the table where         roads. Bridges can be built from scratch using plastic or wood. A
+                                                                           quicker alternative is to buy railroad bridges from any model rail-
+your battle takes place. In miniatures rules, flat terrain can be          road store . Bridges built to N-scale work perfectly on th e gaming
+left ba re, covered with a cloth, or you can make flat terrain             tab le .
+boards from Styrofoam. Except in unusual battles, the largest
+ part of th e terrain will be clear.                                       Buildings
+                                                                                  Buildings are the most difficult terrain feature to create . N-
+Hills
+       Hill s are the most versatile terrain feature. They can be          scale or Z-scale bu ildings from rail road stores will work. Such
+                                                                           buildings are, however, the most expensive terrain feature. They
+from one to six levels high, have sloped or steep sides, and be            rarely have a sc ience fiction look, being made to f it relatively
+ covered with rough t errain or be forest ed. Hills are the sim plest      modern ages. These buildings can be modified, but a cheaper
+                                                                           and more visually impressive method is avail able.
+
+                                                                                  Many electronics pieces, such as stereos , rad ios, computer
+                                                                           com ponents, and th e like, come in Styrofoam packages that are
+                                                                           fo rmed with curves and shapes that resemble futuristic bui ld-
+
+                                                                       24
+
+
+ings. These pieces can be modified with card stock and other                   Terrain features need to be covered with a water-based
+pieces, then painted and made into bu ild ings that look like            acrylic plaint. Any building supply store carries cans of flat
+t hose in comics and science fiction movies.                             acrylic paint that can be mixed to match almost any color you
+                                                                         would need. A quart of paint will cost slightly more than two or
+      Windows and doors can be cut from thin cardstock , then            three one-ounce bottles of water-based model paint. You will
+glued to the Styrofoam . VTOL landing pads, communication                need green for grassy features, light or medium gray for rocky
+arrays, and even weapons' emplacements can be scratch-built              surfaces, and browns for dessert terrain. A single color of each
+or bought as part kits from hobby stores.                                will work, but it is best to have three colors of each type in vary-
+                                                                         ing shades- i.e., tan, light brown, wood brown .
+Rubble
+      Rubble is plentiful in ruined cities and on old battle                   White glue is used to bind the Styrofoam pieces. Note that
+                                                                         white glue should be used exclusively, as super glues and other
+grounds. Stands of ruins can be made from half-inch Styrofoa m           glues will dissolve Styrofoam. Toothpicks can be used to hold
+cut in the shapes of battered walls pocked with craters and fin-         pieces in place while they dry. A knife or wire cutter is used to
+ished with small stones or cat litter. Rubble pieces hinder move-        cut the Styrofoam pieces . Wire cutters can be found at hobby
+ment and often block line of sight for combat units and are ideal        shops or flower shops.
+pieces for any battle ground.
+                                                                               Sandpaper of several grades is useful for smoothing the
+      Rough ground can be found anywhere in the Inner Sphere             edges after the Styrofoam has been cut. Finally, water-based
+and is simple to make with rocks and twigs. Also, Styrofoam              wood filler or a similar material is very useful for modifying ter-
+pieces can be cut and shaped into rocks then glued onto                  rain pieces.
+stands.
+                                                                         Safety Tips
+Equipment                                                                      When building terrain, you should work in a well-ventilated ,
+      The best material for mini ature terrain is light, cheap, and
+                                                                         area , away from open flames. Styrofoam dust, caused by sand-
+easy to cut or mold. Though almost anyth ing found around the            ing, is flammable. A cutting board, ava il able from sewing shops ,
+house can be use to make good, real istic terrain , Styrofoam is         should be used on tables and desks to prevent accidental dam-
+th e most common and versatil e . Styrofoam sheets in 4 ' X 4 '          age.
+and 4 ' X 8' can be bought a bu il ding supply stores in the insu-
+lation section. Fo r BattleTech. one-h alf inch or three-quarters
+inch is ideal.
+
+                                                                     25
+
+
+THE 5TH SUCCESSION
+   \NAR CONTINUES ...
+
+-COMPILED BY PRECENTOR                                                      General Darr was not avai lab le for questions , we have
+MARTIAL RANDALL N. BILLS                                                    Hauptmann William Hall on hand. Hauptmann?
+                                                                            < Hauptmann William Hall> The conquest of the St. lves
+Dateline : 30 June 3051                                                     Compact is complete, and already this has all owed us to divert
+-Excerpts from transcripts of a recent ComStar news broadcast               much-needed resources to other fronts . Our continued success
+from Hilton Head Island, Terra                                              against the Confederat ion and new assa ults against the Snakes
+                                                                            is proof of that.
+      Our top story continues to be the war that is ravaging every
+part of the In ner Sphere. Though some had hoped that the lull of           -Exce rpt of transmission from New Delos
+several months past was a sign of coming peace, th ey were                  <Reporter> The current wa r against the Free Worlds League is
+sadly mistaken . The last few months have seen a dramatic                   stil l favorable for the Federated Commonwealth, as another four
+increase in the conflict, which has now reached even humanity's             world s-Ling, Gomeisa, Sorunda and New Delos-fell in the last
+crad le.                                                                    month: Though ou r contact , Haumptman n Carl Szczerski, was
+                                                                            unavailable for questions, there can be no doubt that the war
+      Several weeks ago, forces f rom t he Word of Blake Militia            wi ll continue for the forseeable future.
+launched lightning assaults aga in st the Glen Va ll ey Castle Brian
+and outlying defenses in Australia. With the eleme nt of surprise           - Exce rpt of transmission from Woodbine
+and several key ComStar defections, Word of Blake has ga in ed              <Reporter> The worlds of Woodbine, Kountze and Winfield fell to
+contro l over all of Austrialia. Though this turn of events is dis-         the Outworlds Alliance as forces were shifted for the attack
+heartening, we are confident that Precentor Martial Focht will              against the Draconis Combine.
+soon push our lost brethren from our shores.
+                                                                            -Excerpt of transmission from Taurus
+       In another shocki ng series of events, we have just received         <Reporte r> Battalion Chief-Sergeant Jason Blanchet , to what do
+wo rd that the supreme leade r of the invading Clans , iiKhan Leo           you credit the Concordat's recent success?
+Showers , has been ki ll ed in combat against Inner Sphere                  <Battalion Chief-Sergeant Jason Blanchet> Though we have had
+forces. We hesitate to specu late on the long-term ramific ations           success against the Capel lan Confederation by taking the world
+of this event, but we do have reports of inter-Clan fighting,               of Corodiz, it is aga inst the AFFC where we have shown our
+something that has not occurred to this point. We can only hope             strength again . Th ough many wil l point out that the fall of
+that thi s wi ll continue , giving our beleagered House brethren a          Grossbach , Perdition, Amber Grove and Hya lite only occurred
+little bre athing room.                                                     because of the AFFC 's commitment elsewhere, our soldiers
+                                                                            know the truth.
+      As for the rest of the Inner Sphere, let 's go to our reporters,
+many of whom continue to risk life and limb to bring you the                - Excerpt of transm iss ion from Canopus IV
+most current situations.                                                    <Reporter> "Slow and steady wins the race," appears to be the
+                                                                            plan of the Magistracy of Canopus. Once aga in, a single world ,
+-Excerpt of transmission from Marduk                                        Horatius , was captured in the last three-month period .
+<Reporter> When Captain Dave Barton, commander of a merce-
+nary unit of some renown, resigned hiS commission and was                   -Exce rpt of transmission from Wasat
+accepted into the Armed Forces of the Federated                             <Reporter> As brother continues to fight brother, the Lyran
+Commonwea lth, there was some muttering in AFFC circles about               All iance once again launches attacks against Feder ated
+nepotism . In a stunning series of moves, however, Leftena nt               Commonwea lth worlds: Van Diemen IV and Wasat. Hauptmann?
+General Barton spea rh eaded an attack that drove straight into             <Haumptma nn Robbie Turner> How can we be blamed? They
+the teeth of th e Combine advance , and has recaptured eightee n            are the aggressors and have always been. Th rough polit ical
+wo rlds: Tal lmadge, Crossing , Benet Ill, Wapakoneta, Li ma,               manipulation we were dragged into the Fourth War and the War
+McComb, Royal, New lvaarsen , Lu cerne , Rochester , Clovis,                of 3039. And now, whi le the FedCom sits pretty, the Clans are
+Doneval II , Le Bl anc, Do bson, Xhosa VII , Klathandu IV, Breed            ravaging our borders. Brothers ... ha!
+and Marduk. Th ough we were unable to speak with Leftenant
+General Barton , this reporter has no doubt that we have not                -Excerpt of transmission from Buckminster
+seen the last of him.                                                       <Reporter> Haumptmann, do you th ink it is wise to attack t he
+                                                                            Combine?
+-Excerpt of transmiss ion from St. lves                                     <Haumptmann Barba ra Turner> Absolutely. Th ey have shown ,
+<Reporter> As of the first of July, tile world s of Randar, No              as they always do, that they have only conquest in mind , and
+Return, Relevow, Denbar and lnd icass have all fall en to the               their capture of dozens of our worlds on ly underl ines that point.
+AFFC. These conquests of Capellan worlds are under the direct               With the attack of the AFFC and the sudden lighting onslaught of
+command of Leftenant General Richard Darr , Jr. These attacks,
+however, did not distract him from capturing the f inal prize of
+the St. lves Compact : the world of St. lves. Though Leftenant
+
+                                                                        28
+
+
+                          Diamond Shark  Wolf
+              Jade Falcon
+Steel Viper                                    Ghost Bear
+
+                                               /           Blood Spirit
+
+                                                                                      Free Rasalhague
+                                                                                   - - - - - Republic
+
+                                                   Draconis Combine
+
+             Lyran Alliance
+                              Terra*
+
+                                                           Federated Commonwealth
+
+             Free Worlds League
+
+ Periphery                 Magistracy                           Taurian Concordat
+Independent                of Canopus
+                                                 Capellan
+Not Pictured: Mercenaries                      Confederation
+
+                                                        * 7 Continents
+
+                                                           D ComStar
+
+                                                             � Word of Blake
+
+                                               27
+
+
+the Ghost Bear Clan, we felt the time was right to attack.              Kanrei Rich Cencarik. However, I would be remiss in my duties if
+Capturing Camlann, Shionoha, Aubisson and most importantly              I did not point out that the two sectors of space that have previ-
+Buckminster, will show the Snakes that we are no longer ripe for        ously presented the Combine with the greatest threat, our bor-
+the taking!                                                             ders with the Outworlds Alliance and Clan Blood Spirit, were
+                                                                        heavily fortified. Though the Outworlds Alliance probed our
+-Excerpt of transmission from Twycross                                  defences , no worlds were taken. And as for Clan Blood Spirit,
+<Reporter;> Your statement, Star Colonel?                               though the worlds of Staplefeld and Coudoux fell, the Spirits
+<Star Colonel Larry McClanahan > The Diamond Shark is loosed            actually launched a massive assault all along our border and
+in the currents of the Inner Sphere and we will not stop until the      only the tremendous build-up of forces prevented the loss of
+blessed shore is in sight. With the conquest of Here, Bensinger,        dozens of worlds. With so many enemies barking at the gate,
+Apollo, Toland, Steelton, lear, Chateau, Persistence, Winfield ,        the Kanrei had to choose which mutt to put down-and I believe
+Wotan, Derf, Trell I, Maxie's Planet, Romulus , Butler, Twycross,       he chose correctly.
+Seiduts, Planting, New Caledonia, Verthandi , Csesztreg, Harvest
+and Ridderkerk from both the Lyran Alliance and the Free                -Excerpt of transmission from Echo
+Rasalhangue Republic , know that blood is in the water.                 <Reporter> Though I have tried to gain access to Nova Cat per-
+                                                                        sonnel , all I have accomplished is wasted days in the heat of
+-Exerpt of transmission from Alshain                                    Echo 's hot summer. However, I do have a statement which was
+<Reporter> We have been broadcasting through pirate HPG                 broadcast all across the worlds currently conquered by Clan
+channels for days now, though we have no way of knowing if this         Nova Cat.
+is getting through. Regardless, we continue, in the hopes that          <Nova Commander Rhonda McClanahan> Ad Duwayd, Kamarod,
+our information will help the Inner Sphere repulse the Clan             Brihuega, Chorley, Qandahar, Brailsford, Slaithwaite, Algate ,
+invaders. As far as I can tell , the following Combine worlds have      Leyland, Chapineria , Echo-these worlds have become part of
+fallen to a lightning onslaught by Clan Ghost Bear: Nykvarn,            the Path of the nova cat. Let the vision be clear before us and
+Garstedt, Polcenigo, Jezersko, Schuyler, Courchevel, Soverzene,         guide our steps forward to the enlightenment of all Inner Sphere
+Thessalonika, Kaesong, Sheliak , Alshain , Tinaca, Marawi,              worlds.
+Halesowen , Stemwerde , Kiamba, Krenice , Meilen , Toffen ,
+Mannedorf, Eguil les, Setubal, Maule and Ardoz. They have also                                    � � �
+invaded the Rasalhague worlds of Damian , Holmsbu and
+Pinnacle.                                                                     The map on the next page represents the current state of
+                                                                        the Fifth Succession War as of 30 June 3051. These results
+-Excerpt of transmission from Luthien                                   were tallied by factoring MechForce member partic ipation in
+<Reporter> There are many within the Draconis Combine-most              ranked battles and the total number of members in each affilia-
+notably , those whose worlds border the Federated                       tion group. The gray-shaded areas represent sections of that
+Commonwealth as well as the occupation zones of the Ghost               affiliation 's territory that have fallen to an enemy in the last
+Bear and Nova Cat Clans , and have seen their worlds cap-               quarter.
+tured-who are contemplating sedition against the Gunji-no-
+
+                                                                    28
+
+
+                          MECHFORCE TOP 50
+
+The following list includes the top 50 ranked players in MechForce, including their ranks and affiliations, as of June 30th, 1999.
+
+NAME                      RANK                            AFFILIATION               STANOING
+Rich Cencarik             Tai-shu (Gunji-no-Kanrei )      Draconis Combine                   2896
+Steve Massey              Star Colonel                    Blood Spirit                       2164
+Larry A. McClanahan       Star Colonel                    Diamond Shark                      2007
+Thomas Ropers             Captain                         Mercenary                          1957
+Rich ard Darr, Jr.        Leftenant General               Federated Commonwealth             1896
+Dave Barton               Leftenant General               Federated Commonwealth             1643
+Carl Amedio               Preceptor                       Outworlds Alliance                 1629
+Bob Legro                 Nova Captain                    Fire Mandril l                     1614
+Rhonda McClanahan         Nova Commander                  Nova Cat                           1356
+Loren Coleman             Subcommander                    Capellan Confederation             1329
+Wi lliam Ran sdale        Nova Commander                  Ghost Bear                         1297
+Roland Edward Geisler     Hauptmann                       Federat ed� Commonwealth           1 293
+Greg Swanson              Sergeant                        Mercenary                          1287
+Carl Szczerski            Hauptmann                       Federated Commonwealth             1275
+David Low                 Hauptmann                       Lyran Alliance                     1275
+Robbie Turner             Hauptma nn                      Lyran Alliance                     1268
+M . Jason Trent           Nova Commander                  Ghost Bear                         1259
+Jacques Zarbatany         Subcommander                    Capellan Confederation             1250
+Reid Wilson               Nova Commander                  Di amond Shark                     1250
+William Hall              Hauptmann                       Federated Commonwealth             1250
+Buster McCall             Sho-sa                          Dracon is Combine                  1244
+Debbie Trent              Lieuten ant, Senior Grade       Free Worlds League                 1230
+Bryan Nystul              Nova Commander                  Ghost Bea r                        1220
+David Szczerski           Hauptmann                       Federated Commonwealth             1206
+David Rozelle             Sergeant                        Mercenary                          1203
+Barbara Turner            Hauptmann                       Lyran All iance                    1195
+Peter Grubb               Leftenant                       Federated Commonwealth             1190
+Terrance Haas             Adept I                         Com S t a r                        1189
+Jason Blanchet            Battalion Chief-Sergeant        Taurian Concordat                  1185
+Edward Wil liams-Wil!\en  Star Corporal                   Magistracy of Canopus              1180
+Tim Croyle                Leftenant                       Federated Commonwealth             1158
+Solomon Goren             Le f t e na n t                 Federated Commonwealth             1157
+James "Spider" Welch      Acolyte X                       Com S t a r                        1152
+Joshua Ayers              Star Commander                  Smoke Jaguar                       1150
+Jeff Smith                Star Commander                  Ghost Bear                         1139
+Christopher Smith         Commander                       St. lves Compact                   1135
+Daniel Cotte-Sanchez      Star Commander                  Diamond Shark                      1131
+Brian Gruber              Subcommander                    St. lves Compact                   1128
+Kevin K. Unash            Force Leader                    St. lves Compact                   1127
+Dan " Flake" Grendel!     Adept I                         Word of Blake                      1120
+Jason Web ster            Lance Sergeant                  Taurian Concordat                  1120
+John P. Lynch             Corporal                        Mercenary                          1117
+Rick Cox                  Corporal                        Mercenary                          1116
+Randall N. Bills          Nova Commander                  Blood Spirit                       1113
+John Kielman              Acolyte X                       Word of Blake                      1108
+Randy Ko                  Corporal                        Mercen ary                         1107
+Rick Remer                Star Captain                    Coyote                             1094
+Michael J. Shields        Star Commander                  Wolf (in Exile)                    1092
+Mark Swanson              Star Commander                  Wolf (in Exi le)                   1089
+Jim Grimmett              Star Commander                  Steel Viper                        1088
+
+                                                      29
+
+
+                              ROLL CALL
+
+Arizona                       Massachusetts                     South Carolina                  "The Singapore
+Waterloo's Old Guard          Lucifers Bananas                  Green Dragoons (Based)          Longshoremen" (Based)
+William Hall                  Scott Johnson                     Dan E. Clark                    Chris Trossen
+6445 S. Maple Ave #1 058      16 Fenno St Apt 2                 7671 Northwoods Blvd . Suite 5  Adventure Games Plus
+Tempe, AZ 85283-0536          Cambridge, MA 02138               North Charleston , SC 29406     735 S. 108 st.
+                                                                                                West Allis, WI 53214
+California                    Montana                           Tennessee
+405th Raider Detachment       Mittlemarch Crusaders             Blackthorn 's Firestorm Legion  Black Sheep
+Mark Tranthan                 Robert Hamilton                   (Based)                         David J. Vanden Noven
+1566 Pine Ave . #208          5412A Chestnut St.                Mark Amoroso                    P.O.Box156
+Long Beach , CA 90813         Great Falls, MT 59405             Blackthorn Gamecenter           Evansville, WI 53536-0156
+                                                                1430 Highway 70 E.
+Four Horsemen of the          Missouri                          Dickson , TN 37055              Davion Heavy Guards
+Apocalypse                    1st Confederate ACR: Terra                                        (Internet)
+John Hall                     (Internet/Based)                  Black Wi.nd Lancers (Aligned)   Winter Guite
+10707 Jamacha Blvd. Sp. 194   Jeff Smith                        Keith Ruhl                      2716 Blackbridge Ave
+Spring Valley, CA 91978-1823  11417 Manchester Ave.             1802 Ashmore Ct.                Janesville, WI 53545
+                              Kansas City, MO 64134             Mt. Juliet, TN 37122
+Colorado                      vlad@ idir. net                                                   Kenosh Kavaliers
+High Plains Drifters                                            Texas                           Mykal Antczak
+Greg Swanson                  New Jersey                        Gerard's Raiders                1902 53rd St. Upper
+828 Hamilton                  Betty's Brigade (Internet)        Scott Sveter                    Kenosha, WI 53140
+Sterling , CO 80751           Ed Karl                           2605 Lohse Rd
+                              340B Monroe Ave                   Kileen TX 76543                 The Star Riders
+Florida                       Kennilworth , NJ 07033                                            Jeffery Hatcher
+Lone Wolves (Internet)        ekarl@ idt.net                    MechWarrior Guild               9745 W. Reichert Pl.
+David Rozelle                                                   Darrell Castillo                Milwaukee, WI 53225
+2690 Drew St. #803            The Inquisition                   2419 W. Colorado
+Clearwater, FL 33759          William Ransdale                  Dallas , TX 75211               Military
+                              75 West St                                                        Thors Hammers
+Steel Typhoon                 Trenton , NJ 08611-1145           Blazing Fist of Defiance        John Garibotte
+Roy Falo                                                        (aligned)                       PSC 557 Box 3721
+6555 W. Broward Blvd. Unit    North Carolina                    James Lytle                     APO , AP 96379
+105                           Omega Galaxy (Internet,           573 Plaza Ct.
+Plantation , FL 33324         Aligned)                          Harker Heights, TX 76548        Canada
+                              Warner Doles                                                      Chaos Warriors
+Illinois                      927 Graham St.                    San Antonio MechWarriors        Robert Shewring
+Busse Irregulars (Based)      Burlington, NC 27217-6061         Guild                           Box 31 RR #5
+Thomas Ropers                 tempest_stryker@ hotmail.com      Craig Gulledge                  Oshawa, ONT L1H 8L7
+480 Eagle Dr. #303                                              11810 El Sendero                Canada
+Elk Grove , IL 60007          Ohio                              San Antonio , TX 78233
+                              8th Alshain Rangers                                               Ice Dragoons
+K.G.B . Section 42            Kevin Grimm                       Vermont                         Walter lllman
+Steve Massey                  5323 Warren Ave #1                Fianna Rangers                  RR#3
+218 W. River St.              Cincinnatti, OH 45212             Jason Blanchet                  Chatsworth, ONT NOH 1GO
+Bourbonnais, IL 60914-1836                                      RD#2 Box 976
+Noldor42 @keynet.net or       Quantum Bandits Regiments         Underhill , VT 05489            Australia
+Ahab42 @Aol.com               Markus Garlauskas                                                 Ad elaide Periphery Raiders
+                              20550 Ball Ave                    Washington                      Edward Brownlow
+Indiana                       Euclid , OH 44123-2778            Craig's Commando's              c/o Tactics
+The Priests Of Peril                                            Alex Craig                      38 Currie St
+David Barnes                  Pennsylvania                      33261 22nd Ct SW                Adelaide , South Austral ia 5000
+2516 Brookside Pkwy. N. Dr.   Steel City MechWarriors           Federal Way , WA 98023
+Indianapolis, IN 46201        Rich Cencarik                                                     The Black Watch
+jdfalcon @aol.com             155 Bellwood Dr                   Wisconsin                       Jeffry Welfare
+                              Munhall, PA 15120                 141 st Amaris Dragoons          51 Fairfield Rd .
+                                                                                                Guildford , NSW 2161
+
+                                                            30
+
+
+                       BATTLETECH LICENSEE
+                          RELEASE SCHEDULE
+
+RAL PARTHA BATTLETECH                                                     MechWarrior 3: Pirates Moon              Dec
+MINIATURE RELEASES
+                                                                                 Th is will be th e fi rst expansion for the MechWarrior 3 com-
+      Ral Partha has just released a series of large ' Mech minia-
+tu res- approximately 3.5 inches or 90mm tall. The first four are         puter game, which will include the following highlights: 6 new
+�he Atlas , Zeus, Mad Cat (Timber Wolf) and Vulture (Mad Dog)
+and are on sale now in kit form for $29 .95. In another mont h,           'Mech chassis , 20 missions , improved AI, fog and ambient light,
+ hey wil l be avai lable built and blackened, with the price TBA. By
+Christmas, an additional four 'Mechs will be on sale. These are           exotic terrain, night missions and enhanced mu lti-player sup-
+available only through mai l order.
+                                                                          port.
+September
+Arctic Wolf                                                               ARMORCAST BATTLETECH
+Ye oman                                                                   RESIN RELEASES
+Chevalier Light Tank
+Blitzkrieg                                                                      Armorcast has begun to release a line of incredible,
+                                                                          full y-d e t a il ed res in 'Mechs at 1/60th scale. Check out
+                                                                          www.armorcast.com for more information.
+
+                                                                          Already Available            $115
+                                                                          Mad Cat (Timber Wolf)
+
+October                                                                   October
+Ha Otoko
+Jinggau                                                                   Vulture (Mad Dog)            TBA
+Sirocco
+Wyvern IIC                                                                PALISADES MARKETING
+                                                                          BATTLETECH COLLECTIBLE TOY
+November                                                                  RELEASES
+Myrmidon Med ium Tan k
+Demolisher II Heavy Tank                                                        Palisades Marketing is proud to release a li ne of col lectible
+Hachiman Fire Support Tank                                                BattleTech toys- approximately 6 to 7 inches tall-that come in
+lshtar Heavy Fire Support Tank                                            action poses, fu lly painted and detailed, including damage.
+                                                                          Check out www.pa lisadesmarketing.com for more information .
+
+December                                                                        Avai lable mid-December through hobby retailers , as well as
+Athena Combat Vehicle                                                     retail stores such as Musicland and Babbages.
+TiTsang
+Yu Huang                                                                  Mad Cat (Ti mber Wolf)       $14.95
+Predator                                                                  Atlas                        $ 1 4 .9 5
+
+BATTLETECH PC COMPUTER GAMES                                                    The second seri es, wh ich wil l also include the Vulture (Mad
+      Check out the following websites in the coming months for           Dog) and Awesome, will release in first quarter 2000 t o mass
+                                                                          market , appearing in such stores as Kay Bee and Toys 'R' Us .
+additional informat ion: www.mechwarrior3.com (MechWarrior 3)
+and www.m icrosoft.com (MechCommander) . Additionally, check              MISCELLANEOUS
+out http:/;zone.msn.comj msn_home.asp for a chance to win a                     In the com ing months , we wi ll post announcements to our
+copy of MechWarrior 3, signed by Jordan Weisman, as well as
+other cool prizes .                                                       website concerning BattleTech T-shirts as well as decals for use
+                                                                          with t he Ral Partha BattleTech min iature lin e . Stay t uned at
+                                                                          www .fasa.com .
+
+MechCommander Gold $29.95         Sept
+
+Along with th e comp let e Mec hComm and e r game,
+
+MechCommander Gold adds tile following features : 6 new
+
+'Mechs, 10 new weapon s, 12 new single player cam paign mis-
+
+sions, 3 stand alone missions (with su pport for Mplayer and the
+
+MSN Gami ng Zone), player configurable diff iculty setting, a new
+
+waypoint navigation system. ammo conservation fire and best of
+
+all, a ful ly featured mission builder. There will be a $10 rebate
+
+coupon for MechCommander owners.
+
+                                                                      31
+
+
+               FASA RELEASE SCHEDULE
+
+Roar of Honor                5768  $5.99       Sept
+
+Angela Bekker is a rising star in Clan Ghost Bear. Devoted
+
+to duty and honor, she is relentless in the pursuit of flawless
+
+victory-a prime example of Clan excellence in mind and body.
+
+When she receives orders to form a new Trinary from scratch , to
+
+be stationed on the planet Toffen at the edge of Ghost Bear
+
+space, she jumps at the chance to have her own command .
+
+A MechWarrior novel for BattleTech, written by Blaine Lee
+
+Pardoe.
+
+By Blood Betrayed            5769  $5.99       Oct
+
+Harley Rassor is a simple farm boy in a complex techno-uni-
+
+verse- more than happy to work the land of planet Slewis with
+
+his father. His restless older brother left to join the elite mere
+
+corps, Able's Aces.. .and paid with his life. Now, Harley's father
+
+wants him to join the fight-and learn what happehed to his
+
+brother.
+
+A MechWarrior novel by Blaine Lee Pardoe and Mel Odom.
+
+MechWarrior's
+
+Guide to Solaris VII 1716 $18.00               Nov
+
+Adventure awaits on the game world of Solaris VII, where
+
+death is a sport and the stakes are your life! The first in a
+
+series of MechWarrior's Guides, this book combines source
+
+material, complete information for campaigning on Solaris VII ,
+
+detailed 'Mech dueling rules and a full length adventure for
+
+MechWarrior, Third Edition.
+
+A sourcebook for MechWarrior, Third Edition .
+
+� �� � ���� �� � � �� � � ���� � �� �� � � �� �� � � �� �� �� � � � � � � � � � � �� � �� � � � � � �� � �� �� � �� � ��� � � � � � � � � �� �� � � ���
+
+COAPOFIATION                                                                                            BULK RATE
+                                                                                                      U.S. POSTAGE
+ 1100 West Cermak Road
+ Suite 8305                                                                                               PAID
+ Chicago, IL 60608
+                                                                                                      Melrose Park, IL
+                                                                                                      PERMIT NO. 50
+
+                                     ' 7 ESE 9 L
+
+                                   u.1 ...1.1... u.1 ..1.1.1 .. 11...1��� u...n... 1t... n...1��� ut
+
+                                                                    32

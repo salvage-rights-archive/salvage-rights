@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/sol7.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_sol7_zip_20261218.zip
+TITLE: sol7.zip
+
+ZIP archive with 1 entries:
+  sol7.txt (3415 bytes)
+
+--- Preview: sol7.txt ---
+ORIG  NAME                    TON E S A H CV    C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+SRCH  CPR-HD-002 Copperhead   25  X   F D 0     0         150 6/9/2     80  9  12/6   9/3    6  9  12 MPL 3xML SL SRM4(25) SOS2
+SOL7  KT-P2 Koto              25  X E F D 1376  3541667   200 8/12/0    80  8  12/4   10/2   6  10 10 LPL SL 2xMG(200) ()
+UD92  FLS-P2 Flashfire        30    E   D 0     0         180 6/9/0     80  8  11/7   7/4    7  9  10 2xMPL 2xSRM6(15) 4xFL
+SOL7  SA-MN Mantis            30  X E F D 1765  5683600   270 9/14/0    89  9  14/6   7/4    8  11 12 ML 2xSL hatchet hatchet masc
+SOL7  LNG-1B Longshot         35  X E   D 2083  5724968   245 7/11/0    98  9  14/7   11/5   7  10 10 2xSRM6(30) 2xML 2xSL NARC(6)
+S7MR  NAP-MC Napoleon         35    E F D 1883  3059122   245 7/11/0    90  9  14/5   11/4   7  9  10 6xMG(200) 2xSSRM2(100) ()
+SOL7  TS-P4 Tsunami           40        D 2355  3760960   240 6/9/6     136 9  17/6   15/5   12 20 10 2xML SSRM2(50) 2xMG(200) ()
+SRCH  WRW-LF-004 Werewolf     40  X   F D 0     0         200 5/8/3     161 12 20/9   18/7   16 19 16 MPL 2xSPL SRM6(15) 2xMG(200)
+SOL7  DAD-3C Daedlus          45  X E   D 2934  8241366   270 6/9/6     128 8  20/8   16/6   11 13 10 LPL SL SRM6(15) 2xSRM4(25) MG(200) ()
+UD92  BMB-010 Bombard         50  X E   D 0     0         100 2/3/0     160 9  18/13  14/10  16 20 10 2xAC20(20)
+SOL7  SA-RN Ronin             50  X E F D 3002  8993750   250 5/8/0     161 8  23/8   17/6   15 23 10 LPL 4xSRM4(50) claw artemis ()
+S7MR  AKU-MU Akuma            55    E   D 3295  5110169   275 5/8/5     176 9  23/10  18/8   18 23 10 LPL SPL 10xMG(400) () ecm
+SOL7  PAL-2A Paladin          60    E F D 3193  5715200   300 5/8/0     197 9  31/9   21/7   20 26 10 LPL SRM6(15) 2xSSRM2(50) 7xMG(200) () artemis
+SOL7  MR-P1 Morpheus          65  X     D 4065  16444973  390 6/9/6     210 9  34/7   24/6   20 30 10 2xMPL ML ams(12) beagle ecm
+UNB   P1 Wildfire             65  X E F D 0     0         390 6/9/0     197 9  33/9   24/6   20 23 13 LPL MPL SPL 2xSSRM2(50) MG(200) ams(12) () torpit (Burke Kale)
+S7MR  HIT-MC Hitcher          70  X E   D 4599  15190237  350 5/8/0     200 9  31/10  22/8   22 23 14 LB10(20) 2xMPL 4xMG(200) 2xSSRM2(50) ()
+UNB   Prometheus              75  X E F D 5140  18865000  375 5/8/0     206 8  35/9   25/7   17 28 13 PPC+ LPL MPL 2xLRM15(16) 2xSRM6(30) 6xMG(200) torpit <==CLAN TECH (Burke Kale)
+SOL7  SA-OS Onslaught         75  X E   D 4619  18665500  375 5/8/5     192 9  30/15  20/10  23 16 10 UAC5(20) LL 2xSRM6(30) 6xMG(200) ()
+SOL7  CDG-1B Cudgel           80  X E   D 5363  22666920  400 5/8/0     232 9  35/10  26/8   25 30 16 SRM6(15) 2xSPL 10xMG(200) hatchet masc
+UNB   Epimetheus              80  X E F D 5612  21211439  400 5/8/0     221 7  35/15  21/13  21 27 13 UAC10(10) 2xLL+ 2xMPL tarcomp torpit <=CLAN TECH (Burke Kale)
+SRCH  SQS-TH-001 Sasquatch    85  X   F D 0     0         340 4/6/4     215 12 31/10  27/6   23 25 18 GR(8) 4xMPL SRM6(15) 2xMG(200) SL* ams(12)
+S7MR  GRZ-MC Grizzly          90      F D 5022  7354710   270 3/5/3     278 9  42/15  28/10  30 38 10 2xLB10(40) () hatchet hatchet
+SOL7  SA-JG Juggernaut        90        D 5249  8597310   270 3/5/0     264 9  35/20  24/14  28 34 12 3xLPL 3xMPL 4xSPL 16xMG(400) ()
+SOL7  CL-P3 Colossus          95    E   D 5598  9346838   285 3/5/2     288 9  40/19  30/10  32 38 13 AC20(5) 2xLPL 2xMPL () cool cool cool cool
+
+

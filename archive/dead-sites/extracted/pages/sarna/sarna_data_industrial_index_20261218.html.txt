@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/data/industrial/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_industrial_index_20261218.html
+TITLE: Sarna.net Downloads: data/industrial index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+industrial
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+bt_ind_3065_a.zip
+|
+255.52 KB |
+1,138 |
+Inner Sphere component production |
+|
+components_update_3060.zip
+|
+253.07 KB |
+1,024 |
+Inner Sphere component production |
+|
+industry_production.zip
+|
+16.61 KB |
+1,244 |
+Inner Sphere component production |

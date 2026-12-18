@@ -1,0 +1,72 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_therock2_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_therock2_v1_zip_20261218.zip
+TITLE: pa_s_therock2_v1.zip
+
+ZIP archive with 2 entries:
+  The Rock Part Two.dpk (121117 bytes)
+  The Rock Part Two.txt (2112 bytes)
+
+--- Preview: The Rock Part Two.txt ---
+Author: Bravo6
+
+E-mail: edpearce@dropshipcommand.com
+
+Title: The Rock Part Two
+
+Mission Description: This is an assault in force with destruction of communication and 
+capture of command and control.
+
+
+Planet: Port Arthur  
+ 
+
+Primary objectives:  
+1. Capture Tunnel Entrances
+2. Capture the Air Control Tower
+3. Destroy the HPG
+4. Destroy all IS forces in sector
+
+
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 600000
+                  Drop limit: 550
+                  Tech. Base: Clan
+		  Hacks: Swabb patch
+		  Dificulty level: Regular-Veteran 
+
+
+Briefing:
+
+This is the second phase of the operation. We are here to stay so there is no extraction planned. 
+Once again we have no support. We need no support. We are Lizards!
+The enemy command and control is hiding in underground tunnels and bunkers. Capture the 
+entrances and we have captured the IS leadership and their ability to coordinate the defense. 
+You will also destroy their HPG to ensure that they cannot communicate off planet.
+
+Same types of mechs as in the first phase. They also have Armored Fighting Vehicles which we all 
+know can be nasty. Some of the mechs are jump capable.
+
+There are reports of a repair bay in the sector.
+
+You may choose to take some jump capable mechs but the mission can be completed without jump jets.
+
+
+
+Author comments: 
+
+This is the second part of "The Rock" (taken from it's namesake: Corregidor.) This is the "Tail" 
+part of the Island and has less terrain to scout on so its primarily a shootfest. There are three 
+drop zones.. two on the south end and one on the north. The fight is tough on either end.
+Your choices in routes in the south will determine the way the enemy respond. One way is a fur ball 
+the other options provide vatious combinations of grouped response.
+
+As with the first mission I researched the island and tried to duplicate the real island 
+as much as possible.
+
+Enjoy!

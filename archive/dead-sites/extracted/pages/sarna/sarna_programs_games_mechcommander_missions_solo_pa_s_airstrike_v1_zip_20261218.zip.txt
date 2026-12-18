@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_airstrike_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_airstrike_v1_zip_20261218.zip
+TITLE: pa_s_airstrike_v1.zip
+
+ZIP archive with 2 entries:
+  airstrik.dpk (176908 bytes)
+  AirstrikeReadme.txt (328 bytes)
+
+--- Preview: AirstrikeReadme.txt ---
+Mission 2 of Operation Salamander
+
+Objectives:  Destroy 4 Hangars
+	     Destroy 2 Air Control Towers
+	     Destroy all Enemies
+	     Capture Sensor Control(Sec.)
+RP: 700,000
+Tonnage: 750
+Arty: 3 Small, 1 Large
+Sensors: 1
+Team: Inner Sphere
+
+
+Author: Birdman
+For Suggestions on Version 2 E-mail: mbirdman@micron.net

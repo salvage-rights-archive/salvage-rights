@@ -1,0 +1,204 @@
+SOURCE: https://www.sarna.net/files/download/data/factions/clans/clan_terms.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_factions_clans_clan_terms_zip_20261218.zip
+TITLE: clan_terms.zip
+
+ZIP archive with 1 entries:
+  clan_terms.txt (19684 bytes)
+
+--- Preview: clan_terms.txt ---
+Path: harbinger.cc.monash.edu.au!newshost.marcam.com!zip.eecs.umich.edu!caen!usenet.cis.ufl.edu!usenet.eel.ufl.edu!gmi!zombie.ncsc.mil!news.duke.edu!godot.cc.duq.edu!newsfeed.pitt.edu!uunet!news.mailorder.com!news.annex.com!thudgun
+From: thudgun@annex.com (THUDGUN)
+Newsgroups: rec.games.mecha
+Subject: Clan Terms
+Date: 24 Mar 1995 02:01:53 GMT
+Organization: The Annex! 140 Lines 818.779.5600
+Lines: 493
+Message-ID: <3kt96h$ksp@news.annex.com>
+NNTP-Posting-Host: mail.annex.com
+X-Newsreader: TIN [version 1.2 PL2]
+
+
+    This is the most complete list of Clan Terms I could find, as found 
+on the BattleTech Home Page (httm) Use Netscape when going there.    !)
+
+
+        THUDGUN
+
+                  "Safety sealed, for your protection."
+
+
+
+
+
+Clan Terminology and Unit Structure
+
+
+  The language of the Clans is based on what is known of Star League
+Standard English, but they have added many words unique to their culture. 
+Some were adapted by the Kerenskys' from the Russian language and military
+terminology.  All these words represent the Kerenskys efforts to
+express concepts they felt were lacking from Star League Standard English. 
+The following list includes terms used by the warrior caste and other
+useful explanations of Clan concepts.  This list is not exhaustive, and
+does not reflect the many differences in terminology existing between the
+various Clans. 
+
+Clan military unit structure is as follows:
+
+Point=           1 'Mech, 5 infantry, 2 Aerospace Fighters
+Star=            5 'Mechs, 25 infantry, 10 Fighters
+Binary=          2 Stars
+Trinary= 3 Stars
+Cluster= 4-5 Binaries/Trinaries
+Galaxy=         3-5 Clusters
+Nova=            1 'Mech Star and 1 infantry Star
+Supernova=       1 'Mech Binary and 2 infantry Stars
+
+
+
+Star=            1 'Mech
+Keshik=          2 'Mechs
+Cluster=         5 'Mechs
+Galaxy=          3-5 Clusters
+
+
+ABTAKHA
+
+  An abtakha is a captured warrior who is adopted into his new Clan as a
+warrior. 
+
+
+BATCHALL
+
+  The batchall is the ritual by which Clan warriors issue combat
+challenges.  Though the type of challenge varies, most begin with the
+challenger identifying himself, stating the prize of the contest, and
+requesting that the defender identify the forces at his disposal.  The
+defender also has the right to name the location of the trial.  The two
+sides then bid for what forces will participate in the contest.  The
+subcommander who bids to fight with the least number of forces wins the
+right and responsibility to make the attack.  The defender may increase the
+stakes by demanding a prize of equal or lesser value if he wins. 
+
+
+BLOODHERITAGE
+
+  The history of the Bloodnamed warrior of a particular Bloodright is
+called the Bloodheritage. 
+
+
+BLOODING
+
+  Blooding is another name for the Trial of Position that determines if a
+warrior cadet will qualify as a Clan warrior.  The candidate must first
+demonstrate physical prowess in personal combat by defeating at least one
+of three successive opponents.  If he defeats two, or all three, he is
+immediately ranked as an officer in his Clan.  If he fails to defeat any
+of his opponents, he is relegated to a lower caste.  If the candidate is
+successful in the trial, a complex ceremony takes place.  He or she must
+be ritually defended by several Clan warriors when challenged by other
+representatives of the clan, or else face those representatives in mortal
+combat. 
+
+
+BLOODNAME
+
+  Bloodname refers to the surname of each of the 800 warriors who stood
+with Nicholas Kerensky during the Exodus Civil War.  These 800 are the
+foundation of the clans' elaborate breeding program.  The right to use one
+of these surnames has been the ambiti on of every Clan warrior since the
+system was established.  Only 25 warriors, which corresponds to 25
+Bloodrights, are allowed to use any one surname at one time.  When one of
+the 25 Bloodnamed warriors dies, a trial is held to determine who will
+assume that Bloodname.  A contender must prove his Bloodname lineage,
+then win a series of duels against other competitors.  Only Bloodnamed
+warriors may sit on the Clan Councils or are eligible to become a Khan or
+ilKhan.  Most Bloodnames have gradually become confined to one or two
+warrior classes, but certain prestigious names, such as Kerensky, have
+shown their genetic value by producing excellent warriors in all three
+classes (MechWarrior, fighter pilot, and Elemental). 
+  Bloodnames are determined matrilineally, at least after the original
+generation.  Because a warrior can only inherit from his or her female
+parent, he or she has claim to only one Bloodname. 
+
+
+BLOODRIGHT
+
+  A specific Bloodname lineage is called a Bloodright.  Twenty five
+Bloodrights are attached to each Bloodname (For MUSE purposes three).  
+A Bloodright is not a lineage as we defin the term because the warriors
+who successfully hold a Bloodright might be related only through original
+ancestor.  As with Bloodnames, certain Bloodrights are considered more
+prestigious than others, depending largely on the Bloodright's history.
+
+
+BONDSMAN
+
+
+  Clans can keep prisoners taken during combat.  These are called
+bondsmen, and are considered members of the laborer caste unless and until
+the capturing Clan releases them or promotes them back to warrior status. 
+A bondsman is bound by honor, not by shackles.  Custom dictates that even
+Bloodnamed warriors captured in combat be held for a time as bondsmen. 
+All bondsmen wear a woven bracelet called a bondcord.  The base color of
+the bondcord indicates to which Clan the individual is now bound, and the
+striping indicates which unit captured him. 
+
+
+CANISTER
+
+  Clan slang for the eugenics program of the warrior caste.  It can also
+refer specifically to the artificial wombs. 
+
+
+CASTE
+
+  Clan society is rigidly divided into five castes: warrior, scientist,
+merchant, technician, and laborer.  Each caste has many subcastes, which
+are based on specialties within a professional field.  The warrior caste
+is based on a systematic eugenics program that uses the genes of
+prestigious, successful, current, and past warriors to produce new members of
+the caste (see Sibko).  These products of genetic engineering are known as
+trueborns.  Other castes maintain a quality gene pool by strategic
+marriages within each caste. 
+
+
+CHALCAS
+
+  Anything or anyone who challenges the Clan caste system is considered a
+chalcas. 
+
+
+CLANS
+
+  During the fall of the Star League, General Aleksander Kerensky,
+commander of the Regular Star League Army, led his forces out of the Inner
+Sphere in what is known as the first Exodus.  After settling beyond the
+Periphery, more than 1,300 light years aw ay from Terra, Kerensky and his
+followers settles in a cluster of marginally habitable star systems near a
+large globular cluster that hid them from the Inner Sphere.  Within
+fifteen years, civil war erupted among these exiles, threatening to
+destroy ever ything they had worked so hard to build. 
+
+  In a second Exodus, Nicholas Kerensky, son of Alexander, led his
+followers to one of the worlds of the globular cluster to escape the new
+war.  It was there on Strana Mechty that Kerensky first conceived and
+organized what would one day be known as the Clans. 
+
+
+CODEX
+
+  The codex is each warrior's personal record.  It includes the names of
+the original Bloodnamed warriors from which a warrior is descended.  It
+also records background information such as the warrior's Generation
+number, Blood House, and codex ID, an alphanumeric code noting the unique
+aspects of that person's DNA.  The codex also contains a record of the
+warrior's military career.  See also Master Codex
+
+
+COMSTAR
+
+  ComStar, the interstellar communications network, was the brainchild of
+Jerome Blake, formerly Minister of communications during the latter years
+of the Star League.  After the League's fall, Blake seized Terr

@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/ten-ton-mech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_ten_ton_mech_zip_20261218.zip
+TITLE: ten-ton-mech.zip
+
+ZIP archive with 1 entries:
+  ten-ton-mech.txt (830 bytes)
+
+--- Preview: ten-ton-mech.txt ---
+10-ton Mechs
+
+Engine: 40
+10 Heatsinks
+2 tons armor
+H-3     4
+CT-4    5/1
+R/LT-3  4/1
+R/LA-1  2
+R/LL-2  4
+
+Weapons: Model 1
+        MG      RT
+        MG      LT
+        Ammo 200   CT
+Weapons: Model 2
+        SRM2    CT
+        Ammo 50  CT(Inferno)
+Weapons: Model 3
+        2 Sm Las  RT
+        2 Sm Las  LT
+Weapons: Model 4
+        Med Las   RT
+        Med Las   LT
+Weapons: Model 5
+        Flamer      RT
+        Flamer      LT
+
+This design is supposed to simulate lighter and older mechs that
+rebels like to use in their rebellions.  Numerous, poorly armored
+and armed, they still can prove to be a match for a larger mech.
+They are supposed to be based on AgroMechs and other Workmechs.
+How do they do in battle?   Comments go to gkullava@nyx.cs.du.edu
+(Other than that they suck.)
+Still, they are cheap and easy to produce.
+
+

@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/bssc.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_bssc_pdf_20261218.pdf
+TITLE: bssc.pdf
+
+SMALL CRAFT RECORD SHEET                                                             BATTLESPACE
+
+Unit Designation: _______________________                Unit Designation: _______________________                Unit Designation: _______________________
+
+Affiliation: _____________________________               Affiliation: _____________________________               Affiliation: _____________________________
+
+Safe Thrust: _____                 Gunnery: _____        Safe Thrust: _____                 Gunnery: _____        Safe Thrust: _____                 Gunnery: _____
+
+Max Thrust: _____                  Piloting: _____       Max Thrust: _____                  Piloting: _____       Max Thrust: _____                  Piloting: _____
+
+Heat Sinks: _____                  Marine Points: _____  Heat Sinks: _____                  Marine Points: _____  Heat Sinks: _____                  Marine Points: _____
+
+                            ARMOR                                                    ARMOR                                                    ARMOR
+
+Small Craft Attack Values                                Small Craft Attack Values                                Small Craft Attack Values
+
+Location  Type          Ht  SH MD LG EXT                 Location  Type          Ht  SH MD LG EXT                 Location  Type          Ht  SH MD LG EXT
+
+Velocity Record          1 2 3 4 5 6 7 8 9 10            Velocity Record          1 2 3 4 5 6 7 8 9 10            Velocity Record          1 2 3 4 5 6 7 8 9 10
+    Turn #              11 12 13 14 15 16 17 18 199 20       Turn #              11 12 13 14 15 16 17 18 199 20       Turn #              11 12 13 14 15 16 17 18 199 20
+    Thrust                                                   Thrust                                                   Thrust
+    Velocity                                                 Velocity                                                 Velocity
+    Effective Velocity                                       Effective Velocity                                       Effective Velocity
+    Altitude Level                                           Altitude Level                                           Altitude Level
+    Fuel                                                     Fuel                                                     Fuel
+
+    Turn #                                                   Turn #                                                   Turn #
+    Thrust                                                   Thrust                                                   Thrust
+    Velocity                                                 Velocity                                                 Velocity
+    Effective Velocity                                       Effective Velocity                                       Effective Velocity
+    Altitude Level                                           Altitude Level                                           Altitude Level
+    Fuel                                                     Fuel                                                     Fuel
+
+                                                                   Version 0.8 - Copyright 2001 WizKids, LLC. BattleTech�,BattleSpace� and AeroTech 2 are trademarks of WizKids, LLC.

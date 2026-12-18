@@ -1,0 +1,248 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/tables/at2_charts_and_tables.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_tables_at2_charts_and_tables_pdf_20261218.pdf
+TITLE: at2_charts_and_tables.pdf
+
+TM
+
+                                                                                                   CHARTS AND TABLES
+
+           ATTACK TABLE                                       CONTROL ROLL TABLE                                           RE-ENTRY TABLE
+
+Base To-Hit Number: Gunnery Skill                             Base Target Number: Piloting Skill                Situation               Modifier (max. 6)
+
+Range                          Modifier                       Modifiers                                         Craft has engine        +1 per box crossed out
+                                                                                                                             damage     +1 per box crossd out
+Short                          +0                             Pilot/crew damage    +1 per crossed box                                   +6
+                                                                                                                Craft has damage to
+Medium                         +2                                                                                            thrusters
+
+Long                           +4                             Avionics Damage      +1 per crossed box           Craft has no thrust*
+
+Extreme                        +8                             Life Support Damage +1 per crossed box
+
+Target/Intervening Conditions                                 Atmospheric operations +2                         * A craft is considered to have no thrust if it
+                                                                                                                cannot generate any thrust due to critical
+Angle of Attack                                                                                                 engine damage or a lack of fuel.
+
+Attack against aft             +0                             Above Safe Thrust    +1
+
+Attack against nose            +1
+
+Attack against side            +2
+
+Target is at 0 velocity        -2                             TURNING COST TABLE                                   RANDOM MOVEMENT TABLE
+
+Second or subsequent target -1                                           Current   Thrust Point
+                                                                         Velocity       Cost
+Weapon is capital scale vs.                                                                                       1D6
+                                                                                                                Die Roll
+target less than 500 tons.     +5*                                                                               Result                 Effect
+
+Firing through atmospheric hex@ +2 per hex                               0-2             1
+
+Firing into or out of screen hex +2                                      3-5             2                      1          Forward 1 hex, turn left 2 hexsides
+
+Attacker Conditions                                                      6-7             3                      2          Forward 1 hex, turn left 1 hexside
+
+Attacker exceeded Safe Thrust                                            8-9             4                      3-4 Forward 1 hex
+
+this turn                      +2                                        10              5                      5          Forward 1 hex, turn right 1 hexside
+
+Attacker is out of control     +2                                        11              6                      6          Forward 1 hex, turn right 2 hexsides
+
+Attacker has pilot damage      +1 per box                                12+       +1 per point
+
+Attacker has CIC or FCS critical +2 per box
+
+damage
+
+Attacker has sensors crit damage +1 per box or                                                    HIT LOCATION TABLE
+
+                               +5 if sensors                  FIGHTERS
+                                                              2D6
+                                             destroyed        Roll Nose                     Aft                 Side                    Above/Below
+Special Weapons and Equipment
+                                                               2 Nose/Weapon                Aft/Weapon          Nose/Weapon             Nose/Weapon
+Weapon is LB-X                 -1                              3 Nose/Weapon                Aft/Weapon          Wing/Gear               Wing/Gear
+                                                               4 Right Wing/Heat Sink       Right Wing/Fuel     Nose/Sensors            Nose/Sensors
+Weapon is pulse                -2                              5 Right Wing/Weapon          Right Wing/Weapon   Nose/Crew               Nose/Crew
+                                                               6 Nose/Avionics              Aft/Engine          Wing/Weapon             Wing/Weapon
+Weapon is heavy laser or MRM +1                                7 Nose/Control               Aft/Control         Wing/Avionics           Nose/Avionics
+                                                               8 Nose/FCS                   Aft/Engine          Wing/Bomb               Nose/Weapon
+Aerospace Fighter with TC      -1**                            9 Left Wing/Weapon           Left Wing/Weapon    Aft/Control             Aft/Control
+                                                              10 Left Wing/Heat Sink        Left Wing/Fuel      Aft/Engine              Aft/Engine
+Barracuda missile                                              11 Nose/Gear                 Aft/Heat Sink       Wing/Gear               Wing/Gear
+                                                              12 Nose/Weapon                Aft/Weapon          Aft/Weapon              Aft/Weapon
+(not teleoperated)             -2
+                                                              DROPSHIPS
+Goldfish                       +1                             2D6
+                                                              Roll Nose
+@ This applies to atmospheric hexes on the space map, not to
+hexes on the atmospheric or BattleTech maps                    2 Nose/Crew
+                                                               3 Nose/Avionics
+* Does not apply to capital missiles, which are designed to    4 Right Side/Weapon
+track small targets.                                           5 Right Side/Thruster
+                                                               6 Nose/FCS
+** Only applies to certain weapons (see p. 134, BMR or         7 Nose/Weapon
+p. 148, BMR(Revised))                                          8 Nose/Control
+                                                               9 Left Side/Thruster
+           HEAT POINT TABLE                                   10 Left Side/Weapon           Aft                 Side                    Above/Below
+                                                               11 Nose/Sensors
+Activity           Heat Points                                12 Nose/K-F Boom              Aft/Life Support    Nose/Weapon             Nose/Weapon
+Weapons Fire                                                                                Aft/Control         Wing/FCS                Wing/FCS
+                   Per Combat Tables.                         JUMPSHIPS/WARSHIPS            Right Side/Weapon   Nose/Sensors            Nose/Sensors
+Heat Sinks                      pp. 99-101                    2D6                           Right Side/Door     Side/Thruster           Side/Thruster
+                                                              Roll Nose                     Aft/Engine          Side/Cargo              Side/Cargo
+                   -1 per operational heat sink                                             Aft/Weapon          Side/Weapon             Side/Weapon
+                   -2 per operational double                   2 Nose/Life Support          Aft/Docking Collar  Side/Door               Side/Door
+                                                               3 Nose/Control               Left Side/Door      Side/Thruster           Side/Thruster
+                                heat sink                      4 Fore-Right/Weapon          Left Side/Weapon    Aft/Avionics            Aft/Avionics
+                                                               5 Fore-Right/Thruster        Aft/Gear            Aft/Engine              Aft/Engine
+Engine damage +2 per hit                                       6 Nose/CIC                   Aft/Fuel            Aft/Weapon              Aft/Weapon
+                                                               7 Nose/Control
+       WEAPON RANGE TABLE                                      8 Nose/Sensors
+                                                               9 Fore-Left/Thruster
+Range               Hexes       Hexes                         10 Fore-Left/Weapon           Aft                 Side
+Bracket          (Standard)    (Capital)                       11 Nose/Crew
+                                                               12 Nose/K-F Drive            Aft/Fuel            Nose/Weapon
+Short                0 - 6     0 - 12                                                       Aft/Avionics        Nose/Avionics
+                                                                                            Aft-Right/Weapon    Front-Side/Grav Deck
+Medium               7 - 12    13 - 24                                                      Aft-Right/Thruster  Front-Side/Weapon
+                                                                                            Aft/Engine          Front-Side/Docking Collar
+Long               13 - 20     25 - 40                                                      Aft/Weapon          Front-Side/K-F Drive
+                                                                                            Aft/Engine          Aft-Side/Cargo
+Extreme            21 - 25     41 - 50                                                      Aft-Left/Thruster   Aft-Side/Door
+                                                                                            Aft-Left/Weapon     Aft-Side/Weapon
+                                                                                            Aft/Control         Aft/Weapon
+                                                                                            Aft/K-F Drive       Aft/Engine
+
+                               Copyright 2002 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.
+
+
+                                                                                                 TM
+
+                                                                                                  CHARTS AND TABLES
+
+          ATMOSPHERIC                        Hexrow       ALTITUDE TABLE
+     CONTROL MODIFIERS
+                                             Ground                                     Max. Safe
+                                              Row 1             Altitude (km) Velocity
+                                              Row 2
+Condition                      Control Roll   Row 3                    0 - 17                2
+Per 20 points of damage         Modifiers     Row 4
+Unit is spheroid Dropship           +1       Interface                 18 - 35               3
+Unit is aerodyne Dropship
+Unit is fighter                     +1                                 36 - 53               6                               RAMMING
+                                                                                                                        ATTACKS TABLE
+                                     0                                 54 - 71               9
+                                                                                                              Base To-Hit Number: 6 + (target Piloting
+                                    -1                                 72 - 89               12               Skill - attacker Piloting Skill)
+
+                                                                       90 - 107              15
+
+STRAIGHT MOVEMENT TABLE                            ALTITUDE LEVEL TABLE                                       Modifiers
+                                                                                                              Attacker existing damage:
+Minimum Stright Movement (in hexes)          Altitude          Minimum                  Maximum                                                             +1
+                                              Level           (in meters)               (in meters)               Sensor Damage                             +1 per box
+                Aerospace/                                                                                        Avionics damage
+                                                                                                                                                            +4
+Effective Conventional Aerodyne              11 (Space)               18,000+                                 Target is:                                    +2
+                                                  10                   5,001                                      Fighter
+Velocity         Fighter        Dropship           9                   2,001             18,000                   Dropship                                    0
+                                                   8                   1,001             5,000                    Jumpship                                  +1
+1-3                 1/1                1           7                    751              2,000                    Warship                                    -1
+                                                   6                    501              1,000                    Space station                              -2
+4-6                 1/1                2           5                    251                750                    Cannot spend thrust
+                                                   4                    151                500                                                                -2
+7-9                 2/1                3           3                    101                250                 Attacker is:                                   -1
+                                                   2                     51                150                     Fighter                                   +1
+10-12               3/2                4                                  1                100                      Dropship
+                                              1 (NOE)                     0                                         Warship
+13-15               4/3                5     0 (Ground)                                    50
+                                                                                            0
+16+                 5/4                6
+
+     STRAIGHT MOVEMENT                                                           SPECIAL MANEUVER TABLE
+ON BATTLETECH MAPS TABLE
+                                                                       Min/Max Thrust Piloting
+Effective       Minimum Stright Movement     Maneuver                  Velocity Cost Modifier Effect
+Velocity                    (in hexes)
+                                   5
+     1
+
+2                           6                Loop                          Min 4         4                +1  The unit spends its first 4 points of velocity in the loop,
+
+                                                                                                              though the actual velocity remains unchanged. The
+
+3                           8                                                                                 remainder is spent normally.
+
+4                           10               Immelmann                     Min 3         4                +1  The unit gains two altitude levels and ends the maneuver
+
+                                                                                                              facing any hexside. Velocity drops by 2. The remainder is
+
+5                           13                                                                                spent normally
+
+6                           16               Split-S                       Any         2                  +2  The unit loses two altitude levels and ends the maneuver
+                                                                                   Velocity
+                                                                                                              facing any hexside. Velocity increases by 1.
+
+7                           20               Hammerhead turn Any                                          +3  The unit remains in the hex it started, but turns 180 degrees.
+
+8                           25               Half-roll                     Any           1                -1  The unit rolls 180 degrees, reversing left and right sides
+
+9                           32                                                                                and up/down facing.
+
+                                             Barrel roll                   Min 2         1                0   The unit rolls 360 degrees, ending with the same facing.
+
+                                                                                                              Velocity drops by 1.
+
+FIGHTER RETURN TABLE                         Side-slip                     Any           1                0   Instead of moving into the hex directly ahead, the unit
+
+                                                                                                              moves into the front-left or front-right hex without changing
+
+Safe Thrust         Turns before Return                                                                       facing.
+
+       1-4                      3
+
+       5-8                      2            DOCKING MODIFIERS TABLE                                          DOCKING DAMAGE TABLE
+
+     9-12                       1            Condition                                      Modifier          Margin of
+                                                                                                               Failure
+     13+                        0            Unit has critical damage to thruster           +1/box                            Effect
+                                                                                                                      0
+                                             Docking conducted during combat*                +2                               Docking successful.
+
+                                             Docking unit is JumpShip                        +4               1               Docking successful. Both docking collars
+
+ADVANCED INITIATIVE TABLE                    Docking unit is Warship                         +3                               take 1 box of damage.
+
+Initiative = Control Roll MoS/MoF            Docking unit is Dropship over 20,000 tons       +2               2               Docking unsuccessful. The craft miss each
+             + Class Modifier
+                                             Docking unit is Dropship under 5,000 tons       -1                               other, but the pilot can attempt another
+
+                                             Per 15 minutes added to docking time            -1                               docking in 10 minutes.
+
+Class Modifiers                              Per 5 minutes subtracted from docking time      +1               3               Docking unsuccessful. Both docking collars
+
+       Fighter                  +3           Sensor damage                                  +1/box                            suffer damage, cross off 1 box. The pilot
+
+                                             Avionics Damage                                +1/box                            can attempt another docking after a delay
+
+       Small Craft              +0           Trained docking pilot used**                    -2                               of 10 minutes.
+
+       Dropship                 +0           Docking collar damaged                         Double            4+              Docking unsuccessful. Apply conventional
+                                                                                            docking
+       Warship                     -3                                                                                         damage equal to the (MoF - 3) x 10 to the
+                                                                                              time
+                                                                                                                              nose of the docking unit and the side of the
+
+       JumpShip                    -5        * This modifier applies to any docking attempts made within                      (JumpShip/Warship) or nose (DropShip) of
+                                             10 hexes of units fireing or being fired upon during the
+                                             docking procedure.                                                               the target unit. The pilot can attempt
+
+       Station                     -5                                                                                         another docking after 10 minutes.
+
+                                             **See Piloting (Expanded), p. 55.
+
+                                   Copyright 2002 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.

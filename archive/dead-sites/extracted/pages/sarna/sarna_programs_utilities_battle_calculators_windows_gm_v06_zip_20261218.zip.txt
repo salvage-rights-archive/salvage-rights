@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/windows/gm-v06.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_windows_gm_v06_zip_20261218.zip
+TITLE: gm-v06.zip
+
+ZIP archive with 32 entries:
+  SETUP1.EX_ (59115 bytes)
+  VSHARE.38_ (8842 bytes)
+  STKIT416.DL_ (4086 bytes)
+  VB40016.DL_ (580306 bytes)
+  OC25.DL_ (306325 bytes)
+  OLE2.DL_ (171047 bytes)
+  TYPELIB.DL_ (108831 bytes)
+  OLE2DISP.DL_ (88581 bytes)
+  OLE2PROX.DL_ (24460 bytes)
+  OLE2CONV.DL_ (35631 bytes)
+  STORAGE.DL_ (89252 bytes)
+  COMPOBJ.DL_ (61736 bytes)
+  OLE2.RE_ (5762 bytes)
+  OLE2NLS.DL_ (98843 bytes)
+  STDOLE.TL_ (2856 bytes)
+  SCP.DL_ (7744 bytes)
+  VAEN21.OL_ (23044 bytes)
+  CTL3DV2.DL_ (14841 bytes)
+  COMDLG16.OC_ (46105 bytes)
+  TABCTL16.OC_ (67828 bytes)
+  DBLIST16.OC_ (74916 bytes)
+  DBGRID16.OC_ (173744 bytes)
+  GRDKRN16.DL_ (103631 bytes)
+  DAO2516.DL_ (270426 bytes)
+  MSAJT200.DL_ (617887 bytes)
+  MSJETERR.DL_ (8050 bytes)
+  MSJETINT.DL_ (12952 bytes)
+  VBAJET.DL_ (1936 bytes)
+  VBDB16.DL_ (49450 bytes)
+  GM-V06.EX_ (23383 bytes)
+  SETUP.LST (8196 bytes)
+  SETUP.EXE (30722 bytes)

@@ -1,0 +1,29 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/is-odd.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_is_odd_zip_20261218.zip
+TITLE: is-odd.zip
+
+ZIP archive with 1 entries:
+  is-odd.txt (2488 bytes)
+
+--- Preview: is-odd.txt ---
+ORIG  NAME                        TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+VR25  STG-10 Stinger LAM          30  L         535   1484  0   2790612   180 6/9/6     96  9  15/4   10/4   8  12 11 ML 2xSL
+AERO  STG-A4 Stinger LAM          30  L         596   1484  0   2867800   180 6/9/6     80  9  12/3   9/3    6  10 11 3xML
+AERO  WSP-105 Wasp LAM            30  L         481   1439  0   2797925   180 6/9/6     80  9  12/3   9/3    6  10 11 ML SRM2(50)
+AERO  PHX-HK2 Phoenix Hawk LAM    50  L         862   0     0   5224374   250 5/8/5     128 6  23/5   18/4   10 15 12 LL 2xML MG(200) MG
+VR25  PHX-HK2M Phoenix Hawk LAM   50  L         859   0     0   5316249   250 5/8/5     128 6  23/5   18/4   10 15 12 LRM10(24) 2xML
+
+ORIG  NAME                        TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3055  ZPH-1A Tarantula            25  Q X     D 636   1602  195 3666979   200 8/12/8    72  6  10/6   7/4    7  7  10 2xML SSRM2(50)
+3060  BSN-3K Bishamon             45  Q X E   D 1089  0     0   8858340   315 7/11/0    168 9  21/6   17/5   22 22 10 MRM20(12) 2xML+ 2xMPL
+3060  BSN-4K Bishamon             45  Q X E   D 997   0     0   10725215  315 7/11/0    168 9  21/6   17/5   22 22 10 MRM10(12) 2xSL+ 2xMPL c3m
+3025  SCP-1N Scorpion             55  Q         786   2289  412 5264652   330 6/9/0     112 8  24/8   11/5   10 10 10 PPC SRM6(15)
+3050  SCP-1O Scorpion             55  Q       D 785   2323  419 5356800   330 6/9/0     112 8  24/8   11/5   10 10 10 PPC+ SRM6(15)
+3060  BGS-1T Barghest             70  Q X     D 1205  0     0   16392306  350 5/8/0     208 9  30/9   21/6   27 26 10 LB20(20) 2xLL+
+3060  BGS-2T Barghest             70  Q X     D 1319  0     0   16122006  350 5/8/0     216 9  33/10  22/6   24 30 11 UAC20(20) PPC+ ()
+3025  GOL-1H Goliath              80  Q         1200  5612  0   7616641   320 4/6/0     232 9  30/19  20/13  24 30 17 PPC 2xLRM10(24) 2xMG(200)
+3050  GOL-3M Goliath              80  Q X       1200  3944  739 7636440   320 4/6/0     240 9  30/19  21/13  26 31 17 GR(8) 2xLRM10(24) 2xMG(400) ()
+3060  SRC-3C Sirocco              95  Q       D 1807  0     0   10115040  285 3/5/0     309 9  40/20  25/15  40 40 13 2xUAC10(40) 4xML+ 2xML+* MPL ecm apod apod
+3060  SRC-5C Sirocco              95  Q       D 1849  0     0   10167690  285 3/5/0     309 9  40/20  25/15  40 40 12 2xLGR(32) 2xSRM4(25) 2xML+ 2xML+* MPL ecm () apod apod apod apod
+

@@ -1,0 +1,65 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/dvs-t2r.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_dvs_t2r_zip_20261218.zip
+TITLE: dvs-t2r.zip
+
+ZIP archive with 1 entries:
+  dvs-t2r.txt (1209 bytes)
+
+--- Preview: dvs-t2r.txt ---
+_______DVS-T2R____________________________DEVISTATOR____________________
+
+
+
+TONNAGE:							100
+
+INTERNAL STRUCTURE:						10
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	3
+	RUNNING MP:	5
+	JUMPING MP:	0
+
+HEAT SINKS:			15(30)				 5.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			280				17.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		31		45/10
+	Rt/Lt TORSO		21		31/9
+	Rt/Lt ARM		17		34
+	Rt/Lt LEG		21		34
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+AutoCannon 20			RA		10		14.0
+ AMMO (AC) 10			RT		 2		 2.0
+CASE				RT		 1		 0.5
+ER Large Laser			RT		 2		 5.0
+Medium Pulse Laser		RL		 1		 2.0
+Medium Pulse Laser		RL		 1		 2.0
+ER Large Laser			CT		 2		 5.0
+Medium Laser			 H		 1		 1.0
+AutoCannon 20			LA		10		14.0
+ AMMO (AC) 10			LT		 2		 2.0
+CASE				LT		 1		 0.5
+Medium Pulse Laser		LL		 1		 2.0
+Medium Pulse Laser		LL		 1		 2.0
+
+
+
+	I have never been completely satisfied with this mech but it does 
+have some nice damage curves though I have never been very sucessful with 
+it in combat.  Maybe it is just my style of combat that the mech doesn't 
+agree with.  It should work.  Suggestions are welcome.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

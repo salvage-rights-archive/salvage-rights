@@ -1,0 +1,47 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_rockybay_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_rockybay_v1_zip_20261218.zip
+TITLE: pa_s_rockybay_v1.zip
+
+ZIP archive with 2 entries:
+  Rocky Bay Info..txt (922 bytes)
+  ROCKYBAY.dpk (160864 bytes)
+
+--- Preview: Rocky Bay Info..txt ---
+Shadowcat
+
+BLAA8357@Juno.com
+
+Rocky Bay
+
+All three force groups are dropped on seperate islands, each having a
+specific objective to complete.  Team 3 will capture HQ and reveal
+hidden Mobile Orbital Guns.
+
+Port Arthur
+
+Solo Mission
+
+Elite
+
+1)Destroy Ward's Madcat, Furey's Vulture, and a Novacat at 'Mech 
+  Production Facility
+2)Destroy main power
+3)Capture HQ to reveal location of hidden Mobile Orbital Guns
+4)Destroy Mobile Orbital Guns using artillary
+
+2 small artillery
+1 large artillery
+2 sensor probes
+1 camera drone
+650000 rp
+575 tons
+clan
+
+This is my first map, team two was supposed to be only two 'mechs, but
+I forgot to change the limit before i closed the map and wrote a dpk.
+I used elementals, so every time i messed up I had to reopen the map, ugh...
+I will update it soon.  Team 1 and 3 have extremely hard missions.  I played
+with music and changed brains, hehe...
+
+

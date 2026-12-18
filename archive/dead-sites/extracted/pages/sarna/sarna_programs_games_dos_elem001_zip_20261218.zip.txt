@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/dos/elem001.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_dos_elem001_zip_20261218.zip
+TITLE: elem001.zip
+
+ZIP archive with 7 entries:
+  ELEM.EXE (38528 bytes)
+  ELEM.BAT (60 bytes)
+  SYSOP.DOC (1964 bytes)
+  REGISTER.FRM (1751 bytes)
+  REG.KEY (7 bytes)
+  FILE_ID.DIZ (40 bytes)
+  elem001.txt (679 bytes)
+
+--- Preview: elem001.txt ---
+-------------------------------------------------
+Elementals v0.01
+ 
+Author:    Trevor Ryder
+Home BBS:  Polymorphism BBS (604) 765-0785  14.4k
+E-mail:    ttryder@oksun1.okanagan.bc.ca
+ 
+Using: TP6.0 and JSDoor v1.30a by John Stephenson
+-------------------------------------------------
+This is a fairly straight forward BBS DOOR game 
+loosely based on Clan Elementals from Battletech.
+ 
+Try it out for yourself, you'll see what it does.
+-------------------------------------------------
+ 
+THIS IS NOT AN MSDOS BASED GRAPHICAL GAME, IT IS
+A MULTI-PLAYER BBS SYSTEM GAME, IF YOU AREN'T A
+SYSOP OR YOU DON'T CALL MODEM BBS'S, THEN THIS
+PROGRAM ISN'T FOR YOU!  :)
+

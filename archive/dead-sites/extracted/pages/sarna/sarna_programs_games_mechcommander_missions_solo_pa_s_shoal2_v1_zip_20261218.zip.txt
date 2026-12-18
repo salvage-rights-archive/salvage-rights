@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_shoal2_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_shoal2_v1_zip_20261218.zip
+TITLE: pa_s_shoal2_v1.zip
+
+ZIP archive with 2 entries:
+  ShoalM2.dpk (176375 bytes)
+  ShoalM2.txt (889 bytes)
+
+--- Preview: ShoalM2.txt ---
+A Shoal Too Far- Part 2
+by Frozen_Warrior
+
+Solo Port Aurthur Mission
+
+Primary objective: 
+
+1- Capture Data Center
+2- Capture Resource Bunkers
+3- Destroy both Orbital Guns
+4- Escape to Extraction Point
+
+Mission Objective: Your clan is still fighting the Fire Serpants. You are a commando unit dropped behind enemy lines to destroy enemy command and communication facilities in a heavily forested area in which there's a main base and 2 smaller bases. After the objectives are complete, you must enter the landing pad in the main base to be extracted.
+
+Arty: None
+Probes: None
+Time Limit: None
+Drop Weight: 500
+RP: 625000
+Tech BaseL Clan
+
+Author's Notes: A big step from the 1st mission in the series. Instead of an island hop, its a forest firefight. Be sure to keep your mechs healthy when you take out the smaller bases, as there is not a single repair bay in them ;)

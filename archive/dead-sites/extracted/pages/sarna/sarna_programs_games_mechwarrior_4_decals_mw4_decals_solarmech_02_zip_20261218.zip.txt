@@ -1,0 +1,54 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/mw4_decals_solarmech_02.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_mw4_decals_solarmech_02_zip_20261218.zip
+TITLE: mw4_decals_solarmech_02.zip
+
+ZIP archive with 41 entries:
+  1-bw.tga (4114 bytes)
+  2-bw.tga (4114 bytes)
+  3-bw.tga (4114 bytes)
+  4-bw.tga (4114 bytes)
+  5-bw.tga (4114 bytes)
+  6-bw.tga (4114 bytes)
+  7-bw.tga (4114 bytes)
+  8-bw.tga (4114 bytes)
+  9-bw.tga (4114 bytes)
+  balance.tga (4114 bytes)
+  blackshield1.tga (4114 bytes)
+  chaos1.tga (4114 bytes)
+  chaos2.tga (4114 bytes)
+  comet-r.tga (4114 bytes)
+  crushem!.tga (4114 bytes)
+  dabomb.tga (4114 bytes)
+  die-2.tga (4114 bytes)
+  flameing-skull.tga (4114 bytes)
+  ghost.tga (4114 bytes)
+  helmet-b.tga (4114 bytes)
+  law1.tga (4114 bytes)
+  law2.tga (4114 bytes)
+  nofear.tga (4114 bytes)
+  num-1.tga (4114 bytes)
+  num-2.tga (4114 bytes)
+  num-3.tga (4114 bytes)
+  num-4.tga (4114 bytes)
+  num-5.tga (4114 bytes)
+  num-6.tga (4114 bytes)
+  num-7.tga (4114 bytes)
+  num-8.tga (4114 bytes)
+  num-9.tga (4114 bytes)
+  pattern1.tga (4114 bytes)
+  redskull.tga (4114 bytes)
+  shield1.tga (4114 bytes)
+  silhouette-br.tga (4114 bytes)
+  skull-helmet.tga (4114 bytes)
+  star-gw.tga (4114 bytes)
+  target.tga (4114 bytes)
+  torch.tga (4114 bytes)
+  readme.txt (846 bytes)
+
+--- Preview: readme.txt ---
+This is a collection of new decals for use with the game Mechwarrior 4: Vengeance. To use them put the decals you wish to use in the following directory. "Mech4/Content/textures/customdecals". The next time you run the game, go into "Options" and select the decal.
+All these decals are original works and have not been copied from another source. Feel free to modify these decals, but you have to send me a copy if you are doing something more than changing a color or two. I may consider doing unique decals, if I find the idea interesting enough. (A bribe of some sort can make thing more interesting :)
+These zip may be freely distributed as long as this text file is included. These decals may not appear in any "pay for" website, CD or collection of any kind without written approval beforehand. 
+I can be reached at Solarmech@aol.com  
+

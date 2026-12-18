@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/sct-2-b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_sct_2_b_zip_20261218.zip
+TITLE: sct-2-b.zip
+
+ZIP archive with 1 entries:
+  sct-2-b.txt (1211 bytes)
+
+--- Preview: sct-2-b.txt ---
+___________SCT-2-B_____________________________SCOUT_______________________
+
+
+
+TONNAGE:							15
+
+INTERNAL STRUCTURE:		endo steel			 0.75
+
+ENGINE:				135 XL				 2.25
+
+	WALKING MP:		 9(18)
+	RUNNING MP:		14(18)
+	JUMPING MP:		 0
+
+HEAT SINKS:			10
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			36 ff 				 2.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			3		 5
+	CENTER TORSO		5		5/0
+	Rt/Lt TORSO		4		5/0
+	Rt/Lt ARM		2		 3
+	Rt/Lt LEG		3		 5
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Medium Laser			CT		1		 1.0
+Small Laser			RA		1		 0.5
+Small Laser			LA		1		 0.5
+MASC				CT		1		 1.0
+
+	Designed to be able to perform the same roll as a standard Locust
+or Flea, this mech acomplishes its task extremely well with less unit
+cost.  Although it lacks rear armor, any half-way decent tech can change
+that, or a good pilot can just not let anyone in behind him.  Besides, the
+life expectancy of this mech is almost nil in a real combat.  Its best bet
+is to hide among a bunch of friendly mechs and snipe a few stray shots.
+A great mech for snatch-N-grab raids where speed is important; because, it
+has hands unlike the Flea or Locust
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

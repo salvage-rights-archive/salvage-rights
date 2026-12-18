@@ -1,0 +1,60 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3057_revised/3057r_baron_destroyer_200-201.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3057_revised_3057r_baron_destroyer_200_20_20261218.pdf
+TITLE: 3057r_baron_destroyer_200-201.pdf
+
+BARON (DESTROYER)
+
+      By the start of the twenty-sixth century, the Terran Hegemony was turning to a   Armor
+strategy of "aggressive peacemaking" as a means of dealing with the rest of the              Fore: 31
+Inner Sphere. Part of that policy required the Hegemony Armed Forces to maintain a           Fore-Sides: 29
+technological (if not numerical) superiority against all opponents. Even as Hegemony         Aft-Sides: 29
+diplomats sought to bind the other Great Houses with trade and peace treaties, the           Aft: 25
+HAF continued to develop ever more deadly weapon systems to back them up.
+Unfortunately, the rapid pace of development also meant that equipment could be        Cargo:                                        2 Doors
+out of date before it even entered service.                                                  Bay 1: Fighters (6)                     1 Door
+                                                                                             Bay 2: Small Craft (6)                  1 Door
+      Construction of the first Baron-class Destroyer was started in 2515, but was           Bay 3: Cargo (137,962 tons)
+halted when flaws were discovered in all three of the revolutionary Palenkov-Reese
+engines. Although the fault was correctable, it took two years to do so and the drive  DropShip Capacity: 0
+performance was significantly reduced. Unsurprisingly, the Baron-class Destroyer       Grav Decks: 1 (65 meters diameter)
+would ultimately prove disappointing after these fatal delays. As a result, Star       Escape Pods: 38
+League member States were presented with over half of the extent vessels in            Life Boats: 13
+2582, while the remainder served the SLDF. Although the Baron-class Destroyer          Crew: 40 officers, 150 enlisted/non-rated, 43 gunners, 42 bay personnel, 10 first-
+would see action in the Reunification War, their performance remained lackluster.      class passengers, 20 second-class passengers
+
+      The design was not a complete failure, however, for it possessed generously      Ammunition: 320 rounds NAC/10 ammunition (64 tons), 60 White Shark missiles
+sized fuel bunkers and extra accommodation for thirty passengers. High-ranking         (2,400 tons)
+Star League diplomats, officials and officers often employed these Destroyers as
+armed transports, especially when traveling in the Periphery. Insurgents might have    Notes: Mounts 256 tons of Improved Ferro-Aluminum armor.
+the resources to go after a JumpShip, but a half-million tons of Destroyer was
+another matter.                                                                        Weapons:                                             Capital Attack Values (Standard)
+                                                                                       Arc (Heat) Type                               Short Medium Long Extreme Class
+      The SLDF decommissioned the Baron-class in 2720, selling them to member          Nose (312 Heat)
+states, where they served until eliminated by attrition in the Succession Wars. The                                                  21       21  21  -- Capital Laser
+DCS Yedo, the last Baron-class Destroyer, was vaporized by the battlecruiser LCS                        6 NL35
+Invincible at the Hesperus system's nadir jump point in 2853.                          FL/FR (90 Heat)                               20       20  20  -- Capital AC
+                                                                                                                                                      6 Capital Missile
+BARON (DESTROYER)                                                                                       2 NAC/10 (80 rounds)         6        6   6
+                                                                                                        2 White Shark (20 missiles)
+Tech: Star League                                                                      LBS/RBS (520 Heat)                            35       35  35  -- Capital Laser
+Introduced: 2520                                                                                        10 NL35
+Mass: 480,000 tons                                                                     AL/AR (60 Heat)                               20       20  20  -- Capital AC
+Length: 545.5 meters                                                                                    2 NAC/10 (80 rounds)
+Sail Diameter: 1,150 meters                                                            Aft (186 Heat)                                11       11  11  -- Capital Laser
+Fuel: 6,500 tons (16,250)                                                                               3 NL35                                        6 Capital Missile
+Tons/Burn-day: 39.52                                                                                    2 White Shark (20 missiles)  6        6   6
+Safe Thrust: 2
+Maximum Thrust: 3
+Sail Integrity: 4
+KF Drive Integrity: 11
+Heat Sinks: 1,100
+Structural Integrity: 30
+Battle Value: 34,661
+
+200
+
+
+BARON (DESTROYER)
+
+                                                                                                                                                                                                        201

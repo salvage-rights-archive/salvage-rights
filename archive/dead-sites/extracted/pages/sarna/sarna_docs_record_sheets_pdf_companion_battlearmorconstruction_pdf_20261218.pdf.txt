@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/companion_battlearmorconstruction.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_companion_battlearmorconstruction_pdf_20261218.pdf
+TITLE: companion_battlearmorconstruction.pdf
+
+BATTLE ARMOR CONSTRUCTION WORKSHEET
+
+Type:                                Tech Base: Inner Sphere Clan
+
+                                     Mass Loc Weapon AP STR DEX REF Size Move Cost
+
+                                     (Kg)            Slots                (C-Bills)
+
+Config:             Humanoid
+
+                    Quad
+
+Chassis Type:       PA(L)     Light
+
+                    Medium Heavy
+
+                    Assault
+
+Movement
+
+Ground:
+
+Jump
+
+UMU:
+
+VTOL:
+
+Manipulators
+
+RA:
+
+LA
+
+Armor
+
+Type
+
+Points:
+
+M/B/E/X:
+
+Clan Technology Modifier (+10%)
+
+Weapons
+
+Modular Anti-Mech Weapons
+
+Equipment
+
+Elective Modifiers
+Totals
+
+Mechanized Battle Armor:             Swarm Attacks:         Leg Attacks:
+
+Notes:
+
+Permission given to photocopy. �2003 WizKids, LLC. Classic BattleTech and Classic BattleTech RPG are Trademarks and/or Registered Trademarks of WizKids, LLC. All Rights Reserved.

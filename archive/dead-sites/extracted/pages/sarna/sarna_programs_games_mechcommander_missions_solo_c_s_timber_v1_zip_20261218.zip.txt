@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_timber_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_timber_v1_zip_20261218.zip
+TITLE: c_s_timber_v1.zip
+
+ZIP archive with 2 entries:
+  TimberRaid.dpk (198254 bytes)
+  TimberRaid.txt (628 bytes)
+
+--- Preview: TimberRaid.txt ---
+Aurthor TWolf
+
+Email Address Mak913@aol.com
+
+Mission title TimberRaid
+
+Mission description   Aclan wolf raid into Fade Falcon territory during the refusal war.  You need to capture a Jade Falcon forward base and destory some orbital guns.
+
+Planet Cermak
+
+Solo Mission
+
+Mission objectives  Capture Jade Falcon forwad base and destroy orbital guns.
+
+Mission settings  Small artillery 1
+		  Large artillery 0
+		  Camera Drones 0
+		  Sensor probes 3
+		  time limit 15 min
+		  R.P.  1000000
+		  Drop weight 300 tons
+		  Technology base Clan
+
+Author comments.  This is my 1st mission and I think its a good one.

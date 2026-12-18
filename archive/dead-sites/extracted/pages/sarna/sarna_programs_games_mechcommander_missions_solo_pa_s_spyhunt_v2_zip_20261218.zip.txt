@@ -1,0 +1,24 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_spyhunt_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_spyhunt_v2_zip_20261218.zip
+TITLE: pa_s_spyhunt_v2.zip
+
+ZIP archive with 2 entries:
+  SpyHuntData.txt (415 bytes)
+  SpyHunt.dpk (153648 bytes)
+
+--- Preview: SpyHuntData.txt ---
+Author: BloodRede
+Faculty4@aol.com
+Spy Hunt
+Kill the spy at all costs
+port author
+solo mission
+Kill the spy at all costs, destroy hpg, destroy all eneimies, capture turrets
+1 small artillery
+clan tech
+60000 rp
+100 max tons
+time limit none
+Not as easy as one might think, for example with 60000rp you can only buy up to a shadow cat or nova cat w
+with some vehicles and your facing 1 Turkina + 2 ravens.

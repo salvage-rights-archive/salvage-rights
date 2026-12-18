@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cplt-c5.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cplt_c5_zip_20261218.zip
+TITLE: cplt-c5.zip
+
+ZIP archive with 1 entries:
+  cplt-c5.txt (1855 bytes)
+
+--- Preview: cplt-c5.txt ---
+_________CLPT-C4______________________________CATAPULT__________________
+
+
+
+TONNAGE:							65
+
+INTERNAL STRUCTURE:		endo steel			 3.25
+
+ENGINE:				260 XL				 6.75
+
+	WALKING MP:	4
+	RUNNING MP:	6
+	JUMPING MP:	4
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			160				10.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		21		23/9
+	Rt/Lt TORSO		15		20/8
+	Rt/Lt ARM		10		15
+	Rt/Lt LEG		15		12
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Arrow IV			RA/T		10/5		15.0
+ AMMO (ARROW IV) 10		RT		2		 2.0
+Arrow IV			LA/T		10/5		15.0
+ AMMO (ARROW IV) 10		LT		2		 2.0
+TAG				 H		1		 1.0
+Jump Jets			RL		2		 2.0
+Jump Jets			LL		2		 2.0
+
+
+						****** ARMS FLIP ******
+
+
+__________________________________________________________________________
+-------------------------- Optional Configuration ________________________
+--------------------------------------------------------------------------
+
+Remove TAG and replace with C-3 slave
+__________________________________________________________________________
+
+
+	The biggest problem with the 3050 Catapult is the fact that it
+only has 1 weapon 5 reloads and without assistance it can not hit the
+broad side of a Overlord Dropship.  this model corrects all those
+problems.  Toating its own tag gear it is completely capable of locking in
+its own targets and with 20 rounds for its 2 launchers ammo, while still a
+consideration, is no longer a problem.  With this version of a catapult in
+the field, the old tactic of trying to just get as close to it as possible
+as fast as possible is no longer an aceptable stratagy.  The first mech to
+try that will be in ALOT of pain.  especially if it is a C-3d Cat lance 3
+chances to lock... 6 launchers... 120pts damage.... Death is not far away.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

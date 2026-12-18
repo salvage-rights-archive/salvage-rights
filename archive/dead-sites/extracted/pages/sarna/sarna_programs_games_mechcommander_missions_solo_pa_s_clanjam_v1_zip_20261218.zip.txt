@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_clanjam_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_clanjam_v1_zip_20261218.zip
+TITLE: pa_s_clanjam_v1.zip
+
+ZIP archive with 2 entries:
+  clanjam.dpk (138000 bytes)
+  clanjam.txt (1077 bytes)
+
+--- Preview: clanjam.txt ---
+author:Edcoolbreeze
+Email:Edcoolbreeze@prodogy.net
+
+Mission title:Clanjam
+
+Description:Commander your battalion has been called upon to help our
+forces defend our base which has been under heavy attack fron the innersphere
+dogs. You must deny them the pleasure taking our base and help major 
+widowmaker defend it at all  costs. Who by the way is  the only surviving
+mech left from delta company after the heavy assalt from the IS dogs.
+major widowmaker is piloting a novacat, one of our best close range attack 
+units but he can't hold his position long. join him in his battle before
+its to late.
+
+Planet: port arthur
+
+Mission type: solo
+
+difficulty level: Veteran
+
+Primary mission objective: 1-destroy three mog's 2-defend clan base
+secondary objective: destroy all enemy forces
+
+Mission settings: small artillery 0, sensor probes 0, time limit 20 min,
+camera drones 0, large artillery 0, resource points 600,000, 
+drop weight 400 tons, Technology base: clan
+
+comments: Major widowmaker can't hold his position forever mechwarrior
+lets get to it!

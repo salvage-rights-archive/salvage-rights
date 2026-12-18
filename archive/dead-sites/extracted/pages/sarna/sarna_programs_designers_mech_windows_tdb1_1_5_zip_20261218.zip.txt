@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/tdb1_1_5.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_tdb1_1_5_zip_20261218.zip
+TITLE: tdb1_1_5.zip
+
+ZIP archive with 3 entries:
+  SETUP.LST (5528 bytes)
+  setup.exe (140800 bytes)
+  DBoard.CAB (3293165 bytes)

@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_savemitch_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_savemitch_v1_zip_20261218.zip
+TITLE: pa_s_savemitch_v1.zip
+
+ZIP archive with 2 entries:
+  SaveMitch.dpk (211485 bytes)
+  SaveMitch.txt (2129 bytes)
+
+--- Preview: SaveMitch.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: SaveMitch
+
+Mission Description: Initially a shoot-fest defense then a 
+tactical offense.
+
+
+Planet: Port Arthur (Modified MC Phase 3 - Mission 6 map) 
+(No links are in place on the maps, the builder has to do that) 
+
+Primary objective: Secure FASA HQ. Protect Mitch and some of the others.
+Secure allied sensor control. Destroy all Lizrd Clan forces. Destroy the 
+Lizard Lodge.
+
+Mission settings: Small artillery: 2
+		  Large artillery: 0
+                  Sensor probes: 2
+                  Camera drones: 1
+                  Time Limit: none
+                  Resource points: 330000
+                  Drop limit: 350
+                  Tech. Base: Inner Sphere
+
+Author coments: Mitch, mantis and other MC2 team members are 
+holding secret meetings at Fasa HQ. The planet is partially occupied 
+by the infamous Diminutive Flying Firebreathing Red Lizard Clan (Lizards).
+A shaking truce has been in effect with our allies. Many of the allied
+Palace Guard are fundamental BTech board gamers which is why the 
+MC2 team meeting at FASA HQ is secret. Their lives would be in danger
+if the Guards knew they were on planet.
+
+The Lizards found out about the meeting and are staging an offensive 
+against allied bases and the Palace. The attack on allied facilities 
+is to mask their real mission. Destroy Mitch and the MC2 team. 
+
+Your mission is to secure FASA HQ and protect Mitch..er.. and the others.
+You may assist the allies in the defense of their facilities but only as 
+long as it doesn't threaten your primary mission. The repair bays are 
+located in the two allied bases. (No where near FASA HQ.)
+
+Our allies are politically restricted from staging offensive operations. 
+They have even de-activated their sensor control as to not threaten the truce
+with the Lizards. Intelligence assumes that the allies will not think to 
+reactivate their sensor control in the midst of the upcoming battle. 
+You will have to secure the allied sensor control prior to launching your 
+own offinsive to destroy the lizards and their Lizard Lodge.

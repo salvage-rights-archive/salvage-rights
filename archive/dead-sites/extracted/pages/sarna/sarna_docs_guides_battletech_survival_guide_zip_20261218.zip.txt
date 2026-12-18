@@ -1,0 +1,195 @@
+SOURCE: https://www.sarna.net/files/download/docs/guides/battletech_survival_guide.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_guides_battletech_survival_guide_zip_20261218.zip
+TITLE: battletech_survival_guide.zip
+
+ZIP archive with 1 entries:
+  battletech_survival_guide.txt (36327 bytes)
+
+--- Preview: battletech_survival_guide.txt ---
+========
+Newsgroups: rec.games.mecha
+Subject: The Unofficial Battletech Survival Guide - btusg.txt [1/1]
+From: jonesev@cadvision.com (Evan Jones)
+Date: 13 Mar 1996 14:23:03 GMT
+
+Legal Stuff: BATTLETECH, 'MECH, BATTLEMECH, and MECHWARRIOR are trademarks
+of FASA Corporation, used here without permission.
+
+NOTE TO FASA: It is my belief that PLAYERS make a wargame/RPG what it is,
+and in creating this text, I hope that I have not infringed on your
+copyrights, but instead have made an addition to the Internet Battletech
+Community.
+
+Permission is granted by the author to distribute this text as long as it
+remains unchanged, no fee is charged and credit is given where it is due.
+
+
+
+Now, without further ado, I am proud to present:
+
+                  THE UNOFFICIAL BATTLETECH SURVIVAL GUIDE
+
+                          Compiled By: Evan Jones
+      Contributors: Jon Bezeau (Jonboy!), Lander Williams, Gary Kramer
+
+The battlemech stomps on to the field. The pilot's skill was unmatched. How
+  did he manage to become such a fearsome pilot? Years of battle? Hours of
+        simulator time? Nope, he just memorized the Survival Guide.
+
+This guide was created when I noticed there was no comprehensive guide to
+battletech tactics. Sure, there are some basic texts, but no large guide
+that deals with almost everything. This guide tries to achieve that goal.
+We (The editor and contributors) know that in the current form this guide
+does not deal with everything. With your help, it could become just that.
+If you have submissions for this guide, look under the contact information
+at the bottom of the guide.
+
+Table of Contents
+
+  1. Rules of Thumb
+  2. Unit Type Laws
+  3. Mech Construction/Selection Tips
+  4. Lance Star Composition
+  5. To-hit Chance Tables
+  6. Editors Note/Contact Information
+
+
+                               RULES OF THUMB
+
+   These are rules that will generally help you while playing Battletech
+
+Table of Contents
+
+  1. The Law of Positioning
+  2. The Movement Law
+  3. The Law of Weapon Fire
+  4. The Partial Cover Law
+  5. The Law of the Rear Arc
+
+---------------------------------------------------------------------------
+
+                          The Law of Positioning
+
+This law is the most important. It is the aspect of Battletech that you
+should consider before all the others.
+
+Position is everything in Battletech. Mech combat is like low speed dog
+fighting. Behind another mech's back is most often the location that each
+pilot is trying to get to. If you do, you have a chance to pierce the
+weaker back armour, and get shot at by less weapons at the same time. At
+other times, you may wish to be on top of a hill, or run for cover, or head
+for water, depending on the situation. Here are some steps to determine
+where you want to be.
+
+  1. Determine your overall battle goal
+  2. Determine your goal for this turn
+  3. Find possible locations that will help to reach these goals
+  4. Chose the best position
+  5. Do it
+
+Here are the steps in detail.
+
+1. Determine your overall battle goal
+This simply means find what do you hope to achieve with this battle. Most
+of the time it is simply annihilation of the enemy. With this goal in mind,
+formulate a basic battle plan. It could be as simple as "We'll go one on
+one" to something more complex. You may also want to have a secondary goal
+in mind, so in case you are in position to complete the secondary goal then
+you will probably want to do so. Most often secondary goals are things you
+want to do, but will only do if the opportunity comes up while trying to
+complete the main goal.
+
+2. Determine your goal for this turn
+In this step you must keep your battle plan in mind and decide where you
+want to be. That is the most important you also will want to figure out
+what you want to do with your mechs this turn. You should pick your
+targets, and basically where you want to be or whatever else you want to
+do.
+
+3. Find possible locations that will help to reach these goals
+Now you must test out possible locations that you want to get to. You want
+to try to keep the other laws included in this section in mind (especially
+Law 2!). Here is a list of good situations you will want to keep your eye
+open for.
+
+Offensive Situations:
+These are if you want to kill some enemies
+
+   * Back Shot:
+     If you can get behind a mech, you probably want to do so. Unless of
+     course the hex you would be in is covered by another mech.
+   * Side Arcs:
+     Often in a long battle you will have badly damaged one side of a mech,
+     you want to be on that side to improve your weapon efficiency.
+   * Retreat:
+     Sometimes cutting off all combat options is a good idea. Retreat to a
+     location where no enemy mechs can see you, like behind a hill or in
+     deep forest. Then, if you really want to be protected, lie down. It
+     will make you harder to find. This can enable you to set up an ambush,
+     or else be able to attack the enemy when they don't suspect it or when
+     the enemy is being repressed by your lance mates. Another few guns at
+     such a crucial time can really make a diffrence and throw the enemy
+     formation out of whack.
+
+Defensive Situations:
+These are if you want to keep some armour
+
+   * Behind the Back:
+     Usually there are less weapons facing rear on a mech so you will get
+     hit less if you are behind one, unless it can flip arms. Mechs will
+     most often rotate their torso when you are in this position, but they
+     will only be able to hit you with one arm. If you can, make sure it is
+     the weaker arm.
+   * Cover:
+     If you are in serious trouble head for forest, deep water or tall
+     hills. Get yourself out of a mech's LOS or at least add a modifier to
+     his roll.
+   * Retreat:
+     If you are in deep trouble, it could be a good idea to run. Get out of
+     the LOS of all enemy mechs and lie down in some cover. By the time you
+     come back out, Your lancemates should have been able to get the
+     problem off your back, or else the mechs should be more damaged and
+     lower on ammo. They could even think you ran away.
+   * Use your range:
+     If you have a range advantage, use it! Stay far away from your
+     opponent and bombard them with long range firepower while they can't
+     hit you. Or you can try to get them in your medium range while you are
+     in their long range. It will make a difference!
+   * Back to the wall:
+     If you have a slower mech, get your back to a steep hill/cliff. That
+     way you can fire upon him without worrying about the annoying back
+     shot.
+
+Other Situations:
+These are situations that are not defensive OR offensive.
+
+   * High Heat:
+     Head for Level 1 or deeper water, just remember the Partial Cover Law!
+     Another way to lower heat is to retreat until your heat goes down,
+     then comeback ready to go.
+
+4. Chose the best possible location
+After you have ruled down the choices a bit you must now choose the best
+location. Sometimes it is easy to pick, sometimes hard. Basically you want
+to find a spot that will achieve your goals for the turn and will fit your
+battle plan. You must remember what you want to do with this turn.. There
+are no rules for this one. You must pick a location that YOU think is a
+good one.
+
+5. Do It!
+Move your mech to the spot you picked. Easy eh?
+
+---------------------------------------------------------------------------
+
+                             The Movement Law
+
+This law is a law to remember.
+
+The law is based on the fact that, if you want to hit and survive, it must
+be harder for your opponent to hit you then it is for you to hit him. It is
+inefficient to try to calculate all the terrain modifiers so just calculate
+movement modifiers. You can follow this simple chart. It looks ugly in
+HTML, better in ASCII.
+
+Mode of Movement | At Least 

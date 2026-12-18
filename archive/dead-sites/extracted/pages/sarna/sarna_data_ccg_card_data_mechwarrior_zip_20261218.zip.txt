@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/card_data/mechwarrior.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_card_data_mechwarrior_zip_20261218.zip
+TITLE: mechwarrior.zip
+
+ZIP archive with 1 entries:
+  mechwarrior.txt (52847 bytes)

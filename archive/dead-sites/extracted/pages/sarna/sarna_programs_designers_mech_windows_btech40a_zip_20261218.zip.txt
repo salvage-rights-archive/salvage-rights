@@ -1,0 +1,195 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/btech40a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_btech40a_zip_20261218.zip
+TITLE: btech40a.zip
+
+ZIP archive with 15 entries:
+  BTECH.CFG (1016 bytes)
+  BTECH.EXE (766678 bytes)
+  BTMECONV.EXE (26519 bytes)
+  CHANGES.TXT (5528 bytes)
+  CLAN3050.MEC (21682 bytes)
+  CLAN3055.MEC (10841 bytes)
+  INSTALL.TXT (1957 bytes)
+  IS2750.MEC (5860 bytes)
+  IS3050.MEC (12306 bytes)
+  IS3055.MEC (13478 bytes)
+  MECHHELP.HLP (22619 bytes)
+  MECHHELP.ICO (2686 bytes)
+  READ.ME (621 bytes)
+  REGISTER.TXT (1996 bytes)
+  SHAREW.PRN (3259 bytes)
+
+--- Preview: CHANGES.TXT ---
+Version 3.1b:
+   Added a spectral color damage chart to the advanced box.
+   Fix weight and critical problem with streak srm (OS) weapons.
+   Added check boxes to the equipment list screen that allows you to select
+which type of equipment to look at choosing among energy weapons, ballistic
+weapons, missile weapons, or other equipment or any combination thereof.
+   Fixed double prompting of save on exit.
+   Program now remembers if you had it maximized when you quit and will start
+the program that way when it starts back up.
+   Fixed multi-print.  A bug caused it to only print the first mech selected.
+   When colors are changed, the settings dialog box's colors are changed at
+the same time so you can see the change you made.
+   Added long range selection to the criteria box and improved the usability
+of that box.
+
+Version 3.1a:
+   Added a color selection mechanism in the Settings window.  It lets you
+pick colors for the main background, the dialog box background, static text,
+list box colors, edit box colors and special information colors like tonnage,
+walking speed, etc.
+   The program will save your color choices and will save your window location
+and size if you have the "Save Settings on Exit" menu item selected.
+   Corrected the problem with SRM ammo and Level 1.
+   Made the multi-print window have the sorting mechanism like the Open and
+Delete windows as well.
+   Fixed the preview window so that the equipment would align properly and so
+that the end of the preview window would end with the last equipment item.
+   Modified the program to try to fit all the weapons, ammo and equipment
+on one sheet of paper by having two columns of information at the bottom of
+the print-out.  It is still possible to not have enough room but any
+"reasonable" design should fit on one sheet.
+
+Version 3.0c:
+   Hopefully, hopefully for the very last time this will work.  I've provided
+12 different window sizes for the edit window and the equipment window which
+the user can choose the one that best fits his screen.
+   Bugs, bugs, bugs!  Found a problem with deleting equipment and fixed it.
+Lots of problems creep in with large memory model as opposed to small.
+
+Version 3.0b:
+   Hopefully, for the last time, I've tried to fix the mech edit window.
+There are now 3 sizes corresponding to the 3 most widely used resolutions.
+Please let me know if you have a problem with window size and let me know
+how big your screen is and what resolution you use.
+   Added a sorting option for the mech open and delete windows that allows
+you to sort the list based upon any of the 3 key fields in ascending or
+descending order and allows your choose to be saved for use in the future.
+Make the list boxes for open and delete a mech multiple selection.  Use
+the shift key and select all the mechs you want to open or delete and click
+ok and all those mechs will be opened or deleted.
+   Fixed a bug that when cancel was chosen from the Equipment box, the
+mech edit screens values weren't updated with the original equipment list.
+   Corrected various weapons classification problems.
+   Re-compiled the whole system under large memory model.  This allows more
+than the previous limit of 7 mechs to be open.  The value now is much much
+higher probably in the hundreds.
+   Now allows 4-legged mechs to have leg armor on the fore-legs and decreases
+that armor amount to arm level if the mech is switched back to a 2-legged
+mech.
+   Fixed a bug that allows 4-legged mechs with jump jets in the arms to switch
+to a 2-legged mech and still retain those jump jets.
+
+Version 3.0a:
+   New MDI interface.  Multiple mech windows open at once.  Tactical handbook
+rules and weapons added.  New help file.  Technology selector added.
+Combat value and an experimental mech rating number added to the advanced
+ratios.
+
+Version 2.2:
+   Added a zoom, print, and exit button to the print preview window.  Allowed
+weapons to fire in the rear arc from the legs.  Added the ability to add
+multiple tons of ammo at once in the same location.  Enabled the cursor keys
+as a scrolling mechanism in the print preview box.  Enabled the page up and
+page down keys in the print preview box.  Now uses two fonts for the main
+edit box and the equipment box so that the program should work well within the
+confines of the screen in 640x480 through 1024x768 resolutions.  Added LAM
+support.  Added 4 leg mech support.  Added ability to use standard system
+colors instead of default colors.
+
+Version 2.1b:
+   Fixed a hatchet problem with version 2.1.
+
+Version 2.1:
+   Added the ability to split AC/20 and artillery weapons between adjacent
+locations.  Changes necessary to make this possible also reduced the size of
+mec files by a large factor.  Please see the read.me file for a description
+of how to convert your mec files.  Also, this version allows different
+actuators in each arm.  Cosmetic changes were made to the equipment box and
+a button was added there to take you directly to the print preview screen
+which is new to this version.  Print preview is also available from the main
+editing screen via the print button.  It gives the choice of print preview or
+hard copy print.
+
+Version 2.0:
+   Original release of the mech editor.
+
+Version 1.0:
+   Very pre-release versions only used for alpha and beta testing.  This version
+was never released to the public.
+
+
+BattleTech, Mech, and Tactical handbook
+are registered Trademarks of FASA corporation.
+
+
+--- Preview: INSTALL.TXT ---
+This is an instructional file on how to install Todd A. Anderson's Btech 3.1b.
+A BattleTech Mech Editor.
+
+Installation Requirements
+   Windows 3.1
+
+Installation Instructions
+1)  Create a directory on your hard drive where the Mech Editor program will
+    reside.  For example,
+
+        MD \MECHEDIT
+
+2)  Change to the directory you just created.  For example,
+
+        CD \MECHEDIT
+
+3)  Extract the Mech Editor ZIP archive file into the current directory.
+    For example,
+
+        PKUNZIP A:\BTECH31b.ZIP
+
+4)  You may now run the BattleTech Mech Editor by choosing File Run from the
+    Windows Program Manager menu bar and specifying the program name.  For
+    example,
+
+        C:\MECHEDIT\BTECH.EXE
+
+    Or, you may create an icon to run the program.  Consult your Windows
+    manual for this process.
+
+5)  Once the program has started, you may access on-line help by clicking on
+    the help item on the menu bar and clicking on the word Contents.
+
+
+If you register this product, it will get better.  If no one registers, nothing
+will improve.  Most of all, I want your suggestions on how to make the program
+better.  Feel free to write me at the address in the registration file.
+
+Files in the BTECH.ZIP archive:
+   BTECH.EXE         Mech Editor Program Executable
+   MECHHELP.HLP      Mech Editor Windows Help file
+   MECHHELP.ICO      Icon for Mech Editor Help
+   INSTALL.TXT       This file.
+   READ.ME           Pointer to this file.
+   SHAREW.PRN        The shareware concept.
+   REGISTER.TXT      Registration form for the program.
+   CLAN3050.MEC      MEC file for the clan 3050 mechs.
+   IS3050.MEC        MEC file for the Inner Sphere 3050 mechs.
+   BTMECONV.EXE      DOS executable to convert 2.0 mech files to 2.1 files.
+   BTECH.CFG         Configuration file that saves your customized choices.
+
+
+BattleTech, Mech, and Tactical handbook
+are registered Trademarks of FASA corporation.
+
+
+--- Preview: REGISTER.TXT ---
+The Mech Editor program is distributed as is and in it's complete state.
+Registration entitles you to be placed on our mailing list.
+But most of all, registration is appreciated because I worked many long hours
+trying to make this user-friendly and at the same time conform to all the now
+existing FASA mech design rules (except a couple very minor ones).
+Source books were purchased to facilitate this and long distance phone calls
+were made directly to FASA corporation for rules clarifications.
+
+Please t

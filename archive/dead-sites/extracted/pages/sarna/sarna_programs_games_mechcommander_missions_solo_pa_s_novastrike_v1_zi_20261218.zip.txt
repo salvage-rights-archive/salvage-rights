@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_novastrike_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_novastrike_v1_zi_20261218.zip
+TITLE: pa_s_novastrike_v1.zip
+
+ZIP archive with 2 entries:
+  Mech Commander/Nova Strike.txt (488 bytes)
+  Mech Commander/Nova Strike.dpk (200773 bytes)
+
+--- Preview: Mech Commander/Nova Strike.txt ---
+Author: Timberwolf
+
+Date: 17/10/1999
+
+E-Mail: timberwolf_0@yahoo.com
+
+Mission Title: Nova Strike
+
+Description (brief): Capture Clan Administration, Capture Base HQ 
+
+Planet: Port Arthur
+
+Mission Type: Solo
+
+Small Artillery: 0
+Large Artillery: 0
+Sensor Probes: 1
+Camera Drones: 0
+Time Limit: None
+Resource Points: 280k
+Drop Weight:  220T
+Technology Base: Clan
+
+Comments: The Elementals will rip you to shreads.  Play the level on hard for the utmost challenge.
+
+
+

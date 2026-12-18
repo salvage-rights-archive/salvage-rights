@@ -1,0 +1,95 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/as7-j.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_as7_j_zip_20261218.zip
+TITLE: as7-j.zip
+
+ZIP archive with 1 entries:
+  as7-j.txt (4609 bytes)
+
+--- Preview: as7-j.txt ---
+From: edmonds@cs.ubc.ca (Brian Edmonds)
+Date: 24 Jan 1993 21:25:07 -0800
+
+A couple problems were pointed out with my calculations on the original 
+AS7-J, so I redid it with the spreadsheet (posted just before this), 
+and I hope this one is to spec (if a double engine could ever be 
+considered spec :).  I would make up a history, except that I don't 
+know much of the background to the BTech world.  If anyone else wants 
+to provide them a history, feel free. :) 
+
+Name:     AS7-J Atlas                       CLAN 1      Tons   Cost(kC)
+Tonnage:        100                (0.0)         
+Internal Structure:                                     10.0
+  Musculature:            TS 0                                    200.0
+  Skeleton:               ES 0                                     40.0
+  Arm Actuators:       Upper 2   Lower 2    Hand 2                 46.0
+  Leg Actuators:       Upper 2   Lower 2    Foot 2                 70.0
+Engine:          400 Nissan         XL 0     DBL 1      17.0     2666.7
+  Walking MPs:               4
+  Running MPs:               6
+  Jumping MPs:               0                           0.0        0.0
+Heat Sinks        21      DS 1  Crits 10                11.0      126.0
+Gyro:                                                    4.0     1200.0
+Cockpit:                                                 3.0      450.0
+Armour Factor:            FF 1       307        (0)     16.0      320.0
+  Head:            3        (0)        9
+  CT:             31        (0)       47        15
+  R/LT:           21        (0)       32        10
+  R/LA:           17        (0)       34
+  R/LL:           21        (0)       42
+
+Weapons and Ammo:          Loc      Crit      Heat
+Gauss Rifle                 RT         6         1      12.0      300.0
+Ammo (24)                   CT         3                 3.0       60.0
+LRM-20                      RT         4         6       5.0      250.0
+Ammo (12)                   CT         2                 2.0       60.0
+ER PPC                      RA         2        15       6.0      300.0
+ER PPC                      LA         2        15       6.0      300.0
+Medium ER Laser          CT(R)         1         5       1.0       80.0
+Medium ER Laser          CT(R)         1         5       1.0       80.0
+Small ER Laser               H         1         2       0.5       11.2
+SRM-6                       LT         1         4       1.5       80.0
+Ammo (15)                   LT         1                 1.0       27.0
+
+----------------------------------------------------------------------------
+TOTAL                                           53     100.0     6666.9
+
+PRICE        $13,334kC        
+
+Left Arm                                Right Arm 
+1.  Shoulder                            1.  Shoulder        
+2.  Upper Arm                           2.  Upper Arm       
+3.  Lower Arm                           3.  Lower Arm       
+4.  Hand            Head                4.  Hand  
+5.  ER PPC          1.  Life Support    5.  ER PPC
+6.  ER PPC          2.  Sensors         6.  ER PPC
+7.  Ammo (LRM)      3.  Cockpit         7.  Ammo (Gauss)    
+8.  Ammo (LRM)      4.  Sml ER Laser    8.  Ammo (Gauss)    
+9.  Ferro-Fibre     5.  Sensors         9.  Ammo (Gauss)    
+10. Ferro-Fibre     6.  Life Support    10. Ferro-Fibre     
+11. Ferro-Fibre                         11. Ferro-Fibre     
+12. Ferro-Fibre     Centre Torso        12. Ferro-Fibre     
+                    1.  Med ER Ls (R)   
+Left Torso          2.  DS Heat Sink    Right Torso         
+1.  Engine          3.  DS Heat Sink    1.  Engine
+2.  Engine          4.  Gyro            2.  Engine
+3.  Engine          5.  Gyro            3.  Engine
+4.  Engine          6.  Gyro            4.  Engine
+5.  Engine          7.  Gyro            5.  Engine
+6.  Engine          8.  DS Heat Sink    6.  Engine
+7.  LRM-20          9.  DS Heat Sink    7.  Gauss Rifle     
+8.  LRM-20          10. DS Heat Sink    8.  Gauss Rifle     
+9.  LRM-20          11. DS Heat Sink    9.  Gauss Rifle     
+10. LRM-20          12. Med ER Ls (R)   10. Gauss Rifle     
+11. SRM-6                               11. Gauss Rifle     
+12. Ammo (SRM)                          12. Gauss Rifle     
+
+Left Leg                                Right Leg 
+1.  Hip                                 1.  Hip   
+2.  Upper Leg                           2.  Upper Leg       
+3.  Lower Leg                           3.  Lower Leg       
+4.  Foot                                4.  Foot  
+5.  DS Heat Sink                        5.  DS Heat Sink    
+6.  DS Heat Sink                        6.  DS Heat Sink    
+
+

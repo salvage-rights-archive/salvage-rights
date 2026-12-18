@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/misc/mw4weapons.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_misc_mw4weapons_zip_20261218.zip
+TITLE: mw4weapons.zip
+
+ZIP archive with 2 entries:
+  MW4weaponMH.xls (46592 bytes)
+  readme.txt (84 bytes)
+
+--- Preview: readme.txt ---
+MW4WeaponsMH.xls
+
+This is a weapon table made for Microsoft Excel by Machine Head.

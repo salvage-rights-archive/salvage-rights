@@ -1,0 +1,55 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/spreadsheets/master_damage_control.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_spreadsheets_master_damage_20261218.zip
+TITLE: master_damage_control.zip
+
+ZIP archive with 4 entries:
+  MSTDC.XLS (60416 bytes)
+  MSTDC_M.XLS (25477 bytes)
+  MSTDC_V.XLS (32878 bytes)
+  README.TXT (3730 bytes)
+
+--- Preview: README.TXT ---
+For Reading Ease- hit "Word Wrap"
+
+Files
+mstdc.xls  	Microsoft Excel 5.0 Spreadsheat - Master Damage control M+V
+mstdc-m.xls	Microsoft Excel 5.0 Spreadsheat - for mechs
+mstdc-v.xls	Microsoft Excel 5.0 Spreadsheat - for vehicles
+mstdc_m.wks	Microsoft Works 3.0 Spreadsheat - for mechs
+mstdc_v.wks	Microsoft Works 3.0 Spreadsheat - for vehicles
+mstdc.wks	Microsoft Works 3.0 Spreadsheat - for mechs
+
+Notes:
+leave the first column of each 'Mech alone, this is where I put the formulas - with out this it tends not to work...  <G>... like sugar in a gas tank...
+
+the second is where you put all the equipment present, that is, scroll down till you find a weapon, put how ever many of that weapon there are in the 2nd column where I said "crits to destroy" in the far left i.e. for a gyro, put 2, for an engine, put 3, etc.  The first time you run the spread sheet, copy all the values from column 2 to column 3 as it doesn't look directly at column 2.
+
+The third is what changes with combat- put the number of each type of equipment damaged, not number of crits, except for, as above, where I said "crits to destroy".  make sure only those pieces of equipment damaged are marked- otherwise you would be spending more to repair it than needed.
+
+the fourth tells you how much Resource points/repair points what ever you need to put into the 'Mech to get it back into shape, itemized for each piece of equipment this doesn't get touched this area is another where the spreadsheet does its work
+
+In the row just above the bottom is where the chart sums up all values in column 4 do not touch this.
+
+the last row is something you can use to check my chart against FASA, or to keep a record of what the 'Mech's combat value should be, where it says "Check Tac Handbook" type in the expected value there (if its a stock 'Mech - or if you have figured it out by hand).  After the first run (and you are sure it is right) replace this with the value of the mech.  This will give you a good idea weather or not just salvaging the 'Mech would be more cost effective than repairing it - say if the damage is 50% of the C.V. of the 'Mech or more.  Remember - the minimum repairs to a 'Mech needed are get the engine down to 2 damage points (total), gyro to 1(total), and re-attach the legs.  if the time is not available- this is why you have prime movers and other salvaging vehicles, you DID bring them, didn't you?  you didn't?  the enemy thanks you for the salvage...
+
+
+more notes:
+	This chart only supports up to level 2 Inner Sphere technology, another version with 5 'Mech support and Clan technology is planned - this version not accurate for clan mechs...  
+
+	With relatively minor revision it would work, say typing in the new values for the weapons, and adding Clan only weapons, and removing level 2 Inner Sphere specific weapons 
+
+	The Clans have level 1 lasers and Level 1 Auto-Cannons as well- ranges, heat, and CV are the same as for IS level 1 weapons but the tons and criticals are the same as the closest high tech clan weapon- I guess you would use them only on PGC mechs and when you were trying not to cut too much into your resource pool...) 
+
+Disclaimer:
+	Credit given where its due, I only did the work of typing out the values and putting them into a usable format.  
+
+	Battletech and related concepts property of Fredonian Air & Space Administration (FASA). ---this IS what it means, seriously---
+
+	Not responsible for any problems that might occur.  Technical support limited to lost equipment values and help with conversion to clans...
+
+
+Christopher Robin Perkins
+HHM.Cameron@Juno.com	least checked, long term address
+perkinsc@ari.fed.us	most checked, good only till 26aug97
+

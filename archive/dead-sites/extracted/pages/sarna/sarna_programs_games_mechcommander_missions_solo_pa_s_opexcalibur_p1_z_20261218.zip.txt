@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_opexcalibur_p1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_opexcalibur_p1_z_20261218.zip
+TITLE: pa_s_opexcalibur_p1.zip
+
+ZIP archive with 2 entries:
+  MicroProse/MCX/Op_Excalibur_p1.dpk (188900 bytes)
+  MicroProse/MCX/Op_Excalibur_p1.txt (504 bytes)
+
+--- Preview: MicroProse/MCX/Op_Excalibur_p1.txt ---
+Author : Deutz Daden Enriquez
+Email Address : deutzman@pinoymail.com
+Mission Title : Op_Excalibur_p1 (Prison Break)
+Mission Goal : Be prisoner no more.
+Mission Description : You are a prisoner. Commandeer a vehicle, and lead an escape.
+Planet : Port Arthur
+Mission Settings
+	Small Artillery : 0
+	Large Artillery : 0
+	Sensor Probe	: 0
+	Camera Drones	: 0
+	Resource Points	: 0
+	Weight Limit	: 0
+	Technology Base	: Inner_Sphere
+	Time Limit	: Conditional
+
+Author's Notes : This is a prequel.  

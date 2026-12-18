@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/merc_unit/windows/ma3_0_0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_merc_unit_windows_ma3_0_0_zip_20261218.zip
+TITLE: ma3_0_0.zip
+
+ZIP archive with 21 entries:
+  ST5UNST.EX_ (37850 bytes)
+  SETUP1.EX_ (73379 bytes)
+  VB5STKIT.DL_ (16457 bytes)
+  STDOLE2.TL_ (7136 bytes)
+  OLEAUT32.DL_ (323508 bytes)
+  OLEPRO32.DL_ (15904 bytes)
+  ASYCFILT.DL_ (75818 bytes)
+  CTL3D32.DL_ (15600 bytes)
+  COMCAT.DL_ (10146 bytes)
+  TOE32.EX_ (556258 bytes)
+  TOE32.DE_ (1350 bytes)
+  TOE32.HL_ (147718 bytes)
+  STCKRANK.DA_ (340 bytes)
+  SKILDATA.DA_ (600 bytes)
+  UNITCUS.BI_ (221 bytes)
+  PERCUS.BI_ (434 bytes)
+  STCKSUPP.BI_ (1989 bytes)
+  STCKUNIT.BI_ (21649 bytes)
+  ORGMAP.BI_ (642 bytes)
+  SETUP.LST (7655 bytes)
+  SETUP.EXE (89600 bytes)

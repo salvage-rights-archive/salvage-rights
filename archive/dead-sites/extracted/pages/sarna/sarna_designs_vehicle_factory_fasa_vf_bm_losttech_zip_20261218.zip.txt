@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/designs/vehicle_factory/fasa/vf_bm_losttech.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_vehicle_factory_fasa_vf_bm_losttech_zip_20261218.zip
+TITLE: vf_bm_losttech.zip
+
+ZIP archive with 2 entries:
+  losttech/vfp_lostech.vfd (5876 bytes)
+  losttech/ (0 bytes)

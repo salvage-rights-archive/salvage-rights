@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/patches/hacks/gold/tedids.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_patches_hacks_gold_tedids_zip_20261218.zip
+TITLE: tedids.zip
+
+ZIP archive with 2 entries:
+  Readme.txt (326 bytes)
+  TedIds.csv (55301 bytes)
+
+--- Preview: Readme.txt ---
+This is the Ultimate patch! it will enable morebulildings, and even enable you to use buldings from Port Arthur and Cermak. 
+
+NOTE: Rotate the buildings to change from PA to Cermak. 
+(you may need to make full revalutions)
+
+Installation pat:
+c:\program files\microprose\mcx\teditor
+[yes to overwrite]
+
+By:
+ßlackÐworf

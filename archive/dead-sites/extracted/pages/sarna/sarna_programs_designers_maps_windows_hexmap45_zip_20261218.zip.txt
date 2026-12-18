@@ -1,0 +1,135 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/windows/hexmap45.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_windows_hexmap45_zip_20261218.zip
+TITLE: hexmap45.zip
+
+ZIP archive with 47 entries:
+  SYMBOLS/ (0 bytes)
+  MAPS/ (0 bytes)
+  HEXMAP.CFG (597 bytes)
+  HEXMAP.DLL (313084 bytes)
+  HEXMAP.HLP (19326 bytes)
+  README45.TXT (3317 bytes)
+  HEXMAP.EXE (133744 bytes)
+  SYMBOLS/DBLBOX.SYM (86 bytes)
+  SYMBOLS/ENTRPRS1.SYM (257 bytes)
+  SYMBOLS/ENTRPRS2.SYM (308 bytes)
+  SYMBOLS/ENTRPRS3.SYM (311 bytes)
+  SYMBOLS/ENTRPRS4.SYM (261 bytes)
+  SYMBOLS/ENTRPRS5.SYM (307 bytes)
+  SYMBOLS/ENTRPRS6.SYM (304 bytes)
+  SYMBOLS/CASTLE.SYM (194 bytes)
+  SYMBOLS/ROAD12.SYM (55 bytes)
+  SYMBOLS/ROAD13.SYM (53 bytes)
+  SYMBOLS/ROAD14.SYM (43 bytes)
+  SYMBOLS/ROAD15.SYM (55 bytes)
+  SYMBOLS/ROAD23.SYM (63 bytes)
+  SYMBOLS/ROAD24.SYM (53 bytes)
+  SYMBOLS/ROAD25.SYM (65 bytes)
+  SYMBOLS/ROAD26.SYM (67 bytes)
+  SYMBOLS/ROAD34.SYM (51 bytes)
+  SYMBOLS/ROAD35.SYM (63 bytes)
+  SYMBOLS/ROAD36.SYM (65 bytes)
+  SYMBOLS/ROAD45.SYM (53 bytes)
+  SYMBOLS/ROAD46.SYM (55 bytes)
+  SYMBOLS/ROAD56.SYM (67 bytes)
+  SYMBOLS/ROAD61.SYM (57 bytes)
+  SYMBOLS/TOWER.SYM (220 bytes)
+  SYMBOLS/BIGHEX.SYM (66 bytes)
+  SYMBOLS/MOUNTAIN.SYM (129 bytes)
+  SYMBOLS/CITY.SYM (116 bytes)
+  SYMBOLS/LOSDOT.SYM (98 bytes)
+  MAPS/ASTROIDS.HMP (50200 bytes)
+  MAPS/CRASSCLR.HMP (50200 bytes)
+  MAPS/EMPIRE.HMP (50200 bytes)
+  MAPS/INCENCLR.HMP (50200 bytes)
+  MAPS/INTERCEN.HMP (50200 bytes)
+  MAPS/INTERCPT.HMP (50200 bytes)
+  MAPS/LEVICENT.HMP (50200 bytes)
+  MAPS/SYMBOLS.HMP (50200 bytes)
+  MAPS/TEST.HMP (50200 bytes)
+  MAPS/MINERAID.HMP (50200 bytes)
+  MAPS/ROADS.HMP (50200 bytes)
+  MAPS/NEW.HMP (50200 bytes)
+
+--- Preview: README45.TXT ---
+Hexmap version 4.5, release date 6sep93:
+
+Installation:
+	Most likely, you either got this program on a floppy disk from me,
+	or got a .zip file from a BBS.  If you have the floppy disk, then use 
+	xcopy (or the WINDOWS file manager) to copy all the files and the 
+	subdirectory tree onto your hard drive.  If you have a .zip file,
+	make sure to unzip with the -d option to preserve the directory structure.
+  	You may need to get version 2.04G (or newer) of pkunzip.  If I get a
+	few more registrations, I can justify writing a Windows install
+	program.
+
+Hexmap 4.5: What's new since Hexmap 4.4?
+
+	New symbol formats.  Symbols can now be composed of multiple
+	primitive shapes, such as polygons, circles, and ascii strings.
+	See the symbol city.sym for an example.
+
+	Bitmap copying.  You can now scale down the size of the bitmap
+	copied to the clipboard.  A factor of 3 (down to 100 dpi)
+	makes it possible for me to copy a whole 8.5x11 sheet to
+	the clipboard, your milage may vary.
+
+New since Hexmap 4.3:
+
+	Speed improvements.  If you work on large maps, you'll like this
+	version a lot better.  I added lots of data structure caching
+	and trivial rejection in the paint procedures.  This version puts
+	some demands on your available memory, so keep your old version
+	around until you're sure it will run on your setup.
+
+	Avalon Hill numbering:  The numbers are written sideways, near
+	the "pointy side" of the hex, in alphanumeric format: a1, b1, etc.
+	You need to have the size of your map set correctly for the numbering
+	to work out.  Sorry you have to turn your head 90 degrees to see
+	the map correctly; I'll have to work on that...
+
+Hexmap 4.3: What's new since Hexmap 4.0?
+
+Custom Symbols:
+	Custom symbols can now be composed of multiple closed polygons.
+	See the symbol file dblbox.sym for an example.  The map file
+	SYMBOLS.HMP displays all the standard custom symbols, including
+	symbols for roads/rivers, etc.  Symbols are now found in the
+	SYMBOLS subdirectory.  If you didn't unzip with the -d option,
+	create a directory named SYMBOLS and move the *.SYM files there.	
+
+Caching:
+	The most-recently used portions of the hexmap files are stored
+	internally to make accessing them faster.  This increases
+	memory requirements by 20K.  
+	Caching will be turned off if not enough memory exists.
+
+Map Files:
+	Map files have been moved to the MAPS subdirectory by default.
+	I've added a railroad game map of the U.S. for Empire Builder, but
+	it's not quite finished yet.  Most of the mountain hexes havn't been
+	specified, but it's still a good example of what's possible.
+
+Bug Fixes:
+        Fixes related to color printing were added.
+	A few minor bugs involving symbols not being drawn during certain
+	combinations of scrolling and scaling have been fixed.
+
+Shareware:
+	Please distribute Hexmap to your friends, but don't give them your
+	registration number!  If they like it and find it useful, please
+	encourage them to register.  See the help file for more information.
+	A new low-cost registration of $15 provides only a serial number
+	(no disk). registration with free mailed updates has risen to $25.
+
+New Address:
+	I've moved.  My new address is:
+	Paul Gyugyi
+	636 Giannini Drive
+	Santa Clara, CA 95051.
+
+Thanks!
+Paul
+

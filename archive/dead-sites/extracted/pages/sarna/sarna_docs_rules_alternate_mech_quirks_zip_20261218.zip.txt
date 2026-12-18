@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/mech_quirks.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_mech_quirks_zip_20261218.zip
+TITLE: mech_quirks.zip
+
+ZIP archive with 1 entries:
+  mech_quirks.txt (2931 bytes)
+
+--- Preview: mech_quirks.txt ---
+List of Known Battlemech
+
+Mech			Quirks
+Locust:		ok
+Wasp:			on roll of 2 then another of 7+ on 2d6, amputation of 			1d2 legs will happen during death from above.
+Stinger:		ok
+Commando:		ok
+Javelin:		+1 piloting when running in woods, rough or rubble.
+Spider:		-1 to hit with lasers; no ejection system
+UrbanMech:		ok
+Valkyrie:		ok
+Firestarter:	a roll of 10+ will ignite flamer (+3/turn on heat) 			
+			when LA or RA is hit.
+Jenner:		ok
+Oscout:		ok
+Panther:		If punching w/RA, 8+ PPC produces +5 extra heat points 			per attack;  such damaged PPC shuts down at 15 on heat scale
+Assassin:		Consciousness roll +2 due to coolant problems; 10+ 			
+			SRM-2 jams and must be disassembled. 
+Cicada:		After exceeding heat 6, 9+ four heat sinks fail, 9+ 			
+			the 'Mech is this version.
+Clint:		2x repair time.
+Hermes II:		Hit to LA on a roll of 11+ will ignite flamer (+3 			heat/turn)
+Vulcan:		+1 to hit 'Mech due to thinness;  Hit to RA on a roll 			of 11+ will ignite flamer (+3 heat/turn)
+Whitworth: 		On a roll of 11+ when a leg is hit, -1 MP due to 			actuator damage. 
+Blackjack:		On a roll of 10+ when LA or RA is hit, appropriate ACs 			jams.
+Hatchetman:  	ok
+Phoenix Hawk:	-1 to hit with Tek Tru-Trak, 9+ availability
+Vindicator:		Ejection 7+ kills mechwarrior due to bulge in head.
+Centurion:		+3 for finding parts for Luxor AC, 2x repair time.
+Enforcer:		On roll of 12 after AC/10 is fired, loaded round 			explodes, causing internal damage.
+Hunchback:		ok
+Trebuchet:		ok
+Dervish:		ok
+Griffin:		ok
+Shadow Hawk:	11+ version had locking leg plates.  On roll of 9+ 			
+			after leg has been hit, leg freezes.
+Scorpion:		Bottom damage goes to IS directly.
+Wolverine:		Med. laser can pivot 2 hexes on right side;  8+ jump 			
+			jets fail when activated.
+Dragon:		10+ in each battle, hip bearings burn out (hip critical hit)
+Ostroc:		+1 to hit
+Ostsol:		+1 to hit
+Quickdraw:		When moving on ground, leg hits will reduce MP by 1 if 			9+
+Rifleman:		-1 to hit aircraft; 9+ hit on CT will destroy antenna
+			(negate bonus, radio, etc.)
+Catapult:		8+ version jump jets are defective, and if so 8+ jump 			jets will vent incorrectly and vent into 'mech causing 			2x heat.
+Crusader:		ok
+JagerMech:		-1 to hit aircraft.
+Thunderbolt:	ok
+Archer:		ok
+Grasshopper:	ok
+Warhammer:		ok
+Marauder:		9+ AC/5 jams, plus optional rule on leg joint.
+Orion:		20 rounds jam AC/10 when loaded, 19 rounds or less loaded, ok;  if 			heat>10, then RA shuts down for 2 rounds; -1 to hit aircraft.
+Awesome:		ok
+Charger:		ok
+Goliath:		7+ MG creates 2 heat, 9+ MG jams.
+Victor:		9+ version has AC/20 feed problems.  Roll of 9+ after
+			firing jams AC/20.
+Zeus:			Roll of 10+ after firing, LRM ammo jams launcher.
+Battlemaster:	ok
+Stalker:			ok
+Cyclops:		A roll of 10+ when CT is heat or a roll of 6+ when head is hit will 			damage com. equipment (1) damage (2) destroy.
+Banshee:		ok
+Atlas:		ok
+

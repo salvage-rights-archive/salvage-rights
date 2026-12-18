@@ -1,0 +1,35 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_atstand_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_atstand_v1_zip_20261218.zip
+TITLE: pa_s_atstand_v1.zip
+
+ZIP archive with 2 entries:
+  ATStand.dpk (139060 bytes)
+  ATStand.txt (1186 bytes)
+
+--- Preview: ATStand.txt ---
+A Time to Stand
+by Frozen_Warrior
+<gavin@mc.net>
+
+Solo Mission on Port Aurthur tileset
+
+Primary Objective: Protect the HPG Uplink for 5 minutes6
+
+Mission Description: Clan Wolf has landed on your planet. The militia have been annihilated except for small, scattered units. Your company has recently activated a supply base and will use its HPG to signal for reinforcements. The HPG needs 6 minutes to power up.
+
+Unfortunately, a front-line Cluster has found the base and will try to destroy the HPG. It is the call to arms. It is....
+
+A Time to Stand
+
+Arty: 1 Small 0 Large
+Probes: 0
+Camera Drones: 0
+Time Limit: 6:00
+
+Author's Notes: 
+
+This is a brief mission in which I tried to create an all-out attack. 
+
+I placed the Repair bays so they would not become a factor. (With 5 minutes to defend a base, how can you get time to repair and reload all your mechs?) I made the perimeter turrets "self-destruct" - to force the player to fall back. I made the corridor defenses so they were impotent- only for the player to fall back again. Be careful your back is not to the wall when you fall back again, or you're be kissing a Star Commander's toes in short order.
+

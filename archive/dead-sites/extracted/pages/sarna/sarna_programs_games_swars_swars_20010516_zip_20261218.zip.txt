@@ -1,0 +1,494 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/swars/swars-20010516.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_swars_swars_20010516_zip_20261218.zip
+TITLE: swars-20010516.zip
+
+ZIP archive with 280 entries:
+  swars-20010516/ (0 bytes)
+  swars-20010516/doc/ (0 bytes)
+  swars-20010516/doc/html/ (0 bytes)
+  swars-20010516/doc/html/api/ (0 bytes)
+  swars-20010516/doc/html/api/net/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/capability/ (0 bytes)
+  swars-20010516/doc/xml/ (0 bytes)
+  swars-20010516/doc/static/ (0 bytes)
+  swars-20010516/doc/style/ (0 bytes)
+  swars-20010516/lib/ (0 bytes)
+  swars-20010516/src/ (0 bytes)
+  swars-20010516/src/net/ (0 bytes)
+  swars-20010516/src/net/vee/ (0 bytes)
+  swars-20010516/src/net/vee/swars/ (0 bytes)
+  swars-20010516/src/net/vee/swars/gom/ (0 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/ (0 bytes)
+  swars-20010516/src/net/vee/swars/gom/event/ (0 bytes)
+  swars-20010516/src/net/vee/swars/gom/relation/ (0 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/ (0 bytes)
+  swars-20010516/src/net/vee/swars/gom/capability/ (0 bytes)
+  swars-20010516/etc/ (0 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/XMLReader.StackNode.html (7615 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/package-summary.html (6035 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/package-frame.html (1447 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/NodeFactory.MetanodeProxy.html (8141 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/NodeFactory.html (45442 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/XMLSerializable.html (8709 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/DocumentType.html (9728 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/package-tree.html (6296 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/ParsingException.html (13206 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/NodeFactory.RelationProxy.html (8231 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/io/XMLReader.html (37624 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddMetanodeSubclassDialog.html (21640 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AbstractEditorHelper.html (14788 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/DefaultEditorHelper.html (18665 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/HelperTreeRenderer.html (19516 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeEditorHelper.html (19400 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/EditorException.html (10961 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.MetanodePanel.html (17215 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Editor.WindowThing.html (9149 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AbstractDialog.ButtonHandler.html (10054 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Debug.html (11555 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/EditorJTree.html (26082 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddCapabilityDialog.WidgetHandler.html (11180 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.NodePanel.html (16897 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/EditorJTree.TreeDropListener.html (14324 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/DefaultDetailPane.html (15025 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/package-summary.html (9284 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/HelperTreeModel.html (24796 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.html (20450 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Editor.MenuThing.html (8659 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddStructuralChildDialog.html (22435 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddAttributeDialog.WidgetHandler.html (12859 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddCapabilityDialog.html (21481 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.AttributeTableModel.html (17562 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.PopupListener.html (11310 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddMetanodeChildDialog.WidgetHandler.html (11330 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/EditorJTree.TreeDragListener.html (14534 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/EditorDropTarget.html (12270 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.MetanodeTableModel.html (12338 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Editor.XMLReaderHandler.html (11596 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/package-frame.html (3069 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.html (20013 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/ErrorRunnable.html (8581 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/EditorHelper.html (13081 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Editor.TreeSelectionThing.html (10645 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.ListPanel.html (18355 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.TablePanel.html (18935 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.TablePanel.html (18643 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/package-tree.html (16642 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Editor.html (27871 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/TransferableImpl.html (11071 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.PopupListener.html (11210 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AbstractDialog.WindowThing.html (9386 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeEditorHelper.html (20580 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddMetanodeSubclassDialog.WidgetHandler.html (11384 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AutoscrollJViewport.html (17823 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/GameEditorHelper.html (13652 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddMetanodeChildDialog.html (21418 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AbstractDialog.html (22910 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.TitlePanel.html (17923 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddAttributeDialog.html (21420 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.TitlePanel.html (17711 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeEditorHelper.ChildRunnable.html (9214 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/AddStructuralChildDialog.WidgetHandler.html (11267 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/NodeDetailPane.NodeTableModel.html (12074 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/Editor.EditorFileFilter.html (9241 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/editor/MetanodeDetailPane.AttributeTableModel.html (17838 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/MutationListener.html (9542 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/package-tree.html (5304 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/Event.html (8457 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/MutationEvent.html (14253 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/package-frame.html (1210 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/CapabilityEvent.html (9576 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/event/package-summary.html (5389 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/StructuralRelation.html (9154 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/package-frame.html (986 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/GameRelation.html (9296 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/package-tree.html (5100 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/ControlRelation.html (9054 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/relation/package-summary.html (5063 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.AttributeValue.html (16205 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.ObjectAttributeValue.html (12966 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Game.html (27014 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Game.GOMGameWrapper.html (9944 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.StringAttributeValue.html (12784 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Capability.html (14718 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/package-summary.html (6983 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.LongAttributeValue.html (12808 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/GOMException.html (14102 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Node.html (67015 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.html (42199 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Node.GOMNodeWrapper.html (11813 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Relation.html (13627 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/capability/package-summary.html (4711 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/capability/package-frame.html (838 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/capability/package-tree.html (4951 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/capability/TestCapability.html (14891 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Metanode.LateralWrapper.html (10449 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/package-frame.html (1886 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/CapabilityInterface.html (8799 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Metanode.CapabilityWrapper.html (10845 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.IntAttributeValue.html (12770 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Metanode.html (57723 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/package-tree.html (9265 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Metanode.AttributeWrapper.html (10822 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/NodePathSyntaxException.html (9621 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/InvalidAttributeTypeException.html (9874 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.DoubleAttributeValue.html (12892 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.FloatAttributeValue.html (12846 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Metanode.StructualWrapper.html (10438 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Metanode.AbstractWrapper.html (10703 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Attribute.BooleanAttributeValue.html (12916 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/Node.NodeStep.html (10937 bytes)
+  swars-20010516/doc/html/api/net/vee/swars/gom/DuplicateRelationException.html (9710 bytes)
+  swars-20010516/doc/html/api/packages.html (674 bytes)
+  swars-20010516/doc/html/api/index.html (755 bytes)
+  swars-20010516/doc/html/api/package-list (144 bytes)
+  swars-20010516/doc/html/api/serialized-form.html (29954 bytes)
+  swars-20010516/doc/html/api/deprecated-list.html (3741 bytes)
+  swars-20010516/doc/html/api/index-all.html (225119 bytes)
+  swars-20010516/doc/html/api/allclasses-frame.html (5412 bytes)
+  swars-20010516/doc/html/api/overview-tree.html (22248 bytes)
+  swars-20010516/doc/html/api/overview-frame.html (1613 bytes)
+  swars-20010516/doc/html/api/help-doc.html (7210 bytes)
+  swars-20010516/doc/html/api/stylesheet.css (1240 bytes)
+  swars-20010516/doc/html/api/overview-summary.html (4938 bytes)
+  swars-20010516/doc/html/screenshots.html (1701 bytes)
+  swars-20010516/doc/html/default.css (1187 bytes)
+  swars-20010516/doc/html/documentation.html (2040 bytes)
+  swars-20010516/doc/html/editor.html (19348 bytes)
+  swars-20010516/doc/html/contribute.html (2507 bytes)
+  swars-20010516/doc/html/license.html (18955 bytes)
+  swars-20010516/doc/html/links.html (1598 bytes)
+  swars-20010516/doc/html/index.html (2802 bytes)
+  swars-20010516/doc/html/1999-07-03-01.png (10101 bytes)
+  swars-20010516/doc/html/status.html (2311 bytes)
+  swars-20010516/doc/html/1999-01-25-02.png (10673 bytes)
+  swars-20010516/doc/html/1999-12-11-01.png (15957 bytes)
+  swars-20010516/doc/html/1999-01-25-01.png (5483 bytes)
+  swars-20010516/doc/html/download.html (1161 bytes)
+  swars-20010516/doc/html/release.html (4950 bytes)
+  swars-20010516/doc/html/build.html (6756 bytes)
+  swars-20010516/doc/html/logo-100.png (5031 bytes)
+  swars-20010516/doc/html/gom.html (16759 bytes)
+  swars-20010516/doc/html/1998-11-21.png (98721 bytes)
+  swars-20010516/doc/html/about.html (2992 bytes)
+  swars-20010516/doc/xml/editor.xml (17272 bytes)
+  swars-20010516/doc/xml/release.xml (4044 bytes)
+  swars-20010516/doc/xml/screenshots.xml (1406 bytes)
+  swars-20010516/doc/xml/license.xml (18605 bytes)
+  swars-20010516/doc/xml/index.xml (2619 bytes)
+  swars-20010516/doc/xml/gom.xml (15407 bytes)
+  swars-20010516/doc/xml/build.xml (5662 bytes)
+  swars-20010516/doc/xml/documentation.xml (1725 bytes)
+  swars-20010516/doc/xml/about.xml (2676 bytes)
+  swars-20010516/doc/xml/download.xml (841 bytes)
+  swars-20010516/doc/xml/links.xml (1264 bytes)
+  swars-20010516/doc/xml/contribute.xml (2220 bytes)
+  swars-20010516/doc/xml/status.xml (2008 bytes)
+  swars-20010516/doc/static/default.css (1187 bytes)
+  swars-20010516/doc/static/1999-12-11-01.png (15957 bytes)
+  swars-20010516/doc/static/1998-11-21.png (98721 bytes)
+  swars-20010516/doc/static/1999-07-03-01.png (10101 bytes)
+  swars-20010516/doc/static/logo-100.png (5031 bytes)
+  swars-20010516/doc/static/1999-01-25-02.png (10673 bytes)
+  swars-20010516/doc/static/1999-01-25-01.png (5483 bytes)
+  swars-20010516/doc/style/swars.xslt (5320 bytes)
+  swars-20010516/lib/ant.jar (331424 bytes)
+  swars-20010516/lib/JimiProClasses.zip (455489 bytes)
+  swars-20010516/lib/xalan.jar (436249 bytes)
+  swars-20010516/lib/xerces.jar (1499244 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/HelperTreeRenderer.java (2386 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddStructuralChildDialog.java (3833 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/Editor.java (19522 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/NodeDetailPane.java (14745 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/NodeEditorHelper.java (7894 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AbstractEditorHelper.java (3013 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/TransferableImpl.java (2791 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/ErrorRunnable.java (1558 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorJTreeResources.properties (135 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorJTreeChildExpanded.png (259 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/DefaultEditorHelperResources.properties (120 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/GameEditorHelper.java (1310 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AutoscrollJViewport.java (1979 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddMetanodeSubclassDialogResources.properties (159 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorHelper.java (1935 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddAttributeDialogResources.properties (227 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorResources.properties (1975 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/MetanodeEditorHelper.java (10920 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/NodeEditorHelper.png (566 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AbstractDialogResources.properties (170 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/Debug.java (1966 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorJTree.java (9119 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/DefaultDetailPaneResources.properties (294 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorJTreeChildCollapsed.png (275 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/DefaultEditorHelper.java (2886 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/MetanodeDetailPane.java (18524 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddMetanodeSubclassDialog.java (3575 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorException.java (1457 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/DefaultDetailPane.java (1975 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/NodeDetailPaneResources.properties (1142 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AbstractDialog.java (4488 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/NodeEditorHelperResources.properties (833 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddMetanodeChildDialogResources.properties (234 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddCapabilityDialogResources.properties (133 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/MetanodeEditorHelper.png (727 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/MetanodeEditorHelperResources.properties (809 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/HelperTreeModel.java (6411 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddStructuralChildDialogResources.properties (157 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/MetanodeDetailPaneResources.properties (1470 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddMetanodeChildDialog.java (3766 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/GameEditorHelper.png (510 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/EditorDropTarget.java (2343 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddCapabilityDialog.java (3314 bytes)
+  swars-20010516/src/net/vee/swars/gom/editor/AddAttributeDialog.java (4820 bytes)
+  swars-20010516/src/net/vee/swars/gom/event/Event.java (1243 bytes)
+  swars-20010516/src/net/vee/swars/gom/event/MutationEvent.java (2515 bytes)
+  swars-20010516/src/net/vee/swars/gom/event/CapabilityEvent.java (1348 bytes)
+  swars-20010516/src/net/vee/swars/gom/event/MutationListener.java (2296 bytes)
+  swars-20010516/src/net/vee/swars/gom/Relation.java (2414 bytes)
+  swars-20010516/src/net/vee/swars/gom/relation/StructuralRelation.java (1245 bytes)
+  swars-20010516/src/net/vee/swars/gom/relation/ControlRelation.java (1325 bytes)
+  swars-20010516/src/net/vee/swars/gom/relation/GameRelation.java (1202 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/XMLReader.java (11965 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/DocumentType.java (1731 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/NodeFactory.java (21937 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/ParsingException.java (2372 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/NodeFactoryResources.properties (2749 bytes)
+  swars-20010516/src/net/vee/swars/gom/io/XMLSerializable.java (1463 bytes)
+  swars-20010516/src/net/vee/swars/gom/Game.java (4141 bytes)
+  swars-20010516/src/net/vee/swars/gom/NodePathSyntaxException.java (1264 bytes)
+  swars-20010516/src/net/vee/swars/gom/Metanode.java (26593 bytes)
+  swars-20010516/src/net/vee/swars/gom/Capability.java (2372 bytes)
+  swars-20010516/src/net/vee/swars/gom/Node.java (33204 bytes)
+  swars-20010516/src/net/vee/swars/gom/Attribute.java (18734 bytes)
+  swars-20010516/src/net/vee/swars/gom/GOMException.java (2485 bytes)
+  swars-20010516/src/net/vee/swars/gom/InvalidAttributeTypeException.java (1327 bytes)
+  swars-20010516/src/net/vee/swars/gom/capability/TestCapability.java (1919 bytes)
+  swars-20010516/src/net/vee/swars/gom/DuplicateRelationException.java (1358 bytes)
+  swars-20010516/src/net/vee/swars/gom/CapabilityInterface.java (1495 bytes)
+  swars-20010516/README.html (1854 bytes)
+  swars-20010516/COPYING (18008 bytes)
+  swars-20010516/swx.dtd (1354 bytes)
+  swars-20010516/classic.swx (24714 bytes)
+  swars-20010516/README (1339 bytes)
+  swars-20010516/swars.jar (52787 bytes)
+  swars-20010516/build.bat (713 bytes)
+  swars-20010516/TODO (12164 bytes)
+  swars-20010516/etc/MANIFEST.MF-editor (105 bytes)
+  swars-20010516/build.xml (4129 bytes)
+  swars-20010516/build.sh (935 bytes)
+  swars-20010516/editor.jar (92875 bytes)
+
+--- Preview: swars-20010516/doc/html/api/net/vee/swars/gom/io/XMLReader.StackNode.html ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Frameset//EN""http://www.w3.org/TR/REC-html40/frameset.dtd">
+<!--NewPage-->
+<HTML>
+<HEAD>
+<!-- Generated by javadoc on Wed May 16 19:55:55 GMT+09:30 2001 -->
+<TITLE>
+SWars API documentation: Class  XMLReader.StackNode
+</TITLE>
+<LINK REL ="stylesheet" TYPE="text/css" HREF="../../../../../stylesheet.css" TITLE="Style">
+</HEAD>
+<BODY BGCOLOR="white">
+
+<!-- ========== START OF NAVBAR ========== -->
+<A NAME="navbar_top"><!-- --></A>
+<TABLE BORDER="0" WIDTH="100%" CELLPADDING="1" CELLSPACING="0">
+<TR>
+<TD COLSPAN=2 BGCOLOR="#EEEEFF" CLASS="NavBarCell1">
+<A NAME="navbar_top_firstrow"><!-- --></A>
+<TABLE BORDER="0" CELLPADDING="0" CELLSPACING="3">
+  <TR ALIGN="center" VALIGN="top">
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../overview-summary.html"><FONT ID="NavBarFont1"><B>Overview</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="package-summary.html"><FONT ID="NavBarFont1"><B>Package</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#FFFFFF" CLASS="NavBarCell1Rev"> &nbsp;<FONT CLASS="NavBarFont1Rev"><B>Class</B></FONT>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="package-tree.html"><FONT ID="NavBarFont1"><B>Tree</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../deprecated-list.html"><FONT ID="NavBarFont1"><B>Deprecated</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../index-all.html"><FONT ID="NavBarFont1"><B>Index</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../help-doc.html"><FONT ID="NavBarFont1"><B>Help</B></FONT></A>&nbsp;</TD>
+  </TR>
+</TABLE>
+</TD>
+<TD ALIGN="right" VALIGN="top" ROWSPAN=3><EM>
+</EM>
+</TD>
+</TR>
+
+<TR>
+<TD BGCOLOR="white" CLASS="NavBarCell2"><FONT SIZE="-2">
+&nbsp;<A HREF="../../../../../net/vee/swars/gom/io/XMLReader.html"><B>PREV CLASS</B></A>&nbsp;
+&nbsp;NEXT CLASS</FONT></TD>
+<TD BGCOLOR="white" CLASS="NavBarCell2"><FONT SIZE="-2">
+  <A HREF="../../../../../index.html" TARGET="_top"><B>FRAMES</B></A>  &nbsp;
+&nbsp;<A HREF="XMLReader.StackNode.html" TARGET="_top"><B>NO FRAMES</B></A></FONT></TD>
+</TR>
+<TR>
+<TD VALIGN="top" CLASS="NavBarCell3"><FONT SIZE="-2">
+  SUMMARY: &nbsp;INNER&nbsp;|&nbsp;FIELD&nbsp;|&nbsp;<A HREF="#constructor_summary">CONSTR</A>&nbsp;|&nbsp;<A HREF="#methods_inherited_from_class_java.lang.Object">METHOD</A></FONT></TD>
+<TD VALIGN="top" CLASS="NavBarCell3"><FONT SIZE="-2">
+DETAIL: &nbsp;FIELD&nbsp;|&nbsp;<A HREF="#constructor_detail">CONSTR</A>&nbsp;|&nbsp;METHOD</FONT></TD>
+</TR>
+</TABLE>
+<!-- =========== END OF NAVBAR =========== -->
+
+<HR>
+<!-- ======== START OF CLASS DATA ======== -->
+<H2>
+<FONT SIZE="-1">
+net.vee.swars.gom.io</FONT>
+<BR>
+Class  XMLReader.StackNode</H2>
+<PRE>
+java.lang.Object
+  |
+  +--<B>net.vee.swars.gom.io.XMLReader.StackNode</B>
+</PRE>
+<DL>
+<DT><B>Enclosing class: </B><DD><A HREF="../../../../../net/vee/swars/gom/io/XMLReader.html">XMLReader</A></DD>
+</DL>
+<HR>
+<DL>
+<DT>protected class <B>XMLReader.StackNode</B><DT>extends java.lang.Object</DL>
+
+<P>
+<HR>
+
+<P>
+<!-- ======== INNER CLASS SUMMARY ======== -->
+
+
+<!-- =========== FIELD SUMMARY =========== -->
+
+
+<!-- ======== CONSTRUCTOR SUMMARY ======== -->
+
+<A NAME="constructor_summary"><!-- --></A>
+<TABLE BORDER="1" CELLPADDING="3" CELLSPACING="0" WIDTH="100%">
+<TR BGCOLOR="#CCCCFF" CLASS="TableHeadingColor">
+<TD COLSPAN=2><FONT SIZE="+2">
+<B>Constructor Summary</B></FONT></TD>
+</TR>
+<TR BGCOLOR="white" CLASS="TableRowColor">
+<TD ALIGN="right" VALIGN="top" WIDTH="1%"><FONT SIZE="-1">
+<CODE>protected </CODE></FONT></TD>
+<TD><CODE><B><A HREF="../../../../../net/vee/swars/gom/io/XMLReader.StackNode.html#XMLReader.StackNode(net.vee.swars.gom.io.XMLReader, net.vee.swars.gom.io.XMLSerializable)">XMLReader.StackNode</A></B>(<A HREF="../../../../../net/vee/swars/gom/io/XMLSerializable.html">XMLSerializable</A>&nbsp;node)</CODE>
+
+<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</TD>
+</TR>
+</TABLE>
+&nbsp;
+<!-- ========== METHOD SUMMARY =========== -->
+
+<A NAME="methods_inherited_from_class_java.lang.Object"><!-- --></A>
+<TABLE BORDER="1" CELLPADDING="3" CELLSPACING="0" WIDTH="100%">
+<TR BGCOLOR="#EEEEFF" CLASS="TableSubHeadingColor">
+<TD><B>Methods inherited from class java.lang.Object</B></TD>
+</TR>
+<TR BGCOLOR="white" CLASS="TableRowColor">
+<TD><CODE>clone, 
+equals, 
+finalize, 
+getClass, 
+hashCode, 
+notify, 
+notifyAll, 
+toString, 
+wait, 
+wait, 
+wait</CODE></TD>
+</TR>
+</TABLE>
+&nbsp;
+<P>
+
+<!-- ============ FIELD DETAIL =========== -->
+
+
+<!-- ========= CONSTRUCTOR DETAIL ======== -->
+
+<A NAME="constructor_detail"><!-- --></A>
+<TABLE BORDER="1" CELLPADDING="3" CELLSPACING="0" WIDTH="100%">
+<TR BGCOLOR="#CCCCFF" CLASS="TableHeadingColor">
+<TD COLSPAN=1><FONT SIZE="+2">
+<B>Constructor Detail</B></FONT></TD>
+</TR>
+</TABLE>
+
+<A NAME="XMLReader.StackNode(net.vee.swars.gom.io.XMLReader, net.vee.swars.gom.io.XMLSerializable)"><!-- --></A><H3>
+XMLReader.StackNode</H3>
+<PRE>
+protected <B>XMLReader.StackNode</B>(<A HREF="../../../../../net/vee/swars/gom/io/XMLSerializable.html">XMLSerializable</A>&nbsp;node)</PRE>
+<DL>
+</DL>
+
+<!-- ============ METHOD DETAIL ========== -->
+
+<!-- ========= END OF CLASS DATA ========= -->
+<HR>
+
+<!-- ========== START OF NAVBAR ========== -->
+<A NAME="navbar_bottom"><!-- --></A>
+<TABLE BORDER="0" WIDTH="100%" CELLPADDING="1" CELLSPACING="0">
+<TR>
+<TD COLSPAN=2 BGCOLOR="#EEEEFF" CLASS="NavBarCell1">
+<A NAME="navbar_bottom_firstrow"><!-- --></A>
+<TABLE BORDER="0" CELLPADDING="0" CELLSPACING="3">
+  <TR ALIGN="center" VALIGN="top">
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../overview-summary.html"><FONT ID="NavBarFont1"><B>Overview</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="package-summary.html"><FONT ID="NavBarFont1"><B>Package</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#FFFFFF" CLASS="NavBarCell1Rev"> &nbsp;<FONT CLASS="NavBarFont1Rev"><B>Class</B></FONT>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="package-tree.html"><FONT ID="NavBarFont1"><B>Tree</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../deprecated-list.html"><FONT ID="NavBarFont1"><B>Deprecated</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../index-all.html"><FONT ID="NavBarFont1"><B>Index</B></FONT></A>&nbsp;</TD>
+  <TD BGCOLOR="#EEEEFF" CLASS="NavBarCell1">    <A HREF="../../../../../help-doc.html"><FONT ID="NavBarFont1"><B>Help</B></FONT></A>&nbsp;</TD>
+  </TR>
+</TABLE>
+</TD>
+<TD ALIGN="right" VALIGN="top" ROWSPAN=3><EM>
+</EM>
+</TD>
+</TR>
+
+<TR>
+<TD BGCOLOR="white" CLASS="NavBarCell2"><FONT SIZE="-2">
+&nbsp;<A HREF="../../../../../net/vee/swars/gom/io/XMLReader.html"><B>PREV CLASS</B></A>&nbsp;
+&nbsp;NEXT CLASS</FONT></TD>
+<TD BGCOLOR="white" CLASS="NavBarCell2"><FONT SIZE="-2">
+  <A HREF="../../../../../index.html" TARGET="_top"><B>FRAMES</B></A>  &nbsp;
+&nbsp;<A HREF="XMLReader.StackNode.html" TARGET="_top"><B>NO FRAMES</B></A></FONT></TD>
+</TR>
+<TR>
+<TD VALIGN="top" CLASS="NavBarCell3"><FONT SIZE="-2">
+  SUMMARY: &nbsp;INNER&nbsp;|&nbsp;FIELD&nbsp;|&nbsp;<A HREF="#constructor_summary">CONSTR</A>&nbsp;|&nbsp;<A HREF="#methods_inherited_from_class_java.lang.Object">METHOD</A></FONT></TD>
+<TD VALIGN="top" CLASS="NavBarCell3"><FONT SIZE="-2">
+DETAIL: &nbsp;FIELD&nbsp;|&nbsp;<A HREF="#constructor_detail">CONSTR</A>&nbsp;|&nbsp;METHOD</FONT></TD>
+</TR>
+</TABLE>
+<!-- =========== END OF NAVBAR =========== -->
+
+<HR>
+
+</BODY>
+</HTML>
+
+
+--- Preview: swars-20010516/doc/html/api/net/vee/swars/gom/io/package-summary.html ---
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Frameset//EN""http://www.w3.org/TR/REC-html40/frameset.dtd">
+<!--NewPage-->
+<HTML>
+<HEAD>
+<!-- Generated by javadoc on Wed May 16 19:55:51 GMT+09:30 2001 -->
+<TITLE>
+SWars API documentation: Package net.vee.swars.gom.io
+</TITLE>
+<LINK REL ="stylesheet" TYPE="text/css" HREF="../../../../../stylesheet.css" TITLE="Style">
+</HEAD>
+<BODY BGCOLO

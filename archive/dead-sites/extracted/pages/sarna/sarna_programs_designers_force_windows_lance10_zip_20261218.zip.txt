@@ -1,0 +1,432 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/lance10.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_lance10_zip_20261218.zip
+TITLE: lance10.zip
+
+ZIP archive with 270 entries:
+  mechdata/ (0 bytes)
+  mechdata/Armor.txt (609375 bytes)
+  mechdata/COM-2D_Commando.mec (1214 bytes)
+  mechdata/Masakari_A.mec (1926 bytes)
+  mechdata/Dasher_D.mec (1520 bytes)
+  mechdata/PNT-9R_Panther.mec (1201 bytes)
+  mechdata/AS7-D_Atlas.mec (1670 bytes)
+  mechdata/MON-67_Mongoose.mec (1188 bytes)
+  mechdata/MCY-98_Mercury.mec (1196 bytes)
+  mechdata/THE-S_Thorn.mec (1153 bytes)
+  mechdata/Quad_Armor.txt (471544 bytes)
+  mechdata/HER-1A_Hermes.mec (1096 bytes)
+  mechdata/HSR-300-D_Hussar.mec (1061 bytes)
+  mechdata/JVN-10N_Javelin.mec (1207 bytes)
+  mechdata/SDR-5V_Spider.mec (1095 bytes)
+  mechdata/UM-R60_UrbanMech.mec (1242 bytes)
+  mechdata/JR7-D_Jenner.mec (1142 bytes)
+  mechdata/FS9-H_Firestarter.mec (1401 bytes)
+  mechdata/LCT-1V_Locust.mec (1135 bytes)
+  mechdata/WSP-1A_Wasp.mec (1160 bytes)
+  mechdata/STG-3R_Stinger.mec (1250 bytes)
+  mechdata/VLK-QA_Valkyrie.mec (1190 bytes)
+  mechdata/OTT-7J_Ostscout.mec (1079 bytes)
+  mechdata/ASN-21_Assassin.mec (1198 bytes)
+  mechdata/CDA-2A_Cicada.mec (1063 bytes)
+  mechdata/CLNT-2-3T_Clint.mec (1258 bytes)
+  mechdata/HER-2S_Hermes_II.mec (1213 bytes)
+  mechdata/STN-3K_Sentinel.mec (1231 bytes)
+  mechdata/VL-2T_Vulcan.mec (1266 bytes)
+  mechdata/WTH-1_Whitworth.mec (1347 bytes)
+  mechdata/BNC-3E_Banshee.mec (1247 bytes)
+  mechdata/KGC-0000_King_Crab.mec (1664 bytes)
+  mechdata/BJ-1_Blackjack.mec (1319 bytes)
+  mechdata/HCT-3F_Hatchetman.mec (1417 bytes)
+  mechdata/PXH-1_Phoenix_Hawk.mec (1348 bytes)
+  mechdata/VND-1R_Vindicator.mec (1299 bytes)
+  mechdata/WVE-6N_Wyvern.mec (1380 bytes)
+  mechdata/CP-10-Z_Cyclops.mec (1507 bytes)
+  mechdata/HGN-733_Highlander.mec (1531 bytes)
+  mechdata/CN9-A_Centurion.mec (1405 bytes)
+  mechdata/CRB-20_Crab.mec (1274 bytes)
+  mechdata/ENF-4R_Enforcer.mec (1337 bytes)
+  mechdata/HBK-4G_Hunchback.mec (1404 bytes)
+  mechdata/TBT-5N_Trebuchet.mec (1271 bytes)
+  mechdata/DV-6M_Dervish.mec (1386 bytes)
+  mechdata/GRF-1N_Griffin.mec (1202 bytes)
+  mechdata/KTO-18_Kintaro.mec (1392 bytes)
+  mechdata/SCP-1N_Scorpion.mec (1140 bytes)
+  mechdata/SHD-2H_Shadow_Hawk.mec (1338 bytes)
+  mechdata/WVR-6R_Wolverine.mec (1310 bytes)
+  mechdata/WLF-1_Wolfhound_BP.mec (1295 bytes)
+  mechdata/STK-3F_Stalker.mec (1636 bytes)
+  mechdata/CRK-5003-0_Crockett.mec (1654 bytes)
+  mechdata/BLR-1G_Battlemaster.mec (1525 bytes)
+  mechdata/Dasher_B.mec (1539 bytes)
+  mechdata/FLE-4_Flea.mec (1156 bytes)
+  mechdata/FLE-15_Flea.mec (1352 bytes)
+  mechdata/HNT-151_Hornet.mec (1178 bytes)
+  mechdata/FFL-4A_Firefly.mec (1402 bytes)
+  mechdata/FLC-4N_Falcon.mec (1366 bytes)
+  mechdata/WLF-1_Wolfhound.mec (1285 bytes)
+  mechdata/HOP-4C_Hoplite.mec (1262 bytes)
+  mechdata/SHG-2E_Shogun.mec (1498 bytes)
+  mechdata/ANH-1A_Annihilator.mec (1902 bytes)
+  mechdata/IMP-2E_Imp.mec (1542 bytes)
+  mechdata/MAD-4A_Marauder_II.mec (1447 bytes)
+  mechdata/AWS-8Q_Awesome.mec (1358 bytes)
+  mechdata/CGR-1A1_Charger.mec (1207 bytes)
+  mechdata/GOL-1H_Goliath.mec (1407 bytes)
+  mechdata/THG-10E_Thug.mec (1264 bytes)
+  mechdata/VTR-9B_Victor.mec (1382 bytes)
+  mechdata/ZEU-6S_Zeus.mec (1425 bytes)
+  mechdata/CHP-2N_Champion.mec (1337 bytes)
+  mechdata/DRG-1N_Dragon.mec (1334 bytes)
+  mechdata/GLT-3N_Guillotine.mec (1556 bytes)
+  mechdata/Dasher_C.mec (1488 bytes)
+  mechdata/Dasher_A.mec (1521 bytes)
+  mechdata/BJ-3_Blackjack.mec (1440 bytes)
+  mechdata/HOP-4B_Hoplite.mec (1197 bytes)
+  mechdata/CTF-2X_Cataphract.mec (1477 bytes)
+  mechdata/CGR-1A5_Charger.mec (1462 bytes)
+  mechdata/Dasher_Prime.mec (1454 bytes)
+  mechdata/Koshi_D.mec (1551 bytes)
+  mechdata/Koshi_B.mec (1559 bytes)
+  mechdata/Koshi_C.mec (1606 bytes)
+  mechdata/Koshi_A.mec (1738 bytes)
+  mechdata/Koshi_Prime.mec (1629 bytes)
+  mechdata/Dragonfly_A.mec (1531 bytes)
+  mechdata/OSR-2C_Ostroc.mec (1309 bytes)
+  mechdata/OTL-4D_Ostsol.mec (1342 bytes)
+  mechdata/RFL-3N_Rifleman.mec (1446 bytes)
+  mechdata/QKD-4G_Quickdraw.mec (1359 bytes)
+  mechdata/BMB-10D_Bombardier.mec (1355 bytes)
+  mechdata/CPLT-C1_Catapult.mec (1345 bytes)
+  mechdata/CRD-3R_Crusader.mec (1561 bytes)
+  mechdata/EXT-4A_Exterminator.mec (1371 bytes)
+  mechdata/JM6-S_Jagermech.mec (1424 bytes)
+  mechdata/TDR-5S_Thunderbolt.mec (1464 bytes)
+  mechdata/Uller_Prime.mec (1579 bytes)
+  mechdata/Uller_A.mec (1490 bytes)
+  mechdata/Uller_B.mec (1584 bytes)
+  mechdata/Uller_C.mec (1847 bytes)
+  mechdata/Uller_D.mec (1642 bytes)
+  mechdata/Puma_Prime.mec (1488 bytes)
+  mechdata/Puma_A.mec (1621 bytes)
+  mechdata/Puma_B.mec (1584 bytes)
+  mechdata/Puma_C.mec (1629 bytes)
+  mechdata/Puma_D.mec (1607 bytes)
+  mechdata/ARC-2R_Archer.mec (1387 bytes)
+  mechdata/GHR-5H_Grasshopper.mec (1455 bytes)
+  mechdata/GLT-4L_Guillotine.mec (1398 bytes)
+  mechdata/MAD-3R_Marauder.mec (1359 bytes)
+  mechdata/WHM-6R_Warhammer.mec (1563 bytes)
+  mechdata/BL-7-KNT_Black_Knight.mec (1522 bytes)
+  mechdata/FLS-7K_Flashman.mec (1501 bytes)
+  mechdata/ON1-K_Orion.mec (1440 bytes)
+  mechdata/Dragonfly_Prime.mec (1585 bytes)
+  mechdata/Mad_Cat_D.mec (1737 bytes)
+  mechdata/Daishi_A.mec (2069 bytes)
+  mechdata/Dragonfly_B.mec (1404 bytes)
+  mechdata/Dragonfly_C.mec (1623 bytes)
+  mechdata/Dragonfly_D.mec (1548 bytes)
+  mechdata/Fenris_Prime.mec (1397 bytes)
+  mechdata/Fenris_A.mec (1478 bytes)
+  mechdata/Fenris_B.mec (1415 bytes)
+  mechdata/Fenris_C.mec (1542 bytes)
+  mechdata/Fenris_D.mec (1482 bytes)
+  mechdata/Black_Hawk_Prime.mec (1604 bytes)
+  mechdata/Black_Hawk_A.mec (1504 bytes)
+  mechdata/Black_Hawk_B.mec (1567 bytes)
+  mechdata/Black_Hawk_C.mec (1471 bytes)
+  mechdata/Black_Hawk_D.mec (1453 bytes)
+  mechdata/Ryoken_Prime.mec (1897 bytes)
+  mechdata/Ryoken_A.mec (1645 bytes)
+  mechdata/Ryoken_B.mec (1577 bytes)
+  mechdata/Ryoken_C.mec (1543 bytes)
+  mechdata/Ryoken_D.mec (1633 bytes)
+  mechdata/Vulture_Prime.mec (1614 bytes)
+  mechdata/Vulture_A.mec (1434 bytes)
+  mechdata/Vulture_B.mec (1600 bytes)
+  mechdata/Vulture_C.mec (1392 bytes)
+  mechdata/Loki_Prime.mec (1781 bytes)
+  mechdata/Loki_A.mec (1590 bytes)
+  mechdata/Loki_B.mec (1460 bytes)
+  mechdata/Thor_Prime.mec (1413 bytes)
+  mechdata/Thor_A.mec (1443 bytes)
+  mechdata/Thor_B.mec (1649 bytes)
+  mechdata/Thor_C.mec (1530 bytes)
+  mechdata/Thor_D.mec (1967 bytes)
+  mechdata/Mad_Cat_Prime.mec (1854 bytes)
+  mechdata/Mad_Cat_A.mec (1710 bytes)
+  mechdata/Mad_Cat_B.mec (1692 bytes)
+  mechdata/Mad_Cat_C.mec (1671 bytes)
+  mechdata/Man_O'_War_B.mec (1464 bytes)
+  mechdata/Man_O'_War_A.mec (1440 bytes)
+  mechdata/Man_O'_War_Prime.mec (1467 bytes)
+  mechdata/Man_O'_War_C.mec (1475 bytes)
+  mechdata/Masakari_Prime.mec (1732 bytes)
+  mechdata/BMB-12D_Bombardier.mec (1421 bytes)
+  mechdata/Masakari_B.mec (2009 bytes)
+  mechdata/Masakari_C.mec (1894 bytes)
+  mechdata/Gladiator_Prime.mec (1664 bytes)
+  mechdata/Gladiator_A.mec (1696 bytes)
+  mechdata/Gladiator_B.mec (1724 bytes)
+  mechdata/Gladiator_C.mec (1736 bytes)
+  mechdata/Gladiator_D.mec (1814 bytes)
+  mechdata/Daishi_Prime.mec (1970 bytes)
+  mechdata/Daishi_B.mec (1786 bytes)
+  mechdata/LCT-3M_Locust.mec (1515 bytes)
+  mechdata/FLE-17_Flea.mec (1359 bytes)
+  mechdata/HNT-171_Hornet.mec (1520 bytes)
+  mechdata/STG-5M_Stinger.mec (1373 bytes)
+  mechdata/COM-5S_Commando.mec (1608 bytes)
+  mechdata/MCY-97_Mercury.mec (1380 bytes)
+  mechdata/FLC-4P_Falcon.mec (1306 bytes)
+  mechdata/WSP-3M_Wasp.mec (1480 bytes)
+  mechdata/MAD-5A_Marauder_II.mec (1628 bytes)
+  mechdata/FFL-4B_Firefly.mec (1308 bytes)
+  mechdata/HER-3S_Hermes.mec (1491 bytes)
+  mechdata/JVN-10P_Javelin.mec (1235 bytes)
+  mechdata/SDR-7M_Spider.mec (1407 bytes)
+  mechdata/UM-R63_UrbanMech.mec (1270 bytes)
+  mechdata/VLK-QD_Valkyrie.mec (1551 bytes)
+  mechdata/FS9-S_Firestarter.mec (1635 bytes)
+  mechdata/JR7-K_Jenner.mec (1323 bytes)
+  mechdata/OTT-7K_Ostscout.mec (1077 bytes)
+  mechdata/PNT-10K_Panther.mec (1399 bytes)
+  mechdata/RVN-3L_Raven.mec (1724 bytes)
+  mechdata/WLF-2_Wolfhound.mec (1353 bytes)
+  mechdata/ANH-2A_Annihilator.mec (1824 bytes)
+  mechdata/AS7-K_Atlas.mec (1810 bytes)
+  mechdata/IMP-3E_Imp.mec (1652 bytes)
+  mechdata/CP-11-A_Cyclops.mec (1419 bytes)
+  mechdata/HBK-5M_Hunchback.mec (1653 bytes)
+  mechdata/MAL-1R_Mauler.mec (1825 bytes)
+  mechdata/BNC-5S_Banshee.mec (1659 bytes)
+  mechdata/BLR-3M_Battlemaster.mec (1732 bytes)
+  mechdata/CRK-5003-2_Katana.mec (1666 bytes)
+  mechdata/SHG-2F_Shogun.mec (1491 bytes)
+  mechdata/STK-5M_Stalker.mec (1981 bytes)
+  mechdata/HTM-27T_Hatamoto-Chi.mec (1470 bytes)
+  mechdata/VTR-9K_Victor.mec (1516 bytes)
+  mechdata/ZEU-9S_Zeus.mec (1766 bytes)
+  mechdata/AWS-9M_Awesome.mec (1882 bytes)
+  mechdata/CGR-3K_Charger.mec (1658 bytes)
+  mechdata/GOL-3M_Goliath.mec (1603 bytes)
+  mechdata/ASN-23_Assassin.mec (1193 bytes)
+  mechdata/CDA-3M_Cicada.mec (1286 bytes)
+  mechdata/CLNT-2-3U_Clint.mec (1251 bytes)
+  mechdata/HER-5S_Hermes_II.mec (1391 bytes)
+  mechdata/STN-3M_Sentinel.mec (1219 bytes)
+  mechdata/VT-5M_Vulcan.mec (1504 bytes)
+  mechdata/WTH-2_Whitworth.mec (1343 bytes)
+  mechdata/BJ-2_Blackjack.mec (1486 bytes)
+  mechdata/HCT-5S_Hatchetman.mec (1679 bytes)
+  mechdata/PXH-3M_Phoenix_Hawk.mec (1727 bytes)
+  mechdata/VND-3L_Vindicator.mec (1587 bytes)
+  mechdata/WFT-1_Wolf_Trap.mec (1478 bytes)
+  mechdata/CN9-D_Centurion.mec (1597 bytes)
+  mechdata/CRB-27_Crab.mec (1442 bytes)
+  mechdata/ENF-5D_Enforcer.mec (1555 bytes)
+  mechdata/TBT-7M_Trebuchet.mec (1645 bytes)
+  mechdata/OTL-5M_Ostsol.mec (1722 bytes)
+  mechdata/DV-7D_Dervish.mec (1756 bytes)
+  mechdata/GRF-3M_Griffin.mec (1423 bytes)
+  mechdata/HOP-4D_Hoplite.mec (1231 bytes)
+  mechdata/KTO-20_Kintaro.mec (1530 bytes)
+  mechdata/SCP-10_Scorpion.mec (1152 bytes)
+  mechdata/SHD-5M_Shadow_Hawk.mec (1612 bytes)
+  mechdata/WVR-7D_Wolverine.mec (1616 bytes)
+  mechdata/DRG-5K_Grand_Dragon.mec (1387 bytes)
+  mechdata/OSR-2D_Ostroc.mec (1353 bytes)
+  mechdata/QKD-5M_Quickdraw.mec (1559 bytes)
+  mechdata/RFL-5M_Rifleman.mec (1814 bytes)
+  mechdata/AXM-1N_Axman.mec (1758 bytes)
+  mechdata/CPLT-C3_Catapult.mec (1503 bytes)
+  mechdata/CRD-5M_Crusader.mec (1868 bytes)
+  mechdata/JM6-DD_JagerMech.mec (1712 bytes)
+  mechdata/TDR-7M_Thunderbolt.mec (1888 bytes)
+  mechdata/ARC-4M_Archer.mec (1634 bytes)
+  mechdata/CES-3R_Caesar.mec (1799 bytes)
+  mechdata/CTF-3D_Cataphract.mec (1642 bytes)
+  mechdata/GHR-5J_Grasshopper.mec (1514 bytes)
+  mechdata/GLT-5M_Guillotine.mec (1572 bytes)
+  mechdata/WHM-7M_Warhammer.mec (1812 bytes)
+  mechdata/MAD-5D_Marauder.mec (1702 bytes)
+  mechdata/ON1-M_Orion.mec (1652 bytes)
+  mechdata/MCY-99_Mercury.mec (1369 bytes)
+  mechdata/THE-N_Thorn.mec (1285 bytes)
+  mechdata/MON-66_Mongoose.mec (1574 bytes)
+  mechdata/HER-1S_Hermes.mec (1385 bytes)
+  mechdata/HSR-200-D_Hussar.mec (1232 bytes)
+  mechdata/STN-3L_Sentinel.mec (1239 bytes)
+  mechdata/WVE-5N_Wyvern.mec (1519 bytes)
+  mechdata/CRB-27_Crab_SL.mec (1436 bytes)
+  mechdata/KTO-19_Kintaro.mec (1618 bytes)
+  mechdata/CHP-1N_Champion.mec (1520 bytes)
+  mechdata/LNC25-01_Lancelot.mec (1249 bytes)
+  mechdata/EXT-4D_Exterminator.mec (1440 bytes)
+  mechdata/LNC25-02_Lancelot.mec (1286 bytes)
+  mechdata/BL-6-KNT_Black_Knight.mec (1743 bytes)
+  mechdata/FLS-8K_Flashman.mec (1640 bytes)
+  mechdata/THG-11E_Thug.mec (1699 bytes)
+  mechdata/CRK-5003-1_Crockett.mec (1852 bytes)
+  mechdata/HGN-732_Highlander.mec (1689 bytes)
+  mechdata/KGC-000_King_Crab.mec (1867 bytes)
+  Lance Composition.doc (27136 bytes)
+  lance.dat (14333 bytes)
+  Lance.exe (610304 bytes)
+  Mech list.doc (39936 bytes)
+
+--- Preview: lance.dat ---
+SOURCE=2750 Technical Readout: 2750
+SOURCE=3025 Technical Readout: 3025
+SOURCE=3050 Technical Readout: 3050
+SOURCE=4TH Battlepack: Fourth Succession War
+SOURCE=WD Wolf Dragoon Sourcebook
+
+MECH=20,MCY-99 Mercury,S,MCY-99_MERCURY.MEC,2750,IS
+MECH=20,THE-N Thorn,S,THE-N_THORN.MEC,2750,IS
+MECH=25,MON-66 Mongoose,S.KV,MON-66_MONGOOSE.MEC,2750,IS
+MECH=30,HER-1S Hermes,S,HER-1S_HERMES.MEC,2750,IS
+MECH=30,HSR-200-D Hussar,S.KL,HSR-200-D_HUSSAR.MEC,2750,IS
+MECH=40,STN-3L Sentinel,S.FS,STN-3L_SENTINEL.MEC,2750,IS
+MECH=45,WVE-5N Wyvern,KV,WVE-5N_WYVERN.MEC,2750,IS
+MECH=50,CRB-27 Crab,CS.KL,CRB-27_CRAB_SL.MEC,2750,IS
+MECH=55,KTO-19 Kintaro,CS.KV,KTO-19_KINTARO.MEC,2750,IS
+MECH=60,CHP-1N Champion,CS,CHP-1N_CHAMPION.MEC,2750,IS
+MECH=60,LNC25-01 Lancelot,CS,LNC25-01_LANCELOT.MEC,2750,IS
+MECH=65,EXT-4D Exterminator,FL,EXT-4D_EXTERMINATOR.MEC,2750,IS
+MECH=65,BMB-12D Bombardier,FS,BMB-12D_BOMBARDIER.MEC,2750,IS
+MECH=70,GLT-3N Guillotine,FL,GLT-3N_GUILLOTINE.MEC,2750,IS
+MECH=75,BL-6-KNT Black Knight,FL,BL-6-KNT_BLACK_KNIGHT.MEC,2750,IS
+MECH=75,FLS-8K Flashman,FL.CS,FLS-8K_FLASHMAN.MEC,2750,IS
+MECH=80,THG-11E Thug,FL,THG-11E_THUG.MEC,2750,IS
+MECH=85,CRK-5003-1 Crockett,CS,CRK-5003-1_CROCKETT.MEC,2750,IS
+MECH=90,HGN-732 Highlander,PG.FS,HGN-732_HIGHLANDER.MEC,2750,IS
+MECH=100,KGC-000 King Crab,PG.CS,KGC-000_KING_CRAB.MEC,2750,IS
+
+MECH=20,LCT-1V Locust,S.KI,LCT-1V_LOCUST.MEC,3025,IS
+MECH=20,MCY-98 Mercury,S,MCY-98_MERCURY.MEC,3025,IS
+MECH=20,STR-3R Stinger,S.KI,STG-3R_STINGER.MEC,3025,IS
+MECH=20,THE-S Thorn,S,THE-S_THORN.MEC,3025,IS
+MECH=20,WSP-1A Wasp,S,WSP-1A_WASP.MEC,3025,IS
+MECH=25,COM-2D Commando,S,COM-2D_COMMANDO.MEC,3025,IS
+MECH=25,MON-67 Mongoose,S.KV,MON-67_MONGOOSE.MEC,3025,IS
+MECH=30,HER-1A Hermes,S,HER-1A_HERMES.MEC,3025,IS
+MECH=30,HSR-300-D Hussar,KL,HSR-300-D_HUSSAR.MEC,3025,IS
+MECH=30,JVN-10N Javelin,S.KV,JVN-10N_JAVELIN.MEC,3025,IS
+MECH=30,SDR-5V Spider,S,SDR-5V_SPIDER.MEC,3025,IS
+MECH=30,UM-R60 Urbanmech,KL,UM-R60_URBANMECH.MEC,3025,IS
+MECH=30,VLK-QA Valkyrie,KL,VLK-QA_VALKYRIE.MEC,3025,IS
+MECH=35,FS9-H Firestarter,S.KI,FS9-H_FIRESTARTER.MEC,3025,IS
+MECH=35,JR7-D Jenner,KV,JR7-D_JENNER.MEC,3025,IS
+MECH=35,OTT-7J Ostscout,S,OTT-7J_OSTSCOUT.MEC,3025,IS
+MECH=35,PNT-9R Panther,KL,PNT-9R_PANTHER.MEC,3025,IS
+
+MECH=40,ASN-21 Assassin,S,ASN-21_ASSASSIN.MEC,3025,IS
+MECH=40,CDA-2A Cicada,S,CDA-2A_CICADA.MEC,3025,IS
+MECH=40,CLNT-2-3T Clint,S,CLNT-2-3T_CLINT.MEC,3025,IS
+MECH=40,HER-2S Hermes II,S,HER-2S_HERMES_II.MEC,3025,IS
+MECH=40,STN-3K Sentinel,KL,STN-3K_SENTINEL.MEC,3025,IS
+MECH=40,VL-2T Vulcan,S.KI,VL-2T_VULCAN.MEC,3025,IS
+MECH=40,WTH-1 Whitworth,FS.KV,WTH-1_WHITWORTH.MEC,3025,IS
+MECH=45,BJ-1 Blackjack,KV,BJ-1_BLACKJACK.MEC,3025,IS
+MECH=45,HCT-3F Hatchetman,CS,HCT-3F_HATCHETMAN.MEC,3025,IS
+MECH=45,PHX-1 Phoenix Hawk,CS.KI,PXH-1_PHOENIX_HAWK.MEC,3025,IS
+MECH=45,VND-1R Vindicator,FS,VND-1R_VINDICATOR.MEC,3025,IS
+MECH=45,WVE-6N Wyvern,CS,WVE-6N_WYVERN.MEC,3025,IS
+MECH=50,CN9-A Centurion,CS,CN9-A_CENTURION.MEC,3025,IS
+MECH=50,CRB-20 Crab,CS.KL,CRB-20_CRAB.MEC,3025,IS
+MECH=50,ENF-4R Enforcer,CS,ENF-4R_ENFORCER.MEC,3025,IS
+MECH=50,HBK-4G Hunchback,CS,HBK-4G_HUNCHBACK.MEC,3025,IS
+MECH=50,TBT-5N Trebuchet,FS,TBT-5N_TREBUCHET.MEC,3025,IS
+MECH=55,DV-6M Dervish,FS.KV,DV-6M_DERVISH.MEC,3025,IS
+MECH=55,GRF-1N Griffin,FS,GRF-1N_GRIFFIN.MEC,3025,IS
+MECH=55,KTO-18 Kintaro,CS.KV,KTO-18_KINTARO.MEC,3025,IS
+MECH=55,SCP-1N Scorpion,CS,SCP-1N_SCORPION.MEC,3025,IS
+MECH=55,SHD-2H Shadow Hawk,FS,SHD-2H_SHADOW_HAWK.MEC,3025,IS
+MECH=55,WVR-6R Wolverine,CS,WVR-6R_WOLVERINE.MEC,3025,IS
+
+MECH=60,CHP-2N Champion,CS,CHP-2N_CHAMPION.MEC,3025,IS
+MECH=60,DRG-1N Dragon,FL,DRG-1N_DRAGON.MEC,3025,IS
+MECH=60,LNC25-02 Lancelot,FS,LNC25-02_LANCELOT.MEC,3025,IS
+MECH=60,OSR-2C Ostroc,CS,OSR-2C_OSTROC.MEC,3025,IS
+MECH=60,OTL-4D Ostrol,CS,OTL-4D_OSTSOL.MEC,3025,IS
+MECH=60,RFL-3N Rifleman,FS,RFL-3N_RIFLEMAN.MEC,3025,IS
+MECH=60,QKD-4G Quickdraw,CS,QKD-4G_QUICKDRAW.MEC,3025,IS
+MECH=65,BMB-10D Bombardier,FS,BMB-10D_BOMBARDIER.MEC,3025,IS
+MECH=65,CPLT-C1 Catapult,FS,CPLT-C1_CATAPULT.MEC,3025,IS
+MECH=65,CRD-3R Crusader,FS.FL,CRD-3R_CRUSADER.MEC,3025,IS
+MECH=65,EXT-4A Exterminator,FL,EXT-4A_EXTERMINATOR.MEC,3025,IS
+MECH=65,JM6-S Jagermech,FS,JM6-S_JAGERMECH.MEC,3025,IS
+MECH=65,TDR-5S Thunderbolt,FL,TDR-5S_THUNDERBOLT.MEC,3025,IS
+MECH=70,ARC-2R Archer,FL,ARC-2R_ARCHER.MEC,3025,IS
+MECH=70,GHR-5H Grasshopper,FL,GHR-5H_GRASSHOPPER.MEC,3025,IS
+MECH=70,GLT-4L Guillotine,FL,GLT-4L_GUILLOTINE.MEC,3025,IS
+MECH=70,WHM-6R Warhammer,FL,WHM-6R_WARHAMMER.MEC,3025,IS
+MECH=75,BL-7-KNT Black Knight,FL,BL-7-KNT_BLACK_KNIGHT.MEC,3025,IS
+MECH=75,FLS-7K Flashman,FL,FLS-7K_FLASHMAN.MEC,3025,IS
+MECH=75,MAD-3R Marauder,FL,MAD-3R_MARAUDER.MEC,3025,IS
+MECH=75,ON1-K Orion,FL,ON1-K_ORION.MEC,3025,IS
+
+MECH=80,AWS-8Q Awesome,FS,AWS-8Q_AWESOME.MEC,3025,IS
+MECH=80,CGR-1A1 Charger,S,CGR-1A1_CHARGER.MEC,3025,IS
+MECH=80,GOL-1H Goliath,PG,GOL-1H_GOLIATH.MEC,3025,IS
+MECH=80,THG-10E Thug,FL,THG-10E_THUG.MEC,3025,IS
+MECH=80,VTR-9B Victor,FL,VTR-9B_VICTOR.MEC,3025,IS
+MECH=80,ZEU-6S Zeus,FL,ZEU-6S_ZEUS.MEC,3025,IS
+MECH=85,BLR-1G Battlemaster,PG,BLR-1G_BATTLEMASTER.MEC,3025,IS
+MECH=85,CRK-5003-0 Crockett,PG,CRK-5003-0_CROCKETT.MEC,3025,IS
+MECH=85,STK-3F Stalker,PG,STK-3F_STALKER.MEC,3025,IS
+MECH=90,CP-10-Z Cyclops,FL,CP-10-Z_CYCLOPS.MEC,3025,IS
+MECH=90,HGN-733 Highlander,PG,HGN-733_HIGHLANDER.MEC,3025,IS
+MECH=95,BNC-3E Banshee,FL,BNC-3E_BANSHEE.MEC,3025,IS
+MECH=100,AS7-D Atlas,PG,AS7-D_ATLAS.MEC,3025,IS
+MECH=100,KGC-0000 King Crab,PG,KGC-0000_KING_CRAB.MEC,3025,IS
+
+MECH=35,WLF-1 Wolfhound,KL,WLF-1_WOLFHOUND_BP.MEC,4TH,IS
+MECH=45,BJ-3 Blackjack,FS,BJ-3_BLACKJACK.MEC,4TH,IS
+MECH=55,HOP-4B Hoplite,FS,HOP-4B_HOPLITE.MEC,4TH,IS
+MECH=70,CTF-2X Cataphract,FL,CTF-2X_CATAPHRACT.MEC,4TH,IS
+MECH=80,CGR-1A5 Charger,FL,CGR-1A5_CHARGER.MEC,4TH,IS
+
+MECH=20,FLE-4 Flea,KL,FLE-4_FLEA.MEC,WD,IS
+MECH=20,FLE-15 Flea,KL.KI,FLE-15_FLEA.MEC,WD,IS
+MECH=20,HNT-151 Hornet,S,HNT-151_HORNET.MEC,WD,IS
+MECH=30,FFL-4A Firefly,S,FFL-4A_FIREFLY.MEC,WD,IS
+MECH=30,FLC-4N Falcon,KL,FLC-4N_FALCON.MEC,WD,IS
+MECH=35,WLF-1 Wolfhound,KL,WLF-1_WOLFHOUND.MEC,WD,IS
+MECH=55,HOP-4C Hoplite,FS,HOP-4C_HOPLITE.MEC,WD,IS
+MECH=85,SHG-2E Shogun,FL,SHG-2E_SHOGUN.MEC,WD,IS
+MECH=100,ANH-1A Annihilator,PG,ANH-1A_ANNIHILATOR.MEC,WD,IS
+MECH=100,IMP-2E Imp,FL,IMP-2E_IMP.MEC,WD,IS
+MECH=100,MAD-4A Marauder II,FL,MAD-4A_MARAUDER_II.MEC,WD,IS
+
+MECH=20,FLE-17 Flea,S,FLE-17_FLEA.MEC,3050,IS
+MECH=20,HNT-171 Hornet,S,HNT-171_HORNET.MEC,3050,IS
+MECH=20,LCT-3M Locust,S.KV,LCT-3M_LOCUST.MEC,3050,IS
+MECH=20,MCY-97 Mercury,S,MCY-97_MERCURY.MEC,3050,IS
+MECH=20,STG-5M Stinger,S,STG-5M_STINGER.MEC,3050,IS
+MECH=20,WSP-3M Wasp,S,WSP-3M_WASP.MEC,3050,IS
+MECH=25,COM-5S Commando,S.KV,COM-5S_COMMANDO.MEC,3050,IS
+MECH=30,FLC-4P Falcon,S,FLC-4P_FALCON.MEC,3050,IS
+MECH=30,FFL-4B Firefly,KL,FFL-4B_FIREFLY.MEC,3050,IS
+MECH=30,HER-3S Hermes,S,HER-3S_HERMES.MEC,3050,IS
+MECH=30,JVN-10P Javelin,S.KL,JVN-10P_JAVELIN.MEC,3050,IS
+MECH=30,SDR-7M Spider,S,SDR-7M_SPIDER.MEC,3050,IS
+MECH=30,UM-R63 UrbanMech,FS.KV,UM-R63_URBANMECH.MEC,3050,IS
+MECH=30,VLK-QD Valkyrie,S.FS,VLK-QD_VALKYRIE.MEC,3050,IS
+MECH=35,FS-9S Firestarter,S.KV,FS9-S_FIRESTARTER.MEC,3050,IS
+MECH=35,JR7-K Jenner,S.KV,JR7-K_JENNER.MEC,3050,IS
+MECH=35,OTT-7K Ostscout,S,OTT-7K_OSTSCOUT.MEC,3050,IS
+MECH=35,PNT-10K Panther,KL,PNT-10K_PANTHER.MEC,3050,IS
+MECH=35,RVN-3L Raven,S.KV,RVN-3L_RAVEN.MEC,3050,IS
+MECH=35,WLF-2 Wolfhound,KL.KV,WLF-2_WOLFHOUND.MEC,3050,IS
+
+MECH=40,ASN-23 Assassin,S,ASN-23_ASSASSIN.MEC,3050,IS
+MECH=40,CDA-3M Cicada,S.KL,CDA-3M_CICADA.MEC,3050,IS
+MECH=40,CLNT-2-3U Clint,S.KL,CLNT-2-3U_CLINT.MEC,3050,IS
+MECH=40,HER-5S Hermes II,S,HER-5S_HERMES_II.MEC,3050,IS
+MECH=40,STN-3M Sentinel,S.KL,STN-3M_SENTINEL.MEC,3050,IS
+MECH=40,VT-5M Vulcan,S.KI,VT-5M_VULCAN.MEC,3050,IS
+MECH=40,WTH-2 Whitworth,FS,WTH-2_WHITWORTH.MEC,3050,IS
+MECH=45,BJ-2 Blackjack,KV.CS,BJ-2_BLACKJACK.MEC,3050,IS
+MECH=45,HCT-5S Hatchetman,CS.KV,HCT-5S_HATCH

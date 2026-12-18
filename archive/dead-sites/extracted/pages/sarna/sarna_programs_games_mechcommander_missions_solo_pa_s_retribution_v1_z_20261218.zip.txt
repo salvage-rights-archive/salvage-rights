@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_retribution_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_retribution_v1_z_20261218.zip
+TITLE: pa_s_retribution_v1.zip
+
+ZIP archive with 2 entries:
+  Retribution.txt (949 bytes)
+  Retribution.dpk (176051 bytes)
+
+--- Preview: Retribution.txt ---
+Author: Scott 
+  
+E-mail address: (scottde2@hotmail.com)
+  
+Mission Title: Retribution
+  
+Mission Description: Rescue Explorer Corps personel, eliminate enemy forces 
+that are holding them, and secure the Clan Administration Complex (in order
+to obtain information on future Clan Wolf intentions).
+  
+Planet: Port Arthur
+  
+Mission Type: Solo
+  
+Primary Mission Objective: Rescue ComStar Explorer Corps personel, Capture 
+Clan Admin building, Eliminate all enemy forces.
+
+Mission Settings:
+
+  Small Artillery: 3         Large Artillery: 0 
+  Sensor Drones: 1           Resource Points: 320000
+  Time Limit: None           Drop Weight: 435
+  Camera Drones: 0           Technology Base: Inner Sphere
+
+Author Comments: No Mission Markers on this one, folks. Those prisoners are
+*somewhere* in the combat area - and it's up to your forces to find and
+capture both the building that is holding them and the Clan Admin building. 

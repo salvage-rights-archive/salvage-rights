@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_gettysburg_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_gettysburg_v2_zi_20261218.zip
+TITLE: pa_s_gettysburg_v2.zip
+
+ZIP archive with 2 entries:
+  Gettysburg.dpk (156955 bytes)
+  Gettysburg.txt (991 bytes)
+
+--- Preview: Gettysburg.txt ---
+Author TWolf
+
+Email Address  Mak913@Aol.com
+
+Mission Title Gettysburg
+
+Mission description.  This mission isBased off the battle of Gettysburg.  It is pretty much a shoot fest.  I.S. units reprisent the confederits and clan mechs represnts the union defenders.  In the mission I.S. mechs charge the round tops where your forces are positioned.  You have to defend 2 sensor towers.  one on each round top.  you need to pay close attention because if one sensor tower is destoryed the mission is failed.
+
+planet Port Aurthor
+
+solo mission
+
+mission odjectives.  defend sensor towers destory all ememy mechs.
+
+mission settings small arty 0 
+                 large arty 0
+                 time limit 35 min
+                 camra drones 0
+                 sensor probes 0
+                 R.P. 1000000
+		 drop wieght 475 tons
+		 tech clan
+
+Author comments.  I tried to make the battle as accurate as possible to the battle of gettysburg but in the Battletech universe      

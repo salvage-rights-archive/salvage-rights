@@ -1,0 +1,127 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/asf.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_asf_pdf_20261218.pdf
+TITLE: asf.pdf
+
+Vessel Data
+
+                                                                                 Type: ____________________ Tonnage:_________
+
+                                                                                 Affiliation: __________
+
+                       FIGHTER RECORD SHEET                                      Thrust:                  Technology Base :
+
+                                                                                 Safe Thrust: ______             Clan
+
+ARMOR DIAGRAM                Nose Damage                                         Maximum Thrust: ______          Inner Sphere
+
+                             Threshold (Total Armor)
+
+                                   ___ (___)                                     Weapons and Equipment Inventory
+
+Advanced Movement                                                                Type        Loc. Heat SRV MRV LRV ERV
+Vectors A___
+                                                                                                                  (1-6) (7-12) (13-20) (21-25)
+
+F___                   B___                                                      __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+E___                   C___                                                      __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+      D___                                                                       __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+                                                                                 __________ ____ ____ ____ ____  ____ ____
+
+                                                                                 Total Heat Sinks: ___ (____)    Single
+                                                                                                                 Double
+
+                             Critical Damage                                                  Pilot Data
+
+                             Avionics +1 +2 +5                                   Name: _________________________________________
+                             Cargo
+                                                                                 Gunnery Skill: ____           Piloting Skill: ____
+
+                             Engine 2 4 D                                        Hits Taken           123456
+
+                             FCS   +2 +4 D                                       Consciousness # 3 5 7 10 11 Dead
+
+                             Gear  +5                                            Modifier             +1 +2 +3 +4 +5 Dead
+
+                             Life Support +2
+
+                             Sensors +1 +2 +5
+
+                             Thrusters:                                                      Heat Scale
+                                 Left +1 +2 +3 D
+                                                                                 30 Shutdown
+                                 Right +1 +2 +3 D
+                             Structural Integrity: ___                           29
+
+                                                                                 28 Ammo Explosion, avoid on 8+
+
+                                                                                 27 Pilot Damage, avoid on 9+
+
+                                                                                 26 Shutdown, avoid on 10+
+
+                                                                                 25 Random Movement, avoid on 10+
+
+                                                                                 24 +4 Modifier to Fire
+
+                                                                                 23 Ammo Explosion, avoid on 6+
+
+                                                                                 22 Shutdown, avoid on 8+
+
+                                                                                 21 Pilot Damage, avoid on 6+
+
+                                                                                 20 Random Movement, avoid on 8+
+
+                                                                                 19 Ammo Explosion, avoid on 4+
+
+     Left Wing Damage                                      Right Wing Damage     18 Shutdown, avoid on 6+
+Threshold (Total Armor)                                 Threshold (Total Armor)
+                                                                                 17 +3 Modifier to Fire
+             ___ (___)                                               ___ (___)
+
+BV: _______                                                                      16
+Cost: _____
+Bomb Load                                                                        15 Random Movement, avoid on 7+
+
+                                                                                 14 Shutdown, avoid on 4+
+
+                             Aft Damage Threshhold                               13 +2 Modifier to Fire
+                                       (Total Armor)
+                                          ___ (___)                              12
+
+                                                                                 11
+
+                                                                                 10       Random Movement, avoid on 6+
+
+                                                                                 09
+
+                                                                                 08       +1 Modifier to Fire
+
+                                                                                 07
+
+Velocity Record          1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20      06
+   Turn #
+   Thrust                                                                        05       Random Movement, avoid on 5+
+   Velocity
+   Effective Velocity                                                            04
+   Altitude Level
+   Fuel                                                                          03
+
+                                                                                 02
+
+                                                                                 01
+
+                                                                                 00
+
+                             Version 0.9 - Copyright 2001 WizKids, LLC. BattleTech�,AeroTech� and AeroTech 2 are trademarks of WizKids, LLC.

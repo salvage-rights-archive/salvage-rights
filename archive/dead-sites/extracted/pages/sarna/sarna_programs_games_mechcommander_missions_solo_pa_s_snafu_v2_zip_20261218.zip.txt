@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_snafu_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_snafu_v2_zip_20261218.zip
+TITLE: pa_s_snafu_v2.zip
+
+ZIP archive with 2 entries:
+  SNAFUV2.dpk (155386 bytes)
+  SnafuV2.txt (1882 bytes)
+
+--- Preview: SnafuV2.txt ---
+Author:  Akula
+Email:  akula@camalott.com
+Mission Title:  SnafuV2
+
+Mission Description:
+   You are part of the preliminary strike force onto an as yet unnamed
+Clan occupied world.  However, something goes wrong and you are left to 
+make do with whatever forces survived the drop.
+
+Planet: Port Arthur
+Solo Mission
+
+Primary mission objectives:
+   1.  Capture the command station at the repair facility.
+   2.  Capture all componant warehouses (3).
+   3.  Capture all resource warehouses (3).
+   4.  Move to rendevous with Mobile HQ.
+
+Settings:
+   Small Artillery: 0
+   large artillery: 0
+   Sensor Probes: 0
+   Camera Drones: 0
+   Time limit:  none
+   Resource points: 0k
+   Drop wieght:  55t
+   Tech base: IS
+
+Author Comments:
+   I designed this mission to replicate what happens when everyhing goes wrong.
+The lack of resource points is correct, because the commander has to be
+flexible enough to do the job with what is available.
+   You will also note that I left all things in the .pur file alone, so that you can
+retry by selling the componants provided and setting up your own force,
+but you will still be severely limited.
+   There is a force of allied tanks on the map, and while they are quite capable, they may need your assistance.
+   *NOTE*--There is a working repair bay at the command station, and YOU WILL NEED it to complete
+the mission.  Also, you will have to have your mech available to support allied forces.
+
+   This mission is designed to be played by Regular/Vetern players.  And you will really have to think
+before charging into the mission due to the number of enemy forces.
+
+Version 2 enhancements:
+
+     The unit brains have been corrected so that they no longer slowly walk to their deaths,
+they now run to embrace death.;)  The friendly Von Lucknor was replaced with a Manticore due to 
+ammo concerns.
+   

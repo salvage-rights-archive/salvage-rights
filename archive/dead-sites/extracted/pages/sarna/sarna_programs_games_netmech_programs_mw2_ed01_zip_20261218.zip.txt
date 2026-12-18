@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/netmech/programs/mw2-ed01.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_netmech_programs_mw2_ed01_zip_20261218.zip
+TITLE: mw2-ed01.zip
+
+ZIP archive with 3 entries:
+  MW2-ED.EXE (39174 bytes)
+  README.1ST (3352 bytes)
+  WEAPON.DEF (528 bytes)

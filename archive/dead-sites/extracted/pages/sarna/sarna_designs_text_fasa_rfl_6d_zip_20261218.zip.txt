@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/rfl-6d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_rfl_6d_zip_20261218.zip
+TITLE: rfl-6d.zip
+
+ZIP archive with 1 entries:
+  rfl-6d.txt (1303 bytes)
+
+--- Preview: rfl-6d.txt ---
+_____RFL-6D___________________________RIFLEMAN__________________________
+
+
+
+TONNAGE:							60
+
+INTERNAL STRUCTURE:		endo steel			 3.0
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	5(10)
+	RUNNING MP:	8(10)
+	JUMPING MP:	0
+
+HEAT SINKS:			17(34)				 7.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			184 				11.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		20		25/10	
+	Rt/Lt TORSO		14		20/7
+	Rt/Lt ARM		10		20
+	Rt/Lt LEG		14		23
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Large Laser			RA		2		 5.0
+Large Laser			RA		2		 5.0
+Large Laser			LA		2		 5.0
+Large Laser			LA		2		 5.0
+MASC				RL		2		 2.0
+MASC				LL		1		 1.0
+
+
+
+						***** ARMS FLIP ****
+
+	In this configuration heat no longer becomes a concern.  As long
+as teh engine is functioning properly, no excess heat is produced.  Even
+though this mech can not produce the same damage as the other varients Its
+speed and steady firepower is capable of wearing down almost any opponent.
+ Imagine the look on the face of that arrogent fighter jock as a quadrupal
+volly of ruby energies melt layer after layer of that flying ammo box and
+no excess heat is built up.  He will have a very puzzled look on his face
+as he ejects from his flaming wreckage.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

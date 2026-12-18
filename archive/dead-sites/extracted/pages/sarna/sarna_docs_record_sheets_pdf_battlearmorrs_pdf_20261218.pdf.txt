@@ -1,0 +1,118 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/battlearmorrs.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_battlearmorrs_pdf_20261218.pdf
+TITLE: battlearmorrs.pdf
+
+�
+
+                                                                                                                 BATTLE ARMOR
+
+                                                                                                                  RECORD FORM
+
+STAR NUMBER                                        STAR NUMBER
+
+POINT NUMBER            1                          POINT NUMBER            1                          BATTLE ARMOR MISSILES TABLE
+
+TYPE                                               TYPE
+
+1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  Die Roll            Members Active
+2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00   (2D6)
+3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00                   (Number of Missiles Fired)
+4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00      1
+                                                                                                          2     (2) 2 (4) 3 (6) 4 (8) 5 (10)
+5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00      3
+                                                                                                          4     1      1           2         2     3
+                                                                                                          5
+                                                                                                          6     1      2           2         3     3
+                                                                                                          7
+                                                                                                          8     1      2           3         3     4
+                                                                                                          9
+                                                                                                         10     1      2           3         4     6
+                                                                                                         11
+                                                                                                         12     1      2           4         4     6
+
+WEAPON TYPE A                                      WEAPON TYPE A                                                1      3           4         5     6
+WEAPON TYPE B                                      WEAPON TYPE B
+                                                                                                                2      3           4         5     6
+SALVO 1        SALVO 2                             SALVO 1        SALVO 2
+                                                                                                                2      3           5         6     8
+
+                                                                                                                2      3           5         7     8
+
+POINT NUMBER            2                          POINT NUMBER            2                                    2      4           6         8     10
+
+TYPE                                               TYPE                                                         2      4           6         8     10
+
+1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00                BATTLE ARMOR
+2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00            DIRECT FIRE TABLE
+3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00
+4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  Die Roll         Point Members Active
+
+5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  (2D6)
+
+WEAPON TYPE A                                      WEAPON TYPE A                                                1      2           3         4     5
+WEAPON TYPE B                                      WEAPON TYPE B
+                                                                                                      2         1      1           1         1     1
+
+SALVO 1        SALVO 2                             SALVO 1        SALVO 2                             3         1      1           1         2     2
+
+                                                                                                      4         1      1           2         2     2
+
+                                                                                                      5         1      1           2         2     3
+
+POINT NUMBER            3                          POINT NUMBER            3                          6         1      1           2         2     3
+
+TYPE                                               TYPE                                               7         1      2           2         3     3
+
+1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  8         1      2           2         3     4
+2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00
+3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  9         1      2           3         3     4
+4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00
+                                                                                                      10        1      2           3         4     4
+5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00
+                                                                                                      11        1      2           3         4     5
+
+                                                                                                      12        1      2           3         4     5
+
+                                                                                                                LEG ATTACKS TABLE
+
+WEAPON TYPE A                                      WEAPON TYPE A                                      Battle Armored                     Base To-Hit
+WEAPON TYPE B                                      WEAPON TYPE B                                      Troopers Active                       Number
+                                                                                                                                                 4
+SALVO 1        SALVO 2                             SALVO 1        SALVO 2                                      4-5                               7
+                                                                                                                 3                              10
+POINT NUMBER            4                          POINT NUMBER            4                                     2                              12
+                                                                                                                 1
+TYPE                                               TYPE                                                         --                    No attack possible
+
+1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  SWARM ATTACKS TABLE
+2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00
+3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  Battle Armored                     Base To-Hit
+4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  Troopers Active                       Number
+                                                                                                                                                 7
+5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00           4-5                              10
+                                                                                                               1-3
+WEAPON TYPE A                                      WEAPON TYPE A                                                --                    No attack possible
+WEAPON TYPE B                                      WEAPON TYPE B
+
+SALVO 1        SALVO 2                             SALVO 1        SALVO 2
+
+POINT NUMBER            5                          POINT NUMBER            5
+
+TYPE                                               TYPE                                               SWARM HIT LOCATION TABLE
+
+1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  1 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  Die Roll        Location     Die Roll        Location
+2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  2 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00    (2D6)                        (2D6)
+3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  3 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00       2            Head            7    Front Center Torso
+4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  4 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00       3    Rear Center Torso       8           Left Arm
+                                                                                                           4     Rear Right Torso       9
+5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00  5 15 14 13 12 11 10 09 08 07 06 05 04 03 02 01 00       5    Front Right Torso      10      Front Left Torso
+                                                                                                           6                           11      Rear Left Torso
+                                                                                                                     Right Arm         12    Rear Center Torso
+
+WEAPON TYPE A                                      WEAPON TYPE A                                                                                      Head
+WEAPON TYPE B                                      WEAPON TYPE B
+
+SALVO 1        SALVO 2                             SALVO 1        SALVO 2
+
+                                                                  Permission granted to photocopy for personal use. Copyright � 1998 FASA Corporation.

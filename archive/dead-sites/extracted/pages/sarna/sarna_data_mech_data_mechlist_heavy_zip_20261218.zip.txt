@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/heavy.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_heavy_zip_20261218.zip
+TITLE: heavy.zip
+
+ZIP archive with 1 entries:
+  heavy.txt (27598 bytes)
+
+--- Preview: heavy.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3055  ANV-3M Anvil                    60      E   D 1244  3750  612 5983360   300 5/8/3     152 9  24/7   19/7   15 15 12 2xLPL 2xML ecm
+VR55  ANV-3R Anvil                    60      E   D 1264  3618  0   5732160   300 5/8/0     200 9  30/9   21/7   20 28 12 2xLPL 2xML ecm
+VR55  ANV-5M Anvil                    60      E   D 1452  3990  0   6372160   300 5/8/5     152 9  24/7   19/7   15 15 12 2xLL+ 4xML ecm
+VR55  ANV-5Q Anvil                    60      E   D 1210  3922  0   5548160   300 5/8/3     144 7  22/7   18/7   14 15 14 2xLPL 2xML
+DRAG  BHKU-O Black Hawk-KU            60  O X     D 2040  4379  0   15550000  300 5/8/5     200 9  30/9   20/8   20 28 14 2xLL+ 2xSSRM6(30) <==CLAN TECH  c3s
+3058  BHKU-O Black Hawk-KU-Primary    60  O X     D 1510  4525  0   14614200  300 5/8/5     200 9  30/9   20/8   20 28 16 4xMPL 6xML 2xSL
+3058  BHKU-OA Black Hawk-KU-A         60  O X     D 1541  4071  0   15158000  300 5/8/5     200 9  30/9   20/8   20 28 14 2xPPC+ ams(24) ams
+3058  BHKU-OB Black Hawk-KU-B         60  O X     D 1165  4062  0   14328600  300 5/8/5     200 9  30/9   20/8   20 28 14 LPL UAC5(20)
+3058  BHKU-OC Black Hawk-KU-C         60  O X     D 1485  4098  0   14269600  300 5/8/5     200 9  30/9   20/8   20 28 14 GR(8) ML
+3058  BHKU-OD Black Hawk-KU-D         60  O X     D 1430  4184  0   14545200  300 5/8/5     200 9  30/9   20/8   20 28 14 LL+ LRM20(12)
+VR60  BHKU-OE Black Hawk-KU-E         60  O X     D 1710  0     0   15546000  300 5/8/5     200 9  30/9   20/8   20 28 19 12xML+
+2750  CHP-1N Champion                 60        F   942   2290  504 5583200   300 5/8/0     145 9  24/8   18/6   12 15 10 LB10(20) 2xML 2xSL SRM6(15) artemis
+3025  CHP-2N Champion                 60            839   2306  0   5071200   300 5/8/0     128 9  22/9   16/5   10 13 10 AC10(20) 2xML 2xSL SRM6(15)
+TUK   CHP-3N Champion                 60    X   F D 1059  3333  0   11901600  300 5/8/0     134 9  21/6   15/7   12 15 10 LB10(20) 2xLL 2xML 2xSL SRM6(15) artemis
+VR25  DRG-1C Dragon                   60            1021  2424  505 5020800   300 5/8/0     201 9  28/12  18/10  20 28 10 AC2(45) ML LRM10(24) ML*
+VR25  DRG-1G Grand Dragon             60            997   2620  506 5243200   300 5/8/0     160 9  27/12  16/8   14 18 12 PPC 2xML LRM10(24) ML*
+3025  DRG-1N Dragon                   60            952   2410  507 5052800   300 5/8/0     160 9  27/12  16/8   14 18 10 AC5(40) ML LRM10(24) ML*
+3050  DRG-5K Grand Dragon             60    X     D 1188  3746  508 13377600  360 6/9/0     160 9  27/12  16/8   14 18 13 PPC+ ML LRM10(24) 2xML* ()
+VR50  DRG-5N Dragon                   60            1052  2512  509 5108800   300 5/8/0     160 9  27/12  16/8   14 18 10 UAC5(20) ML LRM10(24) ()
+VR60  DRG-C Grand Dragon              60    X     D 1154  3835  0   13690880  360 6/9/0     160 9  27/12  16/8   14 18 13 PPC+ ML LRM10(24) ML* () c3s
+TBWC  GRF-2N Super Griffin            60          D 1358  0     0   5309760   275 4/6/9     160 9  24/7   22/7   13 18 13 PPC ML LRM10(24) -10 single HS, 3 double HS
+3060  HEL-3D Helios                   60      E   D 1559  0     0   5736000   240 4/6/4     144 9  22/7   18/5   15 15 10 GR(16) 2xSRM6(15) 2xML+ ()
+3060  HEL-4A Helios                   60      E   D 1378  0     0   5707800   240 4/6/4     176 9  27/8   18/5   19 24 15 PPC+ 3xML MRM20(24) ()
+3060  HEL-C Helios                    60      E   D 1503  0     0   6104000   240 4/6/4     144 9  22/7   18/5   15 15 10 GR(16) 2xSRM6(15) ML+ c3s ()
+CSIR  Hybrid Rifleman                 60            954   2936  0   5121600   240 4/6/0     146 6  22/4   *      *  12 14 LRM20(12) PPC 3xML ML* rt-15/2, lt-22/6, ra-20, la-22 (Samuel "Shorty" Sneede)
+2750  LNC-25-01 Lancelot              60    X     D 1185  3544  510 13161600  360 6/9/0     152 7  21/16  16/10  14 14 13 PPC 2xLL ML
+3025  LNC-25-02 Lancelot              60            968   2944  0   4769600   240 4/6/0     152 7  21/16  16/10  14 14 19 PPC 2xLL ML
+BOX   Merlin                          60            1008  3344  610 4968160   240 4/6/4     160 9  24/11  17/7   15 19 18 PPC 2xML LRM5(24) FL MG(200)
+3058  MLN-1A Merlin                   60            1039  3294  0   4957060   240 4/6/4     168 9  26/11  18/8   16 19 18 PPC 2xML LRM5(24) FL MG(100)
+VR58  MLN-1B Merlin                   60            1060  3294  0   4957060   240 4/6/4     168 9  26/11  18/8   16 19 19 PPC 2xML LRM5(24) FL
+CITY  OSR-2C Ostroc                   60            951   2771  511 5236800   300 5/8/0     144 8  22/6   22/4   8  20 15 2xLL 2xML SRM4(25)
+3050  OSR-2D Ostroc                   60          D 942   3855  512 5444160   300 5/8/0     144 8  22/6   22/4   8  20 15 2xLL+ 2xML SRM4(25)
+VR25  OSR-2L Ostroc                   60            970   2766  513 5060800   300 5/8/0     144 8  22/6   22/4   8  20 15 2xLL 2xML LRM5(24)
+VR25  OSR-2M Ostroc                   60            1036  2975  514 5364800   300 5/8/5     144 8  22/6   22/4   8  20 15 2xLL
+VR25  OSR-3C Ostroc                   60            976   2751  515 5044800   300 5/8/0     144 8  22/6   22/4   8  20 15 3xLL
+CITY  OTL-4D Ostsol                   60            1034  2979  516 5016000   300 5/8/0     144 8  22/6   22/4   8  20 16 2xLL 2xML 2xML*
+VR25  OTL-4F Ostsol                   60            1023  2923  517 5223360   300 5/8/0     144 8  22/6   22/4   8  20 16 2xPPC
+3050  OTL-5M Ostsol                   60    X     D 1102  4169  518 11581760  300 5/8/0     144 8  22/6   22/4   8  20 16 2xLPL 2xMPL 2xMPL* ams(12)
+SOL7  PAL-2A Paladin                  60      E F D 1190  3193  0   5762880   300 5/8/0     197 9  31/9   21/7   20 26 10 LPL SRM6(15) 2xSSRM2(50) 7xMG(200) () artemis
+3025  QKD-4G Quickdraw                60            1012  3023  519 5549760   300 5/8/5     128 9  17/8   14/7   11 15 13 2xML LRM10(12) SRM4(25) 2xML*
+VR25  QKD-4H Quickdraw                60            1006  3023  520 5549760   300 5/8/5     128 9  17/8   14/7   11 15 13 4xML LRM10(12) SRM4*(25)
+VR25  QKD-5A Quickdraw                60            1070  3267  521 5530560   300 5/8/5     128 9  17/8   14/7   11 15 17 4xML SRM4(25) 2xML*
+VR50  QKD-5K Quickdraw                60        F D 1170  4302  522 5799360   300 5/8/5     143 9  18/8   17/8   13 16 17 4xML SRM4(25) 2xML*
+3050  QKD-5M Quickdraw                60        F D 1142  3816  523 5872960   300 5/8/5     143 9  18/8   17/8   13 16 13 2xML LRM10(12) OS4 2xML* ()
+VR60  QKD-C Quickdraw                 60        F D 1124  4391  0   6052160   300 5/8/5     143 9  18/8   17/8   13 16 17 4xML SRM4(25) ML* c3s
+VR25  RFL-3C Rifleman                 60            860   2345  525 4915200   240 4/6/0     136 9  22/7   15/4   15 15 10 2xAC10(20) 2xML
+BOX   RFL-3N Rifleman                 60            797   2395  524 4979200   240 4/6/0     120 6  22/4   15/2   15 12 10 2xLL 2xML 2xAC5(20)
+VR25  RFL-4D Rifleman                 60            860   2751  527 5107200   240 4/6/0     120 6  22/4   15/2   15 12 10 2xPPC 2xLL
+VR50  RFL-5D Rifleman                 60    X     D 1115  4209  528 9378400   240 4/6/0     144 8  22/8   15/8   15 15 17 2xPPC+ 2xLL 2xML
+3050  RFL-5M Rifleman                 60    X     D 1043  3637  529 10038400  240 4/6/0     136 6  22/8   15/8   15 12 12 2xLL 2xML 2xUAC5(20) ()
+CSIR  Rifleman-Marik                  60            943   2283  0   4804800   240 4/6/0     120 6  22/4   15/2   15 12 10 4xAC5(4) (1 shot each; overweight) 2xML (unique)
+3060  TSG-9H Ti Ts'Ang                60    X E   D 1462  0     0   15368960  360 6/9/6     200 9  30/9   22/6   20 28 13 5xML+ 4xSL+ hatchet tag tsm
+3060  TSG-9J Ti Ts'Ang                60    X E   D 1464  0     0   15307360  360 6/9/6     200 9  30/9   22/6   20 28 12 LL+ 3xML+ 2xSL+ hatchet tsm
+3060  YMN-6Y Yeoman                   60      E F D 1222  3140  0   5705600   240 4/6/0     152 9  23/6   21/6   15

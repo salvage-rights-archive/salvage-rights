@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/tro_3058_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_tro_3058_errata_zip_20261218.zip
+TITLE: tro_3058_errata.zip
+
+ZIP archive with 1 entries:
+  tro_3058_errata.txt (1556 bytes)
+
+--- Preview: tro_3058_errata.txt ---
+Technical Readout 3058 
+ 
+ERRATA 1.0
+
+Compiled Errata for First, Second and Third printings as of 10/1/01
+
+*Page 124, Excalibur
+Second column, fourth paragraph, the line reads, "This variant replaces the original design's twelve standard heat sinks with ten double sinks..."
+Change to, "This variant replaces the original design's eleven standard heat sinks with ten double sinks..."
+
+**Page 124, Excalibur
+Third column, the line HEAT SINKS: line reads, 
+"Heat Sinks: 12 2"
+Change to, 
+"Heat Sinks: 11 1."
+
+*Page 128, Dragon Fire
+Second column, first paragraph, the line reads, "Two Hand actuators give the 'Mech an edge in hand-to-hand combat and also allow it to retrieve salvage from the battlefield."
+Cut that entire sentence.
+
+*Page 189, Turkina
+The second line under Alternate Configuration B reads, 
+"2 Double Heat Sinks RA 4 2"
+Change to,
+"3 Double Heat Sinks LA 6 3"
+The fourth line under Alternate Configuration C reads, 
+"3 Double Heat Sinks RA 6 3"
+Change to,
+"2 Double Heat Sinks RA 4 2"
+
+**Page 189, Turkina
+The sixth line under Alternate Configuration Creads, 
+"2 Flamers LT 2 1"
+Change to,
+"Flamer LL 1 .5
+Flamer RL 1 .5"
+The tenth line under Alternate Configuration C reads, 
+"3 Double Heat Sinks RT 6 3"
+Change to,
+"Streak SRM 6 RT 2 3
+Ammo (Streak) 15 CT 1 1"
+
+**Page 189, Turkina
+Before the line which reads, Alternate Configuration C, ADD,
+
+"Weapons and Ammo Location Critical Tonnage" 
+
+* denotes corrections made in the 2nd printing.
+** denotes corrections made in the 3rd printing. 
+

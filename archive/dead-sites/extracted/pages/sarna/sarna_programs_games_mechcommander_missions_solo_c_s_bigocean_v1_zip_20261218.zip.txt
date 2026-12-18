@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_bigocean_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_bigocean_v1_zip_20261218.zip
+TITLE: c_s_bigocean_v1.zip
+
+ZIP archive with 3 entries:
+  BgOceans Settings.txt (994 bytes)
+  BgOceans.dpk (136415 bytes)
+  Map by DYNAMO SUPREMO.bmp (151566 bytes)
+
+--- Preview: BgOceans Settings.txt ---
+========================================================
+---------BIG OCEANSv1 BY MAPMAKER DYNAMO SUPREMEO-------
+========================================================
+
+
+SETTINGS:
+Small Artillary: 5
+Large Artillary: 5
+Sensor Probes: 5
+Camera Drones: 5
+!!ARTILLARY CONTAINERS ARE ABUNDANT!!
+Time Limit: NONE
+Rescourse Points: 3,000,000
+Drop Limit: 1,000
+Drop Zones:2; 3 powered down AWSOME class mechs 
+will be rescued.
+YOU WILL BE PLAYING INNER SPHERE.
+MAP TESTED: COMPLETE! THIS MISSION IS NOT IMPOSSOBLE!
+This map has been built for ELITE MECHCOMMANDERS ONLY!
+IF YOU ARE A NEWBIE DON'T EVEN TRY; LOOK FOR BgOceans vNewbies.
+AUTHOR'S NOTES:
+There will be four objectives; none will be easy,
+but you will find ALOT of repair bays in this mission.
+Obj. #1 Capture Air Control Tower
+Obj. #2 Capture Clan HQ
+Obj. #3 Capture two Clan Thunderbolt Labs
+Obj. #4 Return To Secondary Drop Zone.
+________________________________________________________
+>>End Transmission
+

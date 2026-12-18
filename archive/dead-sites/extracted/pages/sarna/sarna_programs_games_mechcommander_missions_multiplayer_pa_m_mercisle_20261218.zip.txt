@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_mercisle_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_mercisle_20261218.zip
+TITLE: pa_m_mercisle_v1.zip
+
+ZIP archive with 2 entries:
+  mercisle.txt (420 bytes)
+  Mercisle.dpk (198622 bytes)
+
+--- Preview: mercisle.txt ---
+Author :  Ranger
+
+Email address : Merc_Ranger@hotmail.com
+
+Mission title  :  Merc isle
+
+Mission description  : 
+
+Planet  : PA
+
+Solo or Multiplayer mission  : Multi
+
+Primary Mission objective  :  Kill All Enemy , Capture all 3 bases
+
+Mission settings :
+
+Time Limit: None
+Max. RP: None
+Players: 6
+Team Choice: Any
+
+
+Author comments :
+
+Time Limit: None
+Max. RP: None
+Players: 6
+Team Choice: Any
+

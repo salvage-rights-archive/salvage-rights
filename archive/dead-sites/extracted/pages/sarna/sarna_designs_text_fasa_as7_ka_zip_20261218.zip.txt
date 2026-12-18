@@ -1,0 +1,57 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/as7-ka.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_as7_ka_zip_20261218.zip
+TITLE: as7-ka.zip
+
+ZIP archive with 1 entries:
+  as7-ka.txt (1912 bytes)
+
+--- Preview: as7-ka.txt ---
+
+
+
+
+
+
+
+                 Type: IS AS7-KA Atlas                       Mass
+
+                 Tonnage:                                  100.00
+
+                 Internal Structure:   Endo Steel II         5.00
+
+                 Engine:               300                  19.00
+                    Walking MP's:      3
+                    Running MP's:      5
+                    Jumping MP's:      3                     6.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+
+                 Gyro & Cockpit                              6.00
+
+                 Heat Sinks:           16                    6.00
+                    Heat Points:       32
+
+                 Armor Factor:         304                  19.00
+
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      31        47/14
+                    Lt./Rt. Torso:     21        32/10
+                    Lt./Rt. Arm:       17         34
+                    Lt./Rt. Leg:       21         41
+
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 Gauss Rifle           RT         7         15.00
+                 Ammo Gauss Rifle      RT         2          2.00
+                 ER Large Laser        RA         2          5.00
+                 ER Large Laser        LA         2          5.00
+                 L. Pulse Laser        LT         2          7.00
+                 C3 Master Computer    LT         5          5.00
+                 Jump Jet              LL         1          0.00
+                 Jump Jet              RL         1          0.00
+                 Jump Jet              CT         1          0.00
+
+

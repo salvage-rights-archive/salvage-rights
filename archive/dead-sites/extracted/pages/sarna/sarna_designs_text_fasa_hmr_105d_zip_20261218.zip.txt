@@ -1,0 +1,91 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hmr-105d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hmr_105d_zip_20261218.zip
+TITLE: hmr-105d.zip
+
+ZIP archive with 1 entries:
+  hmr-105d.txt (2639 bytes)
+
+--- Preview: hmr-105d.txt ---
+From: Patrick Akin (bpa@engr.uark.edu)
+
+	Here's another mech for everyone. This one I designed based on 
+the Hunchback. I think that the greatest failing of the Hunchback is
+it's inability to close to an effective range for its AC 20. The mech
+is just plain SLOW! Another thing is its lack of ammo. (only 5 shots)
+Here's the 50 ton mech I designed to fix these problems.
+
+Name:	HMR-105D Hammerhead
+
+						Spaces	Tonnage
+
+Tonnage							50
+Internal	Endo				14	 2.5
+Engine		300 XL				 6	 9.5
+
+    Walk	6   [12]
+    Run		9   [12]
+    Jump 	0
+
+Heat Sinks	10 (20)					 0
+Gyro							 3
+Cockpit							 3
+Armor		160					10
+
+		Int	Armor
+		---	-----
+	    H	3	9
+	  C T	16	25/6
+	L/R T	12	20/4
+	L/R A	8	16
+	L/R L	12	20
+
+					Loc.	Spaces	Tonnage
+
+Autocannon 20				RA	10	14
+Ammo (AC20) 15				RT	 3	 3
+Medium Laser				LA	 1	 1
+Medium Laser				CT	 1	 1
+MASC					LT	 3	 3
+
+Note: remove right hand and lower arm actuators
+
+Critical Spaces
+---------------
+                             Head
+			     ----
+			     Life Support
+			     Sensors
+              Left Torso     Cockpit        Right Torso
+	      ----------     Endo Steel     -----------
+	      XL Engine	     Sensors        XL Engine
+              XL Engine      Life Support   XL Engine
+              XL Engine			    XL Engine
+Left Arm      MASC	     Center Torso   Ammo AC/20     Right Arm
+--------      MASC	     ------------   Ammo AC/20     ---------
+Shoulder      MASC           Engine         Ammo AC/20     Shoulder
+Upper Arm     Endo Steel     Engine         Endo Steel     Upper Arm
+Lower Arm     Endo Steel     Engine         Endo Steel     AC/20
+Hand          Endo Steel     Gyro           Endo Steel     AC/20
+Medium Laser  Endo Steel     Gyro           Endo Steel     AC/20
+Endo Steel    Endo Steel     Gyro           Endo Steel     AC/20
+-----	      Endo Steel     Gyro           -----          AC/20
+-----      		     Engine			   AC/20
+-----			     Engine			   AC/20
+-----	      Left Leg       Engine         Right Leg      AC/20
+-----         --------       Medium Laser   ---------      AC/20
+-----         Hip            Endo Steel     Hip            AC/20
+	      Upper Leg			    Upper Leg
+	      Lower Leg			    Lower Leg
+	      Foot			    Foot
+	      -----			    -----
+	      -----			    -----
+
+
+	Well, there it is. I know it doesn't have any long range 
+firepower, but that wasn't my aim. I just wanted to address the 2
+biggest problems of the Hunchback. I think this mech has the speed
+necessary to close rapidly with most mechs. This will reduce the
+time spend in the long ranges, where the Hammerhead can't hit back.
+15 shots helps the life of the mech on the battlefield too.
+

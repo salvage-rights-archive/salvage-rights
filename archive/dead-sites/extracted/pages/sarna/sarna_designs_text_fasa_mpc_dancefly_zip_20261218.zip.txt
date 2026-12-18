@@ -1,0 +1,181 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mpc_dancefly.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mpc_dancefly_zip_20261218.zip
+TITLE: mpc_dancefly.zip
+
+ZIP archive with 1 entries:
+  mpc_dancefly.txt (13773 bytes)
+
+--- Preview: mpc_dancefly.txt ---
+Mech Name:     Myops Hammerhead (Dance-Fly)
+Tonnage:       25 (Combat Weight)
+Engine Rating: United Corporation 200XL
+Speed:         8-12-0
+Internals:     Myops Extra-Light ES
+Armor:         Duraweave M-10 Ferro-Fibre
+               5 tons, 
+Heat Sinks:    10[20]
+Designer:      MUSCATech
+Manufacturer:  MPC Field Industries, Inferno
+Com System:    UHF-Band Multiceiver
+Targ System:   Laser Reflector Receiver (LRR)
+Num Produced:  1 (Dragonfly Chassis)
+Tactical:      Dueling mech for Solaris VII mission.
+                                    
+                       ARMOR ALLOCATION
+
+                
+                           
+               RIGHT       _______        LEFT
+                          /       \ 
+                          \   9   / 
+                     ______\ [3] /______  
+                ____/      /\___/\      \____
+                \   |   9 |   12  | 9   |   / 
+           _   /    |  [6]|  [8]  |[6]  |    \   _
+          | \_/    __\ (3) \ (4) / (3) /__    \_/ |
+          \      /    \_____\___/_____/    \     /
+           |  8 |       \___________/      | 8  |
+           | [4]|        |||||||||||       |[4] |
+           |    |       /           \      |    |
+            \___|       /\         /\      |___/ 
+             < |_      /  \_______/  \      _| > 
+              \_/     /   /       \   \     \_/ 
+                    _/___/         \___\_
+                  /      |_       _|     \
+                  |        \     /        |
+                   \      _/     \_      / 
+                  (   12  |       |  12   )       
+                  (  [6]  |       |  [6]  )
+                  (       \       /       )
+                  /________|     |________\
+                    /____\         /____\
+                   /______\       /______\
+
+
+ XX=Armor Points [XX]=Internal Points (XX)=Rear Location Points
+
+Weapons+Equip     Location      Tons Left     Crits Left
+-----------------------------------------------------------
+Medium Laser         RT            8.0             6
+Medium Laser         LT            7.0             5
+SRM-2 Streak         RT            5.5             4
+SRM-2 Streak         LT            4.0             3
+Remove RA, LA Actuators (#3, #4).  4.0             7
+5 Machine Guns       RA            1.5             2
+Ammo(MG)    [100]    RL            1.0             1
+Ammo(SRM-2S) [50]    LL            0.5             0
+------------------------------------------------------------
+
+                        Critical Hit Table:
+
+Right Arm:              Head:            Left Arm:
+
+1.Shoulder             1.Life Support    1.Shoulder
+2.Upper Arm Actuator   2.Sensors         2.Upper Arm Actuator
+3.Machine Gun          3.Cockpit         3.Ferro-Fibrous
+4.Machine Gun          4.Ferro-Fibrous   4.Ferro-Fibrous
+5.Machine Gun          5.Sensors         5.Ferro-Fibrous
+6.Machine Gun          6.Life Support    6.Ferro-Fibrous
+
+1.Machine Gun                            1.Ferro-Fibrous
+2.Ferro-Fibrous                          2.Ferro-Fibrous
+3.Ferro-Fibrous                          3.Ferro-Fibrous
+4.Ferro-Fibrous                          4.Ferro-Fibrous
+5.Endosteel                              5.Ferro-Fibrous
+6.Endosteel                              6.Ferro-Fibrous
+
+
+Right Torso:            Center Torso:    Left Torso:
+
+1.Extralight Engine    1.Engine          1.Extralight Engine
+2.Extralight Engine    2.Engine          2.Extralight Engine
+3.Extralight Engine    3.Engine          3.Extralight Engine
+4.Double Heat Sink     4.Gyro            4.Double Heat Sink
+5.Double Heat Sink     5.Gyro            5.Double Heat Sink
+6.Double Heat Sink     6.Gyro            6.Double Heat Sink
+
+1.Medium Laser         1.Gyro            1.Medium Laser
+2.SRM-2 Streak         2.Engine          2.SRM-2 Streak
+3.Endosteel            3.Engine          3.Endosteel
+4.Endosteel            4.Engine          4.Endosteel
+5.Endosteel            5.Endosteel       5.Endosteel
+6.Endosteel            6.Endosteel       6.Endosteel
+
+
+Right Leg:                               Left Leg:
+
+1.Hip                                    1.Hip
+2.Upper Leg Actuator                     2.Upper Leg Actuator
+3.Lower Leg Actuator                     3.Lower Leg Actuator
+4.Foot Actuator                          4.Foot Actuator
+5.Endosteel                              5.Endosteel
+6.Ammo(MG) [100]                         6.Ammo(SRM-2S) [50]
+
+Comments:
+   Designed for use in the Arenas of Solaris VII. City-
+Defense and anti-infantry use is possible, but not suggested. 
+Other weapons configurations are available for general 
+purpose missions.
+   As such, the mech produces very little heat, even for a 
+Solaris mech. The Ammo-conserving SRM-2S launchers only 
+evolve heat once a lock-on is ensured, and therefore keep 
+overall heat levels down. The medium lasers act at the 'long-
+range' arena weapons, and produce 20pts of heat each. 
+However, if used alternatingly, the Medium Lasers not only 
+produce a manageable amount of heat, but ensure that a heavy, 
+long-ranged weapon is available every turn. Finally a quintet 
+of high-performance machine guns on the right arm produce a 
+constant close-range barrage of fire for any mech closing or 
+flanking the Dancefly.
+
+Designer's Notes:
+   This mech was actually named "Dancefly" during production, 
+and was the fourth version of the Dancefly model designed. As 
+are most MPC Industries prototypes, the Dancefly was built 
+inside a Dragonfly 30ton mech chassis, and was later scaled 
+down to 25tons. A mech that would otherwise have never been 
+developed past the design stage and constructed, the Dancefly 
+was assembled in the special weapons division of the MPC at a 
+breakneck speed for a special mission. Its weapons 
+configuration was altered to incorporate shorter-ranged, low-
+heat, and low-ammo consumption weapons for use in the arenas 
+of Solaris VII, according to plans laid out by Lt. J. 
+Halliphson. Five machine guns were installed on the right 
+hand in a pentagon configuration, while 'slide-in' SRM-2S 
+modules were installed in both side torsos, each above a 
+medium laser. The SRMs and their ammo were scavenged off of 
+captured Inner Sphere mechs, while the Medium Lasers were 
+procured in the usual manner. In spite of the trepidation of 
+some designers caused by the placing of all the machine-guns 
+in one location, the pentagon machine-gun mount was retained, 
+due to the stability of its shape and the simple construction 
+of the high speed ammo chain. As constructed, this mech 
+develops very little heat, easily managed if the Medium 
+Lasers are fired alternately in arena combat. The low ammo 
+consumption of the mech ensure that even under heavy combat, 
+the mech can last 20 rounds with constant firing.  
+   The mech, to preserve the secrecy of its mission, was 
+renamed the "Hammerhead" (because of the protruding SRM-2 
+Streak targeting scopes on the sides of its head), and was 
+hand-painted with the insignia of the Draconis Combine.
+   The Bofors Mark-60 Gatling cannons carried by the 
+Dancefly/Hammerhead were hand-crafted by 1st Lt. Henry Bofors 
+Jerillo, in memory of his friend and mentor, Frederik Bofors.
+   The Draconis Combine insignia adorning the flanks of the 
+Dancefly were hand painted in poly-acrylics by Dr. Katherine 
+Mediase, Materials Engineer and MPC Staff Artist.    
+   Due to the special nature of this mission, the Dancefly 
+was built to take a special 'compacted' form during 
+transport, allowing it to pose as a piece of heavy-industrial 
+machinery. The mech could re-assemble itself easily, with 
+some human assistance, within an hour of activation from this 
+compacted form.
+
+Historical Notes:
+   Originally designed to be a general purpose attack/support 
+mech for use in lances of Dragonflies, the first two versions 
+of the Dancefly incorporated heavy hitting, long range energy 
+weapons for battlefield (ERPPC, and ERLL respectively.) As 
+such, this design did not merit a production line, and was 
+therefore shelved. Several months later, however, 

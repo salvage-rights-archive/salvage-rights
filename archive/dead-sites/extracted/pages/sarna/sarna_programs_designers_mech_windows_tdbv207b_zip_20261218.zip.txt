@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/tdbv207b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_tdbv207b_zip_20261218.zip
+TITLE: tdbv207b.zip
+
+ZIP archive with 3 entries:
+  SETUP.LST (5133 bytes)
+  setup.exe (139776 bytes)
+  DBoard.CAB (3324705 bytes)

@@ -1,0 +1,240 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/macros/zhudv1.8.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_macros_zhudv1_8_zip_20261218.zip
+TITLE: zhudv1.8.zip
+
+ZIP archive with 31 entries:
+  ZHUD/2796.wld (64247 bytes)
+  ZHUD/images/ (0 bytes)
+  ZHUD/images/_vti_cnf/ (0 bytes)
+  ZHUD/images/_vti_cnf/colorsch.gif (521 bytes)
+  ZHUD/images/_vti_cnf/Emulation.GIF (521 bytes)
+  ZHUD/images/_vti_cnf/layout.gif (463 bytes)
+  ZHUD/images/_vti_cnf/parsing.gif (521 bytes)
+  ZHUD/images/_vti_cnf/special.gif (521 bytes)
+  ZHUD/images/_vti_cnf/windows.gif (463 bytes)
+  ZHUD/images/ColorSch.GIF (14757 bytes)
+  ZHUD/images/Emulation.GIF (10501 bytes)
+  ZHUD/images/layout.gif (11399 bytes)
+  ZHUD/images/Parsing.GIF (10549 bytes)
+  ZHUD/images/Special.GIF (10672 bytes)
+  ZHUD/images/windows.gif (11804 bytes)
+  ZHUD/mecha.mud (814 bytes)
+  ZHUD/mechav1.2.ZSC (325 bytes)
+  ZHUD/README.htm (5766 bytes)
+  ZHUD/Sounds/ (0 bytes)
+  ZHUD/Sounds/drop.wav (7450 bytes)
+  ZHUD/Sounds/goodbye.wav (5450 bytes)
+  ZHUD/Sounds/LASER.WAV (1837 bytes)
+  ZHUD/Sounds/LNUP3FST.WAV (1364 bytes)
+  ZHUD/Sounds/START.WAV (1192 bytes)
+  ZHUD/Sounds/Startup.wav (19505 bytes)
+  ZHUD/Sounds/TYPE.WAV (4636 bytes)
+  ZHUD/Sounds/welcome.wav (13450 bytes)
+  ZHUD/version_history.htm (2090 bytes)
+  ZHUD/VT100.FON (45056 bytes)
+  ZHUD/ZHUDv1.8.ZSC (46859 bytes)
+  ZHUD/zmudII.gif (58054 bytes)
+
+--- Preview: ZHUD/README.htm ---
+<html>
+
+<head>
+<meta http-equiv="Content-Language" content="en-us">
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>BTSUITE ZMUD SCRIPT</title>
+</head>
+
+<body>
+
+<p align="center">BTSUITE ZMUD SCRIPT</p>
+<p align="center">Michael Grenard</p>
+<p align="center">with the consent of</p>
+<p align="center">Tuncay Goncuoglu<b><br>
+</b></p>
+<p align="center">&nbsp;</p>
+<p align="left">This Zmud script is was written by MM (aka: Michael Masters,
+Michael Grenard). It is made to be used in conjunction with BTSUITE written by
+Mav (aka: Alex Golen, Tuncay Goncuoglu).&nbsp; Many thanks go out to Mav for his
+support of the project.&nbsp; With out his creative genius and HUD this script
+would be worthless, and without his consent I would not be posting it.&nbsp;
+Users of Mushclient can find the script for that client at <a href="http://btsuite.tripod.com">http://btsuite.tripod.com</a>
+ . This script is a port to Zmud of that script.&nbsp;</p>
+<hr>
+<p align="left"><font size="4">INSTALL:</font></p>
+<p align="left">This script does not self install and some of the client
+settings must be changed in order for it to work.&nbsp; I tried to script the
+changes to be done automatically, but this proved to be either ineffective or
+too buggy to be practical, so these steps MUST be followed to insure that the script
+runs correctly.&nbsp; It is assumed that all the files have been unzipped and
+are accessible.&nbsp; <b>BTSUITE must be installed, and Zmud version 6.10 or
+higher must be used.</b></p>
+<ol>
+  <li>
+    <p align="left">Create a new character, or open an existing character in
+    OFFLINE MODE..&nbsp;&nbsp;</li>
+  <li>
+    <p align="left">If you are using an existing character save your old script
+    by Menu =&gt; Settings-Export.&nbsp; I have found saving as a .ZSC file
+    works out best.</li>
+  <li>
+    <p align="left">Before importing the script some preferences must be
+    changed.&nbsp; BT muxes use some characters like @ and ! that the client
+    will parse to mean something other that what was intended by the user.&nbsp;
+    If these setting are not changed the Script will not run properly.</li>
+  <li>
+<blockquote>
+  <ul>
+    <li>
+      <p align="left">Choose Menu =&gt; View-Preferences-General</li>
+    <li>
+      <p align="left">In the File Menu that appears choose EMULATION and disable
+      (uncheck)
+      the MXP/HTML box.&nbsp; When done it should look like this:</li>
+  </ul>
+  <p align="left"><img border="0" src="images/Emulation.GIF" align="middle" width="628" height="348"></p>
+  <ul>
+    <li>
+      <p align="left">Now choose Script Parsing-General Parsing. Disable the
+      Allow[] ,&nbsp; Allow&lt;&gt; . and Stip Quotes.&nbsp; And enable a=b
+      syntax and Expand Vars.&nbsp; When done it should look like this.</li>
+  </ul>
+  <p align="left"><img border="0" src="images/parsing.gif" align="middle" width="630" height="347"></p>
+  <ul>
+    <li>
+      <p align="left">Now choose Colors-Color Schemes. Choose ANSI</li>
+  </ul>
+  <p align="left"><img border="0" src="images/colorsch.gif" align="middle" width="629" height="349"></p>
+  <ul>
+    <li>
+      <p align="left"><b>MOST IMPORTANT</b> Choose Special Characters and change
+      the @ to $.&nbsp; Disable ! . and &gt;. This is very important because all
+      the variable in the script are prefixed with $ and the ! . and &gt; are
+      used in the mux for macros and commands.&nbsp; <b>FAIL TO CHANGE THIS AND
+      THE SCRIPT WILL NOT RUN PROPERLY!!!!</b></li>
+  </ul>
+</blockquote>
+  </li>
+  <li>
+    <p align="left">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img border="0" src="images/special.gif" align="middle" width="630" height="349"></li>
+  <li>
+<blockquote>
+  <ul>
+    <li>
+      <p align="left">Although it is not necessary I have included in the archive
+      the Font VT100.&nbsp; I find this is the very best output font to make the
+      tactical displays very symmetric and easy to see.</li>
+    <li>
+      <p align="left">Also optional:&nbsp; Choose Windows-Window Options and
+      enable Window tabs in Menu Minu window as well as Windows-Layout-none</li>
+  </ul>
+      <p align="left"><img border="0" src="images/windows.gif" width="630" height="350">
+      <p align="left"><img border="0" src="images/layout.gif" width="630" height="350">
+      <p align="left">&nbsp;
+</blockquote>
+
+  </li>
+  <li>Well Now that that is all done you are ready to Load the Script.&nbsp;
+    Settings-Import-Script(ASCII). When the pop window comes up, change file
+    type to .ZSC.&nbsp; then load the ZHUD.zsc script.</li>
+  <li>Save your settings by choosing Settings-Save.</li>
+  <li>Connect to the Mux, and you are ready to role.</li>
+  <li>Type /SHELP to start the help files.</li>
+  <li>To use the CON windows, put the file 'mecha.mud' into the Zmud
+    folder.&nbsp; The script used to make this file is included in the archive.</li>
+</ol>
+<p>I hope you enjoy it as much as I liked writing it.&nbsp; If you see an MM on
+the field and you use this script, you might consider not beheading me :-)</p>
+<p>Any comments, suggestions and bug reports should be sent to MM through +mail
+on about any Btech Mux, or email <a href="mailto:grenardm@bigfoot.com">grenardm@bigfoot.com</a></p>
+<hr>
+<p>Some Triggers in ZHUD have sounds that will be played.&nbsp; Not having them
+will not hurt, but if you wish to try them just copy the sounds from the archive
+into the sounds directory of your character.</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+</body>
+
+</html>
+
+
+--- Preview: ZHUD/version_history.htm ---
+<html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>Version History</title>
+</head>
+
+<body>
+
+<font face="Arial, Helvetica">
+<h1 align="center">Version History</h1>
+<p><b>1.0</b>&nbsp;</p>
+<ul>
+  <li>First Beta Release</li>
+</ul>
+<p><b>1.1&nbsp;</b></p>
+<ul>
+  <li>Added more help files</li>
+</ul>
+<p><b>1.2</b></p>
+<ul>
+  <li>Added turret target tracking</li>
+  <li>Added follow contact</li>
+  <li>Fixed little obnoxious bug that made screen scroll when a target is
+    locked.</li>
+  <li>Cleaned up and streamlined code that kept track of target information.</li>
+</ul>
+<p><b>1.3</b>&nbsp;</p>
+<ul>
+  <li>By popular demand added a TARGET button so that the status window, that
+    keeps target info, could be turned on and off.</li>
+</ul>
+<p><b>1.4</b></p>
+<ul>
+  <li>Added to the help files (this is going to be ongoing :p )</li>
+  <li>Added commands for turning on and off the target window.</li>
+</ul>
+<p><b>1.5</b></p>
+<ul>
+  <li>Contact reports distinguish between 'ACTIVE' and 'DEAD' mechs.</li>
+  <li>Bug that added a 'BLANK' dead mech to DeadMech list fixed.</li>
+</ul>
+<p><b>1.6</b></p>
+<ul>
+  <li>Fixed Bug that was Causing HUD button to import as Multi not Toggle (WOOT).</li>
+  <li>Fixed contact reporting giving 'No Contact info' over the channel.<br>
+  </li>
+</ul>
+<p><b>1.61</b></p>
+<ul>
+  <li>Fixed extra classes popping up, and really fixed the HUD button
+    initializing as a toggle.</li>
+</ul>
+<p><b>1.73</b></p>
+<ul>
+  <li>Added dice rolling script.</li>
+  <li>Added Rally info to status line (This is proving to be really kludgy and
+    slow.&nbsp; It will most likely be removed and a .dll or a COM exe will take
+    its place)</li>
+</ul>
+<p><b>1.8</b></p>
+<ul>
+  <li>Removed Kludgy rally code (sorry Rich) and Made the 'fubar' command more
+    user friendly by Dracolichs request.</li>
+</ul>
+<p>&nbsp;</p>
+</font>
+
+</body>
+
+</html>
+

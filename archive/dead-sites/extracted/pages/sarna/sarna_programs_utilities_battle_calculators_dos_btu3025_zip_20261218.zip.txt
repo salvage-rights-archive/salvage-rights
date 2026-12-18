@@ -1,0 +1,92 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/dos/btu3025.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_dos_btu3025_zip_20261218.zip
+TITLE: btu3025.zip
+
+ZIP archive with 2 entries:
+  vcprogs/bt3025u/Release/BT3025Docs.txt (3742 bytes)
+  vcprogs/bt3025u/Release/BTech.exe (221184 bytes)
+
+--- Preview: vcprogs/bt3025u/Release/BT3025Docs.txt ---
+BattleTech 3025 Utilities Documentation
+Version 1.0
+By John Herron
+
+ABOUT INFORMATION:
+Hey, thanks for downloading my program.  I'm not a professional
+programmer, but I sure do like 3025 era BattleTech.  That's what
+I grew up with so that's what I like the most, I know there is
+at least one other person out there who feels the same and this
+program is for you.  I'd love some feedback, so send me an email
+at cianhydle@hotmail.com and tell me what you think.
+
+Again, I am not a programmer, so you have to deal with the DOS-style
+interface, sorry, I haven't mastered the Window's GUI (thanks for
+trying to teach me Sir Jim.)  If anyone DOES like the program and
+want to share the source-code to remake it with the Window's GUI
+then contact me and we can do it (holding out on the Character Gen.
+until then.)
+
+WARNING:
+DLL's might be needed, i've encountered that program on a friends CPU.
+Shouldn't be too hard to find.
+
+SPECIAL THANKS:
+Jim Cline (for teaching me this and that about C++)
+Paul Peterson (for giving me my 1st Battletech book)
+Matt Grafton (the best damned Liao Rifleman pilot ever)
+Lawson Livingston (my dorky ex-brother-in-law)
+Matt Tacket (for being yourself, take care bro)
+Matt's Friend from up north (you suck as a DM you know)
+Jeremy "Bazooka to your Head" (for being the BEST game master and room-mate)
+Earth Pig (for joining the Black Panzer's and 'donating' your LAM to our unit *evil grin*)
+Eric "Motorhead" Sporleder (for selling me your Battletech books cheap and the smoke)
+Jeff, Eric's friend (but your ranger still sucked)
+
+FUNCTIONS:
+Battlefield Encounters
+Not implemented.
+
+Character Generation
+Not implemented.
+
+Equipment Availability and Prices
+This function generates spare parts and supplies for your players
+to buy.  This function works much like the tables in the original
+Mechwarrior Handbook.
+
+General Encounters
+This function figures out what happens while your players are out
+on their missions.  This happens much like tables in the original
+Mechwarrior Handbook.
+
+Major Campaign Events
+This fuction generates the big events for a 25 year period from 3025
+to 3050, much like the tables in the original Mechwarrior Handbook.
+It has been expanded from what was listed in the book, and while not
+complete, it will generate a series of events that can form the core
+of your player's career timeline.  It generates when technologies come
+into play on which side, when different Houses are at war, and the
+strength of House bills versus the C-Bill.  The timeline is not perfect,
+some major personalities can die twice, and certain battlemechs might
+be obsolete twice, and such.  It is intended to provide a basis for
+your own campaign and allow you to plug in your own events where needed.
+Included are enough factual Battletech locations, units, industries, to
+make your players feel like you really are on top of things.
+
+Mercenary Contracts
+This fuction generates what contracts are offered by a House should your
+players wish to be mercenaries.  Included are contract type, risk, payment
+(in House bills based on type/risk), duration, and minimum size.  This is
+very helpful in allowing your players to choose their own careers in one
+of the major Houses.
+
+Opposing Forces
+This function is much like the one found in the original Mechwarrior Handbook.
+No new Battlemechs are listed in the tables.
+
+HOW TO USE:
+Just fire it up, selection the options you want, and a text file is generated
+with all your info.  Open text file and preview, if it's what you want, save it
+as another file or just print the file.  If it's not what you want, redo the
+function.  Sorry if it's cumbersome to use, but it shouldn't be too hard.

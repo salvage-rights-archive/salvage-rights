@@ -1,0 +1,563 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/megamek/megamek-0.25.1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_megamek_megamek_0_25_1_zip_20261218.zip
+TITLE: megamek-0.25.1.zip
+
+ZIP archive with 584 entries:
+  MegaMek-0.25.1/megamek/ (0 bytes)
+  MegaMek-0.25.1/megamek/MegaMek.java (17350 bytes)
+  MegaMek-0.25.1/megamek/server/ (0 bytes)
+  MegaMek-0.25.1/megamek/server/Connection.java (5106 bytes)
+  MegaMek-0.25.1/megamek/server/Server.java (126695 bytes)
+  MegaMek-0.25.1/megamek/server/ServerLog.java (1585 bytes)
+  MegaMek-0.25.1/megamek/server/commands/ (0 bytes)
+  MegaMek-0.25.1/megamek/server/commands/HelpCommand.java (2494 bytes)
+  MegaMek-0.25.1/megamek/server/commands/KickCommand.java (2470 bytes)
+  MegaMek-0.25.1/megamek/server/commands/ResetCommand.java (1599 bytes)
+  MegaMek-0.25.1/megamek/server/commands/ServerCommand.java (1550 bytes)
+  MegaMek-0.25.1/megamek/server/commands/WhoCommand.java (1691 bytes)
+  MegaMek-0.25.1/megamek/common/ (0 bytes)
+  MegaMek-0.25.1/megamek/common/AmmoType.java (8104 bytes)
+  MegaMek-0.25.1/megamek/common/BLKMechFile.java (8296 bytes)
+  MegaMek-0.25.1/megamek/common/Board.java (19194 bytes)
+  MegaMek-0.25.1/megamek/common/BoardEvent.java (2414 bytes)
+  MegaMek-0.25.1/megamek/common/BoardListener.java (1007 bytes)
+  MegaMek-0.25.1/megamek/common/Compute.java (95534 bytes)
+  MegaMek-0.25.1/megamek/common/Coords.java (7749 bytes)
+  MegaMek-0.25.1/megamek/common/CriticalSlot.java (2560 bytes)
+  MegaMek-0.25.1/megamek/common/Entity.java (28639 bytes)
+  MegaMek-0.25.1/megamek/common/EquipmentType.java (4637 bytes)
+  MegaMek-0.25.1/megamek/common/Game.java (8594 bytes)
+  MegaMek-0.25.1/megamek/common/GameSettings.java (753 bytes)
+  MegaMek-0.25.1/megamek/common/Hex.java (3387 bytes)
+  MegaMek-0.25.1/megamek/common/HitData.java (1546 bytes)
+  MegaMek-0.25.1/megamek/common/IdealHex.java (2843 bytes)
+  MegaMek-0.25.1/megamek/common/MapSettings.java (4665 bytes)
+  MegaMek-0.25.1/megamek/common/Mech.java (33396 bytes)
+  MegaMek-0.25.1/megamek/common/MepFile.java (8087 bytes)
+  MegaMek-0.25.1/megamek/common/MiscType.java (5086 bytes)
+  MegaMek-0.25.1/megamek/common/Mounted.java (4127 bytes)
+  MegaMek-0.25.1/megamek/common/MovementData.java (10894 bytes)
+  MegaMek-0.25.1/megamek/common/MtfFile.java (7169 bytes)
+  MegaMek-0.25.1/megamek/common/Packet.java (6817 bytes)
+  MegaMek-0.25.1/megamek/common/Pilot.java (4104 bytes)
+  MegaMek-0.25.1/megamek/common/PilotingRollData.java (2456 bytes)
+  MegaMek-0.25.1/megamek/common/Player.java (4602 bytes)
+  MegaMek-0.25.1/megamek/common/Settings.java (5314 bytes)
+  MegaMek-0.25.1/megamek/common/Terrain.java (3618 bytes)
+  MegaMek-0.25.1/megamek/common/ToHitData.java (4430 bytes)
+  MegaMek-0.25.1/megamek/common/WeaponType.java (14030 bytes)
+  MegaMek-0.25.1/megamek/common/actions/ (0 bytes)
+  MegaMek-0.25.1/megamek/common/actions/AbstractAttackAction.java (1186 bytes)
+  MegaMek-0.25.1/megamek/common/actions/AbstractEntityAction.java (1125 bytes)
+  MegaMek-0.25.1/megamek/common/actions/AttackAction.java (779 bytes)
+  MegaMek-0.25.1/megamek/common/actions/ChargeAttackAction.java (1449 bytes)
+  MegaMek-0.25.1/megamek/common/actions/ClubAttackAction.java (1328 bytes)
+  MegaMek-0.25.1/megamek/common/actions/DfaAttackAction.java (1266 bytes)
+  MegaMek-0.25.1/megamek/common/actions/EntityAction.java (753 bytes)
+  MegaMek-0.25.1/megamek/common/actions/FindClubAction.java (981 bytes)
+  MegaMek-0.25.1/megamek/common/actions/KickAttackAction.java (1178 bytes)
+  MegaMek-0.25.1/megamek/common/actions/PunchAttackAction.java (1183 bytes)
+  MegaMek-0.25.1/megamek/common/actions/TorsoTwistAction.java (1016 bytes)
+  MegaMek-0.25.1/megamek/common/actions/WeaponAttackAction.java (1131 bytes)
+  MegaMek-0.25.1/megamek/common/actions/PushAttackAction.java (879 bytes)
+  MegaMek-0.25.1/megamek/common/util/ (0 bytes)
+  MegaMek-0.25.1/megamek/common/util/BuildingBlock.java (22467 bytes)
+  MegaMek-0.25.1/megamek/common/util/DiceRandom.java (1507 bytes)
+  MegaMek-0.25.1/megamek/client/ (0 bytes)
+  MegaMek-0.25.1/megamek/client/AbstractPhaseDisplay.java (1714 bytes)
+  MegaMek-0.25.1/megamek/client/AlertDialog.java (2287 bytes)
+  MegaMek-0.25.1/megamek/client/BoardComponent.java (2025 bytes)
+  MegaMek-0.25.1/megamek/client/BoardEditor.java (21079 bytes)
+  MegaMek-0.25.1/megamek/client/BoardSelectionDialog.java (15244 bytes)
+  MegaMek-0.25.1/megamek/client/BoardView.java (46828 bytes)
+  MegaMek-0.25.1/megamek/client/BoardView1.java (52096 bytes)
+  MegaMek-0.25.1/megamek/client/ChatLounge.java (20057 bytes)
+  MegaMek-0.25.1/megamek/client/ChatterBox.java (3944 bytes)
+  MegaMek-0.25.1/megamek/client/Client.java (21797 bytes)
+  MegaMek-0.25.1/megamek/client/CustomMechDialog.java (6562 bytes)
+  MegaMek-0.25.1/megamek/client/FiringDisplay.java (19629 bytes)
+  MegaMek-0.25.1/megamek/client/GameEvent.java (2098 bytes)
+  MegaMek-0.25.1/megamek/client/GameListener.java (1022 bytes)
+  MegaMek-0.25.1/megamek/client/MechDisplay.java (24754 bytes)
+  MegaMek-0.25.1/megamek/client/MovementDisplay.java (20651 bytes)
+  MegaMek-0.25.1/megamek/client/PhysicalDisplay.java (16353 bytes)
+  MegaMek-0.25.1/megamek/client/ReportDisplay.java (3916 bytes)
+  MegaMek-0.25.1/megamek/client/bot/ (0 bytes)
+  MegaMek-0.25.1/megamek/client/bot/BotClient.java (27908 bytes)
+  MegaMek-0.25.1/megamek/client/util/ (0 bytes)
+  MegaMek-0.25.1/megamek/client/util/KeyAlphaFilter.java (1170 bytes)
+  MegaMek-0.25.1/megamek/client/util/TintFilter.java (1617 bytes)
+  MegaMek-0.25.1/classes/ (0 bytes)
+  MegaMek-0.25.1/classes/com/ (0 bytes)
+  MegaMek-0.25.1/classes/com/sun/ (0 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/ (0 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/ (0 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/ (0 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractCollection.class (2678 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractList$Itr.class (1735 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractList$ListItr.class (1930 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractList.class (3350 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractMap$1.class (977 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractMap$2.class (1180 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractMap$3.class (986 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractMap$4.class (1182 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractMap.class (3703 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractSequentialList.class (1810 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/AbstractSet.class (956 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/ArrayList.class (5040 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Arrays$ArrayList.class (884 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Arrays.class (15751 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collection.class (663 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$1.class (2557 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$10.class (2372 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$2.class (3040 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$3.class (2707 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$4.class (2130 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$5.class (2236 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$6.class (2322 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$7.class (2291 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$8.class (2385 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$9.class (2648 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$ReverseComparator.class (2148 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$SynchronizedCollection.class (3662 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$SynchronizedList.class (3755 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$SynchronizedMap.class (4176 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$SynchronizedSet.class (2518 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$SynchronizedSortedMap.class (3165 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$SynchronizedSortedSet.class (3159 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableCollection.class (3214 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableList.class (3482 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableMap$UnmodifiableEntrySet$UnmodifiableEntry.class (2789 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableMap$UnmodifiableEntrySet.class (3651 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableMap.class (3757 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableSet.class (2262 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableSortedMap.class (2735 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections$UnmodifiableSortedSet.class (2729 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Collections.class (9904 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Comparable.class (246 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Comparator.class (303 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/ConcurrentModificationException.class (404 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashMap$1.class (1304 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashMap$2.class (1200 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashMap$3.class (2045 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashMap$Entry.class (1887 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashMap$HashIterator.class (2254 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashMap.class (6728 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/HashSet.class (2987 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Hashtable$Entry.class (1990 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Hashtable$EntrySet.class (2154 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Hashtable$Enumerator.class (2766 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Hashtable$KeySet.class (1373 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Hashtable$ValueCollection.class (1278 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Hashtable.class (7823 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Iterator.class (283 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/LICENSE.TXT (6291 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/LinkedList$Entry.class (720 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/LinkedList$ListItr.class (3118 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/LinkedList.class (6571 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/List.class (1146 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/ListIterator.class (480 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Map$Entry.class (457 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Map.class (788 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/NoSuchElementException.class (390 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/README.TXT (3859 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Random.class (2027 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Set.class (697 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/SortedMap.class (568 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/SortedSet.class (562 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/SubList$1.class (2116 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/SubList.class (3934 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$1.class (1357 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$2.class (1870 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$3.class (1848 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$Entry.class (2019 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$Iterator.class (2499 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$SubMap$EntrySetView.class (3008 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap$SubMap.class (4689 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeMap.class (13450 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/TreeSet.class (4301 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/UnsupportedOperationException.class (400 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Vector$1.class (985 bytes)
+  MegaMek-0.25.1/classes/com/sun/java/util/collections/Vector.class (7343 bytes)
+  MegaMek-0.25.1/classes/megamek/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/MegaMek.class (7061 bytes)
+  MegaMek-0.25.1/classes/megamek/client/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/client/Client.class (12347 bytes)
+  MegaMek-0.25.1/classes/megamek/client/ChatterBox.class (3197 bytes)
+  MegaMek-0.25.1/classes/megamek/client/GameListener.class (344 bytes)
+  MegaMek-0.25.1/classes/megamek/client/GameEvent.class (948 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$TooltipCanvas.class (1742 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$Sprite.class (1239 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$CursorSprite.class (1940 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$EntitySprite.class (5545 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$StepSprite.class (3780 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$AttackSprite.class (5457 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1$1.class (183 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardView1.class (21016 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardComponent.class (1219 bytes)
+  MegaMek-0.25.1/classes/megamek/client/MechDisplay.class (2797 bytes)
+  MegaMek-0.25.1/classes/megamek/client/MovementPanel.class (4313 bytes)
+  MegaMek-0.25.1/classes/megamek/client/ArmorPanel.class (2285 bytes)
+  MegaMek-0.25.1/classes/megamek/client/WeaponPanel.class (6201 bytes)
+  MegaMek-0.25.1/classes/megamek/client/SystemPanel.class (2886 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardSelectionDialog$1.class (561 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardSelectionDialog.class (9677 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardEditor$HexCanvas.class (1354 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardEditor.class (11271 bytes)
+  MegaMek-0.25.1/classes/megamek/client/BoardNewDialog.class (3382 bytes)
+  MegaMek-0.25.1/classes/megamek/client/AlertDialog$1.class (525 bytes)
+  MegaMek-0.25.1/classes/megamek/client/AlertDialog.class (2065 bytes)
+  MegaMek-0.25.1/classes/megamek/client/bot/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/client/bot/BotClient$MoveOption.class (702 bytes)
+  MegaMek-0.25.1/classes/megamek/client/bot/BotClient$FiringOption.class (527 bytes)
+  MegaMek-0.25.1/classes/megamek/client/bot/BotClient$PhysicalOption.class (1145 bytes)
+  MegaMek-0.25.1/classes/megamek/client/bot/BotClient.class (10280 bytes)
+  MegaMek-0.25.1/classes/megamek/client/ChatLounge.class (13186 bytes)
+  MegaMek-0.25.1/classes/megamek/client/AbstractPhaseDisplay.class (1106 bytes)
+  MegaMek-0.25.1/classes/megamek/client/MovementDisplay.class (12764 bytes)
+  MegaMek-0.25.1/classes/megamek/client/FiringDisplay.class (13910 bytes)
+  MegaMek-0.25.1/classes/megamek/client/PhysicalDisplay.class (11367 bytes)
+  MegaMek-0.25.1/classes/megamek/client/ReportDisplay.class (3051 bytes)
+  MegaMek-0.25.1/classes/megamek/client/util/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/client/util/TintFilter.class (539 bytes)
+  MegaMek-0.25.1/classes/megamek/client/util/KeyAlphaFilter.class (375 bytes)
+  MegaMek-0.25.1/classes/megamek/client/CustomMechDialog$1.class (545 bytes)
+  MegaMek-0.25.1/classes/megamek/client/CustomMechDialog.class (4617 bytes)
+  MegaMek-0.25.1/classes/megamek/common/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Game.class (4700 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Board.class (8387 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Coords.class (2890 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Hex.class (1526 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Terrain.class (1900 bytes)
+  MegaMek-0.25.1/classes/megamek/common/BoardListener.class (343 bytes)
+  MegaMek-0.25.1/classes/megamek/common/BoardEvent.class (1142 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Entity.class (13049 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Player.class (3534 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Pilot.class (2432 bytes)
+  MegaMek-0.25.1/classes/megamek/common/CriticalSlot.class (1329 bytes)
+  MegaMek-0.25.1/classes/megamek/common/HitData.class (771 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Mounted.class (3012 bytes)
+  MegaMek-0.25.1/classes/megamek/common/EquipmentType.class (2838 bytes)
+  MegaMek-0.25.1/classes/megamek/common/GameSettings.class (291 bytes)
+  MegaMek-0.25.1/classes/megamek/common/MapSettings.class (3153 bytes)
+  MegaMek-0.25.1/classes/megamek/common/MovementData$Step.class (2356 bytes)
+  MegaMek-0.25.1/classes/megamek/common/MovementData.class (3354 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/AttackAction.class (228 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/EntityAction.class (185 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/WeaponAttackAction.class (451 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/AbstractAttackAction.class (488 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/AbstractEntityAction.class (486 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/PunchAttackAction.class (535 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/KickAttackAction.class (533 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/ClubAttackAction.class (527 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/PushAttackAction.class (264 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/ChargeAttackAction.class (542 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/DfaAttackAction.class (536 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/TorsoTwistAction.class (431 bytes)
+  MegaMek-0.25.1/classes/megamek/common/actions/FindClubAction.class (258 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Packet.class (3270 bytes)
+  MegaMek-0.25.1/classes/megamek/common/PilotingRollData.class (1453 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Settings.class (3181 bytes)
+  MegaMek-0.25.1/classes/megamek/common/WeaponType.class (6017 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Compute.class (29285 bytes)
+  MegaMek-0.25.1/classes/megamek/common/util/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/common/util/DiceRandom.class (548 bytes)
+  MegaMek-0.25.1/classes/megamek/common/util/BuildingBlock.class (7647 bytes)
+  MegaMek-0.25.1/classes/megamek/common/ToHitData.class (2401 bytes)
+  MegaMek-0.25.1/classes/megamek/common/IdealHex.class (1246 bytes)
+  MegaMek-0.25.1/classes/megamek/common/AmmoType.class (4213 bytes)
+  MegaMek-0.25.1/classes/megamek/common/MiscType.class (2424 bytes)
+  MegaMek-0.25.1/classes/megamek/common/Mech.class (12389 bytes)
+  MegaMek-0.25.1/classes/megamek/common/MepFile.class (4588 bytes)
+  MegaMek-0.25.1/classes/megamek/common/MtfFile.class (4132 bytes)
+  MegaMek-0.25.1/classes/megamek/common/BLKMechFile.class (3865 bytes)
+  MegaMek-0.25.1/classes/megamek/server/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/server/Server.class (52986 bytes)
+  MegaMek-0.25.1/classes/megamek/server/ServerLog.class (952 bytes)
+  MegaMek-0.25.1/classes/megamek/server/commands/ (0 bytes)
+  MegaMek-0.25.1/classes/megamek/server/commands/ServerCommand.class (617 bytes)
+  MegaMek-0.25.1/classes/megamek/server/commands/HelpCommand.class (1630 bytes)
+  MegaMek-0.25.1/classes/megamek/server/commands/KickCommand.class (1851 bytes)
+  MegaMek-0.25.1/classes/megamek/server/commands/ResetCommand.class (1248 bytes)
+  MegaMek-0.25.1/classes/megamek/server/commands/WhoCommand.class (1616 bytes)
+  MegaMek-0.25.1/classes/megamek/server/Connection$1.class (944 bytes)
+  MegaMek-0.25.1/classes/megamek/server/Connection$2.class (662 bytes)
+  MegaMek-0.25.1/classes/megamek/server/Connection.class (4025 bytes)
+  MegaMek-0.25.1/classes/megamek/HostDialog.class (3696 bytes)
+  MegaMek-0.25.1/classes/megamek/ConnectDialog.class (3702 bytes)
+  MegaMek-0.25.1/data/ (0 bytes)
+  MegaMek-0.25.1/data/boards/ (0 bytes)
+  MegaMek-0.25.1/data/boards/battletech.board (16148 bytes)
+  MegaMek-0.25.1/data/boards/citytech.board (16544 bytes)
+  MegaMek-0.25.1/data/boards/deepcanyon1.board (19143 bytes)
+  MegaMek-0.25.1/data/boards/deepcanyon2.board (16383 bytes)
+  MegaMek-0.25.1/data/boards/deserthills.board (19012 bytes)
+  MegaMek-0.25.1/data/boards/desertmountain1.board (19024 bytes)
+  MegaMek-0.25.1/data/boards/desertmountain2.board (19024 bytes)
+  MegaMek-0.25.1/data/boards/desertsinkhole1.board (18013 bytes)
+  MegaMek-0.25.1/data/boards/desertsinkhole2.board (19732 bytes)
+  MegaMek-0.25.1/data/boards/heavyforest1.board (20002 bytes)
+  MegaMek-0.25.1/data/boards/heavyforest2.board (17206 bytes)
+  MegaMek-0.25.1/data/boards/lakearea.board (18994 bytes)
+  MegaMek-0.25.1/data/boards/largelakes1.board (18646 bytes)
+  MegaMek-0.25.1/data/boards/largelakes2.board (18783 bytes)
+  MegaMek-0.25.1/data/boards/openterrain1.board (16158 bytes)
+  MegaMek-0.25.1/data/boards/openterrain2.board (16212 bytes)
+  MegaMek-0.25.1/data/boards/rivervalley.board (16210 bytes)
+  MegaMek-0.25.1/data/boards/rollinghills1.board (19327 bytes)
+  MegaMek-0.25.1/data/boards/rollinghills2.board (19262 bytes)
+  MegaMek-0.25.1/data/boards/scatteredwoods.board (16392 bytes)
+  MegaMek-0.25.1/data/boards/woodland.board (16390 bytes)
+  MegaMek-0.25.1/data/hexes/ (0 bytes)
+  MegaMek-0.25.1/data/hexes/fog.gif (263 bytes)
+  MegaMek-0.25.1/data/hexes/boring/ (0 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_0.gif (3041 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_1.gif (2952 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_10.gif (2975 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_2.gif (2973 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_3.gif (2985 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_4.gif (3003 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_5.gif (3023 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_6.gif (2931 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_7.gif (3018 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_8.gif (3033 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_plains_9.gif (2928 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_rough_0.gif (2789 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_rough_1.gif (3551 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_rough_3.gif (3870 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_rough_5.gif (3630 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_sinkhole_1.gif (3458 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_sinkhole_2.gif (3603 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_sinkhole_3.gif (2949 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_sinkhole_rough_1.gif (3770 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_sinkhole_rough_2.gif (3636 bytes)
+  MegaMek-0.25.1/data/hexes/boring/beige_sinkhole_rough_3.gif (3668 bytes)
+  MegaMek-0.25.1/data/hexes/boring/blue_water_1.gif (3517 bytes)
+  MegaMek-0.25.1/data/hexes/boring/blue_water_2.gif (3180 bytes)
+  MegaMek-0.25.1/data/hexes/boring/blue_water_3.gif (2515 bytes)
+  MegaMek-0.25.1/data/hexes/boring/blue_water_4.gif (2392 bytes)
+  MegaMek-0.25.1/data/hexes/boring/boring.txt (2277 bytes)
+  MegaMek-0.25.1/data/hexes/boring/grey_pavement_0.gif (4503 bytes)
+  MegaMek-0.25.1/data/hexes/boring/heavy_forest_0.gif (3323 bytes)
+  MegaMek-0.25.1/data/hexes/boring/heavy_forest_1.gif (3323 bytes)
+  MegaMek-0.25.1/data/hexes/boring/light_forest_0.gif (3443 bytes)
+  MegaMek-0.25.1/data/hexes/boring/light_forest_1.gif (3443 bytes)
+  MegaMek-0.25.1/data/hexes/boring/light_forest_2.gif (2338 bytes)
+  MegaMek-0.25.1/data/mep/ (0 bytes)
+  MegaMek-0.25.1/data/mep/ARC-2R Archer.MEP (2149 bytes)
+  MegaMek-0.25.1/data/mep/AS7-D Atlas.MEP (2345 bytes)
+  MegaMek-0.25.1/data/mep/ASN-21 Assassin.MEP (2569 bytes)
+  MegaMek-0.25.1/data/mep/AWS-8Q Awesome.MEP (2343 bytes)
+  MegaMek-0.25.1/data/mep/BJ-1 Blackjack.MEP (2492 bytes)
+  MegaMek-0.25.1/data/mep/BLR-1G Battlemaster.MEP (2381 bytes)
+  MegaMek-0.25.1/data/mep/BNC-3E Banshee.MEP (2323 bytes)
+  MegaMek-0.25.1/data/mep/CDA-2A Cicada.MEP (2404 bytes)
+  MegaMek-0.25.1/data/mep/CGR-1A1 Charger.MEP (2236 bytes)
+  MegaMek-0.25.1/data/mep/CLNT-2-3T Clint.MEP (2177 bytes)
+  MegaMek-0.25.1/data/mep/CN9-A Centurion.MEP (2421 bytes)
+  MegaMek-0.25.1/data/mep/COM-2D Commando.MEP (2452 bytes)
+  MegaMek-0.25.1/data/mep/CP 10-Z Cyclops.MEP (2451 bytes)
+  MegaMek-0.25.1/data/mep/CPLT-C1 Catapault.MEP (2459 bytes)
+  MegaMek-0.25.1/data/mep/CRD-3R Crusader.MEP (2563 bytes)
+  MegaMek-0.25.1/data/mep/DRG-1N Dragon.MEP (2566 bytes)
+  MegaMek-0.25.1/data/mep/DV-6M Dervish.MEP (2636 bytes)
+  MegaMek-0.25.1/data/mep/ENF-4R Enforcer.MEP (2491 bytes)
+  MegaMek-0.25.1/data/mep/FS9-H Firestarter.MEP (2439 bytes)
+  MegaMek-0.25.1/data/mep/GHR-5H Grasshopper.MEP (2381 bytes)
+  MegaMek-0.25.1/data/mep/GOL-1H Goliath.MEP (2207 bytes)
+  MegaMek-0.25.1/data/mep/GRF-1N Griffin.MEP (2182 bytes)
+  MegaMek-0.25.1/data/mep/HBK-4G Hunchback.MEP (2204 bytes)
+  MegaMek-0.25.1/data/mep/HCT-3F Hatchetman.MEP (2227 bytes)
+  MegaMek-0.25.1/data/mep/HER-2S Hermes II.MEP (2452 bytes)
+  MegaMek-0.25.1/data/mep/JM6-S Jagermech.MEP (2600 bytes)
+  MegaMek-0.25.1/data/mep/JR7-D Jenner.MEP (2505 bytes)
+  MegaMek-0.25.1/data/mep/JVN-10N Javelin.MEP (2195 bytes)
+  MegaMek-0.25.1/data/mep/LCT-1V Locust.MEP (2454 bytes)
+  MegaMek-0.25.1/data/mep/MAD-3R Marauder.MEP (2494 bytes)
+  MegaMek-0.25.1/data/mep/ON1-K Orion.MEP (2674 bytes)
+  MegaMek-0.25.1/data/mep/OSR-2C Ostrock.MEP (2567 bytes)
+  MegaMek-0.25.1/data/mep/OTL-4D Ostsol.MEP (2327 bytes)
+  MegaMek-0.25.1/data/mep/OTT-7J Ostscout.MEP (2051 bytes)
+  MegaMek-0.25.1/data/mep/PHX-HK2 Phoenix Hawk LAM.MEP (2376 bytes)
+  MegaMek-0.25.1/data/mep/PNT-9R Panther.MEP (2284 bytes)
+  MegaMek-0.25.1/data/mep/QKD-4G Quickdraw.MEP (2356 bytes)
+  MegaMek-0.25.1/data/mep/RFL-3N Rifleman.MEP (2591 bytes)
+  MegaMek-0.25.1/data/mep/SCP-1N Scorpion.MEP (2055 bytes)
+  MegaMek-0.25.1/data/mep/SDR-5V Spider.MEP (2038 bytes)
+  MegaMek-0.25.1/data/mep/SHD-2H Shadow Hawk.MEP (2599 bytes)
+  MegaMek-0.25.1/data/mep/STG-3R Stinger.MEP (2178 bytes)
+  MegaMek-0.25.1/data/mep/STK-3F Stalker.MEP (2694 bytes)
+  MegaMek-0.25.1/data/mep/TBT-5N Trebuchet.MEP (2347 bytes)
+  MegaMek-0.25.1/data/mep/TDR-5S Thunderbolt.MEP (2686 bytes)
+  MegaMek-0.25.1/data/mep/UM-R60 Urbanmech.MEP (2328 bytes)
+  MegaMek-0.25.1/data/mep/VL-2T Vulcan.MEP (2749 bytes)
+  MegaMek-0.25.1/data/mep/VLK-QA Valkyrie.MEP (2381 bytes)
+  MegaMek-0.25.1/data/mep/VND-1R Vindicator.MEP (2548 bytes)
+  MegaMek-0.25.1/data/mep/VTR-9B Victor.MEP (2470 bytes)
+  MegaMek-0.25.1/data/mep/WHM-6R Warhammer.MEP (2866 bytes)
+  MegaMek-0.25.1/data/mep/WSP-1A Wasp.MEP (2393 bytes)
+  MegaMek-0.25.1/data/mep/WTH-1 Whitworth.MEP (2468 bytes)
+  MegaMek-0.25.1/data/mep/WVR-6R Wolverine.MEP (2419 bytes)
+  MegaMek-0.25.1/data/mep/ZEU-6S Zeus.MEP (2595 bytes)
+  MegaMek-0.25.1/data/mep/more/ (0 bytes)
+  MegaMek-0.25.1/data/mep/more/ANH-1A Annihilator.MEP (2214 bytes)
+  MegaMek-0.25.1/data/mep/more/ARC-2K Archer.MEP (2236 bytes)
+
+--- Preview: MegaMek-0.25.1/classes/com/sun/java/util/collections/LICENSE.TXT ---
+SUN MICROSYSTEMS, INC., THROUGH ITS JAVASOFT BUSINESS ("SUN") 
+IS WILLING TO LICENSE THE ACCOMPANYING 
+com.sun.java.util.collections.x PACKAGES AND DOCUMENTATION ("SOFTWARE") 
+INCLUDING AUTHORIZED COPIES OF EACH (THE "SOFTWARE") TO LICENSEE ONLY 
+ON THE CONDITION THAT LICENSEE ACCEPTS ALL OF THE TERMS IN THIS AGREEMENT.
+PLEASE READ THE TERMS CAREFULLY BEFORE CLICKING ON THE "ACCEPT" BUTTON. 
+BY CLICKING ON THE "ACCEPT" BUTTON, LICENSEE ACKNOWLEDGES THAT LICENSEE 
+HAS READ AND UNDERSTANDS THIS AGREEMENT AND AGREES TO BE BOUND BY ITS 
+TERMS AND CONDITIONS. IF LICENSEE DOES NOT ACCEPT THESE LICENSE TERMS, 
+SUN DOES NOT GRANT ANY LICENSE TO THE SOFTWARE, AND LICENSEE SHOULD 
+CLICK ON THE "REJECT" BUTTON TO EXIT THIS PAGE.
+
+
+1.  Limited License Grant.  Licensee is granted a non-exclusive, 
+non-transferable limited license to use the Software to assist in 
+the development Java compatible software programs running on JDK 1.1 
+("Developed Programs") provided that Licensee: 
+(i) may not create or authorize your licensees
+to create additional classes, interfaces, or subpackages that
+are contained in "java" or "sun" packages or similar as specified
+by Sun in any class file naming conventions; and (ii) agree to 
+indemnify, hold harmless, and defend Sun and its licensors from
+and against any claims or lawsuits, including attorney's fees,
+that arise or result from the use of the Software or development
+performed by Licensee.
+
+2.  License to Distribute.  Licensee is granted a royalty-fee
+right to reproduce and distribute the Software provided that
+Licensee: (i) distributes the Software complete and unmodified,
+only as part of, and for the sole purpose of running Licensee's
+Developed Program into which the Software is incorporated; (ii)
+do not distribute additional software intended to replace any
+component(s) of the Software; (iii) do not remove or alter
+any proprietary legends or notices contained in the Software;
+(iv) only distribute the Developed Program(s) subject to a 
+license agreement that protects Sun's interest consistent with
+the terms contained herein; and (v) agree to indemnify, hold
+harmless, and defend Sun and its licensors from and against
+any claims or lawsuits, including attorney's fees, that 
+arise or result from the distribution of the Developed Program(s).
+
+3.	Restrictions. Software is copyrighted and title to all copies is 
+retained by Sun and/or its licensors.  Licensee shall reproduce and apply 
+all proprietary rights notices which appear on or in the Software on or 
+in any copies of the Software made by Licensee.  Unless enforcement of 
+this provision is prohibited by applicable law, and only to that extent, 
+Licensee shall not modify, decompile, disassemble, decrypt, extract, 
+or otherwise reverse engineer Software.  Software is not designed or 
+licensed for use in on-line control equipment in hazardous environments 
+such as operation of nuclear facilities, aircraft navigation or control, 
+or direct life support machines.
+
+4.	Confidentiality.  Software is confidential and proprietary 
+information of Sun and/or its licensors.  Licensee agrees to take 
+adequate steps to protect Software from unauthorized disclosure or use.
+
+5.	Disclaimer of Warranty.  The Software is provided "AS IS".  
+ALL EXPRESS OR IMPLIED CONDITIONS, REPRESENTATIONS AND WARRANTIES, 
+INCLUDING ANY IMPLIED WARRANTY OF MERCHANTABILITY, FITNESS FOR A 
+PARTICULAR PURPOSE OR NON-INFRINGEMENT, ARE HEREBY EXCLUDED TO THE 
+EXTENT ALLOWED BY APPLICABLE LAW.
+
+6.	Limitation of Liability.  IN NO EVENT WILL SUN OR ITS LICENSORS 
+BE LIABLE FOR ANY LOST REVENUE, PROFIT, OR DATA, OR FOR SPECIAL, INDIRECT, 
+CONSEQUENTIAL, INCIDENTAL, OR PUNITIVE DAMAGES HOWEVER CAUSED AND REGARDLESS 
+OF THE THEORY OF LIABILITY ARISING OUT OF THE USE OF OR INABILITY 
+TO USE SOFTWARE, EVEN IF SUN HAS BEEN ADVISED OF THE POSSIBILITY 
+OF SUCH DAMAGES.
+
+7.	Termination.  This License is effective until terminated.  
+Licensee may terminate this License at any time by destroying all 
+copies of Software including any documentation.  This License will 
+terminate immediately without notice from Sun if Licensee fails to 
+comply with any provision of this License.  Upon termination, 
+Licensee must destroy all copies of Software.
+
+8.	Export Regulations.  Software, including technical data, 
+is subject to U.S. export control laws, including the U.S. Export 
+Administration Act and its associated regulations, and may be subject 
+to export or import regulations in other countries.  Licensee agrees 
+to comply strictly with all such regulations and acknowledges that 
+it has the responsibility to obtain licenses to export, re-export, 
+or import Software.
+
+9.	 U.S. Government Restricted Rights.  Use, duplication or 
+disclosure of the Software by the U.S. Government is subject to 
+restrictions of FAR 52.227-14(g)(2)(6/87) and FAR 52.227-19(6/87), 
+or DFAR 252.227-7015(b)(6/95) and DFAR 227.7202-3(a).
+
+10.	Governing Law.  Any action related to this Agreement will 
+be governed by California law and controlling U.S. federal law.  
+No choice of law rules of any jurisdiction will apply.
+
+11.	Severability.  If any of the above provisions are held 
+to be in violation of applicable law, void, or unenforceable 
+in any jurisdiction, then such provisions are herewith waived 
+to the extent necessary for the License to be otherwise enforceable 
+in such jurisdiction.  However, if in Sun's opinion deletion of 
+any provisions of the License by operation of this paragraph unreasonably 
+compromises the rights or liabilities of Sun or its licensors, 
+Sun reserves the right to terminate the License and refund the fee paid 
+by Licensee as Licensee's sole and exclusive remedy.
+
+12.	Integration.  This Agreement is the entire agreement between 
+Licensee and Sun relating to Software and: 
+(i) supersedes all prior or contemporaneous oral or written communications, 
+(ii) prevails over any conflicting or additional terms of any quote, order, 
+acknowledgment, or similar communication between the parties during the term 
+of this Agreement.  No modification to this Agreement will be binding, 
+unless in writing and signed by a duly authorized representative of each party.
+
+
+
+--- Preview: MegaMek-0.25.1/classes/com/sun/java/util/collections/README.TXT ---
+
+
+		JDK1.2 Collections API's for JDK1.1 Environments.
+		-------------------------------------------------
+
+		Note: this version is based upon the final (FCS) version
+		of the Collection APIs from Java2 (1.2.0) and is the final
+		version of this package that corresponds to those Java2
+		APIs.
+
+	1. Introduction.
+	----------------
+
+	As part of the Java Development Kit Software Version 1.2 (java 2)
+	a significant number of new API's have been added to provide a richer
+	set of abstract data types for modelling "collections" of Objects.
+
+	As part of the InfoBus 1.1 specification effort we at Java Software
+	identified a need for these API's for use in the standard exchange
+	of DataItem's between InfoBus Producers and Consumers. But since 
+	Infobus 1.1 is targeted at a JDK1.1 base platform we could not
+	use these API's unchanged from JDK1.2.
+
+	In particular these API's could not be distributed in their 1.2
+	package (java.util) since all the popular browsers prohibit the
+	downloading of classes packaged in either the java. or sun. 
+	packahe hierarchies, and since it is not possible to re-release the
+	JDK1.1 with these classes in their current JDK1.2 package, the only
+	alternative was to re-package them for use in a standard JDK1.1.x
+	environment.
+
+	*********************************************************************
+	*1.1 Applications are free to use these APIs' in accordance with the*
+	*attached license. However 1.2 (Java2) based Applications are       *
+	*required to use the java.util.* types in order to be compliant.    *
+	*********************************************************************
+
+	2. Contents.
+	------------
+
+	This package contants th

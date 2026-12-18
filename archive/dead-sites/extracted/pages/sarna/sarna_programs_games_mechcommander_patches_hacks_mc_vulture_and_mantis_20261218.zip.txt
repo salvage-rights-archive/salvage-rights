@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/patches/hacks/mc_vulture_and_mantis.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_patches_hacks_mc_vulture_and_mantis_20261218.zip
+TITLE: mc_vulture_and_mantis.zip
+
+ZIP archive with 2 entries:
+  Vulture and Mantis.txt (784 bytes)
+  Vulture & Mantis start0.pkk (68470 bytes)
+
+--- Preview: Vulture and Mantis.txt ---
+Clan Vulture and Mantis Combo
+
+Instructions: Rename the file 'Vulture & Mantis start0.pkk' included with the zip file to
+'start0.pkk'. Make a backup of the old 'start0.pkk' first. Then copy the new file into the 
+Mechcommander folder '...\data\savegame' Run Mechcommander and have fun!
+
+What's new: I edited it so now you can purchase the Vulture Omnimech from Battalion 
+inventory. You also have enough money to buy one (they are expensive!). Mantis now has 
+upgraded skills (Elite) so you should have no problem if you put her in a Vulture J for
+the first level. You may purchase any variant of the Vulture. You also have some extra 
+Clan weapons to stick on one.
+
+Tell me what you think or edit it to your needs in Notepad.
+
+Legend Slayer
+
+legend_slayer@hotmail.com

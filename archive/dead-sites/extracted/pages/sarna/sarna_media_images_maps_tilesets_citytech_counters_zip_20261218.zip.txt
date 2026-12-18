@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/media/images/maps/tilesets/citytech_counters.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_images_maps_tilesets_citytech_counters_zip_20261218.zip
+TITLE: citytech_counters.zip
+
+ZIP archive with 3 entries:
+  CT-CountersF.JPG (537649 bytes)
+  CT-CountersB.JPG (204352 bytes)
+  AT-counts.gif (46931 bytes)

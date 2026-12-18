@@ -1,0 +1,731 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mechwarrior/windows/mechwarrior_sheet_maker.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mechwarrior_windows_mechwarrior_sheet_maker_z_20261218.zip
+TITLE: mechwarrior_sheet_maker.zip
+
+ZIP archive with 5 entries:
+  weapon.dat (6269 bytes)
+  Skills.Dat (4078 bytes)
+  Main.Exe (463872 bytes)
+  gear.dat (3545 bytes)
+  advan.dat (1668 bytes)
+
+--- Preview: weapon.dat ---
+Rifle
+Small Arms
+3D6
+6
+15
+30
+10
+1/A
+80
+Fully Automatic, capable of a 4 round burst
+Neural Whip
+None
+1D6
+0
+0
+0
+0
+3/C
+500
+Torture weapon
+StunStick
+None
+1D6-2
+0
+0
+0
+0
+2/B
+200
+Torture weapon
+Mini Stun Stick
+None
+1D6-4
+0
+0
+0
+0
+3/B
+50
+Torchure weapon
+Vibro Blade
+Blade
+3D6
+0
+0
+0
+0
+2/A
+100
+Bulk, highly effective sword
+Vibro Dagger
+Blade
+2D6
+0
+0
+0
+0
+2/B
+25
+Bulk, highly effective knife
+Light Cross Bow
+Archery
+2D6
+2
+5
+10
+20
+1/A
+10
+Cross Bow
+Heavy Cross Bow
+Archery
+2D6+3
+3
+7
+13
+10
+1/A
+20
+Cross Bow
+Heavy Myomer Cross Bow
+Archery
+5D6+3
+3
+7
+13
+3
+Custom
+350
+Cross Bow,  Driven by myomer mussle.  Costs 2 charges per use, can fire anythig with a max damage of 5d6+3.
+Short Bow
+Small Arms
+1D6+1
+2
+5
+8
+20
+1/A
+10
+Bow and Arrow
+Long Bow
+Archery
+1D6+3
+3
+6
+12
+10
+1/A
+20
+Bow and Arrow
+Bayonet
+Blade
+1D6+3
+0
+0
+0
+0
+1/A
+5
+Bow and Arrow
+Jimmy Stick
+None
+1D6+1
+0
+0
+0
+0
+1/A
+1
+Sawed of pool cue
+Club
+None
+1D6+2
+0
+0
+0
+0
+1/A
+1
+Sawed of pool cue
+Dagger
+Blade
+1D6-1
+0
+0
+0
+0
+1/A
+2
+Standard knife, can be thrown
+Sword
+Blade
+2D6+2
+0
+0
+0
+0
+1/A
+10
+Standard Sword
+Laser pistol
+Small Arms
+4D6
+3
+6
+12
+10
+3/B
+750
+laser weapon
+Hold- Out Laser pistol
+Small Arms
+2D6
+2
+4
+6
+6
+3/B
+100
+laser weapon
+Nakjama Laser Pistol
+Small Arms
+3D6
+4
+9
+14
+20
+3/B
+750
+laser weapon
+Sunbeam Laser Pistol
+Small Arms
+5D6
+3
+6
+11
+5
+3/B
+750
+laser weapon
+Laser Rifle
+Small Arms
+4D6+2
+9
+21
+30
+4
+3/B
+1250
+laser weapon
+Intek Laser Rifle
+Small Arms
+2D6+2
+12
+30
+51
+10
+3/B
+1250
+laser weapon
+Blaser
+Small Arms
+4D6*2
+9
+21
+30
+2
+3/B
+2190
+double barreled laser weapon
+Pulse Laser
+Small Arms
+3D6
+2
+4
+8
+10
+3/C
+1000
+Can be fired like an SMG, but all targets hit take full damage
+Pulse Laser Rifle
+Small Arms
+3D6+2
+6
+14
+28
+5
+3/C
+2000
+Can be fired like an SMG, but all targets hit take full damage
+Gyrojet Rifle
+Small Arms
+3D6+6
+12
+36
+72
+10
+2/B
+1250
+Like a gun that firest explosive shells
+Heavy Gyrojet Gun
+Small Arms
+6D6+6
+12
+36
+72
+5
+2/B
+2500
+Like a gun that firest explosive shells
+Gyroslug Rifle
+Small Arms
+3D6+3
+9
+25
+42
+50
+2/B
+1000
+Like a gun that fires regular bullets
+Gyroslug Combine
+Small Arms
+2D6+5
+6
+15
+30
+20
+2/B
+500
+Like a gun that fires regular bullets
+Hold-Out Gyrojet Pistol
+Small Arms
+3D6+3
+0
+0
+0
+2
+2/B
+30
+Like a gun that fires regular bullets
+Pistol
+Small Arms
+2D6+3
+2
+4
+8
+6
+1/A
+40
+Like a gun that fires regular bullets
+Auto Pistol
+Small Arms
+2D6
+2
+4
+8
+10
+1/A
+50
+Like a gun that fires regular bullets
+Sternsnacht Pistol
+Small Arms
+4D6+2
+2
+4
+12
+3
+1/A
+200
+Like a gun that fires regular bullets
+Mydron Pistol
+Small Arms
+1D6+3
+2
+4
+12
+20
+1/A
+100
+Like a gun that fires regular bullets, Can be fired lik and SMG
+Hold Out Pistol
+Small Arms
+1D6+3
+2
+0
+0
+5
+1/A
+20
+Like a gun that fires regular bullets
+Federated Long Rifle
+Small Arms
+3D6
+8
+18
+33
+10
+1/A
+120
+A standard slug throwing rifle
+Zeus Heavy Rifle
+Small Arms
+6D6
+8
+18
+28
+5
+1/A
+200
+Basiaclly a Barret-50
+Sub Machine Gun
+Small Arms
+3D6
+3
+7
+10
+50
+1/A
+80
+Basically an Uzi-type weapon with a 4 round burst mode
+Roynex Sub Machine Gun
+Small Arms
+3D6+3
+3
+6
+9
+100
+1/A
+80
+Basically an Uzi-type weapon with a 4 round burst mode
+Imperator Sub Machine Gun
+Small Arms
+2D6
+4
+8
+11
+50
+1/A
+100
+Basically an Uzi-type weapon with a 4 round burst mode
+Microgrenade
+None
+2D6
+1
+3
+6
+1
+1/A
+1
+A grenade (pull, count to 3, throw)
+Minigrenade
+None
+3D6
+1
+3
+6
+1
+1/A
+10
+Effects target hex, and 1 hex around it
+Maxgrenade
+None
+5D6
+1
+3
+6
+1
+1/A
+20
+Effects target hex, and 2 hexes around it
+Auto Grenade launcher
+None
+2D6
+6
+15
+25
+5
+1/A
+465
+Can be fired direct and in directly, single or 4 round burst
+Grenade launcher
+None
+3D6
+2
+6
+12
+5
+1/A
+100
+Can be fired direct and in directly, can be attached to a rifle
+LAW
+Support Weapons
+4D6+6
+6
+18
+40
+1
+2/A
+350
+Single use only
+V-LAW
+Support Weapons
+2D6+3
+4
+12
+25
+1
+2/A
+75
+Single use only
+Heavy SRM Launcher
+Support Weapons
+10D6+6
+15
+40
+48
+1
+2/B
+3000
+Can be fired direct and indirect
+Light Recoiless Rifle
+Small Arms
+3D6
+12
+25
+35
+5
+2/A
+300
+Like a sniper rifle
+Portable Machine gun
+Support Weapons
+4D6+6
+10
+20
+42
+15
+2/A
+1000
+Always firest 4 round burst
+Portable Rocket launcher
+Support Weapons
+4D6+6
+6
+16
+36
+1
+1/A
+2075
+Fires a rocket
+SRM Launcher
+Support Weapons
+5D6+6
+10
+36
+54
+2
+2/B
+1500
+Can be firest directly or indirectly
+Dart Gun
+Small Arms
+0
+2
+4
+6
+2
+3/B
+40
+Used to knock out a target, target must roll build vs 2D6-4 to stay awake
+Flamer
+Small Arms
+2D6
+2
+4
+6
+12
+2/B
+100
+Can be used to set fires
+Flamer Pistol
+Small Arms
+2D6
+2
+4
+6
+10
+3/B
+50
+Can be used to set fires
+Needler Pistol
+Small Arms
+1D6+2
+3
+0
+0
+10
+3/A
+50
+Shreds a chunk of plastic into flachettes as it fires, negates armor, spreads damage over entire body, area effect like SMG
+Needler Rifle
+Small Arms
+2D6+2
+6
+7
+8
+20
+3/A
+75
+Shreds a chunk of plastic into flachettes as it fires, negates armor, spreads damage over entire body, area effect like SMG
+Hold ut Needler
+Small Arms
+1D6
+1
+0
+0
+5
+3/A
+20
+Shreds a chunk of plastic into flachettes as it fires, negates armor, spreads damage over entire body, area effect like SMG
+Sonic Stunner
+Small Arms
+0
+2
+5
+8
+5
+2/B
+100
+Effects target like the tranq gun
+Tranq Gun
+Small Arms
+0
+2
+4
+6
+10
+1/B
+30
+Target must make a build vs 2D6-2 to stay awake
+Mauser 960 Assult System (Pulse Laser)
+Small Arms
+3D6+3
+7
+15
+30
+10
+4/D
+4000
+Folding Spade, 2 flares, pulse signal stick, 2 packs of rations, 5meters cable, flashlight, medkit, UV/Starlight Scope
+Mauser 960 Assult System (Auto Grenade Launcher)
+Small Arms
+2D6+3
+6
+15
+25
+6
+4/D
+4000
+Folding Spade, 2 flares, pulse signal stick, 2 packs of rations, 5meters cable, flashlight, medkit, UV/Starlight Scope
+Mauser 960 Assult System (Vibro Bayonet)
+Blade
+2D6
+0
+0
+0
+0
+4/D
+4000
+Folding Spade, 2 flares, pulse signal stick, 2 packs of rations, 5meters cable, flashlight, medkit, UV/Starlight Scope
+
+
+
+
+
+
+
+
+
+
+
+
+--- Preview: Skills.Dat ---
+Medtech
+Ability To stabilize a wounded character
+Mental
+Acrobatics
+Better change to perform physicall challenging acts
+Athletic
+Archery
+Use of a bow and arrow
+Athletic
+Administration
+Management and accounting techniques needed to run a business
+Mental
+Alternate Identity
+Character has and anternative identity thatcan't normally be discovered
+Mental
+Apraisal
+Ability to tell how much things are worth
+Mental
+Blade
+Use of sharp impliments as weapons
+Athletic
+Bureaucracy
+Triaing to operate in existing governmental structure
+Social
+Career Skills
+Get to choose a career 
+Mental
+Climbing
+Ability to climb natural and man made things
+Athletic
+Communication-Standard
+Use of commmunication equiptment
+Mental
+Communication-Advanced
+Use of hyperpulse equiptment
+Mental
+Computer
+Advanced use of a computer
+Mental
+Cryptography
+Ability to incode and decode messages
+Mental
+Demolitions
+Abilty to set or disarm explosives.  Ability to determine type after explosion.
+Mental
+Disguise
+Changing apperiance to avoid detection.  Working knoldge of make up.
+Mental
+Drive
+Use of any conventional land baised vechiles, and their maintenence
+Physical
+Engeering
+Grasp of the complex principles of design
+Mental
+Escape Artist
+Work knoledge of bondage and defeating it.
+Physical
+Forgery
+Ability to produce or detect forgeries
+Mental
+Gambling
+Understanding gambling and how to cheat
+Mental
+Gunnery-AeroSpace
+Ability to use heavy, vechile mounted weapons
+Physical
+Gunnery-Artillery
+Ability to use heavy, vechile mounted weapons
+Physical
+Gunnery-Battlemech
+Ability to use heavy, vechile mounted weapons
+Physical
+Gunnery-Battle Suit
+Ability to use heavy, vechile mounted weapons
+Physica

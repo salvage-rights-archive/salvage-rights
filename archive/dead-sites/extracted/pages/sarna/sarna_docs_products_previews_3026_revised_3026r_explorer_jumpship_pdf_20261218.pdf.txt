@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3026_revised/3026r_explorer_jumpship.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3026_revised_3026r_explorer_jumpship_pdf_20261218.pdf
+TITLE: 3026r_explorer_jumpship.pdf
+
+EXPLORER                                                                             EXPLORER CLASS JUMPSHIP
+
+      Though many have regarded the Scout-class JumpShip as the smallest in            Tech: Inner Sphere
+use today, such claims have long overlooked the tiny Explorer-class, a civilian        Introduced: 2703
+JumpShip that enjoyed a long--if uncelebrated--history in almost every                 Mass: 50,000 tons
+Successor State. Massing a mere 50,000 tons and reliant on small craft for in-         Length: 205 meters
+system flight, the Explorer was introduced at the peak of the Star League era,         Sail Diameter: 740 meters
+primarily as a touring craft to ferry VIPs or the wealthy elite when DropShips         Fuel: 75 tons (750)
+weren't required. In its heyday, there wasn't a major corporation or important         Tons/Burn Day: 9.77
+dignitary in any realm who didn't have access to one of these reliable vessels.        Station-Keeping Thrust: 0.10
+The passage of time and the ravages of the Succession Wars, however, winnowed          Sail Integrity: 3
+these vessels to a mere few handfuls. Today, Irian Technologies maintains the          KF Drive Integrity: 2
+largest concentration of the remaining Explorers, a minor surprise, considering        Heat Sinks: 79
+that their Clipperton factory once produced this humble spacecraft.                    Structural Integrity: 1
+                                                                                       Battle Value: 424
+      The Explorer was actually designed along utilitarian lines rather than luxury
+travel, catering to the practical as well as the affluent. Built as small as possible  Armor
+to minimize cost and unarmed so as not to appear a threat to hostile traffic, this       Nose: 7
+JumpShip relies on a quartet of shuttlecraft for in-system transit, saving the           Fore Sides: 3
+tonnage normally allocated to a DropShip's docking collar for cargo space and            Aft Sides: 3
+passenger quarters. An 80-meter grav deck allows shipboard personnel and                 Aft: 3
+passengers alike the comforts of home, and can adjust its rotation to that of the
+local planet, which greatly aids acclamation to alien worlds. The vessel also          Weapons: None
+features a number of fully automated systems that can--in a pinch--allow a
+skeleton crew to operate it during long voyages. Indeed, Irian Technologies has        Cargo                      1 Door
+often done just over the years, sometimes dispatching Explorers with a mere 4            Bay 1: Cargo (247 tons)  2 Doors
+crewmen on board during leaner years.                                                    Bay 2: Small Craft (4)
+
+      A single variant emerged during the closing years of the Star League
+mounting an HPG. This exuberant cost was incurred only by large corporation, the
+ultra rich and in many cases, governmental diplomats.
+
+                                                                                       DropShip Capacity: 0
+                                                                                       Grav Deck: 1 (80-meter diameter)
+                                                                                       Escape Pods: 3
+                                                                                       Life Boats: 0
+                                                                                       Crew: 1 officers, 8 enlisted/non-rated
+
+                                                                                       Notes: 5 first-class and 5 second-class passenger quarters. 27 tons of
+                                                                                         standard armor.
+
+124
+
+
+EXPLORER
+
+                                                                                                                                                                                                        125

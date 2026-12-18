@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_cut_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_cut_v1_zip_20261218.zip
+TITLE: pa_s_cut_v1.zip
+
+ZIP archive with 2 entries:
+  CUTTINGT.TXT (617 bytes)
+  CuttingTeeth.dpk (117401 bytes)
+
+--- Preview: CUTTINGT.TXT ---
+Author-Anthony Smith
+
+E-Mail Address: DARTHSYLVER@hotmail.com
+
+Mission Title-Cutting Teeth
+
+Mission description-Destroy a star of heavy and assault class omnimechs under the command of Star Colonel Senza Oriega and then rendevous with the dropship Vickers for extraction.
+
+Planet-Colmar (Port Arthur)
+
+Solo or Multiplayer mission-Solo
+
+Primary Mission Objective-Destory the 12th Falcon Regulars Cluster Command Star, reach extraction point.
+
+Secondary Mission Objective Destroy the entire cluster.
+
+Artillery-2 Small, 1 Large, 4 Camera Drones.
+
+Drop Weight-550
+
+Tech-Clan
+
+Resource Points-455335

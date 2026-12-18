@@ -1,0 +1,415 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/official/cbt_tournament_rules_5_0_1.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_official_cbt_tournament_rules_5_0_1_pdf_20261218.pdf
+TITLE: cbt_tournament_rules_5_0_1.pdf
+
+Classic BAtTleTech�
+
+FANPRO LLC TOURNAMENTS 5.0.1 - JUNE 21, 2004
+
+These rules (version 5.0.1) supersede all previously published Classic BattleTech tournament rules.
+
+TOURNAMENTS OVERVIEW                                                   � All Level 3 rules and equipment (as published in various
+                                                                    BattleTech products such as Maximum TechTM, as well as in
+CLASSIC BATTLETECH RULES                                            various MechForce publications worldwide).
+
+   1. All Classic BattleTech tournaments will be fought using the      Note: Players may use Level 1 and 2 units mounting banned
+Level 2 rules published in the Revised BattleTech Master RulesTM    equipment, but that equipment does not function. No unit may
+as well as any additions posted on www.classicbattletech.com.       mount Level 3 equipment.
+Additionally, the following special case rules are also in effect:
+Anti-BattleMech Infantry, Clearing Woods, Dumping Ammunition,       MAP AND GAME SET-UP
+Flak, Four-Legged BattleMechs, LRM Indirect Fire, Reversing
+Arms and Underwater Operations. No other special case rules are        4. All tournaments (except the Grand Melee tournament) will be
+in effect.                                                          fought using any two BattleTech mapsheets as found in
+                                                                    BattleTech Map SetsTM 2, 3, 4, 5, 6, 7, Compilation I or II,
+   Note: The Auto Eject on all 'Mechs is considered Disabled; Fire  BattlePack: Fourth Succession WarTM or BattleForce 2�. In
+special case rules are not used; Flamers will only deal damage to   addition, any Classic BattleTech mapsheets provided in
+targeted units, not heat.                                           subsequent FanPro LLC publications may be used. The following
+                                                                    notes do not apply to the Grand Melee tournament (see Grand
+DESIGNS                                                             Melee). Additionally, the Trial of Bloodright uses a slightly different
+                                                                    procedure (see Trial of Bloodright).
+   2. Only FASA- and FanPro-published Level 1 and 2
+BattleMech�, ProtoMech, vehicle and infantry (both standard and        Note: The following maps may not be used in tournament play:
+Battle Armor) record sheets may be used in Classic BattleTech       both Heavy Woods maps from BattleTech Map Set 4; the Large
+tournaments. These sheets appear in seven volumes: Classic          Mountain and Deep Canyon maps from BattleTech Map Set 5; the
+BattleTech Record Sheets: MechWarrior Dark Age ITM, Classic         four City maps and the Box Canyon map from BattleTech Map
+BattleTech Record Sheets: 3067TM, BattleTech Record Sheets:         Set 6; and both Dropport maps, both Military Base maps and the
+UpgradesTM, BattleTech Record Sheets: 3060TM, BattleTech            Seaport map from Classic BattleTech Map Set 7. The remaining
+Record Sheets: 3055 & 3058TM, BattleTech Record Sheets: 3025        Classic BattleTech mapsheets are legal for tournament use.
+& 3026TM, and BattleTech Record Sheets: 3050TM. In addition,
+any Classic BattleTech record sheets for these units containing        5. At the same time that he chooses his forces, each player
+only Level 2 equipment that appear in subsequent FASA and           also will select one map from the official BattleTech maps
+FanPro publications may be used (such as the Field Manual           published by FASA or FanPro LLC, to use during game play.
+series, BattlePack: Fourth Succession WarTM, and so on).            Immediately prior to beginning game play, both players roll 2D6.
+                                                                    The side with the higher result may choose to place his map first,
+   At the tournament organizers' discretion, the BattleMech,        or force his opponent to place his map first, using any orientation.
+ProtoMech, vehicle and infantry record sheets printed from the      The opponent player then places his map using any orientation.
+HeavyMetal suite of design software may be used. It is up to an     The only restriction for map placement is that both maps must line
+individual player's opponent to verify that the HeavyMetal sheets   up side by side--their long sides together--not end to end, and
+being used exactly match the designs as published in a FASA-        they must be face up--i.e., the blank underside of a map may not
+and FanPro-published record sheet volume (or sourcebook) as         be used (see 14, below, for the one exception to this rule).
+described above. Players that are found to have used record
+sheets that do not match the appropriate published sheets will be      At the beginning of play, both players roll 2D6. The side with
+disqualified from the tournament.                                   the higher result chooses one of the four edges of the map from
+                                                                    which his force will enter the game. The opposing player will enter
+   At the tournament organizers' discretion, any unit for which a   on the opposite edge.
+record sheet has been published in any MechForce publication
+worldwide, that adheres to the construction rules found in the         Note: This may result in a player's force entering on an
+Revised BattleTech Master RulesTM and that contains only Level      opponent's map.
+2 equipment, may also be used.
+                                                                       6. The edge on which your forces enter the map is considered
+   Immediately prior to game play, but after both players have      your "home" map edge; the opposite edge is your opponent's
+chosen their forces and laid out the maps, each player must         "home" map edge. Each BattleMech, ProtoMech, vehicle or
+declare the type of ammunition his units are carrying (LB-X         infantry unit may move onto the board using Walking, Running or
+cluster, Artemis IV-compatible missiles and so on). Players must    Jumping movement--in the case of vehicles, Cruising or
+clearly mark these ammunition types on their record sheets.         Flanking--with the first full hex on the map being the units starting
+                                                                    point for the Movement Phase. In tournament play, only full hexes
+   Note: Units may enter each tournament round with less than       are considered legal for use. Players may not move into, through,
+their full ammo complement. Players that wish to do so must         or end their movement in a half hex; units that do so (either
+declare this at the same time as they choose ammunition types       voluntarily or involuntarily) are considered destroyed and will be
+and must clearly indicate on each record sheet the quantity of      removed from play.
+each kind of ammunition carried.
+                                                                       Note: Some maps contain entire hexrows that constitute
+   3. Because certain types of equipment consistently bog down      prohibited terrain for some units; if prohibited terrain blocks a unit
+BattleTech games, those equipment types cannot be used in           from entering the game, that unit may enter on the closest
+tournament play.                                                    available hexrow of legal terrain.
+Banned equipment:
+                                                                       7. When joining two maps, joined half-hexes sometimes
+   � All artillery weapons                                          contain different terrain. In such cases, the entire hex is
+   � The following submunitions: Incendiary Autocannon              considered to be one single type of terrain, based on the
+Ammunition, Incendiary LRMs, Infernos, Thunder LRMs, Thunder-       predominant underlying terrain. Compare the two different kinds
+Augmented, Thunder-Inferno, Thunder-Vibrabomb and Thunder-          of terrain to the following list: 1.) hill, 2.) water, 3.) sub-level, 4.)
+Active; all other Level 2 Autocannon and Missile munitions are      clear; the entire hex is considered to be the terrain with the lowest
+legal for tournament play.                                          number. If two half-hexes with different hill levels are placed
+                                                                    together, the entire hex is considered to be of the higher of the
+                                                                    two levels. Additionally, if woods and/or pavement are in either of
+
+
+the half-hexes, and the underlying terrain is not water, the hex is      tournament judges must approve his specific proxies. The
+also considered to be wooded and/or paved. Finally, if the half          opponent of a player using proxies may elect to offer the use of
+hexes contain both light and heavy woods, the entire hex is              one or more of his own miniatures when he has with him the
+considered to be heavy woods.                                            appropriate miniature(s) or more appropriate proxies.
+
+   8. Bridges are considered to be indestructible and may hold              If a player does not have appropriate official miniatures
+any amount of mass.                                                      available, he may use the counters found in any of the
+                                                                         BattleTech� or Classic BattleTech� boxed sets, as well as those
+MISCELLANEOUS TOURNAMENT RULES                                           found in the BattleTech ReinforcementsTM, BattleTech
+                                                                         Reinforcements 2TM and BattleForce 2� boxed sets. The
+   9. For the Classic BattleTech Open tournament, both sides in          tournament organizers should strive to make a selection of these
+each game must have equal Piloting/Driving and Gunnery skills,           counters available to tournament players. Players should use
+though those skills will vary from round to round. For the               good judgment in selecting the proxies they will use in the
+Gunslinger, Trial of Bloodright and Grand Melee tournaments,             tournaments. The judges may disapprove the use of any proxy if a
+Piloting and Gunnery skills depend on the Battle Value of the            player obviously attempts to circumvent the meaning and intent of
+'Mechs each player has chosen to use during the tournament.              this rule.
+See the Gunnery/Piloting Table (Gunslinger/Trial of
+Bloodright/Grand Melee) for more information. A master list of all          14. Each tournament consists of several timed rounds. Each
+legal units for tournament play is found at                              round it allotted a reasonable enough time for two players to
+www.classicbattletech.com. The judge of each individual                  complete a game, but only if they actively engage each other. If
+tournament may modify the players' Piloting/Gunnery skills to help       one or both players are "hiding" or otherwise refusing to engage,
+expedite the game.                                                       the tournament judges will issue a warning. After that warning, the
+                                                                         judges, at their discretion, may elect to "flip the maps" over to the
+GUNNERY/PILOTING TABLE                                                   blank sides. In such cases, the players' units remain in their
+                                                                         relative positions and retain all damage, ammunition
+(Gunslinger/Trial of Bloodright/Grand Melee)                             consumption, heat and the like; the only difference is that the map
+                                                                         board will entirely consist of level 0 clear terrain.
+Battle Value  Gunnery  Piloting
+1-300         0        0                                                    15. All players participating in Classic BattleTech events are
+301-400       0        1                                                 expected to display good sportsmanship. The judges of any
+401-700       1        1                                                 Classic BattleTech tournament reserve the right to eject any
+701-800       1        2                                                 player from a Classic BattleTech tournament for unsportsmanslike
+801-1,100     2        2                                                 or disruptive behavior.
+1,101-1,200   2        3
+1,201-1,500   3        3                                                    16. All players participating in Classic BattleTech events are
+1,501-1,600   3        4                                                 expected to finish those events. Because of the way Classic
+1,601-1,900   4        4                                                 BattleTech tournaments are scored (especially the Classic
+1,901-2,000   4        5                                                 BattleTech Open), it is important that every player finish the
+2,001-2,300   5        5                                                 tournament for which he has registered. Abandoning a game
+2,301-2,400   5        6                                                 midway through the event shows unsportsmanlike behavior and,
+2,401-2,700   6        6                                                 more importantly, it can irrevocably damage your opponent's
+2,701-2,800   6        7                                                 chances of advancing in and/or winning that tournament. If a
+2,801+        7        7                                                 player does not finish a tournament--for example, by walking
+                                                                         away in the middle of a game or failing to finish all eligible rounds
+   10. Players may not use sheet protectors and accompanying             of the Classic BattleTech Open--the judges can choose to ban
+dry erase/grease markers. Sheets should be marked legibly so             that player from any future FanPro LLC-sponsored Classic
+that the judges may review the record sheets if necessary.               BattleTech tournaments, including any Classic BattleTech
+Opponents have the right to view each other's record sheets.             tournaments for which a player might already be registered.
+
+   11. Players must use standard six-sided dice when playing             CLASSIC BATTLETECH OPEN
+tournaments. No specialty dice, such as The Armory�'s
+BattleTech dice, may be used. The judges may choose to disallow             1. The Classic Battletech Open is a three round tournament
+ALL players' dice and instead supply dice to all players.                designed to determine the "best" overall player. This player should
+                                                                         be able to succeed regardless of unit type or technology base.
+   12. Each player is required to bring his own materials. This          During each round, a player will control a lance of four different
+includes dice, pencil, appropriate record sheets (BattleMech,            Classic Battletech units. Each player determines the exact
+ProtoMech, vehicle or infantry), maps and any other material the         composition of his forces.
+player deems necessary to play Classic BattleTech.
+                                                                            2. The first two rounds of the tournament are qualifier rounds
+   13. The Classic BattleTech Tournaments are premier events             while the third round is the final. Players must play in both of the
+that not only attract players from all across the continent, if not the  first two rounds, though only the top eight scorers will advance to
+world, but also represent to the gaming community as a whole the         the third and final round. Each round utilizes a different
+best of the best of BattleTech players. Because of that,                 technology base and players choose forces based on different BV
+tournament players should be conscious of the role they play in          limits for each round (as determined by the tournament
+representing the game. Players are expected to use official Iron         organizers).
+Wind Metals/Ral Partha miniatures, when possible, in these
+tournaments. These miniatures need not be fully assembled or                3. The tournament will be scored using the Ranked Battle
+painted, however.                                                        Scoring formula, found at www.classicbattletech.com, with the
+                                                                         following exception: Victory Points are not awarded.
+   We do recognize that a great number of miniatures of the
+various units in the Classic BattleTech Game are either out of              4. At the tournament organizers' discretion, the first two rounds
+print or have never been cast, and many players may not have             may be offered at two or more times. In such cases, players may
+the correct miniatures to represent their entire force selections. In    play a particular round multiple times, though only the highest of
+this case, a player may use a "proxy" miniature. All proxies must        each round's scores will count toward the player's total. Further,
+be representative in some way of the unit it replaces--it either         the player suffers a -10 point penalty to his highest round score if
+must physically look similar to the original unit (a Mad Cat for a       he plays a particular round more than once; if he plays both
+Mad Cat II, for instance) or be of the same weight class of the          rounds more than once, the player will suffer a -10 point penalty to
+original (one heavy 'Mech mini can represent another heavy               both rounds' scores.
+'Mech). However, a player may not use multiple copies of the
+same miniature to represent two or more different units (a player           5. Each player starts the tournament with 0 points. Each
+may not use Mad Cats to represent both a Marauder and a                  player's Round 1 and Round 2 scores will be added together to
+Maelstrom, for example). Further, the player's opponent and the          come up with a total score for the qualifying rounds. The top eight
+                                                                         players, as determined by their total score from their qualifying
+                                                                         rounds, will advance to the third and final round.
+
+
+   6. During each round of play, each player will control a lance of     found at the same website. This form must be turned in to the
+four (4) different units comprised of one of the following: a single     judges. The judges use this form to determine the winner of each
+'Mech, a single ProtoMech, a single vehicle, a single Point/Squad        round and the overall winner of the tournament.
+of Battle Armor, and/or a single Platoon of infantry. Players may
+not play with fewer than 4 units. Each player determines the exact          Note: The judges should provide these forms, but players may
+composition of his forces. However, the total Battle Value of each       also bring this paperwork
+lance cannot exceed the stated limits in each round; there is no
+minimum lance BV.                                                        GUNSLINGER TOURNAMENT
+
+   Banned Units: You cannot use Naval vehicles.                             1. The Classic BattleTech Gunslinger Tournament uses a
+   C3: A unit's C3 Battle Value will be included in its Battle Value     modified Swiss-style format and is designed to determine the
+only if it is part of a C3 network.                                      "best" player in single-'Mech competition.
+   Submunitions: The various AC and LRM submunitions do not
+modify a unit's Battle Value in any way.                                    2. The tournament consists of a series of qualifier rounds and a
+   Round 1: All players will participate in Round 1. This round is       number of final rounds. The top scorers from the qualifier rounds
+fought using Level 2 Clan technology, with a total lance BV not          advance into the final rounds (quarter-, semi-, and finals). The
+exceeding the level set by the tournament organizers. See the            qualifier rounds follow a modified Swiss-style format and the final
+event description for the BV limit. Recommended MechWarrior              rounds follow a single-elimination format. Any number of players
+skills assigned for this round are Piloting of 5 and Gunnery of 4.       may participate, though an even number is preferable to avoid
+   Round 2: All players will participate in Round 2. This round is       any byes or the necessity to assign a proxy player.
+fought using Level 2 Inner Sphere technology, with a total lance
+BV not exceeding the level set by the tournament organizers. See            3. All players registered for the Gunslinger Tournament will play
+the event description for the BV limit. Recommended                      in all of the Qualifier rounds. The top players, as determined by
+MechWarrior skills assigned for this round are Piloting of 5 and         score, advance to the final rounds. These qualifier rounds will be
+Gunnery of 4.                                                            scored using the Ranked Battle Scoring formula, found at
+   Round 3 (Final Round): The top eight scorers from the                 www.classicbattletech.com, with the following exception: Victory
+qualifying rounds will participate in the final round. This round is     Points are not awarded. The tournament organizers will determine
+fought using Level 1 Inner Sphere technology, with a total lance         exactly how many qualifier rounds will be played and how many
+BV not exceeding the level set by the tournament organizers. See         players will advance to the single-elimination final rounds. Tie
+the event description for the BV limit. Recommended                      score results will be resolved by the tournament judges (we
+MechWarrior skills assigned for this round are Piloting of 4 and         recommend that the number of victories be the primary method).
+Gunnery of 3.
+   7. No 'Mech, ProtoMech, vehicle or infantry variant may be               4. For each game, each player must choose a different 'Mech
+used more than once during any of the three rounds, including if         chassis--not a variant or alternate configuration--using the Level
+the player participates in rounds 1 and/or 2 multiple times. For         2 Inner Sphere technology base. The individual player may
+example, if the player moves onto the battlefield in Round 2 with        choose the tonnage and type of BattleMech. MechWarrior skills
+an HBK-5M Hunchback, that is the only time he may use that               are assigned using the Gunner/Piloting Table.
+variant. In Round 3, however, he may use a different variant of
+that 'Mech (HBK-4P, for example), or an entirely different 'Mech, if        5. The judges will choose opponent pairs by randomly
+he so desires. Likewise, if he fields a Roc in Round 1, that is the      assigning players to each other as they register. If an uneven
+only time he may use that in the entire tournament. If he chooses        number of players is registered for the qualifier rounds, the judges
+to play Round 1 a second time, however, he may use a different           will assign a proxy player--a judge or another player of their
+variant of that ProtoMech (the Roc 2 or Roc 3, for example), or an       choosing. This proxy player may not advance to the final rounds.
+entirely different ProtoMech if he so desires. In other words, if a
+player participates in all three rounds the tournament, he will use         6. The judges will determine the length of each round. We
+12 different 'Mech/vehicle/infantry/ProtoMech variants, or 20            recommend that no round exceed one and one half (1 1/2) hours,
+different variants if he chooses to play Rounds 1 and 2 a second         and that there be a break between each round.
+time each.
+   Additionally, at the tournament organizer's discretion, further          7. Each player has one "Edge" point per game. "Edge" can be
+restrictions on unit choices may be applied.                             used to force a re-roll of the dice at any point during the game: to-
+   8. The judges will choose opponent pairs by randomly                  hit rolls, piloting skill rolls, hit location rolls and any other roll of the
+assigning players to each other as they register and then as each        dice are all fair game. Edge can only force the most recent roll of
+round progresses. If an uneven number of players is registered for       the dice to be rerolled, not a prior roll; for example, a player
+one of the first two rounds, the judges will assign a proxy player--     cannot decide to reroll the to-hit roll for the second weapon he
+a judge or another player of their choosing. This proxy player may       fired after making to-hit rolls for four other weapons.
+not advance to the final round.
+   9. The judges will determine the length of each round. We                8. If player concedes the round he is currently playing, whether
+recommend, however, that no round exceed four (4) hours, and             because he has to leave early or he no longer wishes to
+that there be a break between each round to allow for final              participate in that round, his 'Mech is considered destroyed.
+damage calculations and other necessities.
+   10. If a player concedes the round he is currently playing,              9. At the end of each round, the winner of each game will be
+whether because he has to leave early or he no longer wishes to          the player whose BattleMech is not destroyed. See page 39 of the
+participate in that round, he loses that round. If this is the second    Revised BattleTech Master RulesTM for the definition of a
+round he has lost, he is eliminated from the tournament. Both            destroyed 'Mech. If both 'Mechs remain operational--or both
+sides consult the Ranked Battle Scoring to determine the status of       'Mechs are destroyed in the same turn--the winner will be the
+their units in their current condition. Regardless of the status of      person who inflicted the most damage, according to the ruling of
+either side's units, the player who did not concede the game wins        the judges.
+that round.
+   Note: If the judges feel that a player is abusing this clause,        TRIAL OF BLOODRIGHT
+they reserve the right to eject that player from the tournament.
+Additionally, if the remaining player is willing, one of the judges, or     1. The Classic BattleTech Trial of Bloodright (or Bloodname)
+another proxy player of the judges' choice, may finish the game in       Tournament is a single-elimination tournament. This tournament
+place of the conceding player.                                           has a maximum of 32 participants. This tournament requires 4, 8,
+   11. At the end of each round of the tournament, each player           16, or 32 participants to avoid one or more players receiving a
+should consult the Ranked Battle Scoring found at                        bye.
+www.classicbattletech.com to determine the winner of the round,
+then help his opponent fill out the Battle Report Master form also          Note: If a Grand Melee tournament is also being run, one slot
+                                                                         of the Trial of Bloodright tournament should be reserved for the
+                                                                         winner of the Grand Melee tournament.
+
+                                                                            2. In the Trial of Bloodright, maps and 'Mechs are chosen
+                                                                         according to the concepts of Hunter and Hunted. Prior to play,
+                                                                         opposing players roll 2D6; the winner chooses who is the Hunter
+                                                                         and who is the Hunted.
+
+                                                                            The Hunter chooses the weight class of the 'Mechs (Light,
+                                                                         Medium, Heavy or Assault) to be used by both players. Within the
+                                                                         weight class chosen by the Hunter, each player chooses the
+
+
+tonnage and type of OmniMech. For each round of play, each                        8. Every Clansman who enters the Grand Melee has one goal
+player must choose a different OmniMech chassis--not an                        in mind: to be the last standing. Winning the Grand Melee will
+alternate configuration--using the Level 2 Clan technology base.               gain him the final slot in the Trial of Bloodright, and gives him the
+No second-line BattleMechs are allowed. MechWarrior skills are                 opportunity to earn a Bloodname. Because a Clansman can win
+assigned using the Gunnery/Piloting Table.                                     no higher honor than a Bloodname, there are no friends, no
+                                                                               alliances and no holding back once the Grand Melee has begun.
+   The Hunted both places and aligns his map second and
+chooses his own "home" edge.                                                      If, at any time during the Grand Melee tournament, the judges
+                                                                               feel that a player or players are not playing by the spirit of this
+   3. The judges will choose opponent pairs by randomly                        tournament--for example, teaming up with friends and not firing
+assigning players to each other as they register. The tournament               on each other, not firing on available targets, and so on--the
+will then proceed using standard single-elimination rules; the                 judge can enforce the following rules to help simulate the Clan
+winners move on to the next round while the losers are                         mind set in the Grand Melee tournament.
+eliminated. If an uneven number of players is registered, the
+judges will assign a proxy player--a judge or another player of                   � Each player MUST fire every turn on the easiest and/or
+their choosing. This proxy player may not advance to the semi-                 closest target to which he has a valid LOS, under the following
+final or final rounds.                                                         two conditions:
+
+   4. The judges will determine the length of each round. We                      � A player does not have to fire any weapons that use ammo.
+recommend that no round exceed one and one half (1 1/2) hours,                    � A player does not have to overheat his OmniMech when
+and that there be a break between each round.                                  firing. However, he must come as close as possible--including
+                                                                               the heat generated during the Movement Phase--to the maximum
+   5. Each player has one "Edge" point per game. "Edge" can be                 heat dissipation capabilities of his OmniMech.
+used to force a re-roll of the dice at any point during the game: to-             9. At the end of the Grand Melee tournament, the winner is the
+hit rolls, piloting skill rolls, hit location rolls and any other roll of the  player whose BattleMech is not destroyed. See page 39 of the
+dice are all fair game. Edge can only force the most recent roll of            Revised BattleTech Master RulesTM, for the definition of a
+the dice to be rerolled, not a prior roll; for example, a player               destroyed 'Mech. If more than one 'Mech remains operational, the
+cannot decide to reroll the to-hit roll for the second weapon he               winner is the person who inflicted the most damage, according to
+fired after making to-hit rolls for four other weapons.                        the ruling of the judges. Larger tournaments, such as those held
+                                                                               at the Origins and Gen Con conventions, may require
+   6. If player concedes the round he is currently playing, whether            modifications to that rule.
+because he has to leave early or he no longer wishes to
+participate in that round, his 'Mech is considered destroyed.                  BATTLE SCORING
+
+   7. At the end of each round, the winner of each game will be                      This scoring system is a way to measure the relative
+the player whose BattleMech is not destroyed. See page 39 of the               success of the two sides in a scenario, taking into account the
+Revised BattleTech Master RulesTM for the definition of a                      relative strength of each side's forces at the start of play. It is very
+destroyed 'Mech. If both 'Mechs remain operational--or both                    important to note that simply inflicting damage on the opponent's
+'Mechs are destroyed in the same turn--the winner will be the                  forces will not result in a higher score. Points are scored only for
+person who inflicted the most damage, according to the ruling of               achieving mission objectives; namely destroying or crippling
+the judges.                                                                    enemy units, and claiming victory by seizing the battlefield for
+                                                                               your side. These are your goals, and should be kept in mind
+GRAND MELEE                                                                    during play to achieve the highest score.
+
+   1. The Classic BattleTech Grand Melee tournament is a free-                       These rules can be used in conjunction with the Classic
+for-all tournament that can accommodate any number of players.                 BattleTech Tournaments. It should be noted that these rules are
+                                                                               provided here for your reference only, so don't worry if they
+   2. Each player chooses an OmniMech using the Level 2 Clan                   appear to be complicated. The actual calculation of scores is
+technology base. No second-line BattleMechs are allowed.                       typically handled by tournament or event organizers. Simply follow
+MechWarrior skills are assigned using the Gunner/Piloting Table.               the scenario rules, then fill out the Battle Report Master properly.
+
+   3. The judge of the Grand Melee tournament should use                       BASIC VICTORY CONDITIONS
+whatever mechanic he deems necessary to ensure a random                              Check to see if victory has been achieved during the End
+placement of all units. Units are placed at the very edge of the
+board, at an equal distance from the other units, in the first full            Phase of each turn. The scenario ends when all the units on one
+hex of the map edge.                                                           side are either destroyed, have left the map, or are crippled. The
+                                                                               other side is considered the winning side. If both sides reach the
+   4. The judges determine the length of the Grand Melee                       "loss condition" in the same End Phase, the scenario ends in a
+tournament. If a Trial of Bloodright tournament is also being run,             draw.
+keep in mind that the winner of the Grand Melee tournament fills
+the final slot in the Trial of Bloodright, and schedule both                   Crippled Units
+tournaments accordingly.                                                             A unit is considered crippled if it has suffered any of the
+
+   5. The number of mapsheets used depends upon the number                     following damage. Note that crippled units continue to take part in
+of players involved in the tournament and is determined by the                 the game as usual. The designation of crippled is only used to
+judges. We recommend four (4) mapsheets or a number of                         determine the winner and the score, and has no other impact on
+mapsheets equal to half the number of players.                                 game play.
+
+   6. If a player concedes, whether because he has to leave early                    � Unit has no functioning weapons (unit has no weapons;
+or he no longer wishes to participate in that round, his 'Mech is                           all weapons are destroyed or out of ammunition).*
+considered destroyed.
+                                                                                     � Unit's remaining weapons can inflict a combined
+   7. Because of the potential number of players involved in the                            maximum of less than 5 points of damage in a single
+Grand Melee, the judge is responsible for fairly determining                                turn.
+Initiative. For example, the judge may create two identical stacks
+of numbered cards before coming to the tournament table. Prior to                    � Destruction of 3 or 4 limbs (BattleMech only).
+game play, the judge gives one card from a single stack to each                      � Destruction of 1 leg and 1 or more Gyro hits
+participant in the Grand Melee, then removes the same unused
+numbers from both stacks. He then shuffles the second set of                                (BattleMech only).
+cards and draws the top card, announcing the number drawn. The                       � The pilot has suffered 5 hits (BattleMech and
+player with the corresponding number moves his 'Mech. After
+each turn, the judge reshuffles the numbered cards and play                                 ProtoMech only).
+proceeds in the same manner.                                                         � The unit has suffered a critical Engine Hit (vehicles
+
+   Note: The judge may also use this system for initial placement                           only).
+of units.
+
+   Judges also should time each player's move to give each
+player equal time and to keep the game moving. We recommend
+no longer than one (1) minute per player.
+
+
+      � The unit has lost more than half of its starting troopers              Add up the total BV of the enemy units you destroyed. Add
+             (infantry and battle armor only).                           to this the total BV of all enemy units crippled, divided by 2. Divide
+                                                                         this total by the total BV of the entire enemy force. Finally, multiply
+      * The fact that a unit can perform physical attacks does not       this by 100, and round normally.
+mean it has functional weapons (keep in mind that a hatchet is a
+weapon, however). Also, items of equipment that cannot directly                Now, if any of your own units were destroyed or crippled, you
+inflict damage, such as anti-missile systems and Narc (unless it is      will subtract points. Add up the total BV of your units that were
+carrying explosive pods), are not "weapons" for consideration of         destroyed. Add to this the total BV of all your crippled units,
+whether a unit is crippled.                                              divided by 2. Divide this total by the total BV of your entire force.
+                                                                         Finally, multiply this by 50 and round normally. Subtract this
+Time Limits                                                              amount from the total points for destroying or crippling enemy
+             Most tournament games will have a time limit for each       units to find your overall bonus points. This number may be
+                                                                         negative if you lost many of your own units and failed to destroy
+game. It is possible that the victory conditions will not have been      many of your opponent's units.
+reached by the end of the allotted time limit. In this case, the
+winner is the side that destroyed or crippled more of the opposing       Time Limit Scoring
+side, as modified by the relative BV totals of each side. See Time             When playing with time limits, the bonus points must also be
+Limit Scoring below for more information on how to determine
+this.                                                                    used to determine the scenario winner if the victory conditions are
+                                                                         not met before the end of the time period. Take the bonus points
+      It is important to note that when the time expires, the battle is  for each player and temporarily modify them for each side's total
+over. The 'Mechs involved stop fighting and begin to make their          BV as shown under Final Scores. The higher total is considered
+way back to base. This is important because it points out why            the winner, and the lower score the loser, for purposes of victory
+units that have taken significant damage but are not crippled or         points. In the unlikely event that these totals are identical, the
+destroyed are not worth points to the other side.                        scenario is considered a draw.
+
+Leaving the Map                                                          Victory Points
+      A unit may only intentionally leave the map through its home             Victory Points have been removed from the tournament
+
+map edge. If it does so, it is not worth "kill" points for the           scoring system.
+opponent. If the unit was considered crippled when it left the map,
+it still counts as crippled for calculating both players' scores.        Final Scores
+                                                                               The total Bonus Points awarded is also the Subtotal Score. If
+      A unit may be involuntarily forced off any map edge by Push,
+Charge or Death From Above attacks, or Skidding. In this case, it        both sides had equal BV totals at the start of the scenario, this is
+is considered crippled for the purposes of scoring.                      also the Final Score.
+
+      In both cases, a unit that leaves the map for any reason may             If each side had different BV point totals (even by a few
+not re-enter the scenario.                                               points), the subtotal scores are modified by a ratio derived from
+                                                                         the total Battle Value points of each side, applied as a simple
+      Note: for purposes of tournament play, any unit that leaves        multiple to both scores.
+the map for any reason is considered destroyed.
+                                                                               If the player's subtotal score is a positive number, multiply it
+TOURNAMENT SCORING                                                       by (Total Enemy BV / Total Friendly BV). If the subtotal score is
+                                                                         negative, multiply it by (Total Friendly BV / Total Enemy BV).
+      The tournament scoring system is designed to be used when          Round off the result normally; it becomes the player's final score.
+only a few games can be played before a winner must be
+determined, such as the Classic BattleTech Open tournament                     The player with the higher final score is considered the
+format. As such, players gain more points faster, and suffering          overall winner, even if he technically "lost" the scenario. In most
+losses results in fewer penalties. For a more long-term scoring          cases this won't matter, since most tournaments consist of
+system, see Ranked Battle Scoring.                                       several rounds, and the scores from each round are added
+                                                                         together to determine the overall tournament winners.
+Bonus Points
+      Bonus points are added to the score based on the proportion
+
+of the enemy's forces you destroy or cripple. Also, points are
+subtracted from your score for losses.
+
+BattleTech�, Mech�, BattleMech�, MechWarrior� and AeroTech� are Registered Trademark of WizKids LLC. BattleTech Technical Readout: 3067TM is a Trademark of WizKids LLC.
+Copyright� 2004 WizKids LLC. All Rights Reserved. Printed in the USA. Permission to photocopy for personal use.

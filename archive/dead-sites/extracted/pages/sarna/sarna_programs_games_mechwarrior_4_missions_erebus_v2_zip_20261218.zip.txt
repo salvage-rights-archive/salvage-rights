@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/erebus-v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_erebus_v2_zip_20261218.zip
+TITLE: erebus-v2.zip
+
+ZIP archive with 4 entries:
+  erebus.mw4 (1724881 bytes)
+  Erebus.nfo (987 bytes)
+  Erebus.nfx (958 bytes)
+  Erebus.tga (37650 bytes)

@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hbk-1g.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hbk_1g_zip_20261218.zip
+TITLE: hbk-1g.zip
+
+ZIP archive with 1 entries:
+  hbk-1g.txt (1258 bytes)
+
+--- Preview: hbk-1g.txt ---
+_______HBK-1G____________________________HUNCHBACK______________________
+
+
+
+TONNAGE:							50
+
+INTERNAL STRUCTURE:		endo steel			 2.5
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			168				10.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		16		26/5
+	Rt/Lt TORSO		12		20/4
+	Rt/Lt ARM		 8		16
+	Rt/Lt LEG		12		24
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			RT		7		15.0
+ AMMO (Gauss) 16		RT		2		 2.0
+CASE				RT		1		 0.5
+Medium Laser			RA		1		 1.0
+Medium Laser			RA		1		 1.0
+Medium Laser			LA		1		 1.0
+Medium Laser			LA		1		 1.0
+
+
+	Who ever thought up only having 5 rounds for your main weapon 
+needs to be strung up for treason.  This model trades in the poorly 
+ranged AC 20 for a newer and less bulky Gauss Rifle.  No longer can you 
+hang back at 10 hexes and blast that poor Hunchback too pieces.  This 
+model can not only fight back at that point.  It also has the ability, 
+due to its newer and larger engine, to close the range to its optimum of 
+3 hexes. Where it can inflict 35 points a round on some soon to be 
+destroyed fool.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

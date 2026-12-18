@@ -1,0 +1,67 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/light.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_light_zip_20261218.zip
+TITLE: light.zip
+
+ZIP archive with 1 entries:
+  light.txt (20462 bytes)
+
+--- Preview: light.txt ---
+ORIG  NAME                            TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+3055  ALM-7D Fireball                 20    X E     289   917   193 3133840   220 11/17/0   64  9  9/2    8/2    5  7  10 SSRM2(50) MG(200)
+VR55  ALM-8D Fireball                 20    X E     497   956   0   3107440   220 11/17/0   69  9  10/2   8/2    6  8  10 2xML MG(200)
+VR55  ALM-9D Fireball                 20    X E     451   951   0   3135040   220 11/17/0   69  9  10/2   8/2    6  8  10 SSRM2(50) ML
+3060  C-SK1 Cossack                   20    X E     374   993   0   2362440   120 6/9/6     48  7  7/2    6/1    4  5  10 SRM6(15) ML 2xSL
+WOLF  FLE-14 Flea                     20            360   777   112 1633200   120 6/9/0     32  5  5/2    3/1    3  3  10 LL 2xSL FL*
+WOLF  FLE-15 Flea                     20            352   783   113 1633200   120 6/9/0     48  5  8/3    5/3    4  4  10 2xML FL 2xMG(200) 2xSL*
+3050  FLE-17 Flea                     20      E     371   834   114 1842000   120 6/9/0     48  5  8/3    5/3    4  4  10 2xMPL FL 2xSL* masc
+WOLF  HNT-151 Hornet                  20            429   883   123 1311700   100 5/8/5     64  8  8/4    8/2    6  6  10 ML SL LRM5(24)
+3050  HNT-171 Hornet                  20      E F   491   909   124 1473400   100 5/8/3     63  7  8/4    8/2    6  6  10 ML LRM5(48) () ams(12)
+3060  KBO-7A Kabuto                   20    X E     448   1088  0   2413040   140 7/11/0    69  9  9/3    8/2    6  8  10 2xSSRM4(25)
+VR25  LCT-1E Locust                   20            484   791   137 1685800   160 8/12/0    64  8  10/2   8/2    4  8  10 2xML 2xSL
+VR50  LCT-1L Locust                   20            364   772   138 1958800   160 8/12/0    64  8  10/2   8/2    4  8  10 ML 2xMG(200) tsm
+VR25  LCT-1M Locust                   20            382   758   139 1646800   160 8/12/0    16  3  2/1    2/1    1  1  10 ML 2xLRM5(24)
+VR25  LCT-1S Locust                   20            376   766   140 1622800   160 8/12/0    48  6  6/2    6/2    3  6  10 ML 2xSRM2(50)
+BOX   LCT-1V Locust                   20            356   752   141 1670800   160 8/12/0    64  8  10/2   8/2    4  8  10 ML 2xMG(200)
+VR50  LCT-3D Locust                   20      E F   377   789   142 1675600   160 8/12/0    45  7  6/2    5/1    4  5  10 2xLRM5(24)
+3050  LCT-3M Locust                   20      E F   464   855   143 1900000   160 8/12/0    54  7  7/2    6/2    4  7  10 ML 4xSL () ams(12)
+VR50  LCT-3S Locust                   20      E F   431   832   144 1687600   160 8/12/0    45  7  6/2    5/1    4  5  10 ML 2xSSRM2(50) ()
+VR25  LCT-3V Locust                   20            434   775   145 1658800   160 8/12/0    56  8  10/2   6/2    4  6  10 2xML 2xMG(100)
+3050  MCY-97 Mercury                  20        F   380   894   146 2082700   160 8/12/0    54  5  7/4    6/2    5  6  10 ML SL beagle masc
+3025  MCY-98 Mercury                  20            484   871   0   1580440   160 8/12/0    64  6  8/4    7/3    6  7  10 2xML 2xSL
+2750  MCY-99 Mercury                  20        F   471   881   147 1908040   160 8/12/0    54  5  7/4    6/2    5  6  10 2xML 2xSL masc
+VR25  STG-3G Stinger                  20            438   979   164 1773840   120 6/9/6     64  8  8/4    7/3    6  7  10 2xML
+BOX   STG-3R Stinger                  20            320   936   165 1704240   120 6/9/6     48  4  6/4    6/2    4  5  10 ML 2xMG(200)
+3050  STG-5M Stinger                  20      E     362   1017  166 1856040   120 6/9/6     56  6  8/4    8/2    4  5  10 ML FL ams(12)
+2750  THE-N Thorn                     20      E     484   906   167 1653120   120 6/9/0     72  9  8/4    6/4    6  8  10 2xML LRM5(24) ()
+3025  THE-S Thorn                     20            445   848   0   1558320   120 6/9/0     64  8  8/4    6/3    6  7  10 2xML LRM5(24)
+BOX   WSP-1A Wasp                     20            336   929   181 1704240   120 6/9/6     48  4  6/4    6/2    4  5  10 ML SRM2(50)
+VR25  WSP-1D Wasp                     20            327   928   182 1747920   120 6/9/6     48  4  6/4    6/2    4  5  10 ML 2xSL FL
+SSAB  WSP-1K Wasp                     20            330   922   183 1723920   120 6/9/6     56  5  7/4    7/2    5  6  10 ML MG(200)
+VR25  WSP-1L Wasp                     20            290   915   184 1735920   120 6/9/6     48  4  6/4    6/2    4  5  10 SRM4(25)
+VR50  WSP-1S Wasp                     20      E F   336   968   185 1836720   120 6/9/6     54  6  7/3    6/2    5  6  10 MPL 2xSL FL
+VR25  WSP-1W Wasp                     20            316   917   186 1744930   120 6/9/6     48  4  6/4    6/2    4  5  10 6xSL
+3050  WSP-3M Wasp                     20      E F   346   980   187 1839120   120 6/9/6     45  4  6/3    5/2    4  5  10 MPL SRM2(50) ()
+VR50  WSP-3W Wasp                     20        F   276   909   188 1768320   120 6/9/6     36  3  5/2    5/1    3  4  10 2xSPL 4xSL
+3025  COM-2D Commando                 25            432   1098  100 1937812   150 6/9/0     64  6  8/4    6/3    6  8  10 ML SRM6(15) SRM4(25)
+VR25  COM-3A Commando                 25            392   1103  101 1959688   150 6/9/0     48  4  6/4    4/3    4  6  10 ML 2xSRM6(15) FL
+3050  COM-5S Commando                 25      E F   504   1202  102 2131563   150 6/9/0     54  5  8/3    6/2    5  6  10 ML SRM6(30) SSRM2(50) () artemis
+SRCH  CPR-HD-002 Copperhead           25    X   F D 705   1859  0   3872115   150 6/9/2     80  9  12/6   9/3    6  9  12 MPL 3xML SL SRM4(25) SOS2
+3060  D9-G9 Duan Gong                 25    X E   D 729   1620  0   3344584   175 7/11/6    64  9  10/3   8/2    5  6  10 LRM10(12) 2xML
+3055  DRT-3S Dart                     25            360   998   194 2297813   225 9/14/0    56  6  7/3    7/3    5  5  10 3xSPL
+VR55  DRT-4S Dart                     25            579   1067  0   2273750   225 9/14/0    56  6  7/3    7/3    5  5  10 3xML
+VR55  DRT-6S Dart                     25        F   573   1052  0   2292500   225 9/14/0    80  8  10/4   8/3    8  10 10 2xML
+3060  EGL-1M Eagle                    25      E   D 718   1575  0   2219479   125 5/8/5     80  9  12/3   10/2   7  9  10 LL+ SL+ ams(12)
+3060  EGL-2M Eagle                    25      E   D 745   1615  0   2240416   125 5/8/5     80  9  12/3   10/2   7  9  10 LL+ ML+ tag
+SOL7  KT-P2 Koto                      25    X E F D 504   1376  0   3415729   200 8/12/0    80  8  12/4   10/2   6  10 10 LPL SL 2xMG(200) ()
+2750  MON-66 Mongoose                 25      E F   633   1199  148 2343542   200 8/12/0    89  9  12/4   10/2   8  12 10 3xML SL beagle
+3025  MON-67 Mongoose                 25            612   1105  0   1885729   200 8/12/0    88  9  12/3   10/2   8  12 10 3xML SL
+COMS  NXS1-A Nexus                    25      E F D 626   1469  0   2215958   175 8/12/5    36  4  6/2    3/2    3  4  10 2xMPL ML 2xSL ams(12)
+3058  NXS1-A Nexus                    25      E   D 626   1469  0   2215958   175 7/11/4    36  4  6/2    3/2    3  4  10 2xMPL ML 2xSL ams(12)
+DRAG  RTX1-O Raptor                   25  O X E   D 967   1847  0   4836589   175 7/11/0    56  6  8/2    7/2    5  6  10 2xLL+ 2xML+ SL+ <==CLAN TECH  c3s
+3058  RTX1-O Raptor-Primary           25  O X E   D 655   1507  0   3910448   175 7/11/0    56  6  8/2    7/2    5  6  10 2xML 2xSL 3xLRM5(24) 2xMG(100)
+3058  RTX1-OA Raptor-A                25  O X E   D 702   1512  0   3928775   175 7/11/0    56  6  8/2    7/2    5  6  10 2xLL 3xSL
+3058  RTX1-OB Raptor-B                25  O X E   D 533   1501  0   4010119   175 7/11/0    56  6  8/2    7/2    5  6  10 3xSRM6(30) SL
+3058  RTX1-OC Raptor-C                25  O X E   D 797   1584  0   4155385   175 7/11/0    56  6  8/2    7/2    5  6  12 6xML 2xSPL ams(12)
+3058  RTX1-OD Raptor-D                25  O X E   D 428   1763  0   4520385   175 7/11/0    56  6  8/2    7/2    5  6  10 3xSSRM2(50) 2xSL 2xMG(100) beagle c3s tag
+FMDC  RTX1-OE Raptor-E                25  O X E   D 517   1429  0   3820964   175 7/11/0    56  6

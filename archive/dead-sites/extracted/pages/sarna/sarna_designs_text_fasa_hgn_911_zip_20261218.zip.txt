@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hgn-911.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hgn_911_zip_20261218.zip
+TITLE: hgn-911.zip
+
+ZIP archive with 1 entries:
+  hgn-911.txt (2068 bytes)
+
+--- Preview: hgn-911.txt ---
+
+
+FOR THOSE PEOPLE THAT LIKE PURE DEATH MACHINES THEN THIS IS THE ONE FOR YOU.
+THIS BATTLEMECH IN ONE MISSION WAS CREDITED FOR THREE ASSULT MECH KILLS.
+THE ONLY REASON WHY IT RETREATED WAS THAT IN WAS OUT OF AMMO FOR IT GAUSS RIFLE
+AND LRM20, HOWEVER THERE IS NO WHY IT WILL RUN OUT OF AMMO NOW.
+
+Name: HGN-911 Highlander
+Tonnage: 90 tons
+IS: 9 tons
+
+Movement
+   Walking: 3
+   Running: 5
+   Jumping: 3
+
+Cockpit & Gyro: 6 tons
+
+Heat Sinks: 20 (double)
+
+Armor                272            17 tons
+
+                     I.S            A.V
+  Head                3              9
+  Centre Torso       27             40
+    Rear                            15
+  L/R Torso          19             28 
+    Rear                            10
+  L/R Arm            15             30
+  L/R Leg            19             36
+
+Weapons and Ammo
+
+Weapon              Loc             Crit            Mass (tons)
+
+Gauss Rifle          RA              7               15
+LRM-20               LT              5               10
+SRM-6                LA              2                3
+Medium Pulse L       RT              1                2
+Medium Pulse L       RT              1                2
+Anti-missle sys       H              1               0.5 
+Small Laser          LL              1               0.5
+Small Laser          RL              1               0.5
+Artemis IV FCS       LA              1                1
+Artemis IV FCS       LT              1                1
+CASE                 LA              1               0.5
+CASE                 LT              1               0.5
+CASE                 RA              1               0.5
+
+Ammo  
+
+Gauss Rifle Ammo    RA               1                1
+Gauss Rifle Ammo    RT               2                2
+LRM-20 (artemis)    LT               2                2
+SRM-6 (artemis)     LA               1                1
+Anti-Missle sys     CT               1                1
+
+
+May your screen never develop static and dodge all incoming fire
+
+Any comments would be nice and I can be reached at
+
+ bonk@morinda.it.ntu.edu.au
+
+

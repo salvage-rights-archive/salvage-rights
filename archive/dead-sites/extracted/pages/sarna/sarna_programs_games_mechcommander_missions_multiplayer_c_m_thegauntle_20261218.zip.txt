@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/c_m_thegauntlet_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_c_m_thegauntle_20261218.zip
+TITLE: c_m_thegauntlet_v1.zip
+
+ZIP archive with 2 entries:
+  Gauntlet.dpk (130433 bytes)
+  C_M_thegauntlet_v1.txt (583 bytes)
+
+--- Preview: C_M_thegauntlet_v1.txt ---
+Authors: Vector & FireBorn
+E-mail: reefer@manila-online.net
+Mission Title: The Gauntlet
+Mission Description: Campaign type multiplayer mission. 
+Planet: Cermak
+Multiplayer Mission
+Primary Mission objective: 
+
+Team 1:Capture Clan Silver Shrike headquarters
+       Destroy industrial complex
+       Destroy all enemies
+       Go to extraction point
+Team 2:Destroy all enemies
+
+Author comments: Team 1 does all the work, while team 2 sits and waits                  for team 1 to spoil the party. Hope you enjoy this and                  please E-mail comments if you can.

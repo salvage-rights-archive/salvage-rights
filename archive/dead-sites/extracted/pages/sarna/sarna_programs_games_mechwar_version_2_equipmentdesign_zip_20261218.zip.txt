@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_2/equipmentdesign.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_2_equipmentdesign_zip_20261218.zip
+TITLE: equipmentdesign.zip
+
+ZIP archive with 2 entries:
+  MechWar/EquipmentDesign/EquipmentDesign.exe (997376 bytes)
+  MechWar/EquipmentDesign/EquipmentDesign.doc (14848 bytes)

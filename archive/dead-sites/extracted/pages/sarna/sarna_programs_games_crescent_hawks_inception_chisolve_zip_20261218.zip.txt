@@ -1,0 +1,189 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/crescent_hawks_inception/chisolve.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_crescent_hawks_inception_chisolve_zip_20261218.zip
+TITLE: chisolve.zip
+
+ZIP archive with 1 entries:
+  chisolve.htm (24105 bytes)
+
+--- Preview: chisolve.htm ---
+<html>
+
+<head>
+<meta http-equiv="Content-Type"
+content="text/html; charset=iso-8859-1">
+<meta name="description"
+content="BattleTech: Wars in the Inner Sphere - Home of MechList and more.">
+<meta name="keywords"
+content="miyamoto musashi battle tech battletech clausewitz lenin mao george silver lethe sun tzu machiavelli niccolo mclaine fasa mech campaign">
+<meta name="Author" content="Matt McLaine / LETHE">
+<meta name="GENERATOR" content="Microsoft FrontPage Express 2.0">
+<title>Crescent Hawk's Inception Walkthrough</title>
+</head>
+
+<body onUnload="spawntopfivewindow();" 
+ bgcolor="#000000" text="#FFFFFF" link="#00FFFF"
+vlink="#FF8040" alink="#FF0000">
+<script language="Javascript" src="http://www.fortunecity.com/js/adscript.global.new.js">
+</script>
+
+<script language="Javascript">
+<!-- hide
+
+FCLocale = 'unknown';
+
+DefineDefaultVars();
+
+var FCAdTagTarget = 'game_play-pc';
+var FCResultsURL = 'English/Game_Play/PC/';
+var FCLanguage = 'en';
+
+DisplayFCAdBanner();
+
+// -->
+</script>
+
+
+<script language="Javascript" src="http://www.fortunecity.com/js/fctrack.js">
+</script>
+
+
+
+
+
+
+<p align="center"><a name="top"></a><font color="#FFFF00"><em>Wars
+in the Inner Sphere:</em></font></p>
+
+<h2 align="center"><font color="#FF0000">Crescent Hawk's
+Inception Walkthrough</font></h2>
+
+<p align="center"><a href="to%20upload/index.htm">Return to Main
+Menu</a> - <a href="chi.htm">Return to Crescent Hawk's Inception</a></p>
+
+<p align="center">Pictures: <a href="chi-map.gif">Map of Pacifica</a>
+- <a href="chicode1.gif">Copy Protection Codes</a> - <a
+href="chicode2.gif">Map Room Planets</a> - <a
+href="http://www.geocities.com/timessquare/dome/6058/cachemap.gif">Cache
+Map</a></p>
+
+<p><i>Sourced from a BBS a long, long time ago with a few
+corrections and additons (plus a complete map of Pacifica) from
+Rocqueforte O'Leary and Matt McLaine. Map Room picture by
+Anonymous, Copy Protection picture by Matt McLaine. P</i><em>ortions
+by Joshua Mandel and Andy Backer. Cache Map by Jonathan Schattke.</em></p>
+
+<p>As the game begins, you find yourself in the Pacifica Training
+School, and your only immediate objective is to complete the
+training necessary to graduate as a Mech Warrior in the Lyran
+Commonwealth Armed Forces. Explore the area. You start out
+opposite the Citadel, where you should meet Katrina, and take
+gunnery classes. Next door is Comstar, where the stock market can
+be played. To your far left you will find your barracks.
+Southeast of the barracks is the entrance to the Mech training
+center. Other buildings you can enter are a Weapons shop, an
+Armor shop, a Lounge, and a Mechit-Lube.</p>
+
+<p>Most of the time, when entering a lounge or other building and
+attempting to talk with somebody, nobody will be interested in
+talking to you. In order to increase your opportunities, hang
+around outside a building. When you see somebody enter the
+building, follow them inside, and immediately try to talk. You'll
+usually get a response, though this rarely leads to finding a new
+party member; it's merely a diversion.</p>
+
+<p><font color="#00FF00"><b>MONEY</b></font><b><br>
+</b>Probably the biggest factor in the whole game is money. No
+money, no skill, no mech, no chance. The more cash the better
+equipped you'll be for combat. Every five minutes or so your
+account is boosted by fifteen credits as ma and pa robot decide
+it's time to give some more of your allowance. Don't hang
+around!! Initially invest in a low risk account and then move
+onto the intermediate one. Do this for a few hours and you'll be
+counting the wads, around 350,000 of 'em.</p>
+
+<p><font color="#00FF00"><b>RECOMMENDED STOCKS</b></font><b><br>
+</b>Only two stocks are worth your while:</p>
+
+<p>NASHAN DIVERSIFIED (NasDiv)<br>
+BAKER PHARMACEUTICALS (BakPhar)</p>
+
+<p>NasDiv is a steady performer, so if you do nothing but put all
+your credits in this stock, you should amass quite a fortune by
+the end of the game. BakPhar is a speculative stock that will
+make you rich in a short time if your timing is right. One
+strategy is to put most of your credits in NasDiv and a few in
+BakPhar. Save regularly and check the market often. When BakPhar
+starts going up, put all your credits in it, and usually your
+money doubles and doubles again. It is essential to save your
+game whenever you get ahead, though, for BakPhar's value can drop
+to zero in no time! DEFIANCE INDUSTRIES OF HESPERUS (DefHes) is a
+steady riser, good for safe long-term investment, but not a
+money-maker.</p>
+
+<p><font color="#00FF00"><b>EXPLORING THE COMPOUND</b></font><b><br>
+</b>After investing, leave Comstar and go and do something
+(explore, rest, visit the weapons shop, take a training
+lesson...), returning frequently to assess your holdings. It
+takes a fairly long time to earn enough credits to buy a serious
+weapon and good armour, not to mention the money you will need
+for training, so you may have to wander about the compound
+pointlessly, waiting for your stocks to go up (alternatively, you
+could just load the game up and leave it running whilst you go do
+something else for a few hours. By the time you get back, you
+should have a small fortune in C-bills).</p>
+
+<p><font color="#00FF00"><b>TRAINING SCHOOL</b></font><b><br>
+</b>Your main goal is to learn how to operate the Mechs at the
+Training Centre. This will take at least six lessons, between
+which you can explore the surrounding compound. The game requires
+time to pass between lessons. </p>
+
+<p>You'll not get far without training, and the first thing you
+need to know is how to defend yourself. The important basics to
+learn are rifle and machine gun, as these are the only weapon
+skills you'll find yourself needing.</p>
+
+<p>Stop off at the mechit-lube and take up an apprenticeship. I
+know it's expensive, but it enables you to patch up a battlefield
+mech, and take it in for a full repair and slap another member of
+your party inside.</p>
+
+<p>When it comes to combat training, try to move around as much
+as possible and overheat as little as possible, and aim for speed
+on all the missions as this contributes to your overall mech
+skill.</p>
+
+<p>Medical skill is a worthwhile venture; it'll make sure you
+stay in the game longer. </p>
+
+<p><font color="#FFFF00"><em>Note that if you proceed directly to
+the northern towns after leaving the Compound and Starport, you
+can meet the Doctor you'll need, and unless you failed to escape
+the Training Ground with a mech, you'll never need a doctor
+anyway, nor will you need weapon skills. Why? If you invest
+wisely and wait until your stocks shoot up to sell, you can
+afford a personal SRM launcher - the best anti-personnel weapon
+in the game, it kills anybody in 1 shot, even with no skill by
+the user. Jason will only use it once, escaping the Kurita
+Inaugural Hall in Starport.. Rex, and later your Tech, will have
+Good or better Tech skills, so you can likely skip getting these
+for Jason as well.</em></font></p>
+
+<p><font color="#00FF00"><b>WEAPONRY</b></font><b><br>
+</b>Start off with a machine gun. It takes quite a few hits to
+kill a human and has no effect on mechs whatsoever but, it's
+relatively cheap. Later on try to get hold of a Laser Weapon, but
+I recommend the SRM over all. One shot disposes of any human in
+the game will certainly damage a mech. Whatever you do, don't
+hang around taking on a twenty ton mech with a hand held SRM - it
+just doesn't work (&quot;Jason had been squashed underfoot. Game
+Over.&quot;). Equip yourself with a forty point armour, it
+normally prevents any damage to the person in a typical combat
+round (from other humans).</p>
+
+<p>The SRM never runs out of ammunition and rarely misses, so
+it's advisable to stay around until you can afford one......BUT -
+you CAN get by with less firepower. Weapon shops are everywhere
+throughout Pacifica, and you can also salvage weapons after
+combat. Bu

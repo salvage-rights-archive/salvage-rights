@@ -1,0 +1,124 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/starsiege_tribes/hvmechwarrior-v12.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_starsiege_tribes_hvmechwarrior_v12_zip_20261218.zip
+TITLE: hvmechwarrior-v12.zip
+
+ZIP archive with 2 entries:
+  admin.cs (24507 bytes)
+  hvMechWarrior-v12 Install.txt (4877 bytes)
+
+--- Preview: hvMechWarrior-v12 Install.txt ---
+	hvMechWarrior-v1 mod
+		by
+  hvPALANTIRION and hvHelplessTarget                   dated: 12/8/99
+---------------------------------------------------------------------
+Disclaimer
+----------
+- It is my intention, as co-designer of the hvMechWarrior mod, not to 
+interfere with any of the Mechwarrior products produced by Activision, 
+FASA or Microprose, but, rather, to give their efforts a new market 
+through Tribes. It is my hope that the hvMechWarrior mod will bring a 
+new combat experience to players of Tribes and that this experience 
+will increase interest in the Mechwarrior series of PC games as well 
+as the Battletech RPG.  
+
+Mission Statement
+-----------------
+- The hvMechWarrior mod was designed to bring the atmosphere and 
+heavy-combat philosophy of Mechwarrior to Tribes. I love the fast paced 
+action of Tribes, and I love the strategic aspects of Mechwarrior. 
+Thus, I felt that an integration of the two would produce an ideal 
+combat experience. I am not attempting to replicate the Mechwarrior PC 
+game, but to produce a new style of combat for Tribes, that requires 
+more strategic thought than Base, without sacrificing speedy gameplay. 
+
+----------------------------------------------------------------------
+New items with hvMechWarrior-v12
+---------------------------------
+- Vote to Admin players is disabled.
+- Vote to enter FFA and Tournament modes is disabled.
+- in-game Admin ability to reset server defaults is disabled.
+
+----------------------------------------------------------------------
+To host with hvMechWarrior-v12
+-------------------------------
+1)create a new directory in Tribes/ called /hvMechWarrior-v12
+	a)should read "Tribes/hvMechWarrior-v1" in explorer
+
+	note: the folder MUST be named "hvMechWarrior-v12" for the mod 
+to work properly.
+
+2)unzip the hvMechWarrior-v1 scripts.vol file in this directory
+
+3)add the hvMechWarrior-v12 admin.cs file to this directory
+
+4)go to your Tribes shortcut 
+	a)select properties
+	b)on the line "target" add " -mod hvMechWarrior-v12"
+	c)should read "Tribes.exe -mod hvMechWarrior-v12"
+
+5)to run a dedicated server
+	a)add " -dedicated" after the mod 
+	b)should read "Tribes.exe -mod hvMechWarrior-v12 -dedicated"
+
+6)run the game
+
+7)to switch back to Base Tribes, remove the -mod line from the 
+shortcut (step 4)
+
+
+----------------------------------------------------------------------
+Credits
+-------
+  The hvMechWarrior mod would not have been possible without the 
+contributions of the following:
+
+
+- IX_Savage: Whose scripting brilliance allowed me to learn the OnFire 
+function as well as the peculiarities of designing guided missiles. His 
+code also helped me with the SpawnProjectile function.
+
+- hvHelplessTarget: Whose efforts in co-designing this mod allowed me to 
+learn time delay and loop structures in Tribes. You can see examples of 
+these in the Auto Cannon and LRM weapons, among others. He is also 
+responsible for a great deal of miscelaneous feedback that has 
+dramatically increased the hvMechwarrior's playability.
+
+- [HvC]NaTeDoGG: It was his Client::TakeControl function that has allowed 
+the use of both Command Stations and the C3 Computer. He taught me the 
+technique of weapon addition, that allowed me to add differentiating 
+items to the Mechs. He is also solely responsible for the ArrowIV's 
+"player-pilot" guidance, a truely ingenious piece of coding that everyone 
+should take a look at in his HaVoC-v1.5 mod. Speaking of which, there are 
+some other items in the HaVoC mod that are truely astounding, but you'll 
+have to wait until it's release to see them :)  (Follow the link above to 
+view his great site) He has also helped me with the upcoming multiple 
+grenade and multiple mine selection functions.
+
+- The makers of the original Battletech comic book and model series, who 
+inspired this whole "mechanized warfare" genra.
+
+- The makers of the Macross, the Movie and Robotech, the television show, 
+who brought the concept of Japanese animation to America.
+
+- FASA Corporation: Who developed the Battletech RPG, based on the 
+forementioned comic book and TV series.
+
+- Activision: Who managed to turn a great RPG into a great series of video 
+games with Mechwarrior, Mechwarrior2, and Mechwarrior2, Mercenaries.
+
+- MicroProse: Who is responsible for keeping the flame alive with 
+Mechwarrior3.
+
+- All those guys who helped me beta-test hvMechWarrior. Thanks a bunch :)
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown

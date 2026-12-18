@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/assaultc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_assaultc_zip_20261218.zip
+TITLE: assaultc.zip
+
+ZIP archive with 1 entries:
+  assaultc.txt (10387 bytes)
+
+--- Preview: assaultc.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+2L60  Canis                   Canis                   80    X E   D 2223  0     0   15796800  240 3/5/3     240 9  37/12  23/10  25 33 16 2xUAC10(40) 4xLL+
+OM50  Gargoyle-A              Man O'War-A             80  O X   F D 2166  5832  770 26080501  400 5/8/0     211 9  30/10  24/10  23 24 16 2xPPC+ LPL MPL ML+ SL+
+OM50  Gargoyle-B              Man O'War-B             80  O X   F D 1631  5566  771 25747500  400 5/8/0     211 9  30/10  24/10  23 24 16 GR(16) LRM10(12) SRM4(25) artemis
+OM50  Gargoyle-C              Man O'War-C             80  O X   F D 1969  5768  772 26439600  400 5/8/0     211 9  30/10  24/10  23 24 16 UAC20(10) 6xML+ apod apod apod
+OM60  Gargoyle-H              Man O'War-H             80  O X   F D 1821  0     0   26477399  400 5/8/0     211 9  30/10  24/10  23 24 16 HLL 2xML+ LRM10(12) UAC10(20)
+OM50  Gargoyle-Primary        Man O'War-Primary       80  O X   F D 1342  5300  769 25767750  400 5/8/0     211 9  30/10  24/10  23 24 16 2xLB5(40) 2xSRM6(30) SL+
+WCLN  Naga-A                  Naga-A                  80  O X E   D 1344  4731  801 26758313  400 5/8/0     144 9  17/10  15/9   14 16 12 2xARROW(25) 2xML+ SL+
+WCLN  Naga-B                  Naga-B                  80  O X E   D 1379  4752  802 26938313  400 5/8/0     144 9  17/10  15/9   14 16 12 2xARROW(20) 3xML+ SL+
+WCLN  Naga-C                  Naga-C                  80  O X E   D 1252  4701  803 26603625  400 5/8/0     144 9  17/10  15/9   14 16 12 2xARROW(20) SRM6(15) 2xSL+
+WCLN  Naga-D                  Naga-D                  80  O X E   D 1287  4714  804 26713313  400 5/8/0     144 9  17/10  15/9   14 16 12 2xARROW(20) SRM4(25) ML+ SL+
+WCLN  Naga-Primary            Naga-Primary            80  O X E   D 1268  4671  800 26448938  400 5/8/0     144 9  17/10  15/9   14 16 12 2xARROW(30) 3xSL+
+2L55  Phoenix Hawk IIC        Phoenix Hawk IIC        80    X E F D 1996  5231  797 21638040  400 5/8/5     211 9  27/15  20/10  20 30 10 2xUAC10(60) MG(100)
+TUK   VTR-9B(C) Victor        VTR-9B(C) Victor        80            1848  4165  781 8344921   320 4/6/4     184 9  30/15  20/10  15 20 15 GR(24) 2xML+ SSRM4(25)
+2L55  Warhammer IIC           Warhammer IIC           80      E F D 2159  6411  798 9264000   320 4/6/0     230 9  30/15  24/10  24 30 20 2xPPC+ 5xMPL SRM6(15)
+FMCC  Blood Kite              Blood Kite              85      E   D 2484  6881  0   9691225   255 3/5/3     240 9  39/12  27/9   24 30 21 3xLL+ 3xLRM15(48) 3xSRM4(25)
+2L55  Marauder IIC            Marauder IIC            85      E F D 2217  6922  799 10043496  340 4/6/0     221 9  30/12  26/8   24 27 21 3xPPC+ 2xMPL 4xSL+
+FMWC  Savage Coyote-A         Savage Coyote-A         85  O X     D 2099  0     0   9288110   255 3/5/3     240 9  34/15  26/10  25 30 14 GR(16) LL+ 3xMPL 3xATM6(60) ams(24)
+FMWC  Savage Coyote-B         Savage Coyote-B         85  O X     D 2153  0     0   8747910   255 3/5/0     240 9  34/15  26/10  25 30 20 LPL 2xLL+ UAC5(20) 6xSPL 4xATM3(120)
+FMWC  Savage Coyote-Primary   Savage Coyote-Primary   85  O X     D 0     0     0   0         255 3/5/0     240 9  34/15  26/10  25 30 17 LB10(20) PPC+ 3xML+ 2xSL+ 2xATM12(30)
+2L60  Thunder Stallion        Thunder Stallion        85  Q       D 2099  0     0   9288110   255 3/5/0     279 9  34/20  20/16  36 36 14 LB20(10) 4xLRM15(64)
+2L60  Thunder Stallion 2      Thunder Stallion 2      85  Q       D 2153  0     0   8747910   255 3/5/0     279 9  34/20  20/16  36 36 16 2xLPL 4xLRM15(64)
+OM50  Warhawk-A               Masakari-A              85  O X   F D 2167  6829  701 25490495  340 4/6/0     259 9  42/10  26/10  28 35 20 2xLL+ LB10(20) LRM15(8) SSRM6(15) tarcomp
+OM50  Warhawk-B               Masakari-B              85  O X   F D 2063  6717  702 25340183  340 4/6/0     259 9  42/10  26/10  28 35 20 GR(16) 3xML+ 2xSRM6(75) NARC(6) tarcomp
+OM50  Warhawk-C               Masakari-C              85  O X   F D 2522  7493  703 25377182  340 4/6/0     259 9  42/10  26/10  28 35 22 2xPPC+ 2xLPL FL tarcomp
+OM60  Warhawk-H               Masakari-H              85  O X   F D 2185  0     0   25662199  340 4/6/0     259 9  42/10  26/10  28 35 25 2xHLL 2xLPL LRM10(12) tarcomp
+OM50  Warhawk-Primary         Masakari-Primary        85  O X   F D 2632  7107  700 25867432  340 4/6/0     259 9  42/10  26/10  28 35 20 4xPPC+ LRM10(12) tarcomp
+OM60  Blood Asp-A             Blood Asp-A             90  O X E   D 2901  0     0   0         360 4/6/3     256 9  40/13  24/11  28 34 25 2xPPC+ 2xHLL tarcomp ecm
+OM60  Blood Asp-B             Blood Asp-B             90  O X E   D 2662  0     0   0         360 4/6/0     256 9  40/13  24/11  28 34 16 GR(24) 2xLRM20(24) 4xMPL artemis ecm
+OM60  Blood Asp-C             Blood Asp-C             90  O X E   D 1969  0     0   0         360 4/6/0     256 9  40/13  24/11  28 34 14 LB20(10) 2xUAC10(40) LL+
+OM60  Blood Asp-D             Blood Asp-D             90  O X E   D 1977  0     0   0         360 4/6/0     256 9  40/13  24/11  28 34 16 GR(16) 3xUAC2(45) 2xLL+ 2xHML
+OM60  Blood Asp-Primary       Blood Asp-Primary       90  O X E   D 2295  0     0   0         360 4/6/0     256 9  40/13  24/11  28 34 18 2xGR(16) 4xHML 2xMPL SSRM6(15)
+2L60  Highlander IIC          Highlander IIC          90        F D 2827  0     0   9863280   270 3/5/3     278 9  40/17  28/10  30 38 12 GR(24) LRM20(24) 2xSSRM6(15) 3xMPL artemis
+BLTH  Kingfisher-A            Kingfisher-A            90  O   E F D 2047  6232  705 10106632  360 4/6/0     278 9  44/13  28/10  30 38 17 PPC+ LB10(20) SRM6(15) MPL ML+ SL+
+BLTH  Kingfisher-B            Kingfisher-B            90  O   E F D 2057  6444  706 10525132  360 4/6/0     278 9  44/13  28/10  30 38 17 UAC20(10) LL+ 4xML+ SL+ ams(24)
+BLTH  Kingfisher-C            Kingfisher-C            90  O   E F D 2391  7604  707 10115125  360 4/6/0     278 9  44/13  28/10  30 38 25 2xPPC+ 4xML+
+BLTH  Kingfisher-D            Kingfisher-D            90  O   E F D 1966  6429  708 10052913  360 4/6/0     278 9  44/13  28/10  30 38 17 UAC10(20) 3xLL+
+BLTH  Kingfisher-Primary      Kingfisher-Primary      90  O   E F D 2103  6552  704 9618170   360 4/6/0     278 9  44/13  28/10  30 38 17 2xLPL 2xMPL SL+ LRM10(12) SSRM6(15)
+INVC  Supernova               Supernova               90          D 2508  8566  0   7526660   270 3/5/3     232 9  33/10  26/8   26 30 26 6xLL+
+OM50  Executioner-A           Gladiator-A             95  O X   F D 2761  8003  774 37137416  380 4/6/4     259 9  37/9   20/10  32 40 19 3xLPL 4xML+ 2xMG(200) masc
+OM50  Executioner-B           Gladiator-B             95  O X   F D 2811  7923  775 37290978  380 4/6/4     259 9  37/9   20/10  32 40 19 UAC20(15) PPC+ 2xSL+ ams(24) masc
+OM50  Executioner-C           Gladiator-C             95  O X   F D 2531  7402  776 37298291  380 4/6/4     259 9  37/9   20/10  32 40 16 UAC20(15) LRM20(18) SL+ tarcomp masc
+OM50  Executioner-D           Gladiator-D             95  O X   F D 2384  7944  777 36671853  380 4/6/4     259 9  37/9   20/10  32 40 19 LPL 3xMPL 5xSPL SRM6(45) SRM6 FL masc
+OM60  Executioner-H           Gladiator-H             95  O X   F D 2500  0     0   36318791  380 4/6/4     259 9  37/9   20/10  32 40 16 UAC20(20) HLL 2xML+ FL masc
+OM50  Executioner-Primary     Gladiator-Primary       95  O X   F D 2586  7943  773 36696228  380 4/6/4     259 9  37/9   20/10  32 40 19 GR(16) 2xLL+ MG(200) masc
+OM58  Turkina-A               Turkina-A               95  O X     D 2812  6670  0   25573344  285 3/5/3     288 9  45/10  30/10  32 40 15 GR(32) GR 2xLRM20(24)
+OM58  Turkina-B               Turkina-B               95  O X     D 3043  8779  0   25507219  285 3/5/3     288 9  45/10  30/10  32 40 25 2xLPL 2xMPL 2xLL+ 2xML+ tarcomp
+OM58  Turkina-C               Turkina-C               95  O X     D 2464  7756  0   26036219  285 3/5/3     288 9  45/10  30/10  32 40 17 LB20(20) SSRM6(15) 2xLPL 2xMPL 2xFL 2xMG(100) apod apod beagle
+OM58  Turkina-Primary        

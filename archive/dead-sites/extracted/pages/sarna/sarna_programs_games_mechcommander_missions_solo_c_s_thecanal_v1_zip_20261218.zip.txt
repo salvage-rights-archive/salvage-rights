@@ -1,0 +1,26 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_thecanal_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_thecanal_v1_zip_20261218.zip
+TITLE: c_s_thecanal_v1.zip
+
+ZIP archive with 2 entries:
+  THECANAL.dpk (189597 bytes)
+  README.txt (394 bytes)
+
+--- Preview: README.txt ---
+Author:XEN0CIDER
+omegabeast@hotmail.com
+THECANAL
+You must cross a heavily defended canal
+Planet Cermak
+Solo Mission
+Primary Objective: Destroy all enemies, destroy 3 MOGs, destroy 6 fighters
+Small Artillery: 4
+Sensor Probe: 2
+Time limit: 0:00
+Camera Drones: 1
+Large Artillery: 0
+Resource points: 800k
+Drop weight: 760
+Tech: Clan
+Author's Comments: Hard, but the best can beat it.

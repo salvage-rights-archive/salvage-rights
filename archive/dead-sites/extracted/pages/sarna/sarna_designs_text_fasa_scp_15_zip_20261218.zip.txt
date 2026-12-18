@@ -1,0 +1,61 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/scp-15.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_scp_15_zip_20261218.zip
+TITLE: scp-15.zip
+
+ZIP archive with 1 entries:
+  scp-15.txt (1153 bytes)
+
+--- Preview: scp-15.txt ---
+_____SCP-15___________________________SCORPION__________________________
+
+
+
+TONNAGE:							55
+
+INTERNAL STRUCTURE:						 5.5
+
+ENGINE:				330 XL				12.25
+
+	WALKING MP:	6(12)
+	RUNNING MP:	9(12)
+	JUMPING MP:	6
+
+HEAT SINKS:			13(26)				 3.0
+
+GYRO:								 4.0
+		
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			166				10.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		18		26/10
+	Rt/Lt TORSO		13		20/6
+	Rt/Lt FRONT LEGS	13		22
+	Rt/Lt REAR LEGS		13		22
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RT		2		 5.0
+ER Large Laser			LT		2		 5.0
+Small Laser			 H		1		 0.5
+MASC				LT		3		 3.0
+Jump Jet			RFL		1		 0.5
+Jump Jet			LFL		1		 0.5
+Jump Jet			RRL		1		 0.5
+Jump Jet			LRL		1		 0.5
+Jump Jets			CT		2		 1.0
+
+
+	The Scorpion, like all of its 4-legged brethren suffer from the 
+unfortunate inability to use most of the newer tech very effectively 
+because of the loss of the arm critical slots.  However by using the XL 
+engine, I have managed to save enough tonage for 2 ER Larges and the heat 
+sinks to cool them.  Generally speaking a fairly nice package.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

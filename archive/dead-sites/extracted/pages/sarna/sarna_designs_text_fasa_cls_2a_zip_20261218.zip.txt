@@ -1,0 +1,96 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cls-2a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cls_2a_zip_20261218.zip
+TITLE: cls-2a.zip
+
+ZIP archive with 1 entries:
+  cls-2a.txt (3985 bytes)
+
+--- Preview: cls-2a.txt ---
+
+CLS-2A Colossus
+75 Tons
+Manufacturer:  Vengeance Weapon Works (Prelengar)
+Internal Structure:       Endo-Steel        4.0
+Engine:                   300XL             9.5
+     Walking:             4
+     Running:             6
+     Jumping:             4
+Heat Sinks:               (Double)         13(26)
+Gyro:                                       3.0
+Cockpit:	                                   3.0
+Armor Factor:            216               13.5
+
+                   Internal           Armor
+Head	                  3                 9
+Center Torso          23                46/12
+Right/Left Torso      16                30/10
+Right Arm             12                17
+Left Arm              12                18
+Right/Left            16                17
+
+Weapons and Ammo:     Location     Critical      Tons
+ER PPC                 LA              3           7
+AC/5 Ultra             RA              5           9
+Medium Laser           H               1           1
+SRM 4                  LT              1           2
+Artemis IV SRM         LT              1           1
+SRM Ammo(15)           LT              1           1
+AC/5 Ammo              LT              1           1
+LRM 20                 RT              5          10
+LRM 20 Ammo (9)        LT              2           1.5
+CASE                   LT              1           0.5
+Artemis IV LRM         RT              1           1
+Jump Jet               RL              2           2
+Jump Jet               LL              2           2
+
+
+    The Colossus is the product of Vengeance Weapons Works on 
+Prelengar, an obscure Periphery world just outside the Outworlds 
+Alliance.  The 'mech is used primarily by the Sword of Vengeance, 
+a pirate/mercenary group, which controlls the planet.  So far, it 
+has never been on the losing side of a battle, though admittedly 
+several have been indecesive.  Designed as a multi-role 'mech, it 
+is capable of a variety of different missions, often operating 
+alone, or as part of a lance which is operating alone.  It has 
+proved fairly successful in both the role of long range fire 
+support, and in close in combat, with a variety of different 
+opponents, including assault 'mechs, LAMs, tanks, infantry, and 
+even artillery. 
+ 
+VARIANTS:
+    The CLS-1A is the only model ever captured by an Inner Sphere 
+force, and so that is what these stats are based.  Four were 
+found, abandoned but nominally functional, in a supply depot on an 
+unnamed periphery world.  Two of these were of the configuration 
+listed above, one had a standard PPC instead of an extended range 
+model, and the other a heavy pulse laser.  All of these designs, 
+including the design shown here, are actually late prototype 
+models,  code named "Bill", which did not incorporate many of the 
+changes made in the final production model.  
+
+(In other words, we use rules and technology far different from 
+the standard BattleTech* rules.  Since this is my favorite 'mech, 
+I have "downgraded" it in order to make it useful to those of you 
+who do not use our system.  If you are interested in learning more 
+about this system,  tenatively named "BattleGround 3000", e-mail  
+me (stewarpj@bigvax.alfred.edu), and I will do my best to provide 
+you with information regarding our system, and, if you wish, the 
+original design of this 'mech and others.)
+
+Look for more "translated" 'mechs from me, or maybe really old 
+ones not requiring translation, in the near future.  Maybe.  Feel 
+free to mail me any comments or suggestions...I just whipped this 
+version off mighty quick, so I'll be the first to admit its 
+probably not perfect.  If you see any flaws, or have any ideas on 
+how to improve it, drop me a line...my e-mail address is, once 
+again:.... 
+....................(stewarpj@bigvax.alfred.edu)..................
+..
+
+"One Fish, Two Fish, Red Fish, Blue Fish!"
+                      --Dr. Seuss...may his memory live forever...
+
+------Philip Stewart--------Alfred University-------Alfred, NY----
+
+

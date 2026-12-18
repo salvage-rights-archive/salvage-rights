@@ -1,0 +1,110 @@
+SOURCE: https://www.sarna.net/files/download/data/random_unit_tables/random_mech_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_random_unit_tables_random_mech_tables_zip_20261218.zip
+TITLE: random_mech_tables.zip
+
+ZIP archive with 1 entries:
+  random_mech_tables.txt (5737 bytes)
+
+--- Preview: random_mech_tables.txt ---
+From: dlow@physics.adelaide.edu.au (David J Low)
+Newsgroups: rec.games.mecha
+Subject: Random Mech Tables...
+Date: 1 Nov 93 09:12:05 GMT
+
+Here is a set of tables that we've been using locally for a campaign-style
+BattleTech league.  Actually, the only Houses currently in play are Steiner
+and Kurita, but the rest will hopefully be in play soon.  The tables are set
+up for a d60 roll - that is, {[d6 - 1]*10 + d10}.  The last five results are
+"specials", different from the run-of-the-mill other results.  
+
+Also, note that a little fiddling has gone into the tables for the sake of
+play balance.  They are very close to, but not exactly, the "actual" House
+distributions, as gleaned from TR3025, MWII, and the house books.
+
+The variants listed are the standard ones - we allow players to take either
+the standard, or their own House variant (so Steiner can take BNC-3S rather
+than -3E, etc...).  You could also allow a smallish (say 20%) chance of the
+'Mech being ANY desired variant.
+
+If there is any interest, I'll circulate the character generation and Mech 
+selection rules that prompted the compilation of these tables.
+
+     Enjoy!
+
+	 David.
+
+
+               Random Mech Selection Tables, By House (3025)
+               =============================================
+***
+Compiled by David J. Low, 1993
+***
+
+                   STEINER                                KURITA
+ ROLL  Light   Medium    Heavy   Assault     Light   Medium    Heavy   Assault
+ 1-10  COM-2D  PXH-1     CRD-3R  ZEU-6S      PNT-9R  SHD-2H    DRG-1N  VTR-9B
+11-19  LCT-1V  TBT-5N    TDR-5S  VTR-9B      JR7-D   HBK-4G    MAD-3R  BLR-1G
+20-27  WSP-1A  WTH-1     ARC-2R  STK-3F      WSP-1A  WTH-1     QKD-4G  STK-3F
+28-34  STG-3R  HCT-3F    WHM-6R  AWS-8Q      JVN-10N TBT-5N    CRD-3R  CGR-1A1
+35-40  UM-R60  GRF-1N    RFL-3N  BLR-3G      LCT-1V  PXH-1     WHM-6R  CP10-Z
+41-45  SDR-5V  SHD-2H    MAD-3R  AS7-D       SDR-5V  WVR-6R    ARC-2R  AWS-8Q
+46-49  FS9-H   WVR-6R    GHR-5H  BNC-3E      STG-1A  GRF-1N    RFL-3N  AS7-D
+50-52  WLF-1   HBK-4G    QKD-4G  GOL-1H      UM-R60  CN9-A     GHP-5H  BNC-3E
+53-54  JVN-10N DV-6M     OSR-2C  CP10-Z      FS9-H   DV-6M     TDR-5S  CGR-SB
+  55   VLK-QA  ASN-21    JM6-S   CGR-1A1     OTT-7J  VL-2T     ON1-K   GOL-1H
+  56   JR7-D   CN9-A     ON1-K   MAD-4A      COM-2D  SCP-1N    OSR-2C  MAD-4A
+  57   OTT-7J  ENF-4R    CPLT-C1 LGB-OW      FLE-4   HCT-3F    OTL-4D  LGB-OW
+  58   HNT-151 VL-2T     OTL-4D  KGC-000     FLE-15  ASN-21    DRG-1G  KGC-000
+  59   FLC-4N  CLNT-2-3T STK-4P  IMP-2E      FFL-4A  CDA-2A    CPLT-C1 IMP-2E
+  60   FLE-4   CDA-2A    STK-4N  ANH-1A      RVN-1X  CLNT-2-3T STK-4N  ANH-1A
+
+                    DAVION                                MARIK
+ ROLL  Light   Medium    Heavy   Assault     Light   Medium    Heavy   Assault
+ 1-10  VLK-QA  ENF-4R    RFL-3N  AWS-8Q      LCT-1V  HER-2S    ON1-K   BLR-3G
+11-19  LCT-1V  DV-6M     MAD-3R  VTR-9B      WSP-1A  PXH-1     GHR-5H  STK-3F
+20-27  STG-3R  PXH-1     ARC-2R  STK-3F      STG-3R  WVR-6R    RFL-3N  CP10-Z
+28-34  WSP-1A  CLNT-2-3T TDR-5S  BLR-3G      SDR-5V  HBK-4G    CRD-3R  AWS-8Q
+35-40  UM-R60  SHD-2H    CRD-3R  AS7-D       FS9-H   SHD-2H    ARC-2R  AS7-D
+41-45  FS9-H   WTH-1     WHM-6R  CP10-Z      JVN-10N DV-6M     TDR-5S  VTR-9B
+46-49  SDR-5V  WVR-6R    JM6-S   MAD-4A      UM-R60  GRF-1N    WHM-6R  BNC-3E
+50-52  COM-2D  GRF-1N    OTL-4D  ZEU-6S      JR7-D   CDA-2A    MAD-3R  ZEU-6S
+53-54  JVN-10N BJ-1      OSR-2C  BNC-3E      COM-2D  WTH-1     QKD-4G  CGR-1A1
+  55   JR7-D   HBK-4G    GHR-5H  CGR-1A1     PNT-9R  CN9-A     CPLT-C1 GOL-1H
+  56   OTT-7J  CN9-A     CPLT-C1 GOL-1H      OTT-7J  VL-2T     OSR-2C  MAD-4A
+  57   WLF-1   CDA-2A    QKD-4G  LGB-OW      FLE-4   TBT-5N    OTL-4D  LGB-OW
+  58   HNT-151 HCT-3F    ON1-K   KGC-000     FLE-15  ASN-21    JM6-S   KGC-000
+  59   FFL-4A  ASN-21    STK-4N  IMP-2E      FFL-4A  CLNT-2-3T STK-4N  IMP-2E
+  60   FLE-15  TBT-5N    STK-4P  ANH-1A      FLC-4N  SCP-1N    STK-4P  ANH-1A
+
+                     LIAO                               PERIPHERY
+ ROLL  Light   Medium    Heavy   Assault     Light   Medium    Heavy   Assault
+ 1-10  STG-3R  VND-1R    CPLT-C1 STK-3F      STG-3R  PXH-1     ON1-K   BNC-3E
+11-19  LCT-1V  CLNT-2-3T CRD-3R  BLR-3G      WSP-1A  SHD-2H    RFL-3N  STK-3F
+20-27  WSP-1A  PXH-1     WHM-6R  CP10-Z      LCT-1V  DV-6M     CRD-3R  CGR-1A1
+28-34  RVN-1X  HBK-4G    ARC-2R  AS7-D       COM-2D  WTH-1     ARC-2R  BLR-3G
+35-40  UM-R60  TBT-5N    MAD-3R  AWS-8Q      JVN-10N CN9-A     WHM-6R  AWS-8Q
+41-45  JVN-10N CN9-A     CTF-1X  CGR-1A1     SDR-5V  WVR-6R    MAD-3R  CP10-Z
+46-49  JR7-D   SHD-2H    JM6-S   VTR-9B      JR7-D   GRF-1N    TDR-5S  ZEU-6S
+50-52  FS9-H   GRF-1N    TDR-5S  BNC-3E      UM-R60  TBT-5N    OSR-2C  AS7-D
+53-54  SDR-5V  WVR-6R    GHR-5H  ZEU-6S      PNT-9R  HBK-4G    OTL-4D  VTR-9B
+  55   PNT-9R  SCP-1N    OTL-4D  GOL-1H      VLK-QA  VL-2T     JM6-S   GOL-1H
+  56   COM-2D  BJ-1      QKD-4G  MAD-4A      FS9-H   ASN-21    GHR-5H  MAD-4A
+  57   OTT-7J  CDA-2A    RFL-3N  LGB-OW      FLE-4   CDA-2A    QKD-4G  LGB-OW
+  58   FLE-4   DV-6M     ON1-K   KGC-000     FLE-15  CLNT-2-3T DRG-1G  KGC-000
+  59   FLE-15  WTH-1     OSR-2C  IMP-2E      FFL-4A  BJ-1      STK-4P  IMP-2E
+  60   FLC-4N  VL-2T     STK-4N  ANH-1A      FLC-4N  HCT-3F    STK-4N  ANH-1A
+
+NOTE: The KGC-000 has no CASE and standard (not FF) armour, making it
+      essentially 3025 technology.
+
+--
+   ___          ~~            | David J. Low, Atmospheric Group, Dept. Physics
+  /  /-----^-/~~~             | Adelaide University, South Australia 
+ /  /-------/~  "I'll be back"| 
+<__/  '            --- Arnie  | E-Mail : dlow@physics.adelaide.edu.au  
+
+
+Status: RO
+
+

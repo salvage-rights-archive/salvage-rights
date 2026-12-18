@@ -1,0 +1,66 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/czr-2a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_czr_2a_zip_20261218.zip
+TITLE: czr-2a.zip
+
+ZIP archive with 1 entries:
+  czr-2a.txt (1358 bytes)
+
+--- Preview: czr-2a.txt ---
+_______CZR-2A__________________________________CZAR____________________
+
+
+
+TONNAGE:							50
+
+INTERNAL STRUCTURE:		endo steel			 5.0
+
+ENGINE:				200 XL				 4.25
+
+	WALKING MP:	4(5)
+	RUNNING MP:	6(8)
+	JUMPING MP:	0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 8
+	CENTER TORSO		16		26/6
+	Rt/Lt TORSO		12		20/4
+	Rt/Lt ARM		 8		16
+	Rt/Lt LEG		12		24
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			LT		7		15.0
+ AMMO (GAUSS) 16		LT		2		 2.0
+Short Range Missles 4 Rack	RT		1		 2.0
+Short Range Missles 4 Rack	RT		1		 2.0
+ AMMO (SRM) 25			CT		1		 1.0
+ER Large Laser			RT		2		 5.0	
+Small Laser			 H		1		 0.5
+TS Myomer			RL		2		 0.0
+TS Myomer			LL		2		 0.0
+TS Myomer			RA		1		 0.0
+TS Myomer			LA		1		 0.0
+
+Philip:
+
+	How about this for a varient?  I did my best to maintain your 
+original configuration.  As I saw it, the largest weakness with the 
+design was its speed.  It could probably use jump capacity and I will 
+continue to tinker and think about it.  I agree that the design has 
+definate promise.  Though it will take the mech several rounds to heat up 
+to the +9 level, once there it will be able to maintain it with no 
+difficulty.   Give it a try and let me know what you think.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

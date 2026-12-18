@@ -1,0 +1,189 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/mechselect_102.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_mechselect_102_zip_20261218.zip
+TITLE: mechselect_102.zip
+
+ZIP archive with 2 entries:
+  MechSelect.exe (243712 bytes)
+  MechSelect_readme.html (5282 bytes)
+
+--- Preview: MechSelect_readme.html ---
+<!--------------------------------------------------------------------
+	MechSelect_readme.html
+
+	Readme file for the MechSelect program.
+---------------------------------------------------------------------->
+
+<HTML>
+
+<HEAD>
+
+	<TITLE>MechSelect readme</TITLE>
+
+</HEAD>
+
+
+<BODY bgcolor="#ffffff">
+
+
+<font face="geneva,arial" size=-1>
+
+<b>Last update:</b> 1998-Mar-22
+
+</font><p>
+
+
+<! --- Heading --- >
+
+<p><table cellspacing=0 cellpadding=3 border=0 width=100%>
+	<tr>
+		<td bgcolor=black><font color="white" size=+0><p>
+		<b>MechSelect</b></font>
+		</td>
+	</tr>
+	</table>
+
+<p><b>What is MechSelect?</b>
+
+<p>MechSelect is a utility for Mechwarrior2:Mercenaries that lets you
+keep multiple directories of .MEK files and switch between them.
+
+<p>This is useful if you belong to more than one league. Leagues usually
+have differing mech construction rules. Using the wrong mech file can be
+considered cheating during an actual battle.
+
+<p>MechSelect was originally built for use with the <a
+href="http://games.thenet.com/mecha/3028/" target="_top">3028 league</a>,
+but is useful for any league really.
+
+<p><b>Download MechSelect</b>
+
+<p>The latest version of MechSelect can be downloaded with this link <a
+href="http://w3.nai.net/~dmorelli/MechSelect/MechSelect_102.
+zip">MechSelect_102.zip (109k)</a>.
+
+<p><b>Installation and usage</b>
+
+<p>There really is no special installation procedure. Just put
+the MechSelect application into a directory, say \Program
+Files\MechSelect\ and run it.
+
+<p>The first time you run it you will be asked to locate a directory 
+where you installed Mechwarrior2:Mercenaries. Your "normal" \mek\ 
+directory will be tagged so that we're
+clear on which mechs are your originals.
+
+<p>After that, you are free to add other directories to the list as
+mech groups. These other groups can be swapped in as your "real" mechs
+at any given moment.
+
+<p>You can only add directories that are under the game directory.
+Not any lower or higher on the directory tree. This is because
+MechSelect uses the DOS rename() function to do the actual swapping, so
+the paths have to be level with each other.
+
+<p>I didn't think anyone would really want to have mechs somewhere
+wildly different than something like \MERCS\SomeMoreMechs\ anyway.
+
+<p>It's all done by keeping a tracking file in each of the directories
+and renaming the actual directories to something else when you swap
+things around.
+
+<p><b>Feedback</b>
+
+<p>Please email me, <a href="mailto:dmorelli@ct1.nai.net">Dino Morelli
+(Banichi)</a>, if you have any problems.
+
+<p><b>Removal of MechSelect</b>
+
+<p>Removal of MechSelect is not automatic, but is very easy.
+
+<ul>
+	<li>In MechSelect, make sure your original "normal" mechs are swapped
+in as the "golden" group.
+	<li>Quit MechSelect.
+	<li>In your registry (run REGEDIT.EXE) locate this branch and remove
+it: \HKEY_CURRENT_USER\Software\BanichiWare\MECHSELECT\ -- BE VERY
+CAREFUL IN THE REGISTRY DELETING THINGS.
+	<li>In your game directory, you'll see a file called MSTRACKR.MSS
+in each directory you tagged as a mech group. Delete each of these .MSS
+files, they are the tracker files for MechSelect and won't be needed
+without it.
+	<li>Delete your \MechSelect\ directory and you're done.
+</ul>
+
+
+<! --- Revision history --- >
+
+<p><table cellspacing=0 cellpadding=3 border=0 width=100%>
+	<tr>
+		<td bgcolor=black><font color="white" size=+0><p>
+		<b>revision history</b></font>
+		</td>
+	</tr>
+	</table>
+
+<dl>
+	<dt><b>version 1.0.2</b>
+		<dd>
+		<ul>
+		<li>You are no longer forced to have your game installed in \mercs\ 
+    	Any directory will do as long as one or more of the Mercs 
+      executables is present (mercs.exe, mercswin.exe, mercnet.exe, 
+      mw2.exe)
+		</ul>
+	<br>
+	<dt><b>version 1.0.1</b>
+		<dd>
+		<ul>
+		<li>Fixed case-sensitivity problem with directory names that was
+causing a crash on some systems.
+		</ul>
+	<br>
+	<dt><b>version 1.0.0</b>
+		<dd>
+		<ul>
+		<li>Fixed problem where program would allow a directory that was not
+		where Mercs was installed to be selected as the Mercs directory.
+		<li>Added real program icon.
+		<li>Finished remove group feature.
+		<li>Added some feedback for improper usage like trying to swap the
+		already golden group in and not having a group selected at all to swap
+		in.
+		<li>Put in check for proper location of group directory to be added.
+		<li>Fixed some code where the program would crash because nothing was
+		selected in the list.
+		</ul>
+	<br>
+	<dt><b>version 0.01a</b>
+		<dd>
+			<ul>
+				<li>Initial release.
+			</ul>
+</dl>
+
+
+<! --- The bottom black separator bar --- >
+
+<p><table cellspacing=0 cellpadding=3 border=0 width=100%>
+	<tr>
+		<td bgcolor=black>dummy
+		</td>
+	</tr>
+	</table>
+
+<font face="geneva,arial", size=-1>
+	See the <a href="http://w3.nai.net/~dmorelli" target="_top">bitslag</a>
+	site. This page was built with <a
+	href="http://www.iridis.com/gwd"
+	target="_top">GWD Text Editor</a>, a shareware text editor.
+	Internet service provided by <a href="http://www.nai.net" target="_top">
+	Javanet</a>. Mail to: <a
+	href="mailto:dmorelli@ct1.nai.net">dmorelli@ct1.nai.net</a>.
+	</font>
+
+</BODY>
+
+</HTML>
+
+

@@ -1,0 +1,150 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/btech-merc-list.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_btech_merc_list_zip_20261218.zip
+TITLE: btech-merc-list.zip
+
+ZIP archive with 1 entries:
+  btech-merc-list.txt (10242 bytes)
+
+--- Preview: btech-merc-list.txt ---
+==============================================================================
+
+Battletech: Mercenaries                                               11/03/97
+
+==============================================================================
+
+List by Stephen D'Angelo (dangelo@crystalkeep.com)
+
+Abilities:
+  a#  = Alpha Strike: +# attack
+  e   = ECM
+  i   = antI-missile
+  j   = Jump (+1 initiative, -1 attack)
+  m#  = Missile #
+  n   = NARC
+  o## = Overheat #: +# attack
+  p   = Armor Piercing
+  x   = Other ability
+  M   = Mercenary
+  U   = Unique
+
+Houses:
+  I_ = Inner Sphere           C_ = Clan             P_ = Periphery
+  ID = Davion                 CB = Ghost Bear
+  II = St. Ives               CF = Jade Falcon
+  IK = Kurita                 CJ = Smoke Jaguar
+  IL = Liao                   CW = Wolf
+  IM = Marik
+  IR = Rasalhague
+  IS = Steiner
+  IW = Wolf's Dragoons
+
+Boosters contain approximately: 6 common non-mechs, 5 common mechs, 
+                                4 uncommons/rares.
+
+Rarities:
+    R = Rare (U1)     =  31 cards
+    U = Uncommon (U3) =  30 cards
+    C = Common        =  19 mechs
+                         21 non-mechs
+                        ---
+                  Total 101 cards
+
+
+------------------------------------------------------------------------------
+'MECHS
+------------------------------------------------------------------------------
+
+                Name                        Cost        S At/Ar/St Abil  House
+                --------------------------- ----------- - -------- ----- -----
+_____ _____  R  Albatross (ALB-3U)           6+2M       S  2/ 7/ 4 o22   IM
+_____ _____  R  Baboon (Howler)              0+1A       F  0/ 3/ 0 m1    CF
+_____ _____  R  Behemoth (Stone Rhino)      11+3A+4L+4M S  3/11/ 8 jxo11 CJ
+_____ _____  R  Berserker (BRZ-A3)           7+3L+3T    S  4/11/ 3 eio11 ID/IS
+_____ _____  R  Mandrill                     2+3A+3M    S  0/ 5/ 1 jm3   C_
+_____ _____  R  Rhonda's Highlander(HGN-732) 7+1A+2M    S  3/10/ 3 jxUMm1o12 I_
+_____ _____  R  Salamander (PPR-5S)          6+4A       S  3/ 9/ 0 m4    ID/IS
+_____ _____  R  Scarabus (SCB-9A)            3+1M+1T    F  0/ 5/ 1 ex    ID/IS
+_____ _____  R  Widowmaker (DaishiDireWolf) 20+4A+4L+4M S  4/11/12 xUo57 CW
+_____ _____  R  Yen-Lo-Wang (CN9-YLW)        5+2A+3M    M  1/ 6/ 3 xUa2  ID/II
+
+_____ _____  U  Anvil (ANV-3M)               4+1A+1M+2T M  2/ 6/ 3 je    IM
+_____ _____  U  Dart (DRT-3S)                0             0/ 3/ 0 x     ID/IS
+_____ _____  U  Gunslinger (GUN-1ERD)       10          S  3/ 9/ 7 jex ID/IK/IS
+_____ _____  U  Hellhound (Conjurer)         5+3A+1M    M  1/ 7/ 4 jo11  CF
+_____ _____  U  Hercules (HRC-LS-9000)       5+1A+1M+1T M  2/ 8/ 4 ix    IM
+_____ _____  U  Kraken (Bane)                8+3A+3L    S  4/11/ 5 x     CF
+_____ _____  U  Naga Prime                   8+1A+1T    M  2/ 5/ 6 xo11  C_
+_____ _____  U  Nightsky (NGS-4S)            2          M  1/ 7/ 2 jxo31 ID/IS
+_____ _____  U  Penetrator (PTR-4D)          4+3A+2M    S  2/ 8/ 3 ijo42 ID/IS
+_____ _____  U  Phantom C                    8+1L+2M    F  1/ 5/ 6 x     CW
+_____ _____  U  Phantom D                    6          F  1/ 5/ 4 x     CW
+_____ _____  U  Venom (SDR-9K)               1+1A+1M    F  0/ 3/ 1 jxo11 IK
+
+_____ _____  C  Apollo (APL-1M)              2          S  1/ 8/ 0 m2    IM
+_____ _____  C  Corvis                       4+2A+1M    S  1/ 6/ 5 j     C_
+_____ _____  C  Grand Titan (T-IT-N10M)      6+2A+2L+2M S  3/11/ 2 im1o53 I_
+_____ _____  C  Grim Reaper (GRM-R-PR29)     4+3A+3M    M  1/ 8/ 2 im1o11 I_
+_____ _____  C  Hammer (HMR-3M)              1          M  0/ 5/ 2       IM
+_____ _____  C  Hermes II (HER-5S)           1+1A+1M    M  1/ 5/ 2       I_
+_____ _____  C  Huron Warrior (HUR-W0-R4L)   4+2M       M  1/ 7/ 3 o11   IL
+_____ _____  C  Jackal (JA-KL-1532)          0+2A+1M    M  0/ 5/ 1 io11  IL/IM
+_____ _____  C  Linebacker B                 7+2A+2M+1T M  2/ 8/ 6 x     CW
+_____ _____  C  Linebacker Prime             7+2A+1M+2T M  2/ 8/ 5 xo11  C_
+_____ _____  C  Phantom Prime                4+1A+1M+1T F  1/ 5/ 2 ex    C_
+_____ _____  C  Pouncer C                    4+4A+4M    M  1/ 5/ 5 j     CW
+_____ _____  C  Pouncer Prime                6+1A+1M+2T M  1/ 5/ 5 jxo22 C_
+_____ _____  C  Snake (SNK-1V)               2+2A+2M    M  1/ 5/ 3 j     IL
+_____ _____  C  Stealth (STH-1D)             3+2A+2M    F  1/ 7/ 2 j     ID/IS
+_____ _____  C  Tempest (TMP-3M)             6          S  2/ 8/ 5 ja1   IM
+_____ _____  C  Thunder (THR-1L)             5+1A+1L+1M M  2/ 9/ 3 a2    IL
+_____ _____  C  UrbanMech IIC                1+2A+2M    S  1/ 4/ 3 ja1   C_
+_____ _____  C  Wyvern IIC                   5+4A+3M    S  1/ 7/ 4 jo33  C_
+
+
+------------------------------------------------------------------------------
+COMMAND
+------------------------------------------------------------------------------
+
+                Name                             Type      Cost    A/S U House
+                -------------------------------- --------- ------- --- - -----
+_____ _____  R  Aletha Kabrinski                 Pilot     2+1T     -  U CB
+_____ _____  R  Anastasius Focht                 -         4+5P    5/2 U I_
+_____ _____  R  Contract with 21st Centauri Lancers  Merce 2+6P    1/5 U I_
+_____ _____  R  Contract with Black Thorns       Mercenary 2+6P    2/4 U I_
+_____ _____  R  Contract with Eridani Light Horse  Mercena 1+6P    2/4 U I_
+_____ _____  R  Contract with Snord's Irregulars Mercenary 3+6P    2/4 U I_
+_____ _____  R  Dr. Ariel Reed                   -         0+3P    2/3 U I_
+_____ _____  R  Hohiro Kurita                    Pilot     2+4P+2T  -  U IK
+_____ _____  R  Hyperpulse Generator             -         0+4P    4/1 - I_
+_____ _____  R  Myndo Waterly                    -         1+4P    4/2 U I_
+_____ _____  R  Omi Kurita                       -         4+6P    4/1 U IK
+_____ _____  R  Protection Racket                -         0+3P    1/2 - IL
+_____ _____  R  Redjack Ryan                     -         0+4P    3/2 U IS/P_
+_____ _____  R  Rhonda Snord                    Pilot/Merc 3+3P+3T  -  U I_
+_____ _____  R  Sharilar Mori                    -         2+5P    4/2 U I_
+_____ _____  R  Sun-Tzu Liao                     -         2+4P    5/1 U IL
+_____ _____  R  Vandervahn Chistu                -         4+5P    3/1 U CF
+
+_____ _____  U  Ammo Truck                       -         0+2L    0/3 - __
+_____ _____  U  ComStar Technicians              -         1+4P    5/1 - I_
+_____ _____  U  Contract with Northwind Highlanders  Merce 1+6P    2/4 - I_
+_____ _____  U  Expert Negotiating Team          -         1+7P    4/2 - I_
+_____ _____  U  First Circuit Summons            -         2+2L+6P 4/4 - I_
+_____ _____  U  High-Profile Target              -         0+1T     -  - __
+_____ _____  U  Intimidating Paint Job           Enhancmnt 1+4L     -  - __
+_____ _____  U  Maskirovka Headquarters          -         0+2P    5/3 - IL
+_____ _____  U  Mercenary Commission Contacts    -         0+5P    4/2 - I_
+_____ _____  U  Nekekami Sabotage                Subtrfuge 1+4P    0/1 - I_
+_____ _____  U  Sandhurst Royal Military Academy -         4+2L+5P 2/3 - I_
+_____ _____  U  Targeting Ace                    Pilot     1+2T     -  - __
+_____ _____  U  Tracking System Failure          Enhancmnt 1+4P     -  - __
+
+_____ _____  C  Access to Extra Munitions        Enhancmnt 2+3L     -  - __
+_____ _____  C  Artillery Bombardment            -         3+2L+4M 0/5 - I_
+_____ _____  C  Assault on the Rear Echelon      -         2+4T     -  - __
+_____ _____  C  Difficult Terrain                Enhancmnt 2+3T     -  - __
+_____ _____  C  Disguised Coordinates            Subtrfuge 3+6P     -  - __
+_____ _____  C  Hidden Reserves                  -         1+3L     -  - __
+_____ _____  C  'Mech Rotation                   -         0+2A+2L  -  - __
+_____ _____  C  'Mech Trap  

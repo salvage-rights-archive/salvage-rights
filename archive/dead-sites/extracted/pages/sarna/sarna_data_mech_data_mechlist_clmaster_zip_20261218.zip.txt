@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/clmaster.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_clmaster_zip_20261218.zip
+TITLE: clmaster.zip
+
+ZIP archive with 1 entries:
+  clmaster.txt (45528 bytes)

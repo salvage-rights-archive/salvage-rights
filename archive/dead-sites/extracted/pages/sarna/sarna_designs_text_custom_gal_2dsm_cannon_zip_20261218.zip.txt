@@ -1,0 +1,70 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/gal-2dsm_cannon.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_gal_2dsm_cannon_zip_20261218.zip
+TITLE: gal-2dsm_cannon.zip
+
+ZIP archive with 1 entries:
+  gal-2dsm_cannon.txt (2032 bytes)
+
+--- Preview: gal-2dsm_cannon.txt ---
+                          BattleMech Technical Readout
+
+GAL-2DSM Cannon
+
+Mass: 20 tons
+Chassis: BLKWL-152dsm Endo Steel
+Power Plant: GM 120
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Durallex Light Ferro-Fibrous
+Armament: 2
+   1 DO Sunbeam ER Large Laser
+   1 Magna Mk II Medium Laser
+Manufacturer(s): 1
+   Blackwell Heavy Industries
+Communications System: Dalban Micronics
+Targeting & Tracking System: Dalban HiRez II
+
+Overview: 3
+Mecha Press #14.
+Based on the MS-Gundam "Cannon" Mobile Suit.
+Manufactured as a scaled-down Gallowglas.
+
+Type: GAL-2DSM Cannon
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 20
+
+Equipment                                                Mass
+Internal Structure: ES                                    1.0
+Engine:               120                                 4.0
+   Walking MP:          6
+   Running MP:          9 
+   Jumping MP:          0
+Heat Sinks:            11                                 1
+Gyro:                                                     2
+Cockpit:                                                  3
+Armor Factor:          54  FF                             3.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                6
+   Center Torso:             6                8
+   Center Torso (Rear):                       4
+   R/L Torso:                5                6
+   R/L Torso (Rear):                          2
+   R/L Arm:                  3                4
+   R/L Leg:                  4                6
+
+  BV : 450   Cost : 1736640
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                  LA         1        3       1.0
+ER Large Laser                RT         2       12       5.0
+*** ACTUATORS RA RH LA LH 
+*** HS RL1 LL1 H1 CT1 CT1 RT1 RT1 
+*** ES LA1 LA1 LA1 LA1 LA1 LA1 LA1 LT1 LT1 LT1 LT1 LT1 LT1 LT1 
+*** FF RT1 RT1 RT1 RT1 RT1 RT1 RT1 RA1 RA1 RA1 RA1 RA1 RA1 RA1 
+ 
+*** END
+
+

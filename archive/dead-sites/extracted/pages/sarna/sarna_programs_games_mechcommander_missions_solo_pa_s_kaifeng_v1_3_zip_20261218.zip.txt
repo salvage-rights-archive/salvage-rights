@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_kaifeng_v1-3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_kaifeng_v1_3_zip_20261218.zip
+TITLE: pa_s_kaifeng_v1-3.zip
+
+ZIP archive with 2 entries:
+  Kaifeng.txt (1000 bytes)
+  Kaifeng.dpk (189558 bytes)
+
+--- Preview: Kaifeng.txt ---
+"Kaifeng: Agricultural World and Rebellion Center"  version 1.3
+J-dog Teenwolf Bentley-Hole
+jab0655@rit.edu
+
+Objectives:
+1 :: Destroy the 2(two) North-most Liquid Holding Tanks that contain all material before shipment.  Also destroy the Air Control Tower to prevent Dropship landings in the future.
+
+2 :: Destroy the ComStar Compound to prevent communication to the other worlds in the rebellion.
+
+3 & 4 :: Destroy all barns at each farm to prevent the transport of already collected grain.
+
+Description:
+The planet of Kaifeng is a very important agricultural world.  Unfortunately it is also the center of the Sarna rebellion against the Cappellan nation.  The Warrior House Hiritsu has been dispatched to quell the rebellion and pacify the world.  Other worlds are rebelling also, but it is believed that these other worlds will fold when their food shortages reach critical levels.
+
+ 
+2 Small Arty, 1 Large, 0 Sensor Probes, 0 Camera Drones 
+IS tech base
+400,000 RP 
+535 Tons 
+

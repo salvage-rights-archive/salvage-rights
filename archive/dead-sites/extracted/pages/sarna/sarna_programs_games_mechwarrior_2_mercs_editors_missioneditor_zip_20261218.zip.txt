@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/editors/missioneditor.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_editors_missioneditor_zip_20261218.zip
+TITLE: missioneditor.zip
+
+ZIP archive with 12 entries:
+  SETUP.PKG (11352 bytes)
+  DISK2.ID (5 bytes)
+  _SETUP.1 (788574 bytes)
+  DISK1.ID (5 bytes)
+  _SETUP.2 (1333648 bytes)
+  _INST32I.EX_ (317073 bytes)
+  _ISDEL.EXE (8192 bytes)
+  _SETUP.DLL (5984 bytes)
+  SETUP.EXE (44704 bytes)
+  SETUP.INI (39 bytes)
+  SETUP.INS (64593 bytes)
+  _SETUP.LIB (212716 bytes)

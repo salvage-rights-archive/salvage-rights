@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/bwd.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_bwd_zip_20261218.zip
+TITLE: bwd.zip
+
+ZIP archive with 2 entries:
+  AEROSTAR.BWD (152 bytes)
+  SRMSTAR.BWD (152 bytes)

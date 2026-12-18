@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_hellshighway_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_hellshighway_v1_20261218.zip
+TITLE: pa_s_hellshighway_v1.zip
+
+ZIP archive with 2 entries:
+  Highway.dpk (185609 bytes)
+  Notes.txt (1945 bytes)
+
+--- Preview: Notes.txt ---
+Author: Doc Halloween
+
+Email: dochalloween@spooky.everyone.net
+
+Mission Title: Hell's Highway
+
+Mission Description: Gaining control of this highway will put a finial 
+nail in the coffin of Smoke Jaguar that occupy this planet.
+
+As part of Operation Skyhook we are denying the enemy key command, 
+resource, and supply sources. We have allocated half of the regiment 
+in securing this planetary highway.  If we are successful this 
+operation will push the timetable up and we will have the upper hand 
+for once. 
+
+Your mission is in the Roanoke sector while other lances and companies 
+attack various other sectors of the highway. Your main objective is 
+to gain control of the highway's intersection check-point and CAPTURE 
+LARGE GATE CONTROL TOWER. Supplementary objectives are the CAPTURE 
+SENSOR CONTROL BUILDING for this sector; MOVE TO mountain resort town 
+of Roanoke and secure it; and DESTROY COMMAND CENTER, MECHWARRIOR 
+BARRACKS, & ELEMENTAL BARRACKS at the garrison to the northwest.
+
+Planet: Port Arthur
+
+Mission Type: Solo
+
+Mission Objectives:
+1-Capture LARGE GATE CONTROL tower
+2-Capture SENSOR CONTROL building
+3-Destroy COMMAND CENTER, MECHWARRIOR BARRACKS, & ELEMENTAL BARRACKS.
+4-Move to area -546, 5575 (town of Roanoke)
+
+Settings:
+Sm Artillery: 0
+Lg Artillery: 1
+Sensor Probe: 0
+Camera Drone: 0
+Time Limit: none
+RP: 299,540
+Drop Weight: 390
+Tech Base: Inner Sphere
+Difficulty: Depends on your skill
+
+Author's Comments: There are several ways to tackle this mission to 
+make it much easier. Maybe you would like some intelligence so you 
+know what you are up against. Try capturing the sensor building first 
+then. Maybe you want to take out the garrison and the generator to 
+neutralize the turrets. Maybe you want to take on the crossroad head 
+on. It is all up to you. I will not reveal any secrets or what is 
+involved with this mission. If you want to know, go play it.
+

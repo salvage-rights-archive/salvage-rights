@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/dos/3dmap.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_dos_3dmap_zip_20261218.zip
+TITLE: 3dmap.zip
+
+ZIP archive with 3 entries:
+  FILE_ID.DIZ (124 bytes)
+  STARS.TCT (1176 bytes)
+  3DMAP.EXE (63356 bytes)

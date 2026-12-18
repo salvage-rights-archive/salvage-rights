@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/ado-5_armadillo.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_ado_5_armadillo_zip_20261218.zip
+TITLE: ado-5_armadillo.zip
+
+ZIP archive with 1 entries:
+  ado-5_armadillo.txt (2339 bytes)
+
+--- Preview: ado-5_armadillo.txt ---
+                          BattleMech Technical Readout
+
+ADO-5 Armadillo
+
+Mass: 70 tons
+Chassis: Endo Steel
+Power Plant: Magna 350 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h (75.6 km/h)
+Jump Jets: None
+   Jump Capacity: 150 meters
+Armor: Hardened
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Tech Factory #13
+Uses fractional accounting, ignores 1/4 ton round-up rule.
+
+Type: ADO-5 Armadillo
+Technology Base: Inner Sphere Level 3 Custom
+Tonnage: 70
+
+Equipment                                                Mass
+Internal Structure: ES                                    3.5
+Engine:               350 XL                             15.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         199 Hardened                       24.88
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            22               36
+   Center Torso (Rear):                       8
+   R/L Torso:               15               22
+   R/L Torso (Rear):                          8
+   R/L Arm:                 15               22
+   R/L Leg:                 15               21
+
+  BV : 1255   Cost : 16130168
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER PPC                        RT         3       15       7.0
+Medium Pulse Laser            RT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+Jump Jet(s)                  RFL         1        0       1.0
+Jump Jet(s)                  LFL         1        0       1.0
+Jump Jet(s)                  RRL         1        0       1.0
+Jump Jet(s)                  LRL         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+Turret                        RT         1        0       1.3
+Variable-Range Targeting Sys.  H         1        0       0.0
+*** ES CT1 CT1 CT1 CT1 LT1 LT1 LT1 LT1 LT1 LT1 LT1 LT1 LT1 H1 
+ 
+*** END
+
+

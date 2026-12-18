@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/mfis.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_mfis_zip_20261218.zip
+TITLE: mfis.zip
+
+ZIP archive with 1 entries:
+  mfis.txt (17952 bytes)
+
+--- Preview: mfis.txt ---
+ORIG  NAME                                   TON M E S A H BV    CV    MNA C-BILLS     ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+UK8   BLD-6D Bloodhound                      15    X E F   252   756   0   1924410     120 8/12/3    27  3  4/2    3/2    2  2  10 MPL hatchet masc
+UK8   BLD-7D Bloodhound                      15    X E F   539   786   0   1947410     120 8/12/3    27  3  4/2    3/2    2  2  10 2xML hatchet masc
+UK8   HND-5L Hounddog                        15            186   618   0   898610      90  6/9/2     27  3  4/2    3/2    2  2  10 5xMG(200)
+UKI   ALM-8D Fireball                        20    X E F   497   956   0   3107440     220 11/17/0   69  9  10/2   8/2    6  8  10 2xML MG(200)
+UKI   ALM-9D Fireball                        20    X E F   451   951   0   3135040     220 11/17/0   69  9  10/2   8/2    6  8  10 SSRM2(50) ML
+MQ33  CNB-1 Cannonball                       20    X E F   196   888   0   3883740     300 15/23/0   36  5  5/2    4/2    2  4  10 SL masc
+UK8   PG-1S Pegasus                          20    X E F   627   0     0   3565375     200 10/15/0   63  5  10/2   8/2    6  7  10 3xML SL SSRM2(50)
+MQ12  CRK-4D Cricket                         25    X E   D 720   1417  0   3423229     200 8/12/0    88  8  12/4   9/3    8  12 10 LL+ SL LRM5(24)
+UKI   DRT-4S Dart                            25            560   0     0   2273750     225 9/14/0    56  5  8/3    7/3    5  5  10 3xML
+UKI   DRT-6S Dart                            25            526   0     0   2236250     225 9/14/0    72  8  10/4   8/3    6  8  10 2xML
+UK8   EY-1-5P Eye-Spy                        25    X E F D 618   0     0   4172084     250 10/15/0   54  6  8/2    7/2    4  6  10 3xML NARC(12)
+UK8   EY-1-EP Eye-Spy                        25    X E F D 585   0     0   4994584     250 10/15/0   54  6  8/2    7/2    4  6  10 2xML LRM5(24) bap masc
+UK8   GTX-6P Cheetah                         25    X E F   478   0     0   4559166     275 11/17/4   54  5  8/3    6/2    5  6  10 2xML masc
+UKI   HMR-3S Hammer                          30      E     528   1487  0   2541240     150 5/8/0     96  9  14/5   11/3   10 10 11 ML 2xLRM5(96) artemis
+UK8   MPT-1E Mephistopheles                  30    X E F   382   0     0   6206265     300 10/15/10  99  9  15/5   10/3   9  13 10 SL TAG c3s
+M13   TAL-3L Talon                           30    X E   D 858   2095  0   5354765     240 8/12/8    104 8  15/5   10/4   10 14 11 3xML SL beagle
+M14   TRT-2A Turtle (Urbanmech)              30    X     D 0     1609  0   5077345     270 9/14/0    96  9  11/8   8/4    10 12 10 PPC+ SL
+M13   TZU-1L Tzunami                         30    X E   D 0     1991  0   3780790     180 6/9/6     104 8  15/5   10/4   10 14 10 LL 2xML SSRM2(50) MG(100)
+M12   BGR-2 Badger (F)                       35    X E F D 0     2268  220 6013529     245 7/11/2    127 9  16/8   12/6   12 17 10 PPC 2xML LRM5(24) artemis
+M11   BGR-2 Badger (U)                       35    X E F D 0     2223  209 5877179     245 7/11/2    127 9  16/8   12/6   12 17 10 LPL 2xML SRM4(25) artemis
+MS    DRA-R-PR19 Diablo                      35          D 0     2267  189 6249509     245 7/11/7    113 9  15/6   12/4   12 15 10 LL+ SSRM2(50) masc
+UK8   JNR-8K Jenner                          35    X E F D 835   0     0   6100875     245 7/11/7    119 9  16/6   11/5   12 16 10 SSRM6(15) 2xSSRM2(50)
+M13   OCR-5L Oracle                          35    X E   D 0     2321  0   5520509     245 7/11/7    104 8  16/4   10/4   10 14 10 LL ML SRM4(25) hatchet
+UK8   PNT-10 GR Grand Panther                35    X E   D 928   0     0   6263618     245 7/11/7    112 9  15/6   12/3   11 15 10 LPL MPL SL c3s
+UK8   PNT-8X Panther                         35            650   0     0   2376630     140 4/6/4     104 9  14/7   10/5   10 12 14 LL SRM6(15)
+UK8   RD-1BK Red Back                        35    X E   D 546   0     0   7822642     315 9/14/4    72  9  14/3   8/2    6  7  10 ML 3xSL c3s masc
+UK?   ADR-3E UK Adder                        40    X E   D 0     2270  417 7099212     280 7/11/7    136 9  18/5   15/5   12 20 11 PPC+ 4xML
+M06   ADR-4E Adder                           40    X E   D 0     2244  446 6959212     280 7/11/7    136 9  18/5   15/5   12 20 11 PPC 4xML
+UK8   BT-3T Bolt                             40    X E   D 1398  0     0   8975214     280 7/11/7    128 9  18/6   15/5   12 16 10 LL+ 3xML 2xSRM2(50) bap tsm
+UK8   BT-4T Bolt                             40    X E   D 1248  0     0   8954914     280 7/11/7    128 9  18/6   15/5   12 16 10 LL+ 2xML 2xSL SRM2(50) TAG bap tsm
+UK8   BT-4TG Bolt                            40    X E   D 1282  0     0   8875114     280 7/11/7    128 9  18/6   15/5   12 16 10 LL+ 2xML SRM2(50) 3xMG(100) bap tsm
+UKI   CBR-0A Cobra                           40    X E F D 0     2210  0   0           200 5/8/0     136 14 16/4   18/5   12 20 10 PPC+ 3xML 2xMPL 2xSL SRM6(15) cowl
+M14   GGR-4FC Gigger                         40    X E F D 0     2825  0   6911332     280 7/11/7    99  8  12/5   10/5   8  14 10 2xML 2xSSRM4(25) lams bap
+UK8   KES-1D Kestrel                         40    X E F D 949   0     0   7926426     320 8/12/0    134 9  16/7   14/5   12 20 10 4xML 4xSL SPL SRM2(50) LRM5(24)
+MS    ODY-55 Odysseus                        40    X E   D 0     2884  396 5655066     200 5/8/5     127 9  18/4   15/4   12 17 12 2xLL+ 2xMPL 2xML
+MS    CV-11L Canaveral                       45          D 0     2693  395 4140403     225 5/8/5     144 9  18/9   16/6   10 22 10 LRM5(24) 2xSRM4(50) ML SL () beagle
+UK8   HCT-2F Hatchetman                      45            769   0     0   3129390     180 4/6/4     104 7  16/5   13/4   10 11 11 AC10(20) 2xML hatchet
+M14   KTU-1K Keisotsu                        45    X E F D 0     2943  0   8038075     270 6/9/0     153 9  20/8   16/6   14 22 12 PPC+ 3xMPL LRM5(24) SSRM2(50)
+MQ12  PIN-3R Pioneer                         45    X E   D 0     3025  0   9203803     315 7/11/7    152 9  20/7   17/5   14 22 11 2xLL SL
+MQ13  SCT-45 Scout                           45    X E   D 0     3093  0   11614790    360 8/12/8    128 9  19/6   16/6   10 15 10 beagle c3s ecm tag masc
+UK3   SWD-3R Sidewinder                      45  O X     D 0     2613  0   0           225 5/8/0     128 9  18/7   17/5   10 15 10 AC20(10) 2xML () masc
+UK3   SWD-4G Sidewinder                      45  O X     D 0     2656  0   0           225 5/8/0     128 9  18/7   17/5   10 15 10 GR(8) 2xML () masc
+UK3   SWD-4L Sidewinder                      45  O X     D 0     2752  0   0           225 5/8/0     128 9  18/7   17/5   10 15 12 2xLPL 2xML SL masc
+UKI   CN9-YLW27 Yen Lo Wang                  50            0     2104  0   3454751     200 4/6/0     136 9  18/7   13/6   16 16 10 AC20(15) 2xML* nails (Kai Allard-Liao)
+UKI   CN9-YLW51 Yen Lo Wang                  50            1134  0     0   4643500     200 4/6/0     136 9  18/7   13/6   16 16 10 GR(24) 3xMPL*  tsm (Kai Allard-Liao)
+UKI   CN9-YLW57 Yen Lo Wang                  50    X   F   0     3464  0   6940249     200 4/6/0     161 9  20/10  18/6   16 21 13 GR(16) 3xMPL* <=CLAN TECH nails tsm (Kai Allard-Liao)
+UK7   ENF-WDR Enforcer                       50          D 0     3846  0   0           200 4/6/4     160 14 23/8   17/7   16 20 12 LPL SL+ UAC10(30) <==CLAN TECH cowl (Wolf's Dragoons)
+MQ12  FOX-4N FoxHound                        50    X E   D 0     3231  0   10144500    300 6/9/6     136 9  18/7   16/5   15 15 10 PPC+ LB10(20) ()
+MS    GYX-13 Grey Fox                        50    X E   D 0     3337  397 8334500     250 5/8/5     168 8  24/8   18/6   16 24 10 GR(16) MPL 3xML
+MS    HXT-3A Hector                          50    X     D 0     3199  394 10514499    350 7/11/7    168 9  24/7   18/6   16 24 10 PPC+ 2xML
+MQ23  PWL-R3 Prowler                         50      E   D 1061  0     0   4563500     250 5/8/0     160 9  26/5   20/4   16 20 10 PPC 4xML 2xSRM6(30)
+MQ33  CRK-9B Cricket                         55  Q X     D 1386  0     0   10194556    275 5/8/5     184 9  27/8 

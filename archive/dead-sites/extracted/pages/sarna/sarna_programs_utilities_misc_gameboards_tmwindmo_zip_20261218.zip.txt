@@ -1,0 +1,231 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/gameboards/tmwindmo.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_gameboards_tmwindmo_zip_20261218.zip
+TITLE: tmwindmo.zip
+
+ZIP archive with 56 entries:
+  README.1ST (1742 bytes)
+  FILE_ID.DIZ (425 bytes)
+  TMWIN.DOC (8836 bytes)
+  VENDOR.DOC (2795 bytes)
+  GENWIN.EXE (88576 bytes)
+  TMWIN.EXE (631920 bytes)
+  ORDER.FRM (3648 bytes)
+  BARS.TBL (777 bytes)
+  CAFES.TBL (1226 bytes)
+  CARGO.TBL (1367 bytes)
+  CAVES.TBL (2298 bytes)
+  CHARACTR.TBL (901 bytes)
+  DRAGONS.TBL (1372 bytes)
+  GEMS.TBL (1022 bytes)
+  JEWELRY.TBL (1383 bytes)
+  LOOKS.TBL (1652 bytes)
+  NAMES1.TBL (711 bytes)
+  NAMES2.TBL (1220 bytes)
+  PIZZA.TBL (1058 bytes)
+  SSHIPENC.TBL (1265 bytes)
+  STORES.TBL (1479 bytes)
+  STORESSF.TBL (1250 bytes)
+  STREETS.TBL (1121 bytes)
+  TAVERNS.TBL (713 bytes)
+  TEAMNAMS.TBL (898 bytes)
+  TITLES.TBL (9300 bytes)
+  WEATHER.TBL (1528 bytes)
+  X_MERCS.TBL (5325 bytes)
+  CATALOG.TXT (8017 bytes)
+  REGISTER.TXT (1681 bytes)
+  SAMPLE1.TXT (36919 bytes)
+  SAMPLE2.TXT (13738 bytes)
+  TMINFO.TXT (6027 bytes)
+  ARTIFACT.KEY (62 bytes)
+  ARTIFACT.TBL (1720 bytes)
+  COUNTRY.KEY (62 bytes)
+  COUNTRY.TBL (1995 bytes)
+  ENCOUNTR.KEY (62 bytes)
+  ENCOUNTR.TBL (4429 bytes)
+  HOTSAUCE.KEY (62 bytes)
+  HOTSAUCE.TBL (4832 bytes)
+  IDEA_F.KEY (62 bytes)
+  IDEA_F.TBL (2919 bytes)
+  IDEA_SF.KEY (62 bytes)
+  IDEA_SF.TBL (3183 bytes)
+  N_ELVES.KEY (62 bytes)
+  N_ELVES.TBL (2099 bytes)
+  PIZZAS.KEY (62 bytes)
+  PIZZAS.TBL (3373 bytes)
+  PLANETS.KEY (62 bytes)
+  PLANETS.TBL (1719 bytes)
+  SPELBOOK.KEY (62 bytes)
+  SPELBOOK.TBL (2617 bytes)
+  STORY.KEY (62 bytes)
+  STORY.TBL (5838 bytes)
+  TITLES.KEY (62 bytes)
+
+--- Preview: CATALOG.TXT ---
+Products currently available from Wintertree Software:
+
+TableMaster 2.0 for DOS         $25.00
+  The universal table handler. Includes user-friendly table manager, powerful
+  table processing engine, more than 40 tables to get you started, and a
+  complete tutorial and reference manual. Will run on virtually any MS-DOS
+  computer -- requires only a floppy drive and 512K of RAM.
+
+
+TableMaster 2.0 for Windows     $30.00
+  The Windows version of TableMaster. Includes all of the features of the DOS
+  version, with a Windows-native table engine and a user interface designed
+  by and for gamers. Requires Windows 3.1 or OS/2 Warp, '386 or better, 4 meg
+  of RAM (or minimum to run operating system, if greater) and video capable
+  of 640x480 display.
+
+Fantasy Table Pack 1            $10.00
+  Dozens of tables for wilderness and city adventuring in fantasy games. Some
+  are expanded and updated versions of the introductory tables from the basic
+  set, some are completely new. Among many others, it includes random events,
+  caravan cargos, merchants in a market, travel mishaps, trial outcomes, and
+  a massively expanded town generation table. 34 tables in all, 17 of them
+  completely new.
+
+Fantasy Table Pack 2            $10.00
+  Dozens of tables for dungeon and underground adventuring. As with FTP1, some
+  are expanded and updated versions of the introductory tables from the basic
+  set, some are completely new. The treasure tables are in here, along with
+  everyone's favorite, the trap table, and even one to generate dark elf
+  cities. 37 tables in all, 25 of them completely new.
+
+Science Fiction Table Pack      $10.00
+  This table pack for the SF gamer has over 30 tables (almost all of them
+  brand-new) for SF adventuring, mostly with an outer-space slant. Starship
+  encounters, unique aliens, random planets and societies, and dozens of
+  other tables to add depth and texture to your SF universe.
+
+The Gamemaster's Hoard          $8.00
+  For those gamers without a compatible computer, we offer this package of
+  pre-generated goodies for every fantasy game. Treasure, traps, even details
+  of ancient tombs, it's all in here, along with new magical items, unique
+  swords, even two complete small towns. And every package is UNIQUE! That's
+  right, no two are alike...so even if every one of your players buys their
+  own copy, it won't matter. Nothing but their wits can save them now!
+
+Wintertree T-Shirts             $12.00
+  Just like the ones you've seen on Wintertree staff at conventions, but the
+  tree is on the front instead of the back. A top-quality 50/50 blend T-shirt
+  in royal blue, with the Wintertree logo silk-screened in white. Available
+  in Large and Extra-Large only. (other sizes available by special order,
+  minimum 12 shirts)
+
+**  Coming Soon!  **
+
+Heroes Table Pack
+  Even more tables, this time for comic-book superhero games. Not all of the
+  details have been set yet, but there will be plenty of tables for rolling up
+  everything from villains' secret bases to the bystanders on the street
+  watching the climactic battle on the rooftops.
+
+Horror Table Pack
+  The tables continue to pour forth. Spooky settings, evil emanations, and
+  all the other goodies you will need to make your players' skins crawl.
+  Again, not all the details have been determined, but you can expect elder
+  things from beyond time, modern misadventures, and anything else our evil
+  minds can think of.
+
+Licensed table packs for several popular game systems!
+  Yes, the deals finally went through. We can't announce the details for a
+  while yet, but there will be TableMaster packs for quite a few games on
+  their way Real Soon Now!
+
+Town of Draymoor Scenario Pack
+  Something new from Wintertree: An entire medieval/fantasy town, including
+  a printed map, complete descriptions of the town and its inhabitants, PLUS
+  all of the tables you need to run adventures in this crossroads town on the
+  edge of a kingdom.
+
+Port of Kestreven Scenario Pack
+  Those big rafts from Draymoor have to go somewhere! Here's the other end of
+  the river: a slightly seedy seaport called Kestreven. Like the Draymoor
+  scenario pack, this package includes a printed map, complete descriptions of
+  the seaport town and its people, and dozens of tables to use for adventures
+  set there.
+  
+  -- About the Scenario Packs --
+  
+  Most pre-designed towns do all the fun stuff for you, like giving the town
+  a history, a detailed setting, etc., and leave you the boring parts, like
+  determining who lives in that house on Silk Street. Not only is this less
+  than fun for the gamemaster, but it makes it unnecessarily difficult to
+  plug such a town into _your_ personal game world.
+  
+  We did it the other way around: you create the town's history (we've
+  included some suggestions to get you started) and place it where you want
+  in your campaign world. We've already taken care of all the little details,
+  and give you the tables to use them. AND, since the entire package is based
+  on TableMaster tables, you can easily add to, expand, and change anything
+  you want, as easily as you could add a new gem type to a treasure table.
+  Like every other Wintertree product, it's ready to do what _you_ want for
+  your game, not what someone else needed for _their_ game.
+
+** Coming Not Quite So Soon! **
+
+Dark Future Table Pack
+  Chock full of tables for cyberpunk-type games and other dystopian views of
+  the future.
+
+Apocalypse Table Pack
+  Tables for adventuring in a post-apocalypse world. Hazards, mutants, ruins,
+  traces of ancient technology, and more.
+
+Gothic Horror Table Pack
+  No details have been set yet, but we're working on a whole package of
+  tables for vampires and their kin.
+
+Dark Elf City Scenario Pack
+  Another of those scenario packs, this time for a dark-elf city miles below
+  ground. (yes, it will get a name by release time!)
+
+Starport Scenario Pack
+  Scenario packs go SF with this detailed starport that can be tied into
+  almost any SF campaign.
+
+TableMaster for Windows - Deluxe Edition
+  The familiar TM/Win with great new features including online documentation
+  for the TBL language, a custom table editor that makes table creation even
+  easier than ever before, some great new tables, and all the other good stuff
+  we can think of to stuff in the package.
+
+TableMaster for DOS - Deluxe Edition
+  TM/DOS isn't being forgotten. The Deluxe version will include new tables,
+  a suite of utility programs, a TBL reference, and all sorts of other stuff
+  that we've been using around here for the past two years.
+
+** Things We Can't Tell You About **
+
+  (this space intentionally left blank)
+
+  But what I _can_ tell you is that we have two new programs in development,
+  products that will be as cool in their own way as TableMaster is...and they
+  don't have anything to do with tables, either! (well, maybe one does, a
+  little) Watch for them in 1996!
+
+** HOW TO GET THIS STUFF **
+
+There should be an order form, cleverly titled ORDER.FRM, included with this
+package. Print it out, fill it in, and snail it off to us (with money, of
+course!) If that file is missing, please contact:
+
+    WINTERTREE SOFTWARE              net:   73223.664@compuserve.com
+      Dept. SW                       CIS:   73223,664
+    40 Indian Ridge Rd.              voice: (508) 440-8662
+    Sudbury, MA 01776
+
+...for information on product availability and shipping charges.
+
+Also, if you're on CompuServe, you can register TableMaster online through
+the Shareware Registration Service -- GO SWREG. Registration ID numbers are:
+
+      TableMaster for DOS     #4305
+      TableMaster for Windows #7593
+      Fantasy Table Pack 1    #6288
+      Fantasy Table Pack 2    #6289
+
+You can also search the registration database with the keyword WINTERTREE to
+see what has been added since this catal

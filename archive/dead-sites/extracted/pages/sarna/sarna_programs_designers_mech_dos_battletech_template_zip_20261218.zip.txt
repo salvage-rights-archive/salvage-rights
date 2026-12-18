@@ -1,0 +1,11 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/dos/battletech_template.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_dos_battletech_template_zip_20261218.zip
+TITLE: battletech_template.zip
+
+ZIP archive with 5 entries:
+  BSETUP.EXE (11744 bytes)
+  BTEMP.EXE (27088 bytes)
+  SAMPLE.REF (789 bytes)
+  SAMPLE.DTA (17309 bytes)
+  BCONFIG.DTA (258 bytes)

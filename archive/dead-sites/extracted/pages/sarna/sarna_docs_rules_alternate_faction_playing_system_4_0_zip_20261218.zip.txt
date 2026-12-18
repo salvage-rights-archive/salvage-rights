@@ -1,0 +1,125 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/faction_playing_system_4.0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_faction_playing_system_4_0_zip_20261218.zip
+TITLE: faction_playing_system_4.0.zip
+
+ZIP archive with 1 entries:
+  faction_playing_system_4.0.txt (23433 bytes)
+
+--- Preview: faction_playing_system_4.0.txt ---
+Factional Playing System
+
+Index
+
+I.	Campaign Setup
+1.	Faction Size
+2.	Faction Makeup
+3.	TO&E
+4.	Resource Management
+5.	Garrison
+6.	Time
+7.	Goals
+
+II.	Battles
+1.	Maps
+2.	Unit equivalency table
+3.	Nova's and Battle Armor
+4.	Skills
+5.	Battle preperation
+6.	Example	
+7.	Battle 'types' ; Raid
+8.	Battle 'types' ; Assault
+9.	Battle 'types' ; Retreat
+10.	Destroyed and disabled units
+
+III.	Repairs, salvage and ammo
+1.	Armor
+2.	Internals
+3.	Actuators
+4.	Gyro
+5.	Engine
+6.	Non listed components
+7.	Partial weapons/equipment repair
+8.	Re-attaching limbs
+9.	Head critical damage
+10. 	Salvage
+11.	Ammo
+
+IV.	Mercenaries
+
+	
+
+
+I.	Campaign Setup
+
+1.	Each faction will have either 1 unit of Regiment size, 2 units of Cluster size, or equivalent size 	depending on faction afiliation. IE House units organize in 1 regiment, Clans in 2 Clusters. 	Comstar will have 5 Level III units.
+
+	 - a Regiment consists of:
+	3 battalions maximum. 1 extra Regimental command lance is optional.
+	A battalion will have a BV limit of 50,000BV. The 36 'Mechs/vehicles and attached 	BattleArmor in the battalion total base BV value should not exceed this amount.
+	A House may only select units for its TO&E that are available to that House. House Liao 	cannot acquire a Fed Com Enforcer III. Etc. etc.
+
+	 - a Cluster consists of:
+	3 Triniaries maximum. 1 extra Cluster Command Star is optional.
+	A Cluster will have a BV limit of 75,000 BV. The 45 'Mechs/vehicles and any attached 	Elementals in the Cluster total base BV value should not exceed this amount.
+	A Clan may only select units for its TO&E that are available to that Clan. Clan Steel Viper 	cannot acquire the Blood Spirit Blood Kite 'Mech. Etc. etc.
+
+	 - a ComStar Level III unit consists of:
+	6 Level II units. One Level II of each Level III is designated as the command unit.
+	The total ComStar unit will have a BV limit of 150,000 BV. IOW, 150k BV for 25 Level II's. 	The other 5 Level II units are the command units.
+	Comstar may only use units which are available to it. ie. C* cannot have new Cappellan 	'Mechs, or new WOB 'Mechs. Etc etc
+
+
+	Note that the (optional) command Lance/Star is not included in the numerical and BV limit.
+	A unit with different unit organisation (ie Comstar) is bound by these same numerical borders.
+
+
+2.	The regiments may be build up out of 'Mechs, vehicles and Battlearmor as the CO sees fit. 	There are no weight, BV (other then the BV limit of the whole unit) or any other kind of 	restrictions. It is asumed that a unit CO wont go overboard.
+	This does not mean that if the general consensus of the faction leaders is, that a certain faction 	is going overboard, that this faction doesn't have to do anything with that. A little self control 	and realism is expected.
+	Aerospace assets are not allowed.
+	Offboard artillery is not allowed, but artillery capabel Mechs or vehicles may be deployed as 	wanted. (And depending on range use the offboard artillery rules)
+	There is no tech 'limit', timeline is assumed to be in 3061, so any technology available then is 	available for the unit. Only restriction is that IS units can not use Clan tech. So if you want to 	use c3, MRM's, pulse and TC all the way, go right ahead. Again, asumed is that no faction 	leader desires his unit to be the most munchiest posible. Therefore there is no rule or limit as to 	avoid confusion and boging stuff down more.
+	The Clan unit designates 1 Cluster as frontline and the other as secondline. The frontline is the 	only unit that can both attack and defend, while the secondline unit should be defending only.
+	This means that if there is a frontline and a secondline unit on the planet, one would usually 	defend with the secondline, quiaff? Aff.
+
+
+3.	The complete TO&E is to be available for whoever wants to see. Ideally, one would put it on 	the unit page, but if that is not an option, one should be willing to distribute the TO&E via 	email, if requested.
+	NOTE: currently a FPS webpage is being build. If a unit page does not excist, the TO&E will 	be placed on that page.
+
+
+4.	Each faction will start with 3 planets. 1 Capital type planet, and 2 regular type planets. The 	names of these planets are intirely up to the faction.
+	The capital type faction will yield 12,000 BV per month while the regular type planet will yield 	6,000 BV per month. Total at start would be 24,000 BV per month.
+	Each faction gets 24,000 BV as a starting reserve. After that they gain the amount of BV that 	the planets they control yield per month.
+
+
+5.	Additionally, a faction also needs to designate on which planet each unit is. Example:
+	Battalion 1 plus regimental command Lance on planet 1.
+	Battalion 2 on planet 2.
+	Bat. 3 on planet 3
+
+	The minimum amount of units on a planet must always be sufficient to defend against a 	planetary assault. So there must always be either 3 stars, 3 times 2 lances or a force of 	equivalent size on a planet. The only exception to this is, is when a unit simply does not have 	enough units to do so. Then it may field as it wishes.
+
+
+6.	There is a small distinction between gametime and realtime.
+	A battle, regardless of the amount of units involved, requires 1 month to complete gamewise. 	After that, the units involved will have 1 month of "downtime" during which they cannot attack 	untill that month is over.
+	The "downtime" represents the time for repairs and R&R for the crew's and pilots.
+	If a planet is attacked a unit that is under downtime, may be used to defend. However, only 	when there is no other option. Regardless of actual downtime gone, the unit will be fully 	repaired. Be it 1 day or 29 days, that doesn't matter. During the downtime, a unit cannot 	attack, but it can defend, if nessecary.
+
+	Timetable:
+	Unit A leaves, burntime 1 week.
+	Unit A arrives in the target system, burn time to planet 1 week, battle is considered resolved.
+	Unit A leaves target system with whatever's left, burn time to jumppoint 1 week.
+	Unit A arrives back at the homeplanet, burn time to planet 1 week.
+
+	Example: Unit A attacks unit B. The chalenge is received on November 1. Unit A and B 	resolve the battles, and they finish all combat on November 27th. That is realtime.
+	In gametime, the unit will return on december 1st. The unit will be available again on Januari 	1st. that is gametime.
+	So, regardless of how long the 2 factions need to resolve all combat, the actual time involved in 	the combat will always be one month. So it is technically posible to still be resolving combat 	while the unit could have already been repaired, gametime wise. However, it is wise not to 	complicate things by asuming the unit will be available again and make the unit attack 	something else.
+
+	It is also posible that a planet is attacked where unit A came from. As it is not allowed to drop 	below the absolute minimum needed to defend a planet (see above) that means that a defending 	unit is in place. So theoretically, several battles can happen at the "same" time (with different 	units off course) however, they may be resolved at completely different times, realtime.
+
+
+7.	Each faction can execute a max of 3 offensive attacks, ie 3 attempts to take control of a planet. 	The amount of raids allowed have no limits, but after a faction has attacked 3 planets in force 	(not nessacarily the same or different planets at that)  it cannot try to conquer anything 	more. It will have to wait untill the other factions are done also.
+	The achievements of a faction will have to be recorded, preferably on a webpage, but at least 1 	other central person must be aware of the results, other then those that fought.
+	After all factions have fought, the best Clan faction will be able to attack "Terra" (ComStar will 	defend) and the best IS unit will attack "Strana Mechty". The Clans will decide who will defend 	in their usual subtle ways. ;)
+	Terra and Strana are considered capital planets.
+	Defen

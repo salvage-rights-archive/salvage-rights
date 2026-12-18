@@ -1,0 +1,87 @@
+SOURCE: https://www.sarna.net/files/download/media/themes/windows/mech2_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_themes_windows_mech2_v2_zip_20261218.zip
+TITLE: mech2_v2.zip
+
+ZIP archive with 39 entries:
+  Mechwarrior move.cur (2238 bytes)
+  Mechwarrior Wallpaper.JPG (120800 bytes)
+  Busy.ani (11746 bytes)
+  Mechwarrior Wait.ani (4796 bytes)
+  Mechwarrior arrow.cur (2238 bytes)
+  Mechwarrior Beam.cur (2238 bytes)
+  Mechwarrior cross.cur (2238 bytes)
+  Mechwarrior EW.cur (2238 bytes)
+  Mechwarrior Help.cur (2238 bytes)
+  Mechwarrior IIWallpaper.JPG (129403 bytes)
+  Mechwarrior NESW.cur (2238 bytes)
+  Mechwarrior no.cur (2238 bytes)
+  Mechwarrior NS.cur (2238 bytes)
+  Mechwarrior NWSE.cur (2238 bytes)
+  Mechwarrior pen.cur (2238 bytes)
+  Mechwarrior up.cur (2238 bytes)
+  Mechwarrior II.Theme (5161 bytes)
+  Mechwarrior.Theme (5147 bytes)
+  My Computer.ico (5694 bytes)
+  NetworkNeighborhood.ico (5694 bytes)
+  Recycle Empty.ico (5694 bytes)
+  Recycle Full.ico (5694 bytes)
+  logo.sys (129080 bytes)
+  logos.sys (129080 bytes)
+  logow.sys (129080 bytes)
+  Read First.txt (1732 bytes)
+  Mechwarriorasterisk.wav (134916 bytes)
+  MechwarriorBin.wav (77384 bytes)
+  Mechwarriorcritical.wav (129350 bytes)
+  MechwarriorExclamation.wav (29990 bytes)
+  MechwarriorExit Windows.wav (35930 bytes)
+  Mechwarriormail.wav (25402 bytes)
+  MechwarriorMax.wav (352928 bytes)
+  Mechwarriorminimize.wav (51678 bytes)
+  MechwarriorQuestion.wav (75130 bytes)
+  Mechwarriorselect.wav (4800 bytes)
+  MechwarriorStart.wav (293752 bytes)
+  Popup.wav (3424 bytes)
+  Program error.wav (45978 bytes)
+
+--- Preview: Read First.txt ---
+Please use word wrap to read this.
+
+Mechwarrior  Ver.2
+
+Changes in this version are.  Stereo sounds and startup and shutdown screens.
+
+Theme installation.
+
+1. Make a new folder called "Mechwarrior" in your C:\Program Files\Plus!\Themes directory.
+2. Unzip the theme into this folder using Winzip or Pkunzip.
+3. Move or copy the two Mechwarrior.theme files to the C:\Program Files\Plus!\Themes directory.
+4. When you want to run the theme go to the Control Panel and then to Themes.  You will have the    choice of two "Mechwarrior" themes each with 800X 600 resolution.
+
+The Sounds:
+
+The sounds were taken from the game Mechwarrior 2 "The Clans"
+
+The Wallpapers:
+
+Both of the wallpapers were edited and modified for these Themes with Adobe Photoshop.
+
+The Icons:
+
+All the icons were made with Microangelo.
+
+Logos:
+
+ Put the logo.sys in C:\
+ Put the logos.sys and logow.sys in C:\windows.  If you want to keep your original logos, back them up first.  There is no need to backup the logo.sys.  The original with be restored when this one is removed.
+
+Note: 16 bit hi-color is the minimum recommended for these themes.
+
+Mechwarrior 2 was the game that saved Activision, so I've been told.  It is one great game and has spawned more than a few copy-cats.  No fan of the Mechwarrior series needs to be told anything about it really.  This game has a huge following around the world, both in the home and online. (Netmech) If you don't have the game yet, you should get it.  When you feel ready, go to Activision and download Netmech for free and play the best online at Kali.
+
+You can me Email if you like: jmccabe@iaw.on.ca
+
+Thanks for trying this theme package.  I hope you like it.
+Jim McCabe
+
+

@@ -1,0 +1,118 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_rivercanyon_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_rivercanyon_v1_z_20261218.zip
+TITLE: pa_s_rivercanyon_v1.zip
+
+ZIP archive with 2 entries:
+  River Canyon.dpk (541405 bytes)
+  River Canyon.txt (5107 bytes)
+
+--- Preview: River Canyon.txt ---
+Author: Bravo6
+
+E-mail: edpearce@dropshipcommand.com
+
+Title: River Canyon
+
+Mission Description: This is an assault in force to secure or destroy multiple objectives.
+
+
+Planet: Port Arthur  
+ 
+
+Primary objectives:  
+
+1. Destroy the Lizard Command Center
+2. Capture the Sensor Control
+3. Capture FASA Headquarters
+4. Capture the Mech Repair Bay 
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 850000
+                  Drop limit: 850
+                  Tech. Base: IS
+		  Hacks: Timberwolf patch
+		  Difficulty level: Veteran - Elite 
+
+
+Briefing:
+
+The Lizard Clan has extensive fortifications controlling the headwaters of the most critical 
+waterway on this planet.
+
+Your mission is to eliminate Lizard control over this sector. 
+
+Their facilities are on all three levels within the canyon. We established drop zones on three 
+segments of the canyon. One on the canyon floor and one each on higher elevations on either side 
+of the canyon.
+
+There are only a few times when all three groups will be in position for mutual support. The 
+canyon floor group will be able to give and receive support with either of the two other groups 
+but not both.
+
+A series of bridges on the canyon floor give that group more freedom of movement. The other two 
+groups must follow the course of the river canyon roads. Only lighter mechs will have the jump 
+capability to freely move from level to level.
+
+Tactical Warning:
+
+The Lizards have reportedly assigned some of their Leapin Lizard forces to this area.
+
+We estimate that you will face three Trinaries.
+
+The local commander belives in using artillery in depth. Expect key facilities to be within range 
+of supporting artillery. 
+
+Tactical Notices:
+
+The clan uses the highway on the upper level to move supplies to the main base. Take out the 
+bridges along the highway and you eliminate a large part of their supply system.
+There is at least one mech repair bay for each area of operation. That is if intelligence can be 
+trusted this time. Since we aren't sure we established a temporary base with a repair bay at Drop
+Zone 2. 
+ 
+
+Author comments: 
+
+This mission is an attempt to break new ground by requiring the player to control three separate
+units that are unable to combine forces for most of the map. Each force is on it's own level, 
+separated from the other two units by canyon walls. The river and its tributaries force the two 
+wing units (Drop Zones 1 and 3, each located half way up opposite canyon walls) to have to operate 
+independently, sometimes a great distance apart. In a few instances they are close enough 
+to provide supporting fire for each other. The third group, Drop Zone 2, is on the canyon floor.
+This group is able to stay close enough to either one of the other two groups to provide or 
+receive fire support. The player has to decide which group gets the support. Multiple bridges 
+gives the player the ability to move the canyon floor group to different tributaries to switch 
+support between the two wings.
+
+The player has enough RP and drop weight to field three full teams. Only at the end will all 
+your (surviving) mechs be able to operate as a cohesive group. All the other engagements will 
+involve two of the three units. Even when all three are in the area of combat they cannot maneuver
+as a cohesive group and the third group can only assist at extreme range. A careful observer will
+find the ability to merge two of the groups at midpoint of the mission.
+
+The canyon walls will allow jump jet mechs (up to Bushwhacker in weight) to move between the 
+units. Jump mechs are not necessary to win. You need heavily armored mechs to face the threats of
+this mission. 
+I recommend including a Stiletto-J for scouting, this adds to the fun. Only the Stiletto can jump
+to the highest level to scout the surrounding countryside. One playtester used only jump jet 
+mechs and defeated the spirit and intent of the game. As a result, I had to increase the height 
+of the upper walls for the first half of the map to prevent the entire force from jumping out of 
+the canyon, now only Stilettos can do that. Ahh, the value of playtesting.
+
+The playtesters that played this mission the way it was intended reported a challenging and
+enjoyable game.
+
+Beware the use of artillery in depth. The artillery is situated to provide supporting fire. 
+Some capturable buildings are within the range of another set of artillery positions under the 
+control of other towers. This is not cheating, it's proven defensive tactics used by today's 
+armed forces. If you design for defense in depth, you make sure that critical elements captured 
+by the enemy cannot be used against you. You have key locations within your own defensive works
+targeted by your own forces. That way when the enemy captures an asset you already have the 
+firing coordinates for that asset. 
+
+Nuff said. Have fun! 

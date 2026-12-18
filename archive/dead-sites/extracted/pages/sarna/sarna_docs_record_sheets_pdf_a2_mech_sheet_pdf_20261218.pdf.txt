@@ -1,0 +1,107 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/a2_mech_sheet.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_a2_mech_sheet_pdf_20261218.pdf
+TITLE: a2_mech_sheet.pdf
+
+�                                                                                  Mech Data
+
+BATTLEMECH                                               RECORD                    SHEET                                                                                                                     Type:                                 Tonnage:
+                                                                                                                                                                                                             Affiliation:                          Technology Base:
+                                                                                                                                                                                                             Thrust:
+                                                                                                                                                                                                                                                     Clan
+ARMOR DIAGRAM                                                        Center Torso                            Advanced                                                                                                                                Inner Sphere
+                                                                        Rear                                 Movement
+                            Head                         Left Torso                Right Torso                                                                                                               Weapons and Equipment Inventory
+           Left Torso                                      Rear                       Rear                    Vectors
+
+                                            Right Torso                                                          A                                                                                           Type                                       Loc. Heat Dam.
+
+                                                                                                       F                                     B
+
+                                                                                                          E                               C
+
+                Center                             Right Arm                               Left Torso Head Right Torso                                                                                       Ammo
+                Torso
+Left Arm                                                                                           Center
+                                                                                   Left Arm         Torso                      Right Arm
+
+                                                                                             Left Leg        Right Leg                                                                                       Total Heat Sinks: ( ) Single Double
+
+          Left                              Right             Damage                         Internal                                                                                                        Pilot Data:
+                                                              Transfer                       Structure
+          Leg                               Leg               Diagram                        Diagram                                                                                                         Name:
+                                                                                                                                                                                                             Gunnery Skill:
+                                                   Critical Hit Table                                                                                                                                                                           Piloting Skill:
+
+   Left Arm                                               Head                        Right Arm                                                                                                                    Hits Taken 1 2 3 4 5 6
+
+       1. Shoulder                                            1. Life Support             1. Shoulder                                                                                                        Consciousness # 3 5 7 10 11 Dead
+       2. Upper Arm Actuator                                  2. Sensors                  2. Upper Arm Actuator                                                                                                    Modifier +1 +2 +3 +4 +5
+                                                              3. Cockpit
+1-3 4. Hand Actuator 3. Lower Arm Actuator                    4.                   1-3 4. Hand Actuator 3. Lower Arm Actuator                                                                                Heat
+                                                              5. Sensors
+       5.                                                     6. Life Support             5.                                                                                                                 Overflow Heat Scale
+       6.                                                                                 6.
+                                                          Center Torso                                                                                                                                       30            Shutdown
+      1.                                                                                  1.
+      2.                                                       1. Engine                  2.                                                                                                                 29
+                                                               2. Engine
+4-6 4.3.                                                                           4-6 4.3.                                                                                                                  28            Ammo Explosion, avoid on 8+
+                                                      1-3 3. Engine 4. Gyro
+      5.                                                                                  5.                                                                                                                 27            Pilot Damage, avoid on 9+
+      6.                                                       5. Gyro                    6.
+                                                               6. Gyro                                                                                                                                       26            Shutdown, avoid on 10+
+    Left Torso                                                 1. Gyro                 Right Torso
+                                                               2. Engine                                                                                                                                     25            Random Movement, avoid on 10+
+       1.                                                                                 1.
+       2.                                             4-6 3. Engine 4. Engine             2.                                                                                                                 24            +4 Modifier to Fire
+
+1-3 3.4.                                                       5.                  1-3 3.4.                                                                                                                  23            Ammo Explosion, avoid on 6+
+                                                               6.
+       5.                                                                                 5.                                                                                                                 22            Shutdown, avoid on 8+
+       6.                                               Engine Hits                       6.
+                                                           Gyro Hits                                                                                                                                         21            Pilot Damage, avoid on 6+
+       1.                                                                                 1.
+       2.                                                Sensor Hits                      2.                                                                                                                 20            Random Movement, avoid on 8+
+                                                        Life Support
+4-6 3.4.                                                                           4-6 3.4.                                                                                                                  19            Ammo Explosion, avoid on 4+
+                                                              Battle Value:
+       5.                                                      Cost, C-Bills:             5.                                                                                                                 18            Shutdown, avoid on 6+
+       6.                                                                                 6.
+                                                                                                                                                                                                             17            +3 Modifier to Fire
+    Left Leg                                                                           Right Leg
+                                                                                                                                                                                                             16
+       1. Hip                                                                             1. Hip
+       2. Upper Leg Actuator                                                              2. Upper Leg Actuator                                                                                              15            Random Movement, avoid on 7+
+       3. Lower Leg Actuator                                                              3. Lower Leg Actuator
+       4. Foot Actuator                                                                   4. Foot Actuator                                                                                                   14            Shutdown, avoid on 4+
+       5.                                                                                 5.
+       6.                                                                                 6.                                                                                                                 13            +2 Modifier to Fire
+
+                                                                                                                                                                                                             12
+
+                                                                                                                                                                                                             11
+
+                                                                                                                                                                                                             10            Random Movement, avoid on 6+
+
+                                                                                                                                                                                                             09
+
+          Velocity Record                                                                                                                                                                                    08            +1 Modifier to Fire
+                    Turn# 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+                    Thrust                                                                                                                                                                                   07
+
+                  Velocity                                                                                                                                                                                   06
+          Effective Velocity
+                                                                                                                                                                                                             05            Random Movement, avoid on 5+
+             Altitude Level
+                Fuel                                                                                                                                                                                         04
+
+                                                                                                                                                                                                             03
+
+                                                                                                                                                                                                             02
+
+                                                                                                                                                                                                             01
+
+                                                                                                                                                                                                             00
+
+� 2003 WizKids Games,LLC.BattleTech �,AeroTech �,AeroTech 2 TM and the WKGames logo are trademarks and/or registered trademarks of WizKids,LLC.All rights reserved.Permision to photocopy for personal use.

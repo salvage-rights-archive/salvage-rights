@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2/patches/bttlmstr.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_patches_bttlmstr_zip_20261218.zip
+TITLE: bttlmstr.zip
+
+ZIP archive with 4 entries:
+  BTTLMSTR.EXE (45685 bytes)
+  BATTLE.BAT (73 bytes)
+  FILE_ID.DIZ (125 bytes)
+  READ.ME (271 bytes)

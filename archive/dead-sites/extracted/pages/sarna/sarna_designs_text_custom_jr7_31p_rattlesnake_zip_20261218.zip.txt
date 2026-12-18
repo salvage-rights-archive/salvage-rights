@@ -1,0 +1,83 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/jr7-31p_rattlesnake.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_jr7_31p_rattlesnake_zip_20261218.zip
+TITLE: jr7-31p_rattlesnake.zip
+
+ZIP archive with 1 entries:
+  jr7-31p_rattlesnake.txt (2822 bytes)
+
+--- Preview: jr7-31p_rattlesnake.txt ---
+                          BattleMech Technical Readout
+
+JR7-31P Rattlesnake
+
+Mass: 35 tons
+Chassis: Standard
+Power Plant: Magna 245 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: 7
+   Jump Capacity: 210 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 5
+BattleTechnology #21
+Conversion from a Jenner chassis.  The 31P listed 
+appears here as the 31P C3; the "original" 31P had no C3 
+slave (medium laser is stated instead) but is otherwise 
+identical, so both are named JR7-31P Rattlesnake.
+
+Type: JR7-31P Rattlesnake
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 35
+
+Equipment                                                Mass
+Internal Structure:                                       3.5
+Engine:               245 XL                              6.0
+   Walking MP:          7
+   Running MP:         11 
+   Jumping MP:          7
+Heat Sinks:            11 [22]                            1
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         116  FF                             6.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            11               15
+   Center Torso (Rear):                       6
+   R/L Torso:                8               11
+   R/L Torso (Rear):                          5
+   R/L Arm:                  6               11
+   R/L Leg:                  8               16
+
+  BV : 1230   Cost : 6064763
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                   H         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  LT         1        3       1.0
+Small Laser                   LT         1        1       0.5
+*** HS LT1 RT1 
+*** FF RL1 RL1 LL1 LL1 RA1 RA1 RA1 RA1 RA1 LA1 LA1 LA1 LA1 LA1 
+ 
+*** END
+
+

@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_mc2demo_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_mc2demo_v1_zip_20261218.zip
+TITLE: pa_s_mc2demo_v1.zip
+
+ZIP archive with 2 entries:
+  MC2Demo.txt (706 bytes)
+  MC2Demo_V1.dpk (126627 bytes)
+
+--- Preview: MC2Demo.txt ---
+Author: Timberwolf
+
+Date: 18/3/2000 
+
+E-Mail: timberwolf_0@yahoo.com
+
+Mission Title: MechCommander 2 Demo
+
+Description (brief): Destroy all Enemies, Destroy Sensor Control Building, Return to Beachhead.
+
+Planet: Port Arthur
+
+Mission Type: Solo
+
+Small Artillery: 2
+Large Artillery: 0
+Sensor Probes: 0
+Camera Drones: 0
+Time Limit: None
+Resource Points: 416780 rp 
+Drop Weight:  370T
+Technology Base: Mix\Merc
+Difficulty: Elite
+
+A fun little map that mimicks the map from the Gamestock movie, and screenshots.
+I put you in the position of the mercenary commander under the employment of the Cappellans.
+Davion froces are fairly strong, and the fight will most likely end in the base.

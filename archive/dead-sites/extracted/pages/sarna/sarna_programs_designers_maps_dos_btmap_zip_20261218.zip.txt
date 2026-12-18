@@ -1,0 +1,6 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/dos/btmap.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_dos_btmap_zip_20261218.zip
+TITLE: btmap.zip
+
+Extraction error: NotImplementedError: That compression method is not supported

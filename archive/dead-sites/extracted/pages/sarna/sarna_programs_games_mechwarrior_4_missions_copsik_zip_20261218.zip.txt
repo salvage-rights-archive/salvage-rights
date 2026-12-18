@@ -1,0 +1,29 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/copsik.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_copsik_zip_20261218.zip
+TITLE: copsik.zip
+
+ZIP archive with 7 entries:
+  readme.txt (788 bytes)
+  resource/maps/copsik.mw4 (1202973 bytes)
+  resource/maps/copsik.dep (2860 bytes)
+  resource/UserMissions/Copsik.tga (37650 bytes)
+  resource/UserMissions/copsik.mw4 (1608692 bytes)
+  resource/UserMissions/Copsik.nfo (1638 bytes)
+  resource/UserMissions/copsik.dep (12284 bytes)
+
+--- Preview: readme.txt ---
+Map: Copsik
+Author: WhiteFeather
+http://www.MekTek.net
+
+Deep in Steiner space lies a dark, stormy planet.  Located on this planet is the Steiner's maximum secruity prison, Copsik.  Only the most sadistic and corrupt people are sent to this prison, and though they don't tell you it is offen rumored that Copsik is the home of all POWs.  The location of Copsik has been secret for decades, and only now has been discovered.
+
+Setting:  Game looks best with Weather ON and Pea Soup Fog.
+
+Supports: Supports up to 2 teams for Attrition, Team Attrition, Destruction, Team Destruction, King Of The Hill, Team King Of The Hill.
+
+Install: Unzip all files (except this readme) to your MechWarrior4 Vengeance folder with "Use Folder Names" selected.
+
+Assistance: Http://www.MekTek.net
+

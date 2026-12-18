@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/decals/fasadecals.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_decals_fasadecals_zip_20261218.zip
+TITLE: fasadecals.zip
+
+ZIP archive with 12 entries:
+  banditking.tga (4114 bytes)
+  bandofdam.tga (4114 bytes)
+  ccnew.tga (4114 bytes)
+  marianheg.tga (4114 bytes)
+  newbpirates.tga (4114 bytes)
+  oberon.tga (4114 bytes)
+  readme.txt (2657 bytes)
+  rimworlds.tga (4114 bytes)
+  tortuga.tga (4114 bytes)
+  widowmaker.tga (4114 bytes)
+  wob.tga (4114 bytes)
+  wolverine.tga (4114 bytes)
+
+--- Preview: readme.txt ---
+This is a collection of new decals for use with the game Mechwarrior 4: Vengeance. To use them put the decals you wish to use in the following directory. "Mech4/Content/textures/customdecals". The next time you run the game, go into "Options" and select the decal.
+These decals are based on or are original artwork created by Fasa. I make no claim as to ownership of the designs. 
+These zip may be freely distributed as long as this text file is included. These decals may not appear in any "pay for" website, CD or collection of any kind without written approval beforehand by myself AND Fasa. 
+I can be reached at Solarmech@aol.com  
+This is a small batch of decals with only 11 included. Also the quality varies some. With some decals, the 32 x 32 format was just to small to get results I wanted. 
+Since some of these designs are not well known, a brief expanation will be given. 
+
+banditking.tga Based on a genaric insignia for the Bandit Kingdoms from the 1st Periphery Source book.
+bandofdam.tga The insignia for the very successfull pirate group, Vance Rezak's Band of the Damned. 
+ccnew.tga The current insignia for the Capellan Confederation. For some reason they have the old one (3025 era) in the game. 
+marianheg.tga The Marian Hegemony. The 4th most powerfull Periphery state. A Rome wannabe.
+newbeltpirates.tga An enhaced version of the New Belt Pirates insignia from MW3: Pirates Moon. A pirate group stuck right in the middle of the Clan invasion zone. Future uncertain. But don't count them out.
+oberon.tga Oberon Confedertaion. A Bandit Kingdom that was moveing towards legitimacy. Was in the path of the Clan Invasion of the Inner Sphere. Some Oberon forces may have escaped the destruction of the Confederation. 
+rimworlds.tga The Rim Worlds Republic. Former realm of Stefan Aramis. The man who destroyed the First Star League in 2765. (In for historical value.)
+tortua.tga Not sure if this is the insigia of the Tortuga Dominions (in 3025) or that of thier leader "Lady Death" Trevaline. Davion cleared out the Tortuga pirates in 3042. But a renagade mercinary unit went pirate in 3052 (or so) and took over the Dominions. (Included becouse it looked good. :)
+widowmaker.tga A Clan that was absorbed by Clan Wolf in 2834 (In for historical value. Also looks good.) 
+wob.tga Word of Blake. A splinter group of Comstar. Invaded and took over Terra in 3058. They are powerfull and fanatical. May be up to something big in the near future. (Quality on this one is not the best.)
+wolverine.tga Clan Wolverine. The fist Clan to be Annihilated in 2823. It is belives there may have been survivors. (In for historical value)  

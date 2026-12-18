@@ -1,0 +1,2164 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/ubtn_1.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_ubtn_1_pdf_20261218.pdf
+TITLE: ubtn_1.pdf
+
+United Battletech News
+- The new Lifesupport -
+
+                           Ausgabe 1: August 2003
+
+
+Impressum
+
+Redaktionsleitung
+
+Michael Meeves und Michael Hoffmann
+
+Redaktion:
+
+Frank Dolde
+Jochen Wenzel
+Mario Holl
+Oliver Busch
+Philipp Heiermann
+Sebastian M�ller
+
+Offizieller Kontakt:
+
+Christoph Nick und Sascha Scherhak
+
+Einen Dank an FanPro f�r die alten FanPro
+Ver�ffentlichungen, die ihr hier unter der Rubrik
+FanPro - Classics wieder findet.
+
+Die Redaktion ist zu erreichen unter:
+Redaktion@ubtn.battletech.info
+�ber Leserbriefe freuen wir uns unter: Leserbriefe@ubtn.battletech.info
+
+Rechtliche Hinweise:
+
+BattleTech, BattleMech Mech und Mechwarrior sind eingetragene Warenzeichen der Wizkids
+LLC, WA, USA.
+Copyright � 2001 by WizKids, LLC. All Rights Reserved.
+Alle rechte Vorbehalten, Ausdruck zum privaten Gebrauch und zur kostenlosen Weitergabe sind
+ausdr�cklich erlaubt.
+
+Sonstige nicht von diesem Copyright abgedeckten Inhalte stehen im geistigen Eigentum der
+jeweiligen Autoren. Auch diese d�rfen nicht ohne vorherige schriftliche Zustimmung durch die
+Redaktion kopiert, vervielf�ltigt, gespeichert oder auf sonstige Weise verbreitet werden.
+
+
+Inhaltsverzeichnis
+
+Impressum                                                             2
+
+Inhaltsverzeichnis                                                    3
+
+Vorwort                                                               4
+
+Die Geschichte der Kr�ten                                             5
+
+Hauberk Angriffsgefechtsr�stung                                       10
+
+Clangefechtsr�stung                                                   12
+
+Mechwarrior Dark Age - Eine �bersicht                                 14
+
+Das Gesetz des Krieges - Szenario                                     17
+
+Lahnstein -Con 2003 (3035) Oder Ich hab Feind auf 5 ist das Schlimm?  23
+
+How To: Con Kampagnen- Teil 1                                         28
+
+Technical Readout: Lineholder II KW2-LR235                            45
+
+
+Vorwort
+
+Endlich ist es wieder so weit. Die neue Ausgabe der UBTN, die gleichzeitig nach der Testausgabe
+   vom Fr�hjahr die erste richtige Ausgabe sein soll, ist fertiggestellt.
+
+Wie haben uns bem�ht, einige der Anregungen aufzugreifen und zum implementieren. Leider hat
+   dies l�nger gedauert, als beabsichtigt, weil technische und zeitliche Probleme insbesondere in
+   der Endredaktion ihre deutlichen Spuren hinterlassen haben. Wir (und insbesondere meine
+   Wenigkeit) geloben hier Besserung.
+
+Nun aber zum vorliegenden Heft. Wir haben uns diesmal entschieden, ein Themenheft zu gestalten,
+   wie dies von einigen Lesern gefordert wurde. Wie man schon auf den ersten Seiten erraten kann,
+   dreht sich alles in dieser Ausgabe um Gefechtsr�stungen. Wir hoffen, dass wir sowohl Inhalt und
+   Gestaltung diesmal zur Zufriedenheit der Leser ausgefallen ist. Bewu�t wurde etwa um der
+   Druckerfreundlichkeit auf allzu viele Bilder verzichtet. Au�erdem wurde zur Verbesserung der
+   �bersicht die Bookmark Funktion des Acrobats verwendet, man kann auf diese Weise direkt
+   zum jeweiligen Artikel springen.
+
+Wie immer freuen wir uns auf Feedback jeglicher (nunja, fast jeglicher ;-)) Art. Wir sind sowohl
+   unter der im Impressum genannten Emailadresse als auch im eigens eingerichteten Unterforum
+   im Forum von www.battletech.info zu finden.
+
+Es bleibt an dieser Stelle noch viel Spass bei der Lekt�re zu w�nschen.
+
+Philipp "Hammer" Heiermann
+
+
+                        Die Geschichte der Kr�ten
+
+                                   Von Sebastian ,,Wuffel" M�ller
+
+3050 brachen sie �ber die Innere Sph�re hinein wie eine Seuche und �berrollten gro�e Teile der
+Truppen der Nachfolgestaaten mit sehr geringen eigenen Verlusten, die Clans.
+Als sie das erste mal in der Inneren Sph�re hereinbrachen hielt man sie gar f�r au�erirdische Invasoren.
+Ein Grund daf�r waren die �bergro�en Infanteristen, genannt Kr�ten. Diese hielten sogar dem
+Beschuss aus schweren Mechwaffen stand, ohne kampfunf�hig zu werden. Doch bei diesen Aliens
+handelt es sich nicht, wie erst angenommen um au�erirdische Lebensformen, sondern um durch
+Gentechnologie auf k�rperliche Gr��e und Kraft gez�chtete Menschen, die in riesigen R�stungen
+steckten, die ihre Kampfkraft noch um ein Vielfaches steigerten.
+Lange Zeit hatte die Innere Sph�re diesen Kampfmaschinen nichts entgegenzusetzen, hatten sich
+die Nachfolgestaaten doch in den vier schrecklichen Nachfolgekriegen fast wieder in die Steinzeit
+zur�ckgebombt.
+
+Nach der schmerzhaften Erkenntnis, dass diese Infanteristen es sogar mit den schwersten Mechs
+aufnehmen konnten, begannen die Nachfolgestaaten mit ihren eigenen Projekten, diese
+Kampfpanzerungen nachzubauen. Die Wissenschaftler der Freien Inneren Sph�re konnten jedoch
+kein wirkliches Vorbild auftreiben und so mussten sie lange in der Vergangenheit suchen, um einen
+Prototypen zu finden. Diesen fanden sie in der Night Hawk-Kampfpanzerung, einem alten Modell
+der SBVS, das von deren Spezialeinheiten genutzt wurde. Basierend auf diesem Modell begann
+man mit der Planung. Dieser langwierige Vorgang wurde durch die ersten Siege der FIS-Truppen
+beschleunigt, bei denen einige Clan-Kampfpanzerungen erobert und untersucht werden konnten.
+Das erste kampff�hige Modell stammt aus dem Vereinigtem Commonwealth, genauer gesagt aus
+dem New Avalon Institut der Wissenschaften (NAIW).
+
+Die Forscher brauchten schnellst m�glich Ergebnisse und so wurden einige Modelle der
+Kampfpanzerung an VerCom-Einheiten an der Clanfront sowie Elites�ldnereinheiten, wie die Gray
+Death Legion vergeben, welche die Kampfpanzerung sogleich weiter verbesserte. Die anderen H�user
+lieferten ebenfalls Ergebnisse, jedoch waren alle Kampfpanzerungen denen des NAIW fast
+gleichwertig und deshalb spricht man jetzt von Standard-Kampfpanzerung der Freien Inneren Sph�re.
+Diese Kampfpanzerung ist den Clan-Elementarr�stungen jedoch weit unterlegen, da sie keine KSR-
+Lafette tragen kann. Auch Sprungd�sen konnten erst nach dem Sieg auf Tukayyid 3052 integriert
+werden.
+Als der Inneren Sph�re schlie�lich klar wurde, dass ihre Modelle wohl nie die Kampfkraft der Clan-
+Elementare erreichen w�rden, schlugen sie einen anderen Weg ein. Sie spezialisierten ihre
+Kampfpanzerungen immer weiter. Die Ergebnisse dieser Forschungen sind sehr ansehnlich. Ein
+Grund f�r die schleppende Entwicklung der Kampfpanzerungen ist die mangelnde Bereitschaft der
+Nachfolgef�rsten bei der Forschung zusammenzuarbeiten. Dies erkl�rt sich mit der auf kurze Sicht
+gebannten Gefahr durch die Clans. Jedes Haus bringt nun die eigenen Modelle hervor. Die Liga
+Freier Welten beispielsweise entwickelte in enger Zusammenarbeit mit Blakes Wort einige innovative
+R�stungen.
+Die Achileus-Kampfpanzerung zum Beispiel tr�gt eine Anti-Mechwaffe im rechten Arm, sowie
+eine Anti-Infanteriewaffe im linken Arm. Zus�tzlich beinhaltet sie Sprungd�sen, sowie zwei voll
+funktionsf�hige H�nde und ein von Blakes Wort entwickeltes Tarnsystem, welches das Aufsp�ren
+der Achileus deutlich erschwert. Die Standardproduktion der Achileus begann im Juli 3057.
+Ein weiteres Gemeinschaftsprojekt der Liga Freier Welten und Blakes Wort ist die Longinus-
+Kampfpanzerung.
+
+
+Bei der Longinus-R�stung handelt es sich um eine ziemlich genaue Kopie der
+Elementarkampfpanzerung, im rechten Arm tr�gt sie eine Anti-Mechwaffe, der linke Arm endet in
+einer Greifzange. Den wirklichen Durchbruch bei der Longinus stellt jedoch die KSR2-Lafette dar.
+Diese kann nur eine Salve abgeben, nicht zwei wie das Clanpendant, allerdings ist das eine Salve
+mehr als bei der Standard-IS-Kampfpanzerung. Der Einsatz der Sprungd�sen, sowie Antimech-
+Angriffe sind bei geladener Raketenlafette jedoch nicht m�glich.
+Die Massenproduktion der aufgrund all ihrer F�higkeiten teuren Kampfpanzerung begann im
+Dezember 3057, zu sp�t f�r Operation Guerrero, allerdings waren die Milit�rs erleichtert, als die
+Longinus �berhaupt fertiggestellt wurde, da bei den ersten Tests 3056 nicht mit einem Erfolg gerechnet
+werden konnte.
+
+Weitere erfolgreiche Designs stammen aus dem Vereinigtem Commonwealth, die ihre Vorreiterrolle
+auf diesem Gebiet jedoch aufgrund des Wiederaufbaus ihrer Truppen nach dem Ende der Clankriege
+aufgeben mussten. Eine der besten Entwicklungen des Vereinigten Commonwealths ist der Infiltrator
+Mk. II. Wie vom Namen her zu vermuten handelt es sich dabei um die Weiterentwicklung der
+Infiltrator-Kampfpanzerung, die aufgrund ihrer vielen Schw�chen ,,watschelnder Spielzeugroboter"
+genannt wurde. Dabei ist die Entwicklung der Infiltrator Mk. II ein Gl�cksfall. 3057 fand das
+Geheimdienstsekretariat heraus, dass die Gray Death Legion einige Mark XXI Nighthawk-
+Panzerungen besa�. Archon-Prinz Steiner-Davion verlange die �berf�hrung dieser fr�hen
+Kampfpanzerungen, sodass diese am NAIW demontiert werden konnten. Die Nighthawks wurden
+zerst�rt, jedoch konnte aufgrund ihrer ,,Sezierung" die Infiltrator Mk. II entwickelt werden.
+Die Bewaffnung besteht aus einer MagShot Gauss-Rifle, der fortschrittlichsten Scharfsch�tzenwaffe
+der AVS. Desweiteren besitzt die Kampfpanzerung Sprungtornister, eine kleine ECM-Einheit, ein
+modernes Tarnsystem, sowie zwei komplett nutzbare H�nde. Seit M�rz 3060 wird die Infiltrator
+Mk. II in Massen hergestellt.
+
+Auch die Konf�deration Capella entwickelte ihre eigene Kampfpanzerung. Eigentlich wollte Sun-
+Tzu drei komplett neue Modelle entwickeln lassen, jedoch war dies aufgrund der mangelnden
+Erfahrung der Konf�deration mit Kampfpanzerungen nicht m�glich. Stattdessen wurde auf die
+Standardkampfpanzerung zur�ckgegriffen und an ihr die Ver�nderungen vorgenommen.
+Das Ergebnis ist die Fa Shih-Kampfpanzerung, deren Design auf der Standardkampfpanzerung der
+Inneren Sph�re basiert. Aufgrund der Vorliebe der Konf�deration tr�gt die Fa Shih zus�tzlich zu
+einer Anti-Mechwaffe und der Sprungd�sen noch einen Tornister, der mit Minen gef�llt ist. Jede
+Kampfpanzerung ist f�hig aus der Luft ein Minenfeld zu legen, sowohl Standardminen, Vibraminen
+und Minen mit Fernz�ndung. Die Entwicklung der Fa Shih begann im April 3056 und die
+Massenproduktion lief im M�rz 3062 an. Ohne die Hilfe durch Blakes Wort h�tte sich die Entwicklung
+der Fa Shih wahrscheinlich noch weiter hinausgez�gert.
+
+Schon kurz nach der Abspaltung der Lyranischen Allianz befahl Archon Katherine Steiner-Davion
+die Entwicklung neuer Kampfpanzerungen, um die Unabh�ngigkeit vom Vereinigtem
+Commonwealth zu beweisen. Dabei st�tzten sich die Entwickler auf eine Studie des NAIW, die
+besagt, dass nur vierbeinige Kampfpanzerungen schwere Waffen tragen k�nnen. Dies war die
+Geburtsstunde des Fenrir, der nach dem D�monenwolf der germanischen Mythologie benannt wurde.
+Beim Fenrir handelt es sich eher um eine mobile Waffenplattform als um eine echte Kampfpanzerung,
+da sie aufgrund ihrer vier Beine aus einem ,,Cockpit" aus gesteuert wird. Der Fenrir ist au�erdem
+nur relativ leicht gepanzert und kann weder auf Omnimechs transportiert werden, noch Anti-
+Mechattacken durchf�hren. Die relativ hohe Geschwindigkeit gleicht den Mangel von Sprungd�sen
+wieder aus. Doch die riesige Feuerkraft des Fenrir macht seine Schw�chen wieder wett.
+Der Fenrir kann einen mittleren Impulslaser tragen, die gr��te Waffe, die je in einer Kampfpanzerung
+eingesetzt wurde.
+
+
+Alternativ kann der Fenrir mit 3 leichten Lasern, 2 leichten Impulslasern, 3 MGs oder 1 KSR4-
+Lafette mit Munition f�r 4 Salven best�ckt werden.
+
+Auch das Draconis Kombinat entwickelte Kampfpanzerungen. Neben der Raiden, bei der es sich
+nur um eine ,,�sthetischere" Version der Standardkampfpanzerung handelt, entwickelten sie noch
+die leichte Scoutpanzerung Kage und die schwere Kanazuchi. Letztere w�re fast nie fertiggestellt
+worden. Anfangs wurde sie unter dem Namen Komodo entwickelt, doch aufgrund ihrer schweren
+Bewaffnung und Panzerung, war der Komodo nur eine extrem langsame Zielscheibe. Das Projekt
+wurde eingestellt und nur aufgrund der Hartn�ckigkeit einiger Wissenschaftler, die ohne Gehalt
+weiterarbeiteten konnte ein neuer Prototyp vorgestellt werden. Diesmal kam es nicht zu Verletzungen
+beim Piloten und die Kampfpanzerung �berzeugte sogar Koordinator Theodore Kurita, der das
+Projekt sofort wieder anlaufen lie�.
+Die Kampfpanzerung wurde unter dem Namen Kanazuchi produziert, da der Name Komodo f�r
+den Elementarabwehrmech der VSDK verwendet wird. Bei ihren Feldtests �berstand die Kanazuchi
+sogar einen direkten PPK-Treffer einer eroberten Mad Cat, der Pilot der Kanazuchi konnte sogar
+das Feuer erwidern. Die Kanazuchi verf�gt �ber einen mittelschweren Laser im rechten Arm,
+zwei einsch�ssige KSR2-Lafetten auf der Schulter, sowie zwei Anti-Infanteriewaffen.
+Der Pilot steuert die Kanazuchi, deren einziger Nachteil ihre Langsamkeit ist, sitzend von einem
+
+                                   Cockpit aus. Aufgrund ihre Tr�gheit kann die Kanazuchi weder auf
+                                   Mechs getragen werden, noch Anti-Mechangriffe ausf�hren.
+
+                                   Das zweite Design des Draconis Kombinats ist die Kage-
+                                   Scoutpanzerung. Diese wurde von DEST-Veteranen speziell f�r
+                                   DEST-Truppen konstruiert. Die Anforderungen waren klar, man
+                                   wollte keine gro�e Feuerkraft, sondern nur hohe Beweglichkeit, gute
+                                   Tarnung und eine gro�e Sprungreichweite. Letzteres stellte auch das
+                                   gr��te Problem dar. Bei den Tests der Kage (deutsch: Schatten) kamen
+                                   mehrere Testpiloten bei den Flugversuchen ums Leben, da die Kage
+                                   die Neigung zu unkontrollierten Man�vern hatte und sich so mit dem
+                                   Kopf zuerst in den Boden rammte.
+                                   Dieses Problem wurde durch das Anbringen von Fl�geln und
+                                   Steuerungsflossen behoben, wobei letztere bei Nichtgebrauch zur
+Reduzierung der Sichtbarkeit eingefahren werden. Eine Kage-Panzerung tr�gt normalerweise nur
+eine Infanteriewaffe, ein Soldat pro Zug ist jedoch mit einer Anti-Mechwaffe ausger�stet, entweder
+einem MG, einem leichten Laser, Flammenwerfer oder leichtem ZES zum Markieren von Zielen
+f�r Arrow IV-Einheiten.
+Viele werden sich wundern, wo die Geschichte der Clan-Elementare bleibt. Die Frage ist berechtigt
+und die Antwort einfach, die Clans bauten zwar ihre Elementarpanzerung weit vor der Inneren
+Sph�re, allerdings benutzten die Clans w�hrend der Invasion nur die Standardelementarpanzerung.
+Die neuen Modelle wurden erst als Antwort auf die Artenvielfalt der Inneren Sph�re konstruiert.
+Doch nun zur Geschichte der Clan-Panzerungen. Diese ist den Bewohnern der Inneren Sph�re fast
+unbekannt. Die Exodus-Flotte nahm nat�rlich einen Gro�teil der Nighthawk-Panzerungen mit,
+doch diese waren f�r den Kampfstil der Clans v�llig ungeeignet.
+
+Erst als Clan Wolf die Tauchanz�ge der Goliathsskorpione zu Gesicht bekam �nderte sich etwas
+an diesen Ergebnissen. Der Tauchanzug der Goliathsskorpione dienten dazu Rohstoffe aus den
+Ozean des Planeten Dadga zu f�rdern. Dazu mussten die Arbeiter in gro�e Tiefen verdringen, wo
+die Panzerung dem Druck standhalten und �ber eine autarke Sauerstoffversorgung verf�gen mu�te.
+Clan Wolf wurde das Kampfpotential dieser Tauchanz�ge schnell bekannt und so bauten die
+Konstrukteure die Elementarpanzerung, aufbauend auf dem Tauchanzug.
+
+
+Diesmal spielte die Geschichte sich anders ab, diesmal wurde keine Entwicklung f�r den Krieg den
+Zivilisten zu Nutze, sondern eine zivile Entwicklung den Kriegern.
+Clan Wolf f�gte dem Tauchanzug zus�tzliche Panzerung, sowie Waffen und Sprungd�sen hinzu
+und die Elementarpanzerung konnte gleich in einigen Tests gegen die H�llenr�sser 2868 eingesetzt
+werden.
+
+Allerdings war die Elementarpanzerung noch nicht komplett, es fehlte der namensgebende Elementar.
+Noch steuerten ,,normalw�chsige" Krieger die Kampfpanzerungen. Doch schon 2868 setzten die
+H�llenr�sser Elementare ein, allerdings als konventionelle Infanterie. Nun, der Verlauf der Geschichte
+war voraussehbar. Nach einer Reihe von Tests besa�en die H�llenr�sser einige Kampfpanzerungen
+und die W�lfe das Wissen zum Z�chten von Elementaren. Clan Wolf entwickelte weitere
+Kampfpanzerungen, von denen sich jedoch keine durchsetzen konnte, sie w�rden jedoch sp�ter
+wieder eine Rolle spielen.
+
+Lange Zeit tat sich kaum etwas auf dem Gebiet der Kampfpanzerungen. �ber die Jahre hinweg
+nahmen alle Clans Elementare in ihren Touman auf, doch reichte ihnen die Variabilit�t der
+Elementarpanzerungen aus.Dies sollte sich erst w�hrend der Invasion der Inneren Sph�re �ndern.
+Nach der schrecklichen Niederlage von Tukayyid waren die Clans geschockt �ber den Umstand,
+dass die Innere Sph�re Kampfpanzerungen entwickelt hatte, die der Elementarpanzerung in punkto
+Feuerkraft �berlegen waren. Daher lie� Khan Malavai Fletcher von den H�llenr�ssern 3054 eine
+neue Kampfpanzerung in Auftrag geben.
+Die Anforderungen an die neue Kampfpanzerungen waren klar definiert. Sie sollte �ber eine bessere
+Feuerkraft verf�gen als die Elementarpanzerung und selbst st�rkstem Beschuss standhalten. Fr�here
+Projekte dieser Art waren gescheitert, doch neue Entwicklungen auf dem Gebiet der Metallurgie
+und der Elektronik beziehungsweise Myomertechnik erm�glichten nun doch die Herstellung einer
+Kampfpanzerung mit den neuen Anforderungen.
+Die einzige waffentechnische Neuerung der Gnome-Panzerung (benannt nach dem elementarem
+Wesen, das auf der Erde lebte) besteht nur in der verbesserten KSR2-Lafette, deren Treffersicherheit
+erh�ht wurde. Im rechten Arm tr�gt die Gnome einen leichten ER-Laser der linke Arm endet in
+einer Greifzange. Daf�r ben�tigt man schon eine Waffe vom Schlage eines Gaussgesch�tzes, um
+die Gnome mit einem Schuss zu zerst�ren. Dieser enorme Panzerungsvorteil wurde auf Kosten der
+Geschwindigkeit erkauft, die Sprungreichweite der Gnome betr�gt nur 60 Meter.
+
+Die ersten Gnome-Panzerungen gingen im Fr�hling 3056 an die Alpha Keshik der H�llenr�sser
+und im j�hrlichen Wettkampf mit der Omega Keshik zeigten die Gnome ihre �berlegenheit, indem
+sie die konventionellen Elementare vernichtend schlug. Obwohl es sich nur um eine Simulation
+handelte, befahl Khan Malavai Fletcher sofort eine Erh�hung der Produktionsrate.
+
+Clan Feuermandrills Wissenschaftler waren fasziniert vom Konzept schwerer Kampfpanzerungen
+des Clans H�llenr�sser, doch erkannten sie, dass es unsinnig w�re eigene Anstrengungen zu
+unternehmen f�r ein eigenes Modell zu investieren, das sie auch einfach durch Besitztests erwerben
+konnten. Stattdessen belebten sie ein altes Projekt wieder, eine Kampfpanzerung genannt Salamander.
+Diese Kampfpanzerung geriet aufgrund ihres Einsatzgebietes in Vergessenheit, n�mlich der
+Infanterieabwehr, die seit dem Aussterben der konventionellen Infanterie unter den Clans ebenfalls
+altmodisch wurde. Doch war den Feuermandrills bekannt, dass die Innere Sph�re sehr auf
+Verbundwaffentaktiken setzt, die auch Infanterie beinhalten. Da die Feuermandrills jedoch ein
+Heimatclan sind, konnte Infanterieabwehr nicht die einzige Aufgabe des Salamander sein. Stattdessen
+wurden die Mech-Abwehrsysteme aufger�stet.
+
+
+Der Salamander verf�gt �ber je einen Flammenwerfer pro Arm sowie eine einzelne Inferno-KSR.
+Diese Bewaffnung reduziert sein Einsatzgebiet auf den Stadtkampf. Zur Verbesserung seiner Mech-
+Abwehrf�higkeiten verf�gt der Salamander �ber zwei Klauen und Magnetstiefel, die
+Schwarmattacken und Beinattacken erleichtern.
+Aufgrund seiner ,,feurigen" Bewaffnung besitzt der Salamander eine flammenresistente Panzerung,
+was ihn gegen Infernoraketen, Wald- und Hausbr�nde unempfindlich macht.
+Trotz der internen K�mpfe zwischen den Kindraas gelang es der Kindraa Faraday-Tanaga 3058 die
+Feldtests abzuschlie�en.
+
+Eine sehr interessante Idee hatte die Wissenschaftlerkaste Clan Wolkenkobras. Dieser Clan ist
+ber�hmt f�r seine Luft/Raumelemente, daher lag es den Entwicklern nah, eine flugf�hige
+Kampfpanzerung zu entwickeln.
+Auch wenn die Flugeigenschaften nicht wirklich perfekt waren sind die F�higkeiten der Sylph-
+Kampfpanzerung doch beeindruckend. Dank mehreren separaten Auslass�ffnungen an den
+Sprungd�sen ist ein stabiler Flug �hnlich dem eines Senkrechtsstarters m�glich. Daf�r fallen
+Bewaffnung und Panzerung der Sylph sehr gering aus. Die Bewaffnung besteht nur aus einem
+Mikro-Pulslaser und einer Mikro-Clusterbombe.
+
+Nach seiner Einf�hrung 3060 wurde der Sylph nur von Clan Wolkenkobra
+eingesetzt. Die Clans Schneerabe und Diamanthai setzten erst eine Hand
+voll Sylphs ein, die sie in Besitztests erbeutet hatten.
+
+Ein weiteres sehr innovatives Design stammt von Clan Goliathskorpion.
+Diese konstruierten ihre Kampfpanzerung noch enger an dem Vorbild, dem
+Tauchanzug. Ziel der Entwicklung war n�mlich eine Unterwasser-
+Kampfpanzerung, die Undine. Die Undine verf�gt �ber einen ER-Mikro-
+Laser und eine multifunktionelle leichte Torpedo/Raketen-Lafette mit nur
+einem Schuss. Daher kann die Undine aus dem Wasser heraus Ziele an
+Land angreifen, einer Taktik, mit ein normaler Kommandant nicht sehr oft
+rechnet. Ebenso ist die Undine resistent gegen H�llenbr�che, da das in
+Clanr�stungen verwendete HarJel hier noch besser arbeitet.
+Die Undine kann keine Schwarmattacken ausf�hren, jedoch Beinattacken
+gegen Mechs im Wasser.
+Abschlie�end ist eines zu sagen. Kampfpanzerungen k�nnen den
+Battlemech nicht komplett ersetzen, aber ihm unterst�tzend zur Seite
+stehen. Was sie jedoch gut k�nnen ist der Stadtkampf, deshalb ist ein
+Umstieg von Mechs auf Kampfr�stungen nicht undenkbar, zumindest bei
+den planetaren Garnisonen. Dort sind Kampfr�stungen n�mlich besser
+geeignet, zum Beispiel auch f�r Polizeiaufgaben.
+
+
+              Hauberk Angriffsgefechtsr�stung
+
+                      (�bersetzung der Regeln aus den RS:MWDA)
+
+Die Hauberk hat ihren Ursprung in der Undine Gefechtsr�stung Clan Goliath Scorpion�s. Als Clan
+Diamond Shark bekannterma�en schon Clantech direkt an die Innere Sph�re verkaufte - wie es
+beim Mad Cat II - Modell der Fall war, �berredeten die H�user den H�ndlerclan in der Hoffnung, er
+w�rde weitere Clankriegstechnologie in ihre Reiche schleusen. Dies sollte es ihnen erm�glichen,
+dem Jihad Blake�s Wort besser gegen�berzutreten.
+Im Falle der Undine, die VerSons zahlten den hohen verlangten Preis f�r einige dieser R�stungen in
+der Hoffnung, sie problemlos in die Schlacht werfen zu k�nnen. Die generelle Ausrichtung dieser
+Gefechtsr�stungen auf Unterwassereins�tze - eine taktische Beschr�nkung der Einsatzm�glichkeiten-
+in Kombination mit den Problemen der Instandhaltung von Clantechnik im Feld zwang die Entwickler
+am NAIW, eine neue Angriffsr�stung basierend auf der Grundlage der Undine zu kreieren. Daher
+r�hrt auch das auf den ersten Blick identische Aussehen dieser beiden Modelle.
+Obwohl au�erordenlich langsam und ohne ein Sprungpack, verf�gt die R�stung �ber eine durchdachte
+Bewaffnung - ein oberhalb des Kopfes montierter LSR-Werfer und ein leichter Laser am rechten
+Arm.
+Die Panzerung besteht aus einer verbesserten Version der Stealth-Technologie, die ursrpr�nglich
+f�r die Infiltrator Mk.II entwicklet wurde. Dadurch wird die Hauberk zu einer t�dlichen Gefahr bei
+Hinterhalten. Einheiten wie McKinnons Raiders demonstrierten dies eindrucksvoll gegen die
+Blakisten.
+Konstruktionsbedingt ist die Hauberk unf�hig, an einem Mech emporzuklettern. Anti-Mech Taktiken
+wie Bein- oder Schwarmangriffe sind somit unm�glich. Ebenso k�nnen sie nicht von Omni-Mechs
+transportiert werden. Trotz dieser Einschr�nkungen ist die an der linken Hand angebrachte Klaue
+nichtsdestotrotz eine t�dliche Nahkampfwaffe gegen Infanteristen.
+Die Hauberk ist ein popul�res Design in den VerSon und der Sph�renrepublik und wurde ebenfalls
+bei den Clans nahestehenden Gruppierungen gesichtet.
+
+CBT RPG-Regeln
+
+Jede Hauberk ist mit einem leichten Laser und einer milit�rischen HC Energiezelle ausger�stet. Der
+Anzug besitzt keine weiteren Sekund�rwaffen sondern tr�gt noch einen LSR 5-Werfer. Diese Waffe
+unterleigt den selbst Regeln wie ein Standardelementar KSR-Werfer, verf�gt jedoch �ber 30 Raketen.
+Bis zu 5 Raketen k�nnen auf einmal abgefeuert werden. Reichweite und Schadenswirkung sind
+gleich denen der tragbaren Corean Farshot LSR. Der Werfer kann nich abgeworfen werden.
+Die Hauberk verf�gt �ber dieselben Tarneigenschaften wie ein Schleichanzug mit ECM und
+Infrarotunterdr�ckung. Die Modifikatoren hierf�r sind [ECM: 6, IR:6].
+Um die Ausdauer zu vergr��ern, erm�glicht es eine zus. Energiezelle der Hauberk, 34 Stunden
+ohne nachzuladen im Einsatz zu sein.
+
+Ausr�stung Bewertungen: E/E/F
+Kosten: 672.250 C-Noten
+Panzerwert: 9/8/8/8
+Deckung: Voll
+Attribute Modis: STR +4; DEX -2; REF -4
+Nahkampf AP: 3 + 2W6
+Zielgr��en Modi: -3
+Bewegungs Modi: halbiert
+
+
+CBT - Regeln
+
+Klasse: schwere Gefechtsr�stung
+Tech Base: IS
+R&D Start: Januar 3069
+Prototype Design und Produktion: Juli 3069
+Produktionsbeginn: April 3070
+Kosten (Trupp/Strahl): 3.289.000/4.361.250 C-Noten
+BV (Trupp/Strahl): 232/290
+
+Hauberk Gefechtsr�stungen besitzen die gleiche Geschwindigkeit und Terrainbeschr�nkungen wie
+Standardinfanterie (1 BP, nicht sprungf�hig).
+Hauberk�s treten in 4er-Trupps oder Strahlen zu je 5 Soldaten auf. Jede R�stung in einer Einheit
+verf�gt �ber die gleiche Waffe. Die LSR 5 ist entspricht dem BattleMech-Modell und verf�gt �ber
+6 Salven. Raketentreffer werden abgehandelt, indem die Gesamtzahl der abgefeuerten Raketen der
+Einheit addiert und dann auf der entsprechenden Raketentabelle ausgew�rfelt werden. Z.B. wenn 3
+Soldaten in den Einheit noch �brig sind, dann wird in der 15er Spalte gew�rfelt (3x5=15). Eine
+vollst�ndige Einheit von 5 Soldaten w�rde einmal auf der 20er- und zus. nochmal auf der 5er-
+Tabelle w�rfeln. Beide Ergebnisse w�rden dann nochmals addiert werden.
+Zus�tzlich verf�gt jede R�stung noch �ber einen leichten Laser.
+Der Panzerwert der Hauberk betr�gt 11 Punkte + 1 f�r den Soldaten.
+Daneben besitzt jede R�stung noch ausgezeichnete Tarnf�higkeiten. Angriffe aufs Hauberk�s erhalten
+einen +1 Malus auf Nah, +4 auf Mittel (statt des normalen Modifikators) und +7 auf Weit (statt des
+normalen Modifikators). Beagle Sonden und ihre Clanpendant k�nnen keine versteckten Hauberk
+R�stungen entdecken.
+Hauberk�s k�nnen weder Anti-Mech Taktiken wie Bein- oder Schwarmangriff anwenden noch k�nnen
+sie unter Verwendung der Regeln f�r mechanisierte Gefechtsr�stungen an OmniMechs mitreisen.
+
+
+                        Clangefechtsr�stung
+
+                           (�bersetzung der Regeln aus den RS MWDA)
+
+Nach dem Umzug in die Innere Sph�re stand Clan NovaCat vor der �berw�ltigenden
+Aufgabe, die w�hrend des R�ckzuges aus dem Clanraum erlittenen Verluste an Truppen
+und Material wieder auszugleichen. Selbst ein Elementar lag Khan Santin West�s
+Hauptaugenmerk auf dem Wiederaufbau seiner Elementareinheiten. Konfrontiert mit einer
+wahren Flutwelle an neuen R�stungsdesigns, beauftragte Khan West die
+Wissenschaftlerkaste ebenfalls mit der Entwicklung von neuer Ausr�stung f�r seinen
+Clan.
+Ausgehend von dem Standardelemtaranzug, erh�hten die Wissenschafter die
+Beweglichkeit durch eine Verbesserung der Sprungf�higkeit. Als Mitglieder in den SBVS,
+h�rten die Novakatzen von den Scoutr�stungen der Grey Death Legion und dessen "Jump
+Boostern". Obwohl der VerCom-B�rgerkrieg ihnen die M�glichkeit verwehrte,
+Testmodelle zu erhalten, gen�gte eine Anfrage an ComStar, um alle f�r einen Nachbau
+ben�tigten technischen Daten zu erhalten.
+Beim Studium der Modifikationen wurde offensichtlich, da� das Zusatzgewicht des Boost-
+ers eine Verringerung des Panzerschutzes erforderte. Ein festeingebauter schwerer Flammer
+ersetzte die modulare Waffenaufh�ngung des rechten Armes. Das es sich dabei ebenfalls
+um eine effektive Infanterieabwehrwaffe handelte, machte eine Einsparung einer
+ebensolchen Waffen im linken Arm m�glich.
+Der sperrige "Jump Booster" zwang die Designer ebenfalls zu einer Umr�stung des
+abwerfbaren Mehrfach-KSR 2-Werfers auf zwei schultermontierte, einsch�ssige KSR 2.
+W�hrend die Beweglichkeit sich leicht verringerte, blieb die Gesamtfeuerkraft erhalten.
+Ein, in die Brustplatte integrierter Suchscheinwerfer erwies sich als n�tzliche Erg�nzugn
+sowohl auf als auch fern des Schlachtfeldes. Das endg�ltige Design war dann klar von
+der neuen Heimat der Novakatzen beinflu�t; �hnlichkeiten mit alten Samurair�stungen
+sind nicht zu verleugnen.
+3062 erfolgten erste Testl�ufe des neuen Modells. Die Entwicklung ruhte, als die
+Novakatzen in die Feindseligkeiten zwischen den Geisterb�ren und Haus Kurita
+hineingezogen wurden. Die Hauptproduktion startete dann 3067, kurz bevor der Jihad
+die Innere Sph�re verw�stete.
+Die gro�en H�user suchten nach Waffen gegen diese unerwartete Bedrohung und so bot
+Haus Kurita erbeutete Clantech im Austausch gegen einige Produktionseinheiten der neuen
+R�stungen. Clan SeaFox (zuvor bekannt als Clan DiamondShark) war ebenfalls schnell
+im Gesch�ft und bot gro�z�gige Preisnachl�sse f�r Waffen und Nachschub gegen die
+Blaupausen des Designs. Die H�ndler des Clans SeaFox machten dann selbst einen
+ansehnlichen Profit, als sie Clanr�stungen aus ihren eigenen Fabriken an die Geisterb�ren
+und W�lfe weiterverkauften (die Jadefalken lehnten einen Handel ab, vermuten sie doch
+beschmutzte InnereSph�re-Urspr�nge). Die Hell� Horses gereiten ebenfalls in den Besitz
+einiger Gefechtsr�stungen, die sie vom Wolfsclan bei ihrer R�ckkehr in die Innere Sph�re
+erbeuteten.
+Clangefechtsr�stungen sind immer noch in Produktion. Streitkr�fte der RoS und
+insbesondere die SpiritCats, SteelWolves und Dragon�sFury kaufen immer noch dieses
+effektive Modell.
+
+
+CBT RPG Regeln
+
+Die Clangefechtsr�stung ist ausger�stet mit einem schweren Flammer im rechten Arm, f�hrt aber
+keine Sekund�rwaffe. Jeder Anzug besitzt zus�tzlich zwei schultergest�tzte KSR 2-Werfer, die
+zwischen 1 und 4 Raketen in einer Runde abfeuern k�nnen. Nachladen ist nicht m�glich und die
+Werfer k�nnen nicht abgeworfen werden.
+Ein "Jump Booster" erm�glicht es dem Anzug, 30m weiter zu springen. Der Anzug verf�gt
+ebenfalls �ber einen Suchscheinwerfer, der wie ein [Barrel-mounted Flashlight] funktioniert,
+allerdings mit einer Reichweite von 270m.
+
+Ausr�stungs Rate: F/D/F
+Kosten: 560.500 C-Noten
+Panzerwert: 9/8/7/7
+Deckung: voll
+Attribut Modis: STR +4; DEX -1; REF -1
+Nahkampf AP: 2
+Zielgr��enmodi: -1
+Bewegungs Modi: -1/-2/-3, sprungf�hig
+
+CBT Regeln
+
+Klasse: mittlere Gefechtsr�stung
+Tech Base: Clan
+R&D Start: November 3061
+Prototype Fertigstellung: August 3062
+Standardproduktion: May 3067
+Kosten Trupp/Strahl: 2.842.000/3.802.500
+BV Trupp/Spuad: 164/205
+
+Clangefechtsr�stung wird in Trupps zu 4 oder Strahlen zu je 5 Mann eingesetzt, wobei jede
+R�stung mit einem einzelnen Flammer und zwei KSR 2-Werfern bewaffnet ist. W�hrend des
+Zuges kann jede R�stung den Flammer sowie eine oder beide KSR 2 abfeuern. Die KSRs k�nnen
+nicht nachgeladen werden.
+Angriffe mit dem Flammer werden wie normale Gefechtsr�stungsattacken behandelt. Gleiches
+gilt f�r den Einsatz der KSR 2-Werfer. Werden beide Werfer simultan abgefeuert, so werden sie
+seperat abgehandelt.
+Clangefechtsr�stungen verf�gen �ber 4 Sprungpunkte. Jeder Anzug hat 9 Punkte Panzerung plus
+1 Punkt f�r den Soldaten.
+Die R�stung besitzt einen Suchscheinwerfer, der es der Einheit erm�glicht, im Nachtkampf zu
+operieren (s. BMR "Nachtkampf"). Allerdings ist die Reichweite auf 9 Hexfelder beschr�nkt. Da
+Gefechtsr�stungen �ber keine Ausrichtung verf�gen, bestimmt der zust�ndige Spieler w�hrend
+der Waffenansagephase eine Ausrichtung f�r den Suchscheinwerfer.
+
+
+                  Mechwarrior: Dark Age
+
+                       Eine �bersicht von Stefan ,,Starocotes" Immel
+
+Er wandte sich von dem Wrack ab, das nur wenige Minuten zuvor noch ein Scimitar Mk II gewesen
+war und richtete den modifizierten ForestryMech zu voller Gr��e auf. Die riesige Kettens�ge, die
+der mechanische Koloss anstelle des rechten Armes trug, hatte kurzen Prozess mit der fast nicht
+vorhandenen Panzerung des Hovercrafts gemacht. Aus dem Augenwinkel konnte er noch erkennen,
+wie sich die Besatzung durch die zerborstene Frontscheibe in Sicherheit brachte.
+Zwei Tage zuvor war Mikka Hagelkron noch Reservist der Republikanischen Armee und
+hauptberuflich verantwortlich f�r den Mechpark des Landwirtschaftsministeriums gewesen, doch
+dann war die H�lle losgebrochen. Mehrere Landungsschiffe hatten gepanzerte Infanterie, Panzer
+und auch einige wenige Battlemechs abgesetzt und eine Gruppe, die sich ,,Dragons Fury" nannte,
+versuchte nun den Planeten zu ,,sichern", was immer man unter ,,sichern" verstehen mochte. Der
+planetare Legat hatte den Notstand ausgerufen und befohlen, dass einige Mechs mit eingelagerten
+Waffen ausger�stet und zur Verteidigung eingesetzt werden sollten. So kam es, dass er nun einen
+ForestryMech steuerte, dessen linker Unterarm anstatt einer Klaue eine Autokanone trug und an
+den man notd�rftig Panzerung geschwei�t hatte.
+Eben diese Panzerung war es, die ihm jetzt das Leben rettete. Erschrocken riss er seine Gedanken
+wieder in die Gegenwart zur�ck und blickte durch das Cockpit auf das Schlachtfeld. �ber einen
+kleinen H�gel hatte ein SM1 Tank Destroyer seine gro�kalibrige Waffe in Schussposition gebracht.
+Zum Gl�ck hatte die schwere Metallplatte, die man �ber die Brust seines Mechs montiert hatte,
+ausgereicht, um das Innere seiner Maschine zu sch�tzen. Nur war jetzt von dieser Platte nicht mehr
+viel �brig und einen weiteren Schuss w�rde er wohl kaum �berleben.
+Die Reflexe, die man ihm w�hrend seines Trainings eingedrillt hatte, �bernahmen. Seine H�nde
+bedienten die Steuerkn�ppel fast wie von alleine. Die Autokanone an seinem linken Arm richtete
+sich auf den SM1 und als sein Finger den Abzug durchdr�ckte, spie sie Feuer und einen Strom an
+Kugeln in Richtung des Hovercrafts.
+Der SM1 wurde genau in dem Moment getroffen als er seinen zweiten Schuss abgeben wollte, die
+Sch�rze vorne rechts wurde zerfetzt und damit das Luftkissen zerst�rt. Das Fahrzeug senkte seinen
+Bug und das gro�kalibrige Geschoss detonierte direkt vor dem Fahrzeug, das sich durch die Wucht
+der Explosion �berschlug und den H�gel, den es gerade erst erklommen hatte, wieder herabrollte.
+Mikka konnte sich ein Grinsen nicht verkneifen. Obwohl diese Fahrzeuge alle f�r den Krieg gebaut
+worden waren, war es ein Mech, der sie besiegte. Ein Mech, der zwar f�r friedliche Zwecke geschaffen
+wurde, aber trotzdem ein Mech. Wenn er vorsichtig war konnte ihm nichts wirklich gef�hrlich
+werden. Nichts au�er einem Battlemech.
+Er hatte diesen Gedanken noch nicht zu Ende gedacht, als ein Legionnaire �ber die H�gelkuppe
+sprintete, hinter der gerade der SM1 verschwunden war. Seine m�chtige Rotary Autokanone richtete
+sich auf ihn und Geschosse schlugen zun�chst rund um ihn herum und schlie�lich in seine Beine
+und seinen Torso ein. Er versuchte noch seine eigene Waffe auf den Gegner zu richten, doch es war
+bereit zu sp�t. Die Einschl�ge wanderten vom Torso nach links und lie�en seine sp�rliche Munition
+explodieren. Die Detonation war ohrenbet�ubend und riss das Cockpit auf. Der Gestank der Explosion
+war das letzte, was er wahrnahm bevor er das Bewusstsein verlor.
+
+                                      Das Spiel
+
+Viele Ger�chte und Vorurteile kursieren rund um Mechwarrior: Dark Age und ich m�chte versuchen,
+zumindest einen Teil aufzukl�ren. Dieser Artikel besch�ftigt sich zun�chst mit dem eigentlichen
+
+
+Spiel und dessen Unterschied zu Classic Battletech. Nat�rlich k�nnen in so einem kurzen Artikel
+nicht alle Regeln erkl�rt werden.
+
+Armeekonstruktion
+Da alle Figuren aufeinander abgestimmt sind und einen gewissen Punktwert haben, ist die
+Armeekonstruktion auf den ersten Blick recht einfach. Man einigt ich auf eine Punktezahl (Standard
+ist 300) und kann dann Einheiten mit einem Gesamtwert bis zu diesem Maximalwert aufstellen,
+ohne den Wert zu �bertreffen. Allerdings erfordert es schon sehr viel mehr Geschick und �bung
+eine effiziente Armee zusammen zu stellen.
+
+Initiative
+Diese wird nur ganz zu Beginn eines Spieles ermittelt, ab dann wechselt dies nicht mehr. Dies h�ngt
+mit dem anderen Spielansatz von MW: DA zusammen. Mehr dazu sp�ter.
+
+Runden / Phasen / Befehle
+MW: DA wird in Runden gespielt, die allerdings nicht in Phasen untereilt sind. Pro Runde hat man
+eine gewisse Anzahl von Befehlen, die von der Punkteanzahl abh�ngen, auf die man sich vorher
+geeinigt hat. Bei 300 Punkten w�ren das z.B. drei Befehle. In seiner Runde kann man diese Befehle
+an Einheiten verteilen und dieser werden dann auch sofort ausgef�hrt. Pro Einheit und Runde kann
+nur ein Befehl vergeben werden, somit ist es in einer Runde nicht m�glich sich zu bewegen und zu
+schie�en.
+
+Antreiben / Hitze
+Hat eine Einheit in einer Runde einen Befehl bekommen, so muss sie entweder in der n�chsten
+Runde pausieren oder bekommt Schaden. Mechs allerdings bekommen keinen Schaden, sondern
+Hitze. Da Hitze im Gegensatz zu Schaden wieder abgebaut werden kann, haben Mechs einen gr��eren
+Handlungsspielraum.
+
+Nahkampf / Fernkampf
+Im Gegensatz zu cBT wird bei MW: DA gr��eres Gewicht auf den Nahkampf gelegt. Deshalb ist es
+auch nicht m�glich auf eine gegnerische Einheit zu schie�en, die sich in Basenkontakt mit einer
+eigenen Einheit befindet. Das ,,Blockieren" von Einheiten ist eine Taktik, die es zu ber�cksichtigen
+gilt.
+
+Trefferzonen
+In MW: DA gibt es keine Trefferzonen oder auch nur eine Trennung von Panzerung und interner
+Struktur. Schaden wird sofort anhand der Kampfscheibe markiert und hat somit auch direkt
+Auswirkung auf die Werte der Einheit.
+
+Combined Arms
+MW: DA setzt verst�rkt auf das Combined Arms Konzept. Mechs sind noch immer die Herren des
+Schlachtfeldes, aber man braucht auch eine ad�quate Unterst�tzung, um seinen Mech effizient
+einsetzten zu k�nnen.
+
+IndustrieMechs (ICE Mechs)
+In MW: DA sind IndustrieMechs eine billige (an Punktewert) Alternative zu Battlemechs, allerdings
+hat die Ersparnis an Punkten auch Konsequenzen f�r die Kampfkraft. Die unmodifizierten
+IndustrieMechs beherrschen nur Nahkampf, zudem haben alle IndustrieMechs das Problem, dass
+sie nicht viel Schaden einstecken k�nnen.
+
+
+Das Verh�ltnis von IndustrieMechs zu BattleMechs war mit dem Release etwa 20:22 (bzw. 8:16
+wenn nan nur die unterschiedlichen Minis z�hlt) und hat sich bereits bei der ersten Expansion ,,Fire
+for Effekt" auf 12:24 (bzw. 4:16) zu Gunsten der BattleMechs verschoben.
+
+Fraktionen
+Im Spielkonzept von MW: DA sind unterschiedliche Fraktionen bereits integriert. Man kann zwar
+Einheiten unterschiedlicher Fraktionen in einer Armee spielen, aber dann kann man gewisse
+Funktionen nicht nutzen (Formationsbildung). Zudem wird bei Szenarien eine gewisse Fraktionstreue
+gefordert. Zur Zeit gibt es acht Fraktionen, die zum Teil Ihre Wurzeln in den bekannten H�usern
+bzw. Clans haben, zum Teil aber auch eigenst�ndig sind.
+
+Szenario-Club / Meisterschaften
+Pro Monat wird von WizKids (in Deutschland vertreten durch FanPro) eine offizielle Kampagne
+veranstaltet, mit der man aktiv Einfluss auf die Geschichte der Inneren Sph�re nehmen kann. So
+haben seit September 2002 Spieler in der ganzen Welt das Schicksal von sechs Planten mit
+entschieden. Das Ergebnis dieser Kampagnen kann auf der Karte der Republik unter
+www.mwdarkage.com/comstar verfolgt werden. Die Kampagnen werden auf Deutsch unter
+www.mwda.de aktuell ver�ffentlicht.
+Die Deutsche Meisterschaft 2003 erm�glicht es zus�tzlich einem Spieler, die Zugeh�rigkeit eines
+Planeten zu einer Fraktion alleine zu bestimmen, und dieser Spieler gewinnt zudem noch eine Reise
+zur Weltmeisterschaft in den USA.
+
+Fazit
+MW: DA ist sicher kein vollwertiger ,,Ersatz" f�r Classic Battletech, aber auch kein Klickspiel f�r
+Kinder. Es ist ein eigenst�ndiges Spielprinzip, das ein schnelleres, daf�r aber auch vereinfachtes
+Spielen erm�glicht. Die fehlenden Rollenspielelemente wie z.B die unterschiedlichen Trefferzonen
+oder auch die Pilotenwerte werden geopfert um den Einstieg in das Battletech Universum zu
+erleichtern und ein schnelleres Spiel zu erhalten. Da die Figuren schon bemalt sind entf�llt der
+Aspekt des Bemalens, der f�r einige Leute wichtiger Bestandteil ihres Hobbys, f�r andere aber nur
+l�stige Arbeit ist. Die Bemalung hat nat�rlich nicht die Qualit�t z.B. eines Drew Williams aber sie
+ist eindeutig besser als 90 % dessen was ein Gro�teil der ,,normalen" Spieler hin bekommt.
+Durch die Unterst�tzung von Seiten WizKids und FanPro wird sowohl das Turnierspiel gef�rdert,
+als auch eine M�glichkeit geschaffen, das ein Spieler sich mit einer Fraktion identifizieren und
+sogar Einfluss auf die Geschichte der Inneren Sph�re nehmen kann.
+
+
+             DAS GESETZ DES KRIEGES
+
+ISA-Befrager: Als Sternenbund-Truppen auf Jeronimo gelandet sind, haben Sie deren Batchall
+zur�ckgewiesen. Warum?
+Kotare: Sternenbund-Truppen? Suratbrut. Heuerlinge und Verr�ter.
+ISA-Befrager: Also haben Sie lieber Ihren gesamten Sternhaufen vergeudet?
+Kotare: Der Tod eines Kriegers in der Schlacht stellt niemals eine Vergeudung dar.
+ISA-Befrager: Selbst, nachdem man ihn im Stich gelassen hat? Der BefehlsTrin�rstern der
+Omega-Galaxis ist im Juli von Jeronimo geflohen.
+Kotare: Selektierung. Wir verf�gten �ber zu geringe Ressourcen f�r einen R�ckzug aller,
+also sind wir zur�ckgeblieben, um die Flucht der anderen zu decken.
+ISA-Befrager: Ein nobles Opfer, aber Sie haben immer noch nicht meine eigentliche Frage
+beantwortet: Warum haben Sie sich dem Batchall verweigert?
+Kotare: Sie geh�rten nicht zu den Clans. Sie beschmutzen unsere Traditionen und das
+Andenken des Sternenbundes.
+ISA-Befrager: Aber wie steht es mit der Ersten Wolfslegion?
+Kotare: (spuckt aus) Verr�ter. Wer mit der Einheit bricht-
+ISA-Befrager: Ersparen Sie mir den Sermon. Sie behaupten, da� sie das Andenken des
+Sternenbundes beschmutzen, aber halten die Clans selbst nicht auch den Sternenbund in
+Ehren? Warum haben Sie sich dann gegen den Sternenbund zur Wehr gesetzt?
+Kotare: Welchen Sternenbund? Euer sogenannter neuer Sternenbund ist eine einzige L�ge.
+Wir verehren den Sternenbund. Wir streben nach der Wiederkehr des wahren Sternenbundes.
+ISA-Befrager: Sie wollen also einen Bund, der von den Clans angef�hrt wird, anstatt von
+der Inneren Sph�re?
+Kotare: Die M�chte der Inneren Sph�re haben den Sternenbund zerst�rt.
+ISA-Befrager: Diesen Verdienst sollten Sie wohl lieber Amaris dem Usurpator zurechnen.
+Kotare: Die Gro�en H�user waren korrupt und haben sich gegenseitig bek�mpft. Sie haben
+den Sternenbund verraten.
+ISA-Befrager: Ich dachte immer, die Clans w�rden an ,,das Recht des St�rkeren" glauben?
+Kotare: Die St�rksten werden obsiegen und die Schwachen werden untergehen.
+ISA-Befrager: Und was sagt uns das �ber die Nebelparder?
+
+    -Auszug aus der Niederschrift einer Befragung, Delinquent 1508: Sterncolonel Ralph
+Kotare.
+
+SITUATION
+
+Stormcast Plains, Jeronimo
+Nebelparder-Besatzungszone
+15. September 3059
+
+    Obwohl der gr��te Teil der Parder-Streitkr�fte in der Besatzungszone bis Mitte August
+eliminiert worden war oder sich zur�ckgezogen hatte, waren noch vereinzelte
+Truppenansammlungen zur�ckgeblieben. Vier Welten befanden sich noch in den H�nden
+der Parder, deren Truppen dort entweder nicht f�hig oder nicht willens zur Flucht waren.
+Die heftigste Gegenwehr schlug den SBVS auf den Welten Albiero und Jeronimo entgegen,
+wo unerbittliche Clanoffiziere auf einem Kampf bis zum Tod bestanden. Auf Jeronimo traten
+vier Eliteverb�nde der SBVS gegen einen ClanSternhaufen der Garnisonsklasse an, und
+keine der beiden Seiten gab Pardon.
+
+
+SPIELVORBEREITUNGEN
+    Legen Sie die BattleTech-Spielpl�ne von links nach rechts und von oben nach unten
+
+aus. Hierzu ben�tigen Sie die Spielpl�ne ,,Flu�tal" (River Valley) aus GEOTECH I,
+,,H�gellandschaft 1" (Rolling Hills #1) aus GEOTECH II, ,,Gro�er See 2" (Large Lakes #2)
+und ,,Dichter Wald 2" (Heavy Forest #2) aus GEOTECH III, sowie den Spielplan ,,Open
+Terrain #1" aus GEOTECH IV und einen Standard-BattleTech-Spielplan aus der Grundbox
+oder GEOTECH I.
+
+ANGREIFER
+
+    Angreifer sind Teile der 1. Bataillons der 1. Kell Hounds (The Dragon Dogs) und der 1.
+Wolfslegion. Jeder Elementarstrahl besteht, so nicht anders vermerkt, aus f�nf Elementaren
+mit leichten Lasern.
+
+BefehlsLanze des 1. Bataillons, 1. Kell Hounds
+    Major Christian Kell (Pilot 1, Sch�tze 1), Ryoken PRIME
+    Lieutenant Bernard Lamp (Pilot 3, Sch�tze 1), Puma PRIME
+    Lydia Desmoulins (Pilot 3, Sch�tze 2), TMP-3M Tempest
+    Rowland Gracian (Pilot 4, Sch�tze 3), Fenris PRIME
+
+Feuerunterst�tzungsLanze, 1. Kell Hounds
+    Lieutenant Barbara Huss (Pilot 3, Sch�tze 3), CES-3R Caesar
+    Gerard Nabokov (Pilot 4, Sch�tze 2), PTR-4D Penetrator
+    Sergeant Helen Selden (Pilot 2, Sch�tze 1), ON1-K Orion
+    Kurt Rifkin (Pilot 3, Sch�tze 2), MAD-5D Marauder
+
+BefehlsStern, 1. Wolfslegion
+    Sterncolonel Evantha Fetladral (Sch�tze 2), Elementarstrahl 1
+    Sterncommander Anatole Kerensky (Pilot 1, Sch�tze 2), Mad Cat PRIME
+    MechKrieger Clifford (Pilot 2, Sch�tze 2), Thor D
+    MechKrieger Golm (Pilot 1, Sch�tze 2), Loki PRIME
+    MechKrieger Hollif (Pilot 3, Sch�tze 1), Fenris D
+    MechKrieger Edora (Pilot2, Sch�tze2), Daishi PRIME
+    Strahlcommander Adri (Sch�tze 2), Elementarstrahl 2
+
+AngriffsStern, Trin�rstern Alpha, 1. Wolfslegion
+    Sterncommander Cosmo Carns (Pilot 3, Sch�tze 2), Man `O War C
+    MechKrieger Mhong (Pilot 3, Sch�tze2), Black Hawk PRIME
+    MechKrieger Llewellyn (Pilot 3, Sch�tze 2), Ryoken PRIME
+    MechKrieger Iona (Pilot 1, Sch�tze 1), Vulture B
+    MechKrieger Piero (Pilot 2, Sch�tze 2), Mad Cat PRIME
+    Strahlcommander Jana (Sch�tze 2), Elementarstrahl 1
+    Strahlcommander Arlee Shaw (Sch�tze 2), Elementarstrahl 2
+
+Aufstellung
+
+    Die beiden Lanzen der Kell Hounds betreten die Karte in der Bewegungsphase von
+Spielrunde 1 �ber die S�dseite. Die Truppen der Wolfslegion kommen in der Bewegungsphase
+von Runde 4 �ber die �stliche Kartenseite ins Spiel.
+
+
+VERTEIDIGER
+
+    Verteidiger ist der BefehlsTrin�rstern des 10. Parder-Verbandes. Jeder Elementarstrahl
+besteht, so nicht anders angegeben, aus f�nf Elementaren mit leichten Lasern.
+
+BefehlsBin�rstern Alpha
+    Sterncolonel Ralph Kotare (Pilot 2, Sch�tze 1), Shadow Cat A
+    Sterncaptain Sia (Pilot 3, Sch�tze 4), Goshawk
+    MechKrieger Anura (Pilot 4, Sch�tze 2), Hunchback IIC
+    MechKrieger Bevan (Pilot 3, Sch�tze 2), Rifleman IIC
+    MechKrieger Lea (Pilot 4, Sch�tze 3), Galahad
+    Strahlcommander Mari Nevversan (Sch�tze 1), Elementarstrahl 1
+    Strahlcommander James (Sch�tze 2), Elementarstrahl 2
+    Strahlcommander Colum (Sch�tze 2), Elementarstrahl 3 (Flammer)
+    Strahlcommander Lytton (Sch�tze 2), Elementarstrahl 4
+    Strahlcommander Nicholas (Sch�tze 3), Elementarstrahl 5
+
+KampfBin�rstern Alpha
+    Sterncommander Saran (Pilot 4, Sch�tze 2), Dragonfly PRIME
+    MechKrieger Francois (Pilot 4, Sch�tze 4), Mad Cat C
+    MechKrieger Ihara (Pilot 2, Sch�tze 2), Galahad
+    MechKrieger Miguel (Pilot 3, Sch�tze 4), Vulture A
+    MechKrieger Ezra (Pilot 4, Sch�tze 3), Loki PRIME
+    Strahlcommander Nadine (Sch�tze 2), Elementarstrahl 1 (Maschinengewehre)
+    Strahlcommander William (Sch�tze 2), Elementarstrahl 2 (Maschinengewehre)
+    Strahlcommander Hector (Sch�tze 3), Elementarstrahl 3
+    Strahlcommander Soren (Sch�tze 3), Elementarstrahl 4
+    Strahlcommander Maynard (Sch�tze 3), Elementarstrahl 5 (Maschinengewehre)
+
+Aufstellung
+
+    Der verteidigende Spieler plaziert seinen Einheiten zuerst. Er darf seine Truppen dabei
+an beliebigen Stellen auf den Spielpl�nen ,,Gro�er See" und ,,H�gellandschaft" aufstellen.
+
+SIEGESBEDINGUNGEN
+
+    Das Szenario endet, sobald eine der beiden Parteien zerst�rt ist oder zum vollst�ndigen
+R�ckzug gezwungen wurde. Sobald dies eingetreten ist, werden die Siegespunkte
+zusammengez�hlt und mit der Tabelle ,,Ausma� des Sieges" verglichen.
+
+Aktion                                                 Siegespunkte
+
+Pro zerst�rtem Mech der Inneren Sph�re/des Clans Wolf                10
+
+Pro zerst�rtem Elementarstrahl des Clans Wolf                        5
+
+Pro zum R�ckzug gezwungenem Mech der Inneren Sph�re/des Clans Wolf 8
+
+Pro zum R�ckzug gezwungenem Elementarstrahl des Clans Wolf           3
+
+Pro zerst�rtem Mech der Parder                                       -5
+
+Pro zerst�rtem Elementarstrahl der Parder                            -3
+
+
+Ausma� des Sieges
+
+151 oder mehr     �berw�ltigender Sieg der Clans
+101 bis 150       Eindeutiger Sieg der Clans
+61 bis 100        Knapper Sieg der Clans
+16 bis 60         Unentschieden
+-9 bis 15         Knapper Sieg der Inneren Sph�re
+-49 bis -10       Eindeutiger Sieg der Inneren Sph�re
+-50 oder weniger
+                    �berw�ltigender Sieg der Inneren Sph�re
+
+SONDERREGELN
+
+    F�r dieses Szenario gelten die folgenden Sonderregeln.
+
+Erzwungener R�ckzug
+
+    In diesem Szenario gelten f�r SBVS-Truppen die nachfolgenden Regeln f�r einen
+erzwungenen R�ckzug. SBVS-Einheiten m�ssen sich dabei stets �ber den s�dlichen
+Kartenrand zur�ckziehen. Parder-Truppen werden sich nicht zur�ckziehen.
+
+    Alle Einheiten, die aufgrund erlittener Sch�den kampfunf�hig werden (siehe unten),
+m�ssen einen erzwungenen R�ckzug antreten. Zu diesem Zweck mu� eine solche Einheit
+so rasch wie m�glich �ber einen bestimmten Rand der Karte das Spiel verlassen. Eine mit
+MASC ausgestattete Einheit ist nicht automatisch gezwungen, ihr MASC auch f�r einen
+erzwungen R�ckzug einzusetzen.
+
+    Einheiten, die gegenw�rtig einen erzwungenen R�ckzug durchf�hren, d�rfen
+w�hrenddessen keine Nahkampfangriffe gegen feindliche Einheiten ausf�hren. Innere Sph�re-
+Einheiten d�rfen jedoch Schu�waffenangriffe auf feindliche Einheiten ausf�hren, die sich
+im frontalen Schu�feld ihrer Waffen und zugleich zwischen der sich zur�ckziehenden Einheit
+und dem von ihr angestrebten Kartenrand befinden. Einheiten, die sich auf einem
+erzwungenen R�ckzug befinden, d�rfen keine Torsodrehungen ausf�hren.
+In Bezug auf einen erzwungenen R�ckzug definiert sich der Begriff ,,kampfunf�hig" wie
+folgt:
+
+    - Ein BattleMech oder OmniMech gilt als kampfunf�hig, sobald eine seiner Torsoseiten
+zerst�rt wurde, er 2 Reaktortreffer oder 1 Gyroskoptreffer erlitten hat, s�mtliche Waffen
+verloren hat oder sein Pilot 4 oder mehr Verwundungen erlitten hat.
+
+    - Ein Mech, der seine gesamte Bewaffnung verloren hat und sich au�erdem nicht mehr
+bewegen kann, wird als zerst�rt betrachtet. (Der Pilot eines zerst�rten Mechs kann sich wie
+�blich mittels seines Schleudersitzes retten.)
+
+    - Eine munitionsabh�ngige Waffe gilt auch dann als zerst�rt, sobald sie �ber keinerlei
+Munition mehr verf�gt.
+
+    - Ein ElementarStrahl gilt als kampfunf�hig, sobald er ein Drittel oder mehr seiner
+Mitglieder verloren hat.
+Der Begriff ,,Waffe" bezieht sich in diesem Zusammenhang ausschlie�lich auf
+Offensivsysteme. Verteidigungssysteme und nicht f�r den direkten Kampfeinsatz gedachtes
+Ger�t, wie zum Beispiel Raketenabwehr- und NARC-Systeme, werden dabei nicht als Waffen
+betrachtet.
+
+
+Erlittene Sch�den
+
+    Um die bei vorausgegangenen K�mpfen erlittenen Sch�den widerzuspiegeln, beginnen
+die meisten Einheiten dieses Szenario mit bereits vorher erlittenen Sch�den. F�r jede SBVS-
+Einheit (sowohl der Kell Hounds als auch der Wolfslegion) wird zu diesem Zweck mit
+2W6-2 gew�rfelt und f�r jede Claneinheit mit 2W6+1. Das Ergebnis gibt die Gesamtanzahl
+der Schadenspunkte wieder, die bei vorausgegangenen Gefechten von der Einheit erlitten
+wurden. Jedes Einzelergebnis wird sodann in F�nfergruppen unterteilt und auf der Tabelle
+,,BattleMech Trefferzonen" mittels der Front/R�cken-Spalte in Form von Schadenspunkten
+verteilt. Falls es dabei zu kritischen Sch�den kommt, werden diese ganz normal wirksam -
+au�er in folgenden F�llen, bei denen kritischer Schaden ignoriert werden darf: 3.
+Reaktortreffer, 2. Gyroskoptreffer, Cockpittreffer, 2. H�ftgelenk zerst�rt, sowie alle
+Ergebnisse, die zum Verlust eines Beins oder des Kopfes f�hren w�rden; au�erdem d�rfen
+s�mtliche Ergebnisse ignoriert werden, die bei Innere Sph�re-Mechs mit extraleichtem
+Reaktor zur Zerst�rung des mittleren oder eines Seitentorsos f�hren w�rden. Bei
+Elementarstrahlen wird ein einzelner, per Zufall bestimmter Elementar getroffen, der durch
+solch einen in vorhinein erlittenen Schaden auch zerst�rt werden kann.
+
+Munitionsverbrauch
+
+    Die SBVS-Einheiten haben nach einem vorausgegangenem Kampf noch keine Zeit
+gefunden, neue Munition zu fassen und beginnen das Szenario aus diesem Grund mit nicht
+mehr ganz vollen Magazinen. Um diese Munitionsknappheit zu simulieren, w�rfelt der
+SBVS-Spieler f�r jede Munitionskammer an Bord seiner Mechs mit 2W6. Das Ergebnis
+wird sodann vom Inhalt der jeweiligen Munitionkammer abgezogen und die verbrauchten
+Sch�sse werden auf dem Datenblatt abgestrichen. Die dann noch im Magazin verbliebenen
+Ladungen stehen den Einheiten in dem Szenario zur Verf�gung.
+Zum Beispiel erzielt ein Spieler Ergebnisse von 9 und 8 f�r die Munition einer LB-X
+Autokanone/10 (normale Magazinkapazit�t 10) und eines LSR 10-Werfers (normale
+Magazinkapazit�t 24). Im Szenario verbleiben demnach f�r die Autokanone/10 1 Schu� (10
+- 9 = 1) und f�r die LSR 16 Ladungen (24 - 8 = 16).
+Die ClanMechs beginnen das Szenario mit komplett gef�llten Munitionskammern.
+
+Ehrenstufen
+
+    Die Nebelparder m�ssen sich f�r die Dauer dieses Szenarios an die Vorgaben der
+Ehrenstufe 2 halten. (Die Regeln f�r Clan-Ehrenstufen finden Sie in der Sparte
+,,Erweiterungen" auf unserer BattleTech-Homepage.)
+
+Spezielle F�higkeiten
+
+    Solange Sterncolonel Kotare an der Schlacht teilnimmt, erh�lt der 10. Parder-Verband
+einen Bonus von +2 auf seine Initiativew�rfe. Sollte der Sterncolonel allerdings aus dem
+Spiel scheiden, erleidet die Einheit statt dessen einen Initativenachteil von -1.
+
+    Die MechKrieger der 1. Kell Hounds sind in der Lage, gegnerisches Feuer auf sich zu
+ziehen, indem sie ihre Mechs als besonders verlockende Ziele anbieten. Um diese F�higkeit
+einzusetzen, sucht sich ein Mech der Kell Hounds zuerst einen Parder-Mech als Gegner aus.
+Falls dieser Kell Hounds-Mech f�r den gew�hlten Parder-Mech nun das von der Distanz her
+n�chste valide Ziel darstellt, mu� der Parder-Mech auf die Kell Hounds-Einheit schie�en -
+selbst wenn diese schwieriger zu treffen ist als eine andere Einheit.
+
+    Durch ihre Vertrautheit mit einer hochmobilen Kampfweise verwenden die MechKrieger
+der 1. Wolfslegion lediglich den halbierten (Br�che aufrunden) Angriffsmodifikator f�r ihre
+eigene Bewegung.
+
+
+HISTORISCHER AUSGANG
+
+    Die blutigen K�mpfe auf Jeronimo hielten drei Tage lang an und fanden schlie�lich ihr
+Ende, nachdem es den 1. Kell Hounds und Davion Assault Guards gelungen war, den
+Sternhaufen der Clans aus den Topside-W�ldern zu treiben und auf die Stormcast-Ebene zu
+dr�ngen. Unter dem Druck fortw�hrender Luftangriffe und Artillerieschl�ge brach der
+Clanverband schlie�lich auseinander, so da� er f�r die 1. Wolfslegion und die 14. Alshain
+keinen ernstzunehmenden Gegner mehr darstellte. Nachdem sie auf McAlister geschlagen
+worden waren, suchten und bekamen die 14. Alshain ihre Rache nun auf Jeronimo. Von den
+16 �berlebenden der Parder wurden 14 von den Kell Hounds und der Wolfslegion
+aufgenommen. Unter ihnen befand sich zu seiner eigenen Schande auch Sterncolonel Kotare;
+momentan wird er auf Luthien, der Hauptwelt des Draconis-Kombinats, einer Befragung
+unterzogen.
+
+(Autoren: Loren Coleman, Chris Hartford; �bersetzung: Hartwig Nieder-Gassel)
+
+
+                     Lahnstein -Con 2003 (3035)
+                                    Oder
+
+               Ich hab Feind auf 5 ist das Schlimm?
+
+Trockene Daten:
+Termin: 28.5 - 1.6. 2003 (respektive 3035)
+Was wurde geboten: unverhohlen alles, was man mitbrachte und viel mehr.
+Was wurde erreicht: Gute Laune bei allen Conbesuchern
+
+Nun kommt aber der Teufel zum Detail, wie man so sch�n sagt. Alles fing an einem sonnigen
+Donnerstag morgen an. Oder halt. Nein es war kein Donnerstagmorgen sondern ein Jahr fr�her, als
+ich gerade die erste Rezension �ber den Con fertig hatte, sie gelesen wurde und ich von der Orga
+f�rmlich gezwungen wurde, n�chstes Jahr wiederzukommen, um wieder eine Rezension zu schreiben.
+Eigentlich sollte ich die Con ja schon wegen dieser zus�tzlichen schon ein Jahr fr�her aufgebrummten
+Arbeit in der Luft zerrei�en - schlecht reden - einfach zu einer Veranstaltung machen, die man
+nicht besucht haben muss. Das simple kleine Problem an der Sache ist.. Es WAR eine Veranstaltung
+die man besucht haben sollte!
+Da viele G�ste nicht erst am eigentlichen Tag des Anfangs der Con auf dem Gel�nde aufkreuzen
+wollten, hatte man den Con kurzerhand auf den Mittwoch abend ausgeweitet. Hier gab es noch
+keine gro�en BattleTech-Gefechte und die einzigen K�mpfe bestanden aus dem Kampf ums
+Grillfleisch, welches im Vorfeld organisiert worden war.
+
+Sp�t - SEHR sp�t begab man sich zu den Zelten und in die Schlafs�cke. Alle? Nein - Ein mit
+unstillsamen Stimmb�ndern ausgestatteter Gast meinte in aller Fr�he (war wohl irgendwas zwischen
+4 und 5 Uhr morgens) lautstark verk�nden zu m�ssen, dass er nicht schlafen k�nne. Nur sehr knapp
+entging er der sicherlich unangenehm verlaufenen Z�chtigung durch die Organisatoren und andere
+G�ste, die ihren wohlverdienten Schlaf eigentlich schon angetreten hatten.
+Von alledem blieb ich allerdings verschont, denn diese Nacht verbrachte ich noch im gem�tlichen
+heimischen Bett. Die Sachen waren alle schon gepackt und am Morgen sollte es auf zur gro�en
+Pilgerfahrt gehen.
+Nach einigen Verwirrungen - ,,Glaubst du dass wir hier richtig sind? Hier gibt's ja nichts!" ,,Ich hab
+gerade K�he gesehen." ,,Ok, Fast nichts.." - fanden wir das Con-Gel�nde doch recht schnell. Idyllisch
+auf einem Berg am Ende eines Sto�d�mpfer und Reifen testenden Feldweges in einem ger�umigen
+H�uschen wurden wir f�ndig und von - mehr oder weniger - ausgeschlafenen G�sten begr��t.
+Sofort ins Auge fielen die externen Waschgelegenheiten, die mit Tarnnetzen abgetrennt worden
+waren. Irgendwie gab das der ganzen Sache einen etwas milit�rischeren Touch. >Muss an den B�umen
+gelegen haben...<
+Die erste Zeit auf der Con wurde dann erst mal mit Begr��en alter Bekannter er�ffnet. Und ein
+lauter gerufenes ,,Ja" entpuppte sich mal wieder als Fatal. Mit dieser Best�tigung hatte ich mir
+unwiderruflich ein Ticket f�r die Lahnstein Legionaires eingehandelt und musste fortan mein Dasein
+als halb ausgebildeter Minensucher fristen.
+
+Wenig sp�ter stand dann schon das allj�hrliche und ewig gef�rchtete Gro�event vor der T�r. ,,Die
+H�lle von Lahnstein" (an dieser Stelle mag sich der geneigte Leser eine bedrohliche, metallische
+und tiefe Stimme vorstellen). Es galt mal wieder in vorgegebenen Mechs 24 Stunden am St�ck an
+der Platte zu �berleben, ohne zu entschlafen.
+
+Dieses Jahr lief alles unter dem Oberthema:
+Gestern - Heute - Morgen
+
+
+Und folgenderma�en waren die Mechaufstellungen dazu:
+Gestern - 2750 Sternenbund:
+Mercury - Crab - Black Knight - King Crab
+Heute - 3035 Um den 4. Nachfolgekrieg:
+Jenner - Blackjack - Catapult - Stalker
+Morgen - 3050 - Claninvasion:
+Wolfhound - Hatchetman - Caesar - Marauder II
+
+Besonders erfreulich war das neue Combat-Drop-System, dass man eingebaut hatte, um das abknallen
+direkt am Rand verhindern sollte, was letztes Jahr ein wenig den Spielspa� gehemmt hatte. Relativ
+schnell hatte sich jeder der 12 Teilnehmer seine Startmaschine rausgesucht und dann fing die
+Katastrophe auch schon an. Man wurde theoretisch auf einen Punkt in der Mitte der Karte gedropt.
+Von da aus segelte man in 3 Schritten in alle 6 Himmelsrichtungen <hehe - die haben aber auch fast
+nur BattleTech-Spieler - davon und in manchen F�llen direkt in tiefes Wasser.
+Wie es der Zufall so wollte standen eigentlich nur 4 der 12 Maschinen so nah beieinander, dass man
+schon schie�en konnte. Der Rest beschloss ersteinmal das k�hle Nass zu verlassen, einen Berg
+mehrere Male mit einem leichten Scout zu umrunden - vielleicht suchte er nach Erz oder �l? Wer
+wei�? - in der Stadt zwischen Wolkenkratzern Deckung zu suchen, festzustellen, dass die W�lder
+aus unbrennbarem Vollgummi waren und sich selbst nach Dauerbeschuss mit Puls-Lasern nicht
+entflammen lie�en, oder versuchte einfach nur sich dem vermeintlichen Schlachtfeld zu n�hern.
+Der erste Mercury sei besonders lobend hervorzuheben. Besondere Energiesparmassnahmen lie�en
+ihn seinen ersten Schuss erst nach 6 Spielstunden abfeuern. Ein Wolfhound �berlebte sogar die
+ersten 12 Stunden ohne nennenswerten Schaden <und wurde sp�ter f�r seine Durchhaltekraft
+besonders geehrt - aber dazu weiter unten mehr>. Nachdem das b�se Erwachen kam, dass die
+KingCrab doch kein Armschussfeld hatte, sondern nur Torso-Schussfeld - ,,Scheiss-Torso-Mounted-
+Weapons" - lie� sie sich von dem oben bereits erw�hnten Mercury aus der Stadt treiben.
+Merkw�rdigerweise floh kurze Zeit sp�ter ein gro�er Teil der Mechs in die Stadt als die King Crab
+endlich drau�en war. Also wieder rein da. Das Ende kam dann jedoch recht unr�hmlich und schnell.
+Inzwischen war es schon sehr fr�h geworden und die ersten Mangelerscheinungen stellten sich ein.
+Manch einer versuchte sich mit Handzeichen verst�ndlich zu machen wo er seinen Mech hinbewegt
+haben wollte. Ob die interpretierte Bewegung richtig oder falsch war, wurde mit einem Brummen
+oder Knurren quittiert.
+
+Irgendwann ab 8 Uhr war es dann vorbei mit dem gro�artigen Nachdenken. Man war sich seiner
+Z�ge so sicher, dass man schon Geldwetten auf bestimmte Aktionen abschloss. Irgendwann als es
+wieder ganz hell drau�en war und meine Uhr mir was von 12:20 sagte war die H�lle dann vorbei -
+oder begann erst. Lautstark wurde f�r das kommende Jahr eine Verl�ngerung der H�lle von Lahnstein
+auf 36 Stunden gefordert. Grund daf�r war wohl die relative Wachheit noch vieler Teilnehmer und
+im Vergleich zum letzten Jahr war nur ein Ausfall zu vermelden.
+
+Nur sollte das schlimmste erst noch kommen. Mitten in der prallen Mittagssonne aber vollkommen
+geschafft wankte ich zum Zelt und wollte mich schlafenlegen. Innerhalb k�rzester Zeit war das Zelt
+allerdings kein Zelt mehr sondern eine Dunstblase und den Schlafsack konnte man auswringen.
+Geschlafen hatte ich dann doch ne ganze Stunde bis mich das laute ,,Es war VERDAMMT laut"
+Geschnarche aus dem Nachbarzelt weckte und ich halb im Delirium aufstand und mich auf dem
+Con-Gel�nde umsah. Der Ort sah aus wie zuvor. An allen Ecken und Enden BT-Spieler, Bemaler,
+BT-Spieler, die kein BT spielten und welche die sich irgendwie seltsam benahmen - Ihr wisst schon
+Uniformen - Ganzk�rpermontur und Sturzhelme und so'n Kram.
+
+
+Im Vergleich zum letzten Jahr war dieses Jahr sehr viel mehr Zeit f�r Chapterfights ausgelegt worden
+und viele Chapter rasten von einem zum n�chsten. Dazu kam, dass der Con um einiges mehr besucht
+war.
+Irgendwie sollte doch noch ein Solaris-Turnier stattfinden. Aber daf�r war ich irgendwie noch zu
+wuselig in der Birne. So h�rte ich mir nur das ganze an und unterhielt mich mit den Leuten. Wie
+schon erw�hnt waren einige Leute mehr da als letztes Jahr und entsprechent war das Chapteraufgebot:
+
+Die Lahnstein Ballistics nebst den Lahnstein Legionaires als Veranstalter  erst am Ende der Con
+Die Griffins                                                               ist ja auch Sinn einer
+Die Iron Horses
+Das Demonic Hords - muss man ja fast sagen, weil irgendwie der Rest
+eintraf. Tztz
+Die 5th Syrtis Fusiliers
+Das 13. BatComBat
+Clan Goliath Scorpion - haben sich wohl in der Zeit verirrt.
+Die Todeskommandos - meine ich zumindest gesehen zu haben, naja
+Spezialeinheit im Verborgenen zu operieren. *g*
+Die Heavy Arms Cavalry
+Die Westwood Warriors
+
+Und last and least zwangsgegr�ndet auf dem Con - Jugend trainiert f�r Olympia. Ich vermute, dass
+sich hier schon die ersten Sch�tzlinge f�r die bald wieder aufkeimenden Martial Olympics auf
+Solaris VII herauskristallisieren werden. Auf der n�chsten Con wissen wir sicher mehr.
+Wie auf jedem Lahnstein-Con gab es neben dem exzellenten Essen, dass man irgendwie zu jeder
+Tages und Nachtzeit bekam zus�tzlich einen Schlemmerabend mit noch mal einem H�hepunkt des
+Cons. LEUTE! EURE TELLER SIND ZU KLEIN! Eines hat die Orga in all den Jahren n�mlich
+immer noch nicht gelernt. Wenn man an einem Buffet das erste mal vorbei geht, nimmt man von
+jedem ein bisschen mit, um das leckerste beim n�chsten mal reichhaltiger mitnehmen zu k�nnen.
+Nungut. Irgendwie hab ich es geschafft, dass nichts vom Teller rutschte und von jedem recht wenig
+drauf hatte. Aber probieren wollte ich wenigstens. Was ich damit sagen wollte? Ganz Einfach - Das
+Buffet war intergalaktisch. F�r jeden Geschmack war etwas dabei - auch wenn das Chili ein wenig
+zu ,,vorsichtig" gew�rzt war.
+
+Nach dem Essen - Das war eine �ble Falle! EINE GANZ �BLE - ging es dann weiter zum
+Hindernisparkur. Nachdem man der versammelten Mannschaft erst mal die Grundz�ge eines Combat
+Drop nahe gbracht hatte und eine Bierzeltbank im Geb�sch versenkt hatte, <vergesst nicht die
+Fallschirme zu verstecken und die Abwurfzone wieder zu tarnen!> sollte es losgehen. Captain Iglu
+wies uns in das Reglement ein. Wir sollten alberne gelbe Streifen tragen und erst mal warten lernen.
+Als vorletzte Manschaft hatten mein Partner und ich schon fast vergessen was wir da eigentlich
+taten, als es endlich losging. Aufgrund fehlendem Kompass mussten wir dann auch erst mal den
+Parkur selbst suchen. Nach anf�nglichen Schwierigkeiten fanden wir aber auch diesen und machten
+uns an das Bew�ltigen der Aufgaben.
+Klettern sie unter diesem Stamm durch.
+Bitte was? Der Ber�hrt doch fast den Boden?!
+W�rde er h�her h�ngen, w�r's langweilig, oder?
+Also drunter her - noch mal drunter her und anschlie�end eine improvisierte leiter rauf und runter.
+Anschlie�end galt es Mienen *Knicklichter* in einem Gebiet zu suchen. Das Gebiet war mit einem
+Tarnnetz �berspannt, was aber einen professionellen Minensucher nicht auffh�llt und so meisterte
+das Team auch diese �bung meisterlich. Am Ende jedoch kam das gro�e Flattern. <oder schwingen
+- was euch lieber ist> Man hatte zwischen 2 B�umen �ber ein kleines Tal von vielleicht 10 Metern
+
+
+breite eine Seilbr�cke gespannt. 2 Seile. Eins f�r die F��chen und eins f�r die H�ndchen. Nicht
+nach hinten lehnen, sonst wird's lustig f�r alle die unten stehen und eklig f�r den auf dem Seil und
+jeder nur ein Kreu... falscher Film - immer nur einer auf das Seil. Nach einigem Schlingern war ich
+denn durch - ein paar Meter noch. Nanu? Wieso steht da jemand mit einer Super Socer? Hoffentlich
+ist der Tank lee.. *uik-uik-uik* Das Seil schwinkt ein wenig hin und her. Ich ein wenig angen�sst.
+Egal weiter geht's. Angekommen und runter vom Seil. Mein Partner meistert das ganze mit einer
+etwas besseren K�r - wird aber etwas ungl�cklicher von dem Strahl der Kanone erwischt. ,,Sir?
+Mussten sie aufs Klo?"
+
+Der weitere Abend wurde dann noch mit Reden verg�ngelt. Am Rande meine ich mich erinnern zu
+k�nnen, dass es dabei auch um BattleTech gegangen ist - glaub ich. Irgendwie hab ich mich zu viel
+aufs Lachen konzentrieren m�ssen bei diesem merkw�rdigen W�rfelspiel. Hust-hust-hust.
+Selbstverst�ndlich war der Alkohol bei diesem Spiel eher nebens�chlich. EHRLICH.
+Der vorletzte Tag sollte dann noch mal recht ereignisreich werden. Nat�rlich wurden immer wieder
+mal Chapterfights abgehalten. Leider war das f�r einige der Grund, dass sie bei einem Solaris-
+Turnier nicht teilnehmen konnten und dadurch Haus Liao in b�se Verlegenheit brachten. Am Abend
+sollte dann die Stunde der Vergeltung schlagen. Bis zum Abend jedoch verging einige Zeit. Mechs
+wurden bepinselt. Dazu waren viele angesehene K�nstler angereist und gaben ihre Kenntnisse weiter
+und / oder tauschten sie aus. Man spielte wieder dieses eigenartige Weltraumspiel, was ich immer
+noch nicht gelernt habe, aber sicher nichts mit BattleTech zu tun hatte. Und eine kleine Mechwarrior-
+Runde fand statt, die aber nicht �ber viel mehr als die Charaktererschaffung hinaus ging.
+Erw�hnenswert vielleicht noch die Tatsache, dass sich ein Spieler seinen Charakter bis zum 20.
+Lebensjahr zum Staatsfeind Nummer eins gew�rfelt hatte, neben dem Sven Newmark aussah wie
+ein lieber kleiner Junge. Und ein Admiral, der eigentlich nur ein NebenNSC werden sollte, am Ende
+aber seinen eigenen Radio-Sender, sowie Landungsschiff und eigene L�ndereien hatte. Als Spieler
+wohl mit 32 Jahren etwas zu.. aber lassen wir das. Das ist ein Abschnitt meines Lebens, wo ich
+gerne dr�ber hinweg sehe. <pfeifend weitergeh im Text>
+
+�berschattet wurde der Samstag von Sinnflutartigen Wolkenbr�chen, die drohten die Veranstaltung
+ersaufen zu lassen. Das Wasser kam nicht einfach in Tropfen vom Himmel - Es war als h�tte Gott
+beschlossen s�mtliche Wolken Deutschlands �ber diesem Ort einfach innerhalb von 3 Stunden
+auszuwringen. Es war geradezu Atlantisch - oder Devastatorisch - oder Behemothisch...
+Weil ich aber bef�rchtete im Nachhinein einen viel zu positiven Artikel �ber die Con zu schreiben,
+befragte ich einfach Wahllos ein paar Personen, die an mir vorbei gingen.
+Nummero uno f�hlt sich ,,normal", satt und �berm�det sowie geschafft. B�se Zungen m�gen daraus
+negative Kritik lesen. Alllerdings sagt die Person gleich im Anschluss dass der Con sehr gro� war,
+die Orga ausgezeichnet war, das Essen wunderbar und es sehr viel BT gab.
+
+N�chste Zielperson sa� in der Orga und hatte entsprechend zu berichten.
+Ausgelastet und dankbar berichtet die Person mir l�chelnd, dass es ihr noch sehr gut geht. Da die
+Anmeldung das erste Mal �ffentlich �ber das Internet lief, waren mehr Leute als sonst da. Und
+freudestrahlend verk�ndet sie, dass der Con wohl auch n�chstes Jahr wieder stattfinden wird. (An
+dieser Stelle sei erw�hnt, dass es auch noch andere Cons der Art in der Zwischenzeit mit Sicherheit
+geben wird. Einfach Augen und Ohren offen halten. ;-) ) Zitieren soll ich an dieser Stelle noch
+passend zu der Con: ,,Kom�die = Trag�die + Zeit" W�hrend der Con ist die Zeit als Orga eben die
+H�lle von Lahnstein mal anders. Aber mit der Zeit lacht man �ber immer mehr Sachen die schief
+gelaufen sind und am Ende macht man doch wieder, was man sich vorgenommen hat nie wieder zu
+tun. *gelle Ballistics und Legionaires?* Au�erdem freute sich die Person dar�ber, dass der Gro�teil
+der Besucher so brav und artig und diszipliniert war - unter anderem weil fast alle das Geld p�nktlich
+�berwiesen hatten.
+
+
+Die n�chste Person f�hlte sich auch pudelwohl. <an der Stelle f�hlte ich mich fast wie ein Kur-Ort.
+Auf jedem Tisch herrschte Krieg und die Leute f�hlen sich wohl. *kopschr�ttel*> Allerdings gab es
+zu bem�ngeln dass es im vergangenen Jahr wohl eine gr��ere Bierauswahl gab. <Als ob man zum
+Saufen auf eine BT-Con f�hrt... tztztz hust-hust>
+Mein folgender Gast hatte die schwere Aufgabe eine ganze Personengruppe oder besser noch eine
+ganze Nation zu vertreten. Aus der weiten Schweiz angereist unterbreitet er mir sein ganzes
+Sprachgef�hl, als er auf die Frage wie er sich f�hle mit : ,,Guuut!" antwortet. <Auf die u's hat er
+bestanden.> Auch in der Disziplin besondere Kommentare zur Con und Orga im Allgemeinen scheut
+er nicht vor einer Ausschweifenden Diskussion. ,,Guuuuut!" gibt er von sich und ist erst mit 5 U's
+zufrieden. Schweizer...
+
+Fassen wir nun zusammen. Egal wen ich fragte. Die Resonanz war immer gro�artig. Alle waren
+zufrieden mit diesem wie jedes Jahr einmaligen Con. Und es ist nicht leicht einen Con zu bewerten,
+wenn man jedes Jahr einen so genialen vorgesetzt bekommt. Dennoch sollte es noch l�ngst nicht
+aller Tage abend sein. Denn der letzte Abend kam noch und mit ihm der ersehnte Zeremonienabend.
+
+  Die Chapter stellten sich vor. Jedes auf seine Art und Weise und mit seiner eigenen Disziplin -
+Sofern vorhanden. Ein reiches Aufgebot an Mienensuchern <Leute ohne Schuhe und Socken>
+verhinderte Katastrophen in gr��erem Ausma�e. Die Goliath-Skorpione trauerten um den Verlust
+ihres Maskottchens und gleichzeitig besten Mann ,,Brot". Jugend traniert f�r Olympia stellte sich
+vor und brachte seine Terra-eroberungsplane vor das Publikum. Jedes Chapter brachte seinen Teil
+dazu bei, dass kein Auge trocken blieb und es gab durchweg was zu lachen.
+Sogar eine Gerichtsverhandlung wurde eingeschoben, die den Fall Liao bei den Solaris VII K�mpfen
+kl�ren sollte. Betr�ge in astronomischen H�hen, die den anderen Stellen mindestens durch die
+Eintrittsgelder zugekommen sein sollten waren ausgeblieben, weil Liao-Krieger nicht angetreten
+war, galt es zu begleichen. Nach Heultriaden und Beteuerung von Seiten Liaos und alkoholischer
+Bestechung des Richters ging die Verhandlung in hohen Promillegrenz.. nach z�hen Diskussionen
+zu Ende.
+
+Abschlie�end m�chte ich sagen, dass mir die Con pers�nlich sehr gut gefallen hat. Das Programm
+war mehr als reichhaltig und wer sich langweilte, war selber schuld.
+Hervorheben m�chte ich noch, dass ein M�dchen ohne BattleTech wirklich zu kennen �ber 600km
+angereist war. Sie kannte ein paar wenige Leute fl�chtig aus einem Chat, das Brettspiel gar nicht
+und das Universum nur von der Forenseite einer Homepage. Ein ganz gro�es Respekt f�r diesen
+Mut und diese abgedrehte Handlung. Ich muss zugeben, dass ich das wohl nicht gemacht h�tte.
+Das Essen war intergalaktisch! Auf gewohnt hohem Niveau wenn man die Crew der Ballistics in
+der K�che wei�. Danke euch allen f�r die f�rstliche und g�nstige Bewirtung.
+Danke auch an alle Freunde die ich wiedergetroffen habe, an die welche ich neu kennengelernt habe
+und andere die den Con zu dem gemacht haben was er war.
+Einen Con der Lahnstein Ballistics - Ein Wegweiser f�r andere Organisatoren.
+Bis zum n�chsten Jahr denn
+Euer
+Kai ,,Cestus" Olbrich
+
+
+                                  How to:
+                            Con-Kampagnen
+
+                                         Teil I
+
+Die Nachtkampagne der RatCon 2000
+
+Zun�chst einmal m�chte ich ein paar Worte �ber den Inhalt dieses Artikels verlieren. Es wird hier
+nat�rlich unter anderem um den Inhalt der einigen Leuten vielleicht schon bekannten RatCon
+Nachtkampagne gehen, aber vor allen Dingen werde ich auf die Organisation und die Zeit vor der
+Kampagne eingehen. Die Kampagne wurde in den letzten drei Jahren in erster Linie von Johannes
+,,RazorFanG" Tiemer und Kai ,,Cestus" Olbrich entwickelt und gelitten. Im letzten Jahr hatten wir
+eine gro�e Umstellung, aber das soll nicht Inhalt dieses Artikels werden.
+Hier soll es um ganz andere Fragen gehen und die betreffen alle die Kampagne der RatCon 2000.
+Was musste getan werden, ehe wir den Spielern sagen konnten, was sie tun k�nnen, und was nicht?
+Was war der Anreiz so etwas �berhaupt durchzuziehen? Was war geplant, und was wurde im Endeffekt
+gemacht? Geplant ist mit diesem Abschnitt des Magazins eine Serie �ber Con-Kampagnen, deren
+notwendige Planung und lustige aber auch �rgerliche Ereignisse, die bei derselben aufgetreten sind.
+Ein Blick hinter die - mehr oder weniger - professionellen Kulissen eines Events, der im Falle der
+Nachtkampagnen der RatCon immer darauf ausgelegt sein musste mindestens 30 Leute zu begeistern
+und 16 Stunden am Brett zu halten.
+Wenn wir - die Redaktion - positive Resonanz f�r diese Miniserie erhalten, werden wir die Berichte
+auch noch auf Gro�-Cons wie den Galahad, den Exodus, BattleCom und andere derartige Cons
+ausweiten.
+Aber genug geschwafelt, fangen wir mit dem eigentlichen Bericht an.
+
+Alles hat seinen Anfang...
+
+So auch die Nachtkampagne der RatCon unter der Regie der RPG-Matrix. Die Idee und Ehrgeiz
+hatte das Team gesch�pft, als sie das *leider* organisatorische Desaster der RatCon-Kampagne
+1999 erlebt hatte. Anfangen sollte diese um 12 Uhr, tats�chlich aber fing sie erst um 15:30 an.
+Urspr�nglich sollte die Anmeldung zu der Kampagne via Internet ablaufen, so dass sich die
+Organisation selbiger auf dem Con nicht mehr gemacht werden musste. Da sich aber auf dem Con
+selbst noch viele Leute spontan anmeldeten mussten noch schnell MechB�gen ausgedruckt werden.
+Da der Drucker aber a) keiner der neuesten Modelle war und b) der Rechner zwischendurch mehrmals
+beschloss, einfach nicht weiter zu machen, ergab sich ein riesengro�es Zeitloch. Weiterhin wurde
+zwar eine Karte des Einsatzgebietes an die Wand geworfen, aber die Geschichte, die sich hinter den
+verschiedenfarbigen Sektoren verbarg, wurde selbst von einem Spielleiter auf Anfrage nur sehr
+d�nn erz�hlt. ,,Ihr seid da, und macht Man�ver" ,,Aha. Und warum?" ,,Um neues Kriegsger�t zu
+testen." Na gut. M�ssen wir uns damit zufrieden geben. Gespielt wurde damals noch auf 4x4 Karten
+und je einer Kompanie Mechs. Man erwartete von den Spielern, dass sie ein Gefecht innerhalb von
+3 Stunden zu Ende spielen, damit die Einheiten untereinander noch agieren konnten.
+Fazit: Unsere Einheit hat es geschaft ein Gefecht nicht zu Ende zu spielen, hat zwischendurch noch
+den Abwurf eines Clan-Binary halbwegs �berlebt und hat die neue Technologie des Gegners zu
+sp�ren bekommen, da durch die Voranmeldung via Internet auch Custom-Mechs benutzt werden
+durften.
+
+
+Im Anschluss an die RatCon haben wir den Verantwortlichen bei FanPro dann gefragt, wie es denn
+mit dem n�chsten Jahr aussehen w�rde. Uns wurde gesagt, dass das wohl wieder der Organisator
+dieses Jahres machen w�rde, er warte nur noch auf eine mail von denen. Nachdem wir bis zum
+Winter weiter hartn�ckig nachgehakt hatten und ein inzwischen ziemlich genervter - hihi - Arnfried
+Klipper uns das OK gegeben hatte, war f�r uns beide fast ein Fest zu feiern. Inzwischen frage ich
+mich, warum wir uns damals dar�ber so gefreut haben uns freiwillig so viel Arbeit aufzuhalsen.
+
+Das Ger�st
+
+Aber bevor wir uns dran setzen konnten, um Mechs aufzuschreiben, mit denen die Leute ein Jahr
+sp�ter spielen sollten, musste erst mal das Ger�st stehen. Recht schnell waren wir uns dar�ber einig,
+dass Terra das Ziel einer Clan-Invasion werden sollte. Traum eines jeden Clan-Kriegers und Alptraum
+eines jeden Sph�ren-Bewohners. Aber wie? Und warum? Immerhin waren alle Clans an den gro�en
+Widerspruchstest gegen die Invasion gebunden. Am Ende mussten wir eben einen neuen Clan
+kreieren. (Nicht, dass das realistischer w�re... hust)
+Um den Spielern das ganze n�her bringen zu k�nnen, musste noch mal R�cksprache mit dem Fritz
+Hentzler Haus genommen werden. Uns wurde zugesagt, die technische Ausr�stung (Anlage & Co)
+nutzen zu d�rfen. So konnten wir zu der Story auch noch Hintergrundmusik einbinden.
+Die Hintergrundstory sollte anhand von verschiedenen Nachrichtensendungen an die Spieler
+weitergegeben werden.
+
+                                      `I*S�N'
+                                      Special
+                      !!!Wichtige Sondermitteilung!!!
+                                  Sondersendung
+                        Sendung geht �ber Kanal Alpha
+
+Sprecher: Todd Snare
+
+Ich w�nsche allen Zuschauern, die am heutigen Abend diesen Sender eingeschaltet haben einen
+sch�nen Abend. Einige von ihnen werden wohl gerade erst Morgen haben und wieder einige werden
+gerade am Mittagstisch sitzen. Der Grund daf�r ist folgender. Sie werden Zeuge einer der seltenen
+Live Aufnahmen. Die gesamte FIS ist derzeit in der Lage diesen Sender zu empfangen und wie die
+Dinge derzeit stehen wird das wohl auch noch eine Weile so bleiben.
+Wir haben mal wieder Grenzen verschiebende Neuigkeiten f�r sie! Dieses mal ist dieser Satz aber
+vollkommen w�rtlich zu nehmen, denn bei den Clans scheint sich einiges zu tun.
+
+Nachdem der Il-Khan Lincoln Osis durch einen tragischen Unfall bei der Inspektion von GeschKos
+umgekommen war, standen die Clans f�r die lange Zeit von knapp einem halben Jahr ohne Anf�hrer
+da. Das gab uns eine weitere Atempause, und Zeit uns weiter gegen diese Bedrohung zu r�sten.
+Vor einer Woche wurde der neue Il-Khan gew�hlt. Zu der �berraschung des ComStar
+Nachrichtendienstes handelt es sich dabei nicht um einen Il-Khan aus einem der InvasorenClans
+sondern um eine Nominierung aus den Heimatwelten. Der Name des Il-Khan ist uns bisher nicht
+bekannt, aber wir werden nat�rlich weiterhin versuchen, sie auf dem laufenden zu halten. Ebenfalls
+unbekannt ist uns der Name des neuen Clans. Die Clans haben ihm aber unter erstmaliger
+
+
+Zusammenarbeit einen alleinigen Invasionskorridor zugesprochen, der die einzelnen Clans einige
+der Welten gekostet hatte. Die Bewohner der Planeten Holmsbu, Skallevoll, Outpost, Svelvik, balsta,
+Susquehanna, Leoben, Rasalhague, Dawn, Radje, Vipaava, Ferleiken, Unzmarkt, Preditz, Engadin,
+Goito, Radstadt, Kempten, Stanzach, Memmingen, Voralberg, Gunzburg, Heiligenberg, Satalice,
+Skandia, Macle, Nox, Utrecht und Altenmarkt wurden wahrscheinlich als erste Menschen Zeugen
+einer kampflosen �bergabe ihres Heimatplaneten. Die W�lfe und Geisterb�ren mussten durch diese
+�bergabe eine Menge ihrer Planeten aufgeben, die sie aber zu einer gewissen Zahl von ihren
+NachbarClans zur�ck bekommen haben. Diese Wende in der Geschichte der Clans ist so unbegreiflich
+wie sie wahr ist. Noch nie zuvor hat ein Clan einen Planeten ohne auch nur die Andeutung eines
+Kampfes aufgegeben und erst recht nicht an einen anderen Clan, mit dem dieser schon seit Jahren
+im Streit stand.
+Wir wissen nicht welche Gesinnung die neuen Besatzer haben, wie ihr Logo aussieht, noch nicht
+einmal wie er hei�t. Die neuen Besatzer untersagen das nutzen der HPG-Stationen und machen es
+sowohl unseren Informanten als auch dem Rest der Inneren Sph�re unm�glich mit den Bewohnern
+der Planeten Kontakt aufzunehmen.
+Derzeit tagen die Nachfolgef�rsten um einen Plan auszuarbeiten, wie dem neuen Clan zu begegnen
+ist. Haakon Magnusson teilte mit, dass sein Staat auch gegen diese neue Bedrohung stand halten
+wird, wohingegen Sun Tzu Liao nur �u�erte, dass er erst etwas mit der neuen Bedrohung zu tun
+haben werde, wenn sie direkt vor seinem Reich st�nde. Theodore Kurita sagte aus, dass sollte sein
+Reich bedroht sein, er seinen B�rgern maximalsten Schutz gew�hrleisten werde und auch Magnusson
+milit�risch beistehen werde, sollte dieser Hilfe brauchen.
+Sobald wir mehr �ber diese neue Bedrohung durch die Clans wissen, werden wir es nat�rlich
+berichten. Lassen sie ihr VidGer�t auf jeden Fall auf dieser Frequenz. Kurz vor der Ausstrahlung
+werden wir ein 30 Sekunden langes Signal ausstrahlen, um uns kenntlich zu machen. Alle News
+werden auch in ihrer n�chsten Zeitung stehen.
+
+Das war Todd Snare von `I*S�N' mit den Sondernachrichten,
+Guten Abend...
+
+                                    `I*S�N'
+                                    Special
+                      !!!Wichtige Sondermitteilung!!!
+                                Sondersendung
+                      Sendung geht �ber Kanal Alpha
+
+Sprecher: Todd Snare
+
+Einen sch�nen guten Abend meine Damen und Herren. Aber so sch�n wie sie vielleicht denken, ist
+der Abend f�r die Herrscher der H�user heute abend nicht. Wir haben neue Nachrichten �ber den
+neuen Clan und seinen Invasionskorridor.
+Wir haben jetzt das Zeichen dieses neuen Clans. Es zeigt eine rote Sonne mit einem wei�en Cameron-
+Stern darin, welcher teilweise von dem roten Plasma der Sonne verdeckt ist. Er bezeichnet sich
+selbst als den einzig wahren Clan, die direkten Nachfahren Kerenskys. Gut das haben wir schon
+von den anderen Clans zu h�ren bekommen. Was neu ist, ist die Tatsache, dass dieser Clan selbst
+von den anderen Clans f�r verschollen gehalten wurde und erst k�rzlich in ihre Zone eingedrungen
+ist. Laut der Khane der W�lfe, Jadefalken und Geisterb�ren hat der Clan berechtigte Anspr�che auf
+einen Korridor in die FIS, um die Invasion wieder neu aufleben zu lassen. Der Clan ist nicht an den
+Widerspruchstest auf Strana Mechty gebunden!
+
+
+MechKrieger der anderen Clans f�hren Tests durch, mit denen sie dem neuen Clan beitreten zu
+d�rfen hoffen. Die K�mpfe werden also bald wieder �ber die FIS hereinbrechen und es wird jedem
+B�rger geraten sich auf eine abgelegene Welt aus zu frachten, um vor dem Antlitz des Krieges
+sicher zu sein. Laut Berichten soll der neue Clan auch nicht vor orbitalem Bombardement zur�ck
+schrecken, um seine Ziele zu erreichen. Allerdings ist der Clan auch davon �berzeugt die FIS mit
+der alten Taktik der Clans ,,einfrieden und unter dem neuen Banner des wahren Sternenbundes"
+f�hren zu k�nnen.
+Um seine Rechtm��igkeit auf den Thron des Ersten Lords des Sternenbundes auch der FIS zu
+zeigen ist die erste Welt, die der Clan gedenkt anzugreifen keine andere Welt als
+TERRA
+Das Herzst�ck der FIS. Trotz der Tatsache, dass Terra derzeit von Blakes Wort gehalten wird, bildet
+dieser Planet doch den Ursprung der menschlichen Zivilisation. Die Hausoberh�upter ziehen ihre
+Truppen zusammen um sich dem Feind auf diesem heiligen Boden zu stellen und zu schlagen.
+Diese Schlacht wird �ber den Ausgang des Krieges gegen die Clans entscheiden.
+Verschiedene S�ldnereinheiten haben sich schon zu diesem historischen Feldzug verpflichten lassen.
+Allerdings ist auch der Feind nicht auf der faulen Haut. Entlang der gesamten Clanfront springen
+Clan KampfRaumer in den Raum der FIS. Die H�user versuchen so viele Schiffe wie m�glich vor
+Terra abfangen zu k�nnen!
+Wir beten f�r das Schicksal der Menschheit, dass die FIS auch dieses mal siegreich aus der
+Auseinandersetzung mit den Clans hervorgeht.
+
+Das war Todd Snare mit den ISN Nachrichten.
+Wir halten sie �ber den Verlauf der Schlacht auf dem laufenden...
+guten Abend.
+
+                                    `I*S�N'
+                                    Special
+                      !!!Wichtige Sondermitteilung!!!
+                                Sondersendung
+                      Sendung geht �ber Kanal Alpha
+
+Sprecher: Todd Snare
+
+Hier sind wieder die ISN-Nachrichten mit Todd Snare und den neusten Nachrichten �ber den neuen
+Clan und seine Absichten Terra zu erobern.
+Nachdem wir in der letzten Sendung dar�ber berichteten was die Ziele dieses Clans sind, so haben
+wir heute Neuigkeiten �ber die Entstehung dieses im Endeffekt doch recht neuen Clans.
+Im Grunde handelt es sich bei diesem Clan um niemand anderes als die Wissenschaftlerkaste aller
+Clans. Sie haben sich zusammengeschlossen, um sich gegen die Arroganz der Krieger zu stellen
+und ihrer Wichtigkeit bei den Clans hervorzuheben. Allerdings hat dieser Clan durch seine nicht
+Anteilnahme an dem Widerspruchstest keine Bindung und hat somit, zumindest nach Clanrecht,
+das Recht weitere Planeten der FIS anzugreifen und f�r sich zu beanspruchen. Diese M�glichkeit
+wurde von den Khans der anderen Clans freudig angenommen und sie stellten diesem neuen Clan,
+der sich selbst
+Mind of Kerensky (Ged�chtnis Kerenskys)
+nennt, einen Teil ihres Invasionskorridors zur Verf�gung.
+Der Khan dieses Clans hei�t sogar, Alexander Kerensky. Zwar wird der Vorname ein wenig anders
+geschrieben, jedoch ist die Botschaft, die �bermittelt werden soll, klar. Die Clans machen sich zum
+
+
+finalen Schlag bereit, der die FIS endg�ltig ihren Hochmut und ihre imagin�re �berlegenheit nehmen
+soll.
+Die Verteidigung Terras steckt noch sprichw�rtlich in den Kinderschuhen. Aufgrund der unerwarteten
+Wende in der Machtposition Terras hat Blakes Wort pers�nlich die F�hrung ComStars und den
+ersten Lord des Sternenbundes, Theodore Kurita, um Unterst�tzung bei der Verteidigung der historisch
+so wertvollen Welt f�r den Sternenbund gebeten.
+Theodore Kurita betonte, dass er keine SBVS er�brigen kann um den Planeten ausreichend zu
+verteidigen. Es gibt Stimmen, die meinen, dass es sich dabei um Aversit�ten gegen die Sekte an sich
+handelt und nicht um den Mangel an Truppen. Wir von ISN hoffen inst�ndig, dass der Erste Lord
+seine Meinung diesbez�glich noch �ndern wird. Immerhin befindet sich unser Sender ebenfalls auf
+Terra und stellt zur Verteidigung sein komplettes Mechbataillon.
+
+Das war Todd Snare von den ISN Nachrichten,
+Guten Abend
+
+                                    `I*S�N'
+                                    Special
+                      !!!Wichtige Sondermitteilung!!!
+                                Sondersendung
+                      Sendung geht �ber Kanal Alpha
+
+Sprecher: Todd Snare
+
+Guten Abend. Hier ist ISN mit den neuesten Nachrichten �ber die Invasion Terras durch den Clan
+Mind Of Kerensky.
+Die Lage hat sich zugespitzt. Im Sol-Raum ist eine Reihe von Kampfraumschiffen aufgetaucht, die
+direkten Kurs auf Terra nehmen.
+Der Clan hat das Angebot auf ein Batchall angenommen und die Verhandlungen laufen. Wie es
+bisher aussieht wird Terra von ungef�hr 10 Galaxien bester MechTruppen angegriffen. Die FIS
+hofft, einen Vorteil bei den LuftRaumJ�gern herausschlagen zu k�nnen. Terra selbst soll nur von
+Mechs betreten werden. Und nat�rlich von den Landungsschiffen, welche diese ausschiffen sollen.
+Allerdings steht das alles noch auf sehr wackeligen Beinen. Ebenfalls von der Invasion bedroht sind
+der Mond, der Mars und die Venus. Sowie die orbitalen Docks um Terra. Hier sollen die LRJ �ber
+den Ausgang der Schlacht entscheiden. Eine gewaltige Schlacht scheint sich anzubahnen.
+Eine Schlacht, die epische Ausma�e haben wird. Beide Seiten wollen den Planeten um jeden Preis
+halten und beide Seiten wissen, dass sie mit der Taktik der verbrannten Erde nicht weit kommen
+werden.
+Der Erste Lord des Sternenbundes Theodore Kurita hat noch Truppen zur Verteidigung er�brigen
+k�nnen, so dass die FIS derzeit �ber 10 komplette Kampfregimenter verf�gt. Die FIS wei�, dass das
+niemals reichen wird, um die Clans zu schlagen, aber sie werden dennoch k�mpfen. Wir hoffen,
+dass noch weitere Truppen zur Verteidigung dieser historischen Welt erscheinen werden.
+Solange die Clans unsere Sendeanlagen nicht direkt angreifen werden, werden wir weiter
+Informationen �ber den Schlachtverlauf als unparteiische Dritte �bermitteln. Wir hoffen nat�rlich,
+dass die FIS siegt, aber eine eindeutige Stellungnahme k�nnte zu der Zerst�rung unseres Senders
+f�hren.
+
+Das war Todd Snare von den ISN Nachrichten.
+Guten Abend
+
+
+Die Regeln
+
+Die Story war noch mit das leichteste, was an der Kampagne zu machen war. Folgen sollte noch
+jede Menge Kleinarbeit und die ein oder andere schlaflose Nacht. Nun sollten die Clans ja nicht
+einfach nur auf Terra plumpsen. Die Spieler sollten selbst BatChalls aushandeln und mit ihren
+Mitteln die insgesamt 25 Ziele auf Terra verteidigen bzw. angreifen. Dabei sollte jede Zone
+Besonderheiten in der Landbeschaffenheit und der Anzahl der Punkte geben, wenn man es hielt
+respektive einnahm. Die Clans verf�gten dabei �ber 10 Galaxien, die durch 10 Sterne repr�sentiert
+wurden, welche wiederum von jeweils einem Spieler gef�hrt wurde. Dieser hatte sich nat�rlich
+noch einem Khan zu beugen. �hnlich sollte es auf der FIS-Seite ablaufen. 12 Lanzen bilden die
+Verteidigung - Repr�sentant f�r 12 Regimenter. Im Folgenden stehen dann erst mal die Regeln f�r
+die einzelnen Landezonen. Gegebenenfalls werde ich darauf noch eingehen.
+
+                       Ziele f�r die BattleTechNachtkampagne auf der RatCon 2k
+                                         <inklusive Punkteverteilung>
+
+                                !NICHT! zur Ver�ffentlichung freigegeben!
+
+1. Ziel ( 11 S-Punkte)
+
+ Salina
+Kansas
+
+       Castle Brian I. / Bahnanbindung
+Priorit�t Beta
+relativ eben
+Komplex umgeben von Mauern
+Bahnschienen
+
+2. Ziel ( 13 S-Punkte )
+
+ Sandhurst
+ Britannien / Birmingham
+
+       Castle Brian II. / Royal Military Academy
+Priorit�t Beta - Alpha
+eben
+Wald
+Befestigung
+SS-Anlagen
+Raumhafen
+
+3. Ziel ( 10 S-Punkte )
+
+ Magadi
+ Kenia
+
+       Castle Brian III.
+Priorit�t Beta
+Gebirge im Osten
+Seetal im Westen (-> kein Wasser)
+Hei� ( +4 W�rme bei Mechs und Fahrzeugen)
+Befestigungen
+
+4. Ziel ( 11 S-Punkte )
+
+ Glen Valley
+ Australien / Brisbane
+
+       Castle Brian IV.
+Priorit�t Beta
+
+
+Tal ( breit )
+Befestigungen
+Schienen
+Hafen nicht weit
+
+5. Ziel ( 10 S-Punkte )
+
+ White Cliffs
+ Neuseeland / Aukland
+
+       Castle Brian V.
+
+Priorit�t Beta
+Kliff ( -> J�her Abbruch der Karte / Mechs die das Spiel von dieser Seite verlassen, sind
+unwiederbringlich verloren!)
+Berge im SW
+Befestigungen
+
+6. Ziel ( 10 S-Punkte )
+
+ Manaus
+ Amazonien / Brasilien
+
+       Castle Brian VI.
+
+Priorit�t Beta
+Gro�e Stadt mitten im Wald
+Befestigungen
+Regen ( +1 auf Trefferw�rfe )
+
+7. Ziel (10 S-Punkte )
+
+ Curitiba
+ Amazonien / Brasilien / Benjamin Constant
+
+       Castle Brian VII.
+
+Priorit�t Beta
+Befestigungen
+Flu�
+Wald
+Regen ( +1 auf Trefferw�rfe )
+
+8. Ziel ( 15 S-Punkte )
+
+ Kairo
+ �gypten
+
+       Castle Brian VIII. / ComStar HQ -> Blakes Wort
+
+Priorit�t Beta - Alpha
+Flu�
+Stadt
+Befestigungen
+eben
+
+9. Ziel ( 10 S-Punkte )
+
+ Gunnison
+ Colorado / Aspen
+
+       Castle Brian
+
+Priorit�t Beta
+Berg ( Mount Elbert �ber 4000m )
+Schnee ( +2 auf Pilotenw�rfe der Clans da FIS f�r Region trainiert)
+nicht Befestigt, da Einsatzgebiet etwas weiter von CB entfernt
+(( Karte = Solaris VII Arena EIS))
+
+
+10. Ziel ( 10 S-Punkte)
+
+ Tinogasta
+ Argentinien
+
+       Castle Brian
+
+Priorit�t Beta
+am Colorado
+Befestigt
+Gebirge
+
+11. Ziel ( Clan 9 S-Punkte FIS 7 S-Punkte )
+
+ Riad
+ Saudi Arabien
+
+       �l / Schmiere / K�hlmittel
+
+Nachr�stung
+Industrieanlagen
+�lf�rdert�rme (Bei Treffer, W�rfeln, 4-6 Explosion in den benachbarten Hexen mit 40 Schaden)
+
+12. Ziel (FIS 9 S-Punkte FIS 7 S-Punkte )
+
+ Drittes Baku
+ Russland
+
+       �l / Schmiere / K�lmittel
+
+Nachr�stung
+Sumpf ( -> -1 BP bei allen Einheiten au�er Schweber und VToL)
+Flu� teilt
+
+13. Ziel (FIS 9 S-Punkte Clan 6 S-Punkte )
+
+ Silicon Valley
+ USA / Kalifornien
+
+       Mikroelektronik / Software
+
+Nachr�sten von Schaltkreisen
+gro�es Tal ( Talkessel )
+Geb�ude d�rfen nicht zerst�rt werden. Geb�udeansammlung; wenige (L - M KF )
+viele Stra�en
+
+14. Ziel ( Clan 9 S-Punkte FIS 6 S-Punkte)
+
+ Kofu
+ Japan
+
+       Mikroelektronik / Software
+
+Nachr�sten von Schaltkreisen
+Berge
+
+15. Ziel ( 8 S-Punkte)
+
+ Boke'
+ Guinea
+
+       f�hrende Aluminium Produktion
+
+Panzerung Nachr�stung
+Wald
+Fluss
+Industrieanlagen
+leichte Berge
+
+16. Ziel ( 9 S-Punkte )
+
+ Donezbecken
+ Ukraine
+
+
+       Chemie und Stahlerzeugung / Bahnanbindung
+
+Panzerung und Munition Nachr�stung
+Schwere Verteidigung durch Arrow IV
+Hochplateau
+relativ offen
+
+17. Ziel ( 8 S-Punkte )
+
+ Shanghai
+ China
+
+       Hafen / Waffenproduktion / Munition
+
+Nachr�stung
+Industriekomplexe
+vereinzelt Abwehrt�rme
+
+18. Ziel ( 9 S-Punkte )
+
+ Philadelphia
+ USA / Pennsylvania
+
+       Raumhafen / Industrie
+
+Nachr�stung / Logistik
+Stadt im Osten
+Felder
+recht eben
+
+19. Ziel ( 6 S-Punkte )
+
+ Lissabon
+ Portugal
+
+       Seehafen / Bahnnetz
+
+Logistik / Transatlantik
+Gro�e Stadt
+Hafenanlagen
+gro�er Flu� (Trennung)
+
+20. Ziel ( 6 S-.Punkte )
+
+ Rioa de Janero
+ Brasilien
+
+       Seehafen / Bahnnetz
+
+Logistik / Transatlantik
+K�ste <-> Stadt
+
+21. Ziel ( 7 S-Punkte )
+
+ Kapstadt
+ S�dafrika
+
+       Raumhafen / Seehafen / Bahnnetz
+
+Logistik / Transatlantik / Transindozian
+K�ste
+Hafenanlagen
+
+22. Ziel ( 7 S-Punkte )
+
+ Perth
+ Australien
+
+       Hafen / Raumhafen / Bahnnetz
+
+Logistik / Transindozian
+W�ste mit K�ste
+Hafenanlagen
+
+
+                                           !!BESONDERE ZIELE!!
+
+23. Ziel ( 30 S-Punkte )
+
+ Genf
+ Schweiz
+
+       Sitz der terranischen Regierung / Raumhafen
+Priorit�t Alpha!
+See im Norden
+Flu� im S�den
+relativ eben
+Stadt im Tal
+24. Ziel ( Clan 30 S-Punkte FIS 20 Punkte)
+ Erkrath
+ Deutschland
+
+       logistische Zentrale
+Priorit�t Alpha - Beta
+Gesch�tzt durch Station�re Verteidigung
+Unwegsames Gel�nde
+Flu�
+Kleinere Stadt
+
+25. Ziel ( FIS 30 S-Punkte Clan 20 S-Punkte )
+
+ Dortmund
+ Deutschland
+
+       ISN-Zentrale
+Priorit�t Alpha - Beta
+Westfalenpark
+vereinzelt B�ume
+riesiger Turm in der Mitte (wird er abgeschossen, 1W6, Sturz-> 5 Hexe in der Richtung schaden!
+1. Hex 30 Schaden, 2. Hex 50 Schaden, 3. Hex 70 Schaden, 4. Hex 100 Schaden 5. Hex 120
+Schaden)
+
+Erl�uterung der Ziele
+
+Ihr habt es sicher gelesen. Nicht f�r die �ffentlichkeit bestimmt. Das lag zum einen daran, dass das
+Layout eher symbolischen Charakter hat und rein zweckm��ig f�r uns als Schiedsrichter war, wie
+auch daran, dass hier Daten draufstehen, die zumindest die Clanner nicht voll wissen durften. Einige
+Ziele weisen neben besonderen Wetterbedingungen auch noch station�re Verteidigung auf, von
+denen die Clanner nichts wissen durften.
+Grunds�tzlich waren die d�nn gedruckten Texte eher Hilfen f�r uns als Schiedsrichter, um
+Anhaltspunkte f�r die Karten zu haben, auf denen sich die Seiten gegen�ber stehen sollten.
+N�heres dann wenn ich dazu �bergehe zu erz�hlen, wie es nun am Ende zugegangen ist.
+Dortmund wurde erw�hlt, weil der Con dort stattfand - Erkrath, weil dort das ,,Hauptquartier" von
+FanPro sitzt.
+
+
+Neben den Castle Brians haben wir nach einem Atlas aus dem 20. Jahrhundert (h�h�) die
+wirtschaftliche St�rke einzelner gro�er St�dte herausgesucht und diese nach deren heutiger Bedeutung
+konvertiert.
+F�r die Kampagne waren sowohl die Logistik als auch die Produktion recht uninteressant, weil die
+Zeit auf der Con einfach zu kurz war, um auch das noch mit aufzunehmen. Vielleicht macht jemand
+aus der Idee ein Online-Spiel oder eine eigene Con. Potential hat das Skript auf jeden Fall.
+
+Die Offiziellen Regeln...
+
+Denn die Spieler sollten wenigstens im Vorfeld wissen worauf sie sich da einlassen. So haben wir
+eine kurze Zusammenfassung unserer Arbeit vor dem Con zum Download zur Verf�gung gestellt
+und diese nat�rlich auch auf der Con ausgelegt. Aber irgendwie scheinen die wenigsten Spieler es
+f�r wichtig gehalten zu haben sich diese durchzulesen. Ich hoffe beim Leser dieses Artikels ist das
+anders. =;)
+
+DIE CLANS WOLLEN TERRA!
+
+1.Grunds�tzliche �bersicht:
+
+Bei der Kampagne in den beiden N�chten von Freitag auf Samstag und Samstag auf Sonntag, jeweils
+von 0.00 bis 8.00 ist ein Gefecht FIS gegen Clan vorgesehen. Dementsprechend wird die Kampagne
+zwei mal gespielt!
+
+1.1: Geschichtlicher Hintergrund:
+
+Unter den Clans hat sich ein neuer Clan gebildet, der sich aus Splittern aller Clans zusammensetzt.
+Durch Besitztests konnte er kompetente Krieger f�r sich gewinnen. Sein Totem ist ein wei�er
+Cameronstern vor einer blutroten Sonne. Da dieser Clan neu ist und daher nicht an dem
+Widerspruchstest auf Strana Mechty gebunden ist, nimmt er sich gleich als erstes Ziel Terra zur
+Feuertaufe. Das Gefecht soll �ber Sieg und Niederlage der FIS gegen�ber den Clans entscheiden.
+Auf Terra selbst hat der Nachrichtensender ISN (Inner Sphere News) l�ngst Wind von der Sache
+bekommen und trommelt Truppen aus der ganzen Inneren Sph�re zusammen, um das Kulturobjekt
+Terra zu verteidigen. Wenn Terra an die Clans f�llt, stirbt auch ein Teil der Menschheit der FIS.
+Terra als Ursprung aller Menschen.
+Der Menschen aus dem der neue Clan sich zusammensetzt, soll Ger�chten zu folge aus Mitgliedern
+der Technikerkaste jedes Clans entstanden sein, die sich in aller Heimlichkeit eine eigene Machtbasis
+aufbauten.
+
+1.1.1 Klarstellung
+
+Uns ist klar, dass wir nicht so entscheidend in die Geschichte eingreifen k�nnen, die FASA uns
+vorschreibt, daher ist das gesamte Szenario nur als �bungsgefecht vorgesehen. Es handelt sich um
+eine Simulation: was w�re wenn? Womit kann die FIS die Clans schlagen? Liegt es �berhaupt im
+Rahmen der M�glichkeiten der FIS einen Angriff der Clans zur�ck zu schlagen?
+
+
+1.2 Einheiten / Spieler
+
+Wie gesagt handelt es sich um einen Feldzug FIS gegen Clan. Da wir aber keine ,,echten"
+Einheitsgr��en nehmen k�nnen (Ein Gefecht Regiment gegen Regiment kann man in vier Tagen
+nicht durchspielen) haben wir das ganze etwas gedrosselt:
+- Ein Regiment ist eine Lanze.
+- Eine Galaxie ist ein Stern.
+- kleinere Operationseinheiten als das Regiment bzw. die Galaxie gibt es nur auf der strategischen
+(Aufkl�rer), jedoch nicht auf der taktischen Ebene.
+Jeder Spieler �bernimmt das Kommando �ber eine/n Lanze/Stern. Der Zusammenschlu� von
+Einheiten ist theoretisch m�glich, sollte aber vermieden werden, da dadurch die Gefechte
+unweigerlich gestreckt werden. Auch soll es so viele Ziele zum Angreifen und verteidigen geben,
+dass man sich immer entscheiden muss, was man unverteidigt l�sst und wo man zuschl�gt.
+Wir wollen das Ganze so aufbauen, dass wir uns an 10 bis max. 15 Spielern je Seite (bei FIS ein
+paar mehr) pro Nacht, also insgesamt 40-60 Spieler insgesamt ausrichten k�nnen.
+
+1.2.1. Clans
+
+Da es sich bei dem Clan um einen neuen Clan handelt, der Krieger aus allen Clans annektiert hat, ist
+es m�glich auch bekannte Einheiten zu spielen. Alte Pers�nlichkeiten mit von Vereinen beglaubigten
+B�gen k�nnen auch mit den Werten spielen.
+Grunds�tzlich hat der Clan Pilot einen BS/BP von 3 / 4 bei Mechs �ber 50 Tonnen und bei Mechs
+unter 50 einen Wert von 2 / 3. Wird ein Pilot einem anderem Mech zugeteilt, als einem den er zu
+Beginn des Feldzugs hatte, so verschlechtern sich seine Werte um jeweils eins. Ein Mech bei 50
+Tonnen z�hlt zu den schwereren Mechs, bekommt also die schlechteren Werte.
+Die Maximal-Tonnage pro Stern betr�gt 320 Tonnen. Nat�rlich d�rfen sich auch Kommandeure
+leichte Lanzen aus 20-30 Tonnern zusammenstellen. Es wird sogar davon ausgegangen, dass es
+entweder leichte und mittelschwere Einheiten oder Schwere und �berschwere Einheiten gibt, damit
+die Umsetzung von Aufkl�rungs- und Angriffs Stern gewahrt bleibt. Die Tonnage kann �bergreifend
+ausgetauscht werden. Hat ein Stern noch Tonnen �brig, so kann er sie an einen anderen Spieler
+weitergeben.
+Alle Clanner m�ssen sich dazu verpflichten nach ClanEhrenRegeln zu spielen, ansonsten gibt es
+Strafpunkte, die so stark zu Buche schlagen, dass auch die FIS dadurch gewinnen kann!
+Einheitentechnisch stehen den Clans alle Waffen und Mechs zur Verf�gung die bis zum Hardware
+Handbuch 3061 OFFIZIELL erschienen sind. (Mechs, Panzer, VToL)
+Eigene Varianten (,,Ich habe aber eine Daishi-Variante mit 2 AC/20 Ultra..") sind nicht zugelassen!
+Konfigurationen umzustellen dauert einen Tag und die Einheit kann an diesem Tag KOMPLETT
+nicht an dem Gefecht teilnehmen. *dadurch wollen wir verhindern, dass die AK/20 Ultra zu lukrativ
+wird*
+
+1.2.1.1. Oberkommando
+
+Es spielen maximal 15 Spieler. Damit die sich nicht alle gegenseitig die K�pfe einschlagen, bei der
+Wahl ihrer Ziele, wird der Angriff von einem Kahn betreut.
+Die Einzelnen Spieler bieten f�r ihre ,,Einheiten", damit sie ein Gebiet angreifen d�rfen, wenn
+mehr als ein Spieler an der Eroberung des Gebietes interessiert ist.
+
+
+Den Khan stellt die Spielleitung, wobei aber die Kontrolle bei den Spielern bleibt. Der Spielleiter
+fungiert nur als letzte Instanz, falls das ganze mal aus dem Leim gehen sollte. So greifen wir dann
+legitim in die Planung ein.
+
+1.2.2. FIS
+
+Die FIS besitzen in etwas das anderthalbfache der Streitmacht der Clans, um ein ungef�hr gleiches
+Kr�fteverh�ltnis zu erhalten. Die FIS verteidigt Terra durch Einheiten, die sie in der Eile aus der FIS
+zusammenziehen konnte. Dadurch k�nnen die Spieler auch alte von Vereinen beglaubigte Einheiten
+und Personen spielen. Einheiten aus der gesamten FIS k�nnen an der Verteidigung Terras beteiligt
+sein.
+Grunds�tzlich gilt f�r FIS Piloten ein BS/BP von 4 / 5 f�r Mechs �ber 50 Tonnen. Alle Mechs unter
+50 Tonnen haben BS/BP von 3 / 4. F�r andere F�lle siehe oben.Ein FIS-Pilot der einen 50-Tonner
+steuert bekommt die besseren Werte, also BS/BP 3/4.
+Die Maximal-Tonnage pro Lanze betr�gt bei FIS Lanzen 280 Tonnen.
+Der Rest gilt wie bei den Clans.
+Die FIS muss sich nicht an die Ehrenregeln halten, sollte aber darauf achten, dass sollte sie diese
+brechen, die Clans auch nicht mehr an ihren Eid gebunden sind.
+Einheitentechnisch stehen den FIS-Streitkr�ften alle Einheiten zur Verf�gung, die bis zum Hardware
+Handbuch 3061 OFFIZIELL erschienen sind. (Mechs, Panzer, VToL, Artillerie -> Arrow IV, Thumper,
+etc..) Eigene Varianten sind ebenfalls NICHT ERLAUBT.
+
+1.2.2.1. Oberkommando
+Wie bei den Clans, nur dass hier eine hierarchische Ordnung ausgemacht werden muss. Der Oberste
+Befehlshaber hat den Befehl �ber alle Einheiten. Diese setzen sich mit der jeweils n�chsten Ebene
+auseinander. So wird eine ungeordnete Diskussion verhindert und der Individualismus geht nicht
+vollst�ndig verloren.
+Wie bei den Clans stellt auch hier die Spielleitung den Oberbefehlshaber, der als letzte Instanz
+fungiert. Die Spieler entscheiden selbst, es sei denn sie wissen nicht weiter, oder es l�uft in falsche
+Bahnen.
+
+1.3 Gefechte
+
+Wie oben schon angesprochen wollen wir die Anzahl der Mechs auf dem Schlachtfeld auf ein
+spielbares Ma� begrenzen und haben daher grunds�tzlich Vierer bzw. F�nfer Formationen vorgesehen.
+Zusammenschl�sse sind zwar m�glich, aber die Gr�nde dagegen sind oben bereits aufgef�hrt (viele
+Strateg. Ziele). Wir werden Zusammenschl�sse von FIS-Spielern jedoch normalerweise tolerieren,
+da die Gefechte 4 FIS-Mechs, bzw. Einheiten von 280 Tonnen gegen 5 Claneinheiten wirklich hart
+sind.
+
+1.3.1. Die Weltkarte
+
+Wir haben die Weltkarte der Erde in etwa in Hex Abschnitte eingeteilt. In diesen Abschnitten befinden
+sich die Einheiten der jeweiligen Seite. (durch F�hnchen dargestellt) Da wir nach doppelblind auf
+dieser Ebene spielen wollen, braucht jede Seite einen Raum in den sie sich zur�ck ziehen kann und
+sich unbeobachtet von der anderen Seite beraten kann. ISN wird an manchen F�llen ,,�ber das
+
+
+Radio" Sachen �ber die Positionen der Seiten verraten. Truppenbewegungen werden so etwas
+durchsichtiger. Nat�rlich �rgert das die eine Seite und freut die andere. Wir werden dabei die Waage
+so halten, dass beide Seiten ihren Vorteil daraus ziehen.
+Je nachdem womit die Einheiten unterwegs sind, k�nnen sie sich unterschiedlich schnell auf der
+Karte bewegen.
+
+1.3.1.1. Bewegung auf der Karte
+
+Schiffe: Nur �ber Seehafen: Ein Tag / 4 Hexe
+
+Landungsschiffe: Ein Tag ganz Terra erreichbar (Nachr�stwerkst�tten in den Landungsschiffen
+vorhanden)
+
+Z�ge: Nur �ber Schienennetz: 6 Hexe / Tag
+(Laut Field Manual gibt es inzwischen schon Z�ge die auf Strecken unter den Ozeanen
+Geschwindigkeiten von 1000 km/h erreichen. Diese Strecken sind u.U. ebenfalls nutzbar und
+erm�glichen das �berwinden der Ozeane innerhalb eines Tages.
+
+In Mech zu Fu�:
+Schnell: 3 Hexe (-> Mehr als 10er Laufgeschw.)
+Mittel: 2 Hexe (-> bis 9er Laufgeschw.)
+Langsam: 1 Hex (-> bis 5er Laufgeschw.)
+
+Es wird immer die Geschwindigkeit des langsamsten Mechs in der Einheit genommen!
+
+1.3.1.2. Relief der Weltkarte
+
+Nur das Relief der strategisch wichtigeren Ziele (siehe weiter unten) ist vorgegeben. Das Relief auf
+,,freiem Feld" wird individuell von den Leitern der Kampagne angek�ndigt. Es sind max. 3x3 Katen
+auf denen das Gefecht ausgef�hrt wird. Hierbei ist 3x3 wirklich oberste Grenze, wenn doch mal
+Kompanien/Sternhaufen gegeneinander antreten sollten, in der Regel 2x2.
+
+1.4. Siege / Errechnen des Siegers
+
+1.4.1. Strategisch wichtige Ziele und ihre Bedeutung
+Wir haben uns einige Ziele ausgesucht, die wir f�r wichtig halten, und die es wert w�ren zu verteidigen.
+Es gibt mehr Ziele als die Verteidiger verteidigen k�nnen. Sie m�ssen sich entscheiden, was sie
+verteidigen und was sie dem Feind �berlassen, genau so ist es mit den Angreifern. Urspr�nglich
+hatten wir vorgehabt alle Ziele selbst aussuchen zu lassen. Wir haben dies aber verworfen, da es zu
+Zeit intensiv sein k�nnte und es am Ende Probleme und Streit bei der Bestimmung des Siegers h�tte
+geben k�nnen. Wir haben daher ein System entwickelt, dass uns nach Ablauf der Zeit erm�glicht
+einen Eindeutigen Sieger der ,,�bung" zu bestimmen.
+Jedes Strategische Ziel wird mit einem Punktewert von 1-10 bewertet, die am Ende f�r Angreifer
+bzw. Verteidiger ausgerechnet werden und entsprechend der Sieger ermittelt. Der Vorteil dabei ist,
+dass bei einer Simulation immer Prozentuale Siege gewertet werden k�nnen, ohne f�r den Spieler
+ins Schleudern zu kommen.
+
+
+1.4.2. Gefechtssieger
+
+Zum Bestimmen eines Siegers eines Gefechts benutzen wir leicht abge�nderte Regeln, die auch im
+M�nchner Battletechkreis verwendet werden. Nach Ablauf einer Gefechtszeit, k�nnen wir auch so
+den Sieg einer Seite berechnen. Das ganze wird absolut fair und unparteiisch abgewickelt. Wir
+haben bei jedem Gefecht einen unserer Helfer stehen, der das Gefecht �berwacht.
+Das System basiert darauf, wie viel Schaden einem Mech zugef�gt wird. (Panzerungstreffer gelten
+erst ab H�lfte + 1 Panzerpunkt, bei kritischen Treffern wird pro getroffener Zeile gez�hlt, und am
+Ende wird alles aufaddiert und mit den prozentualen Verlusten verglichen, so gew�hrleisten wir
+eine Faire Behandlung von FIS und Clan)
+Au�erdem wollten wir am Ende noch den besten FIS und Clan Spieler k�ren.
+Die meisten Punkte gegen FIS werden mit dem ,,KerenskyBanner in Gold", die meisten Punkte
+gegen Clan mit dem SBVS Orden in Diamant pr�miert.
+Dabei ber�cksichtigen wir einige Sachen wie Kopfsch�sse (HeadHunter), Wenigste Treffer
+(RookiePilot), Prozentual am meisten besch�digte Mechs (Berserker), schnellster Mechpilot (die
+Geschwindigkeit des Mechs und deren Ausnutzung ist gefragt), erster Toter, (Fresh Meat), und
+wenn uns noch was einf�llt werden wir noch etwas hinzunehmen. Es wird dazu wohl eine Urkunde
+zum jeweiligen Titel geben.
+
+1.4.3. Reparatur von Einheiten
+
+Von Anfang an werden alle Einheiten, sowohl FIS wie auch Clan ihre Einheiten reparieren und
+nachladen m�ssen. Wir handeln dies durch die Eroberung von Ressourcen ab die dann zur Reparatur
+oder zum Nachladen verwendet werden k�nnen. Jede FIS-Einheit hat zu Beginn der Kampagne
+genug Ressourcenpunkte um sich 1,5mal komplett wiederherzustellen, jede Clan-Einheit kann dies
+nur 1mal. F�r Munitionsgest�tzte Mechs gibt es die Munitionspunkte, die in gleichem Ma�e wie
+die Ressourcenpunkte vorhanden sind: FIS kann 1,5mal komplett nachladen, Clan nur 1mal. Sobald
+diese Startressourcen verbraucht sind kann nicht mehr repariert werden, es sei denn, die Spieler
+gewinnen Schlachten und erobern somit neuen Nachschub. Repariert werden kann nur an
+Landungsschiffen oder Fabrikanlagen (die erobert werden m�ssen =). Nachladen kann jederzeit
+stattfinden und kostet pro angefangener Tonne Munition im Mech einen Munitionspunkt.
+Hier noch die Ressourcenpunktkosten zur kompletten Reparatur eines besch�digten Mechs:
+
+Nur Panzerung besch�digt:
+Leicht: 0
+Mittel: 1
+Schwer: 2
+�berschwer: 3
+
+Interner Punkt oder Zeile besch�digt:
+Leicht: 1
+Mittel: 2
+Schwer: 3
+�berschwer: 4
+
+Gyroskop, Reaktor oder Sensoren besch�digt:
+Leicht: 2
+Mittel: 3
+
+
+Schwer: 4
+�berschwer: 5
+
+Ausschlachtung von zerst�rten Mechs:
+Leicht: 1
+Mittel: 2
+Schwer: 3
+�berschwer: 4
+
+Als zerst�rt gilt, wer das Schlachtfeld nicht mehr aus eigener Kraft verlassen kann!
+
+2. Zusammenfassung
+
+Wir haben einige Punkte in unserer Auff�hrung offen gelassen. Das geschah nicht aufgrund der
+Vergesslichkeit der Autoren, sondern aus Diskretion �ber bestimmte Punkte der Kampagne, wie
+zum Beispiel die strategischen Ziele., die absoluter Geheimhaltung unterliegen. Sorry, aber das
+muss sein. Die strategischen Ziele werden bekannt gegeben sobald die Kampagne beginnt.
+Die Kampagne wird in Echtzeit ablaufen, so dass sich die Kommandeure schnell entscheiden m�ssen.
+Sie stehen so st�ndig unter Druck.
+Die Maximal-Tonnage pro Lanze betr�gt bei FIS Lanzen 280 Tonnen und bei Clan Sternen 320
+Tonnen. Die Lanzen/Sterne m�ssen ihre volle Anzahl an Mechs haben. Ein Stern muss daher in
+voller Einsatzbereitschaft, also bei Beginn der Kampagne 5 Mechs haben, auf welche die Tonnen
+verteilt sind.
+Bei einem Unentschieden in einem Gefecht siegt der Verteidiger, sofern der Punkteunterschied
+geringer oder gleich 10 Prozent betr�gt!
+Es wird darauf geachtet, das immer mehr FIS - Einheiten vertreten sind, als Clanner, um das
+Kr�ftegleichgewicht zu halten.
+
+Dazu kamen noch 3 B�gen, die der Vollst�ndigkeit nachfolgend aufgelistet werden. Hier werden
+die Punkte durch Schaden am Gegner erkl�rt sowie der Aktuelle Zustand der Mechs des jeweiligen
+Spielers. Die B�gen sind eigentlich selbsterkl�rend. (Anmerkung der Schriftleitung: diese B�gen
+konnten aus technischen Gr�nden nicht in die Zeitung integriert werden. Wir werden sie separat als
+Downloads bereitstellen, die Adresse wird im Forum von www.battletech.info bekannt gegeben.)
+
+Der Gefechtsbogen diente nur zum bestimmen des Siegers eines Gefechtes. Die Punkte sollten
+selbstverst�ndlich nicht zu den Siegpunkten (S-Punkte) f�r die St�dte z�hlen. Im Groben ist die
+Schadensberechnung von der Bayrischen BattleTech-Spielerschaft �bernommen (geliehen, hust).
+
+Kein Plan �berlebt den Spielerkontakt...
+
+Oder auch: Wie gehen die sch�nsten Regeln in Rauch auf, wenn man die Spieler dann doch lieber
+voller Spa� an der Platte stehen sieht.
+Bis zum RatCon verlief alles bestens. Razorfang besuchte mich eine Woche vor dem RatCon und
+wir arbeiteten die letzten Regeln und Ungereimtheiten aus. Dank harter Vorarbeit war nicht mehr
+viel zu tun und wir machten uns am Freitag voller Tatendrang auf zum Ort des Geschehens. Im
+Keller angekommen konnten wir feststellen, dass die elektronische Ausr�stung tats�chlich vor Ort
+
+
+war. Ein paar BattleTech-Poster und StandUps wurden noch aufgestellt - auch die Fahne der RPG-
+Matrix bekam einen Ehrenplatz im Keller (inzwischen ist sie leider verschollen).
+Leider verging dann die Zeit doch zu schnell bis zum eigentlichen Beginn unserer Leitung. Die
+Spieler stellten die Fragen, die sie stellen sollten und alle Fragen wurden zur Zufriedenheit aller
+beantwortet.
+Um halb 12 war es dann soweit. Viel zu aufgeregt um m�de zu sein.
+An dieser Stelle solle eigentlich nun noch ein Dokument eingef�gt sein. Und zwar die eingehenden
+Worte zu der Kampagne. Leider hab ich noch so gut wie alles gesichert gehabt, nur ausgerechnet
+DAS nicht mehr.
+Es ging in etwas so.
+Willkommen Rekruten.
+Zu einer Schlachtsimulation epischen Ausma�es.
+Pr�sentiert von ComStar und den Luthien R�stungswerken
+In Zusammenarbeit mit dem Nachrichtendienst I*S�N
+
+Die Clans wollen Terra!
+K�nnen wir sie aufhalten?
+
+So, oder so �hnlich. Dabei lief aufpuschend Gammaray mit Into the Black Hole. Der Text war
+haargenau so abgepasst, dass dieses Intro genau da aufh�rte, wo die Drumms des Liedes von den
+schweren Gitarren abgel�st wurden. (erste H�rde so genommen wie geplant). Danach sollte eine
+packende Reportage folgen. Leider hat unsere Version des Todd Snare in etwa den Enthusiasmus
+eines Stadtkolosses, der einen steinigen Berg st�rmt, gehabt. Dementsprechend tr�ge wurde die
+
+
+       Technical Readout: Lineholder II KW2-LR235
+
+Masse: 75 Tonnen
+Rumpf: Kressly GRF2A-MDX Standard
+Reaktor: Vlar 300 Fusion
+Reisegeschwindigkeit: 43,2 km/h
+H�chstgeschwindigkeit: 64,8 km/h
+Sprungd�sen: Keine
+Sprungreichweite: Keine
+Panzerung: Kressly Stoneskin 35M Standard
+Bewaffnung:
+
+         drei Longfire V LRM 5 - Lafetten
+         f�nf Intek Medium Laser
+         ein Blazefire Systems Large Laser
+Hersteller: Kressly Warworks
+Hauptherstellungsorte: Epsilon Eridani
+Funksystem: Angst Clear Channel 3
+Ortungs-/Zielerfassungssystem: RCA Instatrac Marc XII
+
+�bersicht
+
+Nach dem gro�en Erfolg Kressly Warworks mit dem Lineholder Battlemech wurde klar, dass es ein
+gro�er Bedarf an preiswerten BattleMechs insbesonders in der Chaosmarch-Region gegeben war.
+F�r diesen Markt nun sollte ein Nachfolgemodell f�r den Lineholder erschaffen werden. Daher
+begannen 3062 die ersten Planungen f�r den Lineholder II, einer 20 Tonnen schwereren Version des
+Erfolgsmodells.
+Um auch beim Lineholder II f�r einen geringen Preis bei weiterhin hoher Leistung zu sorgen und
+gleichzeitig die Entwicklungskosten niedrig zu halten, wurden viele Komponenten aus dem KW1-
+LH2 �bernommen. So verf�gt auch der KW2-LR235 �ber einen BlazeFire Systems Large Laser
+sowie die Intek Medium Laser, wenn auch nun diese Phalanx um einen weiteren Laser erweitert
+wurde. Da aufgrund eines fehlenden CASE-Systems viele Lineholder durch Munitionsexplosionen
+zerst�rt wurden, wurde beim Lineholder II trotz eines zus�tzlichen Longfire V-Werfers auf zus�tzliche
+Munition verzichtet, in der Hoffnung, dass die Munition verbraucht werden kann, bevor die Panzerung
+durchdrungen wurde. Die Panzerung des Lineholder II �bertrifft die der meisten Battlemechs der
+gleichen Gewichtsklasse und macht ihn zu einem z�hen Gegner. Ein Manko an dem neuen Modell
+ist die geringere H�chstgeschwindigkeit gegen�ber dem Original-Lineholder.
+Bisher sind keine Varianten des Lineholder II bekannt, jedoch soll Ger�chten zu Folge noch eine
+Produktionsreihe entstehen, bei der die Medium Laser durch ER-Laser ersetzt werden sollen.
+
+Einsatz
+
+Da der eigentliche Produktionsstart voraussichtlich erst 3066 beginnt, kann noch nicht vorausgesehen
+werden, wer letztendlich die Kunden von Kressly Warworks sein werden, jedoch wird vermutet,
+dass wiederum insbesondere Kleinstaaten im Chaosmarch verst�rkt Interesse bekunden werden.
+
+
+Typ: KW2-LR235 Lineholder II
+
+Tonnage:           75 Tonnen         Tonnen
+Interne Struktur:  Standard          75
+Reaktor:           Vlar 300          7.5
+BP Gehen:          4                 19
+BP Laufen:         6
+BP Springen:       0                 11
+W�rmetauscher:     21                3
+Gyroskop:                            3
+Cockpit:           231               14.5
+Panzerwert:        Interne Struktur  Panzerwert
+                   3                 9
+Kopf               23                38/8
+Torso Mitte        16                24/8
+Lk/Rt Torso        12                24
+Lk/Rt Arm          16                32
+Lk/Rt Bein
+                                     6
+Bewaffnung und Munition              11
+                                     2
+Art                Zone  Zeilen      1
+3 LRM5             RA    3           2
+Munition (LRM)     24    RA          5
+2 Medium Laser     RT    2
+1 Medium Laser     CT    1
+2 Medium Laser     LT    2
+Large Laser        LA    2

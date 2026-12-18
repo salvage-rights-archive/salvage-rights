@@ -1,0 +1,78 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/rfl-5x.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_rfl_5x_zip_20261218.zip
+TITLE: rfl-5x.zip
+
+ZIP archive with 1 entries:
+  rfl-5x.txt (2902 bytes)
+
+--- Preview: rfl-5x.txt ---
+
+ 
+RFL-5X Rifleman
+ 
+A prototype of a new age Rifleman from Kallon Industries in the
+Federated Commonwealth has just began field testing.  The only
+weapon systems remaining from the old RFL-3N model are the 2 Magna
+MkIII Heavy Lasers.  Both Autocannons have been replaced in an
+unusual way.  One of the class-5 autocannons has been reduced to
+a longer range Imperator Smoothie-2 autocannon, while the second
+ac/5 was replaced with a brand new Fusigon Longtooth ERPPC.  
+ 
+The new Rifleman packs 15 double-strength heat sinks, beefed up
+armor, and is now powered by XL engine technology.  
+ 
+One of the most unique features of this new Rifleman however is
+its new limited jump capabilities.  Expecting to be a bit of a
+surprise to old Rifleman pilots, many are eager to try this new
+mech. 
+ 
+ 
+ 
+ 
+                 Type: IS RFL-5X Rifleman                    Mass
+                 Tonnage:                                   60.00
+                 Internal Structure:                         6.00
+ 
+                 Engine:               240XL                 5.75
+                    Walking MP's:      4
+                    Running MP's:      6
+                    Jumping MP's:      3                     3.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+ 
+                 Gyro & Cockpit                              6.00
+                 Heat Sinks:           15 [30]               5.00
+ 
+                 Armor Factor:         152                   9.50
+ 
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      20        24/7
+                    Lt./Rt. Torso:     14        18/4
+                    Lt./Rt. Arm:       10         18
+                    Lt./Rt. Leg:       14         16
+ 
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 Large Laser           RA         2          5.00
+                 Auto Cannon/2         RA         1          6.00
+                 Ammo AC/2 (45)        RT         1          1.00
+                 CASE                  RT         1          0.50
+                 Large Laser           LA         2          5.00
+                 ER PPC                LA         3          7.00       
+                 Jump Jet              RL         1          1.00
+                 Jump Jet              LL         1          1.00
+                 Jump Jet              CT         1          1.00
+ 
+ 
+ 
+ 
+  ||\_      Trevor Ryder                      TAOF BBS
+  // o\_    ttryder@oksun1.okanagan.bc.ca      (604) 765-0785
+ ||  ___\   ttryder@okcins.okanagan.bc.ca      
+ ||   \                  
+ ||____|    BTMUSE 3026: Rand
+(_______)   BTMUSE 3056: Rand, Federated Commonwealth
+

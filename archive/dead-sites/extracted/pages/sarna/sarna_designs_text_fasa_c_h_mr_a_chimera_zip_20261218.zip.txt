@@ -1,0 +1,79 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/c-h-mr-a_chimera.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_c_h_mr_a_chimera_zip_20261218.zip
+TITLE: c-h-mr-a_chimera.zip
+
+ZIP archive with 1 entries:
+  c-h-mr-a_chimera.txt (2510 bytes)
+
+--- Preview: c-h-mr-a_chimera.txt ---
+                          BattleMech Technical Readout
+
+C-H-MR-A Chimera
+
+Mass: 55 tons
+Chassis: Standard
+Power Plant: Core Tek 275
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 4
+   Jump Capacity: 120 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+Future Wars #26, by Greg Tancer
+Armor factor exceeds armor tonnage by 1 point; 2 tons
+overweight.
+
+Type: C-H-MR-A Chimera
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 55
+
+Equipment                                                Mass
+Internal Structure:                                       5.5
+Engine:               275                                15.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          4
+Heat Sinks:            15                                 3
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         185                                11.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            18               27
+   Center Torso (Rear):                       9
+   R/L Torso:               13               20
+   R/L Torso (Rear):                          6
+   R/L Arm:                  9               18
+   R/L Leg:                 13               26
+
+  BV : 1024   Cost : 4601383
+Weapons and Ammo          Location   Critical   Heat     Mass
+Large Laser                   CT         2        8       5.0
+Medium Laser                   H         1        3       1.0
+SRM-2                         RT         1        2       1.0
+SRM-2                         LT         1        2       1.0
+@SRM-2 (50)                   LT         1        0       1.0
+Machine Gun                   LA         1        0       0.5
+Machine Gun                   LA         1        0       0.5
+Machine Gun                   LA         1        0       0.5
+Machine Gun                   LA         1        0       0.5
+@Machine Gun (100)            LA         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+*** HS RL2 LL2 
+ 
+*** END
+
+

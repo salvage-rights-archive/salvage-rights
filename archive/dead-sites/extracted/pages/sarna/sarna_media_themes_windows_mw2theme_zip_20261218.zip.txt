@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/media/themes/windows/mw2theme.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_themes_windows_mw2theme_zip_20261218.zip
+TITLE: mw2theme.zip
+
+ZIP archive with 2 entries:
+  readme.txt (884 bytes)
+  MechWarrior2 theme.zip (607893 bytes)
+
+--- Preview: readme.txt ---
+MechWarrior 2 Theme for Windows 95
+
+This theme requires Windows 95 and Microsoft Plus!.
+
+
+Installation
+
+1)  copy the file "MechWarrior2 theme (high color).theme" to your themes directory (i.e. C:\Program Files\Themes)
+
+2)  create the directory C:\Program Files\Plus!\Themes\MechWarrior2
+
+3)  copy all remaining files to c:\Program Files\Plus!\Themes\MechWarrior2
+
+
+That's it.  Now you're ready to select your new theme.  If you have any questions or comments about this theme, please direct them to the author.  This theme is meant to be viewed in high color (16-bit or above).  You may experience less than acceptable results in 256 (8-bit) color mode.
+
+
+Credits
+
+Author:		Brian Daniel Murphy (bmurphy@seanet.com)
+Software:	Microsoft	Windows 95
+		Microsoft 	Plus!
+		Impact Software	MicroAngelo 2.0
+		Cerius Software	Thumbs Plus 3.0a
+		Adobe		Photoshop 3.0.5
+

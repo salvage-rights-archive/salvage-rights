@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_deathspiral_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_deathspiral_v1_zi_20261218.zip
+TITLE: c_s_deathspiral_v1.zip
+
+ZIP archive with 2 entries:
+  DeathSpiral.dpk (166834 bytes)
+  DeathSpiral.txt (1776 bytes)
+
+--- Preview: DeathSpiral.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: Death Spiral
+
+Mission Description: This is a defend mission. Knowing when to commit
+your forces and when to pull back to fight again is key to winning. 
+
+
+Planet: Cermak 
+
+Primary objective: Destroy all Lizard forces, Secure (Capture) and protect Allied Headquarters.
+
+Mission settings: Small artillery: 3
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: None
+                  Resource points: 500000
+                  Drop limit: 500
+                  Tech. Base: Inner Sphere
+		  Mission Hacking: None
+		  Difficulty Level: Veteran
+
+Author comments: I wanted to create a mission where the action is happening in many 
+places at once yet still viewable to the player. I wanted the allied emplacements 
+and warriors to make a significant contribution yet have to depend on the player's 
+forces to save the day.
+
+The stage is set right away with a fight or flight decision. The mountain fortress 
+is designed to allow your forces to engage the enemy in many locations. The player 
+must choose when to engage and when to pull back. This is similar to Cold War Fulda Gap 
+strategies of delay and hurt an overwhelming enemy through a series of fall back 
+positions. The difference here is that you fall back to an ever tightening spiral 
+that eventually ends with a fight to the finish at the allied Command Center. 
+There is no opportunity to withdraw away from the enemy to strike from another 
+area at your choosing other than from within the spiral fortress.
+
+The enemy mechs are programmed to destroy the command center. They will engage 
+targets along the way but not stop in the relentless attack. Have fun!
+

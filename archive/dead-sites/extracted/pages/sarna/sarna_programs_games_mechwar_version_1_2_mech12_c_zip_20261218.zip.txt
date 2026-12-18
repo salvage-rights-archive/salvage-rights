@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_1.2/mech12-c.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_1_2_mech12_c_zip_20261218.zip
+TITLE: mech12-c.zip
+
+ZIP archive with 7 entries:
+  ED.PS (89393 bytes)
+  ED.PRN (77566 bytes)
+  ED.DOC (50372 bytes)
+  READ.ME (173 bytes)
+  EQUIP.DAT (60515 bytes)
+  EQUIP.NDX (4916 bytes)
+  ED.EXE (61864 bytes)

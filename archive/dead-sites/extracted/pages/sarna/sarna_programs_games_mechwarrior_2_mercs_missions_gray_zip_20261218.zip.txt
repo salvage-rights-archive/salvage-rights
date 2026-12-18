@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/gray.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_gray_zip_20261218.zip
+TITLE: gray.zip
+
+ZIP archive with 2 entries:
+  GRAYMISS.TXT (241 bytes)
+  GRAY.MWM (61440 bytes)
+
+--- Preview: GRAYMISS.TXT ---
+Added things in V 1.1 of Gray Knight       Date 1/11/97
+By ^CF>Grayfox
+
+In the briefing room I changed...
+
+From - Terrain:      Light Urban     To - Terrain:      Heavy Urban
+From - Visibility:   Low             To - Visibility:   Hi
+

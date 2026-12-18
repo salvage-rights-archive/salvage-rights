@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/gtr-42_gator.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_gtr_42_gator_zip_20261218.zip
+TITLE: gtr-42_gator.zip
+
+ZIP archive with 1 entries:
+  gtr-42_gator.txt (2218 bytes)
+
+--- Preview: gtr-42_gator.txt ---
+                          BattleMech Technical Readout
+
+GTR-42 Gator
+
+Mass: 85 tons
+Chassis: Endo Steel
+Power Plant: VOX 340 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #6
+
+Type: GTR-42 Gator
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 85
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.5
+Engine:               340 XL                             13.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         256                                16.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            27               45
+   Center Torso (Rear):                       8
+   R/L Torso:               18               30
+   R/L Torso (Rear):                          6
+   R/L Arm:                 14               28
+   R/L Leg:                 18               33
+
+  BV : 1745   Cost : 20728264
+Weapons and Ammo          Location   Critical   Heat     Mass
+Gauss Rifle                   RA         7        1      15.0
+@Gauss Rifle (16)             RA         2        0       2.0
+LRM-20                        LT         5        6      10.0
+LRM-20                        RT         5        6      10.0
+Artemis IV FCS                RT         1        0       1.0
+Artemis IV FCS                LT         1        0       1.0
+@LRM-20 (12)                  LT         2        0       2.0
+@LRM-20 (12)                  RT         2        0       2.0
+CASE                          RT         1        0       0.5
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA LA LH 
+*** ES RL1 RL1 LL1 LL1 CT1 CT1 H1 LA1 LA1 LA1 LA1 LA1 LA1 LA1 
+ 
+*** END
+
+

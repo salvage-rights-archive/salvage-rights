@@ -1,0 +1,122 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/bsjs.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_bsjs_pdf_20261218.pdf
+TITLE: bsjs.pdf
+
+BATTLESPACE                                                                                                          Vessel Data
+
+       JUMPSHIP RECORD SHEET                                                                             Type: ____________________ Tonnage:_________
+
+                                                                                                         Name: ____________      Affiliation: __________
+
+                                                                                                         Thrust:                 Technology Base :
+
+                                        Nose Armor ___                                                   Safe Thrust: ______           Clan
+
+ARMOR DIAGRAM                                                                                            Maximum Thrust: ______        Inner Sphere
+
+                                                                                                         Dropships: ______       Escape Pods: ______
+
+                                                                                                         Small Craft: ______     Life Boats: ______
+
+                                                                                                         Fighters: ______        Launch Rate: ______
+
+                                                                                                         Total Heat Sinks: ___ (____)  Single
+                                                                                                                                       Double
+
+                                                                                                         Weapons and Equipment Inventory
+
+                                                                                                         Weapon      Heat Arc SRV MRV LRV ERV
+
+                                                                                                                               Standard (1-6) (7-12) (13-20) (21-25)
+                                                                                                                                 Capital (0-12) (13-24) (25-40) (41-50)
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                    1 TO 3                      4 TO 6                                   __________ ____ ___ ____ ____ ____ ____
+
+                          123456123456                                                                   __________ ____ ___ ____ ____ ____ ____
+
+                          DOCK COLL TRANSFER   DOCKING COLLARS                    DOCK COLL              __________ ____ ___ ____ ____ ____ ____
+                                              NAV SYS L. THRUST  JUMP SAIL
+                          RADAR     BRIDGE                                                               __________ ____ ___ ____ ____ ____ ____
+                                                                   ARRAY R. THRUST
+
+Fore-Left                 FL WP NOSE WP FR WP            AL WP   AFT WP   AR WP              Fore-Right
+   Armor                                                                                         Armor
+     ___                  GRAV DECK 1   GRAV DECK 2      BAY DOOR BAY DOOR BAY DOOR                  __  __________ ____ ___ ____ ____ ____ ____
+
+                                CREW       COMPUTER      BAY 1   BAY 2    BAY 3                          __________ ____ ___ ____ ____ ____ ____
+                            QUARTERS           CORE
+
+                          REACTION     LIFE     FIELD             HELIUM                                 __________ ____ ___ ____ ____ ____ ____
+                             MASS   SUPPORT   INITIATOR          TANKAGE
+
+                          FUSION PLANT  DRV. DRIVE CHARGING      LITHIUM  STATION                        __________ ____ ___ ____ ____ ____ ____
+                             DAMAGED    COIL CONTROLER SYSTEM    BATTRY   KEEPING
+
+                               PLANT          KF DRIVE DESTROYED HULL COLL DRIVE DEST                    __________ ____ ___ ____ ____ ____ ____
+                           DESTROYED              SHIP DESTROYED
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+Cost: _____                                                                                              __________ ____ ___ ____ ____ ____ ____
+
+                Aft-Left                                                                                 __________ ____ ___ ____ ____ ____ ____
+                  Armor
+                    ___                                                                                  __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                             Aft-Right   __________ ____ ___ ____ ____ ____ ____
+                                                                                                Armor
+                                                                                                  ___    __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+                                              Aft Armor                                                  __________ ____ ___ ____ ____ ____ ____
+                                                   ___
+                                                                                                         __________ ____ ___ ____ ____ ____ ____
+
+Velocity Record                                                                                          __________ ____ ___ ____ ____ ____ ____
+
+Turn #                    1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20
+Thrust
+Velocity                                                                                                                   Crew Data
+Effective Velocity                                                                                       Gunnery Skill: ____
+Fuel                                                                                                                                   Piloting Skill: ____
+
+                                                                                                         Crew: ____        Marines: ___ Other: ___
+
+                                                                                                         Passengers: ____ Elementals: ___ Battle Armor: ___
+
+                          Version 0.8a - Copyright 2001 WizKids, LLC. BattleTech�, 'Mech� and BattleMech� are trademarks of WizKids, LLC.

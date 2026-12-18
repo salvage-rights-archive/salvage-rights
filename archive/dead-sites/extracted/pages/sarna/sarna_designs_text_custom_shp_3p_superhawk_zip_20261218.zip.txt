@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/shp-3p_superhawk.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_shp_3p_superhawk_zip_20261218.zip
+TITLE: shp-3p_superhawk.zip
+
+ZIP archive with 1 entries:
+  shp-3p_superhawk.txt (2251 bytes)
+
+--- Preview: shp-3p_superhawk.txt ---
+                          BattleMech Technical Readout
+
+SHP-3P SuperHawk
+
+Mass: 80 tons
+Chassis: Standard
+Power Plant: Pitban 320
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: 4
+   Jump Capacity: 120 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #27
+1 ton underweight, armor unbalanced w/7 points unused
+
+Type: SHP-3P SuperHawk
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 80
+
+Equipment                                                Mass
+Internal Structure:                                       8.0
+Engine:               320                                22.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          4
+Heat Sinks:            18                                 8
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         233                                15.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            25               39
+   Center Torso (Rear):                      11
+   R/L Torso:               17               24
+   R/L Torso (Rear):                          4
+   R/L Arm:                 13               17/26
+   R/L Leg:                 17               31
+
+  BV : 1286   Cost : 7982491
+Weapons and Ammo          Location   Critical   Heat     Mass
+PPC                           LT         3       10       7.0
+LRM-10                        RA         2        4       5.0
+@LRM-10 (12)                  RA         1        0       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Small Laser                   LT         1        1       0.5
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS LL1 LL1 RL1 RL1 LT1 RT1 
+ 
+*** END
+
+

@@ -1,0 +1,19 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/solardesert.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_solardesert_zip_20261218.zip
+TITLE: solardesert.zip
+
+ZIP archive with 4 entries:
+  install-as-solardesert.exe (2080791 bytes)
+  AS-SolarDesert-v1-Terrain-README.txt (176 bytes)
+  solardesert4.dep (9315 bytes)
+  solardesert4.mw4 (5560795 bytes)
+
+--- Preview: AS-SolarDesert-v1-Terrain-README.txt ---
+SolarDesert terrain
+Version: 4.0
+
+This terrain is required to play AS-SolarDesert version 1.0.
+
+Install the files in this zip to:
+\resource\Maps in your MW4 installation.

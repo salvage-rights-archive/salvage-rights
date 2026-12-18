@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/programs/designers/mech/mac/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_mac_index_20261218.html
+TITLE: Sarna.net Downloads: programs/designers/mech/mac index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+programs /
+designers /
+mech /
+mac
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+bt_hypercard_stack.gz
+|
+32.36 KB |
+235 |
+BT Hypercard Stack |
+|
+mech_design.hqx.gz
+|
+7.85 KB |
+253 |
+Mech Design |
+|
+mech_hangar_2.0.cpt.hqx.gz
+|
+95.31 KB |
+336 |
+Mech Hanger 2.0 |
+|
+mechs_33.sit.hqx
+|
+82.3 KB |
+296 |
+Mechs 33 |
+|
+mechspecs_2.0.cpt.hqx.gz
+|
+66.65 KB |
+281 |
+MechSpecs |
+|
+mna_mech_design_demo.sea.hqx.gz
+|
+1.3 MB |
+433 |
+MNA Mech Designer Demo |

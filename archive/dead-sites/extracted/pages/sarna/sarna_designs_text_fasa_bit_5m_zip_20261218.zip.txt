@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/bit-5m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_bit_5m_zip_20261218.zip
+TITLE: bit-5m.zip
+
+ZIP archive with 1 entries:
+  bit-5m.txt (1262 bytes)
+
+--- Preview: bit-5m.txt ---
+_______________BIT-1M_______________________BIT__________________________
+
+
+
+TONNAGE:							10
+
+INTERNAL STRUCTURE:		endo steel			 0.5
+
+ENGINE:				100 XL				 1.5
+
+	WALKING MP:	10
+	RUNNING MP:	15
+	JUMPING MP:	 0
+
+HEAT SINKS:		10					 0.0
+
+GYRO:								 1.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:		36 ff					 2.0
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			3		 4
+	CENTER TORSO		4		7/1
+	Rt/Lt TORSO		3		5/1
+	Rt/Lt ARM		1		 2
+	Rt/Lt LEG		2		 4
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Medium Laser			RA		1		 1.0
+Medium Laser			LA		1		 1.0
+
+
+	A couple of years ago a friend of mine had the wild idea to use a
+multitude of smaller mech agains a force of equal tonnage, so we developed
+this "bit of a mech."  I haven't done the math to figure out the price of
+this versus a full size mech though they would have to be cheaper and it
+does cary surprising firepower for such a light mech.  Although it uses
+Aluminum Foil and chewing gum for armor It actually does have so sort of
+combat survivability and it is able to manuver itself behind most mechs to
+get those all important backshots.  Besides it is so small you just have
+to like it.... kinda like the lost puppy or runt of the litter.
+
+Adam Kroger
+Kroger@knuth.mtsu.edu
+

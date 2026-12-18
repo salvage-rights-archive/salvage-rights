@@ -1,0 +1,227 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_1.2/mech12b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_1_2_mech12b_zip_20261218.zip
+TITLE: mech12b.zip
+
+ZIP archive with 57 entries:
+  BANG.SPR (1893 bytes)
+  BETA.TXT (12566 bytes)
+  PCXSG.EXE (14880 bytes)
+  HI.VOC (49728 bytes)
+  CURSOR.SPR (5679 bytes)
+  MWLOG.BAT (29 bytes)
+  VD.EXE (116704 bytes)
+  FEATURES.SPR (16406 bytes)
+  ED.LST (11496 bytes)
+  FORTRESS.DAT (19345 bytes)
+  FORTRESS.NDX (4210 bytes)
+  GROUND.SPR (14513 bytes)
+  HEIGHT.SPR (6310 bytes)
+  ID.EXE (85104 bytes)
+  MECHS.SPR (7572 bytes)
+  MECHWAR.EXE (331264 bytes)
+  FD.DOC (31429 bytes)
+  ED.DOC (50372 bytes)
+  MW.BAT (20 bytes)
+  VD.DOC (22844 bytes)
+  SD.DOC (21750 bytes)
+  RTM.EXE (85998 bytes)
+  DPMI16BI.OVL (63504 bytes)
+  READ.ME (587 bytes)
+  INFANTRY.DAT (4242 bytes)
+  RIVER.SPR (4417 bytes)
+  ROAD.SPR (4417 bytes)
+  LIFE.SPR (5679 bytes)
+  LD.EXE (85024 bytes)
+  LIFE.DAT (3052 bytes)
+  LIFE.NDX (4210 bytes)
+  LD.DOC (21966 bytes)
+  MAPD.EXE (68640 bytes)
+  MAPS.DAT (36338 bytes)
+  SD.EXE (40176 bytes)
+  MINES.SPR (1262 bytes)
+  FD.EXE (123328 bytes)
+  ID.LST (1179 bytes)
+  INFANTRY.NDX (4210 bytes)
+  EQUIP.DAT (65975 bytes)
+  EQUIP.NDX (4916 bytes)
+  ED.EXE (140240 bytes)
+  INFANTRY.SPR (2524 bytes)
+  VEHICLES.SPR (8834 bytes)
+  BATTLE.001 (2570 bytes)
+  VEHICLE.DAT (416772 bytes)
+  VEHICLE.NDX (10525 bytes)
+  SVGA256.BGI (7588 bytes)
+  GENETICS.ZIP (39115 bytes)
+  BATTLE.GRD (1512 bytes)
+  LASER.VOC (12071 bytes)
+  DESCRIPT.ION (1557 bytes)
+  MACHINEG.VOC (1650 bytes)
+  MECHLAS.VOC (5685 bytes)
+  SBANG.VOC (1762 bytes)
+  MECHWAR.CFG (12359 bytes)
+  MECHWAR.DOC (63299 bytes)
+
+--- Preview: BETA.TXT ---
+*** NOTE: This file was the READ.ME for the last Beta Version.
+          It might be of interest to you.
+
+
+Hello!
+
+Here's the current Beta for MechWar v1.2
+
+
+Latest changes:
+---------------
+
+* 5. July 1995:
++First release of beta package.
++Life forms added to the map.
++Buildings work properly.
++Fire and Smoke spreads as it should.
++It's now possible to compile for 1024x768x2456 instead of 800x600x256,
+ but the generated maps are still incompatible.
++The fortresses are now fully integrated: amour ablation, critical hits,
+ special happenings (like fuel tanks exploding), ammo explosions, etc.
+ They just can't shoot yet.
++Volcanos can now erupt and spit out streams of lava.
++The option file has grown to huge proportions.
++Cratering works.
+
+* 7. July 1995:
++Option file grew lots - check it out, you'll need to set your graphics data.
++Lava flow from volcano eruptions more complex and realistic.
++Repair crews from fortresses now work.
++GUI added (whew - lots of work!).
++Sprite engine tuned - should be much faster now.
++During the program, you can press '?' for system info and 'I' to get info
+ on any hex.
++You can now redirect the text output during startup: try running
+ MWLOG.BAT - it will create the file MW.LOG, showing you all the text which
+ so quickly scrolls by at the beginning.
++The map is now read directly from the map file, so you don't have to export
+ it anymore.
++Same goes for the life forms.
++The first bit of the GUI is being used. Fortesses now actually activate
+ and can select which weapons to fire at what. The selection process even
+ filters which weapons can reach the target.
+
+* 8. July 1995:
++Fortesses can now fire under user control. For test purposes, fortress
+ number one (the one furthest to the left and up) is considered to be under
+ user control (even if it says 'Owner: CPU').
+ Fire doesn't use LOS, Firing Arc or ToHit yet - if it's in range, you always
+ inflict maximum damage.
++The map graphics have been revamped! Now the ground height is shown as
+ a shade of green, with everything else (woods, etc) being overlayed on
+ top of it.
++Fortresses can now also shoot automatically. For debugging purposes,
+ they will currently only target other fortresses, although they are of
+ course able to target (in this order): life forms, forts and buildings.
+
+* 9. July 1995:
++You can now stop the program at the beginning of each turn. I apologize
+ to all of you whose fort was destroyed and thus couldn't quit anymore :)
++LOS walks along the right path already and the thus fortresses shoot
+ straight. Now I'll just have to implement LOS itself :)
++FortressDesign updated to handle new weapon info (and can read
+ the info again without crashing with a Turbo Access Error)
++The forts are now activated in random order and will target life forms
+ and buildings as well. During testing, forts will prefere to shoot at
+ life forms (which are harmless except to other life forms and infantry).
++Graphics resolution has improved! You can now choose whether you want
+ to use 1024x768, 800x600 or 640x480 (map sizes change accordingly).
+ I hope we'll have less graphics problems that way.
++To edit ANY sprite (.SPR) file, copy it to X.SPR (which can be edited
+ via SD). Just press 'X' to select the .SPR file to work with. Don't
+ forget to copy it back afterwards. This way you can edit any of the
+ .SPR files in MechWar.
++Firing Arcs are implemented.
+
+* 13. July 1995:
++This will be the last full Beta Package - all other from now on are
+ only updates to this one, so don't delete it!
++Artillery damage implemented.
++PCXSG.EXE added, allowing .PCX import into SD.
++More weapon effects added: selfdestruction, malfunctions, and so on.
++Minefields added. You can now place a 10pt minefield in MAPD, and
+ weapons can lay down normal minefields as well (no pressure mines etc.
+ so far).
++InfantryDesigner done. No docs yet, so have a look at the example
+ infantry types I entered.
++The program now reads all necessary data like map name, etc. from a
+ battle file (see MW.BAT for example). This file will later automatically
+ be generated by the ScenarioDesigner and will also give coordinates for
+ all life forms, infantry, and so on.
++Infantry added! So far they're still aimlessly wandering around under
+ computer control, being attacked by fortresses only. Note that forts
+ won't shoot at infantry controlled by player 0 (the CPU).
++Animation delays can now be set in the options file.
++Those of you with slow PCs can now set the computer to tell you what
+ he's doing. It'll slow you down even more, though.
+
+* 20. July 1995:
++The file MECHWAR.OPT was renamed MACHWAR.CFG
++Graphics methods were revamped: MapDesign uses a different method of
+ accessing graphics than MechWar. I would much prefere to use MAPDs method
+ as it is easier (but slower). Please let me know if one of the two doesn't
+ work (I revamped MechWars method a bit, too) and if MAPDs is too slow
+ on your system.
++Refresh function added to main menu - now you can cause a map redraw in
+ case something messed up.
++Owned colors have been introduced to Infantry and Fortress Sprites. The
+ color number 121 is now drawn as Red (Player 0), Blue (Player 1) or
+ Green (Player 2). This makes it easy to distinguish what belongs to whom.
+ Please keep this color in mind when designing Mech sprites.
++Infantry can now be attacked by life forms, although they have to be rather
+ aggressive to do so.
++Forts are now more discerning when firing at life forms and can optionally
+ be forbidden to waste ammo on them at all.
++Infernos work.
++Rolling for initiative now works properly.
++You can now have the system show you the beginning of each turn.
++Infantry is now under players control, although movement costs due to
+ terrain height changes are not calculated yet and it can't fire any
+ weapons so far.
++Up to three players are now possible; player 0 is always the computer.
+
+* 28. July 1995:
++Infantry is armed, and computer-controlled infantry will shoot at you.
+ Note that still no LOS and ToHit is implemented yet.
++VehicleDesign added - have a look at VD.EXE and VD.DOC. No Vehicles in
+ the game yet, though.
++Forts should think quite a bit quicker now.
++Final (hopefully) fixes to the GUIs to find out which one is best. Note
+ that MAPD requires a VESA driver, while MECHWAR looks at the MECHWAR.CFG
+ file instead. If it doesn't work, try autodetect with a VESA driver.
++Mines now work much better, only becoming visible after someone stepped
+ on them >:)
++Lots of bugs stomped!
+
+* 4. August 1995:
++AI Control Grid incorporated. Using ConflictDesign (still a very preliminary
+ version), you can set a control grid and select which infantry and life
+ forms should follow this grid (available commands: keep walking in (one
+ of six) direction, stop moving until enemy contacted).
+ This way you can set up guards for sensitive installations.
+ Note that I haven't included ConflictDesign yet - it's too rudimentary.
++Some improvements in the Infantry code.
++Cratering now works properly: as soon as a hex receives enough damage
+ during the turn, it'll crater.
++Vehicles supported! While they can't walk backwards or sideslip yet,
+ the rest works ok.
+
+*8. August
++DPMI swap file automatically created if you have too little RAM.
+ I don't know how much RAM is needed for MechWar, so currently 8MB
+ are reserved and - if necessary - taken from the hard disk in a
+ file called SWAP.$$$
+ This file is deleted on shutdown - so if you find it in the MechWar
+ directory, feel free to delete it.
++SoundBlaster support! Currently it still plays a bit strangely (too fast?)
+ and I don't know if your card is supported. If you have trouble:
+ a) Let me know and b) Turn the sound off in MECHWAR.CFG
+ Currently sound only plays in foreground, so there's a bit of a delay.
+ Note that you can define your own sounds in MECHWAR.CFG in VOC format
+ (anybody feel like

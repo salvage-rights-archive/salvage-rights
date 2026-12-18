@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cgr-10k.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cgr_10k_zip_20261218.zip
+TITLE: cgr-10k.zip
+
+ZIP archive with 1 entries:
+  cgr-10k.txt (1237 bytes)
+
+--- Preview: cgr-10k.txt ---
+______CGR-10K___________________________________CHARGER_________________
+
+
+
+TONNAGE:							80
+
+INTERNAL STRUCTURE:		endo steel			 4.0
+
+ENGINE:				400 XL				26.25
+
+	WALKING MP:	5(10)
+	RUNNING MP:	8(10)
+	JUMPING MP:	5
+
+HEAT SINKS:			12(24)				 2.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			247				15.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		25		40/10
+	Rt/Lt TORSO		17		24/10
+	Rt/Lt ARM		13		26
+	Rt/Lt LEG		17		34
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+Medium Laser			RT		1		 1.0
+ER Large Laser			RT		2		 5.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			LT		1		 1.0
+Long Range Missle 5 Rack	LA		2		 2.0
+ AMMO (LRM) 24			LA		1		 1.0
+MASC				RA		2		 2.0
+MASC				LA		2		 2.0
+Jump Jet			CT		1		 1.0
+Jump Jets			RL		2		 2.0
+Jump Jets			LL		2		 2.0
+
+
+	Simply put, this mech was orriginally ment to be a close-up 
+in-your-face fighter so why change thet in 3050.  Instead make it a truly 
+NASTY in-your-face fighter 80 tons 10 hexes can you say painful?  I knew 
+you could, and besides it does have SOME long range weapons.
+

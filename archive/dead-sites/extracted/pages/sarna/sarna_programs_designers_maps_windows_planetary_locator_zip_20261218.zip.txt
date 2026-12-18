@@ -1,0 +1,20 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/windows/planetary_locator.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_windows_planetary_locator_zip_20261218.zip
+TITLE: planetary_locator.zip
+
+ZIP archive with 14 entries:
+  ST5UNST.EX_ (37850 bytes)
+  SETUP1.EX_ (73379 bytes)
+  VB5STKIT.DL_ (16457 bytes)
+  STDOLE2.TL_ (7136 bytes)
+  OLEAUT32.DL_ (323508 bytes)
+  OLEPRO32.DL_ (15904 bytes)
+  ASYCFILT.DL_ (75818 bytes)
+  CTL3D32.DL_ (15600 bytes)
+  COMCAT.DL_ (10146 bytes)
+  PLANETS.EX_ (148699 bytes)
+  PLANETS.DE_ (1047 bytes)
+  PLNTDATA.BI_ (74188 bytes)
+  SETUP.LST (7114 bytes)
+  SETUP.EXE (89600 bytes)

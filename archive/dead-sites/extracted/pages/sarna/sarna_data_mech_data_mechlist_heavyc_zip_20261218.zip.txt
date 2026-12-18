@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mechlist/heavyc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mechlist_heavyc_zip_20261218.zip
+TITLE: heavyc.zip
+
+ZIP archive with 1 entries:
+  heavyc.txt (11531 bytes)
+
+--- Preview: heavyc.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+2L55  Glass Spider            Galahad                 60      E F D 1636  3355  624 5678400   240 4/6/0     201 9  30/10  20/8   20 28 10 GR(40) GR
+2L55  Glass Spider 2          Galahad 2               60      E F D 1755  3469  0   5384800   240 4/6/0     201 9  30/10  20/8   20 28 16 2xLPL 2xMPL 3xSPL tarcomp
+FMCC  Hellfire                Hellfire                60        F D 1495  4672  0   6824960   240 4/6/0     173 9  24/10  20/7   19 19 17 HLL 2xHML 2xHSL 2xML+ 3xLRM10(36) masc
+OM50  Mad Dog-A               Vulture-A               60  O X   F D 1510  3938  501 15270000  300 5/8/0     163 9  23/7   16/7   16 23 12 PPC+ LB5(40) 6xSRM6(60)
+OM50  Mad Dog-B               Vulture-B               60  O X   F D 1903  4367  502 14898000  300 5/8/0     163 9  23/7   16/7   16 23 12 2xLL+ 3xMPL LRM20(6) 2xSSRM6(15) artemis
+OM50  Mad Dog-C               Vulture-C               60  O X   F D 1707  3758  503 14310000  300 5/8/0     163 9  23/7   16/7   16 23 12 2xGR(32)
+OM60  Mad Dog-H               Vulture-H               60  O X   F D 1871  4130  500 15092000  300 5/8/0     163 9  23/7   16/7   16 23 20 HLL 3xHML 2xLRM15(32) artemis
+OM50  Mad Dog-Primary         Vulture-Primary         60  O X   F D 1871  4130  500 15092000  300 5/8/0     163 9  23/7   16/7   16 23 12 2xLPL 2xMPL 2xLRM20(12)
+2L60  Matador                 Matador                 60          D 1830  3920  0   6083360   240 4/6/4     192 9  30/9   21/6   19 26 12 SSRM6(15) SSRM4(25) 2xML+ 3xMPL 2xSPL 4xMG(100)
+2L60  Predator                Predator                60    X     D 1592  3553  0   13105760  300 5/8/0     184 9  28/9   20/6   18 25 10 2xLB10(40) 2xML+ 2xSL+
+TUK   RFL-3N(C) Rifleman      RFL-3N(C) Rifleman      60            1054  2617  526 5644800   240 4/6/0     120 6  22/4   15/2   15 12 10 2xLPL 2xLB5(20) 2xML
+INVC  Thresher                Thresher                60    X E   D 2043  4498  0   13051760  300 5/8/5     152 9  22/7   17/5   14 21 13 UAC10(20) 2xSRM6(30) 2xMPL ML+ masc
+LUTH  Cauldron-Born-A         Cauldron-Born-A         65  O X E F D 1860  4796  0   18599230  325 5/8/0     182 9  32/9   22/8   17 19 13 UAC20(15) 2xLL+ ML+ MPL FL 2xMG(200) 2xML+*
+LUTH  Cauldron-Born-B         Cauldron-Born-B         65  O X E F D 2048  4698  0   18756030  325 5/8/0     182 9  32/9   22/8   17 19 13 2xPPC+ 2xLPL 2xMPL beagle tag
+LUTH  Cauldron-Born-C         Cauldron-Born-C         65  O X E F D 1666  4164  0   17798405  325 5/8/0     182 9  32/9   22/8   17 19 13 2xUAC2(90) 2xLRM15(32) 2xSRM6(60)
+LUTH  Cauldron-Born-Primary   Cauldron-Born-Primary   65  O X E F D 1796  4109  0   17698780  325 5/8/0     182 9  32/9   22/8   17 19 13 GR(16) LB5(40) LRM10(24) SRM2(50) ML+
+BLRT  Crossbow-A              Crossbow-A              65  O       D 1628  3609  0   6297386   325 5/8/0     192 9  26/13  19/9   18 26 10 2xMPL 2xSSRM6(30) 2xLRM5(48)
+BLRT  Crossbow-B              Crossbow-B              65  O       D 1521  3517  0   6475136   325 5/8/0     192 9  26/13  19/9   18 26 10 2xSSRM6(60)
+BLRT  Crossbow-Primary        Crossbow-Primary        65  O       D 1658  3707  0   6952886   325 5/8/0     192 9  26/13  19/9   18 26 10 2xLRM20(24) artemis
+2L60  Fire Scorpion           Fire Scorpion           65  Q   E     1379  3177  0   6194211   260 4/6/0     224 9  31/10  22/7   29 29 10 LB10(30) UAC10(30) 4-apod
+2L60  Fire Scorpion 2         Fire Scorpion 2         65  Q   E     1335  3328  0   6284136   260 4/6/0     224 9  31/10  22/7   29 29 10 UAC20(20) 2xLRM10(24) 5xMG(300) 4-apod
+2L60  Ha Otoko                Ha Otoko                65            1466  3330  0   6458211   260 4/6/0     208 9  31/10  23/7   20 29 13 2xLRM20(36) 2xLRM10(24)
+OM50  Hellbringer-A           Loki-A                  65  O X     D 1651  4553  549 18353328  325 5/8/0     128 9  17/8   14/7   11 15 13 2xLL+ ML+ UAC5(20) 3xMG(200) LRM20(6) NARC(6) beagle
+OM50  Hellbringer-B           Loki-B                  65  O X     D 1454  4225  550 17569579  325 5/8/0     128 9  17/8   14/7   11 15 13 GR(8) LB5(20) 2xSRM6(30) SL+ artemis
+FMWC  Hellbringer-E           Loki-E                  65  O X     D 2196  4610  548 18296403  325 5/8/0     128 9  17/8   14/7   11 15 13 LB20(15) LL+ 2xML+ 2xSL+ ATM6(30)
+OM60  Hellbringer-H           Loki-H                  65  O X     D 1495  0     0   18607530  325 5/8/0     128 9  17/8   14/7   11 15 13 PPC+ HLL 4xHSL LRM15(16) UAC5(40) apod apod beagle
+OM50  Hellbringer-Primary     Loki-Primary            65  O X     D 2196  4610  548 18296403  325 5/8/0     128 9  17/8   14/7   11 15 13 2xPPC+ 3xML+ SSRM6(15) MG(100) tarcomp ams(24) ecm beagle 4-apod
+WCLN  Linebacker-A            Linebacker-A            65  O X E F D 1854  4697  627 20391731  390 6/9/0     192 9  23/10  22/9   20 24 14 2xLL+ 2xML+ LRM15(16) LRM5(24)
+WCLN  Linebacker-B            Linebacker-B            65  O X E F D 1849  4462  628 19721419  390 6/9/0     192 9  23/10  22/9   20 24 14 GR(16) 3xML+ SL+
+WCLN  Linebacker-C            Linebacker-C            65  O X E F D 1824  4539  629 20300156  390 6/9/0     192 9  23/10  22/9   20 24 14 LL+ 3xML+ UAC5(20) MG(100) ML+* FL* MG*
+WCLN  Linebacker-D            Linebacker-D            65  O X E F D 1865  4499  630 19221469  390 6/9/0     192 9  23/10  22/9   20 24 14 4xSSRM6(30) 2xML+ SL+*
+WCLN  Linebacker-Primary      Linebacker-Primary      65  O X E F D 2016  4522  626 20264063  390 6/9/0     192 9  23/10  22/9   20 24 14 2xPPC+ SSRM4(25) LRM5(24) SL+*
+2L55  Rifleman IIC            Rifleman IIC            65      E F D 2123  5287  623 5530388   195 3/5/3     211 9  30/12  20/10  20 30 20 4xLPL
+2L55  Rifleman IIC            Rifleman IIC            65      E F D 2123  5287  623 5530388   195 3/5/3     211 9  30/12  20/10  20 30 19 4xLPL SL+ beagle
+TUK   TDR-5S(C) Thunderbolt   TDR-5S(C) Thunderbolt   65            1214  3868  552 5371686   260 4/6/0     208 9  30/11  24/6   20 29 15 LPL LL+ ML+ 2xSL+
+TUK   ARC-2R(C) Archer        ARC-2R(C) Archer        70            1288  3935  560 6656974   280 4/6/0     208 9  33/10  24/6   22 26 10 2xLRM20(24) 2xML+ 2xML+*
+INVC  Grizzly                 Grizzly                 70      E   D 2152  4578  0   5535672   280 4/6/4     208 9  31/10  23/7   22 27 11 GR(16) LRM10(12) LPL MPL SPL
+2L60  Guillotine IIC          Guillotine IIC          70      E   D 2187  5431  0   7353634   280 4/6/4     192 9  27/12  22/8   20 22 16 PPC+ 2xLPL 2xML+ SRM6(15)
+OM60  Nova Cat-A              Nova Cat-A              70  O X E   D 2646  0     0   0         280 4/6/4     216 9  35/8   23/7   22 30 25 4xLL+ tarcomp
+OM60  Nova Cat-B              Nova Cat-B              70  O X E   D 2078  0     0   0         280 4/6/0     216 9  35/8   23/7   22 30 16 6xLRM15(80) 2xML+
+OM60  Nova Cat-C              Nova Cat-C              70  O X E   D 1705  0     0   0         280 4/6/0     216 9  35/8   23/7   22 30 12 2xUAC5(40) LB5(40) 2xLPL
+OM60  Nova Cat-D              Nova Cat-D              70  O X E   D 1671  0     0   0         280 4/6/0     216 9  35/8   23/7   22 30 20 LB10(10) 3xHLL tarcomp
+OM60  Nova Cat-Primary        Nova Cat-Primary        70  O X E   D 2165  0     0   0         280 4/6/0     216 9  35/8   23/7   22 30 25 2xPPC+ 3xLL+
+OM50  Summoner-A              Thor-A                  70  O X   F D 2119  4985  576 20476145  350 5/8/5     182 9  27/8   22/7   17 23 14 GR(8) LPL SRM6(30)
+OM50  Summoner-B              Thor-B                  70  O X   F D 2175  5003  577 21124271  350 5/8/5     182 9  27/8   22/7   17 23 14 2xLRM20(24) 2xSRM4(50) NARC(6) ams(24)
+OM50  Summoner-C              Thor-C                  70  O X   F D 2168  5076  578 20743896  350 5/8/5     182 9  27/8   22/7   17 23 14 UAC20(10) LL+ SL+ SSRM6(15)
+OM50  Summoner-D              Thor-D                  70  O X   F D 2692  5825  579 20527145  350 5/8/5     182 9  27/8   22/7   17 23 20 2xLL+ 2xML+ MG(200) tarcomp ams(48)
+OM60  Summoner-H       

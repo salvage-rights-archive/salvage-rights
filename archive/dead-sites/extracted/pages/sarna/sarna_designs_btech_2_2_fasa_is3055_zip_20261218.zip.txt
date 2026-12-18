@@ -1,0 +1,60 @@
+SOURCE: https://www.sarna.net/files/download/designs/btech_2.2/fasa/is3055.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_btech_2_2_fasa_is3055_zip_20261218.zip
+TITLE: is3055.zip
+
+ZIP archive with 2 entries:
+  IS3055.MEC (13478 bytes)
+  IS3055.TXT (1813 bytes)
+
+--- Preview: IS3055.TXT ---
+This is the IS3055.MEC file for Todd A Andersons
+Windows based Mech Editor.
+
+The Mechs marked with an 'F' in the serial number has been
+modified slightly in order to correspond with the rules that FA$A
+apparently doesn't heed.
+Otherwise I have followed the 3055 TR and the errata (thanks Jason!)
+with painstaking care.
+
+The following mechs has been altered:
+
+BH-K305F Battle Hawk
+	R/L Leg armor reduced to from 12 to 11 in order to
+	fit the specified 99 AP:s.
+
+BRZ-A4 Berzerker
+	This one I added To prove a point, TSM Mechs are 
+	often just as quick as MASC:ed variants (when warm)
+	and they lack the possibility of actuatorjammage.
+	Besides, this is a blatant close combat Mech and the modification
+	to TSM would make it an unstoppable force on the battlefield
+	with NO loss of agility.
+
+GUN-1ERD-F Gunslinger
+	After errata this mech was still 0.5 tons too light!
+	So I increased R/LA from 25 to 28 and R/LL from 32 to 33.
+
+T-IT-N10F Grand Titan
+	_Sigh_, This Mech has more bugs	than a week old roadkill.
+	After errata this monstrosity weighed in at 101.75 tons,
+	and the mechlist233 wasnt much help either.
+	Oh joy, armor allocation sucked anyway so I ripped it off.
+	CTr  20 -> 17
+	RLT  34 -> 30	
+	RLTr 13 -> 10
+	Another possibly smarter approach would be to drop both
+	OS streak 2 pods, but I grow weary of this Mech.
+
+WR-DG-02FC War Dog
+	Since armor is placed isometrically in the program
+	there isn't much I can do except fill out both arms.
+	If there was an Ugliest Mech on the Field award,
+	this one would be a hard to beat contender.
+
+Enough Moaning, Btech is FUN and this editor is the best one
+I have ever encountered and if no one beats me to it, the
+complete version of IS3050.MEC might be forthcoming.
+
+Relaxed greetings from
+jonas.eriksson@lp.slu.se

@@ -1,0 +1,59 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/phk-gr.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_phk_gr_zip_20261218.zip
+TITLE: phk-gr.zip
+
+ZIP archive with 1 entries:
+  phk-gr.txt (1201 bytes)
+
+--- Preview: phk-gr.txt ---
+___PHK-GR____________________________PHEONIX_HAWK_______________________
+
+
+
+TONNAGE:							45
+
+INTERNAL STRUCTURE:		endo steel			 2.25
+
+ENGINE:				270 XL				 7.25
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	6
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			152 ff				 8.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		14		21/6
+	Rt/Lt TORSO		11		17/5
+	Rt/Lt ARM		 7		14
+	Rt/Lt LEG		11		22
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			RA		7		15.0		
+ AMMO (GAUSS) 16		RT		2		 2.0
+Jump Jets			CT		2		 1.0
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+
+	This design has never been field tested for actual combat 
+efectiveness though it should do reasonably well.  Most good Pheonix Hawk 
+pilots like to play sniper; picking and choosing their shots.  One 
+notorious pilot even earned the nickname "Pheonix Vulture" because of his 
+ability to "shag" kills.  My greatest concern is that after the 16 rounds 
+for the Gauss is expended, there is no secondary weapon other than 
+physicals.  What the hell, I doesn't take THAT long to reload 2 tons of ammo.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

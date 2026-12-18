@@ -1,0 +1,179 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/3055_mech_differences.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_3055_mech_differences_zip_20261218.zip
+TITLE: 3055_mech_differences.zip
+
+ZIP archive with 1 entries:
+  3055_mech_differences.txt (16542 bytes)
+
+--- Preview: 3055_mech_differences.txt ---
+Newsgroups: rec.games.mecha
+From: jmh0327@ultb.isc.rit.edu (J.M. Hollenbeck )
+Subject: Mech variation article
+Date: Wed, 23 Mar 1994 19:14:02 GMT
+Lines: 185
+
+
+    Back in 1991 a man by the name of Mike Speca wrote an article in Dragon
+issue #166 called "Tricks of the Trade".  It contained a list of modificatio
+ns for the mechs of the 3025 era according to the Technical Readouts 3025 an
+d 3026.  This was written due to a lack of detail in the Battletech game
+system when distinguishing one mech from another based on its weapons and
+systems.  All mechs with a PPC did 10 points of damage and 10 heat and so on
+regardless of the mech or the maker of the weapon.  But his article changed
+that to make each mech unique.
+
+    Well, times have changed.  The year is 3056 and there are more new mechs
+with all there little quirks.  This article contains all of Mike's
+information with some revisions of my own to them.  It also includes 3050
+and 3055 era mechs.  Unfortunately, the 3050 Technical Readout does not
+contain any of the capabilities listings like the other Readouts, so no
+information is given as of yet.  The Star League mechs in the Technical
+Readout 2750 are also here.
+
+    I too based my modifications on 3025 era mechs, but this information may
+still be relevant to 3050 mechs.  The only difference is if the mech no longe
+r has the faulty weapons discussed below.  For example, the new Marauder does
+not have the temperamental AC/5 so those results can no longer happen.  Some
+of the mechs targeting systems have been changed, so benefits might be lost
+in the newer models of the mech.  If you want, just assume that the mech has
+the same system in both models, or disregard the bonuses or penalties if the
+computer system of the mech has changed.  No information for clan mechs is
+given because there is not enough intelligence info in the Inner Sphere on
+them.
+
+    Any rules variants that are not clear or involve special features of
+equipment should be interpreted by the GM and used under there discretion.
+Set numbers are not given for every situation listed below.
+
+    If you would like something a little different in your Battletech game
+to add more detail, try these optional rules.  If not, the game plays just
+as well without them.  They are written according to the rules in the
+Battletech Compendium.  Enjoy!
+
+LIGHT MECHS
+
+Battle Hawk:	This mech has a full-head ejection system similar to the
+		hatchetman. 
+Commando:	This mech has a better chance of concealing itself than
+		other mechs.  Add a penalty modifier to detect this mech
+		when hiding. 
+Dart:		None
+Falcon:		None 
+Firefly:	None 
+Fireball:	None
+Firestarter:	None
+Flea (FLE-4):	None 
+Flea (FLE-15):	None 
+Hermes:		This mech gains a -1 bonus to hit with its weapons when a
+		successful lock-on is gained.  This is achieved the same way
+		that streak missiles work when gaining a lock-on.. 
+Hollander:	None
+Hornet:		None  
+Javelin:	A piloting skill check at a +1 penalty is required when
+		running through rough terrain, rubble, or woods. 
+Jenner:		This mech cannot punch because of its arm design.
+Locust:		This mech cannot punch because of its arm design.
+Mongoose:	The center torso and head mounted medium lasers gain a -1
+		bonus to hit when walking or running due to the internal
+		stabilizers.
+Ostscout:	This 'mech detects heat, light, sound, etc., at a 90-km
+		radius.  While in deep scan, however, the mech will not be
+		able to warn its pilot of danger.  The deep scanning mode
+		can alert pilots to the location of mechs, vehicles, large
+		groups of men (10 or more within 10 meters of each other),
+		mine fields, and cities.  Any hit that strikes the Ostscout
+		in the back has a 1 in 6 chance of hitting the sensor array
+		and destroying it.
+Panther:	This mech must roll 2d6 upon any successful punches with the
+		right arm.  If a 12 is rolled, the heat output of the PPC
+		increases by one point. 
+Raven:		None 
+Scarabus:	This mechs one draw back is the laser couplings in the arm.
+		Unless these couplings are fused, when the mech punches with
+		its left arm, there is a chance they will disconnect on an
+		11.  This is cumulative by one every time the mech punches.
+		If fused, the lasers have a +1 penalty to repair. 
+Spider:		All attacks on a jumping Spider are penalized with an
+		additional +1 penalty to their to-hit numbers.  There is no
+		ejection system on the Spider, so all escapes must be made
+		manually from the lower hatch. 
+Stinger:	None
+Urbanmech:	This mech cannot punch, but attackers get an additional +1
+		penalty on their to-hit numbers in any situation in which
+		the Urbanmech has partial cover. 
+Wolfhound:	None 
+Valkyrie:	None
+Wasp:		None
+
+
+MEDIUM MECHS
+
+Apollo:		None
+Assassin:	The game master should roll 2d6 ever time the Assassin takes
+		damage to its left torso, inside or out.  If a 12 is rolled,
+		the SRM 2 ammo jams and will no longer feed into the SRM,
+		although the round currently loaded may still fire.  This
+		jam can only be repaired in a fully functional mech repair
+		bay.  Any time the internal heat of the Assassin reaches 15
+		points or higher, roll two dice.  On a 10 or higher, the
+		pilot takes 1 point of damage. 
+Blackjack: 	None
+Centurion: 	None
+Cicada: 	None
+Clint:		All repairs times are multiplied by 1d4.
+Crab:		Reduce repair time for this mech by one-half.  The Dalban
+		communication system can forecast enemy troop movements,
+		differentiate between suspected positions and known
+		positions, and project a path for arriving at any goal. If
+		the sensors are hit in the head, the whole system must be
+		removed to be repaired.  If the hands are used in
+		hand-to-hand combat, a roll of a 10 or higher will knock the
+		lasers mirrors out of alignment effectively putting them out
+		of commission. This can be repaired in 10 minutes.  But the
+		mechwarrior must leave the mech and due the repairs on the
+		outside of the mechs arm. 
+Daimyo: 	None
+Dervish: 	None
+Enforcer:	None
+Griffin:	Any shot that would hit the head of the Griffin from the
+		left or right sides have a 1 in 6 chance of striking the
+		armor baffles on the right and left arms.  These baffles
+		will only give 2 extra points of protection and are then
+		destroyed.  
+Grim Reaper: 	None
+Hatchetman:	This mechs ejection system removes the entire head of the
+		mech, not just the pilot.  This mech also has a -1 bonus on
+		its to-hit number against aircraft.
+Hermes II:	This mech's advanced communications system has a 1000-km
+		range and can communicate with spacecraft in orbit. Whenever
+		the mech is hit, roll two dice.  On a 12, the E.A.R.
+		communication system is knocked out of commission due to the
+		weaving of the system through the mechs outer surface.
+Hoplite:	None 
+Hunchback:	None
+Huron Warrior:	None
+Kintaro:	The left arm LRM 5 autoloader requires daily maintenance or
+		the system will not function.
+Komodo: 	None
+Nightsky: 	None
+Phoenix Hawk:	There is an 11 or higher chance that this mech still has
+		its' advanced Tru-Traks computer which gives the Phoenix
+		Hawk a -1 bonus at long range.  The multi-channel Tek
+		Battlecom communication system gives the mech a 30-km
+		communication range.  The mech can also be outfitted with
+		jamming and ECM gear such as the Guardian ECM Suite without
+		taking up any slots in the mech.  
+Scorpion:	This mech may change its facing at the cost of .5 MPs per
+		hex side turned.  All "leftover" fractions are rounded up.
+		For example, a two hexside facing change costs 1 MP, and a
+		three or four hex side facing change costs 2 MP.  These
+		facing changes can be made at any time during the Scorpion's
+		turn in the movement phase.  Any attack against this mech
+		made by infantry in the same hex as the Scorpion
+		automatically gets a chance for a critical hit in each of
+		the following areas: the left torso, center torso, right
+		torso, and head. 
+Sentinel:	When the Ultra AC/5 is fired in ultra mode, roll two dice.
+		On a roll of a 10 or higher the arm is rendered useless due
+		to the vibrations caused by the 

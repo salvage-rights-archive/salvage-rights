@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/data/planets/innersphere_map.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_planets_innersphere_map_zip_20261218.zip
+TITLE: innersphere_map.zip
+
+ZIP archive with 3 entries:
+  ISMAP-V1.LDB (64 bytes)
+  ISMAP-V1.MDB (1015808 bytes)
+  ISMAP-V1.XLW (728229 bytes)

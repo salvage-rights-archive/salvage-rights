@@ -1,0 +1,49 @@
+SOURCE: https://www.sarna.net/files/data/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_index_20261218.html
+TITLE: Sarna.net Downloads: data index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data
+Names
+Names and Descriptions
+Directories:
+ccg
+20 files,
+145.71 KB
+factions
+15 files,
+1.43 MB
+industrial
+3 files,
+525.19 KB
+mech data
+38 files,
+809.55 KB
+mechwarrior
+6 files,
+3.13 MB
+planets
+73 files,
+23.52 MB
+random unit tables
+3 files,
+52.04 KB
+sarna cache
+2 files,
+216.17 MB
+timelines
+10 files,
+57.7 KB
+weapons
+4 files,
+45.4 KB

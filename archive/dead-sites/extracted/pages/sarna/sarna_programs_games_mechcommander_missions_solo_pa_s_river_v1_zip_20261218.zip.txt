@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_river_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_river_v1_zip_20261218.zip
+TITLE: pa_s_river_v1.zip
+
+ZIP archive with 2 entries:
+  River.dpk (195654 bytes)
+  River.txt (459 bytes)
+
+--- Preview: River.txt ---
+Author-Rogue
+
+Email address-RogueRaith@Aol.com
+
+Mission title-Star League River Base
+
+Mission description-Attack a heavilly defended Star League base under the control of renegade Nova Cats
+
+Planet-Port Aurther
+
+Solo or Multiplayer mission-Solo
+
+Primary Mission objective-Destroy all Enemies, Destroy Command center, Capture supplies, and Destroy area commander's Masakari
+
+Artilary-2sm 1lg 3snsr
+
+Drop weight-575
+
+RP-12000
+
+Tech-IS
+ 
+
+

@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/meksquaregarden.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_meksquaregarden_zip_20261218.zip
+TITLE: meksquaregarden.zip
+
+ZIP archive with 11 entries:
+  Mek-Square Garden/Square Garden Read Me.txt (614 bytes)
+  Mek-Square Garden/resources/ (0 bytes)
+  Mek-Square Garden/resources/User Missions/ (0 bytes)
+  Mek-Square Garden/resources/User Missions/squaregarden.nfo (1688 bytes)
+  Mek-Square Garden/resources/User Missions/squaregarden.mw4 (1234426 bytes)
+  Mek-Square Garden/resources/User Missions/squaregarden.dep (14624 bytes)
+  Mek-Square Garden/resources/User Missions/squaregarden.tga (37650 bytes)
+  Mek-Square Garden/resources/Maps/ (0 bytes)
+  Mek-Square Garden/resources/Maps/squaregarden.dep (9230 bytes)
+  Mek-Square Garden/resources/Maps/squaregarden.mw4 (4800978 bytes)
+  Mek-Square Garden/ (0 bytes)
+
+--- Preview: Mek-Square Garden/Square Garden Read Me.txt ---
+Square Garden READ ME!
+
+Thank you for getting Square Garden.
+
+Place the 4 files located in the User Mission folder in to your mw4 game folders resources/usermissions.
+then the 2 files in maps folder on to your game mw4 game folders resources/maps.
+
+This map supports 4 teams in Team King of the Hill, Team Attrition, Team Destruction, Capture the Flag.
+also supports single player, king of the Hill, Attrition & Destruction
+
+If you encounter any problem with this map please visit the MekTek forums and post in our map bug area.
+
+Thanks, MechTech, Member of the MekTek Staff, visit us at www.mektek.net

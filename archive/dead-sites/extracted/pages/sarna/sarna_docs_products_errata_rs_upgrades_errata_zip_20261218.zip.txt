@@ -1,0 +1,331 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/rs_upgrades_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_rs_upgrades_errata_zip_20261218.zip
+TITLE: rs_upgrades_errata.zip
+
+ZIP archive with 1 entries:
+  rs_upgrades_errata.txt (6562 bytes)
+
+--- Preview: rs_upgrades_errata.txt ---
+Record Sheets: UPGRADES 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printing as of 9/22/01
+
+Cavalry (Infantry Variant) (p. 6)
+Infantry Bay should be 3.5T
+BV should be 744
+Cost should be 1,006,194
+
+J. Edgar (Kurita Variant) (p. 6)
+Front Armor should be 32
+Cost should be 1,253,125
+BV should be 473 (+51 for C3)
+
+J. Edgar (TAG Variant) (p. 7)
+Cost should be 1,176,250
+
+Scorpion (MRM Variant) (p. 7)
+Cost should be 383,958
+
+Badger (Clan 2) (p. 9)
+Cost should be 750,425
+
+Saladin (LB-X Variant) (p. 10)
+Cost should be 1,506,625
+
+Saladin (Ultra Variant) (p. 10)
+Cost should be 1,268,625
+
+Saracen (MRM Variant) (p. 11)
+Cost should be 892,925
+BV should be 435
+
+Scimitar (TAG Variant) (p. 11)
+Cost should be 1,088,425
+BV should be 327
+
+Bandit (Clan) (p. 13)
+Cost should be 2,949,333
+
+Bandit (Clan 2) (p. 13)
+Cost should be 2,770,333
+
+AC/2 Carrier (LB-X Variant) (p. 16)
+BV should be listed as 326 (+74 for C3)
+
+Po (p. 17)
+Remove 4 points of armor from the rear.
+
+Patton (Ultra Variant) (p. 18)
+Cost should be 3,210,350
+BV should be 742
+
+Rommel (Gauss Variant) (p. 18)
+Cost should be 3,122,075
+
+Von Luckner Heavy Tank VNL-K75N (p. 19)
+Cost should be 4,134,375
+
+Demolisher (Arrow IV Variant) (p. 20)
+Cost should be 4,743,000
+
+Demolisher (MRM Variant) (p. 21)
+BV should be 830 (+176 for C³)
+
+Demolisher (Clan) (p. 21)
+Cost should be 5,697,900
+
+Partisan (RAC Variant) (p. 22)
+BV should be 881 (+202 for C³)
+
+Schiltron D (p. 22)
+Cost should be 13,738,083 C-Bills
+BV should be 1,211 (+265 for C³)
+
+Sturmfeur (Heavy Gauss Variant) (p. 23)
+Add Artemis IV to LRM launcher
+BV should be 1,074
+Cost should be 5,133,750
+
+Alacorn Mk VII Heavy Tank (p. 23)
+Cost should be 17,160,000
+BV should be 1,527
+
+AGS-4D Argus (p. 100)
+Left Arm lower crit slot 6 should read "Roll Again"
+
+Behemoth (Kurita Variant) (p. 24)
+Cost should be 6,668,667
+
+Dasher E (p. 33)
+Remove Ferro-Fibrous critical from Right Leg
+
+COM-7S Commando (p. 36)
+BV should read 601
+BattleForce2 Point Value should read 6
+
+OSR-3D Osiris (p. 48)
+Lower critical slot 1 of the Left Torso should read 'Endo Steel' 
+
+RZK-9S Razorback (p. 49)
+BV should read 761
+BattleForce2 Point Value should read 8
+
+Uller E (p. 51)
+Price should read 5,676,369
+
+UM-R70 UrbanMech (p. 52)
+Price should read 1,774,825
+
+Battle Cobra H (p. 60)
+Price should read 5,019,000
+
+CDA-3F Cicada (p. 62)
+Price should read 8,702,026
+
+Dragonfly E (p. 64)
+Ammo not listed in box. Should read ATM 6: 30
+
+Phantom E (p. 66)
+Upper critical slots 3 and 4 should read 'Endo Steel' and 'Ferro-Fibrous' in the Right Torso respectively
+
+HCT-6D Hatchetman (p. 75)
+Ammo not listed in box. Should read Rotary AC/5: 40
+Insert the following line below 'Hatchet' in the Weapons Inventory box.
+
+1 ER Medium Laser H 5 5 0 4 8 12
+
+Shadow Cat H (p. 78)
+Price should read 11,883,385
+
+WVE-10N Wyvern (p. 80)
+Ammo not listed in box. Should read LRM 10: 12
+BattleForce2 Damage Chart should read 3/2/2, Overheat is 0
+
+HBK-5S Hunchback (p. 85)
+BV Calculation should read 1,311
+
+TBT-7K Trebuchet (p. 89)
+BattleMech already exists with that designation. Use model number TBT-9K.
+
+BSW-L1 Bushwacker (p. 94)
+BV Calculation should read 1,342
+
+Stooping Hawk E (p. 98)
+Heat Sinks should be Double Heat Sinks
+
+ANV-8M Anvil (p. 99)
+Lower critical slot 4 of the Right Torso should read 'Endo Steel'
+
+LNC25-04 Lancelot (p. 102)
+Remove one armor box from CT Rear
+
+DRG-7K Grand Dragon (p. 103)
+Replace the following game stat:
+
+Running: 9 [12]
+
+QKD-8K Quickdraw (p. 104)
+Heat Sinks should be Double Heat Sinks
+
+AXM-3S Axman (p. 106)
+BV should read 1499.
+
+Cauldron-Born D (p. 109)
+Replace the following info:
+
+Technology Base: Clan 3060
+
+Avatar E (p. 115)
+Replace the following info:
+
+AV1-OE Avatar
+
+Avatar F (p. 116)
+Replace the following info:
+
+AV1-OF Avatar
+
+CES-4S Caesar (p. 117)
+Lower slots 1, 2 and 3 should read 'Heat Sink' in the Right Arm
+BV should read 1,439
+
+CTF-4L Cataphract (p. 118)
+Slot 4 should read 'Roll Again' in the Head
+
+GHR-5N Grasshopper (p. 120)
+Price should read 6,160,574
+
+Night Gyr E (p. 128)
+Price should be 20,578,906
+BV should be 2,554
+
+ON2-M Orion (p. 130)
+BV should be 1,633
+
+CGR-SA5 Charger (p. 133)
+BV should read 1,717
+
+Shogun C (p. 139)
+BV should be 2,837
+
+STK-8S Stalker (p. 141)
+Lower slots 3 and 4 should read 'ER Medium Laser' in the Left Torso
+Lower slots 5 and 6 should read 'Ammo (Hv. Gauss) 4' in the Left Torso
+Upper slot 6 and lower slots 1 and 2 should read 'Heat Sink' in both the Left and Right Arms
+Lower slots 3, 4 and 5 should read 'ER PPC' in both the Left and Right Arms
+Lower slot 6 should read 'Medium Pulse Laser' in both the Left and Right Arms
+Change the following game stats in the Weapons Inventory:
+
+1 ER Medium Laser LT
+1 ER Medium Laser LT
+
+CP-12-K Cyclops (p. 144)
+BV should be 1,512
+Cost should be 10,084,060
+The Armor Value should be:
+
+Head: 9
+CT: 34/11
+L/RT: 24/8
+L/RA: 25
+L/RL: 32
+
+HGN-734 Highlander (p. 145)
+BV should read 1,889
+
+BNC-6S Banshee (p. 151)
+BV should read 1,713
+
+AS7-S2 Atlas (p. 156)
+BV should read 2,147
+
+T-IT-N11M Grant Titan (p. 158)
+Change the following info:
+
+T-IT-N11M Grand Titan
+
+PLG-4Z Pillager (p. 162)
+BV should read 2,542
+
+BATTLEFORCE 2 APPENDIX (P. 163-166)
+Change the following game stats:
+
+INNER SPHERE BATTLEMECH TABLE
+
+Name MP 
+ Damage PB/M/L 
+ Over-heat Class 
+ Armor/ Structure 
+ Point Value 
+ Specials 
+ 
+AGS-4D Argus   5/4/1 
+         
+Avatar AV1-OE   5/4/3 
+ 1 
+     omni, ecm, c3i 
+Avatar AV1-OF             
+Axman AXM-3S         15 
+   
+Banshee BNC-6S         17 
+   
+Commando COM-7S         6 
+   
+Cyclops CP-12-K       6/7 
+     
+Guillotine GLT-8D     3 
+       
+Hatchetman HCT-6D   5/3/- 
+         
+Hellspawn HSN-7D   3/3/1 
+         
+Hunchback HBK-5S         13 
+   
+Mauler MAL-3R   5/4/4 
+         
+Osiris OSR-3D   3/2/- 
+         
+Razorback RZK-9S         8 
+   
+Uziel UZL-3S   3/3/- 
+         
+Wolfhound WLF-3S 6 
+           
+Wyvern WVE-10N   3/2/2 
+ 0 
+       
+
+CLAN BATTLEMECH TABLE
+
+Name MP 
+ Damage PB/M/L 
+ Over-heat Class 
+ Armor/ Structure 
+ Point Value 
+ Specials 
+ 
+Black Lanner H           omni, ecm 
+Crossbow C           omni, ecm 
+Crossbow H   5/4/1 
+       omni, if 
+Nobori-nin D   6/4/2 
+ 0 
+   19 
+ omni, prb, ecm 
+Nobori-nin E             
+Puma E   6/3/1 
+     11 
+   
+Shadow Cat H   4/3/2 
+ 0 
+   20 
+ omni, if 
+Vulture D   8/6/1 
+ 3 
+   20
+ 
+ 
+

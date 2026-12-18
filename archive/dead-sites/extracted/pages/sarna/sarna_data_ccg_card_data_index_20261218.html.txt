@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/data/ccg/card_data/
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_card_data_index_20261218.html
+TITLE: Sarna.net Downloads: data/ccg/card_data index
+
+sarna.net
+wiki
+|
+news
+|
+forums
+|
+downloads
+Downloads
+downloads :
+data /
+ccg /
+card_data
+Names
+Names and Descriptions
+Files:
+|
+Name |
+Size |
+Downloads |
+Description |
+|
+arsenal.zip
+|
+8.52 KB |
+1,205 |
+Full card descriptions for CCG set |
+|
+commanders_edition.zip
+|
+20.58 KB |
+787 |
+Full card descriptions for CCG set |
+|
+counterstrike.zip
+|
+7.25 KB |
+630 |
+Full card descriptions for CCG set |
+|
+crusade.zip
+|
+13.68 KB |
+602 |
+Full card descriptions for CCG set |
+|
+limited.zip
+|
+15.16 KB |
+640 |
+Full card descriptions for CCG set |
+|
+mechwarrior.zip
+|
+8.71 KB |
+729 |
+Full card descriptions for CCG set |
+|
+mercenaries.zip
+|
+7.55 KB |
+621 |
+Full card descriptions for CCG set |
+|
+unlimited.zip
+|
+15.64 KB |
+650 |
+Full card descriptions for CCG set |

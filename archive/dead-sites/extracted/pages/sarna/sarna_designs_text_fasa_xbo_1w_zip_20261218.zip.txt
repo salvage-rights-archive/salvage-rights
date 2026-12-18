@@ -1,0 +1,198 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/xbo-1w.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_xbo_1w_zip_20261218.zip
+TITLE: xbo-1w.zip
+
+ZIP archive with 1 entries:
+  xbo-1w.txt (6657 bytes)
+
+--- Preview: xbo-1w.txt ---
+From: miurad@mundania.CS.ORST.EDU (D. Miura)
+Date: 1 Feb 93 01:10:01 GMT
+
+:) heh, first I hear FASAs got a Crossbow design out, then Taia...
+I've really gotta start posting these faster. I think my original XBO-1W
+writeup was about 6 years ago, and the newer 4W was written about the time
+SL tech came out.
+
+Type: XBO-1W Crossbow
+Tonnage:                 50.0 Tons
+Engine:   200 Nissan      8.5 Tons
+MP's 
+  Walking Mp's: 4
+  Running Mp's: 6
+  Jumping Mp's: 0
+Int. Struct.:             5.0 Tons
+Cockpit:                  3.0 Tons
+Gyro:                     2.0 Tons
+Heat Sinks:     12        2.0 Tons
+Armor Factor:   168      10.5 Tons
+
+Armor Allocation
+-----------------------------------
+Loc.         Armor         IS
+Hd            9            3
+Ct            26/5         16
+LT / RT       20/4         12
+LA / RA       16           8
+LL / RL       24           12
+
+Weapons:
+  LRM 15         LA   3  7.0 Tons
+  Ammo(LRM) 16   LT   2  2.0 Tons
+2 SRM 6s         RT   4  6.0 Tons
+  Ammo(SRM) 30   RT   2  2.0 Tons
+2 Medium Lasers  RA   2  2.0 Tons
+
+-------------------------------------------------
+Head                       Center Torso
+1. Life Support      1. Engine     1. Gyro
+2. Sensors           2. Engine     2. Engine
+3. Cockpit        1  3. Engine  2  3. Engine
+4. HS                4. Gyro       4. Engine
+5. Sensors           5. Gyro       5. HS
+6. Life Support      6. Gyro       6. 
+
+Left Arm                  Right Arm
+  1. Shoulder               1. Shoulder
+  2. Upper Arm Actuator     2. Upper Arm Actuator
+1 3. Lower Arm Actuator   1 3. Lower Arm Actuator
+  4. Hand Actuator          4. Medium Laser
+  5. LRM 15                 5. Medium Laser 
+  6. "                      6. 
+ 
+  1. "                      1. 
+  2.                        2. 
+  3.                        3. 
+  4.                        4. 
+  5.                        5. 
+  6.                        6. 
+
+Left Torso               Right Torso
+  1. HS                     1. SRM 6 
+  2. HS                     2. "
+1 3. Ammo(LRM) 6          1 3. Ammo(SRM) 15
+  4. Ammo(LRM) 6            4. SRM 6
+  5.                        5. "
+  6.                        6. Ammo(SRM) 15
+
+<empty slots deleted>
+
+Left Leg                 Right Leg
+  1. Hip                    1. Hip
+  2. Upper Leg Actuator     2. Upper Leg Actuator
+  3. Lower Leg Actuator     3. Lower Leg Actuator
+  4. Foot Actuator          4. Foot Actuator
+  5.                        5. 
+  6.                        6. 
+
+--------------------------------------------------------------------
+
+Type: XBO-4W Crossbow
+Tonnage:                 50.0 Tons
+Engine:   250 Magna      12.5 Tons
+MP's 
+  Walking Mp's: 5
+  Running Mp's: 8
+  Jumping Mp's: 0
+Int. Struct.:   EndoSteel 2.5 Tons
+Cockpit:                  3.0 Tons
+Gyro:                     3.0 Tons
+Heat Sinks:     10(20)    0.0 Tons
+Armor Factor:   161 FF    9.0 Tons
+
+Armor Allocation
+-----------------------------------
+Loc.         Armor         IS
+Hd            9            3
+Ct            26/6         16
+LT / RT       20/4         12
+LA / RA       16           8
+LL / RL       20           12
+
+Weapons:
+  LRM 15         LA   3  7.0 Tons
+  Ammo(LRM) 16   LT   2  2.0 Tons
+2 SRM 6s         RT   4  6.0 Tons
+  Ammo(SRM) 30   RT   2  2.0 Tons
+2 Medium Lasers  RA   2  2.0 Tons
+  CASE           LT   1  0.5 Ton
+  CASE           RT   1  0.5 Ton
+
+-------------------------------------------------
+Head                       Center Torso
+1. Life Support      1. Engine     1. Gyro
+2. Sensors           2. Engine     2. Engine
+3. Cockpit        1  3. Engine  2  3. Engine
+4.                   4. Gyro       4. Engine
+5. Sensors           5. Gyro       5. 
+6. Life Support      6. Gyro       6. 
+
+Left Arm                  Right Arm
+  1. Shoulder               1. Shoulder
+  2. Upper Arm Actuator     2. Upper Arm Actuator
+1 3. Lower Arm Actuator   1 3. Lower Arm Actuator
+  4. Hand Actuator          4. Medium Laser
+  5. LRM 15                 5. Medium Laser 
+  6. "                      6. Ferro-Fibrous 
+ 
+  1. "                      1. "
+  2. EndoSteel              2. "
+  3. "                      3. "
+  4. "                      4. "
+  5. "                      5. "
+  6. "                      6. "
+
+Left Torso               Right Torso
+  1. Ammo(LRM) 6            1. SRM 6 
+  2. Ammo(LRM) 6            2. "
+1 3. "                    1 3. Ammo(SRM) 15
+  4. EndoSteel              4. SRM 6
+  5. "                      5. "
+  6. "                      6. Ammo(SRM) 15
+
+  1. "                      1. CASE
+  2. "                      2. EndoSteel
+2 3. "                    2 3. Ferro-Fibrous
+  4. "                      4. "
+  5. "                      5. "
+  6. CASE                   6. "
+
+Left Leg                 Right Leg
+  1. Hip                    1. Hip
+  2. Upper Leg Actuator     2. Upper Leg Actuator
+  3. Lower Leg Actuator     3. Lower Leg Actuator
+  4. Foot Actuator          4. Foot Actuator
+  5. Ferro-Fibrous          5. Ferro-Fibrous
+  6. "                      6. 
+
+--------------------------------------------------------------------
+ With the success of the Arbalest-2Ts, a similiar conversion was attempted
+with the Trebuchet. The Trebuchet's speed was reduced allowing the addition
+of heavy armor, more ammunition, and better protection against explosions.
+To further confuse the enemy, the RT LRM was converted into a pair of SRM 6
+racks, and the LA medium laser replaced by a 'damaged' one. The result was
+a new design, the XBO-1W Crossbow.
+ Star League technology boosted the Crossbow back to a 250 rated engine.
+The weight savings from EndoSteel, Ferro-Fiber, and double heat sink
+technology also allowed the addition of CASE, as the LRM ammo in particular
+was exposed to a greater chance of detonation. For this reason, XL technology
+was not considered - the resulting XBO-4W is able to continue fighting even
+after an ammo explosion.
+ Crossbows are useful giving LRM indirect fire, then the heavy armor and
+short range firepower make it a deadly foe at close ranges. Typically they
+serve as reserve units and usually with Trebuchets nearby.
+
+ Variants: The XBO-2W removed the extra armor and dropped a ton of LRM ammo
+to replace the LA Medium Laser, and add another heat sink, ton of SRM 2 ammo,
+and RT SRM 2 rack. This created a nearly identical version to a standard
+TBT (the 'damaged' RT having only 14 missile tubes). The 3W removed a ton
+of armor, the extra heat sinks, and a ton of LRM and SRM ammo to mount a
+250 rated engine and upgrade the gyro. With the rediscovery of Star League
+technology, the 3W has almost, if not entirely, vanished.
+-- 
+-miurad@prism.cs.orst.edu
+If there is a method to my madness, then I must be mad.
+
+
+

@@ -1,0 +1,57 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/vmessa-v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_vmessa_v1_zip_20261218.zip
+TITLE: vmessa-v1.zip
+
+ZIP archive with 5 entries:
+  vmessa-v1.tga (37650 bytes)
+  vmessa-v1.nfx (3751 bytes)
+  vmessa-v1.mw4 (445601 bytes)
+  vmessa-v1.dep (7662 bytes)
+  readme-vmessa.txt (1242 bytes)
+
+--- Preview: readme-vmessa.txt ---
+MISSION: Volcanic Messa ( VMessa )
+AUTHOR: Solarmech@aol.com
+HOMEPAGE: http://www.mektek.net
+VERSION: 2.0 (Error correction for mission only. Mission is the same. If you have an old version, delete the mission files and install these)
+Two different files are needed to play this mission. The Mission zip: vmessa-v1.zip / The Terrain zip: vmessa-tex1.zip
+
+FILES TO BE INSTALLED FOR MISSION AND ARE TO BE PLACED IN THE "RESOURCES\USERMISSIONS" DIRECTORY AND ARE FOUND IN THE VMESSA-V1.ZIP
+
+vmessa-v1.mw4
+vmessa-v1.dep
+vmessa-v1.nfx
+vmessa-v1.tga
+
+
+FILES TO BE INSTALLED FOR TERRAIN AND ARE TO BE PLACED IN THE "RESOURCES\MAPS" DIRECTORY AND ARE FOUND IN THE VMESSA-TEX1.ZIP
+
+vmessa-tex1.mw4
+vmessa-tex1.dep
+
+
+MAP DESCRIPTION:  A large mesa surounded by a lake of lava.
+
+GAME-TYPES:
+Attrition
+Destruction
+King of the Hill
+Absolute Attrition
+Team Destruction (2 teams)
+Team Attrition (2 teams)
+Team Absolute Attrition (2 teams)
+Team King of the Hill (2 teams)
+Goliaths (2 teams)
+Clan vs Inner Sphere (2 teams)
+
+WARNINGS:
+vmessa-v1.tga is distorted (color) do to use of pallated colors for the colormap. 
+
+PROGRAMS USED:
+Corel PhotoPaint 7+
+Terragen (Unregistered)
+ImageJ
+Mechwarrior 4 Editor Utilities
+
+

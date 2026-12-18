@@ -1,0 +1,310 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/lon2c.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_lon2c_zip_20261218.zip
+TITLE: lon2c.zip
+
+ZIP archive with 1 entries:
+  lon2c.txt (6929 bytes)
+
+--- Preview: lon2c.txt ---
+
+
+LON-2C LION
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass:   80 Tons
+
+Chassis:  Kitushi Shogun Model II Endo Steel
+
+Power Plant: 400 LTV XL
+
+Cruising Speed: 54.0
+
+Maximum Speed: 86.1
+
+Jump Jets: PRS-60
+
+ Jump Capacity: 150 m
+
+Armour: Paulina Assault Special with CASE
+
+Armament:
+
+ 1 Lord's Light II Extended Range Particle Beam Weapon
+
+ 3 Martell Model 5 Medium Lasers
+
+ 2 Hovertec Streak SRM-2 Pods
+
+ 1 Yori Flyswatter Anti-Missile System
+
+
+
+Manufacturer: E'Kim S. Bocaj Custom Weapons Works
+
+Communications System: Garret TB-10h with C3 Slave
+
+Targeting and Tracking System: BlazeFire SightLock Model IV
+
+
+
+MECH DATA
+
+
+
+Type: LON-2C Lion                                            Tons
+
+Tonnage:                                                      80
+
+Internal Structure:  Endo Steel                              4.0
+
+Engine:  400 LTV XL                                        26.25
+
+ Walking MPs:   5
+
+ Running MPs:   8
+
+ Jumping MPs:   5                                              5
+
+Total Heat Sinks:   15 [30]                                    5
+
+Gyro:                                                          4
+
+Cockpit:                                                       3
+
+Armor Factor:         224                                     14
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          25                31
+
+Rear Center Torso:                            10
+
+      Rt/Lt Torso:          17                25
+
+ Rear Rt/Lt Torso:                             9
+
+        Rt/Lt Arm:          13                25
+
+        Rt/Lt Leg:          17                28
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+ER PPC            RA   15    10       1-7   8-14 15-23     3      7
+
+Med Laser         RA    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         LA    3     5       1-3   4-6   7-9      1      1
+
+Med Laser         LT    3     5       1-3   4-6   7-9      1      1
+
+C3 Slave          RT                                       1      1
+
+SRM-2 Streak      CT    2   2/m       1-3   4-6   7-9      1    1.5
+
+Ammo (Streak) 50  LT                                       1      1
+
+CASE              LT                                       1     .5
+
+SRM-2 Streak      RT    2   2/m       1-3   4-6   7-9      1    1.5
+
+Ammo (Streak) 50  RT                                       1      1
+
+CASE              RT                                       1     .5
+
+Anti-Missile Sys   H    1                                  1     .5
+
+Ammo (AMS) 12     RT                                       1      1
+
+Jump Jet          CT                                       1      1
+
+Jump Jet          LL                                       1      1
+
+Jump Jet          LL                                       1      1
+
+Jump Jet          RL                                       1      1
+
+Jump Jet          RL                                       1      1
+
+
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Actuator
+
+   4 Hand Actuator            4 Anti-Miss Sys       4 ER PPC
+
+   5                          5 Sensors             5  "  "
+
+   6                          6 Life Support        6  "  "
+
+
+
+   1 ENDO                                           1 Med Laser
+
+   2   "                                            2
+
+2  3   "                                         2  3
+
+   4   "                                            4
+
+   5   "                                            5
+
+   6 Med Laser                                      6
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Med Laser                1 Engine              1 ENDO
+
+   2 ENDO                     2 Engine              2   "
+
+1  3   "                   1  3 Engine           1  3   "
+
+   4   "                      4 Gyro                4   "
+
+   5   "                      5 Gyro                5 C3 Slave
+
+   6   "                      6 Gyro                6 Ammo (AMS) 12
+
+
+
+   1                          1 Gyro                1 Ammo (Streak) 50
+
+   2 CASE                     2 Engine              2 CASE
+
+2  3 Ammo (Streak) 50      2  3 Engine           2  3 SRM-2 Streak
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 SRM-2 Streak        5  "  "
+
+   6  "  "                    6 Jump Jet            6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Jump Jet                                       5 Jump Jet
+
+   6 Jump Jet                                       6 Jump Jet
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO                         OOOOO
+
+SENSOR HITS  OO
+
+
+
+Built as part of the Integrated Lance Concept (ILC) by House Kurtia
+
+with technical assistance from the Federated Commonwealth the LON-2C
+
+Lion was designed and built along with its sister 'Mechs the ROO-1C
+
+Roo (Recon/Targeting) and the KNG-1G Kanga (Fire Support), all of
+
+which are equipped with a C3 Slave module which can double as TAG
+
+for any Arrow IV Arty Missile units in range.
+
+
+
+The LON-2C was designed to protect and guard the KNG-1G's of a ILC
+
+Lance as they preformed their Fire Support duites.  The LON-2C's high
+
+speed and Jump Jets should make it more than adequate to fill this
+
+role.
+
+
+
+The Lord's Light II ER PPC gives this 'Mech a lot of punch at the
+
+longer ranges and may slow down the opposition until the KNG-1G's can
+
+bring their weapons to bear.  Equipped with 15 Double Strength Heat
+
+Sinks the 'MechWarrior piloting the LON-2C does not have to worry
+
+much about heat buildup.
+
+
+
+If it comes down to a toe-to-toe slug fest the LON-2C is more than
+
+capable of taking care of itself.  Mounting 2 Hovertec Streak SRM-2's
+
+and 3 Martell Model 5 Medium Lasers the LON-2C should have no
+
+problems in a close-in battle.
+
+
+
+For added protection against missle attack a Yori Flyswatter
+
+Anti-Missile System was installed in the head, and although this
+
+makes the cockpit a bit cramped most 'MechWarrior don't mind the
+
+discomfort.
+
+
+
+An ILC Lance would normally consist of 1 Lion, 2 Kangas, and 1 Roo.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

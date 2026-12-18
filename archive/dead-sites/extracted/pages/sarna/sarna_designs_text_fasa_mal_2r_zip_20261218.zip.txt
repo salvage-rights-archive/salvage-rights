@@ -1,0 +1,60 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mal-2r.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mal_2r_zip_20261218.zip
+TITLE: mal-2r.zip
+
+ZIP archive with 1 entries:
+  mal-2r.txt (2113 bytes)
+
+--- Preview: mal-2r.txt ---
+
+
+
+
+
+
+
+                 Type: IS MAL-2R Mauler                      Mass
+
+                 Tonnage:                                   90.00
+
+                 Internal Structure:                         9.00
+
+                 Engine:               270                  14.50
+                    Walking MP's:      3
+                    Running MP's:      5
+                    Jumping MP's:      0                     0.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+
+                 Gyro & Cockpit                              6.00
+
+                 Heat Sinks:           14                    4.00
+                    Heat Points:       28
+
+                 Armor Factor:         279                  17.50
+
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      29        41/17
+                    Lt./Rt. Torso:     19        28/10
+                    Lt./Rt. Arm:       15         30
+                    Lt./Rt. Leg:       19         38
+
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 ER Large Laser        RA         2          5.00
+                 ER Large Laser        LA         2          5.00
+                 Med. Laser            LT         1          1.00
+                 C3 Slave Computer     CT         1          1.00
+                 LRM-20                RT         5         10.00
+                 LRM-20                LT         5         10.00
+                 CASE                  RT         1          0.50
+                 CASE                  LT         1          0.50
+                 Ammo LRM-20           RT         2          2.00
+                 Ammo LRM-20           LT         2          2.00
+                 Artemis IV FCS        RT         1          1.00
+                 Artemis IV FCS        LT         1          1.00
+
+

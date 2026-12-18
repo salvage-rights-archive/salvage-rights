@@ -1,0 +1,189 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/map_pack_solaris_7/solaris_game_world_11-13_small.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_map_pack_solaris_7_solaris_game_world_11_e034f7_20261218.pdf
+TITLE: solaris_game_world_11-13_small.pdf
+
+INTRODUCTION
+
+      To many people all over the Inner Sphere, Solaris VII's                  Solaris VII, the Game World, is arguably one of the Classic
+very name conjures images of veteran MechWarriors battling                BattleTech universe's most popular venues for roleplaying and
+in the close quarters of an arena for the pleasure of
+bloodthirsty spectators, their chances for                                         straight BattleTech combat. With its variety of unique
+glory and fortune on the line along with                                                    arenas and its melting pot of factions from
+their lives. Once a major producer of                                                            throughout the Inner Sphere, Solaris is a
+BattleMechs and a testing ground for                                                                 lethal playground for the MechWarrior in
+competing BattleMech designs during                                                                      us all. Here, MechWarriors of every
+the Star League era, Solaris evolved                                                                       style and affiliation clash with oppo-
+over the centuries into a microcosm                                                                          nents either singly or in groups as
+of the Inner Sphere, its remaining                                                                             large as a full lance, with the win-
+factories almost totally devoted to                                                                             ner taking home the purse and the
+supplying the local economy and                                                                                  bragging rights--and the loser
+the MechWarrior champions who                                                                                      often lucky to be alive.
+are its focus.                                                                                                            This supplement, as part of
+                                                                                                                Map Pack: Solaris VII, presents
+      Throughout all the centuries                                                                               additional, updated rules for play-
+of warfare, from the fall of the Star                                                                           ing scenarios set in the arenas of
+League through the Succession                                                                                  Solaris VII, while also giving play-
+Wars, the Clan invasion and the                                                                               ers new and old an update on that
+FedCom Civil War, Solaris VII has                                                                           world in 3067. The Game World,
+remained an island of controlled vio-                                                                       Revisited offers additional details
+lence. Here, where war is a game and                                                                        that can serve as hooks for a
+warriors a commodity, the strife between the                                                              gamemastered campaign, providing
+Successor States is organized, channeled and                                                          the backdrop for scenarios played on
+controlled, to a greater or lesser extent. All across
+the Inner Sphere, people recognize and identify with the fights                       Solaris during this time period, while Selected
+on Solaris, the fierce-yet-clean arena battles broadcast daily            Stables and Cooperatives describes the major stables and
+into their living rooms via HPG.                                          MechWarrior cooperatives that are most active in the Games
+                                                                          today.
+      Though it lies in Lyran territory, Solaris is open to all peo-
+ple of the Inner Sphere, with Solaris City, the core of its gam-               The Rules section provides new rules for generating and
+ing industry, a haven for citizens of every Great House and               playing Classic BattleTech (CBT) scenarios and stable units
+minor power--and now even for the Clans. For centuries,                   for arena battles, as well as special, Level 3 rules for the vari-
+these diverse individuals have come, drawn by the lure of the             ous featured stables and cooperatives. These rules are intend-
+Games, the glamour of local celebrities and the untapped                  ed as a supplement to the CBT rules found in BattleTech
+wealth that was always just one more match outcome away.                  Master Rules, Revised (BMR) and the Classic BattleTech RPG
+Each year brings a new generation of would-be champions to                (CBT: RPG), but are tailored to the Solaris arenas. In addition,
+the Game World, gathered from across the Inner Sphere to                  special rules for the arena maps included with this set enable
+take part in the high-tech gladiatorial duels while eager bet-            players to run scenarios in these unique battlegrounds.
+tors wager their meager earnings on the results. Each one                 Finally, New Equipment provides rules for various Level 3
+hopes to be the next Cabol Hirsch, Gray Noton, Justin Xiang or            weapons and components that have gained increasingly wider
+Kai Allard-Liao, and each one is willing to risk life and limb for        use in the close quarters of the Solaris fighting grounds.
+the opportunity to prove it.
+                                                                          MECHWARRIOR, THIRD EDITION
+     --"Spotlight on Solaris" by Margaret Nelson, Insider
+Magazine, May 3064, New Avalon                                                 MechWarrior, Third Edition (MW3) was originally pub-
+                                                                          lished by FASA Corporation. Upon its reprint by FanPro LLC,
+                                                                          the name was changed to Classic BattleTech RPG (CBT:
+                                                                          RPG). This product refers to pages in CBT: RPG, but the page
+                                                                          numbers are identical in CBT: RPG and MW3.
+
+                                                                      11
+
+
+THE GAME WORLD REVISITED
+
+      Congratulations! You have just linked to Meier-Star                 MechWarrior stables and cooperatives--groups of some of the
+Travel's guide to Solaris VII, the Game World. Meier-Star                 best warriors, gathered under a single banner to compete
+offers reasonable rates for one-way and round-trip to Solaris all         either for their stable masters or for their cooperative team.
+year round. Tickets are available now for first, second and               With tournaments and competitions waged year round, these
+business class travel on any one of our luxurious star liners at          warriors battle every day for the highest standing in the vari-
+the touch of a button. Please take the time to review the                 ous Solaris Leagues, settle their scores in much-publicized
+material below on this exciting destination, compliments of               grudge matches or simply demonstrate what the newest piece
+Meier-Star Travel, an affiliate of the Meier-Star Agency.                 of modified hardware can do in a spectacular exhibition match.
+                                                                          Whether the duels are fought in the Class Five BattleMech
+      Meier-Star: From A Place to Zwipadze, we'll get you there!          Arenas of Solaris City or in the open fields south of Nowhere,
+                                                                          or even in the skies high above the Grayland Coast, the Games
+WELCOME TO SOLARIS!                                                       bring the crowds--and the money--to Solaris VII.
+
+      The first-time visitor to Solaris VII is often summarily unim-            Betting on any or all of these events is legal on Solaris
+pressed--by the dreary gray skies, near-constant rainfall and             VII, but first-timers should always take care before risking
+the apparent squalor of Solaris City, an appearance that often            their life savings on the outcome of any games. Sudden
+fits in with the traveler's mood after spending weeks aboard              upsets, occasional treachery and other subtle twists of fate
+DropShips that charge extortionate prices to bring him here in            have separated more than a few fools from their money on the
+the first place. But the dismal skies over Solaris City are               mean streets of Solaris City.
+merely a shroud that keeps visitors from immediately seeing
+the vibrant heart of this world, which comes to life at night in          On the Main Circuit
+a rainbow of neon. The traffic never stops in Solaris City, a                   It goes without saying that the main fight circuit in Solaris
+metropolis that contains more than six distinct cities rolled
+into one. The interested travelers can find just about any                City is, bar none, the biggest game on the planet. Dominated
+political affiliation or cultural lifestyle in this cosmopolitan          by the major MechWarrior stables, many of the Inner Sphere's
+town, from the Germanic feel of the Silesia district, to the neo-         most elite warriors take up the colors of their stable and the
+Japanese motif of Kobe, and even to the hedonistic, anything-             Great House it purports to champion, mixing politics with com-
+goes Canopian flavor of Xolara's southwestern sectors just                mercial appeal and the lethal art of destruction. The result is
+outside the city proper. For all its dreary wrapping, Solaris             an explosive combination of deadly talents and colorful person-
+City and even the nearby Reaches can provide more color and               alities who might not have the discipline or training to serve in
+diversity than a wealthy tourist can imagine, short of journey-           a serious military or mercenary command, but who can certain-
+ing to Terra.                                                             ly handle the close confines of the arena floor with grace and
+                                                                          style.
+      More than just any open megalopolis, the capital city of
+Solaris VII is also home to casinos, fine hotels, exquisite din-                Victories and defeats throughout the year, tallied by the
+ing halls--and, of course, the Class Six arenas, five of the              Solaran Gaming Commission, help to rank the best warriors of
+Inner Sphere's most elaborate controlled battlefields for                 the major stables, while qualifier matches cement their place
+BattleMech-on-BattleMech action and the centerpiece of each               among those who will compete in the ultimate test of
+city district dedicated to the Great Houses. With over a hun-             endurance and talent: the annual Solaris VII Grand
+dred more arenas scattered around the outskirts of Solaris                Tournament. For fans who think the regular arena battles are
+City and across the rest of the planet, fans can find any num-            enough to show off the flash and thunder of Solaran nightlife,
+ber of varied terrains where anything from exoskeleton-clad               this multi-day event will prove them wrong.
+prize fighters and aerospace fighters to conventional vehicles
+and BattleMechs may square off in battle for the benefit of                     The Grand Tournament is a spectacle to behold, drawing
+screaming crowds and the chance to be known as the best                   rabid crowds that fill every one of Solaris City's Class Six are-
+warrior in the Inner Sphere.                                              nas to maximum capacity, screaming for their personal gladia-
+                                                                          torial hero as he (or she) blows away whoever dares to present
+LET THE GAMES BEGIN!                                                      a challenge. Fought as a fast-paced, no-holds-barred, single-
+      The Solaris Games are, of course, the planet's main draw.           elimination tournament, the Grand Tournament is waged every
+                                                                          year in the space of five to seven days, with the winner taking
+Centered on combat in everything from exoskeletons and bat-               home more than just a monster purse and the fame that
+tle armor to assault-class BattleMechs and high-flying aero-              comes with ultimate victory. He or she also earns bragging
+space fighters, the Games pit the best warriors on Solaris                rights for a full year as Champion of Solaris VII, along with the
+against one another in duels, tag-team matches and even                   immortality of being known as one of the greatest fighters in
+lance-on-lance slugfests, for fame and fortune. BattleMech                the Inner Sphere.
+combat, by far the most popular, has spawned a host of
+
+                                                                      12
+
+
+Arena Classes                                                                       THE SOLARIS WATCHMAN
+      To organize the Games for the benefit of spectators and bettors alike,              Welcome to Solaris City, good citizen.
+
+Solaris VII is host to several leagues that provide year-round entertainment        If this is your first time in the Inner
+with their own series of tournaments, proving who is best in their given fight      Sphere's most notorious land of violence,
+class. Inter-league competitions add spice to these games as well, pitting the      the Brotherhood of Peace wholeheartedly
+skills of the best in each league against those of the competition, proving who     recommends that you depart immediately,
+among these dynamic warriors is tops among all the leagues in the arenas.           for this world is a den of corruption and this
+The best of the best often graduate into the Championships, which are fought        city its pinnacle of depravity. For those who
+annually to determine the most gifted warriors on the Game World, but only          choose not to heed these warnings, howev-
+those in the Open Class can claim that kind of glory.                               er, or who cannot afford to because of legit-
+                                                                                    imate and honorable business, the
+      For the uninitiated, the league and arena classes may sound almost like       Brotherhood extends its greetings and
+another language, but in truth, they merely serve as a shorthand guide to what      offers its services by defining the nature of
+fans can expect from an arena or league duel. The five main classes of compe-       this city and its surrounding territories.
+tition on Solaris VII are scarcely more complex than the weight levels of the       Below are the facts about Solaris City and
+machines coming onto the field, though the types of machines used may vary          The Reaches. Be aware, and be warned:
+the tonnages somewhat.
+                                                                                    INTERNATIONAL ZONE
+      At Class One, spectators can watch small yet deadly personal matches          Location: Solaris City, Southwest Side
+between warriors clad in exoskeletons and battlesuits. Duels in the Class One       Dominant Affiliation: None (Lyran authority)
+arenas are won and lost more by creative tactics than superior firepower and        Population: 430,000
+armor, making them an easy favorite for those fans jaded by the biggest and         Dominant Language: English
+best BattleMechs of today.                                                          Per Capita Income: 18,700 C-bills
+                                                                                    Below Poverty Level: 12.4%
+      Class Two matches pit warriors in lightweight machines against one anoth-     Major Corporate Facilities: Solaris
+er in a duel for supremacy, often relying on maneuverability to carry the day.
+Whether fought as an aerospace engagement or in BattleMechs and armor,                    Broadcasting Corp. and Solaris Times
+Class Two fights give spectators a stunningly fast and savage experience.                 (media), Solaris Spaceport (spaceport)
+                                                                                    Known Underworld Activity: Mafia, Yakuza,
+      Class Three matches are fought with medium-weight machines and make                 Triads
+up a healthy bulk of the league matches. These fights provide viewers and bet-      Arena: None
+tors with an excellent balance of speed, tactics and variety rarely matched out-
+side the Open Class, no matter the venue.                                           BLACK HILLS
+                                                                                    Location: Solaris City, Central Southwest Side
+      Class Four matches and arenas bring heavier machines to the field, with       Dominant Affiliation: Federated Suns
+all the fireworks that come with them. Heavier armor and a broader array of         Population: 460,000
+bigger weapons often turn these matches into slugfests, though many heavy           Dominant Language: English
+vehicles, aerospace craft and BattleMechs can still move well in the heavy          Per Capita Income: 19,000 C-bills
+weight class.                                                                       Below Poverty Level: 10.3%
+                                                                                    Major Corporate Facilities: F-C Broadcasting
+      Class Five matches cater to those who want the biggest bang for their C-
+bills, featuring the heaviest weight classes in a given machine. Spectators               (entertainment), New Avalon
+often find the Class Five a dramatic contest of sheer brutality, the heavier              Technologies ('Mech tech)
+armor and firepower of the assault machines making them far more durable--          Known Underworld Activity: Mafia, Triads
+albeit much slower--than their lighter counterparts.                                Arena: Boreal Reaches
+
+      For the ultimate in variety, offering a mix of tactics, firepower, speed and  CATHAY
+style, nothing beats the Open Class--the Class Six venues. Only the five are-       Location: Solaris City, Central Southeast Side
+nas inside Solaris City are rated for Class Six matches, and all five arenas col-   Dominant Affiliation: Capellan
+lectively draw the biggest crowds on the planet. The Championships are
+fought in these arenas, where every MechWarrior in the Games dreams of mak-               Confederation
+ing his or her mark. Though open to battlesuit and vehicle duels, spectators        Population: 530,000
+rarely see such machines in the Class Six venues, making every night a stun-        Dominant Language: Mandarin (Chinese)
+ning display of gladiatorial combat between the most advanced tools of warfare      Per Capita Income: 18,800 C-bills
+ever devised by humankind: the BattleMech.                                          Below Poverty Level: 8.4%
+                                                                                    Major Corporate Facilities: Dragon House
+Recent Standings
+      Despite the riots of 3062 and the FedCom Civil War, the Games most cer-             (gambling)
+                                                                                    Known Underworld Activity: Triads, Tongs
+tainly have gone on, proving that no war--major, minor or local--can ever dis-      Arena: The Jungle
+rupt a really good party! For those of you who missed out on the excitement of
+the past five years, the Solaran Spectator brings you this special recap:
+
+                                            13

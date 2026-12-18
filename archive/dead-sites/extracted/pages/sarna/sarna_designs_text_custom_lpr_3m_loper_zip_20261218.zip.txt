@@ -1,0 +1,81 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/lpr-3m_loper.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_lpr_3m_loper_zip_20261218.zip
+TITLE: lpr-3m_loper.zip
+
+ZIP archive with 1 entries:
+  lpr-3m_loper.txt (2714 bytes)
+
+--- Preview: lpr-3m_loper.txt ---
+                          BattleMech Technical Readout
+
+LPR-3M Loper
+
+Mass: 75 tons
+Chassis: Standard
+Power Plant: Vlar 300 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: 4
+   Jump Capacity: 120 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+Future Wars #26, by Philip J Deluca
+1 ton underweight - perhaps it's supposed to have CASE
+in RT and LT?
+
+Type: LPR-3M Loper
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 75
+
+Equipment                                                Mass
+Internal Structure:                                       7.5
+Engine:               300 XL                              9.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          4
+Heat Sinks:            12 [24]                            2
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         248                                15.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            23               36
+   Center Torso (Rear):                      10
+   R/L Torso:               16               24
+   R/L Torso (Rear):                          8
+   R/L Arm:                 16               32
+   R/L Leg:                 16               32
+
+  BV : 1501   Cost : 15695750
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                  LT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+ER PPC                        RT         3       15       7.0
+Large Pulse Laser             LT         2       10       7.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+LRM-5                        RFL         1        2       2.0
+LRM-5                        LFL         1        2       2.0
+LRM-5                         RT         1        2       2.0
+LRM-5                         LT         1        2       2.0
+@LRM-5 (24)                  RRL         1        0       1.0
+@LRM-5 (24)                  LRL         1        0       1.0
+Anti-Missile System           RT         1        1       0.5
+@Anti-Missile System (12)    RFL         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+ 
+*** END
+
+

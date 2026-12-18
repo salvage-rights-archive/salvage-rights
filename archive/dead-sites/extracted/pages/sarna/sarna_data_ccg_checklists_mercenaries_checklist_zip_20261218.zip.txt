@@ -1,0 +1,114 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/mercenaries_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_mercenaries_checklist_zip_20261218.zip
+TITLE: mercenaries_checklist.zip
+
+ZIP archive with 1 entries:
+  mercenaries_checklist.txt (6637 bytes)
+
+--- Preview: mercenaries_checklist.txt ---
+Title                                Artist                 Rarity
+Access to Extra Munitions            Thomas Milliorn        C  
+Albatross ALB-3U                     Lee Fields             R  
+Aletha Kabrinski                     Will Simpson           R  
+Ammo Truck                           Chris Trevas           U  
+Anastasius Focht                     Tony Roberts           R  
+Anvil ANV-3M                         Sam Wood               U  
+Apollo APL-1M                        Tom Wanerstrand        C  
+Artillery Bombardment                Franz Vohwinkel        C  
+Assault 'Mech Specialists            Zina Saunders          U  
+Assault on the Rear Echelon          Doug Chaffee           C  
+Baboon Howler                        Tom Kyffin             R  
+Batchall                             Romas                  R  
+Behemoth Stone Rhino                 Mark Tedin             R  
+Berserker BRZ-A3                     Ted Naifah             R  
+Booty Cache                          David Deitrick         R  
+Com Guard Response Team              Thomas Milliorn        C  
+ComStar Investment                   Janet Hamlin           U  
+ComStar News Bureau                  Franz Vohwinkel        R  
+ComStar Support                      Pat Morrissey          C  
+ComStar Technicians                  Mike Jackson           U  
+Contract with 21st Centauri Lancers  Doug Chaffee           R  
+Contract with Eridani Light Horse    David Deitrick         R  
+Contract with Northwind Highlanders  Christina Wald         U  
+Contract with Snord's Irregulars     Janet Aulisio          R  
+Contract with The Black Thorns       Janine Johnston        R  
+Corvis                               Dom!                   C  
+Dart DRT-3S                          Ted Naifeh             U  
+Difficult Terrain                    Kevin McCann           C  
+Disguised Coordinates                Zak Plucinski          C  
+Disrupted Supply Lines               Tom Kyffin             U  
+Dr. Ariel Reed                       Pat Morrissey          R  
+Expert Negotiating Team              Jock                   U  
+First Circuit Summons                Janine Johnston        U  
+Grand Titan T-IT-N10M                Doug Chaffee           C  
+Grim Reaper GRM-R-PR29               Doug Chaffee           C  
+Gunslinger GUN-1ERD                  Simon Harrison         U  
+Hammer HMR-3M                        Jeff Laubenstein       C  
+Hellhound Conjurer                   Doug Chaffee           U  
+Hercules HRC-LS-9000                 Mark Poole             U  
+Hermes II HER-5S                     Dave Seeley            C  
+Hidden Reserves                      Jock                   C  
+High-Profile Target                  Chris Trevas           U  
+Hohiro Kurita                        Zina Saunders          R  
+Huron Warrior HUR-W0-R4L             Jock                   C  
+Hyperpulse Generator                 Audrey Corman          R  
+Intimidating Paint Job               Dermot Power           U  
+Jackal JA-KL-1532                    Stuart Beel            C  
+Kraken Bane                          Chippy                 U  
+Last Stand at Hanover                Ted Naifeh             U  
+Linebacker B                         Kevin McCann           C  
+Linebacker Prime                     Kevin McCann           C  
+Mandrill                             David Seeley           R  
+Maskirovka Headquarters              Janine Johnston        U  
+'Mech Rotation                       Tony Roberts           C  
+'Mech Trap                           Dermot Power           C  
+Mercenary Commission Contacts        Janet Hamlin           U  
+Mercenary Contract                   Mike Raabe             C  
+Mercenary Relations Division         Janine Johnston        C  
+Myndo Waterly                        D. Alexander Gregory   R  
+Naga Prime                           Randy Asplund-Faith    U  
+Nekekami Sabotage                    Chippy                 U  
+Nightsky NGS-4S                      Clifford Upp           U  
+Omi Kurita                           D. Alexander Gregory   R  
+Outreach Mercenary Training          Christina Wald         C  
+Penetrator PTR-4D                    Dermot Power           U  
+Phantom C                            Charles Gillespie      U  
+Phantom D                            Charles Gillespie      U  
+Phantom Prime                        Charles Gillespie      C  
+Pouncer C                            Pete Venters           C  
+Pouncer Prime                        Pete Venters           C  
+Protection Racket                    Doug Chaffee           R  
+Rapid Deployment                     Kelly Krantz           C  
+Reactor Breach                       Romas                  R  
+Redjack Ryan                         Zina Saunders          R  
+Relentless Assault                   Dave Seeley            U  
+Repair Facility                      Stuart Beel            C  
+Rhonda Snord                         David Roach            R  
+Rhonda's Highlander HGN-732          Janet Aulisio          R  
+Salamander PPR-5S                    David Seeley           R  
+Sandhurst Royal Military Academy     Pat Morrissey          U  
+Scarabus SCB-9A                      Lee Fields             R  
+Sharilar Mori                        David Roach            R  
+Snake SNK-1V                         Dermot Power           C  
+Stealth STH-1D                       Colin MacNeil          U  
+Strip Mining Operation               Mike Raabe             C  
+Sun-Tzu Liao                         Janet Aulisio          R  
+Tactical Advantage                   Sam Wood               C  
+Taking the Hit                       Richard Kane-Ferguson  C  
+Targeting Ace                        Colin MacNeil          U  
+Tempest TMP-3M                       Chippy                 C  
+Thunder THR-1L                       Mark Poole             C  
+Tracking System Failure              Christopher Rush       U  
+Transportation Delay                 Doug Chaffee           C  
+Underworld Connections               Janet Aulisio          C  
+Unopposed                            Kelly Krantz           C  
+UrbanMech IIC                        Mike Jackson           C  
+Vandervahn Chistu                    Doug Alexander         R  
+Venom SDR-9K                         Andrew Hepworth        U  
+Widowmaker Daishi Dire Wolf          Joel Biske             R  
+Wyvern IIC                           Colin MacNeil          C  
+Yen-Lo-Wang CN9-YLW                  Simon Gurr             R  
+
+
+

@@ -1,0 +1,67 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/rfl-6aa.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_rfl_6aa_zip_20261218.zip
+TITLE: rfl-6aa.zip
+
+ZIP archive with 1 entries:
+  rfl-6aa.txt (1585 bytes)
+
+--- Preview: rfl-6aa.txt ---
+_____RFL-6AA__________________________RIFLEMAN__________________________
+
+
+
+TONNAGE:							60
+
+INTERNAL STRUCTURE:		endo steel			 3.0
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	5
+	RUNNING MP:	8
+	JUMPING MP:	0
+
+HEAT SINKS:			16(32)				 6.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			184 				11.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		20		25/10	
+	Rt/Lt TORSO		14		20/7
+	Rt/Lt ARM		10		20
+	Rt/Lt LEG		14		23
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER PPC				RA		3		 7.0
+5 * Medium Lasers		RA		2		 5.0
+ER PPC				LA		3		 7.0
+5 * Medium Lasers		LA		2		 5.0
+
+
+
+						***** ARMS FLIP ****
+
+	The Rifleman is another or those mechs that was always considered
+either a quick kill or fairly usless in 3025 and the addition of those
+overweight and underpowered AC 5 Ultras in 3050 didn't do much to change
+that.  However, in this configuration, though the danger of overheating
+still exists, The damage potential of this mech is incredible.  Inside of
+9 hexes this 60 ton mech can dish out 50 points of damage and if you are
+truly convinced that you will kill your enemy go ahead and fire
+everything.  The mech WILL shut down but, what the hell, it will be up the
+next round and there isn't any ammo to explode.  Especially in the
+original purpose of this mech to defeat enemy aircraft, it takes more
+than a round to line up another strafing run so go ahead... unload and
+cook your breakfast on the dashboard.  You can eat it while that silly
+aerojock crashes into the turf.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

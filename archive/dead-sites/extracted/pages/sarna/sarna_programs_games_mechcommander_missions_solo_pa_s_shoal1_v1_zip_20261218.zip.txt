@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_shoal1_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_shoal1_v1_zip_20261218.zip
+TITLE: pa_s_shoal1_v1.zip
+
+ZIP archive with 2 entries:
+  ShoalM1.txt (882 bytes)
+  ShoalM1.dpk (116674 bytes)
+
+--- Preview: ShoalM1.txt ---
+A Shoal Too Far- Part 1
+by Frozen_Warrior
+
+Solo Port Aurthur Mission
+
+Primary objective: 
+
+1- Destroy Air Control Tower
+2- Destroy Clan Admin Bldg
+3- Destroy Clan HQ Building
+4- Escape to Extraction Point
+
+Mission Objective: Your clan is fighting another clan, the Fire Serpants. You are a commando unit dropped behind enemy lines to destroy enemy command and communication facilities on three islands which are connected by a land bridge. After the objectives are complete, you must jump to another island in which you will be extracted from.
+
+Arty: 2 Small
+Probes: 0
+Time Limit: None
+Drop Weight: 375
+RP: 500000
+Tech BaseL Clan
+
+Author's Notes: I've heard some people saying that there are missions in which you need jump mechs, but the briefing and note document doesn't have it. I've enclosed here and in the briefing that you clearly need jump jets to win.

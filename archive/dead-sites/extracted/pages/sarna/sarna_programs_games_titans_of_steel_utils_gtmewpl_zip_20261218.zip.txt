@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/titans_of_steel/utils/gtmewpl.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_titans_of_steel_utils_gtmewpl_zip_20261218.zip
+TITLE: gtmewpl.zip
+
+ZIP archive with 3 entries:
+  GTMEWPL.EXW (5449 bytes)
+  WIN32LIB.EW (598177 bytes)
+  readme.txt (5423 bytes)
+
+--- Preview: readme.txt ---
+Graphical TMerge Plus for Windows
+by Craig Meier
+
+Introduction:
+GTMerge Plus is a GUI shell for tmerge, with some added functionality.  It needs tmerge to work, and I would suggest putting it in the same folder as tmerge.  I believe, however, that it's smart enough to find tmerge even if it's not in the same folder, and it's easiest to put GTMerge Plus with your larges concentration of ToS files, as it uses its own directory as the default.
+Note: GTMerge Plus uses the file "t1.tmp" as a temporary file.  If you have a file of this name which you do not want GTMerge Plus to overwrite you may use a text editor to replace every occurance of "t1.tmp" in gtmewpl.exw to some other filename.
+
+Installation:
+First install Euphoria (558k download from http://www.rapidEuphoria.com); it has its own instructions so I won't try to regurgitate them from memory here.
+Once Euphoria is installed, place win32lib.ew (included) in the Include folder in your Euphoria directory.  Euphoria may be smart enough to find it otherwise, but I haven't tried it and wouldn't trust it.
+After all that is done, open gtmewpl.exw.  I would suggest just browsing for your Euphoria interpreter (Exw.exe in the Bin folder in your Euphoria directory) and checking "always use this program to open this type of file" so that you don't have to mess around with DOS every time you want to open it, but that's just a personal preference.  If you don't want to do this, you can open exw.exe and type in the path to gtmewpl.exw or go to the directory containing GTMerge Plus at the DOS prompt and enter "exw gtmewpl.exw" instead.
+
+Instructions:
+Once GTMerge Plus is running, you'll notice several areas, very few with any useful looking information.  The areas are as follows:
+Source 1 Path: static text in the top left, starts as "Source 1"- this is the path (or the last portion of the path) to the first source file (the one in the list described below)
+Source 2 Path: static text in the top middle, starts as "Source 2"- this is the path (or the last portion of the path) to the second source file (the recipient)
+Destination Name: edit text in the top right, starts as "Destination"- this is the name of the final product; remember to add ".tos" to the end if you want it to be there after the merge
+Load Source 1: button in the upper left- gives the standard windows "open" dialog to select the first source file
+Load Source 2: button in the upper right- gives the standard windows "open" dialog to select the second source file
+Source 1 Titan List: list which dominates the left side- contains the names of every titan in the first source file, for use with the buttons described below
+Add Titan: button in the upper middle, marked "->"- adds the titan selected in the source 1 titan list to the list of titans to be merged with the second source file
+Remove Titan: button in the lower middle, marked "<-"- removes the titan selected in the destination titan list from the list of titans to be merged with the second source file
+Destination Titan List: list which dominates the right side- contains the names of every titan to be merged with the second source file
+Merge: button in bottom left- places the selected titans into the temporary file t1.tmp, then merges t1.tmp with the second source into the file named above.  will produce an error if the destination name is blank or "Destination"
+Extract: button in bottom right- extracts the selected titans into the file named in the destination name field.  will produce an error if the destination name is blank or "Destination"
+
+
+In Other Words:
+If you want to merge two ToS files completely, use tmerge or GTMergeW (come on, it's only 127k, and most of that is the win32lib.ew included here).  You can use this, but you'd have to move every titan over and it would take a while with large files.
+If you want to add parts of one ToS file to another, load the file to be partially added as source 1 and the other as source 2.  Then use the add and remove buttons to move all the titans you wish to add into the list on the right.  Finally, type in a name in the edit text field in the upper left and click Merge.  If all goes well a DOS shell should pop up, tmerge the files, then close immediately (hopefully you'll notice a long list of titans flashing by; if not, I haven't done my job well).
+If you want to extract parts of one ToS file, load the file as source 1.  Then use the add and remove buttons to move all the titans you wish to extract into the list on the right.  Finally, type the filename in the edit text field in the upper right and click extract.  A message will inform you if the extraction goes well.
+
+Parting Words:
+Hopefully this wrapper works, and I hope it makes people's lives easier.  If you love it burn a dollar or mail me a whopper (overnight, please- cold is much better than rotten), or whatever makes you feel better.  Don't do anything too drastic, though- I put this together in one day thanks to win32lib.ew; the real credit goes to David Cuny for writing that.  As was discussed in the forum, my abilities for writing GUI apps in c are atrocious, so this wouldn't be nearly as nice (if it were to exist at all) without Euphoria; I urge any programmers who get their hands on this to try Euphoria.
+In the meantime, enjoy the convenience of being able to select which titans to merge out of massive ToS files.  Happy hunting.

@@ -1,0 +1,46 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/mst-g3m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_mst_g3m_zip_20261218.zip
+TITLE: mst-g3m.zip
+
+ZIP archive with 1 entries:
+  mst-g3m.txt (536 bytes)
+
+--- Preview: mst-g3m.txt ---
+Name: MST-G3M Mustang
+
+						Spaces	Tonnage
+
+Tonnage							20
+Internal	          Endo			14	 1
+Engine		180       XL			 6	 3.5
+
+    Walk        9   [18]
+    Run		14  [18]
+    Jump 	0
+
+Heat Sinks	10 (20)   Double HS			 0
+Gyro							 2
+Cockpit							 3
+Armor		56					 3.5
+
+		Int	Armor
+		---	-----
+	    H	3	5
+	  C T	6	8/3
+	L/R T   5	6/2
+	L/R A	3	6
+	L/R L	4	6
+
+					Loc.	Spaces	Tonnage
+
+Medium Pulse Laser			CT	1	2
+Medium Pulse Laser			LA	1	2
+Medium Pulse Laser			RA	1	2
+MASC					CT	1	1
+
+
+Notes:
+
+	- Best 20 ton mech in the universe, IMHO :)
+

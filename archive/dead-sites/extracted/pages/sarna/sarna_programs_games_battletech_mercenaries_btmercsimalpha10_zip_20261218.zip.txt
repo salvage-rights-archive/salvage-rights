@@ -1,0 +1,234 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/battletech_mercenaries/btmercsimalpha10.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_battletech_mercenaries_btmercsimalpha10_zip_20261218.zip
+TITLE: btmercsimalpha10.zip
+
+ZIP archive with 15 entries:
+  setup.bmp (237494 bytes)
+  _ISDEL.EXE (8192 bytes)
+  _setup.dll (11264 bytes)
+  _sys1.cab (186302 bytes)
+  _user1.cab (103899 bytes)
+  DATA.TAG (138 bytes)
+  data1.cab (5811161 bytes)
+  lang.dat (4557 bytes)
+  layout.bin (353 bytes)
+  os.dat (417 bytes)
+  _INST32I.EX_ (300178 bytes)
+  SETUP.EXE (59904 bytes)
+  SETUP.INI (80 bytes)
+  setup.ins (57245 bytes)
+  setup.lid (49 bytes)
+
+--- Preview: lang.dat ---
+[Info]
+Name=INTL
+Version=1.00.000
+[0x0409]
+TITLE=Choose Setup Language
+DESCRIPTION=Select the language for this installation from the choices below.
+OK=OK
+Cancel=Cancel
+
+[0x0407]
+TITLE=Wдhlen Sie eine Setup-Sprache aus
+DESCRIPTION=Wдhlen Sie die Sprache dieser Installation aus der unten aufgefьhrten Auswahl aus
+OK=OK
+Cancel=Abbrechen
+
+[0x040c]
+TITLE=Sйlection de la langue d'installation
+DESCRIPTION=Sйlectionnez la langue d'installation de la liste ci-dessous.
+OK=OK
+Cancel=Annuler
+
+[0x0410]
+TITLE=Scegliere la lingua di installazione
+DESCRIPTION=Selezionare la lingua per questa installazione dalla selezione seguente.
+OK=OK
+Cancel=Annulla
+
+[0x040a]
+TITLE=Seleccione el idioma de configuraciуn
+DESCRIPTION=Seleccionar uno de los siguientes idiomas para la instalaciуn.
+OK=Aceptar
+Cancel=Cancelar
+
+[0x041d]
+TITLE=Vдlj installationssprеk
+DESCRIPTION=Vдlj installationssprеk bland valen nedan.
+OK=OK
+Cancel=Avbryt
+
+[0x0416]
+TITLE=Seleзгo do Idioma para a Instalaзгo
+DESCRIPTION=Selecione um idioma para esta instalaзгo a partir da listagem de idiomas abaixo.
+OK=OK
+Cancel=Cancelar
+
+[0x0c0c]
+TITLE=Sйlection de la langue d'installation
+DESCRIPTION=Sйlectionnez la langue d'installation dйsirйe parmis les choix offert ci-dessous.
+OK=OK
+Cancel=Annuler
+
+[0x042d]
+TITLE=Aukeratu instalazioa egiteko hizkuntza
+DESCRIPTION=Hautatu hizkuntza bat beheko aukeren artean.
+OK=Ados
+Cancel=Utzi
+
+[0x0403]
+TITLE=Esculli la llengua del Setup
+DESCRIPTION=Seleccioni la llengua per a aquesta instal.laciу de la segьent llista.
+OK=D'acord
+Cancel=Cancel·la
+
+[0x0405]
+TITLE=Vyberte jazyk 
+DESCRIPTION=Vyberte jazyk z uvedenй nabнdky pro tuto instalaci.
+OK=OK
+Cancel=Zruљit
+
+[0x0406]
+TITLE=Vжlg installationssproget
+DESCRIPTION=Vжlg installationssproget fra den fшlgende liste.
+OK=OK
+Cancel=Annuller
+
+[0x0413]
+TITLE=Kies Setup-taal
+DESCRIPTION=Selecteer de taal voor deze installatie uit de onderstaande lijst.
+OK=OK
+Cancel=Annuleren
+
+[0x040b]
+TITLE=Valitse asennuskieli
+DESCRIPTION=Valitse haluamasi asennuskieli alla olevasta luettelosta. 
+OK=OK
+Cancel=Peruuta
+
+[0x0408]
+TITLE=ДйблЭофе фзн глюууб егкбфЬуфбузт
+DESCRIPTION=ЕрйлЭофе фзн глюууб фзт егкбфЬуфбузт бхфЮт, брь фйт рбсбкЬфщ ерйлпгЭт.
+OK=OK
+Cancel=ўкхсп	
+
+[0x040e]
+TITLE=A nyelv kivбlasztбsa
+DESCRIPTION=Vбlasszon egy nyelvet a telepitйshez az alбbbiak kцzьl.
+OK=OK
+Cancel=Cancel
+
+[0x0414]
+TITLE=Velg installeringssprеk
+DESCRIPTION=Velg sprеket du шnsker for denne installeringen fra alternativene under.
+OK=OK
+Cancel=Avbryt
+
+[0x0415]
+TITLE=Wybierz parametry instalacyjne.
+DESCRIPTION= Wybierz parametry instalacyjne z poniїej podanych moїliwoњci.
+OK=OK
+Cancel=Zakoсcz
+
+[0x0816]
+TITLE=Seleccione o Idioma da Configuraзг
+DESCRIPTION=Seleccione o idioma para esta instalaзгo a partir das seguintes opзхes.
+OK=OK
+Cancel=Cancelar
+
+[0x0424]
+TITLE=Izberite jezik za pripravo
+DESCRIPTION=Izberite jezik, ki ga ћelite uporabljati pri tej namestitvi izmed teh, ki so navedeni spodaj.
+OK=OK
+Cancel=Prekini
+
+[0x041b]
+TITLE=Vyberte jazyk
+DESCRIPTION=Vyberte jazyk z uvedenej ponuky pre tъto inљtalбciu.
+OK=OK
+Cancel=Storno
+
+[0x0411]
+TITLE=ђЭ’иЊѕЊк‚М‘I‘р
+DESCRIPTION=‚±‚МѓCѓ“ѓXѓgЃ[ѓ‹‚ЕЋg—p‚·‚йЊѕЊк‚рЋџ‚М’†‚©‚з‘I‘р‚µ‚Д‰є‚і‚ўЃB
+OK=OK
+Cancel=ѓLѓѓѓ“ѓZѓ‹
+
+[0x0419]
+TITLE=Выбор языка
+DESCRIPTION=Выберите нужный язык из списка.
+OK=ОК
+Cancel=Отмена
+
+[0x0804]
+TITLE=СЎФсЙиЦЖУпСФ
+DESCRIPTION=ґУПВБРСЎФсЦРОЄґЛ°ІЧ°СЎФсУпСФ.
+OK=И·¶Ё
+Cancel=ИЎПы
+
+[0x0404]
+TITLE=СЎФсЙиЦГУпСФ
+DESCRIPTION=ґУПВГжµД·Ѕ°ёЦРСЎФс°ІЧ°УпСФЎЈ
+OK=И·¶Ё
+Cancel=ИЎПы
+
+[0x041f]
+TITLE=Kur dilini seзin
+DESCRIPTION=Bu yьkleme iзin aюaрidaki seзeneklerden istediрiniz dili seзin.
+OK=Tamam
+Cancel=Эptal Et
+
+[0x0401]
+TITLE=ЕОКЗС бЫЙ ИСдЗгМ ЗбЕЪПЗП 
+DESCRIPTION=ЕОКЗС бЫЙ ЗбКдХнИ гд ЗбОнЗСЗК ЗбКЗбнЙ
+OK=гжЗЭЮ
+Cancel=ЕбЫЗБ ЗбГгС
+
+[0x041e]
+TITLE=аЕЧНЎАТЙТ·ХигЄйг№в»ГбЎГБµФґµСй§
+DESCRIPTION=аЕЧНЎАТЙТКУЛГСєЎТГµФґµСй§№ХйЁТЎГТВЎТГ·ХиБХгЛйаЕЧНЎўйТ§ЕиТ§№Хй
+OK=µЎЕ§
+Cancel=ВЎаЕФЎ
+
+[0x042a]
+TITLE=Choтn ngфn ngэЮ caМi ргтt
+DESCRIPTION=Choтn ngфn ngэЮ cho phвМn caМi ргтt naМy tэМ danh muтc dэхмi рвy.
+OK=Рэхтc
+Cancel=Thфi
+
+[0x0412]
+TITLE=јіДЎ ѕрѕо ј±ЕГ
+DESCRIPTION=АМ јіДЎё¦ А§ЗШ їшЗПґВ ѕрѕоё¦ ѕЖ·ЎїЎј­ ј±ЕГЗПЅКЅГїА.
+OK=И®АО
+Cancel=ГлјТ
+
+[0x040d]
+TITLE=бзш аъ щфъ ддъчрд 
+DESCRIPTION=бзш аъ дщфд мдъчрд же обйп дафщшейеъ доефйтеъ мдмп.
+OK=айщеш
+Cancel=бйием 
+
+[0x0421]
+TITLE=Pilih bahasa yang akan dipakai
+DESCRIPTION=Pilih bahasa untuk dipasang dari daftar dibawah ini
+OK=Setuju
+Cancel=Pembatalan
+
+--- Preview: os.dat ---
+[Info]
+Name=PLATFORM
+Version=1.00.000
+
+[0x0009]
+OS Independent=0x0000000000000000
+Windows 3.1 & 3.11=0x0000000000000001
+Windows 95=0x0000000000000010
+Windows NT 3.51 (Intel)=0x0000000000001000
+Windows NT 3.51 (Alpha)=0x0000000000002000
+Windows NT 3.51 (MIPS)=0x0000000000004000
+Windows NT 4.0 (Intel)=0x0000000000010000
+Windows NT 4.0 (Alpha)=0x0000000000020000
+Windows NT 4.0 (MIPS)=0x0000000000040000
+

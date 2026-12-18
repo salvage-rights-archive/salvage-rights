@@ -1,0 +1,72 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/cnq-4r_conquistador.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_cnq_4r_conquistador_zip_20261218.zip
+TITLE: cnq-4r_conquistador.zip
+
+ZIP archive with 1 entries:
+  cnq-4r_conquistador.txt (2191 bytes)
+
+--- Preview: cnq-4r_conquistador.txt ---
+                          BattleMech Technical Readout
+
+CNQ-4R Conquistador
+
+Mass: 75 tons
+Chassis: Standard
+Power Plant: Vlar 300 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Future Wars #26, by Michael Hendriks
+
+Type: CNQ-4R Conquistador
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 75
+
+Equipment                                                Mass
+Internal Structure:                                       7.5
+Engine:               300 XL                              9.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         224                                14.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            23               37
+   Center Torso (Rear):                       8
+   R/L Torso:               16               24
+   R/L Torso (Rear):                          8
+   R/L Arm:                 12               21
+   R/L Leg:                 16               32
+
+  BV : 848   Cost : 14029750
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+Medium Laser                   H         1        3       1.0
+Medium Laser                  RL         1        3       1.0
+Autocannon/20               RA/T       7/-7       7      14.0
+Autocannon/20               LA/T       7/-7       7      14.0
+@Autocannon/20 (10)           LT         2        0       2.0
+@Autocannon/20 (10)           RT         2        0       2.0
+@Autocannon/20 (5)            CT         1        0       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

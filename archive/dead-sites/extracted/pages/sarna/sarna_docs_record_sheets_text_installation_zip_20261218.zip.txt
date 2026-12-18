@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/installation.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_installation_zip_20261218.zip
+TITLE: installation.zip
+
+ZIP archive with 1 entries:
+  installation.txt (1312 bytes)
+
+--- Preview: installation.txt ---
+Installation Record Sheet
+
+Construction Factor__________
+Number of Hexes__________
+Number of Levels__________
+                      Tonnage
+Power Plant Rat._____ _____     
+Power Amplifier _____ _____
+Framework       _____ _____
+Heat Sinks      _____ _____
+Armor Factor    _____ _____
+Turret          _____ _____
+Turret Armor    _____ _____
+Armor  OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+       OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Turret OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Weapons       Ammo Location Number Tonnage
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+____________ _____ ________ ______ _______
+

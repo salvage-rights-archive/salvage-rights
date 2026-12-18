@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/mechwarrior_s_guide_to_solaris_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_mechwarrior_s_guide_to_solaris_errata_zip_20261218.zip
+TITLE: mechwarrior_s_guide_to_solaris_errata.zip
+
+ZIP archive with 1 entries:
+  mechwarrior_s_guide_to_solaris_errata.txt (577 bytes)
+
+--- Preview: mechwarrior_s_guide_to_solaris_errata.txt ---
+ERRATA 1.0
+
+Compiled Game Rules Errata for First printing as of 10/1/00
+
+ROLEPLAYING 'MECH COMBAT
+
+Vehicle Ranged Combat Modifiers Table (p. 38)
+Change the line across from Attacker taking careful aim under the TN Modifier column from -1/aim action (max. -3)", to "-2/aim action (max. -6)."
+
+Heat Point Table (p. 49)
+Change the line across from First engine hit under the Heat Points column from "+3 per turn", to "+2 per turn." Also, change the line across from Second engine hit under the Heat Points column from "+6 (total) per turn," to "+5 (total) per turn."
+
+

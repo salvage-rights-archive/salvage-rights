@@ -1,0 +1,90 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/bug-1b_bugout.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_bug_1b_bugout_zip_20261218.zip
+TITLE: bug-1b_bugout.zip
+
+ZIP archive with 1 entries:
+  bug-1b_bugout.txt (2705 bytes)
+
+--- Preview: bug-1b_bugout.txt ---
+                          BattleMech Technical Readout
+
+BUG-1B BugOut
+
+Mass: 45 tons
+Chassis: Endo Steel
+Power Plant: GM 270 XL
+Cruising Speed: 64.8 km/h
+Maximum Speed: 97.2 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 26
+Tech Factory #6
+(1/2 ton over; ignores 1/4 ton round-up rule)
+After the successful deployment of quad
+technology by Carllek Enterprises, other
+BattleMech manufacturers strated taking
+another look at four legged platforms.
+Theil Industries was one of those
+companies. The combination of an ER
+PPC and LB X Autocannon provide a
+powerful one, two punch at nearly any
+range. These weapons, combined with
+speed and quad mobility make it a threat
+at both long and short ranges. At long
+range, its' speed makes it a difficult
+target, while at short range, back shots are
+the norm. One "quirk" of the design, was
+the placement of the LB-X ammo.
+Engineers place the ammo in the right
+rear leg for several reasons. First, was the
+hopes that it would be hit less often.
+Because it is a quad the chances of
+kicking a rear leg are reduced. While an
+explosion results in a leg loss, it
+probably will not penetrate through the
+torsos, thus providing mechwarrior
+longetivity.
+
+Type: BUG-1B BugOut
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 45
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.5
+Engine:               270 XL                              7.5
+   Walking MP:          6
+   Running MP:          9 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         152                                 9.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            14               20
+   Center Torso (Rear):                       7
+   R/L Torso:               11               17
+   R/L Torso (Rear):                          5
+   R/L Arm:                 11               18
+   R/L Leg:                 11               18
+
+  BV : 1100   Cost : 8062000
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER PPC                        LT         3       15       7.0
+LB 10-X AC                    RT         6        2      11.0
+LB 10-X AC Ammo              RRL         2        0       2.0
+*** ES CT1 CT1 RT1 RT1 RT1 H1 LT1 LT1 LT1 LT1 LT1 LT1 LT1 LT1 
+ 
+*** END
+
+

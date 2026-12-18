@@ -1,0 +1,248 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/dos/btech_utilities_2.2a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_dos_btech_utilities_2_2a_zip_20261218.zip
+TITLE: btech_utilities_2.2a.zip
+
+ZIP archive with 30 entries:
+  BTECH.TXT (28455 bytes)
+  BTECH.EXE (7976 bytes)
+  BTECH-F.EXE (31869 bytes)
+  BTECH-M.EXE (37546 bytes)
+  BTECH-V.EXE (32700 bytes)
+  BTSETUP.EXE (9919 bytes)
+  BTU.ARM (280 bytes)
+  BTU.COL (35 bytes)
+  BTU.ENG (362 bytes)
+  BTU.FSC (56 bytes)
+  BTU.HTF (598 bytes)
+  BTU.HTM (572 bytes)
+  BTU.MSC (143 bytes)
+  BTU.PRN (249 bytes)
+  BTU.VSC (66 bytes)
+  BTU.WIS (3238 bytes)
+  BTU.WKL (3269 bytes)
+  CONV-M.EXE (8088 bytes)
+  LIST-M.EXE (12064 bytes)
+  DLIST-M.EXE (12137 bytes)
+  LANCE-M.EXE (6942 bytes)
+  STAR-M.EXE (6857 bytes)
+  STATUS-M.EXE (9752 bytes)
+  _COLOR.COL (35 bytes)
+  _MONO.COL (31 bytes)
+  _EPSON.PRN (137 bytes)
+  _HPLJ.PRN (249 bytes)
+  MWSHEET.TXT (2788 bytes)
+  WHATSNEW.TXT (1616 bytes)
+  README.1ST (348 bytes)
+
+--- Preview: BTECH.TXT ---
+
+
+
+
+
+
+                           BattleTech Utilities v2.2a
+                                      ---
+                   Copyright (C) 1989, 1991, 1992 William Yu
+
+
+
+FILES INCLUDED IN THE PACKAGE
+
+BTECH    TXT     28455 02-27-92   3:33a
+BTECH    EXE      7966 02-27-92   1:06a
+BTECH-F  EXE     31690 02-27-92   1:34a
+BTECH-M  EXE     37455 02-27-92   2:41a
+BTECH-V  EXE     32614 02-27-92   1:34a
+BTSETUP  EXE      9919 01-21-92  11:34p
+BTU      ARM       280 12-03-90   5:35p
+BTU      COL        35 02-01-92   3:04p
+BTU      ENG       362 06-22-91  11:56p
+BTU      FSC        56 06-19-91  10:24p
+BTU      HTF       598 06-19-91  10:09p
+BTU      HTM       572 12-06-90   7:56p
+BTU      MSC       143 10-21-91   8:23p
+BTU      PRN       137 02-01-92   3:04p
+BTU      VSC        66 12-28-91  11:04p
+BTU      WIS      3238 11-17-91   9:34p
+BTU      WKL      3376 11-17-91   9:33p
+CONV-M   EXE      8088 01-21-92  11:34p
+LIST-M   EXE     12051 02-27-92   1:50a
+DLIST-M  EXE     12126 02-27-92   2:25a
+LANCE-M  EXE      6935 02-27-92   2:33a
+STAR-M   EXE      6857 02-27-92   2:32a
+STATUS-M EXE      9752 02-27-92   2:27a
+_COLOR   COL        35 01-13-91   6:41p
+_MONO    COL        31 11-23-91   3:44a
+_EPSON   PRN       137 06-30-91   9:24p
+_HPLJ    PRN       249 07-03-91  12:33p
+MWSHEET  TXT      2788 02-23-92   8:07p
+WHATSNEW TXT      1616 01-28-92   1:00a
+README   1ST       348 02-27-92   1:51a
+
+If you see any other files not listed here, be warned on the content.  It could
+be dead weight or worse, either a virus or a trojan horse.
+
+
+
+
+
+DISCLAIMER
+
+This package is distributed "AS IS" without any warranty of any kind, either
+expressed, or implied, including, but no limited to the implied merchantability
+and fitness for a particular purpose.  The entire risk as to the quality and
+performance of the package lies with you.
+
+
+COPYRIGHT
+
+All the files in the BattleTech Utilities package is copyrighted by William Yu.
+The author retains all rights to the program.
+
+
+LICENSE
+
+This program is freeware.  You are encouraged to redistribute this package but
+only under the certain conditions:
+
+  No charge is made for the software other than a reasonable fee to copy the
+  diskette.
+
+  No modifications are made to either the program, the documentation, or the
+  support files.
+
+  All the files must be included together.
+
+
+
+TRADEMARKS
+
+BattleTech, 'Mech and BattleMech are registered trademarks of FASA Corporation.
+
+
+
+INTRODUCTION
+
+The purpose of this program is to help those who play the board/dice-based
+BattleTech game create custom Fighters, BattleMechs and Vehicles.  No one else
+should have any use for this program.
+
+
+
+
+
+STARTING UP
+
+There are two ways to start this program.  You can either type BTECH at the Dos
+Prompt or you may directly run the separate modules themselves (BTECH-F, BTECH-
+M, BTECH-V).  If you decide to run the modules directly, you may also pass the
+name of the B2F/B2M/B2V you wish to load up.  The path and extension must be
+included.
+
+After typing BTECH, you should see the following screen.  Press any key to
+continue.
+
+                    +--------------------------------------+
+                    |       Battletech Utilities v2.2a     |
+                    |     Copyrighted 1990 - William Yu    |
+                    |                                      |
+                    |     BattleTech, 'Mech, BattleMech    |
+                    |  are trademarks of FASA Corporation. |
+                    |                                      |
+                    +--------------------------------------+
+
+You will then see a menu listing all the possible choices.  Use the cursor keys
+to move the option you want and press [ENTER].
+
+                    +--------------------------------------+
+                    |      BattleTech Utilities v2.2a      |
+                    |                                      |
+                    |         (*) Fighter Designer         |
+                    |         ( ) Mech Designer            |
+                    |         ( ) Vehicle Designer         |
+                    |         ( ) Setup                    |
+                    +--------------------------------------+
+
+SETUP
+
+Although the quick setup instructions are sufficient for most users, you might
+have a non-standard video card or printer.  If so, choose the Setup option at
+the main menu.  You will now be presented with the following screen.
+
+                        +------ BTU v2.2a Setup ------+
+                        |  Screen Setup               |
+                    +---|  Printer Setup              | ---+
+                    |   +-----------------------------+    |
+                    |                                      |
+                    |         ( ) Fighter Designer         |
+                    |         ( ) Mech Designer            |
+                    |         ( ) Vehicle Designer         |
+                    |         (*) Setup                    |
+                    +--------------------------------------+
+
+
+
+
+
+SCREEN SETUP
+
+                        +------ BTU v2.2a Setup ------+
+                        |  Screen Setup               |
+          +----- Screen Setup -----+etup              | ---+
+          | Normal Foreground    | -----------------+    |
+          |  Normal Background     |                       |
+          |  Label Foreground      | hter Designer         |
+          |  Label Background      | h Designer            |
+          |  Highlight Foreground  | icle Designer         |
+          |  Highlight Background  | up                    |
+          |  Rear Foreground       | ----------------------+
+          |  Rear Background       |
+          |  Target Foreground     |
+          |  Target Background     |
+          +------------------------+
+
+There are a total of five colors that can be defined.  The following  describes
+them.
+
+  Normal    Everything other than below is displayed in this color.
+  Label     This is mainly used for displaying titles.
+  Highlight This is the color of the cursor.
+  Rear      Any weapon marked as Rear will display this color.
+  Target    Any weapon with a targeting CPU or Artemis FCS  will have this
+            color.
+
+Note: the color Normal Text/Black Background is reserved for the combination of
+Rear and Targetted Weapons.
+
+Use the left & right cursor to keys to change the colors.  Press [Esc] when you
+are done. It will save your settings automatically.
+
+
+
+
+
+PRINTER SETUP
+
+                        +------ BTU v2.2a Setup ------+
+                        |  Screen Setup               |
+                    +---|  Printer Setup              | ---+
+                +--------------------- Printer Setup --------------------+
+                | Port         : LPT1                                    |
+                | Formfeed     :  12                                     |
+                | 1/6" Linefeed:  27  50                                 |
+                | 1/8" Linefeed:  27  48                                 |
+                | 10 CPI Pitch :  27 119   0                             |
+                | 15 CPI Pitch :  27 119   2                             |
+                | Bold         :  27  71                                 |
+                | Bold Off     :  27  72                                 |
+                | Underline    :  27  45   1                             |
+                | Underline Off:  27  45   0                             |
+                | Italics      :  27  52                                 |
+                | Italics Off  :  27  53                                 |
+                +--------------------------------------------------------+
+
+After choosing the Printer Setup option, you will see the above screen.
+
+Use the cursor keys to navigate through all the op

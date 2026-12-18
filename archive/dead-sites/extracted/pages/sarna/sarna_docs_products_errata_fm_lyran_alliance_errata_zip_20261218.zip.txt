@@ -1,0 +1,28 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_lyran_alliance_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_lyran_alliance_errata_zip_20261218.zip
+TITLE: fm_lyran_alliance_errata.zip
+
+ZIP archive with 1 entries:
+  fm_lyran_alliance_errata.txt (496 bytes)
+
+--- Preview: fm_lyran_alliance_errata.txt ---
+Field Manual Lyran Alliance 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+Credits (p. 3)
+Add 'Corrected 2nd Printing.'
+
+Comparative Rank Table (p. 33)
+The header Federated should be over the Suns column, not the Alliance column.
+
+BZK-F7 Hollander II Record Sheet (p. 156)
+Cut the (20) and "Double" from the Total Heat Sinks section of Mech Data.
+
+BGS-3T Barghest Record Sheet (p. 160)
+Under Mech Data, replace "BGS-3T Bhargest" with "BGS-3T Barghest."
+ 
+

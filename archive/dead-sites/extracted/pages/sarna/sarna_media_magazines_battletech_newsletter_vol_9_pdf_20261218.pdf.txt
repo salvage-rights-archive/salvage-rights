@@ -1,0 +1,1795 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/battletech_newsletter_vol.9.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_battletech_newsletter_vol_9_pdf_20261218.pdf
+TITLE: battletech_newsletter_vol.9.pdf
+
+1
+
+
+                                    INHALTSVERZEICHNIS                       3
+                                                                             4
+Editorial                                                                    7
+Interview mit Direx                                                        15
+Workshop f�r ein 3D- Gel�nde - Teil 2                                      18
+Interstellar Players 2 Rezension                                           21
+Tactical Operation Rezension                                               23
+Technical Readout 3075 Rezension                                           25
+Starterbook: Wolf & Blake Rezension                                        26
+Anr�chte Con Bericht                                                       28
+Chili Con Carne Bericht                                                    29
+Nordcon 2008 Bericht                                                       32
+Paintercon III Bericht                                                     34
+Wrapcon Bericht                                                            36
+RPC Con Bericht                                                            37
+Uni Con Bericht
+Renegade Gambit - Kurzgeschichte                                                  2
+
+                       Benedictus Blake. Benedictum Nomen Sanctum eius.
+                     Benedictus Toyama Conrad, verus homo, et in Sanctis.
+
+                                  Benedictus Terra, homo cunabula.
+                             Benedictus technologies, homo artificiosus.
+
+                               Benedictus manei, praesul presul Terra.
+                              Benedictus sanctus Apollyon, ianitor illac.
+                       Benedictus Dominus! Magister Cor eius Decretum
+
+
+                                                        Editorial
+
+Es ist ein ungem�tlicher Nachmittag Mitte August. Ich habe gerade die Rezension zum Interstellar
+Players 2 fertiggeschrieben und �berlege, was ich noch f�r den n�chsten Newsletter alles tun muss.
+Als Bj�rn mich fragte, ob ich seine Stelle �bernehmen w�rde, war ich erst skeptisch, ob ich das
+schaffen k�nnte. Aber er hat das feste Vertrauen in mich und deshalb sitze ich jetzt hier und
+schreibe diese Zeilen. Es steckt wieder einiges an Arbeit im neuen Newsletter. Das
+gew�hnungsbed�rftigste f�r mich war, das ich jetzt Leuten auf die F�sse treten musste um das zu
+bekommen, was ich brauchte. Sven, unser Mann f�r den 3D-Karten-Workshop kann euch ein Lied
+davon singen...
+Trotzdem haben wir es wieder geschafft, euch an dieser Stelle einen Haufen Neuigkeiten und
+R�ckblicke �ber die letzten paar Monate zu sammeln. Da haben wir Rezensionen zu den letzten
+erschienen Sourcebooks, einen ganzen Stapel Berichte von Cons, eine Kurzgeschichte und ein
+Interview mit Andreas Zuber, einem der deutschsprachigen CGL-Freelancer.
+
+Entschuldigen m�chte ich mich f�r das Fehlen des zweiten Teils, des Kampagnen-Workshops. Ich
+habe es einfach nicht mehr geschafft neben den Rezensionen noch etwas Vern�nftiges dazu zu
+schreiben. Aber bis zur n�chsten Ausgabe schaffe ich es bestimmt, versprochen. Ich m�chte auch
+kurz eure Aufmerksamkeit auf unsere neue Rubrik ,,Con-Ticker" lenken. An dieser Stelle sollen in
+Zukunft alle Cons, zu denen wir es nicht schaffen l�ngere Berichte zu schreiben auch einen kleinen
+Moment im Rampenlicht bekommen. Mal sehen, vielleicht k�ndigen wir da demn�chst auch
+zuk�nftige Cons an. Damit das funktioniert, sind wir aber wie immer auf Eure Hilfe angewiesen.
+Eine halbe Seite Con-Bericht reicht uns schon vollkommen. Schreibt, was es gab, wie ihr es fandet
+und schickt es uns.
+So, als letztes m�chte ich an dieser Stelle noch ein bisschen Dank loswerden. Als allererstes an
+Bj�rn, der so viel Vertrauen in mich setzt. Ich werde versuchen, es nicht zu entt�uschen. An Nico,
+Micha und Ela, die ich zwar noch nie gesehen habe, die aber immer wieder einen klasse Job
+machen. Ohne euch w�ren wir nicht da, wo wir sind, n�mlich fast schon bei Ausgabe 10. An Sven,
+unseren neuesten Mitarbeiter, der mich nun zusammen mit Bj�rn schon �ber ein Jahr immer wieder
+ertr�gt ;). Und last but not least an alle unsere Leser, die immer wieder daf�r sorgen, dass wir die
+Kraft f�r eine weitere Ausgabe haben. Viele von Euch sind mir inzwischen zu einer zweiten Familie
+geworden, auch wenn Ihr �ber ganz Deutschland verteilt seit.
+
+Benedictus Blake und viel Spa� mit Ausgabe 9
+
+Jan-Hendrik ,,Korsar" Kalusche
+
+                                                                                     3
+
+
+                                               Interview mit Direx
+
+Viele Leser kennen dich ja nur als den Direx oder Direktor Andrejewitsch Andreijew. Wer
+aber verbirgt sich dahinter? Was machst Du, wenn Du nicht gerade f�r CBT oder
+Degenesis schreibst?
+
+Standardm��ige Gegenfrage: Was wollen die Leser denn wissen? ;-)
+
+Nun, meine Name ist Andreas Zuber (f�r alle Google-Fans: Nein, ich betreibe keinen Rennsport).
+Ich komme nicht etwa aus eurem Gro�en Kanton, sondern bin und war schon immer Schweizer,
+aus der N�he von Bern.
+Privat habe ich keine Frau, keine Kinder, keine Haustiere und auch kein eigenes Haus, arbeite ganz
+banal bei einem Informatik-Outsourcer als Prozessmanager und Teamleiter.
+
+Mit Battletech kam ich zu Zeiten von Mechwarrior 2 in Kontakt und fand dann �ber die Romane den
+Weg ins Spiel. Erst mit aufkommendem Internet (so vor ca. 10 Jahren) fand ich dann aber auch
+wirklich Spielpartner, die meisten davon in Deutschland. Deswegen bin ich oft und gern auf
+verschiedenen Cons anzutreffen, wo ich mich auch gerne dem Rollenspiel ergebe - es muss nicht
+immer Hexfeldz�hlen sein!
+
+Ansonsten interessiere ich mich f�r viel zu viele andere Hobbies - Musik, Pfadi-Projekte, Lesen,
+Velofahren und und und...
+Deswegen w�re ich froh wenn sich die Theorie: ,,Ein Tag hat 24 Stunden - und die Nacht auch
+noch zw�lf" endlich beweisen lie�e!
+
+Etwas, was unsere Leser immer wieder interessiert gleich zu Beginn: Wie bist Du Autor
+f�r Classic Battletech geworden?
+
+Das ist eine ganz banale Geschichte: Vor rund 7 Jahren hatte eine Gruppe Rollenspiel-Fans (Vlad,
+Nyx, Marshal Kilgore und ich) die vage Idee Kreaturenregeln f�rs Mechwarrior 3rd Edition zu
+machen. Nebenher fragten wir bei Fanpro und bei einem ,,Mr. Bills" nach, ob sie diese (wenn denn
+fertig) nutzen m�chten.
+Von Fanpro kam bis heute keine Antwort, von Randall Bills erhielt ich kaum zwei Stunden sp�ter
+eine knappe E-Mail. Darin die Anmerkung man suche genau so was f�r das kommenden
+Companion, wir sollten doch bitte unser Konzept schicken. Das war der erste Auftrag! Die Gruppe
+zerstreute sich (schreibenderweise) mit der Zeit, ich bin irgendwie dabeigeblieben.
+
+Was hast Du bisher denn alles geschrieben?
+
+Ui... da muss ich ins Archiv steigen.
+In der einen oder anderen Form war ich praktisch an allen TROs, Mercs Supplementals und Jihad-
+B�chern der letzten Jahre beteiligt. Gr��ere St�cke habe ich f�r die Interstellar Players und das
+Tech Manual beigesteuert. Und nat�rlich sind noch ein paar Dinge im unver�ffentlichten K�cher...
+
+�brigens aktuell im Zeitschriftenhandel: Die Mephisto 40 mit einer 16-seitigen Beilage aus meiner
+Feder und mit Zeichnungen von Klaus Scherwinski (den einige vielleicht ebenfalls von Battletech
+kennen).
+
+Magst Du uns Deinen pers�nlichen Lieblingsartikel nennen?
+
+Von den bisher ver�ffentlichten w�rde ich da zwei nennen:
+Vom Schreibstil her die Infanterie-Kurzgeschichte im Tech Manual - weil sie einfach Spa� machte.
+
+                                                                                     4
+
+
+Inhaltlich und was die Auswirkungen angeht ist es der Artikel �ber das Irian Corporate Cabal im
+Interstellar Players - von da an kamen die Wirtschaftsm�chte immer mehr zur Sprache.
+
+Was ist die verr�ckteste Idee, die Du jemals f�r einen Beitrag hattest?
+
+Oooh... Ich hatte so viele verr�ckte Ideen!
+Spontan kommt mir gerade in den Sinn, dass ich in einem (falschen) Zeitungsartikel die Exilw�lfe
+Tamar nuken lie�.
+
+Hast Du schon Mal ein Easteregg versteckt? Wenn ja, welches?
+
+Bisher ein Einziges (welches ich zugeben will ;-): Aufmerksam lesende Galahad-Teilnehmer werden
+im Interstellar Players 2 vielleicht eine kleine Erkenntnis haben.
+
+Eastereggs k�nnen im �brigen auch unfreiwillig passieren: Im ersten Interstellar Players lie� ich
+einen Gelehrten �ber Sinn der Kriege philosophieren. Dieser Mann trug den Namen eines deutschen
+Computerspielekritikers, welcher zu der Zeit vehement (und unrecherchiert) im TV �ber
+,,Killerspiele" herzog. Das war reiner Zufall, den Namen hatte ich aus einer ganz anderen Quelle.
+
+Wie ist es, als deutschsprachiger Autor f�r einen amerikanischen Entwickler zu arbeiten?
+
+Im Zeitalter des Internets ist das kein Problem. Man hat Mails, Messenger - bis jetzt hat das prima
+gereicht. Allerdings kann ich schlecht vergleichen, da ich bis vor kurzem nie mit anderen Verlagen
+als amerikanischen zusammengearbeitet habe.
+Die Sprache ist nat�rlich ein Thema - aber wer englisch schreibt, hat auch mit Diskussionen und
+Schriftverkehr meist wenige Probleme...
+
+Hast Du ein Vorbild, einen Autor, der dir als Inspiration dient?
+
+Nein, �berhaupt nicht. Es gibt Autoren die ich sehr gerne lese (Aaron Allston, Andreas Eschbach,
+Ilsa Bick, nur um ein paar zu nennen), aber ein Vorbild an dem ich mich orientiere, kenne ich nicht.
+Das mag auch daran liegen, dass ich totaler ,,Schreibtheorie"-Banause bin. Stillehren und Methoden
+f�r gutes Schreiben, ja selbst literarische Grundgesetze sind an mir vorbeigegangen. Ich schreibe
+einfach drauflos, so wie es sich gut anf�hlt.
+Was Inspiration angeht: Die holt man sich am Besten sowieso nicht von bereits Geschriebenem.
+Zum einen w�re das Ideenklau, aber noch viel schlimmer: Es ist stinklangweilig! Warum
+Bestehendes noch mal durchkauen, wenn man etwas Neues schaffen kann?
+
+Wenn Du etwas im Universum �ndern k�nntest, was w�rde es sein?
+
+Ich warte immer noch darauf, dass die Clans endlich Vernunft annehmen. ;-)
+Die Schlammgeburten sollen endlich feststellen dass sie jahrhundertelang Mist gebaut haben und
+ihre experimentelle Proto-Gesellschaft nichts anderes ist als stetiger Ausnahmezustand.
+Anschlie�end geben sie zu, dass die Innere Sph�re doch nicht so schlecht ist wie behauptet,
+beginnen sich zu integrieren oder verduften schmollend wieder dahin wo sie hergekommen sind.
+
+Ach ja, und: Schreiberlinge, h�rt auf mit Cameos! Lasst die Leser staunen ab den Texten, nicht
+wegen Namen von Freunden und Anspielungen auf die reale Welt.
+
+Arbeitest Du auch noch an anderen Sachen au�erhalb von CBT?
+
+Zurzeit liegen einige Dinge f�r Degenesis an, eventuell ergibt sich etwas in der Region des neuen
+Space Gothic. Kommt ein wenig darauf an wie viel Zeit ich aufwenden kann.
+
+                                                                                     5
+
+
+Zum Schluss f�nf kurze Fragen - f�nf kurze Antworten:
+Lieblingsfraktion?
+Mein eigenes kleines Industrie-Reich in der Liga Freier Welten. Das steht aber in keinem Buch drin,
+deshalb: Die FWL als solches!
+Lieblingsmech?
+Keiner mehr. Nein, wirklich nicht.
+Lieblingszeitschiene?
+Alle, wo was l�uft und Action ist. Am liebsten habe ich ohnehin immer (sprichw�rtlich gemeint) den
+Abend vor einem gro�en Ereignis. Genau den Zeitpunkt wo alles noch im Dunkeln liegt und sich die
+Fronten noch nicht verh�rtet haben: Die Erstschl�ge der Nachfolgekriege; der unerwartet Angriff
+der Claninvasion; das Chaos nach dem Rundumschlag WoBs...
+Lieblings VIP im Universum?
+Ardan Sortek. Weniger die Person, als der Name.
+Lieblings-CBT-Buch?
+Warrior-Trilogie; Blut der Kerensky-Trilogie, das �bliche halt. Seit kurzem geh�rt da aber auch
+Blood Avatar von Ilsa J. Bick dazu. Das ist zwar bereits im Dark Age-Zeitalter und es kommt nicht
+mal ein Mech drin vor, aber das Buch ist klasse.
+
+                                                                                     6
+
+
+Workshop f�r ein 3D Gel�nde - Teil 2
+
+Vorwort
+Und da bin ich wieder. Es hat zwar eine Weile gedauert, daf�r ist der Artikel aber auch viel l�nger
+geworden als urspr�nglich geplant. Danke f�r das positive Echo, ich und meine Karte wurden sogar
+auf ein paar Cons erkannt. An dieser Stelle vor Allem ein Gru� an den jungen Mann der auf der RPC
+meinte, die Karte s�he fast so aus wie die aus dem Newsletter. Danke auch f�r die Kritik, ich werde
+versuchen einiges davon zu verwerten.
+
+Im Rahmen der letzten personellen Umstellung, wurde dem neuen Chefredakteur offenbar
+belastendes Material zugespielt, mit dem er mich zwingen wird, weiter f�r den Newsletter zu
+schreiben. Ihr lest also heute nicht das letzte Mal von mir. Das war es dann aber auch mit der
+Laberei, zur�ck zum Basteln.
+
+                                               Arbeitsplatz
+                                               Wenn andere Spieler mich fragen, wie ich
+                                               bestimmte Teile meiner 3d-Karten gebaut habe,
+                                               versuche ich sie meistens zu motivieren, selber
+                                               etwas zu basteln. Hierbei ist ein fehlender
+                                               Arbeitsplatz neben fehlender Zeit der
+                                               Hinderungsgrund, den ich am H�ufigsten zu
+                                               h�ren bekomme. Nun, die ersten 500 Hexes
+                                               meiner ersten Karte sind in drei Tagen in einer
+                                               1-Zimmer-Studentenbude entstanden.
+
+Teilmodularen Gel�nden brauchen  kaum  Platz.         Nat�rlich ist der beste Arbeitsplatz ein
+als beim Bemalen von Minis.                           Hobbyraum in dem Farbflecken auf dem Boden
+                                                      und Bastelchaos auf dem Tisch h�chstens zum
+                                                      Ambiente beitragen. Dieser Luxus ist allerdings
+                                                      keineswegs notwendig. Einzelne Hexes und
+                                                      kleine Gel�ndest�cke von Voll- oder
+                                               Bastelt man alleine, ist der Raumbedarf kaum gr��er
+
+Bei gr��eren Projekten, meist statische Gel�nde, kann ich die Verwendung einfacher Klappb�cke
+empfehlen. Aufstellen, Platte drauf, los geht's. Schafft man es dann jeden Bastelabschnitt so
+einzuteilen, dass sich das Gel�nde am Ende wieder hinter der T�r an der Wand oder auf dem
+Schrank unterbringen l�sst, ist das Bastelzimmer in kurzer Zeit wieder Wohn-, Schlaf- oder
+Arbeitsraum. Achtet aber blo� darauf, dass alles gut getrocknet ist, bevor Ihr das Werkst�ck
+aufstellt. Einen Lappen oder etwas Papier unter zu legen, schadet in keinem Fall. Davon abgesehen,
+kann man den "Basteltisch" aus B�cken und Platte sp�ter nat�rlich auch zum Spielen benutzen und
+so z.B. der Tisch-Knappheit auf einigen Cons entgehen.
+
+Mein eigener Arbeitsplatz derzeit besteht aus zwei Kisten mit Deckel, in denen ich
+Verbrauchsmaterial und Werkzeugzeuge unter dem Bett lagere. Dazu ein "Lager" f�r Plattenmaterial
+hinter der T�r an der Wand und zwei Klappb�cken hinter dem Schrank. Die Kisten eignen sich gut
+als kleine Untertische und �ber Basteltische aus B�cken habe ich jetzt wohl genug erz�hlt.
+
+Unterlagen
+Eine Sache die man an jedem Arbeitsplatz braucht sind Unterlagen. Einerseits um Tisch oder Boden
+vor Kleber und Farbe zu sch�tzen, andererseits um z.B. mit dem Cutter arbeiten zu k�nnen.
+
+Beginnen wir mit dem Schutz vor Fl�ssigkeiten. Jederzeit griffbereit haben sollte man einen Stapel
+alte Zeitungen und eine Rolle K�chenpapier. Damit kann man einfach und preiswert verhindern,
+
+                                                                                     7
+
+
+dass der Arbeitsplatz nach einigen Stunden klebt, f�rbt oder bereits abgesoffen ist. Au�erdem kann
+man Werkst�cke auf dieser Papierunterlage durch die Gegend bewegen ohne sie anfassen zu
+m�ssen und so zum Beispiel zum Trocknen weg stellen um den eigentlichen Arbeitsplatz wieder frei
+zu machen.
+
+Unter dem Papier empfiehlt sich etwas undurchl�ssiges abwaschbares, wie Plane oder Folie. Selbst
+mehrere Lagen Zeitung oder anderes Papier k�nnen nach einiger Zeit durchweichen und dann im
+schlimmsten Fall auf der einen Seite am Werkst�ck, auf der anderen Seite an Tisch oder Boden
+festkleben. Billige Schutzfolien aus dem Baumarkt sind leider oft so d�nn und leicht, dass sie beim
+leisesten Lufthauch durch die Gegend flattern (meistens kleben sie dann mit einer Ecke gro�fl�chig
+am Werkst�ck) oder sehr schnell rei�en. M�llbeutel oder Plastikt�ten sind bei kleinen Werkst�cken
+eine gute und preiswerte M�glichkeit. Alternativ w�rde ich empfehlen, gleich zu einem St�ck
+ordentlicher Plane zu greifen. Die ist zwar im Regelfall zuerst teurer, spart mittelfristig aber nicht
+nur Nerven.
+
+Sehr gute Erfahrungen habe ich mit einer "Umtopffolie" gemacht. Dabei handelt es sich um ein
+St�ck Plane mit Dr�ckkn�pfen an den Ecken, die das Aufstellen der Kanten erm�glichen. Hier in
+Norddeutschland gab es die Dinger in letzter Zeit h�ufig f�r um einen Euro in Billigm�rkten.
+
+Zum Schneiden kann man auf spezielle Schneidunterlagen aus dem Fachhandel zur�ckgreifen. Ich
+benutze ein kleines, billiges K�chenbrett aus Plastik. Die Dinger bekommt man immer wieder zum
+Spottpreis und funktionieren bestens. Von einer ,,Entf�hrung" von K�chenbrettern kann ich nur
+abraten, jedenfalls wenn man nicht alleine lebt. Dieser feindliche Akt k�nnte beispielsweise von
+Lebensabschnittsgef�hrtinnen als Vorwand genutzt werden, um den Lebensabschnitt nach
+Verh�ngung eines Kommunikationsinderdikts zu beenden. Racheakte an der zinnigen Bev�lkerung
+der Wohnzimmervitrine sind nicht ausgeschlossen. (Anmerkung Lektorat: Nicht alle Frauen sind
+sooo grausam!!!) Nebenbei sind viele der Bastelmaterialien giftig oder einfach nicht sehr
+wohlschmeckend, so dass ich vermeiden wollen w�rde sie erst an meinem Schneidbrett und dann
+an meinem Essen haben zu wollen.
+
+Licht, Luft, Liebe und Battletech.
+Zwei dieser Dinge m�ssen im Zusammenhang mit Arbeitspl�tzen noch erw�hnt werden.
+
+Beleuchtung:
+Speziell beim Streuen und Bemalen f�hrt im Grunde kein Weg am Tageslicht vorbei. Bei k�nstlicher
+Beleuchtung kann man oft genug die Farben nicht richtig erkennen, L�cken im Streu nicht sehen
+und so weiter. Die einfache L�sung ist nat�rlich ein Arbeitsplatz in Fenstern�he. Hat man, speziell in
+der dunklen Jahreszeit, gar keine M�glichkeit, bei Tageslicht zu arbeiten, braucht man in jedem Fall
+viel Licht. Viele Leute sind sehr �berzeugt von Tageslichtlampen. Ich selbst habe damit keine
+Erfahrung, und vermeide es einfach bei Dunkelheit zu malen oder zu streuen.
+
+Bel�ftung:
+Beim Trocknen von Farben und Klebstoffen dampft im Grunde das L�semittel langsam aus und l�sst
+so eine Beschichtung zur�ck. Das bedeutet zwei Dinge. Je w�rmer und trockener es ist und umso
+besser die Luft �ber der Fl�che ausgetauscht wird, desto schneller trocknet diese. �hnlich wie bei
+W�sche auf der Leine. Passiert dies beim Basteln allerdings zu schnell, kann das nachteilig sein.
+Zum Beispiel wenn sich Farbe oder Kleber nicht richtig "setzen" k�nnen und um Lufteinschl�sse
+herum trocknen, verf�lscht dies die Farbe und beeintr�chtigt Oberfl�che und Festigkeit.
+Prinzipiell wollen wir es an unserem Arbeitsplatz also trocken, warm und gut bel�ftet haben, ohne
+es aber zu �bertreiben. Viele Produkte haben eine Mindesttemperatur, unter der sie nicht
+verarbeitet werden k�nnen. Diese liegt allerdings im Regelfall deutlich unter angenehmen
+Arbeitsbedingungen, so dass ich darauf nicht weiter eingehen werde. Zur�ck zur Bel�ftung.
+
+                                                                                     8
+
+
+Eine gute Bel�ftung ist noch aus einem weiteren Grund unverzichtbar. L�semittel und andere Stoffe,
+die beim Basteln ausgasen sind alles Andere als angenehm oder gesundheitsf�rdernd. In Silikon
+z.B. (sp�ter beim Thema "Wasser" erw�hnt) ist Essigs�ure als L�semittel enthalten und das
+stinktwie Hulle.
+Wasserl�sliche Farben und Kleber wie Leim gehen, aber auch hier ist das offene Fenster mindestens
+Pflicht. Airbrushern muss ich denke ich wenig erz�hlen, auf was sie achten m�ssen. Bei Spr�hfarben
+oder -klebern aus der Dose schlie�lich, bleibt praktisch nur �brig im Freien zu arbeiten.
+Spr�hkabinen und �hnliches d�rften sich f�r die Meisten verbieten.
+
+F�r alle wild Entschlossenen, findet sich hier allerdings eine Anleitung zum selber basteln:
+http://www.modellversium.de/tipps/3-aus-dem-alltag/47-selbst-gebaute-airbrushkabine.html
+
+Werkzeuge.
+Es gibt ein paar Dinge, ohne die man das Basteln eigentlich nicht anfangen braucht:
+
+Messer, Schere usw.
+Hierzu geh�rt in jedem Fall ein scharfes, schlankes
+Messer. Dies d�rfte im Regelfall ein Cutter oder
+Teppichmesser sein. Die Dinger sind vergleichsweise
+billig, die Klingen sehr, sehr scharf und die
+Handhabung ist leicht. F�r den Anfang reicht ein
+Billigmodell aus der Grabbelkiste, sp�ter lohnt es
+sich durchaus in ein etwas haltbareres,
+komfortableres Modell und gute Ersatzklingen zu
+investieren.
+
+Es soll durchaus schon Bastler gegeben haben, die                                      unglaublich
+ein vollmodulares Gel�nde mit dem K�chendolch aus                                    Kleinigkeiten
+Styropor ges�gt haben, empfehlen w�rde ich das
+aber niemandem. Andere Messer haben nat�rlich
+ihren Platz in der Bastelkiste, aber im Grunde findet
+man mit der Zeit ganz von alleine heraus, f�r welche Aufgabe welches
+zweckentfremdete Ger�t geeignet ist. Feincutter oder Skalpelle sind sehr sch�n um
+und Details heraus zu arbeiten, es geht aber auch ohne.
+
+Empfehlen w�rde ich f�r den Anfang noch eine gro�e, scharfe Schere. Einerseits um Verpackungen
+zu �ffnen, andererseits z.B. um Pappe und Papier f�r Schablonen und Bases zurecht zu schneiden,
+B�ume zu stutzen und so weiter. Wenn man mit Draht oder auch Zahnstochern und �hnlichem
+arbeitet, wird sich ein Seitenschneider als sehr n�tzlich erweisen.
+
+Ich selbst benutze noch eine billige Rosenschere, die dank der seltenen Benutzung sehr scharf blieb,
+bis ich sie zur Gartenarbeit benutzt habe. Danach habe ich mir eine Neue gekauft. Im Grunde sollte
+man alles was man an Werkzeug hat mal ausprobieren. Mehr als schief laufen kann es kaum.
+
+Pinsel, Spachtel und Kratzer
+Genau wie ein entsprechendes Messer, braucht man auch einen oder besser ein paar Pinsel. Im
+Grunde habe ich dazu relativ wenig zu sagen. Der Pinsel sollte zur Gr��e der Fl�che an der man
+arbeitet passen, die Farbe gut aufnehmen und wieder abgeben und auf keinen Fall haaren. Ich
+kaufe im Normalfall preiswerte Malerpinsel im Baumarkt. Dabei bevorzuge ich die flache Form mit
+irgendwas zwischen einem und sechs Zentimetern Breite. Im Grunde sehe ich Pinsel beim
+Gel�ndebau, auch wenn man sie bei gutem Aussp�len relativ lange nutzen kann, als
+Verbrauchsmaterial. Wenn man Abgestreutes Gel�nde "trockenb�rsten" m�chte (siehe Abschnitt
+"abstreuen"), kann man einen Pinsel etwas abschneiden, damit er weniger Farbe aufnimmt.
+
+                                                                                                      9
+
+
+Ein Werkzeug das man nach einer Weile zu sch�tzen lernen wird, ist der Spachtel. Im Grunde gibt
+es zwei Formen, den so genannten Japanspachtel und den �blichen Spachtel mit Griff. Beide sind
+bestens geeignet um zu dick geratene Streu glatt zu ziehen, dickfl�ssige Kleber aufzutragen oder
+L�cken zu zu spachteln. Man sollte nicht zu den ganz teuren Modellen greifen, die Grabbelkisten-
+Variante reicht meistens. Von den Plastikmodellen kann ich aus meiner Erfahrung nur abraten. Sie
+knicken zu leicht ab, sind nicht gleichm��ig stabil und f�hlen sich einfach nicht so gut an wie die
+Metallmodelle.
+
+Farbt�pfe, Gl�ser usw.
+Um besser an die Farbe zu kommen, sie zu mischen, zu verd�nnen usw. sollte man st�ndig einen
+Vorrat Schalen und �hnliches am Bastelplatz haben. Besonders gut eignen sich Schraubdeckelgl�ser
+von Marmeladen und �hnlichem. In den verschraubten Beh�ltern kann man vorgemischte Farben
+usw. ziemlich lange problemlos aufheben. Wenn man mit Gips, Spachtelmasse usw. arbeitet lohnt
+es sich ein oder zwei Gummischalen zu kaufen (einmal mehr der Baumarkt). Nachdem die Masse
+getrocknet ist, kann man diese Schalen knicken und biegen und damit alle Reste problemlos heraus
+br�seln.
+
+F�r alle die etwas trottelig sind (so wie ich), sind nat�rlich flache, breite Beh�ltnisse besser
+geeignet, da sie nicht so leicht umfallen. Man kann sich auch einfach einen Kreis aus einer
+Polystyrolplatte s�beln, in den man dann den Beh�lter b�ndig hinein dr�ckt, oder eine Pappe
+unterkleben.
+
+Klemmen und Zwingen
+Immer wieder m�ssen beim Basteln Klebefl�chen aufeinander gepresst oder Gel�ndeteile in Position
+gehalten werden. Vor Allem, wenn man alleine arbeitet. F�r den Anf�nger reichen ein paar
+Gummib�nder und W�scheklammern v�llig. B�cher die man zum Beschweren nimmt, sollte man mit
+etwas zwischen gelegter Folie sch�tzen. M�chte man sich extra Klemmen oder Zwingen zulegen,
+sollte man darauf achten, dass die Klemmfl�chen glatt sind und in jeder Position parallel zueinander
+stehen. Da die Ger�te im Gel�ndebau nur wenig belastet werden, reichen preiswerte L�sungen
+meistens aus, wenn man auch hier nat�rlich aufpassen muss, nicht an der falschen Stelle zu
+sparen.
+
+"Hightech"
+Werkzeuge wie Styroporschneider, Minibohrer wie der bekannteste von Dremel oder auch ein
+Airbrush sind toll. Man kann damit viel Zeit sparen, einzigartige Effekte erzielen und so weiter.
+Brauchen tut man davon aber eigentlich nichts. Ich selbst habe einen Minibohrer und benutze ihn
+sehr gerne, werde mir demn�chst einen Airbrush zulegen, hatte mal einen Stryroporschneider, der
+mir gefallen hat und kann die gelegentliche Benutzung des Haar-F�ns zum schnelleren Trocknen nur
+empfehlen. Eigentlich gilt hier was ich schon zu Klingen sagte: Ausprobieren was man hat und offen
+bleiben f�r neue Ideen lohnt sich.
+
+Materialien
+Zu den wichtigsten Grundmaterialien habe ich mich ja bereits im letzten Teil dieses Artikels
+ausgelassen. Jetzt also noch ein kurzer Blick auf ein paar andere Materialien:
+
+Farben
+Manche Publikationen zum Gel�ndebau werfen mit Farbt�nen von Miniaturenfarben um sich. Das ist
+nat�rlich Bl�dsinn. Bei den Mengen an Farbe die Gel�nde braucht, w�re das viel zu teuer. F�r den
+Anf�nger der nur mal ausprobieren m�chte, reicht sogar der alte Wasserfarbkasten aus der Schule,
+falls er noch irgendwo herum liegt. Hat man etwas ernstere Ambitionen, sollte man nat�rlich etwas
+Anderes benutzen. Ich selbst greife seit Jahren mit guten Erfahrungen auf die wasserl�slichen "Voll-
+und Abt�nfarben" auf Acrylbasis aus dem n�chsten Baumarkt zur�ck. Im Grunde hat jede Kette da
+ihre eigene Hausmarke, die sich im Grunde nur bei den Farbt�nen unterscheiden. Packungen unter
+
+                                                                                     10
+
+
+500 ml reichen f�r den Gel�ndebau normalerweise eine ganze Weile. Es empfiehlt sich die Farben
+der besseren Streich- und Flie�eigenschaften wegen etwas mit Wasser zu verd�nnen. Ich mische
+meistens noch einen Spritzer Leim unter, um die Strapazierf�higkeit zu erh�hen.
+
+Ich bin, au�er bei Klarlack zum Abschluss vielleicht, kein besonderer Freund von Spr�hfarben. Die
+Auswahl auf Wasserbasis ist geringer (habe ich in diesem Artikel eigentlich schon erw�hnt, dass
+Polystyrole kaum Farbl�semittel au�er Wasser vertragen?), sie sind deutlich teurer und bringen
+nicht immer die Arbeitsersparung, die man sich erhofft. Fl�chen die man nicht einf�rben m�chte,
+m�ssen vorher abgedeckt werden und das kostet wieder Zeit. Au�erdem ist man gezwungen an
+einem geeigneten Ort zu arbeiten (siehe oben bei Bel�ftung).
+
+Wie erw�hnt mache ich eine Ausnahme: Um einem fertigen Gel�nde noch eine Schutzschicht zu
+verpassen, warte ich gerne einen sonnigen Tag ab und spr�he im Garten ein paar d�nne Schichten
+Klarlack auf. Letztlich muss sich wohl jeder selbst versuchen - was man hier aber mitnehmen sollte
+ist der Hinweis: Spr�hdose ungleich Wundermittel.
+
+Mit einem Airbrush statt einer Dose und etwas Erfahrung kann man nat�rlich einiges machen, aber
+das ist ein eigenes Thema das ich hier nicht weiter behandeln m�chte (siehe oben "Hightech").
+
+Kleber
+Der wichtigste Klebstoff beim Gel�ndebau d�rfte zweifelsfrei Holzleim sein. Er ist preiswert, ungiftig
+
+                                                                               und gut zu verarbeiten. Er l�sst sich mit Wasser
+                                                                               mischen und trocknet pur leicht milchig,
+                                                                               verd�nnt praktisch farblos. So kann man mit
+                                                                               dieser Mischung zum Beispiel sehr gut Streu
+                                                                               aufbringen. Verarbeiten kann man Holzleim am
+                                                                               Besten mit einem Pinsel der sich, w�scht man
+                                                                               ihn immer direkt nach der Arbeit gr�ndlich aus,
+                                                                               problemlos wieder verwenden l�sst. Ebenfalls
+                                                                               einen Blick wert ist so genannter
+                                                                               Styroporkleber. Zwar lassen sich Polystyrole
+                                                                               auch mit Leim ohne Schwierigkeiten verkleben,
+                                                                               allerdings hat der Styroporkleber andere
+                                                                               St�rken. Er ist relativ dickfl�ssig, wird in der
+                                                                               Regel mit dem Spachtel aufgebracht und h�lt
+                                                                               die Form recht gut. Dadurch schlie�t er eine
+                                                                               L�cke zwischen Spachtelmasse und Kleber, was
+                                                                               manchmal sehr praktisch sein kann. Den bei
+                                                                               Miniaturen unverzichtbaren Sekundenkleber
+benutze ich beim Gel�ndebau nur sehr selten, h�chstens um zum Beispiel Magneten unter B�umen
+zu befestigen. Ein sehr praktisches Hilfsmittel in der Endphase ist hingegen eine Hei�klebepistole.
+Allerdings ist bei deren Verwendung absolute Vorsicht geboten. Verbrennungen mit Hei�kleber
+passieren leicht und sind richtig h�sslich. Au�erdem vertragen einige Materialien die Hitze nicht.
+Daf�r l�sst sich Deko aber kaum leichter, schneller und pr�ziser positionieren als mit Hei�kleber.
+
+Auch hier zum Ende noch ein Wort zu Spr�hklebern. Diese sind grade zu unversch�mt teuer und
+werfen im Prinzip die gleichen Probleme auf wie Spr�hdosenfarben. M�chte man sich das f�r gro�e
+Fl�chen einmal leisten und hat die M�glichkeiten, gerne, aber es geht auch gut ohne.
+
+Spachtelmasse, Knete und Gips
+Viele Modellbahner benutzen Gips um damit ganze Landschaften zu gestalten. Ich kann dem nur
+wenig abgewinnen. Letztlich m�ssen BT-Spielfl�chen vor Allem sehr glatt und gerade sein, damit die
+Minis nicht umfallen. Daher lohnt es sich kaum gro�fl�chig damit zu arbeiten. F�r kleine Abdr�cke
+
+                                                                                     11
+
+
+und �hnliches mag es okay sein, es ist aber eine ziemliche Sauerei und ein ganz eigenes Kapitel. Als
+Anf�nger w�rde ich das Ganze nach hinten verschieben.
+
+Spachtelmasse ist gut geeignet um Spalten zu schlie�en, Fehler auszugleichen und �hnliches. Die
+vorgemischten Produkte sind ziemlich teuer, und da es kein besonderer Aufwand ist, selbst zu
+mischen, w�rde ich das billigste Pulverprodukt empfehlen. Von den in diesem Abschnitt
+vorgestellten Produkten ist Spachtelmasse das Einzige, das ich als lohnend f�r den Anf�nger
+bezeichnen w�rde.
+
+Bei einigen Anwendungen kann man sehr gute Ergebnisse erziehen, wenn man mit Knete arbeitet.
+Es gibt da eine ganze Menge, so dass man sich je nach Produkt informieren muss. Wenn einem
+Spachtelmasse mal zu d�nn sein sollte und ein Abdruck mit anschlie�endem Gipsdruck zu viel
+Aufwand, ist Knete einen Gedanken wert.
+
+Bei all diesen Materialien muss man bedenken, dass sie beim Trocknen schrumpfen. Manchmal sehr
+stark. Nicht die Geduld verlieren und notfalls so lange nacharbeiten bis alle Risse verschwunden
+sind.
+
+Gestaltungsmaterial
+Im Bastelbedarf- oder Modellbau-Fachhandel gibt es Unmengen an tollen Kleinigkeiten, realistischen
+Pflanzen und genialen Spezialteilen. Leider treffen auf deren Preise meistens eher die Gegenteile der
+eben gew�hlten Adjektive zu. Letztlich sind es oft die Details, die einem Gel�nde das gewisse Etwas
+geben. Allerdings muss man sich oftmals zur�ck halten um in keinen unn�tigen Kaufrausch hinein
+zu steigern. Oft kann man mit einem kleinen Spaziergang im Wald, bei dem man die Augen offen
+h�lt, eine Menge tolle Sachen mitbringen (siehe auch hier - http://www.tabletop-
+hdr.de/gelaendebau/allgemein/zurueck-zur-natur-von-tangaerion/), und mit etwas �berlegung viele
+Kaufartikel selber basteln. Andererseits w�rde ich mich auch nicht hinsetzen und Unmengen an
+B�umen selber basteln (falls jemand dazu mehr Lust hat - http://www.modellversium.de/tipps/6-
+detaillieren/27-baumstaemme-selbst-anfertigen.html), wenn ich sie auch gut und billig kaufen
+kann.
+
+Techniken
+Es gibt ein paar Grundtechniken bzw. Vorgehensweisen bei bestimmten Aufgabenstellungen, die ich
+hier erl�utern m�chte. Nat�rlich ist das Alles nicht der Weisheit letzter Schluss und es gibt
+zahlreiche Alternativen. Anf�nger sollten hiermit aber ganz gut fahren.
+
+Abstreuen
+Wenn wir unsere Unterkonstruktion fertig haben (statische bzw. teilmodulare Karte) bzw. vor einen
+Haufen Hexes sitzen (vollmodulare Karte), stellt sich die Frage, wie daraus ein schmuckes 3D-
+Gel�nde wird.
+Hierzu m�ssen wir die Oberfl�che m�glichst nat�rlich gestalten und gleichzeitig spieltechnisch
+relevante Bereiche kennzeichnen. In den meisten F�llen lautet die Antwort auf die Frage oben
+"abstreuen". Nat�rlich kann man auch v�llig anders vorgehen und gar nicht streuen. Innerhalb von
+Geb�uden oder bei Asphalt erreicht man auch mit anderen Verfahren gute Ergebnisse. F�r den
+Anfang sollte die Streuerei allerdings reichen.
+
+Hierbei wird die Streu (meistens Sand, Split, andere Steine oder auch k�nstliches Material wie
+Grasstreu) mit Klebstoff auf die Oberfl�che gebracht. Wir tragen also Kleber, meist Holzleim, der
+mit etwa 1/3 Wasser verd�nnt wurde, auf die Fl�che auf und geben unsere Streu darauf. Kleinteile
+k�nnen auch in Streu gelegt werden. Wenn alles getrocknet ist (!), vermischt man Farbe, Leim und
+Wasser und tr�gt diese Mischung auf die Fl�che auf. Nun kann man entweder eine weitere Schicht
+Streu, z.B. Grasstreu die dann h�chstens noch mit aufgespr�htem Klarlack fixiert wird, auftragen
+oder nach dem erneuten Trocknen mit dem "Trockenb�rsten" weiter machen. Viele Bastler mischen
+auch direkt Streu, Farbe und Kleber und tragen diese Mischung auf. Ich mag diese Verfahren
+
+                                                                                     12
+
+
+aufgrund des "glatteren" Aussehens des Ergebnisses und der mir zu unsauberen Verarbeitung aber
+einfach nicht. Das hei�t nat�rlich nicht, dass es grunds�tzlich schlechter ist. Ein Mini-Tutorial zu
+"meinem" Verfahren folgt demn�chst. Nun noch einmal zur�ck zu Trockenb�rsten. Hierbei f�hrt
+man mit einem Pinsel, in dem fast keine Farbe mehr ist, �ber eine raue Oberfl�che, so dass nur an
+den Erhebungen eine Spur von Farbe h�ngen bleibt. Soweit die Kurzform: Tutorials zu diesem
+Verfahren sowohl bei Minis als auch Modellen und Gel�nde gibt es im Netz reichlich und selbst das
+TW schweigt zum Thema ,,Drybrushen" nicht v�llig. Auch hier wird es dazu in den n�chsten
+Ausgaben noch Informationen geben.
+
+Berge bauen
+Die geeignetste Methode, um Berge f�r cBT-3D-Karten zu bauen, ist meiner Meinung nach, sie Level
+weise auszuschneiden und die Platten anschlie�end aufeinander zu kleben. Als Materialien sind alle
+Grundmaterialien geeignet, mit denen ich mich im ersten Artikel befasst habe. Nat�rlich gibt es
+noch diverse andere Methoden, sehr viel realistischer aussehende H�gel und Berge zu bauen,
+allerdings fallen die Meisten Verfahren bei einem dieser beiden Fragen durch den Eignungstest.
+Erstens: Sind am Ende die H�henlevel klar zu erkennen? Zweitens: Kann man auch Minis mit
+ung�nstiger Gewichtsverteilung problemlos abstellen?
+
+Um die Kanten der aufeinander gelebten Platten zu gl�tten, kann man sie je nach Material entweder
+glatt schneiden oder schleifen, oder auch Spachtelmasse auftragen. Danach bemalt man sie
+entweder, oder gestaltet sie. Hierzu k�nnen wir die Kanten entweder bestreuen, strukturieren oder
+Beides. Beim bestreuen rundet man meist die Kanten etwas ab und bearbeitet die Flanken wie unter
+"Abstreuen" beschrieben. Beim Strukturieren schneidet oder fr�st man eine Fels- oder Erdartige
+Struktur in die Kanten.
+
+An dieser Stelle sind wir allerdings wieder an der Gretchenfrage "praktisch oder h�bsch?"
+angekommen. Wenn man die Abrisskanten der Berge gestaltet, lassen sie sich im Regelfall nur noch
+schlecht mit anderen Bergen kombinieren. Gestalten wir sie nicht, sehen sie weniger gut aus. Leider
+oder zum Gl�ck ist mit dieser Frage aber jeder alleine.
+
+Wasser
+Die einfachste Methode Wasser darzustellen ist nat�rlich, einfach die betreffenden Hexes blau zu
+malen. Will man den H�henunterschied der meisten Wasserhexes darstellen, muss man nat�rlich
+entweder das andere Gel�nde erh�hen oder die Wasserfl�chen in die Platte hinein arbeiten. Bei
+statischen Gel�nden fr�se ich die Seen und Fl�sse im Normalfall nur einige Millimeter tief in die
+Grundplatte, bei modularen Teilen verzichte ich ganz auf eine Vertiefung. Die verschiedenen
+Wassertiefen lassen sich einfach durch unterschiedliche Farben darstellen und in den meisten
+Spielen sind unterschiedlich tiefe Wasserhexes spieltechnisch unwichtig genug, um auch ohne diese
+optische Hilfe auszukommen. Um das Wasser aber trotzdem etwas zu veredeln, gibt es mehrere
+M�glichkeiten.
+Zum Einen gibt es im Handel Wassergele und Folien, die teilweise wirklich beeindruckende
+Ergebnisse liefern. Eine preiswerte Alternative sind entweder durchsichtig trocknender Kleber,
+aufgeklebte Frischhaltefolie oder transparentes Silikon. Auch mit einer geschickten Bemalung und
+abschlie�endem Glanzlack lassen sich tolle Ergebnisse erzielen. Hierzu wird sicher bei Zeiten noch
+ein Tutorial in einer sp�teren Ausgabe folgen.
+
+W�lder
+Im Prinzip sind W�lder das einfachste Gel�ndemerkmal. Man malt und/oder streut das Hex passend
+ab, stellt ein bisschen Gestr�pp auf und hat einen Wald. Es bietet sich meiner Erfahrung nach an,
+die Hexes entweder von Anfang an gro� genug zu w�hlen, oder die B�ume versetzen zu k�nnen.
+Die einfachste Methode ist sicherlich den B�umen und Str�uchern eine Base zu verpassen, die
+schwer genug ist, um ein Umfallen zu verhindern, auch wenn mal jemand dagegen st��t. Ich klebe
+dazu einfach so lange kleine Steine auf die Base, bis sie schwer genug ist. Falls jemand
+�bersch�ssige Uranabf�lle oder Goldm�nzen als Bases benutzen m�chte - nur zu.
+
+                                                                                     13
+
+
+Die Andere M�glichkeit ist in anderem Zusammenhang auch auf den Bastelseiten des TW erw�hnt:
+Supermagneten; auch Neodym- oder Seltene-Erden-Magneten genannt. Es gibt mehrere Webshops
+die Magneten bis unter einem Millimeter St�rke im Angebot haben, die man problemlos unter der
+Streu verstecken und unsichtbar unter Baumf��e kleben kann. So werden auch bewegliche
+Dekoteile praktisch trottelsicher.
+Damit sind wir auch schon wieder am Ende dieses Artikels. Ich hoffe, wieder ein paar
+Leuten Lust aufs Basteln gemacht zu haben und bis zum n�chsten Newsletter.
+
+                                                                                     14
+
+
+                    Jihad Conspiracies - Interstellar Player2 Rezension
+
+                                                                 Starling ist zur�ck. Und er hat einen Haufen neuer
+                                                                 Verr�cktheiten mitgebracht. Mit Interstellar Players 2
+                                                                 bringt Catalyst ein weiteres Buch mit neuen Ingame-
+                                                                 Verschw�rungstheorien heraus. Wie auch beim ersten
+                                                                 Interstellar Players muss man hier erstmal davon
+                                                                 ausgehen, dass nichts von dem, was erz�hlt wird, wahr
+                                                                 ist. Aber, wie wir zum Beispiel an den Manei Domini und
+                                                                 Interstellar Expeditions gesehen haben, k�nnen einige
+                                                                 Geschichten zumindest teilweise stimmen.
+
+                                                                 Doch kommen wir erstmal zum Inhalt. Nach der
+                                                                 Eingangskurzgeschichte �ber eine urbane Legende steigt
+                                                                 Jihad Conspiracies gleich mit einer provokanten Frage
+                                                                 ein: ,,What if?". Ja, was w�re, wenn WoB wirklich
+                                                                 versucht die Innere Sph�re zu retten und einfach nur
+                                                                 falsch verstanden wird. Das ist es, worum es hier geht.
+                                                                 Es folgt der Artikel �ber die ,,Hidden", der im ersten
+                                                                 Interstellar Players noch von WoB-Hackern verhindert
+                                                                 werden konnte. Wer das erste Buch kennt, wird sich an
+                                                                 den verst�mmelten Artikel erinnern. Der Artikel dreht
+                                                                 sich erst einmal darum, was den Reiz des Verlorenen
+                                                                 ausmacht. Dann geht es um die f�nf ,,Hidden" und in
+diesem Zusammenhang auch um Interstellar Expeditions und Brooklyn Stevens, eine Arch�ologin,
+die f�r IE gearbeitet hat. Er bringt ein paar neue Blickwinkel in dieses R�tsel. Der Bereich f�r
+Spielleiter gibt dann ein paar h�rtere Fakten, verr�t aber wie immer noch lange nicht alles.
+Als n�chstes wirft Starling einen Blick auf einen weiteren momentan wichtigen Protagonisten: Onkel
+Chandy, besser bekannt als Chandrasekhar Kurita. Diesem schwerreichen Angeh�rigem der Kuritas
+ist es gelungen ein Netzwerk an Firmen aufzubauen. Nebenher heuert er auch noch verschiedene
+S�ldner an. Au�erdem hat er anscheinend noch weitere Pl�ne. Dieser Artikel liefert einen sch�nen
+Hintergrund f�r die in der Spielleitersektion folgenden Auftr�ge, die man einer Spielergruppe geben
+kann.
+
+Nach diesem kurzen Zwischenspiel wendet Starling seinen Blick zu den Clans. Hier dreht sich alles
+um die bereits seit l�ngerem vermutete Verschw�rung unter den Wissenschaftler-Kasten der Clans.
+So scheinen die Wissenschaftler die Macht innerhalb der Clan-Gesellschaft an sich rei�en zu
+wollen... Der Spielleiter-Bereich geht nur kurz darauf ein, wie Mitglieder der Verschw�rung
+dargestellt werden sollten.
+
+Die Brotherhood of Randis spielt eine weitere wichtige Rolle im Interstellar Players 2. An einen
+kurzen Ausschnitt aus Clyde Cutlers neuem Drake Penn Roman schlie�t sich ein Interview mit dem
+Autor an. Hier berichtet Cutler von den Dingen, die er w�hrend seiner Recherchen f�r das neue
+Buch �ber die Brotherhood herausfinden konnte. Spielleiter bekommen Informationen �ber die
+Struktur der Brotherhood und wie Spieler auf sie treffen und mit ihr interagieren k�nnen.
+
+Was man in ,,Mysteries of the Void" zu lesen bekommt scheint zu fantastisch um wahr zu sein:
+Aliens, die im Hyperraum leben? Zeitreisen bei Spr�ngen? WoB-Base IM Hyperraum? Alles
+M�glichkeiten, die hier in Betracht gezogen werden. Das meiste davon ist pure Spekulation, aber
+wenn auch nur an einem Bruchteil etwas dran ist, k�nnte sich das Universum, das wir kennen,
+radikal ver�ndern. Spielleitern werden Informationen zu Fehlspr�ngen durch Raum und Zeit an die
+Hand gegeben.
+
+                                                                                      15
+
+
+Eine Gesellschaft, die im terranischen Heimatsystem auf den Asteroiden lebt und das schon fast
+ewig? Diese Gesellschaft wird ,,The Ancients" genannt. Sie bilden eine nicht wirklich geheime
+Gemeinschaft, die trotzdem viel f�r sich selber bleibt. Ihre Technologie ist dem Rest der Inneren
+Sph�re in einigen Teilen um Lichtjahre voraus. Die Ancients sind allerdings vollkommen optional,
+was in der Spielleiter-Sektion auch deutlich gemacht wird.
+
+Neben der weiter oben schon erw�hnten Brotherhood of Randis treibt sich noch eine weitere
+Geheimgesellschaft im Interstellar Players 2 herum: Der Cult of the Saints Cameron. Sie verehren
+Jonathan Cameron als einen Propheten, der wie Nostradamus verschiedene Ereignisse in der
+Zukunft vorhergesagt haben soll. Ob etwas an seinen Tr�umen dran ist, wird nat�rlich nicht
+verraten. Spielleiter haben auch hier Informationen �ber die Struktur und die inneren Querelen um
+damit Spieler zu konfrontieren.
+
+Das Saurimat. Noch nie geh�rt? Vielleicht auch besser so. Es handelt sich hierbei um eine Gruppe
+Attent�ter aus dem Bereich der Inneren Sph�re aus dem auch die Arkab Legionen stammen. Im
+Grunde genommen also Arabische Assassinen. Ob es sich um S�ldner, eine Sekte oder gar
+Kommando-Einheiten handelt kann nicht abschlie�end gekl�rt werden. Spielleitern bleibt es selbst
+�berlassen, wie das Saurimat bei ihnen aussieht.
+
+Das f�hrt uns zu einem interessanten Artikel: Interconnectedness Unlimited. Es scheint so, als sei
+es dieser Firma gelungen, einen Sprungschiffkern zu entwickeln, der Spr�nge von �ber 200
+Lichtjahren erm�glicht. Doch warum ist die Entwicklungszeit mit Unf�llen �bers�t und welches
+Geheimnis verbirgt der Gr�nder der Firma? Auch hier bekommen Spielleiter nur wenig mehr
+Informationen als die Spieler.
+
+Den Abschluss der Artikel bildet wieder eine Sektion �ber ,,Minor Players". Und hier gibt es ein paar
+echte �berraschungen. Zum Beispiel die Frage, wer Devlin Stone wirklich ist. Eine Antwort gibt es
+darauf nicht, aber alleine die M�glichkeiten sind scheinbar unendlich. Oder Thugee Manei Domini,
+die nur Kali Liao unterstehen sowie die geheime Romanze zwischen Kali und Precentor St. Jamais.
+Auch die Taniten und Clan Vielfrass bekommen noch einen gemeinsamen Schnipsel.
+Den gro�en Knall hat sich Starling aber wieder einmal f�r den Schluss aufgehoben. Eine Datei, die
+nur Namen und Daten enth�lt und mehr Fragen als Antworten aufwirft. So viel sei hier schon mal
+verraten: Einige Charaktere aus in der letzten Zeit erschienen Sourcebooks haben hier eine
+Erw�hnung gefunden.
+
+Am Ende befindet sich wieder der Anhang mit allen wichtigen Regeln, die nicht in die normalen
+Spielleiter-Sektionen integriert wurden. Hier gibt es erweiterte Rollenspielregeln f�r Feinde,
+Kontakte sowie Vorteile und Felder. Au�erdem zus�tzliche Regeln f�r Teile des Mysteries of the
+Void-Kapitels. Nat�rlich d�rfen auch Regeln f�r Thugee-MDs und ein paar neue technische
+Spielereien nicht fehlen. Der Rampagne-BattleMech und der Blackwasp Robotic Fighter bilden den
+Abschluss des zweiten Interstellar Players.
+
+Fazit:
+So, einmal tief Luft holen nach dieser F�lle an Informationen. Was kann ich als Fazit ziehen? Ich
+pers�nlich war vom ersten Interstellar Players schwer begeistert und habe fieberhaft auf das zweite
+gewartet, nachdem es angek�ndigt wurde. Viele Dinge kann man mit einer Handbewegung abtun
+und einige Teile des Mysteries of the Void-Kapitels sind selbst mir zu extrem. Nichtsdestotrotz hat
+es mir wieder Spa� gemacht, in die Welt der Verschw�rungstheorien um mein Lieblingsuniversum
+einzutauchen. W�hrend des Lesens sind mit viele neue Ideen f�r meine MechWarrior
+Rollenspielgruppen gekommen.
+Leuten, die gerne feste Fakten in der Hand halten, muss ich leider vom Interstellar Players 2
+abraten. Wie bereits eingangs erw�hnt ist die erste Pr�misse mit der man an das Buch gehen
+sollte: Glaube kein Wort. Allerdings muss man sich auch auf verr�ckte Ideen einlassen k�nnen, um
+
+                                                                                      16
+
+
+den Charme des Buches voll auszukosten. Es ist ein Experimentierfeld von dem man nur hoffen
+kann, dass es m�glichst wenig umsetzt ;).
+Alles in allem eine Kaufempfehlung von mir f�r alle Spielleiter, die ihren Spielern gerne
+auch mal etwas Abgedrehtes vorsetzen wollen oder sie einfach nur Phantomen
+hinterherjagen lassen. Alle anderen sollten sich �berlegen, ob sie mit dem Stil und der
+Intention des Buches zurechtkommen, einmal reinschnuppern und es sich dann vielleicht
+kaufen.
+
+                                                                                      17
+
+
+                                      Tactical Operations Rezension
+
+                                                                Nun ist es also da, das neue Regelbuch von CGL. 426
+                                                                Seiten voller neuer, optionaler Regeln. Lohnt es sich, das
+                                                                Buch zu kaufen? Darauf werde ich versuchen in dieser
+                                                                Rezension einzugehen.
+
+                                                                Zuallererst einmal ist das TacOps wie auch alle anderen
+                                                                Sourcebooks als PDF und als Hardcover erh�ltlich. Es
+                                                                kann sein, das das Hardcover beim Erscheinen dieses
+                                                                Newsletters noch nicht erh�ltlich ist, aber das sollte sich
+                                                                in den n�chsten Monaten �ndern.
+                                                                Der Aufbau und das Design des Buches sind im Stil des
+                                                                Total Warfare und des TechManuals gehalten. So ist auch
+                                                                das Tactical Operations (kurz TacOps oder TO) vollfarbig
+                                                                und besitzt die bereits bekannte �bersicht am Rand. Alle
+                                                                Bilder, die jedes Kapitel einleiten, sind, mit Ausnahme
+                                                                der Kurzgeschichten, von hervorragend bemalten Minis
+                                                                und Dioramen. Damit setzt TacOps die hervorragende
+                                                                Qualit�t des TW und TM fort.
+
+                                                                Was enth�lt es aber jetzt? Es beginnt ganz harmlos mit
+                                                                einer kurzen Abhandlung dar�ber, wie die neuen Kern-
+                                                                Regelwerke nun aufgebaut sein werden: Total Warfare
+                                                                als Turnierregelwerk, Tactical Operations mit den ersten
+optionalen Regeln um einen h�heren Detailgrad zu erm�glichen, Strategic Operations um die
+Schlacht um ein System darstellen zu k�nnen und das neu hinzugekommene Interstellar Operations
+um den Krieg um die Innere Sphere zu simulieren. Au�erdem wird nochmals darauf hingewiesen,
+dass die Regeln im TacOps vollkommen optional sind und auch nicht alle davon gleichzeitig
+verwendet werden m�ssen.
+
+Dann geht es auch relativ schnell in die ersten Regeln �ber: Advanced Ground Movement. Zu
+Deutsch: Es geht um erweiterte Bewegungsarten. Hier gibt es Regeln zum sprinten, kriechen und
+sogar r�ckw�rts einen Berg zu besteigen. Einige dieser Regeln kennt man so schon aus fr�heren
+Publikationen, andere sind vollkommen neu. Fahrzeuge und Infanterie gehen dabei nat�rlich nicht
+leer aus und so k�nnen Hover jetzt auch schon mal ins Schleudern kommen. Das f�hrt dann zu den
+Planetary Coditions, einer Tabelle, die den Kampf unter den verschiedensten Umgebungstypen und
+Wettern erm�glicht. Alles nat�rlich inklusive Ver�nderungen f�r Bewegungen und Zielen.
+Du willst auf einem ausbrechenden Vulkan inmitten eines Regenschauers k�mpfen? Kein Problem!
+Oder doch lieber in einer W�ste, w�hrend um dich herum ein riesiger Heuschreckenschwarm die
+Sicht blockiert? Auch das ist problemlos m�glich. Wenn man sich gar nicht entscheiden kann, ist es
+auch hier eine Leichtigkeit planetare Gegebenheiten und das Wetter zuf�llig zu bestimmen. Im
+Kapitel �ber Bewegung sind dann auch die Regeln f�r Feuer und Rauch enthalten, die noch im Total
+Warfare fehlten.
+
+Damit kommen wir zum Kapitel mit den erweiterten Kampfregeln. So ist es mit den hier
+vorgestellten Regeln genauer zu bestimmen, was ein kritischer Treffer in einer Waffe verursacht,
+anstatt sie einfach nur zu zerst�ren. Auch wird gesagt, wohin Sch�sse, die das Ziel verfehlt haben
+abweichen. Ganz zu schweigen von den neuen m�glichen Nahkampfangriffen. Wer hat sich nicht
+schon einmal vorgestellt, wie es w�re mit einem Atlas einen Locust aufzuheben und auf einen
+Awesome zu schleudern. Mit den neuen Regeln ist dies relativ problemlos m�glich, wenn man auch
+viel W�rfelgl�ck haben muss. Zus�tzlich befinden sich in diesem Kapitel auch die Regeln f�r die
+erweitere Hitzetabelle.
+
+                                                                                     18
+
+
+In Kapitel Drei dreht sich alles um Geb�ude. Wie sie aufgebaut sind, wie sie zusammenbrechen und
+was sie dabei besch�digen. Hier zeigt sich, wie viel (teilweise sinnlosen) Realismus die TacOps-
+Regeln mit einbringen k�nnen. So ist es m�glich einzelne R�ume in den H�usern auszustatten.
+Interessant ist hingegen die M�glichkeit, Brian Kastelle zu entwerfen. An verschiedenen Stellen sind
+bereits Ideen f�r Mechk�mpfe in solchen Einrichtungen aufgetaucht. Mit den hier pr�sentierten
+Regeln ist es nun m�glich, diese auch zu designen.
+
+Nach diesem kurzen Zwischenspiel wendet sich das Tactical Operations den Dingen zu, ohne die
+eine vern�nftige Armee niemals funktionieren k�nnte: Den Unterst�tzungseinheiten.
+So gibt es hier Regeln f�r Satelliten, Z�ge, Schiffe und sogar bewegliche Strukturen. Alles immer
+inklusive der Regeln, was passiert, wenn solche Einheiten angegriffen werden, selber angreifen etc.
+So kann man mit Z�gen jetzt beispielsweise Landunsgschiffe, die auf den Schienen gelandet sind
+rammen. Dass man im Anschluss allerdings f�r jeden einzelnen Wagon w�rfeln muss, was mit ihm
+geschieht...
+
+Da fehlt doch noch was? Werden jetzt einige sagen. Richtig. Im Kapitel mit dem Titel ,,General
+Rules" sind all die Regeln enthalten, die wir im Total Warfare noch vermisst haben. Endlich ist es
+wieder m�glich, Artillerie auf das Feld zu f�hren. Es ist sogar m�glich, den Kampf zur Artillerie zu
+tragen, sollte diese au�erhalb der Karte positioniert sein. Man muss eben nur genug Zeit und
+Karten mitbringen ;). Au�erdem kann man nun gestrandete Landungsschiffe mit Infanterie,
+Fahrzeugen und sogar Mechs entern. Kommandeure bringen mit ihren Sonderregeln noch mehr
+strategische Elemente ins Spiel und Minenfelder feiern ein Comeback. Zum Schluss bringt TacOps
+die vor allem bei Gro�szenarien beliebten Double-Blind-Regeln wieder zur�ck ins Spiel.
+
+Nach so vielen neuen Regeln wird es Zeit f�r ein bisschen Hintergrund. Nach einer kurzen
+Einf�hrung im Stile einer Vorlesung �ber Schiffe, Zeppeline und Satelliten dreht sich alles um die
+Konstruktion der Unterst�tzungseinheiten. Hier kann sich der geneigte T�ftler vollkommen
+austoben. Die M�glichkeiten sind schier unendlich.
+
+Vor dem Index und den Record Sheets folgt jetzt noch ein letztes Kapitel. Dies enth�lt all die
+sonderbaren Technologien, die �ber die Jahre schon viele Freunde (und auch Feinde) gefunden
+haben. Au�erdem gibt es auch ein paar neue Entwicklungen. So feiert das Blue Shield eine
+R�ckkehr, w�hrend die Variable Speed Pulse Laser eine vollkommen neue Entwicklung sind. Wichtig
+ist hier, wie auch im Rest des Buches, zu bedenken, dass diese Waffen optional sind. Einige wurden
+nat�rlich bereits in offiziellen Designs verbaut (z.B. im TRO 3075) aber die kann man ja im Notfall
+immer noch ignorieren. Wieder andere Technologien, wie zum Beispiel die Beagle Sonde bekommen
+wieder Sinn. Immerhin sind die ECM-Regeln, die als einziges C3-Systeme st�ren k�nnen, erst im
+TacOps enthalten, obwohl C3 bereits im TW Einzug hielt. Zu den merkw�rdigeren Entwicklungen
+z�hlen wohl Beast-Mounted Infantry sowie die damit verbundene M�glichkeit, Infanterie auf Orcas
+reiten zu lassen (kein Scherz, ich habs auf den ersten Blick auch nicht geglaubt... ;) ) Alle neuen
+Technologien kommen sowohl mit einer Beschreibung des Projekts als auch mit Regeln, wie diese in
+Einheiten verbaut werden k�nnen. Zum Schluss d�rfen nat�rlich auch neue, spezielle
+Munitionstypen nicht fehlen sowie Hilfen zur Berechnung des BV2.0 mit den neuen Technologien.
+Ganz am Ende findet sich dann der Index und die Record Sheets f�r die im TacOps vorgestellten
+Unterst�tzungseinheiten.
+
+Uff, was f�r ein Monster... Das neue TacOps bietet wirklich einen Haufen M�glichkeiten. Ich bin mir
+sicher, die wenigsten werden in ihrer Laufbahn als Battletechspieler jemals alle nutzen. Diese
+Rezension kann aus Platzgr�nden ja auch leider nur einen kleinen Teil dessen, was das Buch bietet,
+vorstellen.
+Lohnt es sich jetzt, das TacOps zu kaufen? Ich bin da ein wenig hin- und hergerissen. Zum einen
+bin ich �ber jeden Tropfen mehr Realit�t, den ich durch Regeln dem Spiel hinzuf�gen kann
+erleichtert. Selbst wenn ich es nie nutze, ist wenigstens der Gedanke, eine Regel f�r diesen Fall zu
+
+                                                                                     19
+
+
+haben, beruhigend. Aber selbst mir gehen einige Regeln (vor allem im Bereich der erweiterten
+Geb�udekonstruktion) zu weit. Wozu will ich genau bestimmen, wie viele R�ume ein Geb�ude hat.
+Die einzige Verwendungsm�glichkeit hierf�r ist in meinen Augen das Rollenspiel und da gibt es viel
+elegantere Methoden als die hier vorgestellte. Auch mit einigen der Technologien werden Leute
+bestimmt Probleme haben. Es bleibt mir nur �brig nochmals darauf hinzuweisen, dass alles, was im
+TacOps enthalten ist vollkommen optional ist. Es ist wie ein riesiger Selbstbedienungsladen: Ich
+nehme mir das, was mir gef�llt und lasse den Rest einfach liegen.
+Empfehlen kann ich das Buch allen, die noch realistischer spielen wollen oder einfach
+auch mal verr�ckte Dinge tun wollen. Alle anderen sollten vorsichtig sein.
+
+                                                                                     20
+
+
+Technical Readout 3075 Rezension
+
+                                                    Mit dem TRO 3075 hat Catalyst Game Labs
+                                                    nun angefangen eine L�cke zwischen der
+                                                    Dark Age-Zeitline und der aktuellen Jihad-
+                                                    Zeitline zu schlie�en. Dies zeigt sich nicht nur
+                                                    an bestimmten neuen Designs, sondern auch
+                                                    am Artwork, dazu sp�ter aber mehr.
+
+                                                    Zuerst einmal ein grober �berblick �ber den
+
+                                                    Inhalt des TROs. Es besteht aus drei gro�en
+
+                                                    Teilen: Innere Sphere, Clan und Age of War.
+
+                                                    Jeder Teil enth�lt neue Battle Armors, Mechs,
+
+                                                    Fahrzeuge, Luft-/Raumj�ger und sogar Drop-
+
+                                                    und Warships. Ein Gro�teil der IS-Designs ist
+
+                                                    auf Word of Blake zur�ckzuf�hren. So sehen
+
+                                                    wir hier zum ersten Mal alle sechs Demon-
+
+                                                    Designs (das sind die Manei Domini-
+
+                                                    BattleArmors)  zusammen.  Erg�nzend
+
+                                                    kommen die bereits aus dem Jihad HotSpots
+
+3072 bekannten Celestials dazu. Von den Spectrals   genannten WoB-L/R-J�gern gibt es nur drei.
+Hier darf spekuliert werden, ob das eine Bedeutung
+restlichen drei noch folgen werden.                 innerhalb des Universums hat oder aber die
+
+Keine Angst, der Rest der Inneren Sphere geht dabei nicht leer aus. So haben die Hauberk, die
+Phalanx und die Grenadier (alles Battle Armors) hier ihren ersten offiziellen Auftritt. Sogar eine BA
+der Trinity Alliance wird vorgestellt. Bei den Mechs ist der Anteil WoB / Rest der Inneren Sphere
+ziemlich ausgeglichen, bei den Fahrzeigen neigt er sich ein bisschen in Richtung der Inneren Sphere,
+was aber ja nicht schlecht ist. Die verschiedenen ,,Pocket Warships", die zum Teil zur Strategie von
+WoB geh�ren schlie�en diesen Teil ab.
+
+Auch bei den Clans hat sich einiges getan. Sechs neue Battle Armors leiten diesen Abschnitt ein.
+Darunter unter anderem die Golem und die Clan Medium Battle Armor. Zwei m�glicherweise dem
+einen oder anderem bereits von MWDA bekannte Fahrzeuge leiten dann in die Mech-Sektion �ber.
+Hier gibt es bereits Bekanntes, hei� Erwartetes und ein paar �berraschungen zu bestaunen. Der
+Jupiter beispielsweise erweist sich als echtes Monster, w�hrend der Ryoken II mit einem
+wundersch�nen Artwork aufwarten kann. Interessant ist vielleicht auch die daran angeschlossene
+ProtoMech-Sektion. Hier werden acht bisher noch nicht bekannte ProtMech-Designs gezeigt. Die
+Designs haben einen minimalen Schwerpunkt bei den Blood Spirits, verteilen sich sonst aber recht
+gleichm��ig auf die �brigen Clans.
+
+Die Age of War-Sektion des TROs enth�lt Maschinen von der Zeit der Geburt der BattleMechs bis hin
+zum Fall des Sternenbundes und der R�ckeroberung von Terra. Eingeleitet wird sie von einem
+kurzen geschichtlichen �berblick und einer Erkl�rung woher diese Daten gerade jetzt kommen.
+Spannend ist sind die SLDF Royal Units. Dies sind Upgrades, die nur die Elite-Truppen der
+Terranischen Hegemonie bekamen. Es wird zwar nur kurz beschrieben, welche Ver�nderungen an
+den Mechs vorgenommen wurden ohne genauere Hintergr�nde zu nennen, aber einige Maschinen
+werden dadurch stark aufgewertet.
+Darauf folgen Fahrzeuge, Mechs und Dropships, die speziell von der Terranischen Hegemonie
+entwickelt und verwendet wurden. Aber auch jedes Haus und sogar die Peripherie bekommt eine
+kleine Auswahl an speziellen Einheiten. Zumeist sind dies die ersten Mechs, die von dem jeweiligen
+Haus entwickelt oder eingesetzt wurden. Freuen d�rften sich hier die Fans der CapCon, da ihre
+
+                                                                                                       21
+
+
+Fraktion endlich ein eigenes WarShip bekommt. Nach dem Abschnitt der Peripherie und 305 Seiten
+schlie�t das TRO dann auch schon wieder.
+Offensichtliche Fehler in Texten und Designs sind mir bisher noch nicht untergekommen. Alles in
+allem muss ich das TRO loben. Die Artworks sind bis auf wenige Ausnahmen stimmig. Und �ber
+Artwork l�sst sich bekanntlich immer streiten. Vor allem den WoB-Designs kann man ansehen, dass
+sie alle aus der Feder des gleichen Zeichners als auch Ingame-Entwicklers (Precentor Vapula)
+stammen. Spannend ist, dass das TRO innerhalb des Universums nicht, wie sonst �blich gewesen,
+von ComStart herausgegeben wurde. Vielmehr steckt diesmal HTE dahinter, eine Firma, die
+Chandesekhar Kurita, auch bekannt als Onkel Chandy, geh�rt.
+Die verschiedenen Fluff-Texte zu den Designs liefern bisher unbekannte Informationen, werfen aber
+auch neue Fragen auf. Mir als Rollenspiel-Spielleiter sind dabei sofort ein paar Ideen f�r neue
+Abenteuer gekommen, aber den Einen oder Anderen mag dies vielleicht eher st�ren.
+Zu der Effektivit�t der neuen Designs und Varianten kann ich bisher wenig sagen, da ich sie noch
+nicht h�ufig eingesetzt habe. Zumindest der Jupiter und einige Celestial-Varianten haben sich aber
+bei ihren bisherigen Eins�tzen als echte Killer und Zombies erwiesen. Spa� machen auch die Royal
+Varianten aus der Age of War-Sektion, machen sie doch zum Beispiel den Crusader oder den
+Rifleman noch spielbarer als bisher.
+Fazit:
+Was kann man als Fazit zu diesem TRO sagen. Mir pers�nlich gef�llt es sehr gut. An vielen Stellen
+kann man bereits das Dark Age durchscheinen sehen. So zum Beispiel beim neuen Artwork des
+Condor. Das und die doch recht vielen WoB-Designs m�gen einigen Leuten vielleicht nicht gefallen,
+mich st�ren sie jedoch nicht. Die Age of War-Sektion ist spannend und bietet viele neue
+Informationen f�r Leute, die den Fluff so aufsaugen wie ich ;). Wer Informationen zu den Einheiten
+im Jihad oder im Age of War sucht, gerne ein bisschen schm�kert und sich f�r
+Verschw�rungstheorien begeistern kann, ist mit dem TRO3075 gut beraten. Alle anderen sollten
+einen Blick ins Inhaltsverzeichnis und auf die Teaser werfen und dann entscheiden, ob es sich f�r sie
+lohnt.
+
+                                                                                     22
+
+
+                                Starterbook: Wolf & Blake Rezension
+
+                                     Starterbook: Wolf & Blake ist nach Starterbook: Sword & Dragon das
+                                     zweite Buch in der Reihe der Starterbooks. Wo Sword & Dragon den
+                                     �bergang zwischen der Introductionary Box und dem Total Warfare
+                                     erm�glichen sollte, schlie�t Wolf & Blake die L�cke zwischen dem Total
+                                     Warfare und dem Tactical Operations.
+                                     Der Aufbau von Wolf & Blake ist genauso wie schon bei Sword & Dragon.
+                                     Begonnen wird mit zwei Kurzgeschichten. In der einen landen die Black
+                                     Widows auf dem zerst�rten Outreach, nur um direkt in eine Fall der S�ldner
+                                     und WoB-Truppe vor Ort zu laufen. Doch die Rettung ist n�her, als sie
+                                     denken.
+                                     Die zweite handelt davon, wie Precentor Benjamin Emory zu Precentor
+                                     Berith wird. Niemals zuvor hat man einen solch intensiven Einblick in die
+                                     von Ritualen gepr�gte Welt der Manei Domini bekommen.
+
+Nach den Kurgeschichten folgt eine kurze Abhandlung dar�ber, was mit dem Starterbook bezweckt
+werden soll und in welchem Zeitrahmen es sich bewegt. Dann kommt das, was einen der
+besonderen Reize der Starterbooks ausmacht: Die Geschichte und Aufstellung zweier Einheiten. Mit
+den Black Widows ist hier eine der bekanntesten und geschichtstr�chtigsten Einheiten dabei. Nach
+einem kurzen allgemeinen Hintergrund bis zum Beginn des Jihads wird die Geschichte der Widows
+bis zur erneuten Flucht vom zerst�rten Outreach beschrieben. Eines sei an dieser Stelle schon mal
+gesagt: Es war nicht einfach, die Widows wieder zu dem zu machen, was sie einmal waren, aber
+Capitain Stacy Church, die neue Kommandantin der Widows scheint es geschafft zu haben.
+
+Die darauffolgenden zw�lf Charakterdossiers sind wie schon im Sword & Dragon liebevoll gestaltet
+und hauchen dem zusammengew�rfelten Haufen, der die Widows sind, richtig Leben ein. Fast allen
+Charakteren sieht (oder liest) man den Schrecken des Jihads an.
+Der Opacus Venatori, eine WoB-Spezialeinheit, bestehend aus den privaten Truppen von Precentor
+Apollyon und Precentor St. Jamais, steht den Widows in nichts nach. Die Einheit besteht als solche
+zwar erst seit 3069, die einzelnen Teile haben aber aus der vorangegangenen Zeit bereits eine
+beachtliche Liste an Erfolgen vorzuweisen. Nach den ersten Operationen in der Anfangszeit des
+Jihads haben sie jetzt einen neuen Auftrag: Vernichtet die Black Widows.
+Auch die Dossiers des Opacus Venatori sind spannend und beleben die Einheit. Wo die Widows
+k�mpfen um ihren Traum weiterzuleben und die Sph�re zu retten, k�mpft die Opacus Venatori, weil
+sie glauben im Recht zu sein.
+Nach dem Fluff folgt der Regelteil. Auch im Wolf & Blake haben die einzelnen MechWarrior und
+Mechs wieder die kleinen Eigenheiten, die die fr�hen Szenariob�nde so abwechslungsreich machten.
+Dabei handelt es sich aber nicht nur um Abwandlungen der bereits bekannten Eigenheiten, sondern
+teilweise um komplett Neue. Zus�tzlich werden noch ein paar neue Technologien eingef�hrt, die in
+einigen der Mechs verbaut sind. Abgeschlossen wird das Ganze von der Erkl�rung des WarChest-
+Systems.
+
+Den Abschluss des Starterbooks bildet wieder eine Kampagne, die mit beiden Einheiten gespielt
+werden kann. Je nachdem, welche Seite man ausw�hlt hat man unterschiedliche Ziele. Hier treten
+auch erstmals verschiedene Wetter- und Umweltmodifikationen auf, die im Tactical Operations
+enthalten sind.
+
+Mein Fazit zum neuen Starterbook? Ich pers�nlich liebe es. Ein Grund daf�r k�nnte sein, dass es
+Teile meiner beiden Lieblingsfraktionen enth�lt. So sehr ich WoB mag, so sehr freue ich mich, dass
+die Dragoner wieder da sind. Sowohl die Kurzgeschichten, als auch der Einheiten-Hintergrund (vor
+allem der Widows) haben mir Schauer den R�cken hinunter gejagt. Die Charakterportraits sind
+wieder alle gemalt, sehen aber teilweise wie Fotografiert aus. An diese Qualit�t von Artworks k�nnte
+
+                                                                                      23
+
+
+man sich echt gew�hnen. Alle anderen Bilder im Buch zeigen hervorragend bemalte Miniaturen, ein
+Schachzug, der dazu motiviert, sich zum einen selber hinzusetzen und zu malen und zum anderen
+Minis zu verwenden.
+Wie gut die Kampagne und die Sonderregeln sind muss sich noch zeigen, da wir bisher noch nicht
+dazugekommen sind, sie auszutesten. An dieser Stelle ist es wichtig zu erw�hnen, dass nicht
+zwingend mit dem Sonderequipment gespielt werden muss. Die meisten Mechs haben auch Record
+Sheets auf denen eine Variante des Mechs gedruckt ist und die keine speziellen Sachen enthalten.
+Wenn dem nicht so ist, ist so ein Record Sheet jedoch zumindest irgendwo leicht erh�ltlich.
+Catalyst scheint auch aus einigen Problemen mit dem letzten Starterbook gelernt zu haben; so hat
+man jetzt im Anhang an die Record Sheets noch Seiten mit den zusammengefassten Eigenheiten
+der Piloten geh�ngt. Viel praktischer finde ich pers�nlich aber das WarChest Campaign Record Sheet
+auf dem die verwendeten Sonderregeln des Tracks, die erreichten Ziele und alle anderen wichtigen
+Dinge notiert werden k�nnen. Das erleichtert die Zettelwirtschaft doch ungemein.
+Hat das Buch auch Schattenseiten? Ja, ein paar. So kommt vor allem beim Opacus Venatori der
+Eindruck auf, Precentor Berith w�rde die Welt alleine retten. Dies mag so sein, weil der Hintergrund
+der Einheit in der Form einer Autobiographie gehalten ist. Zudem m�gen einige Spieler �ber die
+Sonderregeln die Nase r�mpfen. Das gr��te Problem ist aber wieder, das man mindestens
+Kenntnisse in Schulenglisch braucht, um das Buch vollst�ndig genie�en zu k�nnen.
+Und was f�r ein Genuss es ist.
+Es bleibt mir nur, Capitain Stacy Church zu zitieren: ,,The Black Widows are back. "
+
+                                                                                      24
+
+
+                                              Anr�chte Con Bericht
+
+Zur Anr�chte? Soweit in den S�den? - Soweit im S�den ist das ja gar nicht.
+Freitagabend nach Buchholz zu Guyver, im Kreise der Familie gegrillt und am Samstag nach einem
+guten Fr�hst�ck aufgesessen. Fastjack auf dem Weg zur A-Bahn eingesammelt und schwups,
+zweieinhalb Stunden sp�ter waren wir dann in Anr�chte.
+Eine nette kleine Stadt und ein wirklich sch�nes Haus f�r die Veranstaltung. Ich muss sagen, dass
+ich selten so nett auf einer Con empfangen wurde. Man f�hlte sich sehr willkommen und heimisch.
+Einfach herrlich.
+
+Von den offiziellen Programmpunkten habe ich pers�nlich nicht viel mitbekommen, da wir Fusiliere
+uns in mehrere Chapterfights gest�rzt haben.
+Am Samstag hatten wir das Hin- und R�ckspiel gegen die 36. Dieron Regulars. Ein Sieg und eine
+Niederlage waren f�r uns drin. Es hat tierisch Spa� gemacht mit diesen erfahrenen Herren, die sich
+nach f�nf Jahren wieder zum Battletech zusammengesetzt haben, um zu spielen.
+Am Sonntagmorgen, wurde ich dann zu ganz unheiliger Zeit zu einem weiteren Chapterfight
+gen�tigt. Von einer Bande Piraten. Das Gefecht begann mit nur jeweils einem Spieler pro Seite.
+Nach und nach tauchten aber immer mehr Verst�rkungen auf. So bis halb Elf waren dann auf
+beiden Seiten alle Wach.
+Man hat uns geh�rig den Hintern versohlt, aber der Fight war trotzdem erstklassig.
+
+Zur Veranstaltung selbst sei ferner gesagt:
+Die K�che war ausgezeichnet und sehr preiswert. Daf�r zwei Daumen hoch.
+Es wurde eine Tombola angeboten, deren zweihundert Lose ratz-fatz ausverkauft waren. Jedes Los
+gewann. Als Trostpreise waren Luftballons und Traubenzuckerlollies zu haben. Der Hauptpreis war
+ein Gutschein bei einem RPG und Scifi-Gesch�ft, welches dort auch einen riesigen Verkaufsstand vor
+Ort hatte.
+Am Samstag veranstalteten die G�nzburg Igels ein Szenario auf einer Warhamer 3D-Karte, genannt
+Operation Ice Eagle. Den Farben der Miniaturen nach zu urteilen, irgendwelche Davion Guards
+gegen Word of Blake. Daf�r wurden eigens Mechs bemalt und Datenb�gen angefertigt. Beides in
+au�erordentlicher Qualit�t.
+
+Abends veranstaltete die Mechforce, welche durch die �blichen Verd�chtigen vertreten wurde, ein
+Turnier.
+Nachts wurde die K�che nebenbei zur Bar, wo man sich Cocktails w�rfeln konnte. Man zahlte drei
+Euro und w�rfelte dreimal mit einem W-20. Diese Bestandteile kamen dann in den Shaker und
+wurden mit Milch oder Saft aufgef�llt. Eine exzellente Idee.
+
+Mein Fazit von Anr�chte:
+Gute K�che, gutes Programm, nette Leute: eine gute CON.
+Ich komme wieder.
+
+                                                                                      25
+
+
+                        Chili Con Carne - Con Bericht
+                           M�lsheim 01.05.08 - 04.05.08
+
+                                                                               Mit dem ''Chili Con Carne'' 2008 richtete die
+                                                                               Heavy Arms Cavalry (HAC) vom 01.05.08 bis
+                                                                               zum 04.05.08 in M�lsheim (Rheinhessen) zum
+                                                                               insgesamt ersten Mal einen offiziellen Battletech
+                                                                               Con aus. Austragungsort war die Eintrachthalle
+                                                                               in M�lsheim. Eigentlich handelt es sich bei
+                                                                               dieser zwar um eine Sporthalle - da sie dar�ber
+                                                                               hinaus aber auch f�r verschiedene
+                                                                               Vereinsaktivit�ten genutzt wird, erf�llte sie die
+                                                                               wesentlichen Anforderungen als Con-Location.
+                                                                               So bot sie gen�gend Platz f�r die Austragung
+                                                                               der Gefechte, verf�gte �ber eine komplett
+                                                                               eingerichtete K�che, Duschen mit warmem
+                                                                               Wasser (nachdem man sich mit dem Boiler
+                                                                               arrangiert hatte) und einen f�rs Spielen im
+                                                                               Freien herrichtbaren Vorplatz. Lediglich
+                                                                               luxuri�se Schlafm�glichkeiten in Form von
+Betten oder �hnlichem waren nicht vorhanden. Hier war die Kreativit�t der Teilnehmer gefragt. Da
+diese jedoch dar�ber informiert worden waren, hatte man sich entsprechend gut auf diese
+Umst�nde eingestellt. Die Versorgung der G�ste �bernahm contypisch das veranstaltende Chapter.
+Ein reichhaltiges Fr�hst�ck und eine �ppige Hauptmahlzeit wurden t�glich bereitgestellt. Gek�hlte
+Getr�nke und Snacks konnten zum Unkostenpreis + 5 Cent erworben werden.
+
+Insgesamt nahm eine �berschaubare Anzahl von etwa 20
+
+Spielern an der Con teil. Vertreten waren neben den
+
+Veranstaltern Kader der Griffins, der Kalifengarde, sowie einige
+
+Freelancer. Hauptevent des Chili Con Carne war das Szenario
+
+,,Die Schlacht von Cartago". Conteilnehmer hatten sich vor
+
+Beginn der Kampfhandlungen einer der Parteien angeschlossen
+
+- entweder dem Aggressor Haus Kurita oder den Verteidigern
+
+der Grenzwelt, der Draconis March Militia des Hauses Davion,
+
+die im Verlauf des Szenarios durch Truppenteile der HAC
+
+verst�rkt wurde. Somit bot sich Spielern die einmalige
+
+Gelegenheit Truppen der HAC aus der Zeitschiene 3039 zu
+
+befehlen bzw. zu vernichten - von beidem wurde im Verlauf
+
+des Szenarios nat�rlich viel Gebrauch gemacht.
+
+Nachdem zu Beginn der Kampfhandlungen die Panzereinheiten
+
+der Miliz von den schweren Mechverb�nden Kuritas fast
+
+vollst�ndig aufgerieben worden waren, wendete sich mit der
+
+Landung der S�ldner das Schlachtgeschick. So starben in
+
+manchen Gefechten die mit Munition �berladenen Kurita Mechs
+
+gleich reihenweise den Tod durch gezielte Treffer in die
+
+Munitionszeilen. In anderen wurden die durch vorangegangene
+
+Kampfhandlungen schwer angeschlagenen oder unzureichend
+
+reparierten Maschinen der Aggressoren durch die
+
+Einheitenverb�nde  der  Verteidiger             konventionell
+
+niedergerungen. Nicht zuletzt wurde eine nicht unbetr�chtliche
+
+Zahl an Kurita Mechs im vernichtenden Feuer eines Union-
+
+Class Landungsschiffs eingeschmolzen, welches - h�tten die Spieler Kuritas an dieser Stelle nicht
+
+massiv Pech gehabt (eine fabrikneue Banshee fiel z.B. nach 20+ Punkten kritisch auf ihre AK5
+
+Munition) - sicherlich zerst�rt worden w�re. So aber wurde der Angriff Kuritas auf Cartago von den
+
+                                                                                                                                  26
+
+
+Verteidigern abgeweht. Die Verteidiger Cartagos Davion und HAC gewannen das Szenario recht
+souver�n nach Punkten.
+
+Das Szenario an sich war mit viel Liebe zum Detail ausgearbeitet. So wurde eigens der ,,Guide to
+Cartago" erstellt, eine Art Hintergrundband zum Planeten Cartago, der sich mit Geographie,
+Geschichte und Machtverh�ltnissen des Planeten besch�ftigt. Dar�ber hinaus wurde auch ein
+eigenes, etwa 40 Seiten starkes Regelwerk erstellt und allen Conteilnehmern verf�gbar gemacht.
+Eine Neuheit stellte die f�r die Durchf�hrung der Gro�z�ge verwendete ,,Gro�karte" dar. Hier hatte
+man sich von der zweidimensionalen Projektion entfernt und stattdessen mit Hilfe eines runden
+IKEA Lampenschirms, reichlich Pappmach� und Farbe ein dreidimensionales Modell von Cartago
+erstellt, das auf H�he der Schiedsrichterloge in der Halle aufgeh�ngt worden war.
+Insgesamt wurde das Gro�szenario seitens der Teilnehmer recht positiv aufgenommen.
+
+                                                                               Lediglich am zweiten Tag stockte der
+                                                                               Spielbetrieb aufgrund des Mangels an
+                                                                               ge�ffneten Gefechten. Jedoch bot sich so auch
+                                                                               Gelegenheit Chapterfights durchzuf�hren,
+                                                                               Brettspiele wie Starcraft, Robo Rally oder Junta
+                                                                               zu spielen, gemeinschaftlich zu bl�deln, oder
+                                                                               tiefsinnige Unterhaltungen zu f�hren.
+
+                                                                               Alles in Allem hat der Chili Con Carne sehr viel
+                                                                               Spa� bereitet. Dazu trug ma�geblich das gute
+                                                                               Miteinander der Teilnehmer bei. Auch wenn
+                                                                               Kuritisten und Davions eigentlich gegeneinander
+                                                                               spielten, so spielten sie doch viel eher
+                                                                               miteinander. Regelfragen wurden in aller Ruhe
+                                                                               und Sachlichkeit gekl�rt. Und wenn mal ein paar
+                                                                               Medlaser mehr geschossen wurden als
+                                                                               angek�ndigt hat sich auch keiner daran
+aufgehangen (selbst wenn daraus ein Vorteil entstand). Nicht zuletzt trug auch das Conumfeld zum
+angenehmen Verlauf der Con bei.
+Die M�lsheimer B�rger zeigten sich sehr freundlich und waren durchaus neugierig was da in ihrer
+Halle abging. Der B�rgermeister war bei Fragen stets ansprechbar und konnte in vielen Belangen
+weiterhelfen. Sogar das Wetter spielte mit: Bei weitgehend ungetr�btem Sonnenschein und 20�C+
+konnte man bereits problemlos im Freien spielen oder auf dem Gr�nbereich um die Halle abh�ngen.
+Einige unvorsichtige Teilnehmer zogen sich dabei sogar einen deftigen Sonnenbrand zu. Sicherlich
+hat sich jedoch keiner lange daran gest�rt. Und vielleicht freuen sich bereits einige aufs n�chste
+Jahr, auf die zweite Chili Con Carne.
+
+                                                                                     27
+
+
+                                                    Nordcon 2008
+
+                                            Hamburg, 13.06. - 15.06.2008
+
+Die alt eingesessene NordCon in der Hansestadt Hamburg ist eine der gr��ten deutschen Cons und
+seit Langem ein Pflichttermin f�r nah am Wasser gebaute RPG und Tabletop-Fans. Dieses Jahr fand
+die 12. Auflage der Con erstmalig in neuer Lokation statt, der Pachthofschule im Stadtteil Horn. Im
+Vorfeld war eine ganze Weile unklar, ob die Con �berhaupt stattfinden k�nnen w�rde, dann gab es
+ein paar b�se Worte im NC Forum wegen einer kurzfristigen �nderung der Hausordnung (Stichwort
+Alkohol auf dem Gel�nde) und am Ende eine super Con. Die Hoffnung, dass es dieses Mal mehr
+Parkpl�tze geben w�rde, wurde zwar entt�uscht, daf�r war die Erreichbarkeit mit der U-Bahn
+ausgezeichnet (200 m Fu�weg incl. Beschilderung) und auch sonst fand der neue Ort zwar ein
+geteiltes aber doch �berwiegend positives Echo.
+
+Der Vorteil einer Schule sind nat�rlich die in gro�er Zahl zur Verf�gung stehenden R�ume, was viel
+Ruhe zum Spielen bietet. Zentral im Treppenhaus waren die Stellw�nde mit den Spielrunden und
+sonstigen Ank�ndigungen untergebracht. Meiner Meinung nach eine deutliche Verbesserung zu dem
+etwas abseits gelegenen Standort der alten Lokation. Drau�en auf dem Schulhof war das
+Versorgungszelt untergebracht. Der Sportplatz wurde zur LARP-Wiese mit der bekannten Mischung
+aus Camps, Kampf- und Spielfl�chen und thematisch passenden H�ndlern. Insgesamt wie die Jahre
+zuvor eine sch�ne Abwechslung. In der Turnhalle konnte man sein Nachtlager aufschlagen, gute
+Standard-Con-Unterbringung also. Auf den G�ngen im Hauptgeb�ude hatten zahlreiche weitere
+H�ndler Platz gefunden, so dass kaum ein Weg im Geb�ude langweilig wurde. Leider f�hrte dies bei
+starkem Andrang zum einen oder anderen Stau, was aber nicht �berm��ig negativ auffiel. �beraus
+positiv hingegen war die ungemeine Breite des Angebots, sowohl bei den H�ndlern als auch bei den
+Spielen. Ob Karten-, Brett-, Tabletop- oder Rollenspiel, es wimmelte von Neuheiten, Klassikern und
+tot geglaubten.
+
+Aprospros Tot geglaubte. Die meisten Mini-Schieber dr�ckten sich mit den bekannten Spielen in der
+Aula des Hauptgeb�udes herum. Doch dann gab es da noch ein kleines Battletech'sches Dorf, dass
+sich nicht nur kr�ftig gegen die zahlenm��ige �bermacht der "hexfreien" Systeme wehrte, sondern
+dabei durchaus einige Underdog-Punkte sammeln konnte. Die beiden anwesenden Gruppen,
+Mechforce Germany und 5te Syrtis Fusiliere, hatten einiges an Personal mobilisiert und in zwei
+gegen�ber liegenden R�umen ein ordentliches Programm auf die Beine gestellt. So spielte die
+Mechforce mehrere Szenarien und machte auch die Nacht zum Spieltag. Im Raum der Fusiliere
+gegen�ber hatte man zuerst zwei, am Ende drei 3D-Gel�nde aufgebaut und verdampfte sich in
+mehreren Free for All Turnieren die Panzerung. Besonders gelohnt haben sich aus Fusiliers-Sicht die
+Anf�ngerrunden und das Turnier mit den Starter-Rules aus der neuen Grundbox, konnte so doch
+einigen Neulingen das Spiel n�her gebracht werden.
+
+Trotz der erfreulich hohen Anzahl Interessierter, die zum Quatschen vorbei schauten oder
+eine Anf�ngerrunde mitspielten, h�tten alle Szenarien und Turniere noch einige
+MitspielerInnen mehr vertragen. Also an dieser Stelle der offizielle Aufruf des offiziellen
+Newsletters: Die Hintern raus aus den heimatlich BT-Kellern und hin zu den Cons. Da geht
+was f�r CBT!
+
+                                                                                      28
+
+
+                                            Painter Con III Bericht
+
+                                          Langenfeld, 28.06. - 29.06.2008
+
+Painter Con III - klein aber fein
+
+Zum bereits dritten Mal fand die Painter & Tabletop Convention am 28. und 29. 6. In Langenfeld
+statt, ausgerichtet von der German Camo Specs. Von anderen gro�en Treffen unterscheidet sich die
+Painter Con vor allem durch zwei Punkte: sie spricht keine Rollenspieler an und sie zielt auf die
+Maler und Miniaturenspezialisten ab. Diese Pr�misse sorgt zwar daf�r, dass man bei weitem nicht
+das Umfeld wie auf einer anderen Conventions hat (vor allem nicht deren Gedr�nge), daf�r sind
+diejenigen, die da sind, auch speziell wegen der angebotenen Themenbereiche gekommen.
+
+                                                                              Eigentlich begann die Painter Con schon am
+                                                                              sp�ten Freitagabend (wer es schon so fr�h zum
+                                                                              Veranstaltungsgel�nde schaffte) direkt nach
+                                                                              dem Aufbau der verschiedenen Sets. Vorbereitet
+                                                                              wurden f�r die Con sowohl mehrere Tische, an
+                                                                              denen sich sp�ter die Painter ausbreiten
+                                                                              konnten (gegen Farbunf�lle gesicherte
+                                                                              Arbeitspl�tze und Stromanschl�sse, soweit diese
+                                                                              ben�tigt wurden, z.B. f�r Tageslichtlampen), als
+                                                                              auch weitere Tische f�r Karten bzw. zwei gro�e
+                                                                              Gel�nde f�rsp�tere Szenarios.
+                                                                              Eines dieser Gel�nde war dabei weniger f�r die
+                                                                              prim�r dem Battletech verbundenen Spieler
+                                                                              gedacht als vielmehr f�r das zunehmend
+                                                                              Interesse auf sich ziehende Flames of War (ein
+weiteres Tabletop mit Blick auf Gefechte im Zweiten Weltkrieg). Das erste Gefecht der Con wurde
+daher nicht um eine virtuelle Battletechrealit�t ausgetragen, sondern um eine Fluss�berquerung
+deutscher Truppen, die von Briten unterbunden wurde. Insgesamt erm�glichte die Painter Con mit
+diesem Spiel einen Einblick in dieses System, das auf anderen Conventions bisher eher
+stiefm�tterlich behandelt wurde.
+Das andere Gel�nde war das nun abermals erweiterte Hexfeldgel�nde Jokers, das sich �ber mehr
+als vier Hexfeldkarten im BT-Ma�stab erstreckt und dank seiner modularen Bauart auch im
+n�chsten Jahr wieder eine Herausforderung sein wird. Die Herausforderung, die es in diesem Jahr
+bot, sorgte in jedem Fall daf�r, dass die aktiv beteiligten Spieler bis tief in die
+Nacht besch�ftigt waren.
+
+Der eigentliche Tag war jedoch der Samstag, an dem gleich mehrere Topereignisse stattfanden. Die
+Anreise der einzelnen Interessenten und Maler geh�rte zwar nicht unbedingt dazu, sorgte aber
+daf�r, dass es unter den meist bekannten Gesichtern ein gro�es Hallo gab. Wer nicht bekannt war,
+wurde dennoch gerne und schnell aufgenommen. Durch die Gruppensitzordnung an den Tischen
+kamen auch die Painter schnell zusammen und konnten sich hier rege �ber Detailfragen und -
+l�sungen austauschen, zus�tzlich zu verschiedenen Workshops, die im weiteren Verlauf angeboten
+wurden. Genyosha zeigte sich w�hrend des gesamten Samstags als Meister der Bohrmaschine und
+stiftete mindestens ein Dutzend Zinnminiaturen so, dass die wohl f�r die Ewigkeit halten werden.
+
+Wer zudem noch Material ben�tigte, konnte es sich an diesem Tag an einem Stand vom Drachental
+Shop beschaffen, der zudem einer der F�rderer dieses Festivals war.
+Einer der ersten H�hepunkte des Tages war die Tombola, die dieses Jahr das erste Mal stattfand.
+Womit anscheinend nicht gerechnet wurde, war der enorme Andrang angesichts der Preise, die es
+zu ergattern galt (unter anderem eine meisterlich bemalte Miniatur von Gunji no Kanrei, ein
+Feldherr Miniaturenkoffer oder andere f�r Painter relevante Ausr�stung, die von Fantasy Inn gestellt
+wurde). Die Lose waren jedenfalls hei� begehrt und in wenigen Minuten ausverkauft.
+
+                                                                                      29
+
+
+Etwas anderes, was sich gut verkaufte, war die Promomini von Iron Wind Metals, die sie speziell f�r
+diese Con mit besonderer Verpackung in einer St�ckzahl von gerade mal 65 St�ck geliefert hatten
+und die anderweitig nur sehr schwer zu erhalten sein wird.
+
+Zumindest was Spiele anging verlief der Samstag ansonsten etwas ruhiger, da man sich nicht mit
+dem Hauptereignis am Abend in die Quere kommen wollte. Vereinzelte Gefechte wie der
+Kampf Mikes in einem Marodeur II gegen einen Thor Prime von StarCmdr. blieben eher die
+Ausnahme (StarCmdr konnte den Kampf schlie�lich f�r sich entscheiden).
+Ein Hauptereignis im etwas anderen Sinne war das Grillen am Samstagabend, das an sich schon
+eine Feier war. Auch wenn es nur ein Ausschnitt aus der ansonsten ebenfalls hervorragenden
+Gastronomie dieser Con sein konnte. Speziell wer andere Converpflegung gewohnt war, konnte sich
+hierbei positiv �berraschen lassen (und zwar im besten Sinne). Anzumerken ist au�erdem, dass es
+nicht nur dieses abendliche Grillen gab, sondern eine Vollverpflegung �ber beide Con-Tage. Nach
+dem reichhaltigen Abendessen (wer es trotz Nachschlag geschafft hat, hungrig an den Spieltisch
+zur�ckzukehren, war selber Schuld...) ging es ans spielerische Gro�ereignis dieses Festivals: das
+gro�e Szenario auf dem 3D-Gel�nde.
+Dank einer Vorabgeschichte, die vom mittlerweile gut eingef�hrten Autor Arous Brocken
+beigesteuert wurde, handelte es sich dabei nicht nur um einen simplen Kampf, bei dem sich zwei
+Parteien gegenseitig die K�pfe einschlagen, sondern um ein Gefecht mit deutlich mehr Tiefgang.
+Die Gray Death Legion sollte im Rahmen dieses Einsatzes den Raumhafen auf Altais besetzen, der
+seinerseits vom 1. Geisterregiment des Drakoniskombinats gehalten wurde. Das
+Szenario spielte dabei 3039, so dass erstmals auch mit experimenteller (weil gerade erst
+wiederentdeckter) Bewaffnung gespielt wurde. Die �berraschung war jedenfalls auf beiden Seiten
+sicher.
+
+Das eigentliche Szenario wurde dann von einer                                      seinen  Spa�
+ungew�hnlich verhalten agierenden GDL
+dominiert, die - anders als erwartet - nicht
+nach vorne st�rmte um sich in direkte Gefechte
+mit den Geistern einzulassen. Die Drakonier
+konnten ihrerseits dieses Z�gern zu ihren
+Gunsten ausnutzen und sich in ihren
+Verteidigungsstellung verbissen halten und den
+weiteren Vormarsch noch weiter l�hmen.
+Nachdem esihnen nach z�hem Ringen auch
+noch gelungen war, den Kommandanten der
+Legion in einer der letzten Runden zu
+eliminieren, war klar, dass an ihrem Sieg nicht
+mehr
+zu r�tteln war. Selbst wenn das nicht im Sinne
+aller anwesenden Spieler gewesen sein d�rfte
+(vor allem nicht in derer, deren Maschinen abgeschossen wurden), hatte doch jeder
+am Einsatz und an der Aktion auf dem gro�en Gel�nde, das f�r ihn aufgebaut wurde.
+
+Ein anderer Spa�, war es danach (es war mittlerweile tief in der Nacht) im Schlafkeller seine Ruhe
+zu finden. Ohropax oder andere Geh�rschutzmittel h�tten jedenfalls in dieser Nacht rei�enden
+Absatz finden k�nnen. Wer genau es war, der hier die Meisterschaft im Urwaldvernichten gewonnen
+hat, konnte nicht eindeutig gekl�rt werden, aber ich w�nsche ihm immer noch eine erholsame
+Nacht, die er uns geraubt hat...
+
+Der Sonntag bot dann noch einmal verschiedene Ereignisse. Das erste, das an diesem Tag
+stattfand, geh�rte wohl eher zur Abteilung Comedy. Einer unserer Helden (Namen werden nicht
+genannt...), der es vorgezogen hatte im Auto zu �bernachten, hatte es am Morgen danach fertig
+
+                                                                                      30
+
+
+gebracht, seinen Schl�ssel im Wagen liegen zu lassen. Der Versuch, das Auto in bester
+Diebesmanier (aber ohne deren Kenntnisse) zu �ffnen, geriet zu einem eher unfreiwillig komischen
+Ereignis. Es zeigt zumindest, dass die allgemeine Sicherheit besser war, als die Einbruchskenntnisse
+und F�higkeiten der anwesenden Besucher.
+Ein weiteres Ereignis am Morgen war einer der angebotenen Workshops, bei dm es um die effektive
+Umsetzung eines Camoflagueschemas ging. Dieser Workshop wurde intensiv angenommen.
+Andere Workshops wurden ebenfalls angeboten, wurden aber eher auf Basis direkter Erfahrungen
+ausgef�hrt (so dass sie in den meisten F�llen gar nicht als solche wahrgenommen wurden).
+Ebenfalls weit im Vorfeld angek�ndigt worden war ein weiteres Gefecht. Floh wollte unbedingt seine
+neuen, selbst erstellten Karten ausprobieren. Von sich und seinen Karten �berzeugt, forderte er
+dazu Sunny heraus. Hinzu kam die Vermutung, dass man mit schweren und Sturmmechs der
+Inneren Sph�re auch einem Sturmlauf leichter und bestenfalls mittlerer Clanmechs aufhalten
+k�nne. Es lief darauf hinaus, dass sich beide Seiten auf eine Lanze bzw. einen Stern Maschinen
+einigten und es Sunnys einzige Aufgabe war, die Karten auf der Heimatseite der Verteidiger zu
+verlassen.
+Angesichts von reichlich Wald und schussbahnbehindernden Objekten zeigte es sich auch sehr
+schnell und deutlich, dass Campen nicht immer die ideale L�sung ist. Ausgenommen einen Jenner
+IIc, dem ein gl�cklicher Gausstreffer gleich das ganze Bein amputierte, konnten die schweren
+Brocken nichts gegen die sie �berrennenden Clanner ausrichten. Auch wenn das Gefecht damit ein
+wenig einseitig verlaufen ist, d�rfte es f�r Floh eine lehrreiche Erfahrung gewesen sein.
+
+Das letzte gr��ere Ereignis dieser Con war dann der sogenannte Speed Painter Contest, ein
+Wettbewerb, bei dem es darum ging, eine vorgegebene Miniatur innerhalb von einer Stunde so
+perfekt wie m�glich zu bemalen. Ausgesucht wurde der Firestarter Mech, der fertig gebased und
+bereits grundiert den Teilnehmer dieses Wettbewerbs zur Verf�gung gestellt wurde.
+Was in dieser Stunde erreicht wurde, hing wohl von einigen Punkten wie Erfahrung und K�nnen ab,
+zeigte aber in jedem Fall beachtliche Resultate - und wer nicht fertig geworden war, hat zu Hause
+immerhin was zum Weiterarbeiten gefunden.
+Mit dem Ende dieses Wettbewerbs klang auch die Painter & Tabletop Con dieses Jahres aus und es
+erscheint zumindest bei den Anwesenden als gesichert, dass sie bei dieser Qualit�t und Vielfalt auch
+im n�chsten Jahr wieder erscheinen werden. Wo und wann diese stattfinden wird, ist jedoch noch
+nicht gesichert. Gesichert scheint nur, dass sie ebenfalls gut besucht sein wird - trotz ihrer geringen
+Gr��e.
+
+Bedanken m�chte ich mich im Rahmen der Veranstalter auch bei den Sponsoren dieser
+
+Convention:  Iron  Wind  Metals:  www.ironwindmetals.com,  Drachental:
+
+www.drachental.com, Dragonlordgames: www.dragonlordgames.de, Dragon Colour:
+
+www.dragoncolour.de, Fantasyladen.de: www.fantasyladen.de, Troll- Factory:
+
+www.trollfactory.de, Ziterdes: www.ziterdes.de, Vallejo (Fantasy-In): www.fantasy-
+
+in.de, und Heavy Metal Software: www.heavymetalpro.com
+
+                                                                                                         31
+
+
+Friss und Spiel 2008 - Wrapcon -
+        N�rnberg 18.04.08 - 20.04.08
+
+Die Friss und Spiel 2008 stand unter dem Motto ,,WrapCon". F�r alle, die noch nie auf einer Friss
+und Spiel waren: F�r einen ,,Flatrate-Tarif" gibt es als einzige Hauptverk�stigung ein bestimmtes
+Gericht, das der jeweiligen Con ihren Namen verleiht... dieses daf�r aber st�ndig und mit der
+ewigen Herausforderung der Orga ,,uns doch endlich leer zu fressen!".
+Die Con fand dieses Jahr in einem Jugendclub in N�rnberg statt, was ausreichend Platz und den
+Vorteil bot, dass auch ein paar ,,j�ngere Semester" Battletech - und eher ungew�hnliche Brettspiele
+- zu Gesicht bekamen und vielleicht Interesse geweckt wurde.
+
+                                           Der Freitagabend begann recht gem�tlich.
+
+                                           Nachdem Ratze von den Griffins, als
+
+                                           letztj�hriger Sieger, den Er�ffnungs-Wrap in
+
+                                           den H�nden hielt, d�rfte auch der Rest der
+
+                                           Anwesenden mit dem Fressen
+
+                                           beginnen. Als Belag stand dabei Salat, Tomate,
+
+                                           Mais, noch einiges mehr Gem�se, verschiedene
+
+                                           So�en, Fleisch und Bananen zur Verf�gung.
+
+                                           Fleisch und Wraps wurden dabei in Beh�ltern
+
+                                           warm
+
+                                           gehalten,  um  eine         st�ndige
+
+                                           Nahrungsversorgung aufrecht zu erhalten (die
+
+                                           Wraps lagen zus�tzlich auf einem gespannten
+
+                                           Handtuch unter dem ein Wasserbad
+
+                                           eingelassen war, damit sie sch�n feucht
+
+                                           blieben).
+
+                                           Nachdem die ersten Wraps verzehrt waren
+
+begannen die Vorbereitungen f�r Battletech und alles was man noch so spielen kann. Die
+
+mitgebrachte 3D-Karte wurde auf dem Billardtisch aufgebaut, die Brettspiele gestapelt und der
+
+Laptop ans Internet angeschlossen, damit auch Lordprotector- und Batchallspiele gewertet werden
+
+und die Vergesslichen an ihre Aufstellungen kommen konnten. Auch die ersten Rollenspielrunden
+
+begannen w�hrenddessen Form an zu nehmen.
+
+Nachdem die ersten Vorbereitungen abgeschlossen waren, wurde dem Conausrichter Luigi noch zu
+seinem Geburtstag am vorherigen Wochenende gratuliert und ein paar nachtr�gliche Geschenke
+�berreicht. Danach kam es zu ersten Begegnungen auf den Schlachtfeldern.
+W�hrend sich auf der 3D-Karte mit der Zeit immer mehr Leute f�r ein kleines Free-For-All
+einfanden wurden an anderen Ecken ,,normalere" Schlachten gef�hrt; Battletech im Hauptraum,
+Cyberpunk- und Star Wars-Rollenspiel im Nebenraum und Keller und Wrapfressen eigentlich
+�berall.
+
+Mit den ersten M�digkeitserscheinungen wurde sich dann zur gem�tlichen Runde auf den
+verschiedenen Sofas, Sesseln und St�hlen eingefunden, die der Jugendclub zu bieten hatte, um
+�ber Gott und die Welt zu diskutieren, Bl�dsinn zu treiben oder einfach nur noch mehr Wraps zu
+essen. Wer zu m�de wurde zog sich zu den Schlafpl�tzen im Keller zur�ck.
+
+Der Samstag begann dann mit - wer h�tte das nur erwartet? -Fr�hst�ckswraps! Bis auf den Namen
+und den verst�rkten Einsatz von Spr�hsahne, Nutella, Honig und Kokusraspeln unterschieden diese
+sich nur geringf�gig von normalen Wraps. Um die M�digkeit zu vertreiben wurde Kaffee und Tee
+getrunken und der Kreislauf am Kickertisch in Schwung gebracht. Danach begab sich so langsam
+jeder wieder an seine Spiele.
+
+                                                                                                     32
+
+
+Battletech oder Rollenspiel war hierbei auch weiterhin beides vertreten. Einf�hrungsrunden wurden
+sogar am Samstag gegeben (hatte sich vielleicht einer der Jugendclubg�ste vom Freitag wieder
+eingefunden?). Ihr Ausgang ist mir jedoch unbekannt, zu dem Zeitpunkt war ich grade selbst in ein
+Spiel vertieft.
+Und auch am Samstag fanden sich wieder eine Menge Leute an der 3D-Karte ein, die, neben dem
+Wrap-Tisch und der Toilette, wohl der meistbesuchte Ort der Con war.
+Mir fortschreitender Stunde stieg dann auch wieder der Anteil ,,alternativer" Spielereien wie
+gemeinsame FRAG-Runden, dramatische Shot-Outs bei Cash 'n Guns oder dem Dritten Waldkrieg
+bei Igelz.
+Am Sonntag fand man sich dann beim
+Fr�hst�ck zum gemeinsamen Shaun-das-Schaf-
+Gucken ein und fachsimpelte �ber die
+Notwendigkeit mehrerer Sprecher f�r diese
+Serie. Vereinzelt wurden danach noch ein paar
+Spiele gespielt, jedoch weniger als an den
+vorangegangenen Tagen, da es bereits zu
+allgemeiner Aufbruchs- und Aufr�umstimmung
+kam.
+Es wurden 280 best�tigte Wraps verzehrt,
+jedoch kann von eher 300 ausgegangen
+werden, da nicht jeder seine Wraps
+gewissenhaft auf der Strichliste notiert hatte.
+Als Sieger konnte sich Bj�rn, mit stolzen 27
+Wraps behaupten.
+
+                                                                                     33
+
+
+    RPC - Con Bericht
+M�nster 26.04.08 - 27.04.08
+
+Die RPC als Convention zu bezeichnen, erfasst
+
+die Veranstaltung nur unvollst�ndig. Sie ist am
+
+besten irgendwo zwischen Markt, Messe, Con
+
+und Wahnsinn einzuordnen. In drei Hallen, zwei
+
+Foyers und auf dem Au�engel�nde tummeln sich
+
+Verlage, Gesch�fte und andere Firmen genau so
+
+zahlreich wie Vereine, private Gruppen und
+
+nat�rlich die einfachen Besucher.
+
+Genau dieses breite und, zugegebenerma�en,
+
+streckenweise sehr gesch�ftsorientierte Konzept
+
+unterscheidet die RPC von anderen deutschen
+
+Cons. Ebenso, dass nicht alle Bereiche
+
+durchgehend ge�ffnet waren und es von
+
+Veranstalterseite                  keine
+
+�bernachtungsm�glichkeiten f�r Besucher gab.
+
+Andererseits ist der Spagat zwischen Genres und Plattformen meiner Meinung nach praktisch
+durchweg gelungen und so konnte man an diesen zwei Tagen die M�nsterlandhalle durchaus als
+"Hauptquartier des Nerd-Tums" bezeichnen. Ob man sich seinen Rollenspielcharakter auf die eine
+oder andere Art zeichnen lassen, sich die neusten Onlinezockereien von ihren Entwicklern erkl�ren
+oder im Chor wahlweise "ich will Magie" oder "die Jugger kommen" br�llen wollte, es gab die
+Chance. Ebenso nat�rlich Workshops und Vortr�ge, Produktpr�sentationen und News aus allen
+Ecken und einen ansehnlich gro�en Mittelaltermarkt auf dem Au�engel�nde. Livemusik, Give-Aways
+und andere Promo-Aktionen rundeten die Angebotspalette ab.
+
+Falls man zu all dem keine Lust hatte,
+konnte man auch stundenlang die
+qualitativ wie quantitativ beeindruckenden
+Kost�me und Gewandungen betrachten,
+oder - in der Tat - in zwei Hallen selbst
+Rollenspiele, Karten, Brettspiele oder
+Tabletops spielen.Auch Battletech!
+Wir, die 5th Syrtis Fusiliers Baupioniere,
+waren mit knapp 4 qm 3D-Gel�nde
+anger�ckt und konnten uns achtbar im
+�berquellenden Angebot hervortun. Am
+Samstag hie� es "Free for all" im
+bekannten Deathmatch-Modus und am
+Sonntag "Capture the flag". Die kleine
+Anlehnung an g�ngige Computerspielmodi
+war angesichts der digitalen Nachbarn
+eine Halle weiter durchaus beabsichtigt
+und erfolgreich. So riss an beiden Tagen
+der Zustrom an Neu- und Wissbegierigen
+kaum ab. Wir konnten uns �ber Spielermangel wirklich nicht beklagen. Vor Allem freute uns der
+hohe Anteil von Neulingen und Wiedereinsteigern. (Newbie-Dialog: "Spiel doch mit." "Aber ich
+kenne das Spiel doch gar nicht." "Ich bis vor 'ner Stunde auch nicht.") Am Samstag tummelten sich
+bis zu zw�lf Spieler am Tisch, davon die H�lfte Neulinge. Anstrengend, aber gut.
+
+                                                                                                   34
+
+
+Leider waren wir scheinbar die Einzigen Battletech-Anbieter vor Ort. Bei einem Event dieser
+Reichweite (23 500 Besucher laut RPC-Homepage) mit anhaltendem Wachstum wirklich schade und
+meiner Meinung nach mit �nderungsbedarf verbunden.
+Fazit:
+Wer gerne mal ein St�ck aus seiner eigenen Nerd-Nische heraus kommt, und sich mit dem von
+anderen deutschen Cons doch stark unterschiedlichen Konzept abfinden mag, sollte sich die RPC im
+n�chsten Jahr auf jeden Fall g�nnen.
+
+                                                                                     35
+
+
+                                                   UniCon Bericht
+
+Auch dieses Jahr m�chte ich einen kleinen Einblick in eine der kleineren Cons in Norddeutschland
+geben: die UniCon in Kiel. Quasi meine Haus- und Hofcon, immerhin findet sie auf dem Gel�nde der
+Uni Kiel statt, wird die UniCon von den meisten Leuten erstmal mit dem Nordman�ver in
+Verbindung gebracht. Dabei handelt es sich um ein Warhammer 40K-Turnier, das traditionell an
+den beiden Tagen der Con ausgetragen wird. Vereinzelt sind auch andere Tabletops vertreten und
+es gibt sogar ein paar ganz unerschrockene Rollenspieler.
+
+Auch dieses Jahr war neben Warhammer ein vergleichbar breites Battletech-Angebot vertreten. So
+hatten die 5th Syrtis F�seliers einen Stand bei den H�ndlern aufgebaut, an dem Einf�hrungsrunden
+gespielt wurden und die neuesten BattleTech-B�cher zumindest als PDFs bestaunt werden konnten.
+Das lokale Chapter, die Eiserne Garde, bot im Eingangsbereich der Con einen wahren Szenario-
+Marathon an. Als ich Samstagabend zum Schlafen nach Hause wankte, spielten sie und als ich
+Sonntagmorgen wiederkam waren sie immer noch eisern dabei. Unterst�tzt wurden sie dabei von
+der MechForce Germany, die auch einen kleinen Stand aufgebaut hatte. In einem etwas
+abgelegenen Raum schlie�lich hatten die F�seliere noch ihre beiden 3D-Karten aufgefahren und
+pr�sentierten jeweils Samstag und Sonntag ein Turnier.
+Samstag wurde ein allgemeines Free-For-All Turnier mit 3039er und 3050 Update-Maschinen
+gespielt. Mitunter verbissen wurde um Absch�sse gek�mpft, bis am Ende ein Neueinsteiger als
+Sieger feststand. Die Verantwortlichen hatten zwar f�r die Nacht ein weiteres Turnier angek�ndigt,
+aber aufgrund von Spielermangel wurde beschlossen, ein Turnier zu streichen und am n�chsten Tag
+das dritte Turnier zu spielen.
+Was aber nun mit dem angefangenen Abend machen? Zum Gl�ck gibt es f�r solche F�lle immer ein
+paar treue Seelen, die sich bereiterkl�ren, eine Rollenspielrunde zu leiten. So zockten wir bis in den
+sp�ten Abend hinein und fielen dann alle in unsere Kojen.
+
+Am n�chsten Tag um 12:00 startete dann das DFA-Academy Fun-Tunier. Fun-Tunier? Ja, es wurden
+die PowerUp-Regeln aus dem diesj�hrigen Aprilscherz verwendet, einige der verr�ckteren TacOps-
+Regeln und vor allem eine Menge 3075er Mechs. Ein weiterer Unterschied war der Spielmodus. Es
+traten zwei Mannschaften gegeneinander an, die versuchen mussten, zwei Punkte auf der Karte
+gleichzeitig drei Runde zu halten. Ein sogenanntes Double Domination also. Wieder vergingen die
+Stunden mit Spa� wie im Fluge. Wer bisher noch nie aus Spa� mal so gespielt hat, sollte es auf
+jeden Fall einmal versuchen. Es gibt nichts Befriedigenderes als das Gesicht des Gegners, wenn
+man ihm erkl�rt, das unser 100 Tonnen Jupiter dank PowerUp jetzt f�r vier Runden unsichtbar
+ist :D.
+
+Alles in allem war die UniCon wieder nett, wenn man auch wieder gemerkt hat, das Battletech
+neben Warhammer eher eine Nische einnimmt. Das ist eine traurige Entwicklung und es bleibt
+abzuwarten, was im n�chsten Jahr geschehen wird.
+
+                                                                                     36
+
+
+Renegade Gambit
+   Kurzgeschichte
+
+Mit einem wohligen Seufzen pinkelte Nathaniel Quentin Drake seinen Namen in den staubigen
+Sand. Der Einfachheit halber blieb er bei seinem Nachnamen.
+Nachdem er zweimal abgesch�ttelt hatte schloss er den Hosenlatz und stieg wieder aufs Pferd.
+Als Drake wieder im Sattel sa�, schaltete er sein Funkger�t wieder ein.
+"Ich bring den Spinner um." knarrte Benjamin McGraws Stimme �ber den Kanal.
+Drake wusste, dass der Enforcerpilot ihn meinte und konnte sich ein Lachen nicht verkneifen. Das
+Lachen war laut genug, sein Kehlkopfmikrophon zu aktivieren.
+"Ja, ja, sehr witzig, ich bin Mechkrieger und jetzt sitze ich wegen Deiner Schnapsidee auf einem ...,
+einem Pferd und ich treibe Rindviecher."
+"Schnapsidee?" Drake sch�ttelte emp�rt den Kopf und trieb sein Pferd mit leichtem Schenkeldruck
+in die Rinderherde hinein. Muhend machten ihm die Longhorns Platz, w�hrend er zur Spitze des
+Trails ritt.
+ "Es ist die Kriegslist schlecht hin das Germanium mit dem Rindertrail an Barlows M�nnern vorbei
+zu schleusen, w�hrend diese unsere Mechs nicht aus den Augen lassen und sich vom letzten
+Scharm�tzel die Wunden lecken."
+"Und daf�r muss jetzt mein Hintern leiden, Boss?"
+"Du stellst dich aber auch an, Firecracker. Es gibt frische Luft und wir bewegen uns fort, wie echte
+M�nner es eben tun sollten." Mischte sich einer der anderen vier Reiter ein.
+"Das dir das gef�llt war mir klar, Bugiman. Du bist doch auf einem Pferd geboren worden. Ihr von
+Broken Wheele seid doch alle gleich."
+Diesmal lachten sowohl Drake als auch Bugiman.
+
+Der Trail bestand aus sechs Reitern, davon f�nf S�ldner von Drakes Renegades und einem
+einheimischen F�hrer, sowie dem Schiffskoch der Renegades, der den Versorgungswagen fuhr.
+Der Wagen war bis unter das Dach voll gestopft mit Germanium und bot nur noch wenig Platz f�r
+Vorr�te. So hatten sie einige kr�ftige Stiere mit Versorgungsg�tern beladen.
+"Bugiman," befahl Drake, "nimm den Leitstier an die Leine, wir wollen weiter."
+"Klar, Boss."
+Auf dem Wagen stimmte Andy Schl�ter ein Lied an. Laut und falsch wie immer.
+
+Zwei Tage und N�chte zog der Trail den Ciliak-River entlang, den gr��ten Fluss von Caphs
+Hauptkontinent Terra Caph.
+Mit einem Hubschrauber, Flugzeug oder gar einer Panzerkolonne w�ren sie schon l�ngst am lang
+ersehnten Ziel: dem Raumhafen von Frennec, einer gro�en Bergwerksiedlung im S�den Terra
+Caphs.
+Aber genauso gut h�tten sie mit Barlow auch einen Termin abstimmen k�nnen, wann und wo seine
+Milizen sie �berfallen sollten.
+Doch so sehr Drake bereit war sich f�r diese Idee selbst auf die Schultern zu klopfen, so konnte
+nichts verhindern, dass Lieutenant Murphy mit von der Partie war.
+Es war Mitte des dritten Tages als Drake durch sein Fernglas einen kleinen Konvoi von
+Milit�rfahrzeugen sichtete, der auf sie zuhielt.
+"Bandit an alle: Aufgewacht Gentlemen, wir bekommen Besuch." Drake angelte sein 75er
+Federated Armes Repetiergewehr aus dem Scabbart und stellte es mit dem Knauf auf den rechten
+Oberschenkel.
+"Sieht nach einer richtigen Bande von Halsabschneidern aus." bemerkte Firecracker. "Kaum zu
+glauben, dass dies mal zur Wiege unserer Zivilisation geh�rte."
+"Tja, die inneren Welten haben sich vom Amarisputsch nie mehr erholt und waren seit dem nur
+noch Grenzwelten." antwortete Bugiman.
+"Darum f�hlen der Cap und Du euch hier so wohl, wie zuhause f�r Euch was?" stichelte ein anderer
+Renegade.
+Firecracker lachte laut und geh�ssig �ber Funk.
+
+                                                                                                       37
+
+
+"Schnauze, alle samt." raunzte Dirk McIntosch, der Marauderpilot aus Drakes Befehlslanze.
+
+Sie brachten die Herde zum stehen und die Milizion�re bauten sich mit ihren zwei Jeeps und einem
+Truck vor ihnen auf.
+Die Truppe sah in der Tat aus wie eine Bande Strolche. Doch da die Renegades selbst keinen
+anderen Eindruck vermittelten, wollte Drake nicht vorschnell urteilen.
+Sowohl die TK-Sturmgewehre als auch das MG auf dem Truck machten einen guten Eindruck.
+Vielleicht sogar zu gut.
+Drake strich sich mit der linken �ber den Mund um sein Grinsen zu verstecken. Einige der Gewehre
+waren noch nie abgefeuert worden.
+"Sie sind also Drake." Ein Typ, der wohl als Offizier durchgehen konnte baute sich vor den
+versammelten Reitern auf. Rangabzeichen waren auf keiner Uniform erkennbar. Die sechs Reiter
+blickten sich gegenseitig an.
+Der Offizier deutete auf Drake und zog ein Blatt Papier aus der Hemdtasche: "Tun Sie nicht so, Lord
+Barlow hat Steckbriefe von Ihnen anfertigen lassen.Wer h�tte gedacht, dass wir bei einer
+Routinepatrolie auf jemanden treffen, der seiner Lordschaft zwanzigtausend Kopfgeld wert ist."
+Drake war kurz davor, mit dem Gewehr in der Rechten auf den Steckbrief zu zeigen, �berlegte es
+sich jedoch anders und deutete mit der Linken: "Das soll ich sein?"
+Frech wie Rotz trieb Bugiman sein Pferd an und riss dem Offizier den Steckbrief aus der Hand,
+wendete und verglich den Steckbrief mit Drake.
+"Das bist nicht Du, nicht h�sslich genug."
+"Sehen Sie Sir, dass ist alles nur ein Irrtum." sagte Drake.
+Der Offizier spuckte aus: "Sie sind sechs, wir sind drei�ig. Also legt eure Waffen ab und steigt von
+den G�ulen."
+"Sechs? Wir �h ... sind ..." Drake st�tzte sich in die Steigb�gel und blickte zum Proviantwagen. Andy
+hatte sich unter dem Wagen verkrochen und eine wei�e Fahne aufgesteckt. "sechs. Damit sind wir
+Euch leicht unterlegen."
+Ihm antwortete br�llendes Gel�chter vom LKW. Auch die vielen jungen Milizion�re waren auf
+einmal locker und entspannt.
+"Nun, dann sollten wir die Chancen mal ausgleichen." sprach Drake laut genug, um das
+Kehlkopfmikrophon zu aktivieren.
+
+Dies war der Augenblick, wo die H�lle losbrach. Bugimans abges�gte Schrotflinte donnerte los und
+zerfetzte den Milizion�r am MG auf dem Truck. Firecracker hatte seine Rorynex Maschinenpistole in
+Anschlag gebracht und feuerte in den Mopp, der versuchte vom Truck hinunter in Deckung zu
+kommen. Die schlecht gepanzerten Uniformen der Milizion�re hatten der Explosivmunition der
+Rorynex nichts entgegensetzen. Die Renegades spritzten nach ihrer ersten Salve auseinander. Das
+Gegenfeuer war ungezielt aber durch schiere Masse dennoch t�dlich. Firecracker riss sein Pferd
+herum, so dass dieses das Feuer abbekam, welches f�r ihn bestimmt war.
+Und trotz seiner Abneigung gegen Pferde riss er es wie ein Kavallerist des neunzehnten
+Jahrhunderts auf die Seite und nutzte das sterbende Pferd als Deckung.
+Gordon Chambers, der einheimische F�hrer, wurde von einer Garbe eines Schnellfeuergewehrs
+einfach aus dem Sattel gehoben.
+
+Nach dem ersten �berraschenden Angriff auf die Miliztruppen war deren �berlegenheit nur zu
+deutlich. Zumindest f�r wenige Sekunden., die wenigen Sekunden, die die beiden leichten
+Battlemechs der Renegades brauchten um den Ciliak-River zu entsteigen.
+Die beiden Mechkrieger, Alexej Tereschkow in seinem Firestarter und Glen Foster in seiner Valkyrie,
+hatten den Trail die ganze Zeit unter Wasser begleitet. Drake wollte sich gar nicht vorstellen, wie es
+ist, drei Tage lang in dem engen Cockpit zu leben.
+Die beiden gro�kalibrigen Maschinengewehre des Firestarters machten mit den Milizion�ren kurzen
+Prozess.
+
+                                                                                     38
+
+
+Der Feuerwechsel hatte keine anderthalb Minuten gedauert, da warfen die �berlebenden Gegner
+ihre Gewehre weg und gaben auf.
+"Schei�e man, meinen Hut hat's erwischt." maulte Bugiman.
+"Vergiss Deinen bl�den Hut!" rief Firecracker. "Ich bin unter diesem Vieh begraben! K�nnte mir
+jemand helfen verflucht noch mal!"
+"Andy!" br�llte Drake zum Versorgungswagen. "Hilf Firecracker unter dem Wagen raus. Mac,
+Bugiman: Helft mal mit, unsere Gefangenen einzusammeln."
+Die demoralisierten Milizion�re lie�en sich zusammentreiben wie eine Herde Jungschafe. Drake
+legte sein Gewehr mit dem Lauf an die Schulter: ,,In Ordnung Herrschaften: Ausziehen!"
+Die jungen M�nner blickten sich unsicher um.
+
+                                                                                     39

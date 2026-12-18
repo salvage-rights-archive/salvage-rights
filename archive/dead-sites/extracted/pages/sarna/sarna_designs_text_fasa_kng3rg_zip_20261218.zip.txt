@@ -1,0 +1,282 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/kng3rg.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_kng3rg_zip_20261218.zip
+TITLE: kng3rg.zip
+
+ZIP archive with 1 entries:
+  kng3rg.txt (5964 bytes)
+
+--- Preview: kng3rg.txt ---
+
+
+KNG-3RG KANGA
+
+
+
+Tech Base: 3050
+
+
+
+Mass:  75 Tons
+
+Chassis: Technicron Type E
+
+Power Plant: 375 GM XL
+
+Cruising Speed: 54.0 kph
+
+Maximum Speed: 86.9 kph
+
+Jump Jets: None
+
+ Jump Capacity: 0
+
+Armour: Starshield A with Case
+
+Armament:
+
+ 2 Shigunga LRM-15 Racks
+
+ 1 MainFire Point Defence Anti-Missile System
+
+ 1 Defiance B3S Small Laser
+
+ 1 Intek Medium Laser
+
+
+
+Manufacturer: Luthien Armor Works (Luthien)
+
+Communications System: Cyclops 20 with C3 Slave
+
+Targeting and Tracking System: BlazeFire SightLock
+
+
+
+MECH DATA
+
+
+
+Type:  KNG-3RG Kanga                                         Tons
+
+Tonnage:                                                       75
+
+Internal Structure:                                           7.5
+
+Engine:     375 GM XL                                       19.25
+
+ Walking MPs:   5
+
+ Running MPs:   8
+
+ Jumping MPs:   0
+
+Total Heat Sinks:         10 [20]
+
+Gyro:                                                           4
+
+Cockpit:                                                        3
+
+Armor Factor:      176                                         11
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          23                21
+
+Rear Center Torso:                            10
+
+      Rt/Lt Torso:          16                20
+
+ Rear Rt/Lt Torso:                             9
+
+        Rt/Lt Arm:          12                19
+
+        Rt/Lt Leg:          16                20
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+LRM-15            RA     5  1/m   6   1-7   8-14 15-21      3      7
+
+Ammo (LRM) 40     RT                                        5      5
+
+CASE              RT                                        1     .5
+
+LRM-15            LA     5  1/m   6   1-7   8-14 15-21      3      7
+
+Ammo (LRM) 40     LT                                        5      5
+
+CASE              LT                                        1     .5
+
+C3 Slave          CT                                        1      1
+
+Sm Laser          CT     1    3        1     2     3        1     .5
+
+Med Laser         LT     3    5       1-3   4-6   7-9       1      1
+
+Anti-Missile Sys   H     1                                  1     .5
+
+Ammo (AMS) 24     RT                                        2      2
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Act
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Act
+
+   4 Hand Actuator            4 Anti-Missile Sys    4 Hand Actuator
+
+   5                          5 Sensors             5
+
+   6                          6 Life Support        6
+
+
+
+   1                                                1
+
+   2                                                2
+
+2  3                                             2  3
+
+   4 LRM-15                                         4 LRM-15
+
+   5  "   "                                         5  "   "
+
+   6  "   "                                         6  "   "
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Ammo (LRM) 8             1 Engine              1 Ammo (LRM) 8
+
+   2 Ammo (LRM) 8             2 Engine              2 Ammo (LRM) 8
+
+1  3 Ammo (LRM) 8          1  3 Engine           1  3 Ammo (LRM) 8
+
+   4 Ammo (LRM) 8             4 Gyro                4 Ammo (LRM) 8
+
+   5 Ammo (LRM) 8             5 Gyro                5 Ammo (LRM) 8
+
+   6 CASE                     6 Gyro                6 CASE
+
+
+
+   1                          1 Gyro                1 Ammo (AMS) 12
+
+   2 Med Laser                2 Engine              2 Ammo (AMS) 12
+
+2  3                       2  3 Engine           2  3
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 C3 Slave            5  "  "
+
+   6  "  "                    6 Sm Laser            6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Act
+
+   3 Lower Leg Actuator                             3 Lower Leg Act
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5                                                5
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Built as part of the Integrated Company Concept (ICC) by the
+
+Draconis Combine with material assistance from the Federated
+
+Commonwealth the KNG-3RG Kanga, along with the KNG-4CC and -5LC,
+
+forms the basis for the ICC.
+
+
+
+Mounting 2 of the devastating Shigunga LRM-15 Racks, linked to a C3
+
+Slave to allow the Mech to use other Mechs in its unit for targeting
+
+there by improving the accuracy of its missile barrage, it can
+
+deliver a barrage of up to 30 missiles on target, and carrying 5
+
+tons of ammo for each LRM-15 means that the barrage can be
+
+maintained through all but the longest battles.
+
+
+
+The KNG-3RG is rather lightly armed otherwise mounting only a single
+
+Intek Medium Laser and a Defiance B3S Small Laser, but it has good
+
+armor and mobility which should keep the KNG-3RG out of trouble or
+
+at least keep it alive until reinforcements arrive.
+
+
+
+It also has a MainFire Point Defence Anti-Missile System to help
+
+protect it from enemy counter-battery fire.
+
+
+
+An ICC Company would normally consist of 3 ROO-1C's, 3 KNG-3RG's, 2
+
+KNG-5LC's, 1 KNG-4CC, and 3 LON-3A's.  Lance composition is left up
+
+to the Company Commander.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

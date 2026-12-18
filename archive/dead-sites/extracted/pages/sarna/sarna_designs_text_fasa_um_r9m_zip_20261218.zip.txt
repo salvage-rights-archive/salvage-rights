@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/um-r9m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_um_r9m_zip_20261218.zip
+TITLE: um-r9m.zip
+
+ZIP archive with 1 entries:
+  um-r9m.txt (1870 bytes)
+
+--- Preview: um-r9m.txt ---
+___________UM-R9M_________________________URBANMECH__________________
+
+
+
+TONNAGE:							30
+
+INTERNAL STRUCTURE:		endo steel			 1.5
+						
+ENGINE:				180 XL				 3.5
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 2.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			99 ff				 5.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		  9
+	CENTER TORSO		10		12/6
+	Rt/Lt TORSO		 7		10/4
+	Rt/Lt ARM		 5		 10
+	Rt/Lt LEG		 7		 12
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+SRM 2 Streak			RA		1		 1.5
+SRM 2 Streak			RA		1		 1.5
+SRM 2 Streak			RA		1		 1.5
+SRM 2 Streak			RA		1		 1.5
+SRM 2 Streak			LA		1		 1.5
+SRM 2 Streak			LA		1		 1.5
+SRM 2 Streak			LA		1		 1.5
+SRM 2 Streak			LA		1		 1.5
+SRM 2   			 H		1		 1.0
+AMMO (SRM 2) 50			CT		1		 1.0
+CASE				CT		1		 0.5
+
+
+						*** ARMS FLIP ***
+
+	This varient is built from the same basic chasis and idea as the AH
+version.  It is designed to be a mobile pill box for city defense using
+more mobile lance-mates to gaurd its flanks (It can cover its own rear
+arc).  Sporting a total of 9 SRM launchers with 8 of them being the ammo
+efficient streak system its 50 rounds of ammo are enough for most
+engagements and it was never intended to be sent on long unsuported
+campaigns.  It can also operate very well in the fields and streams of
+any planet hammering an opponent with 18 missles a turn and never heating
+up (remember 1:36 for a head + 1:36 CT possible critical = 1:18 for one of
+the 2).  That can take you out almost as fast as some 100 ton assault
+mech.  As a general rule of thumb, most pilots are much more willing to let
+a 30 ton mech get ALOT closer than that Atlas everyone loves so much.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+
+*** I am not too sure why I insisted on making the Urbanmech a decent
+	mech.  Maybe I am just too much of a Star Wars fan ;)
+

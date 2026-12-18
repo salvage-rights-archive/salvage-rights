@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/solars7_campaign_rules.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_solars7_campaign_rules_zip_20261218.zip
+TITLE: solars7_campaign_rules.zip
+
+ZIP archive with 13 entries:
+  ARENARUL.DOC (39424 bytes)
+  VEHICALS.DOC (52224 bytes)
+  STABLES.DOC (30208 bytes)
+  SPOTTING.DOC (102912 bytes)
+  SOLRULES.DOC (43520 bytes)
+  SOLAR1A1.DOC (12288 bytes)
+  SOL-CITY.DOC (15872 bytes)
+  RNDMECHS.DOC (45568 bytes)
+  BT-LASER.DOC (32256 bytes)
+  BT-COSTS.DOC (21504 bytes)
+  AUCTIONS.DOC (14336 bytes)
+  ARCHTYPE.DOC (14336 bytes)
+  READ-ME.TXT (1733 bytes)
+
+--- Preview: READ-ME.TXT ---
+These are a colection of Word Doc files that contain House rules that we use for an open
+ended Solaris Campain. These rules are mainly set up for multiple players.
+
+General Discription of files.
+
+Solrules.doc  ;Monthly scedual of events. Charts compiled and rules for generating matches and 
+               determining your opponent. (pretty much the same as the Solaris books, but 
+               with a few things added.)
+Stables.Doc   ;This is a compiled chart of the stable listed in the solaris books and also 
+               includes rules for generating Rnd Stables.
+Spotting.Doc  ;Rules for running Hidden mech matches in the arenas.
+Auctions.Doc  ;Auction rules for solaris (Or any where). Can get mechs cheap sometimes.
+Sol-City.Doc  ;Charts for every day living and Repair facilities and Mech/Equipment stores.
+Rndmech.doc   ;Our oun home brewed mech tables for Solaris. Mechs rolled is based on Stable
+               Affiliation, if any.
+Vehicals.doc  ;Random charts for rolling up vehical matches.
+Solar1A1.doc  ;Advanced rules for Arena Combats.
+Archtype.doc  ;A compiled listing of possible archtypes on solaris.
+BT-costs.doc  ;Our oun table for finding and buying mech parts on solaris. Avilibility is
+               based on production and scarcity on Solaris.
+bt-laser.doc  ;Expanded tables for some of the arena rules.
+
+   As you will notice alot of the rules are just repeated from other sources, this just makes 
+  it easier to find them when you need them. The rules that we created are without fasa's 
+  permission. But they were needed. (as far as we were concerned.)
+
+  If you all like this and would like to see more of our Solaris stuff.
+  Email  warlord@emerado.polaristel.net
+

@@ -1,0 +1,77 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/official/combat_value_worksheet.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_official_combat_value_worksheet_zip_20261218.zip
+TITLE: combat_value_worksheet.zip
+
+ZIP archive with 1 entries:
+  combat_value_worksheet.txt (2384 bytes)
+
+--- Preview: combat_value_worksheet.txt ---
+-------------------------------------- 
+  Battle Tech Combat Value Worksheet
+--------------------------------------
+======================================
+  Component            Value
+--------------------------------------
+Armor Point              1
+
+Internal Structure       1                          (x2 if Endo-Steel)
+
+Shoulder              Tonnage                       (Tonnage = 'Mech Tonnage)
+Upper Arm Actuator    Tonnage
+Lower Arm Actuator    Tonnage
+Hand Actuator         Tonnage
+          
+Heat Sink             Tonnage                       (minimum of 10)
+Double Heat Sink      Tonnage x 2
+
+Jump Jet              Tonnage
+ 
+Hip                   Tonnage
+Upper Leg Actuator    Tonnage
+Lower Leg Actuator    Tonnage
+Foot Actuator         Tonnage
+ 
+Engine (hits)         Tonnage                       (x 3 hits)
+XL engine             Tonnage x 2                    
+Gyro Hits             Tonnage                       (x 2 hits)
+Sensor Hits           Tonnage                       (x 2 hits)
+Life support          Tonnage                       (x 2 hits)
+
+--------------------------------------
+Weapons                  Value
+--------------------------------------
+A-Pod                     20
+AC-2/5/10/20              24 / 51 / 94 / 123
+Anti-Missile System       40
+Arrow IV                 250
+Artemis IV FCS            60
+Beagle Probe              50
+CASE                      20
+ER Laser (Clan) S/M/L     21 / 51 / 166
+ER Large Laser (IS)      108
+ER PPC (Clan)            228
+ER PPC (IS)              136
+Flamer                     4
+Gauss Rifle              228
+Guardian ECM              60
+Hatchet                Tonnage
+Laser S/M/L                6 / 31 / 76
+LB-X 2/5/10/20            42 / 82 / 123 / 164
+LRM(OS) 5/10/15/20        14 / 29 / 43 / 58
+LRM 5/10/15/20 (IS)       29 / 58 / 87 / 117
+LRM 5/10/15/20 (Clan)     46 / 91 / 137 / 183
+MASC                   Tonnage
+MG                         2
+Narc Beacon               50
+PPC                      110
+Pulse Laser (Clan) S/M/L  16 / 74 / 177
+Pulse Laser (IS) S/M/L     8 / 32 / 79
+SRM(OS) 2/4/6              5 / 12 / 18
+SRM 2/4/6                 17 / 34 / 51
+Streak SRM 2/4/6          25 / 49 / 74
+TAG                       50
+Targeting Computer     Tonnage
+Ultra AC 2/5/10/20        74 / 144 / 247 / 329
+------------------------------------
+

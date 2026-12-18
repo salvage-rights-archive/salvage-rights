@@ -1,0 +1,326 @@
+SOURCE: https://www.sarna.net/files/download/designs/mek_maker/fasa/vehicle_pak_v8.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_mek_maker_fasa_vehicle_pak_v8_zip_20261218.zip
+TITLE: vehicle_pak_v8.zip
+
+ZIP archive with 90 entries:
+  Vehicle Pak StarLeague-3067+/Puma.blk (814 bytes)
+  Vehicle Pak StarLeague-3067+/Rhino.blk (691 bytes)
+  Vehicle Pak StarLeague-3067+/Mars Assault Vehicle.blk (979 bytes)
+  Vehicle Pak StarLeague-3067+/Huitzilopochtli Assault Tank.blk (916 bytes)
+  Vehicle Pak StarLeague-3067+/Oro Heavy Tank.blk (668 bytes)
+  Vehicle Pak StarLeague-3067+/Magi.blk (714 bytes)
+  Vehicle Pak StarLeague-3067+/Morrigu Assault Tank.blk (778 bytes)
+  Vehicle Pak StarLeague-3067+/Fury.blk (584 bytes)
+  Vehicle Pak StarLeague-3067+/Demon.blk (764 bytes)
+  Vehicle Pak StarLeague-3067+/READ ME BEFORE USE!!!.txt (2439 bytes)
+  Vehicle Pak StarLeague-3067+/Ishtar Heavy Fire Support Tank.blk (780 bytes)
+  Vehicle Pak StarLeague-3067+/ (0 bytes)
+  Vehicle Pak StarLeague-3067+/Athena Combat Vehicle.blk (784 bytes)
+  Vehicle Pak 1942-3067+/Puma.blk (814 bytes)
+  Vehicle Pak 1942-3067+/Rhino.blk (691 bytes)
+  Vehicle Pak 1942-3067+/Mars Assault Vehicle.blk (971 bytes)
+  Vehicle Pak 1942-3067+/Huitzilopochtli Assault Tank.blk (917 bytes)
+  Vehicle Pak 1942-3067+/Oro Heavy Tank.blk (668 bytes)
+  Vehicle Pak 1942-3067+/Magi.blk (714 bytes)
+  Vehicle Pak 1942-3067+/Morrigu Assault Tank.blk (779 bytes)
+  Vehicle Pak 1942-3067+/Fury.blk (584 bytes)
+  Vehicle Pak 1942-3067+/Demon.blk (764 bytes)
+  Vehicle Pak 1942-3067+/READ ME BEFORE USE!!!.txt (5760 bytes)
+  Vehicle Pak 1942-3067+/Athena Combat Vehicle.blk (786 bytes)
+  Vehicle Pak 1942-3067+/Ishtar Heavy Fire Support Tank.blk (777 bytes)
+  Vehicle Pak 1942-3067+/1942 M3 HalfTrack.blk (579 bytes)
+  Vehicle Pak 1942-3067+/1942 M16 HalfTrack.blk (624 bytes)
+  Vehicle Pak 1942-3067+/1942 M-10 Tank Destroyer.blk (628 bytes)
+  Vehicle Pak 1942-3067+/1942 Ford GPW.blk (581 bytes)
+  Vehicle Pak 1942-3067+/1942 Ford GPW (SRM Variant).blk (564 bytes)
+  Vehicle Pak 1942-3067+/1942 M16 HalfTrack (SRM Variant).blk (702 bytes)
+  Vehicle Pak 1942-3067+/1952 M-38-A1.blk (578 bytes)
+  Vehicle Pak 1942-3067+/1952 M-38-A1 (Recoilless Rifle Variant).blk (611 bytes)
+  Vehicle Pak 1942-3067+/1953 M-37 Weapons Carrier.blk (604 bytes)
+  Vehicle Pak 1942-3067+/1942 M3 HalfTrack (Flak Gun Variant).blk (598 bytes)
+  Vehicle Pak 1942-3067+/1942 M-4 Sherman.blk (661 bytes)
+  Vehicle Pak 1942-3067+/1952 M-38-A1 (Davy Crocket Variant).blk (609 bytes)
+  Vehicle Pak 1942-3067+/1942 M-3 Medium Tank.blk (701 bytes)
+  Vehicle Pak 1942-3067+/ (0 bytes)
+  Vehicle Pak 1942-3067+/Burke.blk (623 bytes)
+  Vehicle Pak 1942-3067+/Tyr Hover Transport.blk (697 bytes)
+  Vehicle Pak 1942-3067+/Enyo Medium Tank.blk (824 bytes)
+  Vehicle Pak 1942-3067+/Ku Attack Vehicle.blk (711 bytes)
+  Vehicle Pak 1942-3067+/Kanga.blk (703 bytes)
+  Vehicle Pak 1942-3067+/Hachiman Fire Support Tank.blk (767 bytes)
+  Vehicle Pak 1942-3067+/Epona Persuit Tank.blk (672 bytes)
+  Vehicle Pak 1942-3067+/Epona A.blk (696 bytes)
+  Vehicle Pak 1942-3067+/Epona B.blk (681 bytes)
+  Vehicle Pak 1942-3067+/Epona C.blk (604 bytes)
+  Vehicle Pak 1942-3067+/Zephyr.blk (738 bytes)
+  Vehicle Pak 1942-3067+/Ares Medium Tank.blk (684 bytes)
+  Vehicle Pak 1942-3067+/M3 HalfTrack (APC Variant).blk (635 bytes)
+  Vehicle Pak 1942-3067+/1942 CCKW.blk (622 bytes)
+  Vehicle Pak 1942-3067+/1951 M50 ONTOS.blk (820 bytes)
+  Vehicle Pak 1942-3067+/1942 M3 HalfTrack (APC Variant).blk (682 bytes)
+  Vehicle Pak 1942-3067+/Challenger X MBT.blk (890 bytes)
+  Vehicle Pak 1942-3067+/Ontos Heavy Tank.blk (763 bytes)
+  Vehicle Pak 1942-3067+/Partisan Air Defence Tank.blk (719 bytes)
+  Vehicle Pak 1942-3067+/Badger Tracked Transport.blk (666 bytes)
+  Vehicle Pak 1942-3067+/Badger A.blk (590 bytes)
+  Vehicle Pak 1942-3067+/Badger B.blk (576 bytes)
+  Vehicle Pak 1942-3067+/Badger C.blk (576 bytes)
+  Vehicle Pak 1942-3067+/Badger D.blk (671 bytes)
+  Vehicle Pak 1942-3067+/Badger E.blk (795 bytes)
+  Vehicle Pak 1942-3067+/Po Heavy Tank.blk (638 bytes)
+  Vehicle Pak 1942-3067+/Brutus Assault Tank.blk (719 bytes)
+  Vehicle Pak 1942-3067+/Alacorn Mk VI Heavy Tank.blk (666 bytes)
+  Vehicle Pak 1942-3067+/Galleon Light Tank.blk (705 bytes)
+  Vehicle Pak 1942-3067+/2002 MLRS.blk (1004 bytes)
+  Vehicle Pak 1942-3067+/PzKpfw VI Mk I Tiger.blk (698 bytes)
+  Vehicle Pak 1942-3067+/Quad Panzer Air Defense Tank.blk (688 bytes)
+  Vehicle Pak 1942-3067+/M1A2 Abrams.blk (665 bytes)
+  Vehicle Pak 1942-3067+/PzKpfw VI Mk II King Tiger.blk (733 bytes)
+  Vehicle Pak 1942-3067+/Soviet T-34.blk (717 bytes)
+  Vehicle Pak 1942-3067+/Soviet T-55.blk (647 bytes)
+  Vehicle Pak 1942-3067+/Soviet T-72.blk (647 bytes)
+  Vehicle Pak 1942-3067+/Calliopie Turret.blk (689 bytes)
+  Vehicle Pak 1942-3067+/Calliopie Turret (MRM Variant).blk (703 bytes)
+  Vehicle Pak 1942-3067+/Gauss Rifle Turret.blk (603 bytes)
+  Vehicle Pak 1942-3067+/Mars Assault Vehicle (ATM Variant).blk (1004 bytes)
+  Vehicle Pak 1942-3067+/Mars Assault Vehicle (XL Variant).blk (984 bytes)
+  Vehicle Pak 1942-3067+/HoverTrain.blk (575 bytes)
+  Vehicle Pak 1942-3067+/Sea Skimmer Hydrofoil.blk (755 bytes)
+  Vehicle Pak 1942-3067+/Mobile Field Base.blk (479 bytes)
+  Vehicle Pak 1942-3067+/Monitor Naval Vessel.blk (813 bytes)
+  Vehicle Pak 1942-3067+/M551 Sheridan.blk (741 bytes)
+  Vehicle Pak 1942-3067+/Windblast HoverTank.blk (778 bytes)
+  Vehicle Pak 1942-3067+/TigerShark A.blk (766 bytes)
+  Vehicle Pak 1942-3067+/TigerShark Missile Boat.blk (759 bytes)
+  Vehicle Pak 1942-3067+/TigerShark B.blk (673 bytes)
+
+--- Preview: Vehicle Pak StarLeague-3067+/READ ME BEFORE USE!!!.txt ---
+Vehicle Pak StarLeague-3067+ v.1  12:50 PM 8/20/02
+
+Hello, you may know me as BATTLEMASTER, or Tim Vinni (either name is ok, but I prefer BATTLEMASTER).  The folder you've been sent or downloaded contains Vehicle Designs scratchbuilt with by me.  These designs are StarLeague-3067+ vehicles used for play in MegaMek.  There are a few notes that I have for these vehicles:
+
+-The Artemis IV FCS and ECM Suites obviously don't work in MegaMek (yet).
+
+-There have been some issues with a Medium Laser on the Magi that won't work in MegaMek.  If anybody knows how to fix this, please contact me!  Thanks!
+
+-These vehicles will only work with 0.26.10 and above.
+
+<<<<<<INSTALLATION INSTRUCTIONS>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to the MegaMek directory.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/Vehicles, and paste the .blk files there.
+
+7.  Hop in the driver's seat and start the Brawl!!!
+
+<<<<<<UPDATING YOUR VEHICLE PAK STARLEAGUE-3067+>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to the MegaMek directory.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/MechFiles/Vehicles, and paste the .blk files there.
+
+7.  Your PC will ask you if you want to replace the existing files.  Click on "Yes to All".  They will be replaced, and the new ones will be put in.
+
+8.  Hop in the cockpit and start the Brawl!!!
+
+
+<<<<<<'MECHS IN THIS FILE (IN THEIR FILE ORDER)>>>>>>
+
+Athena Combat Vehicle
+Demon
+Fury
+Ishtar Heavy Fire Support Tank
+Magi
+Mars Assault Vehicle
+Morrigu Assault Tank
+Oro Heavy Tank
+Puma
+Rhino
+
+Any questions or comments?  Contact me at TVBattlemaster@cs.com, or post in the MechWarrior/BattleTech Forums at THE DARK KNIGHT MERCENARY FORUM, at http://battlemaster.proboards.com.  You have to be a member to post.  Sorry!!!
+
+I'd like to thank MaSaKaRi for hosting this download on his site, http://www.battletechmodproductions.com.  Thanks a lot:)
+
+And also, I got the Vehicle Designs off www.chaosmarch.com.  Thanks:)
+
+You could find MegaMek at http://megamek.sourceforge.net, or visit the MegaMek site at http://megamek.com.
+
+Thank you for showing your interest for these 'mechs:)
+
+BATTLEAMASTER (ilKhan, Dark Knight Mercenary Corps)
+
+
+
+--- Preview: Vehicle Pak 1942-3067+/READ ME BEFORE USE!!!.txt ---
+Vehicle Pak 1942-3067+ v.8  12:55 PM 4/17/03
+
+Hello, you may know me as BATTLEMASTER, or Tim Vinni (either name is ok, but I prefer BATTLEMASTER).  The folder you've been sent or downloaded contains Vehicle Designs scratchbuilt with by me.  These designs are 1942-3067+ vehicles used for play in MegaMek.  There are a few notes that I have for these vehicles:
+
+-The Artemis IV FCS and ECM Suites now work in MegaMek (yay)!
+
+-There have been some issues with a Medium Laser on the Magi that won't work in MegaMek.  If anybody knows how to fix this, please contact me!  Thanks!
+
+-The Kanga doesn't have working jump jets (yet).  I'm continuing expirements with the Kanga to get the Jump Jets to work.
+
+-Sure, the present day vehicles presented in this version may be munchy, but they represent the stats of the original vehicles they were based off of.
+
+-For MegaMek 26.12, the Ammo Selector will work with vehicles.  If you want Cluster Munitions, simply open the .blk file with NotePad, and add this to the ammo name.
+
+Ex.  Ammo 10-X (Cluster)
+
+-Bug Fixed on the Tyr Hover Transport.  Ammo and such now works!  Yay!
+
+-The main guns on some tanks were turned into Gauss Rifles to reflect their range and damage.  Also, the armor values have been adjusted.
+
+-I added some naval vehicles as hovercraft.  I urge players to treat them as naval vessels and not cheat.
+
+-The MLRS now contains LRM-20s instead of MRM-40s to reflect their long range capability.  Arrow IVs will be used in place of this system when artillery's implemented.
+
+-The M551 Sheridan has a gun (LBX AC/20) and a missile (Gauss Rilfe) launcher.  You can only fire either the gun or the missile in the weapon attack phase.  The Machine Guns can be fired.
+
+-These vehicles will only work with 0.26.10 and above.
+
+<<<<<<INSTALLATION INSTRUCTIONS>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to the MegaMek directory.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/Vehicles, and paste the .blk files there.
+
+7.  Hop in the driver's seat and start the Brawl!!!
+
+<<<<<<OR>>>>>>
+
+1.  Simply unzip this zip file to the mechfiles folder in your MegaMek/Data/MechFiles directory.  Megamek should read the "search" the zip file, and use the vehicles out of it.
+
+<<<<<<UPDATING YOUR VEHICLE PAK STARLEAGUE-3067+>>>>>>
+
+1.  Download the folder to "Program Files".
+
+2.  Unzip the file to the MegaMek directory.
+
+3.  On the toolbar, click on "Edit".
+
+4.  In the Edit Bar, click on "Select All".
+
+5.  Click on "Copy"
+
+6.  Go to MegaMek/Data/MechFiles/Vehicles, and paste the .blk files there.
+
+7.  Your PC will ask you if you want to replace the existing files.  Click on "Yes to All".  They will be replaced, and the new ones will be put in.
+
+8.  Hop in the cockpit and start the Brawl!!!
+
+<<<<<<OR>>>>>>
+
+1.  Simply unzip this zip file to the mechfiles folder in your MegaMek/Data/MechFiles directory.  Megamek should read the "search" the zip file, and use the vehicles out of it.
+
+2.  Your PC will ask you if you want to replace the existing files.  Click on "Yes to All".  They will be replaced, and the new ones will be put in.
+
+3.  Megamek should read the "search" the zip file, and use the vehicles out of it, so it isn't neccessary to unzip all the files.
+
+4.  Please note that turrets and emplacements can't be moved anywhere, so once you put them there, they're there for the rest of the game!  For defensive purposes and fun only.
+
+<<<<<<VEHICLES IN THIS FILE (IN THEIR FILE ORDER)>>>>>>
+
+1942 CCKW (Duce and a Half)
+1942 Ford GPW (SRM Variant)
+1942 Ford GPW
+1942 M-10 Tank Destroyer
+1942 M-16 HalfTrack (SRM Variant)
+1942 M-16 HalfTrack
+1942 M3 HalfTrack (APC Variant) 
+1942 M-3 HalfTrack (Flak Gun Variant)
+1942 M-3 HalfTrack
+1942 M3 Medium Tank
+1942 M4 Sherman
+1951 M-50 ONTOS
+1952 M-38-A1 (Davy Crocket Variant)
+1952 M-38-A1 (Recoilless Rifle Variant)
+1952 M-38-A1 Jeep
+1953 M-37 Weapons Carrier
+2002 MLRS
+Alacorn Mk. VI Heavy Tank
+Ares Medium Tank
+Athena Combat Vehicle
+Badger A
+Badger B
+Badger C
+Badger D
+Badger E
+Badger Tracked Transport
+Brutus Assault Tank
+Burke
+Calliopie Turret
+Calliopie Turret (MRM Variant)
+Challenger X MBT
+Demon
+Enyo Medium Tank
+Epona A
+Epona B
+Epona C
+Epona Persuit Tank
+Fury
+Galleon Light Tank
+Gauss Rifle Turret
+Hachiman Fire Support Tank
+HoverTrain
+Huitzilopochtli Assault Tank
+Ishtar Heavy Fire Support Tank
+Kanga
+Ku Attack Vehicle
+M1A2 Abrams
+M551 Sheridan
+Magi
+Mars Assault Vehicle (ATM Variant)
+Mars Assault Vehicle
+Mars Assault Vehicle (XL Variant)
+Mobile Field Base (MFB, MechWarrior3)
+Monitor Naval Vessle
+Morrigu Assault Tank
+Ontos Heavy Tank
+Oro Heavy Tank
+Partisan Air Defence Tank
+Po Heavy Tank
+Puma
+PzKpfw VI Mk I Tiger
+PzKpfw VI Mk II King Tiger
+Rhino
+Sea Skimmer Hydrofoil
+Soviet T-34
+Soviet T-55
+Soviet T-72
+Tyr Hover Transport
+Zephyr
+
+Any questions or comments?  Contact me at TVBattlemaster@cs.com, or post in the MechWarrior/BattleTech Forums at THE DARK KNIGHT MERCENARY FORUM, at http://battlemaster.proboards.com.  You have to be a member to post.  Sorry!!!
+
+I'd like to thank MaSaKaRi for hosting this download on his site, http://www.battletechmodproductions.com.  And also, thanks to McWizard for hosting this on MegaMek.com!  You guys are a great help:)
+
+And also, I got the Vehicle Designs off www.chaosmarch.com.  Thanks:)
+
+You could find MegaMek at http://megamek.sourceforge.

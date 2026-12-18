@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/mechdesign.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_mechdesign_zip_20261218.zip
+TITLE: mechdesign.zip
+
+ZIP archive with 3 entries:
+  MechWar/MechDesign/MechDesign.doc (14336 bytes)
+  MechWar/MechDesign/MechDesign.exe (1103360 bytes)
+  MechWar/MechWar.INI (163 bytes)

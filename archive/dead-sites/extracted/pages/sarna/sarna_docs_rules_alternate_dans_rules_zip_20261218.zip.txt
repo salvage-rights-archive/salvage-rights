@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/dans_rules.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_dans_rules_zip_20261218.zip
+TITLE: dans_rules.zip
+
+ZIP archive with 3 entries:
+  DanMechsSet1.doc (22528 bytes)
+  DanMechsSet2.doc (22528 bytes)
+  Advanced Weapons.doc (20480 bytes)

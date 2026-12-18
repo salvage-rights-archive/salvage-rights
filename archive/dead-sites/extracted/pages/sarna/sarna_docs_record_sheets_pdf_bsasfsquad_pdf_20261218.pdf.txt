@@ -1,0 +1,62 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/bsasfsquad.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_bsasfsquad_pdf_20261218.pdf
+TITLE: bsasfsquad.pdf
+
+FIGHTER RECORD SHEET                                      BATTLESPACE Unit Designation: _______________________
+
+Unit Designation: _______________________                                                                           Unit Designation: _______________________
+
+Affiliation: _____________________________                Affiliation: _____________________________                Affiliation: _____________________________
+
+Composition:                                              Composition:                                              Composition:
+
+              Fighter 1: ________________________                       Fighter 1: ________________________                       Fighter 1: ________________________
+              Fighter 2: ________________________                       Fighter 2: ________________________                       Fighter 2: ________________________
+              Fighter 3: ________________________                       Fighter 3: ________________________                       Fighter 3: ________________________
+              Fighter 4: ________________________                       Fighter 4: ________________________                       Fighter 4: ________________________
+              Fighter 5: ________________________                       Fighter 5: ________________________                       Fighter 5: ________________________
+              Fighter 6: ________________________                       Fighter 6: ________________________                       Fighter 6: ________________________
+              Fighter 7: ________________________                       Fighter 7: ________________________                       Fighter 7: ________________________
+              Fighter 8: ________________________                       Fighter 8: ________________________                       Fighter 8: ________________________
+              Fighter 9: ________________________                       Fighter 9: ________________________                       Fighter 9: ________________________
+              Fighter 10: ________________________                      Fighter 10: ________________________                      Fighter 10: ________________________
+
+Safe Thrust: _____                       Gunnary: _____   Safe Thrust: _____                       Gunnary: _____   Safe Thrust: _____                       Gunnary: _____
+Max Thrust: _____                        Piloting: _____  Max Thrust: _____                        Piloting: _____  Max Thrust: _____                        Piloting: _____
+Heat Sinks: _____                                         Heat Sinks: _____                                         Heat Sinks: _____
+
+                                  ARMOR     Max                                             ARMOR     Max                                             ARMOR     Max
+      10                                    Clan                10                                    Clan                10                                    Clan
+
+       9                                    Max                  9                                    Max                  9                                    Max
+       8                                    IS                   8                                    IS                   8                                    IS
+       7                                                         7                                                         7
+       6                                                         6                                                         6
+       5                                                         5                                                         5
+       4                                                         4                                                         4
+       3                                                         3                                                         3
+       2                                                         2                                                         2
+       1                                                         1                                                         1
+
+Fighter Attack Values                                     Fighter Attack Values                                     Fighter Attack Values
+
+              Type     Ht  SH MD LG EXT                                 Type     Ht  SH MD LG EXT                                 Type     Ht  SH MD LG EXT
+
+Nose                                                      Nose                                                      Nose
+
+Left Wing                                                 Left Wing                                                 Left Wing
+
+Right Wing                                                Right Wing                                                Right Wing
+
+Aft                                                       Aft                                                       Aft
+
+Velocity Record        1 2 3 4 5 6 7 8 9 10               Velocity Record        1 2 3 4 5 6 7 8 9 10               Velocity Record        1 2 3 4 5 6 7 8 9 10
+   Turn #                                                    Turn #                                                    Turn #
+   Thrust                                                    Thrust                                                    Thrust
+   Velocity                                                  Velocity                                                  Velocity
+   Effective Velocity                                        Effective Velocity                                        Effective Velocity
+   Altitude Level                                            Altitude Level                                            Altitude Level
+   Fuel                                                      Fuel                                                      Fuel
+
+                                                                        Version 0.8a - Copyright 2001 WizKids, LLC. BattleTech�,BattleSpace� and AeroTech 2 are trademarks of WizKids, LLC.

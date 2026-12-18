@@ -1,0 +1,73 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/level_3_infantry_sheet.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_level_3_infantry_sheet_pdf_20261218.pdf
+TITLE: level_3_infantry_sheet.pdf
+
+�
+
+                                                                                                                                                                  LEVEL 3 INFANTRY
+
+                                                                                                                                                                  RECORD SHEET
+
+Infantry Unit                         Type:                                       Movement Points: Primary:                                                                                 Secondary:
+
+Experience:                           30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+Gunnery Skill:
+Morale:         Damage                                                                     Extended Ranges                                                                          Notes:
+Armor Type:                                                                       (x1.5) (x2) (x2.5) (x3)
+Cost:                                 To-Hit Modifier (Range in Hexes)
+Battle Value:                 0 1234567
+
+Weapon Type:    Field Guns: Type:                            #             Ammo:                                                                                Disposable Weapon:
+
+NARC:
+
+Infantry Unit                         Type:                                       Movement Points: Primary:                                                                                 Secondary:
+
+Experience:                           30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+Gunnery Skill:
+Morale:         Damage                                                                     Extended Ranges                                                                          Notes:
+Armor Type:                                                                       (x1.5) (x2) (x2.5) (x3)
+Cost:                                 To-Hit Modifier (Range in Hexes)
+Battle Value:                 0 1234567
+
+Weapon Type:    Field Guns: Type:                            #             Ammo:                                                                                Disposable Weapon:
+
+NARC:
+
+Infantry Unit                         Type:                                       Movement Points: Primary:                                                                                 Secondary:
+
+Experience:                           30 29 28 27 26 25 24 23 22 21 20 19 18 17 16 15 14 13 12 11 10 9 8 7 6 5 4 3 2 1
+Gunnery Skill:
+Morale:         Damage                                                                     Extended Ranges                                                                          Notes:
+Armor Type:                                                                       (x1.5) (x2) (x2.5) (x3)
+Cost:                                 To-Hit Modifier (Range in Hexes)
+Battle Value:                 0 1234567
+
+Weapon Type:    Field Guns: Type:                            #             Ammo:                                                                                Disposable Weapon:
+
+NARC:
+
+Swarm Attacks Table                            Swarm Hit                          Morale Table                                                                                              Attack Table
+                                             Location Table
+                                                                                  Experience Level                                                              Morale Target
+Men in Platoon  Base To-Hit Number           Die Roll     Location                Green                                                                               9                     Multiple Target   Single Target
+     30-22               7                    (2 D6)                              Regular                                                                             6                     Artillery         ER Lasers
+     21-16               10                                  Head                 Veteran                                                                             4                     ATMs              Gauss Rifles
+     15-1                                       2      Rear Center Torso          Elite                                                                               2                     Autocanon         Lasers
+                  No attack possible            3      Rear Right Torso                                                                                                                     Flamers           PPCs
+                                                4      Front Right Torso                                                                                                                    LRMs              Club/Hatchet/Sword
+Leg Attacks Table                               5                                 Attack Source                                                                 Modifier                    Machine Guns      Kick
+                                                6         Right Arm               BattleMech in LOS                                                               +1                        MRMs              Punch
+                                                7      Front Center Torso         Artillery                                                                       +2                        Pulse Lasers
+                                                8                                 Flamer or Fire                                                                  +3                        Rocket Launchers
+                                                9          Left Arm                                                                                                                         SRMs
+Men in Platoon  Base To-Hit Number              10      Front Left Torso          Other Modifiers                                                               Modifier                    Streak Missiles
+     30-22               4                      11      Rear Left Torso           Broken Morale                                                                   +1                        Death From Above
+     21-16               7                      12     Rear Center Torso          Cumulative Modifiers                                                                                      Thrashing Attack
+     15-10               10                                                       Battle Armor Unit                                                                -1
+      9-5                12                                  Head                 Unit in Building                                                                 -2
+      4-1
+                  No attack possible
+
+� 2003 by WizKids,LLC. BattleTech,BattleMech and 'Mech are registered trademarks of WizKids LLC.All rights reserved. Permission to photocopy for personal use.

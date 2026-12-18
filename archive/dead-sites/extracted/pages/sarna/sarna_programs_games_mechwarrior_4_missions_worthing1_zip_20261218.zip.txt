@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/worthing1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_worthing1_zip_20261218.zip
+TITLE: worthing1.zip
+
+ZIP archive with 7 entries:
+  resource/maps/worthing.mw4 (9446452 bytes)
+  resource/maps/worthing.dep (16949 bytes)
+  resource/UserMissions/worthing.tga (37650 bytes)
+  resource/UserMissions/worthing.mw4 (1354307 bytes)
+  resource/UserMissions/worthing.nfo (1394 bytes)
+  resource/UserMissions/worthing.dep (14809 bytes)
+  readme.txt (1228 bytes)
+
+--- Preview: readme.txt ---
+Map: Worthing
+Author: WhiteFeather
+http://www.MekTek.net
+
+Here, on the planet Worthing, winter is in its first stages.  This peaceful world has mostly been ignored by the major powers.  However, with recent changes in the borders of some of these major powers, Worthing now offers a large tactical advantage.  The final battle has come down to the "holy" lands near the temple of Jason Worthing.  Only time will tell teh out come of Worthing.
+
+Setting:  Game looks best with Weather ON Default Fog.
+
+Supports: Supports up to 8 teams for Attrition, Team Attrition, Destruction, Team Destruction, Capture the Flag.
+
+Install:  Directions for WinZip only.
+
+	Open the worthing.zip file in WinZip.  
+
+	Click Extract (should pop-up a new window).
+
+	In this new window go to the bottum left corner and make sure the option "use folder names" IS checked.
+	
+	Select your main MW4 directory (the same one the mw4.exe).
+	
+	Click Extract.
+
+	To double check that the install worked correctly, there should be 2 Worthing files in the mech4\resource\maps and 4 worthing files in the mech4\resource\usermissions folder.  Do note that NOTHING goes in the mech4\resource\missions folder
+
+Assistance: Http://www.MekTek.net
+

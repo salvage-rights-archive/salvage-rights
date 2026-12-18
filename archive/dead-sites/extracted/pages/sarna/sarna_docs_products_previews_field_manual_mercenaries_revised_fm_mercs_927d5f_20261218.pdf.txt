@@ -1,0 +1,300 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/field_manual_mercenaries_revised/fm_mercs_rev_creating_137-140.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_field_manual_mercenaries_revised_fm_mercs_927d5f_20261218.pdf
+TITLE: fm_mercs_rev_creating_137-140.pdf
+
+FIELD MANUAL: MERCENARIES
+
+         CREATING A
+MERCENARY FORCE
+
+      The following system enables a player or group of players to             Step 4: Determine Payroll, Maintenance Costs and Support
+create a mercenary command from scratch. Players can deter-                         Requirements
+mine all the components of a force, including its 'Mech comple-
+ment, secondary air and ground assets, technical and support                   Step 5: Finishing Touches
+staff, and even logistical and administrative support.
+                                                                               In Step 1, the controlling player of the force's commander
+      This force-generation system is designed to simulate an                       determines his or her background, which in turn affects
+organic process of mercenary-force creation such as those                           the commander's impact on the foundation of the force.
+depicted in numerous BattleTech novels and sourcebooks.
+Rather than starting with a large sum of money and simply pur-                 In Step 2, the commander assembles the force on the hiring
+chasing the different components of the force, one founding                         world of his choice and establishes a core group through
+player character sets the ball rolling by proposing a new merce-                    its founding year. Based on this core group, he then
+nary group and persuading other founding members to join him                        advances to the recruitment phase, allowing the force to
+and form the core around which new members then join. The                           grow a little before taking on any early missions. If the
+commander's background--his military service, friends and                           force is still not quite as powerful or large as he needs it
+family--determine whom he attracts. Once they set foot on a                         to be, the commander may once more return to recruit-
+base world, these core members cultivate their force through                        ment and repeat the process.
+recruitment and field experience over the following months (and
+even years) until their command has developed the strength and                 In Step 3, personnel are identified, given combat ratings and
+experience they want.                                                               units as needed, and DropShip or JumpShip transporta-
+                                                                                    tion is acquired.
+      In addition to simulating the organic force-generation
+process described in BattleTech fiction, this system also lets                 In Step 4, support personnel, maintenance needs and the
+Classic BattleTech RPG (CBT: RPG) players create forces that                        chain of command are firmed up, while Step 5 completes
+better reflect the backgrounds and abilities of their characters.                   the force creation process by naming the mercenary
+                                                                                    command and establishing its starting funds.
+      For guidelines on operating a mercenary force after its for-
+mation, see Running a Mercenary Force (p. 153).                          FORCE CREATION BASICS
+                                                                               Throughout the creation process, a number of different factors
+      Terminology: In these rules, the term unit will be used as
+it is in the BMR, to refer to a single battlefield unit such as a        influence how many personnel the force recruits (warriors and non-
+'Mech, vehicle or infantry platoon. The term force will be used          combatants) and what their capabilities are. The capabilities of the
+specifically when referring to the mercenary force that a player         force leader and other events in the various stages and sub-stages
+will build.                                                              of development add modifiers to these key areas, reflecting the
+                                                                         competing influences of the merc command's founders and ran-
+FORCE CREATION                                                           dom chance. The two main factors tracked throughout the gener-
+                                                                         ation process are personnel members and a set of point pools.
+      The general procedure for creating a new mercenary com-
+mand is outlined below. The system is designed for compatibility         Personnel
+with the BattleTech and CBT: RPG games. However, players                       Personnel membership consists of six basic types. Three of
+should only use CBT: RPG rules in gamemastered role-playing
+campaigns. Players interested in greater depth may use the               these types--Same, Complementary (Comp), and Distant (Dist)--
+Combat Operations rules expansion to supplement these rules.             refer to warriors, with Same referring to warriors of the same com-
+                                                                         bat role as the founding member (for example, MechWarriors for a
+      Players should read through the entire system at least once        MechWarrior founder). Complementary warriors are those whose
+to get a basic idea of how it works before using it, and gamemas-        specialty complements that of the founder, such as conventional
+ters should feel free to modify any rules to produce fair and            armor recruited by a MechWarrior commander. Distant warriors,
+believable campaigns for their playing groups.                           meanwhile, are farther afield of the founder's specialty, such as
+                                                                         infantry recruited by a founding officer who is an aerospace pilot.
+PROCEDURE OUTLINE                                                        The Warrior Personnel Relation Guide Table below fleshes out this
+      Step 1: Create a Leader                                            relationship. Armored infantry is classified as conventional infantry,
+      Step 2: Running the Paths                                          while armor covers all conventional vehicles, including tanks,
+           Stage 1: Choose a Hiring Hall                                 artillery vehicles, VTOLs, wet naval craft and conventional aircraft.
+           Stage 2: Recruiting
+           Stage 3: Combat Experience                                          For every MechWarrior tracked in this system, vehicle recruits
+      Step 3: Force Identification                                       claim a full crew and infantry claims a full squad. Therefore, when a
+                                                                         creation table result indicates Same for a MechWarrior commander,
+
+                                                                    137
+
+
+                  CREATING A MERCENARY FORCE
+
+WARRIOR PERSONNEL RELATION GUIDE TABLE                                                                  The remaining personnel
+                                                                                                 types, the noncombatants, are
+
+Commander's Role  Same                     Complementary                  Distant                Support (Sup), Medical (Med),
+MechWarrior       MechWarrior              Armor/Aerospace                Infantry               and Administrative (Admin).
+Armor             Armor                    MechWarrior/Aerospace          Infantry               Support personnel represent
+Aerospace         Aerospace                MechWarrior/Armor              Infantry               technicians or mechanics, as the
+Infantry          Infantry                 Armor                          MechWarrior/Aerospace  force's needs demand, and many
+                                                                                                 tend to come with the warriors and
+
+                                                                                                 machines they are used to work-
+
+the commander has recruited a single 'Mech jock, while an identical                                               ing on. Medical personnel repre-
+result for an infantry commander founder could net either a 4-man         sent medics and combat surgeons, who keep the troops fit and
+battle armor squad or a 7-man conventional infantry squad.                patched up during and between battles. Administrators are those
+                                                                          unseen men and women who see to the force's basic supply, food
+
+                  CBT: RPG COMMANDER MODIFIERS TABLE
+
+                                               Personnel Modifiers                                   Point Pool Modifiers
+
+Life Path/Origin                     Same  Comp Dist Sup Med                  Admin              Exp Tech Mass Cash
+Clan Origins                           -1                                        0
+Inner Sphere Origins                    0  -1  -1                    -1   -1     0               +1  +2  0                 -3
+Periphery Origins                      +1                                        0
+Nobility                              +1*  0   0                     0    0     +1               0   0   0                 0
+Academy Path (Incomplete)              -1                                        0
+Academy Path (Complete)                 0  +1  +1                    +1   +1     0               0   -2  0                 -2
+Officer Candidate School               +1                                        0
+Paramilitary Service                    0  *   *                     *    *     +1               0   0   0                 +2
+Training Battalion                     +1                                        0
+Tour of Duty (per pass, 3 max.)        +1  0   +1                    0    0      0               -1  0   0                 -1
+Covert Ops (per pass, 2 max.)           *                                        0
+                                           +1  0                     0    0                      0   0   0                 0
+
+                                           0   0                     0    0                      0   0   0                 0
+
+                                           +1  0                     0    0                      +1  0   0                 0
+
+                                           0   0                     0    0                      +1  0   +1                0
+
+                                           0   0                     +1   0                      +1  +1  0                 0
+
+                                           *   *                     *    *                      +2  +1  -2                0
+
+                                               Personnel Modifiers                                   Point Pool Modifiers
+
+Attribute/Trait/Skill                Same  Comp Dist Sup Med                  Admin              Exp Tech Mass Cash
+Bad Reputation                         -1                                        -1
+Brave                                  +1  -1  -1                    -1   -1     0               0   0   0                 0
+Combat Paralysis                        0                                        0
+Combat Sense                            0  0   0                     0    +1     0               +1  0   0                 0
+Contact or Well-Connected               0                                         *
+Enemy                                   0  0   0                     0    0      -1              -2  0   0                 0
+Good Reputation                         *                                         *
+Land Grant, Property, or Wealth         0  0   0                     0    0     +1               +2  0   0                 0
+Madness                                -1                                        -2
+Timid                                   0  0   0                     *    *      0               0   +1  +1                +1
+Title                                   0                                        0
+Unlucky                                -1  0   0                     -1   -1     -1              0   0   0                 0
+SOC or CHA 3 or less                    0                                        -1
+SOC or CHA 7 or more                    0  *   *                     *    *     +1               0   0   0                 0
+Administration Skill (+3 or higher)     0                                       +1
+Leadership Skill (+3 or higher)         *  0   0                     +1   0      0               0   +1  +2                +1
+Negotiation Skill (+3 or higher)        0                                         *
+Scrounge Skill (+3 or higher)           0  -1  -1                    -2   -2     0               0   0   0                 0
+
+                                           0   0                     0    0                      -1  0   0                 0
+
+                                           0   0                     +1   0                      0   0   +1                +1
+
+                                           -1  -1                    -1   -1                     -2  -1  0                 -1
+
+                                           0   0                     -1   -1                     -1  0   0                 0
+
+                                           0   0                     +1   +1                     +1  0   0                 0
+
+                                           0   0                     +1   0                      0   0   0                 +1
+
+                                           *   *                     0    0                      +1  0   0                 0
+
+                                           0   0                     *    *                      0   0   0                 +1
+
+                                           0   0                     +1   0                      0   +1  0                 +1
+
+* +1 personnel may be applied in any one column marked by an asterisk
+
+                                                                     138
+
+
+CREATING A MERCENARY FORCE
+
+and other logistical needs, which grow more and more necessary                   Jeff's character, Shinto Kubusaka, embarks on
+in larger forces.                                                          forming his own mercenary command. Shinto hails
+                                                                           from the Draconis Combine, where his character grad-
+Point Pools                                                                uated from the prestigious Sun Zhang MechWarrior
+      In addition to the six personnel types tracked throughout            Academy as a MechWarrior. His Life Paths include a
+                                                                           successful run through the Sun Zhang Academy Path,
+force generation, four point pools are used later on to help assign        complete with OCS training, and three tours of duty
+equipment weights and tech level, and also to establish experi-            for the Dragon. In addition, Shinto has accumulated
+ence ratings and the force's starting cash after generation.               the following applicable traits: Brave, three Contacts,
+                                                                           four Enemies, Good Reputation (2) and Wealth (3).
+      During the force creation process, all point pools can go into       His SOC score is 4 and his CHA score is 7. He also
+negatives. However, the Cash Pool cannot voluntarily be pushed             possesses a +4 bonus in the Leadership and
+past -20; random event results can push the Cash Pool past -20,            Negotiation skills.
+but the player cannot choose to do so. On occasion a comman-
+der may add points to any of these pools if an event or condition                In cross-referencing the CBT: RPG Commander
+allows for it.                                                             Modifiers Table, Jeff finds that Shinto qualifies for mod-
+                                                                           ifiers based on Academy Path (Complete), Officer
+      Experience (Exp) Pool: Allows the force commander to                 Candidate School and all three Tours of Duty. He also
+add bonuses to any rolls at the end of force generation, helping           receives a modifier for having the Brave, Contact,
+to increase the combat skills of each force member.                        Enemy, Good Reputation and Wealth traits, irrespective
+                                                                           of the quantity or level of those that vary (so his 3-point
+      Tech Rating (Tech) Pool: Allows the force commander to               Wealth trait applies the same bonuses as a 1-point or a
+add bonuses to any rolls when establishing the technological               10-point trait). His SOC score is neither high enough
+sophistication of the equipment used by all unit types (except for         for a bonus nor low enough for penalties, but he has a
+conventional infantry).                                                    winning CHA score of 7. Finally, his Leadership and
+                                                                           Negotiation scores are both above +3, meaning the
+      Weight Class (Mass) Pool: Allows the founder to do the               bonuses for each will apply.
+same with vehicle weight classes.
+                                                                                 Adding up the results of his academy training and
+      Cash Pool: Used to establish a force's starting funds after          OCS, Shinto finds he is starting with one recruit of the
+generation. Cash Pool points can also be used to change the                Same type (a fellow MechWarrior), and a
+result of die rolls during force creation (see "Burning Cash," p.          Complementary recruit (who may be a tank crew or an
+141).                                                                      aerospace fighter pilot). His three tours of duty each give
+                                                                           him one more MechWarrior, as well as a new technician,
+STEP 1: CREATE A LEADER                                                    plus a total of 3 points in his Exp and Tech Pools. The
+                                                                           Life Paths alone have thus granted Shinto a healthy start
+      The mercenary force's founder/commander heavily influ-               of five MechWarriors (including himself), three techs, a
+ences the allotment of resources and manpower that form a core             tank crew (or fighter pilot) and points that Jeff can use to
+for the new force. Depending on his background, a commander                increase the odds of skilled pilots or better technology.
+may be able to bring more troops or more resources, or a little of
+each. Generally speaking, players may generate this leader                       For Shinto's Attributes, traits and skills, Jeff notes
+using the rules found in CBT: RPG, or may opt for the quick                that several features (such as Contact, Good
+commander generation process outlined below.                               Reputation and his high Leadership/Negotiation skills)
+                                                                           offer flexible personnel options, where he can choose
+CBT: RPG COMMANDER GENERATION                                              what type of recruits he wants. Only two, however
+      If this founding commander is already generated using the            (Good Reputation and Leadership) allow him to select
+                                                                           warrior recruits, so he makes those warriors of the
+CBT: RPG rules, certain Traits and Life Paths can help further             Same type. Deciding to divide the other two flexible
+increase the allotment of points and manpower a starting com-              recruit points between tech support and medics, he
+mander begins with. The CBT: RPG rules allow a multitude of                then adds up the results of all applicable categories
+ways to generate a character that can serve as a mercenary                 and finds that he has gained three new MechWarrior
+force commander, all of which may be applied. Gamemasters of               recruits (for Brave, Good Reputation and Leadership),
+CBT: RPG campaigns may want to bolster a freshly generated                 two new technicians (for Contact, high CHA and
+commander's experience by artificially aging him and providing             Wealth, losing one for Enemy), and two medics (for
+150 free Experience Points per year, using them as appropriate             Brave, high CHA and high Negotiation, losing one for
+to upgrade the character's skills and traits.                              Enemy), plus one administrator (for high CHA and
+
+      A given trait's modifiers are not cumulative unless otherwise
+indicated (as in the case of multiple tours of duty or covert oper-
+ations). This rule also applies to CBT: RPG traits that have vari-
+able levels (such as Good Reputation or Wealth), or that can be
+taken multiple times (such as Enemy and Contact traits).
+
+                                                                      139
+
+
+                             CREATING A MERCENARY FORCE
+
+      Wealth losing one to that damnable Enemy). He has                      skills from the CBT: RPG Commander Modifiers Table, p. 138.
+      also accumulated 3 more points each in his Exp, Mass                   This number can be increased by one for every negative
+      and Cash Pools, and 2 more points in his Tech Pool.                    Attribute, trait or skill the commander also takes. To determine
+                                                                             whether or not a given Attribute, trait or skill is positive or nega-
+FAST COMMANDER GENERATION                                                    tive, simply add up all the applicable personnel and point pool
+      If players would rather not use the CBT: RPG rules to create           modifiers. If the number is less than zero, the Attribute, trait or
+                                                                             skill is negative. Otherwise, it is positive. For purposes of inte-
+a leader, they can quickly generate a commander using the                    gration with the CBT: RPG system, all traits and skills purchased
+tables below to determine his training and service experience.               in this fashion receive the minimum level necessary to attain the
+This method de-emphasizes the commander's character, but can                 bonus, and so a fast-generated commander with Wealth, poor
+quickly produce a capable leader with useful resources to draw               CHA and high Leadership is assumed to have the Wealth (1) trait,
+upon for the force generation process.                                       a CHA score of 3 and a Leadership skill bonus of +3.
+
+      When using this method to generate a commander, the play-                          Kevin wants to build his own mercenary command,
+er simply selects the commander's origins, training, and combat                    but does not want to bother with the lengthy character
+experience, which in turn determine his base Piloting/Gunnery                      generation process of CBT: RPG, and thus opts for the
+target numbers (P/G TNs) and age. The character may choose a                       fast-generation approach. He decides his force's
+maximum of one training type for any commander with Clan ori-                      founder-commander is an Inner Sphere noble, trained
+gins, and up to two training types for an Inner Sphere comman-                     by the family as a MechWarrior before going into the
+der, so long as one of the two is Family Trained. Note that for                    academy. He also decides this commander graduated
+training, the higher base age and lower base P/G target numbers                    with honors, served with a training battalion and then
+apply, while personnel and point pool modifiers are cumulative.                    went through two tours of duty before mustering out to
+                                                                                   seek his own fortune as a mercenary commander.
+      For combat experience, a commander may choose one, two
+or all three experience types, though only the Tour of Duty may                          After tallying up the modifiers from the Fast-
+be taken more than once (to a maximum of three times). The                         Commander Generation Table, Kevin finds his merce-
+commander's origin and experience will further modify the age,                     nary commander is 28 years old (22 after graduating
+skills, personnel and point value numbers.                                         from the academy with honors, plus 2 for the training
+                                                                                   battalion and 4 more for two tours of duty). He also finds
+      As an optional rule, players may wish to add any of the                      the commander's skills are a respectable Piloting 2 and
+Attributes, traits or skills featured for a CBT: RPG-based charac-
+ter (thus gaining the additional personnel and point pool modi-
+fiers) by choosing up to five different positive Attributes, traits or
+
+                                   FAST COMMANDER GENERATION TABLE
+
+                             Base    Base P/G           Personnel Modifiers                     Point Pool Modifiers
+                              Age        TNs
+Highest Training               18         7/6  Same  Comp Dist Sup Med                   Admin  Exp Tech Mass Cash
+Family Trained (Nobility)      18         6/5   +1*                                        +1
+Academy/Clan Dropout           20         5/4    -1  *                       *   *   *      0   0  0               0 +2
+Academy/Clan Graduate          22         4/4     0                                         0
+Academy Honors Graduate        20         4/3    +1  0                       +1  0   0      0   -1 0               00
+Clan Graduate w/2+ Kills                          0                                         0
+                                                     +1                      0   0   0          0  0               00
+
+                                                     +1                      0   0   0          +1 0               00
+
+                                                     0                       0   0   0          0 +1               00
+
+Commander's Origins           Age     P/G      Same Comp Dist                    Sup Med Admin  Exp Tech Mass Cash
+Clan Origins                  Mod    Mod
+Periphery Origins            -2 yrs  -1/-1     -1    -1                      -1  -1  -1  -1     +1 +2              0 -3
+                             +1 yr   +1/0
+                                               +1    +1                      +1  +1 +1   0      0 -2               0 -1
+
+Combat Experience             Age     P/G      Same Comp Dist                    Sup Med Admin  Exp Tech Mass Cash
+Covert Ops (each, 2 max.)     Mod    Mod
+Training Battalion           +4 yrs  -1/-1     *     *                       *   *   *   0      +2 +1 -2 0
+Tour of Duty (each, 3 max.)  +2 yrs  -0/-0
+                             +2 yrs  -1/-1     +1    0                       0   0   0   0      +1 0               +1 0
+
+                                               +1    0                       0   +1  0   0      +1 +1              00
+
+* +1 personnel may be applied in any one column marked by an asterisk for a given condition (once per condition).
+
+                                                                        140

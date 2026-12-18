@@ -1,0 +1,234 @@
+SOURCE: https://www.sarna.net/files/download/data/industrial/bt_ind_3065_a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_industrial_bt_ind_3065_a_zip_20261218.zip
+TITLE: bt_ind_3065_a.zip
+
+ZIP archive with 159 entries:
+  BTIndustries3065/BattTech.HTML (1583 bytes)
+  BTIndustries3065/Pictures/yellow.gif (1207 bytes)
+  BTIndustries3065/Pictures/black.gif (1207 bytes)
+  BTIndustries3065/Pictures/blue.gif (1282 bytes)
+  BTIndustries3065/Pictures/brown.gif (1207 bytes)
+  BTIndustries3065/Pictures/bsc.gif (205 bytes)
+  BTIndustries3065/Pictures/cc.gif (195 bytes)
+  BTIndustries3065/Pictures/cyan.gif (1207 bytes)
+  BTIndustries3065/Pictures/dc.gif (188 bytes)
+  BTIndustries3065/Pictures/dkcyan.gif (1230 bytes)
+  BTIndustries3065/Pictures/dkgreen.gif (1230 bytes)
+  BTIndustries3065/Pictures/dkpurple.gif (2061 bytes)
+  BTIndustries3065/Pictures/dkred.gif (1284 bytes)
+  BTIndustries3065/Pictures/dl.gif (952 bytes)
+  BTIndustries3065/Pictures/fc.gif (205 bytes)
+  BTIndustries3065/Pictures/frr.gif (205 bytes)
+  BTIndustries3065/Pictures/fs.gif (976 bytes)
+  BTIndustries3065/Pictures/fwl.gif (189 bytes)
+  BTIndustries3065/Pictures/gbd.gif (212 bytes)
+  BTIndustries3065/Pictures/green.gif (1345 bytes)
+  BTIndustries3065/Pictures/grey.gif (1207 bytes)
+  BTIndustries3065/Pictures/ind.gif (960 bytes)
+  BTIndustries3065/Pictures/index.gif (173 bytes)
+  BTIndustries3065/Pictures/ISmap.gif (1160 bytes)
+  BTIndustries3065/Pictures/ISmap2.gif (998 bytes)
+  BTIndustries3065/Pictures/jfc.gif (214 bytes)
+  BTIndustries3065/Pictures/la.gif (197 bytes)
+  BTIndustries3065/Pictures/lime.gif (1207 bytes)
+  BTIndustries3065/Pictures/log.gif (950 bytes)
+  BTIndustries3065/Pictures/mc.gif (208 bytes)
+  BTIndustries3065/Pictures/mh.gif (219 bytes)
+  BTIndustries3065/Pictures/oa.gif (199 bytes)
+  BTIndustries3065/Pictures/orange.gif (1207 bytes)
+  BTIndustries3065/Pictures/purple.gif (1207 bytes)
+  BTIndustries3065/Pictures/red.gif (1207 bytes)
+  BTIndustries3065/Pictures/sic.gif (980 bytes)
+  BTIndustries3065/Pictures/starback.gif (1950 bytes)
+  BTIndustries3065/Pictures/svc.gif (202 bytes)
+  BTIndustries3065/Pictures/tc.gif (215 bytes)
+  BTIndustries3065/Pictures/wc.gif (206 bytes)
+  BTIndustries3065/Pictures/back.gif (188 bytes)
+  BTIndustries3065/3060HTML/WCOZPlanets.HTML (482 bytes)
+  BTIndustries3065/3060HTML/CCFrame.html (222 bytes)
+  BTIndustries3065/3060HTML/CCOR.html (48494 bytes)
+  BTIndustries3065/3060HTML/CCPlanets.html (1363 bytes)
+  BTIndustries3065/3060HTML/CMFrame.html (211 bytes)
+  BTIndustries3065/3060HTML/CMOR.html (30587 bytes)
+  BTIndustries3065/3060HTML/CMPlanets.html (546 bytes)
+  BTIndustries3065/3060HTML/DCFrame.html (216 bytes)
+  BTIndustries3065/3060HTML/DCOR.html (54979 bytes)
+  BTIndustries3065/3060HTML/DCPlanets.html (1589 bytes)
+  BTIndustries3065/3060HTML/Download.HTML (1833 bytes)
+  BTIndustries3065/3060HTML/FRRFrame.HTML (226 bytes)
+  BTIndustries3065/3060HTML/FRROR.HTML (4062 bytes)
+  BTIndustries3065/3060HTML/FRRPlanets.HTML (411 bytes)
+  BTIndustries3065/3060HTML/FSFrame.html (214 bytes)
+  BTIndustries3065/3060HTML/FSOR.html (59958 bytes)
+  BTIndustries3065/3060HTML/FSPlanets.html (1927 bytes)
+  BTIndustries3065/3060HTML/FWLFrame.html (220 bytes)
+  BTIndustries3065/3060HTML/FWLOR.html (83765 bytes)
+  BTIndustries3065/3060HTML/FWLPlanets.html (2584 bytes)
+  BTIndustries3065/3060HTML/GBDFrame.HTML (217 bytes)
+  BTIndustries3065/3060HTML/GBDOR.HTML (9532 bytes)
+  BTIndustries3065/3060HTML/GBDPlanets.HTML (530 bytes)
+  BTIndustries3065/3060HTML/JFCOZ.HTML (6274 bytes)
+  BTIndustries3065/3060HTML/JFCOZFrame.HTML (238 bytes)
+  BTIndustries3065/3060HTML/JFCOZPlanets.HTML (360 bytes)
+  BTIndustries3065/3060HTML/LAFrame.html (214 bytes)
+  BTIndustries3065/3060HTML/LAOR.html (80502 bytes)
+  BTIndustries3065/3060HTML/LAPlanets.html (1914 bytes)
+  BTIndustries3065/3060HTML/Log.HTML (9841 bytes)
+  BTIndustries3065/3060HTML/MCFrame.html (221 bytes)
+  BTIndustries3065/3060HTML/MCOR.html (9777 bytes)
+  BTIndustries3065/3060HTML/MCPlanets.html (534 bytes)
+  BTIndustries3065/3060HTML/MHFrame.HTML (215 bytes)
+  BTIndustries3065/3060HTML/MHOR.HTML (1783 bytes)
+  BTIndustries3065/3060HTML/MHPlanets.HTML (281 bytes)
+  BTIndustries3065/3060HTML/OAFrame.html (218 bytes)
+  BTIndustries3065/3060HTML/OAOR.html (8563 bytes)
+  BTIndustries3065/3060HTML/OAPlanets.html (644 bytes)
+  BTIndustries3065/3060HTML/ORFrame.html (231 bytes)
+  BTIndustries3065/3060HTML/ORMenu.html (3628 bytes)
+  BTIndustries3065/3060HTML/ORMenuBar.html (2890 bytes)
+  BTIndustries3065/3060HTML/Osiris.htm (7465 bytes)
+  BTIndustries3065/3060HTML/TCFrame.html (217 bytes)
+  BTIndustries3065/3060HTML/TCOR.html (24828 bytes)
+  BTIndustries3065/3060HTML/TCPlanets.html (912 bytes)
+  BTIndustries3065/3060HTML/WCOZ.HTML (6445 bytes)
+  BTIndustries3065/3060HTML/WCOZFrame.HTML (229 bytes)
+  BTIndustries3065/3060HTML/About.HTML (13511 bytes)
+  BTIndustries3065/3060HTML/Index/VehicleMenu.html (674 bytes)
+  BTIndustries3065/3060HTML/Index/AircraftFrame.html (221 bytes)
+  BTIndustries3065/3060HTML/Index/AircraftMenu.html (698 bytes)
+  BTIndustries3065/3060HTML/Index/Armor.html (19449 bytes)
+  BTIndustries3065/3060HTML/Index/ArmorFrame.html (212 bytes)
+  BTIndustries3065/3060HTML/Index/ArmorMenu.html (667 bytes)
+  BTIndustries3065/3060HTML/Index/Ballistic.html (12649 bytes)
+  BTIndustries3065/3060HTML/Index/BallisticFrame.html (231 bytes)
+  BTIndustries3065/3060HTML/Index/BallisticMenu.html (1614 bytes)
+  BTIndustries3065/3060HTML/Index/BattleMech.html (23181 bytes)
+  BTIndustries3065/3060HTML/Index/BattleMechFrame.html (227 bytes)
+  BTIndustries3065/3060HTML/Index/BattleMechMenu.html (860 bytes)
+  BTIndustries3065/3060HTML/Index/company_abbreviations.html (14333 bytes)
+  BTIndustries3065/3060HTML/Index/CompanyAbbrevFrame.html (256 bytes)
+  BTIndustries3065/3060HTML/Index/CompanyAbbrevMenu.html (2074 bytes)
+  BTIndustries3065/3060HTML/Index/Electronic.html (38745 bytes)
+  BTIndustries3065/3060HTML/Index/ElectronicFrame.html (227 bytes)
+  BTIndustries3065/3060HTML/Index/ElectronicMenu.html (1214 bytes)
+  BTIndustries3065/3060HTML/Index/Energy.html (16021 bytes)
+  BTIndustries3065/3060HTML/Index/EnergyFrame.html (215 bytes)
+  BTIndustries3065/3060HTML/Index/EnergyMenu.html (1229 bytes)
+  BTIndustries3065/3060HTML/Index/Engine.html (26398 bytes)
+  BTIndustries3065/3060HTML/Index/EngineFrame.html (215 bytes)
+  BTIndustries3065/3060HTML/Index/EngineMenu.html (683 bytes)
+  BTIndustries3065/3060HTML/Index/IndexMenu.html (1395 bytes)
+  BTIndustries3065/3060HTML/Index/MechComp.html (8039 bytes)
+  BTIndustries3065/3060HTML/Index/MechCompFrame.html (233 bytes)
+  BTIndustries3065/3060HTML/Index/MechCompMenu.html (815 bytes)
+  BTIndustries3065/3060HTML/Index/Missile.html (14531 bytes)
+  BTIndustries3065/3060HTML/Index/MissileFrame.html (225 bytes)
+  BTIndustries3065/3060HTML/Index/MissileMenu.html (1508 bytes)
+  BTIndustries3065/3060HTML/Index/SpaceComp.html (11661 bytes)
+  BTIndustries3065/3060HTML/Index/SpaceCompFrame.html (235 bytes)
+  BTIndustries3065/3060HTML/Index/SpaceCompMenu.html (979 bytes)
+  BTIndustries3065/3060HTML/Index/Spacecraft.html (8196 bytes)
+  BTIndustries3065/3060HTML/Index/SpacecraftFrame.html (227 bytes)
+  BTIndustries3065/3060HTML/Index/SpacecraftMenu.html (750 bytes)
+  BTIndustries3065/3060HTML/Index/Vehicle.html (12386 bytes)
+  BTIndustries3065/3060HTML/Index/VehicleFrame.html (218 bytes)
+  BTIndustries3065/3060HTML/Index/Aircraft.html (5505 bytes)
+  BTIndustries3065/3060HTML/ImageMap/TC.html (484 bytes)
+  BTIndustries3065/3060HTML/ImageMap/CC.html (494 bytes)
+  BTIndustries3065/3060HTML/ImageMap/CJF.gif (3054 bytes)
+  BTIndustries3065/3060HTML/ImageMap/CJF.HTML (521 bytes)
+  BTIndustries3065/3060HTML/ImageMap/CW.gif (3151 bytes)
+  BTIndustries3065/3060HTML/ImageMap/CW.HTML (504 bytes)
+  BTIndustries3065/3060HTML/ImageMap/DC.gif (4416 bytes)
+  BTIndustries3065/3060HTML/ImageMap/DC.html (482 bytes)
+  BTIndustries3065/3060HTML/ImageMap/FC.gif (5057 bytes)
+  BTIndustries3065/3060HTML/ImageMap/FC.html (494 bytes)
+  BTIndustries3065/3060HTML/ImageMap/FRR.gif (2676 bytes)
+  BTIndustries3065/3060HTML/ImageMap/FRR.HTML (501 bytes)
+  BTIndustries3065/3060HTML/ImageMap/FWL.gif (5175 bytes)
+  BTIndustries3065/3060HTML/ImageMap/FWL.html (489 bytes)
+  BTIndustries3065/3060HTML/ImageMap/GBD.gif (3077 bytes)
+  BTIndustries3065/3060HTML/ImageMap/GBD.HTML (491 bytes)
+  BTIndustries3065/3060HTML/ImageMap/IS3060.gif (8857 bytes)
+  BTIndustries3065/3060HTML/ImageMap/LA.gif (4704 bytes)
+  BTIndustries3065/3060HTML/ImageMap/LA.html (478 bytes)
+  BTIndustries3065/3060HTML/ImageMap/MapData.html (5594 bytes)
+  BTIndustries3065/3060HTML/ImageMap/MapFrame.html (241 bytes)
+  BTIndustries3065/3060HTML/ImageMap/MC.gif (3406 bytes)
+  BTIndustries3065/3060HTML/ImageMap/MC.html (492 bytes)
+  BTIndustries3065/3060HTML/ImageMap/MH.gif (2792 bytes)
+  BTIndustries3065/3060HTML/ImageMap/MH.HTML (480 bytes)
+  BTIndustries3065/3060HTML/ImageMap/OA.gif (3077 bytes)
+  BTIndustries3065/3060HTML/ImageMap/OA.html (486 bytes)
+  BTIndustries3065/3060HTML/ImageMap/TC.gif (3571 bytes)
+  BTIndustries3065/3060HTML/ImageMap/CC.gif (4999 bytes)
+
+--- Preview: BTIndustries3065/BattTech.HTML ---
+<HTML>
+<HEAD>
+<TITLE>Crouton Command</TITLE>
+</HEAD>
+<BODY BGCOLOR="2F0000" TEXT="FFC000" LINK="F06000" ALINK="C0C0C0" VLINK="F06000" BORDER="FFC000">
+<CENTER>
+
+<FONT COLOR="FFC000">
+<H2>Enter the Crouton Command</H2>
+</FONT>
+<FONT COLOR="FF6000"><H1><I>BattleTech</I></H1></FONT></TD>
+<H2>Strategic Operations Center</H2>
+<BR>
+Updated February 10th, 2002
+<BR>
+<HR>
+<FONT COLOR="FF6000"><H2>BattleTech: Industries</H2></FONT>
+</CENTER>
+<P>
+<A HREF="3060HTML/ORFrame.HTML">BattleTech: Industries</A> -
+Browse through a thoroughly updated database of the military industrial production in the
+Inner Sphere and Periphery. <A HREF="3060HTML/ORFrame.HTML"><I>BattleTech: Industries</I></A>
+takes the outdated <I>Industries</I> portion of <I>Objective Raids</I> and brings it up to
+snuff with all of the new 'Mechs, vehicles, fighters, dropships, and jumpships detailed
+since in various FASA publications, including <I>Technical Readouts</I>, <I>Field Manuals</I>,
+and other <I>Sourcebooks</I>. A useful resource for building <I>BattleTech</I> scenarios and
+<I>MechWarrior</I> adventures.
+</P>
+<HR>
+<BR>
+<SMALL>
+BattleTech was a Registered Trademark of FASA Corporation. Original BattleTech
+material was Copyright 1997 by FASA Corporation. All Rights were Reserved.
+Still used without permission. Any use of FASA Corporation's copyrighted material
+or trademarks in this file should not be viewed as a challenge to those
+copyrights or trademarks (or to whomever happens to hold said copyrights or
+trademarks today.)
+</SMALL>
+</CENTER>
+</BODY>
+</HTML>
+
+--- Preview: BTIndustries3065/3060HTML/WCOZPlanets.HTML ---
+<HTML>
+<HEAD>
+<TITLE>Wolf Clan Occupational Zone Planets</TITLE>
+</HEAD>
+<BODY BACKGROUND="../Pictures/dkred.gif" TEXT="FFFFFF" LINK="FFFFFF" ALINK="C0C0C0" VLINK="FFFFFF">
+<STRONG>Planets</STRONG><BR>
+<BR>
+<A HREF="WCOZ.HTML#KIRCHBACH" TARGET="RIGHT">Kirchbach</A><BR>
+<A HREF="WCOZ.HTML#RASALHAGUE" TARGET="RIGHT">Rasalhague</A><BR>
+<A HREF="WCOZ.HTML#SATALICE" TARGET="RIGHT">Satalice</A><BR>
+<A HREF="WCOZ.HTML#IMPORTS" TARGET="RIGHT">Imports</A><BR>
+</BODY>
+</HTML>
+
+--- Preview: BTIndustries3065/3060HTML/CCFrame.html ---
+<HTML>
+<HEAD>
+<TITLE>BattleTech Industries - Capellan Confederation</TITLE>
+</HEAD>
+<FRAMESET COLS="150,*">
+<FRAME SRC="CCPlanets.HTML" NAME="LEFT" NORESIZE>
+<FRAME SRC="CCOR.HTML" NAME="RIGHT">
+</FRAMESET>
+</HTML>

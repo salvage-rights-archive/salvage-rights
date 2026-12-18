@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/missions/srm1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_missions_srm1_zip_20261218.zip
+TITLE: srm1.zip
+
+ZIP archive with 2 entries:
+  newmission.txt (282 bytes)
+  Srm1.mwm (48128 bytes)
+
+--- Preview: newmission.txt ---
+Hi 
+
+This is the final version of the Winner takes all mission.
+Any comments can be sent to sullivan@sierra.net
+unzip the srm1.mwm to yours mercs\missions directory.
+Please do not send me mail asking how to make missions. 
+I took the time to figure it out and so should you.
+

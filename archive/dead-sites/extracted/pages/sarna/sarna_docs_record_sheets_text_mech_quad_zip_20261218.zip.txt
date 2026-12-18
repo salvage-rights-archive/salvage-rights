@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/mech_-_quad.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_mech_quad_zip_20261218.zip
+TITLE: mech_-_quad.zip
+
+ZIP archive with 1 entries:
+  mech_-_quad.txt (3115 bytes)
+
+--- Preview: mech_-_quad.txt ---
+Quad Mech Record Sheet
+| Mech Data |
+Type____________________Tonnage_____ Walking MP___ Running MP___ Jumping MP___
+Weapons Inventory
+#     Type     Location   Pod Space_____________
+___ __________ ________   Ammo: Auto Cannon Rounds__________
+___ __________ ________         M.G. Rounds__________
+___ __________ ________         S.R.M. Packs__________Missles per pack_____
+___ __________ ________         L.R.M. Packs__________Missles per pack_____
+___ __________ ________   Total Heat Sinks OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+___ __________ ________   Single [ ]  Double [ ]
+___ __________ ________   Warrior Data
+___ __________ ________   Name__________G. Skill__________  P. Skill__________
+___ __________ ________   Hits Taken:  1st [3]  2nd [5]  3rd [7]
+___ __________ ________                4th [10]  5th [11]  6th [Dead]
+| Armor |
+Head OOOOOOOOO
+Center Torso OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Left Torso OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Right Torso OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Left Foreward Leg OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Right Foreward Leg OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Left Rear Leg OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Right Rear Leg OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Center Torso Rear OOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Left Torso Rear OOOOOOOOOOOOOOOOOOOOOO
+Right Torso Rear OOOOOOOOOOOOOOOOOOOOOO
+| Internal Structure |
+Center Torso OOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+Left Torso OOOOOOOOOOOOOOOOOOOOOOOOO
+Right Torso OOOOOOOOOOOOOOOOOOOOOOOOO
+Left Foreward Leg OOOOOOOOOOOOOOOOOOOO
+Right Foreward Leg OOOOOOOOOOOOOOOOOOOO
+Left Rear Leg OOOOOOOOOOOOOOOOOO
+Right Rear Leg OOOOOOOOOOOOOOOOOO
+| Crits |
+Head        1__________2__________3__________4__________5__________6__________
+C. Torso 1{ 1__________2__________3__________4__________5__________6__________
+         2{ 1__________2__________3__________4__________5__________6__________
+L. Torso 1{ 1__________2__________3__________4__________5__________6__________
+         2{ 1__________2__________3__________4__________5__________6__________
+R. Torso 1{ 1__________2__________3__________4__________5__________6__________
+         2{ 1__________2__________3__________4__________5__________6__________
+L. F. Leg   1__________2__________3__________4__________5__________6__________
+R. F. Leg   1__________2__________3__________4__________5__________6__________       
+L. R. Leg   1__________2__________3__________4__________5__________6__________
+R. R. Leg   1__________2__________3__________4__________5__________6__________
+Engine Hits [ ] [ ] [ ] | Gyro Hits [ ] [ ] | Sensor Hits [ ] [ ]
+Heat Scale - MTF = Modifier to fire, S = Shutdown, AE = Ammo Explosion
+[1]        [7]         [13]+2 MTF   [19]AE,4+    [25]-5 MP
+[2]        [8]+1 MTF   [14]S,4+     [20]-4 MP    [26]S,10+
+[3]        [9]         [15]-3 MP    [21]         [27]
+[4]        [10]-2 MP   [16]         [22]S,8+     [28]AE,8+
+[5]-1 MP   [11]        [17]+3 MTF   [23]AE,6+    [29]
+[6]        [12]        [18]S,6+     [24]+4 MTF   [30]Shutdown
+
+
+
+
+
+
+

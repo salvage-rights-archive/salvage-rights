@@ -1,0 +1,495 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/official/printerfriendly_classic_battletech_quickstart.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_official_printerfriendly_classic_battletech_quickstar_20261218.pdf
+TITLE: printerfriendly_classic_battletech_quickstart.pdf
+
+CLASSIC
+
+ BATTLETECH �
+
+     QUICK-START RULES
+
+                                   Printer Friendly Version
+
+                  Strap yourself into the ultimate suit of armor--the
+                BattleMech�. Thirty feet tall and weighing up to 100
+               tons, this humanoid engine of destruction is a walking
+             arsenal, with enough firepower to level a city block. The
+               Classic BattleTech� game system takes you into the
+                world of the 31st Century, where war has become a
+               way of life as vast empires and tiny factions battle for
+             control of humankind. In command of the most powerful
+              machine on the battlefield, your MechWarrior� fights to
+                 take a planet or end an empire. We have specially
+               designed these quick-start rules to hurtle you onto the
+             battlefields of the thirty-first century in just minutes, with
+                 everything you need to play--including a map and
+               'Mech counters--provided. All you need to provide is
+
+                        your imagination and two six-sided dice!
+
+� 2001 WizKids, L.L.C. BattleTech is a registered trademark of WizKids, L.L.C. All Rights Reserved. Original contents of
+Classic BattleTech Quick Start rules Copyright � 2001 Fantasy Productions L.L.C. This book has been created for
+unlimited private use and enjoyment in promotion of the Classic Battletech game. For more information, please contact
+Fantasy Productions at 1608 N. Milwaukee, Suite 1005 Chicago, IL 60647 or at the Official Classic Battletech Website at
+http://www.classicbattletech.com.
+
+                                                                                                                      Page 1 of 10
+
+
+Classic Battletech Quick Start Rules                                                                             Page 2 of 10
+
+QUICK START RULES                                               opportunity to move and fire their weapons. Each turn
+                                                                consists of several smaller segments of time, called phases.
+The following rules have been specifically created to           During each phase you will take one specific type of action,
+help new players get into the action of BattleTech as           such as movement or combat. You will execute the phases
+quickly as possible. In order to make the game more             of every turn in a specific order. Each turn includes the
+enjoyable and easier to understand for beginning                following phases, performed in the following order:
+players, some rules have been simplified while others
+have been left out. Read through these rules once (it                     1. Initiative Phase
+won't take long), then start by playing the Training                      2. Movement Phase
+scenario. After playing a few games of these quick-start                  3. Weapon Attack Phase
+rules you'll be ready to move onto the challenge and                      4. End Phase
+excitement of the complete rules in the Classic
+BattleTech box set! BattleTech is a game for two or             INITIATIVE PHASE
+more players. For simplicity's sake, beginning players          1. One player from each side rolls 2D6 and adds the
+should divide themselves evenly between two teams,
+with each player taking charge of only one BattleMech.               results together to determine his team's Initiative. The
+In your first few games, your only goal will be to destroy           team with the higher result has the Initiative throughout
+the other team. The last team with at least one functional           the turn. Re-roll a tied result.
+BattleMech left on the board wins. As you become more
+familiar with these rules, you can begin to operate more        MOVEMENT PHASE
+than one BattleMech at one time and can even come up            2. The team that lost the Initiative chooses one
+with your own game objectives.
+                                                                     BattleMech and moves it first.
+PLAYING PIECES                                                  3. The team that won the Initiative moves one BattleMech.
+
+Classic BattleTech Quick-Start Rules contains four                   Movement alternates between sides until all
+stand-up BattleMech playing pieces that can you can cut              BattleMechs have been moved. Each time a player is
+out and represent the BattleMechs you are playing.                   required to move a BattleMech, he may designate a
+These playing pieces are used to show the position of                movement for any BattleMech that has not been
+each 'Mech on the mapsheet and keep track of its                     destroyed, even if the move is to simply stand immobile.
+movement during the game.
+                                                                WEAPON ATTACK PHASE
+RECORD SHEETS                                                   4. The team that lost the Initiative chooses a BattleMech
+
+The BattleMech record sheet is used to keep track of the             to declare fire first. He must declare any attacks he
+damage done to a BattleMech during combat. It also                   plans to make using his BattleMech's weapons,
+shows the capabilities of the BattleMech, including its              specifying which weapons he will fire and at what
+movement speeds and weapons. We have included four                   target.
+special Quick-Start record sheets in these rules. On the        5. The team that won the Initiative chooses a BattleMech
+back of each of these record sheets are the few                      to declare fire next. The player controlling that
+important tables that you will refer to during game play.            BattleMech declares any attacks he plans to make
+                                                                     using that BattleMech's weapons as described above.
+MAPSHEETS                                                            The act of declaring attacks alternates between players
+                                                                     until all fire has been declared. Each time a player is
+In BattleTech, games are played on 22-by-17 inch                     required to declare attacks for a BattleMech, he may
+mapsheets that are divided into six-sided areas called               declare an attack for any BattleMech that has not been
+hexes, which regulate movement and combat between                    destroyed, even if the declaration is to not make any
+'Mechs. Mapsheets can be filled with woods, rivers,                  attacks.
+lakes, mountains, and more. For ease of play, the               6. Weapons fire is resolved one BattleMech at a time. All
+mapsheet included in the Quick Start rules only contains             weapons attacks by one BattleMech should be resolved
+light and heavy woods terrain.                                       before those of the next BattleMech in order for the
+                                                                     players to more easily track which weapons have fired.
+DICE                                                            7. Damage from weapons attacks takes effect. Players
+                                                                     record damage as attacks are resolved, but this
+In BattleTech you will use two six-sided dice, preferably            damage does not affect the BattleMech's ability to
+of two different colors. If the situation requires you to roll       attack in this phase. This means a BattleMech may
+one die, the rules indicate this in shorthand as 1D6.                make its declared attacks even if the BattleMech or its
+Unless otherwise noted, the abbreviation 2D6 means                   weapons are destroyed. At the end of the phase, all
+that you should roll both dice and add the results                   damage takes effect immediately.
+together.
+                                                                END PHASE
+SEQUENCE OF PLAY                                                8. Repeat Steps 1 through 7 until one side has destroyed
+
+A BattleTech game consists of a series of turns. During              all of the other side's BattleMechs--they win the
+each turn, all BattleMechs on the map have an                        scenario. If the last BattleMechs from each team are
+                                                                     destroyed simultaneously, the game is a draw.
+
+
+Classic Battletech Quick Start Rules                                                         Page 3 of 10
+
+MOVEMENT                                                         FACING
+
+BattleMechs change their position and location on the            Every hex on the map has six edges, called hexsides. In
+mapsheet by performing any one of several movements              BattleTech, every BattleMech must be oriented to face one
+or movement actions. During the Movement Phase of                of those six hexsides. A BattleMech is considered to be
+each turn, each player must choose one mode of                   facing the direction its feet are pointing. A BattleMech's
+movement (walking or running) that his BattleMech will           facing affects both movement (see below) and combat (see
+use during that turn. When it is your turn to move a             Combat, p. 7), and can only be changed during the
+BattleMech, you must announce what movement mode                 Movement Phase.
+you are using. Within the limits of the rules, you will
+always choose how your BattleMech moves.                         FACING CHANGE
+                                                                 Changing a BattleMech's facing costs 1 MP per hexside
+MOVEMENT BASICS                                                  changed. For example, a 180-degree turn (a change of
+                                                                 three hexsides) would cost a BattleMech 3 MP.
+A BattleMech spends 1 Movement Point (MP) to move 1
+hex. If the BattleMech is entering a hex containing                                     A player wants to move the BattleMech in
+anything other than Clear terrain, this cost usually                                    the diagram from Hex A to Hex B. The
+increases as shown in the Movement Cost Table on the                                    BattleMech is currently facing Hex C,
+back of the BattleMech Quick-Start Record Sheets. The                                   however, and so cannot legally move to
+forests and terrain areas on a BattleTech Mapsheet                                      Hex B. If the BattleMech changes its
+represent a mixture of terrain found on habitable worlds                                facing, as shown in Figure 2, the
+of the Inner Sphere. The symbols below designate each                                   BattleMech can now legally move into
+type of terrain.                                                                        Hex B. This facing change costs 1 MP.
+
+                CLEAR                                                                    If the player wanted to move the
+                Clear terrain represents fields, meadows                                BattleMech into Hex D (without moving
+                and other grasslands. The ground is firm                                backward), the BattleMech would have to
+                and may be gently rolling, but its elevation                            make a two-hexside facing change, at a
+does not change significantly from one side of the hex to                               cost of 2 MP.
+the other. If a hex is not clearly marked as containing
+another terrain type, assume it is clear.                        MOVEMENT MODES
+
+                LIGHT WOODS                                      At the beginning of each BattleMech's movement, a player
+                Light woods terrain is covered with sparse       must select one of the following movement modes for his
+                trees of up to 12 meters in height.              BattleMech. A BattleMech may not combine movement
+                BattleMechs cannot cross this terrain as         modes during a turn.
+easily as clear terrain. Unless the wood is relatively
+large, 'Mechs may have line of sight through light woods.        STANDING STILL
+(See Intervening Terrain in Combat).                             If you declare that the BattleMech will stand still, your
+                                                                 BattleMech stays in the hex in which it started the turn. It
+                HEAVY WOODS                                      may expend no MP during the turn. It does not move at all,
+                Heavily wooded terrain is covered thickly        not even to change facing. Standing still gives no penalty to
+                with 12-meter-tall trees, making movement        weapons fire, and allows attackers to fire on the BattleMech
+                through these areas very difficult. It is very   without target movement penalties.
+difficult to see through heavy woods. (See Intervening
+Terrain in Combat).                                              WALKING
+                                                                 If you declare that the BattleMech will walk, your BattleMech
+                             MOVEMENT DIRECTION                  may expend a number of MP up to its walking MP rating. A
+                             A BattleMech can move forward       walking BattleMech suffers a small penalty to its to-hit
+                             into the hex it is facing or        number when firing weapons. As a moving target, a walking
+                             backward into the hex directly to   BattleMech may also be harder to hit.
+                             its rear. It cannot move into any
+                             other hex unless it first changes   RUNNING
+                             its facing (see Facing). The        A BattleMech can move further in a turn when running than
+                             diagram below shows the two         it can walking. You may spend up to the Running MP rating
+                             hexes that a BattleMech may         of your BattleMech each turn. A BattleMech that is running
+                             enter without changing its facing.  suffers penalties to its to-hit number when firing weapons,
+                                                                 but its speed may make the BattleMech a more difficult
+Backward Movement                                                target to hit. A BattleMech can not move backward while
+During the course of its movement a BattleMech can               running.
+move forward, backward and change direction in any
+manner the player chooses, as long as the BattleMech             STACKING
+possesses the required number of Movement Points. A
+BattleMech may not run backward.                                 During the Movement Phase, a BattleMech may move
+
+                                                                 through hexes occupied by other friendly BattleMechs. A
+
+                                                                 BattleMech may not however move through a hex occupied
+
+                                                                 by an enemy BattleMech, nor may it end its movement in a
+
+                                                                 hex  occupied  by  another  BattleMech.
+
+
+Classic Battletech Quick Start Rules                                                                          Page 4 of 10
+
+COMBAT                                                                                                    This diagram illustrates
+                                                                                                          some of the principles
+After you complete the Movement Phase of the turn,                                                        governing line of sight.
+your BattleMechs may engage in combat. BattleMechs                                                        The BattleMech in Hex A
+make weapon attacks using armaments such as                                                               wants to make an attack
+missiles, lasers and autocannons. In BattleTech,                                                          this turn. Checking LOS
+weapon attacks inflict damage on the armor that protects                                                  for the BattleMech in Hex
+every BattleMech. When an attack or series of attacks                                                     A to the other 'Mechs
+destroys all of a location's Armor Points, any remaining     shown, we find the following conditions: 'Mech A has clear
+damage affects the next location inward as shown on the      LOS to the 'Mechs in hexes B and C, as there is no
+Damage Transfer Diagram on the BattleMech Quick-             intervening terrain. LOS to the 'Mech in hex D passes
+Start Record Sheets.                                         directly between a Clear hex and a Light Woods hex. The
+                                                             target player chooses for the LOS to be affected by the light
+ATTACK DECLARATION                                           woods. This choice does not block LOS, however, because
+                                                             the heavy woods in the target hex are not intervening, and
+As described in Playing the Game, all attacks are            therefore have no effect on LOS. The LOS to both 'Mechs E
+declared before any are resolved. Only those weapon          and F are blocked because there are at least one Light and
+attacks that you declared during the weapon attack           one Heavy Woods hexes intervening. You can use the
+declaration are resolved in the Weapon Attack Phase.         diagram to practice finding LOS with the other 'Mechs. Try
+All attacks that are declared must be resolved, even if      to determine how many targets each 'Mech can see, and
+the intended target is destroyed before all attacks          compare your results to the correct results that follow: Hex
+against it have been made. Likewise, you cannot make         B has 4 targets, Hex C has 3 targets, Hex D has 4 targets
+attacks that were not declared. In other words, you must     and Hex E has 2 targets.
+shoot at the BattleMech you declared an attack upon
+and you cannot switch targets once you have made an          WEAPON ATTACKS
+attack declaration.
+                                                             During the Weapon Attack Phase, players use their
+LINE OF SIGHT                                                BattleMechs' armaments to attempt to inflict damage on
+                                                             targets. For one BattleMech to fire at another, the attacking
+In order to make an attack against a target, there must      BattleMech must have a clear line of sight to the target and
+be a clear line of sight (LOS) between the attacker and      the target must be within the range and firing arc of the
+the intended target. The LOS between two BattleMechs         weapons the attacking player wishes to use. The attacking
+is defined by a straight line running from the center of     player then calculates the likelihood of a shot hitting the
+the attacking BattleMech's hex to the center of the target   target based on the range to the target, movement of the
+BattleMech's hex. Any hexes that this line passes            target and attacker, intervening terrain, and other factors.
+through are along the LOS, even if the line barely           Players fire each weapon on a BattleMech individually, and
+crosses a hex. If the LOS passes exactly between two         can fire as many or as few of their BattleMech's weapons at
+hexes, it is up to the player of the targeted BattleMech to  the target as they wish, within the restrictions described
+decide which of the two hexes the LOS passes through.        below. Each weapon may be fired only once per turn. If the
+The hexes containing the attacking and target                attack hits the target, the attacking player determines the
+BattleMechs are not considered in determining LOS, and       damage location, and the target player records the result on
+they never intervene or interfere with LOS in any way.       the damaged BattleMech's record sheet.
+
+INTERVENING TERRAIN                                          AMMUNITION EXPENDITURE
+Terrain along the LOS between the attacker and the           If the weapon fired uses ammunition, the player marks off
+target that is actually in the LOS (not including the hexes  one shot of ammunition in the 'Mech Data section of the
+occupied by the attacker and target) is called intervening   record sheet, next to the appropriate type of ammunition.
+terrain. Intervening terrain has the following effects on    When a weapon is out of ammunition, it can no longer be
+LOS.                                                         fired.
+
+Light Woods: Three or more hexes of intervening Light        FIRING ARCS
+Woods block LOS. One hex of intervening Light Woods
+combined with one or more hexes of intervening Heavy         If an attacking BattleMech has
+Woods will also block LOS.                                   LOS to its intended target, the
+                                                             attacking player can then check
+Heavy Woods: Two or more hexes of intervening Heavy          the firing arcs of his BattleMech's
+Woods block LOS. One hex of intervening Heavy Woods          weapons to see which weapons
+combined with one or more hexes of intervening Light         can hit the target. The following
+Woods will also block LOS.                                   diagram illustrates the boundaries of a BattleMech's firing
+                                                             arc. To determine the exact boundaries of the arc, draw
+BattleMechs: Intervening BattleMechs have no effect on       straight lines from the firing unit through Hexes A and B, as
+LOS or attacks.
+
+
+Classic Battletech Quick Start Rules                                                                           Page 5 of 10
+
+shown in the appropriate diagram. The firing arc includes     appear in the Weapons Inventory box on the 'Mech's record
+the hexes between the two lines, as well as the hexes         sheet. Ranges are expressed in numbers of hexes. A
+through which these lines pass. (Note that the following      weapon's maximum range is divided into three distances:
+firing arc extends from the firing BattleMech to the edge     short, medium and long. Find the distance to the target in
+of the playing area.)                                         the row for the appropriate weapon, and determine if the
+                                                              BattleMech's current range is short, medium, long or out of
+The maximum ranges for different weapons are                  range. A shot at short range requires no to-hit modifier. A
+described in the Weapons Inventory of each record             medium range shot has a +2 to-hit modifier, while a shot at
+sheet.                                                        long range has a +4 modifier. Weapons cannot hit a target
+                                                              at a distance greater than the weapon's long range.
+FIRING WEAPONS
+                                                              Attacker Movement
+After a player has determined that a target is within LOS     The attacker movement modifier is based on the movement
+and has determined the firing arc of his weapons, the         mode the attacking BattleMech used in the turn, regardless
+BattleMech may make a weapon attack. The player               of the actual MP or distance moved.
+counts the range in hexes to the target to determine the
+base to-hit number for the attack. For each weapon he         Target Movement
+will fire, the player determines if the shot is more or less  The target movement modifiers are based on the hexes
+difficult than normal by factoring in terrain, movement,      traversed rather than the number of Movement Points
+and other conditions. These factors will add modifiers to     spent. If the target moved both backward and forward in the
+the base to-hit number to create a modified to-hit            turn, base the movement modifier on the number of hexes
+number. The more difficult the shot is because of             moved from the hex in which the 'Mech last reversed its
+distance, concealment by terrain or movement, the             movement. For example, if the target moved backward 3
+higher the modified to-hit number. The player then rolls      hexes and then forward 2 hexes, the target movement
+2D6 to see if the attack hits the target. If the result is    modifier would be based only on the final 2 hexes of
+equal to or greater than the modified to-hit number, the      movement, resulting in a Target Movement Modifier of 0.
+attack hits its target. If the fired weapon requires
+ammunition, the player marks off one shot of                  Terrain Modifiers
+ammunition. Each weapon may be fired only once per            Terrain can affect the probability of a successful shot by
+turn.                                                         forcing the attacker to account for intervening land features
+                                                              and partial cover. Specific terrain modifiers appear below.
+BASE TO-HIT NUMBER
+The base to-hit number for a weapon attack is 4.              Light Woods: Add a terrain modifier of +1 if the target
+                                                              occupies a Light Woods hex. Additionally, modify the to-hit
+MODIFIED TO-HIT NUMBER                                        number by +1 per hex of Light Woods intervening between
+The modified to-hit number equals the base to-hit             the attacker and the target. (The woods must be intervening
+number plus all modifiers for range, movement, terrain,       as defined in Line of Sight.)
+and other factors discussed in To-Hit Modifiers below. If
+the modified to-hit number is greater than 12, the shot       Heavy Woods: Add a terrain modifier of +2 if the target
+automatically misses. If a player determines that his         occupies a Heavy Woods hex. Additionally, modify the to-hit
+BattleMech's declared attack will automatically miss, he      number by +2 per hex of Heavy Woods intervening between
+can choose not to make the attack, thereby avoiding           the attacker and its target. (The woods must be intervening
+wasting the ammunition. He may not switch his attack to       as defined in Line of Sight.) Note that if more than 1 Heavy
+another target.                                               Woods hex intervenes between the attacker and the target,
+                                                              LOS is blocked.
+TO-HIT MODIFIERS
+The base to-hit number may be modified by a number of
+factors, including range, terrain and movement. All
+modifiers are cumulative. See the Attack Modifiers Table
+on the back of the BattleMech Quick-Start Record
+Sheets for a summary of the modifiers found below.
+
+Range Modifier
+The farther away the target is from the firing BattleMech,
+the more difficult it will be to hit. The range modifier for
+an attack is determined by the range to the target, which
+is the distance between the attacking BattleMech and its
+target. To determine range, find the shortest path to the
+target and count the hexes between the attacker and the
+target, starting with the hex adjacent to the attacker's
+hex along the line of sight and including the target's hex.
+This total number of hexes between attacker and target
+is the range. The ranges for each 'Mech's weapons
+
+
+Classic Battletech Quick Start Rules                                                              Page 6 of 10
+
+     The diagram on the previous page illustrates the         amount of damage, which appears on the Weapons
+modifiers to the to-hit numbers that we have discussed        Inventory of each record sheet.
+so far. The Cicada has used its Walking movement of 8
+MP to move from Hex A to Hex B. Though it expended 7          RECORDING DAMAGE
+MP in the move, it actually traveled 5 hexes as shown.        Follow the step-by-step procedure outlined in Damage
+The Hunchback had to use running movement to get              Resolution (below) to determine the effects of damage.
+from Hex C to Hex D facing the Cicada. It spent a total of
+5 MP but only traveled 2 hexes. Finally, the Hermes II        Torso Destruction
+did not move, and remained standing in Hex E. All of the      If a BattleMech's right or left torso has all of its Armor Points
+'Mechs have standard Gunnery Skills of 4.                     destroyed, the corresponding arm is blown off immediately
+                                                              and can sustain no further damage The corresponding leg
+     The Cicada is firing two medium lasers at the            is not damaged. If the center torso is destroyed, the entire
+Hermes II. The target is 5 hexes away, which is in the        BattleMech is destroyed (see Destroying a BattleMech).
+medium range for the lasers, adding a Range Modifier of
++2.The Cicada used Walking movement this turn, so the         Leg Destruction
+Attacker Movement Modifier is +1. The target did not          If one or both of the BattleMech's legs is destroyed, it
+move, so there is no target movement modifier applied.        cannot move or make any facing changes for the rest of the
+The Base To-Hit Number is 4, so the Modified To-Hit           game. It may fire weapons normally.
+Number is 7 (Base 4 + Range 2 + Attacker Movement 1
+= 7).                                                         Weapon Destruction
+                                                              If the location containing a weapon is destroyed, that
+     The Hunchback is attacking the Cicada with its           weapon is destroyed and cannot be used for the rest of the
+AC/20. The Hunchback used Running movement this               game.
+turn, so it must add an Attacker Movement Modifier of +2
+to its to-hit number. The target traveled 5 hexes, so there   DAMAGE RESOLUTION
+is a Target Movement Modifier of +2. The range to the         To apply damage from an attack, begin with the amount of
+target is 2 hexes, which is in short range for the AC/20.     damage the attack inflicts and the hit location of the attack,
+The Base To-Hit Number is 4, so the Modified To-Hit           and start at Step 1. Answer each question with yes or no,
+Number for the Hunchback's AC/20 is 8 (Base 4                 and follow the instructions.
++Attacker Movement 2 + Target Movement 2 = 8).
+                                                              1. Is there armor in the location?
+     The Hermes II could attack the Cicada. As the
+Cicada is five hexes away; though the Hermes II's AC/5        Yes:  Check off one armor box on the Armor Diagram
+would be in short range, that would put its medium laser      No:   in the appropriate location for every point of
+in the medium range. Therefore, the Hermes II attacks               damage taken, until all damage is applied or all
+the Hunchback with its AC/5 and medium laser. The                   armor in the location is destroyed. Go to Step 2.
+Hermes II did not move, so no attacker movement                     Proceed to Step 3.
+modifier is applied. The Hunchback spent 5 MP running,
+but only traveled 2 hexes, so there is also no target         2. Is there damage remaining?
+movement modifier applied. The Base To-Hit Number is
+4, so the Modified To-Hit Number for both the AC/5 and        Yes: Go to Step 3 to allocate remaining damage.
+medium laser is 4 (no additional modifiers were applied).     No: Attack is finished.
+
+Multiple Targets                                              3. Is there damage remaining?
+A 'Mech cannot declare weapon attacks against more
+than one target in the same turn in this basic version of     Yes:  Damage transfers to the armor of    the next
+the game.                                                     No:   location inward (see Damage          Transfer
+                                                                    Diagram).Go to Step 1 to allocate  remaining
+TO-HIT ROLL                                                         damage.
+For each weapon attack, the player makes a to-hit roll by           Attack is finished.
+rolling 2D6. If the result is equal to or greater than the
+modified to-hit number, the attack succeeds.                  TRANSFERRING DAMAGE
+                                                              BattleMechs can survive the destruction of any body section
+HIT LOCATION                                                  except the head or center torso. If a section is destroyed
+When a weapon attack hits its target, the firing player       and the same location takes another hit, or if excess
+must determine precisely where the attack hit the target.     damage remains from the shot that destroyed the location,
+To determine the exact location of a hit, the attacker rolls  that damage transfers to (affects) the armor of the next
+2D6 and consults the BattleMech Hit Location Table            location inward. This principle is illustrated on the Damage
+found on the back of each BattleMech Quick-Start              Transfer Diagram at left. Damage to a missing arm or leg
+Record Sheet.                                                 transfers to the torso on the same side (left leg or arm
+                                                              damage is transferred to the left torso, right arm or leg
+DAMAGE                                                        damage is transferred to the right torso). Additional damage
+                                                              to a destroyed side torso location transfers to the center
+Each attack that successfully hits the target does            torso. Damage from a destroyed head or center torso does
+damage to the target. Every weapon does a specific            not transfer.
+
+
+Classic Battletech Quick Start Rules                                                                           Page 7 of 10
+
+A Hermes II's left arm is hit by an attack from an            TRAINING SCENARIO
+Autocannon 10 (Damage Value 10), a large laser
+(Damage Value 8), and two medium lasers (Damage               The training scenario re-creates one of the many simulator
+Value of 5 each). Before this turn, the BattleMech still      programs used to train MechWarriors throughout the Inner
+had its full Armor Value of 11 in that arm.                   Sphere.
+
+The Autocannon hit reduces the Armor Value by 10, so          GAME SET-UP
+10 boxes are filled in. The laser hit does 8 points of
+damage, but since the Hermes II's remaining Armor             Lay out the map provided with these rules.
+Value in the left arm is 1, that leaves 7 points of damage
+that the hit location cannot absorb; the left arm is          DEFENDER
+completely destroyed.                                         The Cicada and Hunchback are the defenders. Cut out their
+                                                              stand-up counters and record sheets for use in the game.
+The remaining 7 points of damage from the large laser
+transfers to the armor of the next location inward, which          Deployment
+would be the left torso and so 7 boxes are filled in on left       The defenders set up first, placing their 'Mechs
+torso location, leaving only 7 boxes out of the original           anywhere within 3 hexes of the south edge (short-end)
+14.The next laser hit reduces the left torso Armor Value           of the mapsheet.
+by 5, so 5 boxes are filled in. The final laser hit does 5
+points of damage, but since the Hermes II's remaining         ATTACKER
+Armor Value in the left torso is 2, that leaves 3 points of   The Hermes II and an Enforcer are the attackers. Cut out
+damage that the hit location cannot absorb; the left torso    their stand-up counters and record sheets for use in the
+is completely destroyed.                                      game.
+
+The remaining 3 points of damage from the medium                   Deployment
+laser transfers to the armor of the next location inward,          The attacker's 'Mechs may be placed on any of the
+which would be the center torso and so 3 boxes are filled          hexes along the north edge (short-end) of the map.
+in on the center torso location, leaving 14 boxes out of
+the original 17. If the Hermes II's center torso takes a hit  VICTORY CONDITIONS
+that inflicts 14 or more points of damage, it will be         Victory belongs to the first side to destroy both enemy
+completely destroyed, which will also completely destroy      BattleMechs.
+the Hermes II.
+                                                              SPECIAL RULES
+DESTROYING A BATTLEMECH                                       If a BattleMech exits the map for any reason, that 'Mech is
+                                                              considered to be destroyed.
+If a BattleMech's head or center torso is destroyed, the
+'Mech is considered destroyed and is out of the game.
+
+
+---------------------------------- cut here ---------------------------------- page 8 of 10 ---------------------------------- cut here----------------------------------
+
+
+---------------------------------- cut here ---------------------------------- page 9 of 10 ---------------------------------- cut here----------------------------------
+
+
+SEQUENCE OF PLAY                             ATTACK MODIFIERS TABLE
+
+1.) Initiative Phase     2.) Movement Phase  All Weapons Attacks    Modifier
+3.) Weapon Attack Phase  4.) End Phase       Attacker
+                                                                    None
+MOVEMENT COST TABLE                             Movement            +1
+                                                   Stationary       +2
+Terrain Type/Activity    MP Cost Per Hex           Walked
+Clear                               1              Ran              +1 per intervening hex;
+Light Woods                         2                               +1 if target in Light Woods
+Heavy Woods                         3        Terrain                +2 per intervening hex;
+Movement Actions                                   Light Woods      +2 if target in Heavy Woods
+                              1/hexside
+      Facing Change                                Heavy Woods      0
+                                                                    +1
+BATTLEMECH HIT LOCATION TABLE                Target                 +2
+                                                Movement            +3
+Die Roll (2D6)           Die Roll (2D6)            Moved 0-2 hexes  +4
+2 Center Torso           8 Left Torso              Moved 3-4 hexes
+3 Right Arm              9 Left Leg                Moved 5-6 hexes  Modifier
+4 Right Arm              10 Left Arm               Moved 7-9 hexes
+5 Right Leg              11 Left Arm               Moved 10+ hexes  None
+6 Right Torso            12 Head                                    +2
+7 Center Torso                               Weapon Attacks Only    +4
+                                             Range
+
+                                                   Short
+                                                   Medium
+                                                   Long
+
+---------------------------------- cut here --------------------------------- page 10 of 10 --------------------------------- cut here----------------------------------
+
+SEQUENCE OF PLAY                             ATTACK MODIFIERS TABLE
+
+1.) Initiative Phase     2.) Movement Phase  All Weapons Attacks    Modifier
+3.) Weapon Attack Phase  4.) End Phase       Attacker
+                                                                    None
+MOVEMENT COST TABLE                             Movement            +1
+                                                   Stationary       +2
+Terrain Type/Activity    MP Cost Per Hex           Walked
+Clear                               1              Ran              +1 per intervening hex;
+Light Woods                         2                               +1 if target in Light Woods
+Heavy Woods                         3        Terrain                +2 per intervening hex;
+Movement Actions                                   Light Woods      +2 if target in Heavy Woods
+                              1/hexside
+      Facing Change                                Heavy Woods      0
+                                                                    +1
+BATTLEMECH HIT LOCATION TABLE                Target                 +2
+                                                Movement            +3
+Die Roll (2D6)           Die Roll (2D6)            Moved 0-2 hexes  +4
+2 Center Torso           8 Left Torso              Moved 3-4 hexes
+3 Right Arm              9 Left Leg                Moved 5-6 hexes  Modifier
+4 Right Arm              10 Left Arm               Moved 7-9 hexes
+5 Right Leg              11 Left Arm               Moved 10+ hexes  None
+6 Right Torso            12 Head                                    +2
+7 Center Torso                               Weapon Attacks Only    +4
+                                             Range
+
+                                                   Short
+                                                   Medium
+                                                   Long

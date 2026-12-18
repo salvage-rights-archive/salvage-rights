@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/media/images/maps/tilesets/bme_counters.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_images_maps_tilesets_bme_counters_zip_20261218.zip
+TITLE: bme_counters.zip
+
+ZIP archive with 8 entries:
+  Dead.bmp (4138 bytes)
+  fire_ctr.bmp (9234 bytes)
+  smoke_ctr.bmp (9234 bytes)
+  BMEtiles.inf (1343 bytes)
+  toolbar/ (0 bytes)
+  toolbar/smoke_ctr.bmp (1194 bytes)
+  toolbar/fire_ctr.bmp (1414 bytes)
+  toolbar/Dead.bmp (990 bytes)

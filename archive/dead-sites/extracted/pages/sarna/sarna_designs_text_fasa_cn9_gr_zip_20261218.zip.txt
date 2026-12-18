@@ -1,0 +1,56 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cn9-gr.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cn9_gr_zip_20261218.zip
+TITLE: cn9-gr.zip
+
+ZIP archive with 1 entries:
+  cn9-gr.txt (932 bytes)
+
+--- Preview: cn9-gr.txt ---
+_______CN9-GR_______________________________CENTURION___________________
+
+
+
+TONNAGE:							50
+
+INTERNAL STRUCTURE:		endo steel			 2.5
+
+ENGINE:				300 XL				 9.5
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	0
+
+HEAT SINKS:			10				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			152 ff				 8.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		16		23/6
+	Rt/Lt TORSO		12		17/5
+	Rt/Lt ARM		 8		15
+	Rt/Lt LEG		12		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Gauss Rifle			RA		7		15.0
+ AMMO (Gauss) 16		RT		2		 2.0
+Long range Missle 10 rack	LT		2		 5.0
+ AMMO (LRM) 12			RT		1		 1.0
+CASE				RT		1		 0.5
+
+
+	A modification of the old -AH Centurion.  Instead of mounting the 
+huge AC 20 a Gauss Rifle takes its place.  Though this sacrifices 5 
+points of damage the increased ammo and range more than makes up for the 
+differance.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

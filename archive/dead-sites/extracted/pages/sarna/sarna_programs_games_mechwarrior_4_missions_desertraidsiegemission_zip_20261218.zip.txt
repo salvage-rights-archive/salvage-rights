@@ -1,0 +1,13 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/desertraidsiegemission.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_desertraidsiegemission_zip_20261218.zip
+TITLE: desertraidsiegemission.zip
+
+ZIP archive with 7 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Desert Raid Siege Assault.tga (37650 bytes)
+  resource/UserMissions/desert raid siege assault.mw4 (1421573 bytes)
+  resource/UserMissions/Desert Raid Siege Assault.nfx (444 bytes)
+  resource/UserMissions/desert raid siege assault.dep (17202 bytes)
+  resource/maps/ (0 bytes)
+  resource/ (0 bytes)

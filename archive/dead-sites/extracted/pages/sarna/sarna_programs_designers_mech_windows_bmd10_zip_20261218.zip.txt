@@ -1,0 +1,27 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/bmd10.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_bmd10_zip_20261218.zip
+TITLE: bmd10.zip
+
+ZIP archive with 21 entries:
+  BMD10/ (0 bytes)
+  BMD10/_DEISREG.ISR (208 bytes)
+  BMD10/_ISREG32.DLL (24576 bytes)
+  BMD10/Assoc.DB (4096 bytes)
+  BMD10/BattleMech Designer 10.0/ (0 bytes)
+  BMD10/BattleMech Designer 10.0/Mech10.lnk (512 bytes)
+  BMD10/BDECFG32.CNT (1025 bytes)
+  BMD10/BDECFG32.EXE (410624 bytes)
+  BMD10/BDECFG32.HLP (99109 bytes)
+  BMD10/BLW32.DLL (333856 bytes)
+  BMD10/Colors.DB (4096 bytes)
+  BMD10/DeIsL1.isu (3122 bytes)
+  BMD10/IDAPI32.DLL (484864 bytes)
+  BMD10/IDAPINST.DLL (123904 bytes)
+  BMD10/IDBAT32.DLL (110080 bytes)
+  BMD10/IDPDX32.DLL (243200 bytes)
+  BMD10/IDR20009.DLL (103936 bytes)
+  BMD10/IDSQL32.DLL (391680 bytes)
+  BMD10/Mech10.exe (2704384 bytes)
+  BMD10/Specs.DB (90112 bytes)
+  BMD10/WepTable.DB (98304 bytes)

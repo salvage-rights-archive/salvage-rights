@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/mektek-bk_custom_fix.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_mektek_bk_custom_fix_zip_20261218.zip
+TITLE: mektek-bk_custom_fix.zip
+
+ZIP archive with 24 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/mst-ClawedWorld-v2b.nfx (1510 bytes)
+  resource/UserMissions/Copsik.nfx (1639 bytes)
+  resource/UserMissions/grandcanyon.nfx (1763 bytes)
+  resource/UserMissions/lunar run.nfx (1665 bytes)
+  resource/UserMissions/Mek-Beach.nfx (2617 bytes)
+  resource/UserMissions/Par_3.nfx (1586 bytes)
+  resource/UserMissions/mektek_coastal_F.nfx (2181 bytes)
+  resource/UserMissions/mst-stormywater.nfx (2007 bytes)
+  resource/UserMissions/mst-combatzone.nfx (711 bytes)
+  resource/UserMissions/mst-fort-apache.nfx (3565 bytes)
+  resource/UserMissions/mst-fort-i-tude.nfx (2739 bytes)
+  resource/UserMissions/BigValley-1.0.nfx (2658 bytes)
+  resource/UserMissions/mst-stormy-crossing.nfx (3488 bytes)
+  resource/UserMissions/mst-stormyhills.nfx (2342 bytes)
+  resource/UserMissions/mst-stormy-tko2h.nfx (544 bytes)
+  resource/UserMissions/squaregarden.nfx (1689 bytes)
+  resource/UserMissions/st-helens.nfx (2302 bytes)
+  resource/UserMissions/Team Lunar Run.nfx (1626 bytes)
+  resource/UserMissions/worthing.nfx (1395 bytes)
+  resource/maps/ (0 bytes)
+  resource/ (0 bytes)
+  resource/UserMissions/Winter War.nfx (2381 bytes)
+  resource/READ ME NFX Fix.txt (737 bytes)
+
+--- Preview: resource/READ ME NFX Fix.txt ---
+CUSTOM MAP NFX FIX FOR Black Knight
+
+Black Night uses a slightly different NFO file to load up the missions in multiplayer mode.
+
+These files will add all Mektek custom maps to your Black Knight gametypes.  Simply unzip this into your Mechwarrior 4 directory (make sure that you are letting it unzip with full path or the files will not go in the right place.).  These files will end up in your mw4/resource/usermissions directory.  Make sure they are there. 
+
+ONE NOTE:  This does NOT add the actualy missions and terrain files.  You will still need to download them.  If you install this all our maps will show up in your directory, but if you choose a mission that you have not installed you will crash.
+
+HTTP://www.Mektek.net

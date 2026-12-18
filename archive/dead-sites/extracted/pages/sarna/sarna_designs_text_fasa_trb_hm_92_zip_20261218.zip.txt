@@ -1,0 +1,119 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/trb-hm-92.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_trb_hm_92_zip_20261218.zip
+TITLE: trb-hm-92.zip
+
+ZIP archive with 1 entries:
+  trb-hm-92.txt (2168 bytes)
+
+--- Preview: trb-hm-92.txt ---
+From: bpa@engr.engr.uark.edu (Patrick Akin)
+
+Here is a mech I designed when I was playing around with the idea of
+having 3 gauss rifles on one mech. Currently, I haven't had the 
+opportunity to test it, and I would appreciate any comments. One thing...
+
+It certainly has a lot of damage concentration in its salvos!
+
+Name: TRB-HM-92   Turbo Hammer
+
+Tonnage:				100
+Internal:				 10
+Engine:		300 XL			9.5
+
+   Walk:	3
+   Run:		5
+   Jump:	0
+
+Heat Sinks:	10 (20)			  0
+Gyro:					  3
+Cockpit:				  3
+Armor:		272			 17
+
+		Int	Armor
+		---	-----
+	    H	 3	 9
+	  C T	31	42/11
+	L/R T	21	34/8
+	L/R A	17	31
+	L/R L	21	32
+
+Gauss Rifle		LA	7	 15
+Ammo Gauss (16)		LA	2	  2
+Gauss Rifle		RA	7	 15
+Ammo Gauss (16)		RA	2	  2
+Gauss Rifle		RT	7	 15
+Ammo Gauss (16)		RT	2	  2
+Ammo Gauss (24)		LT	3	  3
+Medium Laser		CT	1	  1
+Medium Laser		CT	1	  1
+Medium Laser		LT	1	  1
+Small Laser		LT(R)	1	 .5
+
+(No L/R hand actuators)
+
+                 Head
+
+		 Life Support
+		 Sensors
+		 Cockpit
+		 _____
+		 Sensors
+		 Life Support
+Left Arm	                  Right Arm
+
+Shoulder			  Shoulder
+Upper Arm			  Upper Arm
+Lower Arm			  Lower ARm
+Gauss Rifle			  Gauss Rifle
+Gauss Rifle			  Gauss Rifle
+Gauss Rifle			  Gauss Rifle
+Gauss Rifle			  Gauss Rifle
+Gauss Rifle			  Gauss Rifle
+Gauss Rifle			  Gauss Rifle
+Gauss Rifle			  Gauss Rifle
+Ammo Gauss			  Ammo Gauss
+Ammo Gauss			  Ammo Gauss
+
+Left Torso	 Center Torso	  Right Torso
+
+XL Engine	 Engine		  XL Engine
+XL Engine	 Engine		  XL Engine
+XL Engine	 Engine		  XL Engine
+Medium Laser	 Gyro		  Gauss Rifle
+Small Laser	 Gyro		  Gauss Rifle
+Ammo Gauss	 Gyro		  Gauss Rifle
+Ammo Gauss	 Gyro		  Gauss Rifle
+Ammo Gauss	 Engine		  Gauss Rifle
+_____		 Engine		  Gauss Rifle
+_____		 Engine		  Gauss Rifle
+_____		 Medium Laser	  Ammo Gauss
+_____		 Medium Laser	  Ammo Gauss
+
+Left Leg			  Right Leg
+
+Hip				  Hip
+Upper Leg			  Upper Leg
+Lower Leg			  Lower Leg
+Foot				  Foot
+_____				  _____
+_____				  _____
+
+
+Sorry if you don't like the format for the critical spaces, I did 
+the best I could on the spot. This mech 100% guaranteed legal by
+me, that is unless I made a mistake! :)
+
+			Hope you enjoy this mech,
+
+				Patrick Akin
+
+
+
+A
+
+
+D
+D
+Gauss Rifle			LA	 15
+

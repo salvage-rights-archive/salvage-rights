@@ -1,0 +1,28 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_rabidwolves_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_rabidwolves_v1_z_20261218.zip
+TITLE: pa_s_rabidwolves_v1.zip
+
+ZIP archive with 2 entries:
+  Rabdwlfs.dpk (288942 bytes)
+  The Rabid Wolves.txt (461 bytes)
+
+--- Preview: The Rabid Wolves.txt ---
+The Rabid Wolves
+by Soulburn
+joseph18@home.com
+
+This is my 3rd mission for release to DSC. Ive gotten all the bugs out of it and made sure that I never get an email asking "what mechs should I take?" Any questions or comments, please email me.
+
+Port Arther
+Solo
+RP: 0
+Drop Spaces 12
+Starting mechs: 2 thors, 2 masakari, 1 madcat
+No arty or mines as usual
+
+Objecives:
+Defend your HQ
+Capture enemy HQ
+Destroy enemy oil field
+Kill all that oppose.

@@ -1,0 +1,108 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/barracuda.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_barracuda_zip_20261218.zip
+TITLE: barracuda.zip
+
+ZIP archive with 1 entries:
+  barracuda.txt (3740 bytes)
+
+--- Preview: barracuda.txt ---
+                          BattleMech Technical Readout
+
+Barracuda
+
+Mass: 35 tons
+Chassis: Endo Steel
+Power Plant: Magna 245 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #11
+
+Type: Barracuda
+Technology Base: Clan Omni Custom
+Tonnage: 35
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.0
+Engine:               245 XL                              6.0
+   Walking MP:          7
+   Running MP:         11 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         115  FF                             6.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            11               17
+   Center Torso (Rear):                       5
+   R/L Torso:                8               11
+   R/L Torso (Rear):                          5
+   R/L Arm:                  6               11
+   R/L Leg:                  8               15
+
+Fixed Configuration
+  BV : 462   Cost : 6502389
+Weapons and Ammo          Location   Critical   Heat     Mass
+*** ACTUATORS RA RH LA LH 
+*** HS RT1 
+*** ES RA1 RA1 RA1 RA1 RA1 RA1 RA1 
+*** FF LA1 LA1 LA1 LA1 LA1 LA1 LA1 
+ 
+Primary Configuration
+  BV : 1404   Cost : 7179076
+Weapons and Ammo          Location   Critical   Heat     Mass
+Large Pulse Laser             RT         2       10       6.0
+Large Pulse Laser             LT         2       10       6.0
+ER Small Laser                 H         1        2       0.5
+ER Small Laser                RT         1        2       0.5
+ER Small Laser                LT         1        2       0.5
+ER Small Laser                LT         1        2       0.5
+Dbl Heat Sink(s)              LT         2        0       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+Alternate Configuration A
+  BV : 1719   Cost : 7813576
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Pulse Laser            RT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+Medium Pulse Laser            LT         1        4       2.0
+Medium Pulse Laser            LT         1        4       2.0
+Streak SRM-4                  CT         1        3       2.0
+@Streak SRM-4 (25)             H         1        0       1.0
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+ 
+Alternate Configuration B
+  BV : 1594   Cost : 7660014
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER PPC                        CT         2       15       6.0
+Streak SRM-4                  LT         1        3       2.0
+Streak SRM-4                  LT         1        3       2.0
+Streak SRM-4                  RT         1        3       2.0
+@Streak SRM-4 (25)             H         1        0       1.0
+Dbl Heat Sink(s)              RT         2        0       1.0
+Dbl Heat Sink(s)              LT         2        0       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

@@ -1,0 +1,60 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/starsiege_tribes/hvmw-duel-mappack.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_starsiege_tribes_hvmw_duel_mappack_zip_20261218.zip
+TITLE: hvmw-duel-mappack.zip
+
+ZIP archive with 6 entries:
+  hvTINACA-duel.dsc (505 bytes)
+  hvALEGEDI-duel.mis (23001 bytes)
+  hvALEGEDI-duel.txt (717 bytes)
+  hvALEGEDI-duel.dsc (517 bytes)
+  hvTINACA-duel.mis (17960 bytes)
+  hvTINAKA-duel.txt (723 bytes)
+
+--- Preview: hvALEGEDI-duel.txt ---
+
+   Map Name:   hvALEGEDI-duel
+   Author: hvPALANTIRION
+   Type: Duel
+   SS/CS:   SS
+   Terrain:   Desert
+   Size:   Large
+   Altitude:   Ground
+   Time of Day:   Morning
+   Visibility: Hazy
+   Description: This is my second Duel map. I optimized it for hvMechDuel, but you can use it with Base Duel, or any other Dueling mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown
+
+--- Preview: hvTINAKA-duel.txt ---
+
+   Map Name:   hvTINAKA-duel
+   Author: hvPALANTIRION
+   Type: Duel
+   SS/CS:   SS
+   Terrain:   Mud
+   Size:   Small
+   Altitude:   Ground
+   Time of Day:   Night
+   Visibility: Clear and raining
+   Description: This is my first Duel map. I optimized it for hvMechDuel, but you can use it with Base Duel, or any other Dueling mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown

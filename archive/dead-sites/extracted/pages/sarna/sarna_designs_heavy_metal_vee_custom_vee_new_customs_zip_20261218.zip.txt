@@ -1,0 +1,37 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_vee/custom/vee_new_customs.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_vee_custom_vee_new_customs_zip_20261218.zip
+TITLE: vee_new_customs.zip
+
+ZIP archive with 31 entries:
+  Buffalo_Armored_Recovery_Vehicle_M770.hmv (2403 bytes)
+  Buster_Assault_Tank.hmv (1193 bytes)
+  Dragoon_IFV.hmv (1063 bytes)
+  ELRM_Hauler.hmv (302 bytes)
+  ELRM_Launcher.hmv (342 bytes)
+  Guaiderin_(Heavy)_M56A2.hmv (435 bytes)
+  Hammerhead_M-901.hmv (2191 bytes)
+  HeavyTankT62.hmv (373 bytes)
+  HeavyTankT64.hmv (373 bytes)
+  HeavyTankT72.hmv (373 bytes)
+  Hun.hmv (363 bytes)
+  Infantry_Fighting_Vehicle_B.M.P.-1.hmv (415 bytes)
+  Infantry_Fighting_Vehicle_B.M.P.-2.hmv (415 bytes)
+  Infantry_Fighting_Vehicle_B.M.P.-3.hmv (438 bytes)
+  RHINO_Minesweeper_M21.hmv (2788 bytes)
+  Super_Long_Tom_Tank.hmv (369 bytes)
+  Super_Long_Tom_Trailer.hmv (401 bytes)
+  Wolverine_Assault_AVLB.hmv (5852 bytes)
+  Wolverine_Bridgelayer_M5.hmv (2275 bytes)
+  AbramsMainBattleTankM1A1.hmv (417 bytes)
+  AbramsMainBattleTankM1A2.hmv (394 bytes)
+  Aerospace_Spotter.hmv (357 bytes)
+  Armored_Car_Type_65.hmv (3210 bytes)
+  Armored_Combat_Earthmover(ACE)_M111.hmv (1722 bytes)
+  Armored_Engineering_Vehicle_M21.hmv (2454 bytes)
+  Axel_MKI.hmv (631 bytes)
+  Axel_MKII.hmv (632 bytes)
+  Bradley_I.F.V._M2A2.hmv (408 bytes)
+  Bradley_I.F.V._M2A3.hmv (408 bytes)
+  Bradley_I.S.V._M3A2.hmv (385 bytes)
+  Bradley_M-2.hmv (2417 bytes)

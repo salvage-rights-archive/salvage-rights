@@ -1,0 +1,17 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal/fasa/m-futurewars.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_fasa_m_futurewars_zip_20261218.zip
+TITLE: m-futurewars.zip
+
+ZIP archive with 11 entries:
+  JagerMech JM6-IIC.hmp (1436 bytes)
+  Poseidon PSD-9A.hmp (1375 bytes)
+  Pulsar 2.hmp (1676 bytes)
+  Pulsar.hmp (1697 bytes)
+  Shinobi SHI-1A.hmp (1476 bytes)
+  Shrew SRH-3W.hmp (1737 bytes)
+  Spider SDR-IIC.hmp (1443 bytes)
+  Thing THN-1G.hmp (1401 bytes)
+  Trebuchet TBT-IIC.hmp (1531 bytes)
+  Waster WST-3R.hmp (1540 bytes)
+  Yellow Jacket  YLJ-01C.hmp (1397 bytes)

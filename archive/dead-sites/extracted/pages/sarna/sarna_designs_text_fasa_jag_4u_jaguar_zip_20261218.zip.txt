@@ -1,0 +1,78 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/jag-4u_jaguar.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_jag_4u_jaguar_zip_20261218.zip
+TITLE: jag-4u_jaguar.zip
+
+ZIP archive with 1 entries:
+  jag-4u_jaguar.txt (2482 bytes)
+
+--- Preview: jag-4u_jaguar.txt ---
+                          BattleMech Technical Readout
+
+JAG-4U Jaguar
+
+Mass: 50 tons
+Chassis: Endo Steel
+Power Plant: Magna 350 XL
+Cruising Speed: 75.6 km/h
+Maximum Speed: 118.8 km/h
+Jump Jets: 7
+   Jump Capacity: 210 meters
+Armor: Reflective
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+Tech Factory #13
+(1/2 ton over; ignores 1/4 ton round-up rule, uses spare
+1/4 ton for fractional armor accounting)
+
+Type: JAG-4U Jaguar
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 50
+
+Equipment                                                Mass
+Internal Structure: ES                                    2.5
+Engine:               350 XL                             15.0
+   Walking MP:          7
+   Running MP:         11 
+   Jumping MP:          7
+Heat Sinks:            12 [24]                            2
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         164 Reflective                     10.25
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            16               25
+   Center Torso (Rear):                       6
+   R/L Torso:               12               18
+   R/L Torso (Rear):                          6
+   R/L Arm:                  8               15
+   R/L Leg:                 12               23
+
+  BV : 1232   Cost : 11035001
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Pulse Laser             H         1        4       2.0
+Medium Pulse Laser            CT         1        4       2.0
+Medium Pulse Laser            LT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+Targeting Computer            RT         2        0       2.0
+*** ACTUATORS RA RH LA LH 
+*** REFLECTIVE ARMOR RA7 LA3 
+*** ES LA1 LA1 LA1 LA1 LA1 RA1 LL1 LL1 RL1 RL1 LT1 LT1 RT1 RT1 
+ 
+*** END
+
+

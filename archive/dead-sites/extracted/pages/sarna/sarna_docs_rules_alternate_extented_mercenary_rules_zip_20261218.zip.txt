@@ -1,0 +1,253 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/extented_mercenary_rules.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_extented_mercenary_rules_zip_20261218.zip
+TITLE: extented_mercenary_rules.zip
+
+ZIP archive with 1 entries:
+  extented_mercenary_rules.txt (16988 bytes)
+
+--- Preview: extented_mercenary_rules.txt ---
+========
+Newsgroups: rec.games.mecha
+Subject: Battletech Rules for mernaries becoming empires
+From: aevans@sirinet.net (Anthony Evans)
+Date: Tue, 26 Mar 96 03:05:28 GMT
+
+  These are a set of rules that allow mercanies to become 
+empires, slowly and painfully.                             
+      Tell me what you think of them.
+                                
+                                
+                                
+                                
+                                
+                    Extented Mercenary Rules
+               By Anthony Evans
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                              Overview
+     These rules are use to spice up your mercenary games 
+and allows mercenary units to
+colonize worlds, build factories, and other things.  Have 
+fun with it!!!!
+                              New Tables
+
+     This table is used for starting mercenary units it 
+replaces the jumpship and dropship tables.
+Dropship Avalability Chart
+Dropship            Target Number  
+Achilles                 8
+Avenger                  6
+Behemoth                 10
+Buccaneer                5
+Condor                   4
+Excaliber                9
+Fortress                 10
+Fury                     5
+gazelle                       6
+Intruder                 8
+Leopard                  5
+Leopard CV                    4
+Mammoth                  9
+Monarch                  5
+Mule                     5
+Overlord                 8
+Seeker                        7
+Triumph                  5
+Union                         5
+Vengeance                9
+Claymore                 8
+Kuan Ti                  7
+Lung Wang                10
+Hamilcar                 6
+Nagumo                   7
+Okinawa                  8
+Hannibal                 9
+Hercules                 5
+Model 97 Octupus              7
+Rose                     8
+
+
+
+
+
+
+
+
+Jumpship Availability Chart
+Jumpship                 Target Number
+Scout                              7
+Merchant                      8
+Invader                       9
+magellan                      10
+Chiemsho                      5
+Tramp                         7
+Star Lord                     11
+Monolith                      12
+
+Warship Availability
+ You must roll a 10, 11 or 12 to get a warship and then 
+roll 1d6.  If you get a 1-5 you get that
+many ships your rolled, get a 6 you get 6 plus another die. 
+ You can keep doing this until you
+don't get another 6.  For example lets say I rolled a 6 I 
+get to roll another one and get 6 plus
+another rolls additional ships.   These rules are also used 
+for jumpship and dropships!
+
+Warship                  Target Number
+Fox Corvette                       4
+Impavido Destroyer                 8
+Suffren Destroyer                  6
+Kyushu Frigate                7
+Kirshima Cruiser                   9
+bug-Eye                       5
+Fredasa Corvette                   5
+Vincent corvette                   5
+Wirlwind Destroyer                 6
+york Destroyer                8
+Essex Destroyer                    6
+Lola III Destroyer                 7
+Aegis Cruiser                      9
+Volga Transport                    8
+Congress Frigate                   5
+Black Lion Battle Cruiser               10
+Sovetskii Soyuz Heavy Cruiser      9
+Liberator Cruiser                  8
+Cameron Cruiser                    9
+Nightlord Battleship                    10
+Potemkin Troop Cruiser             11
+Texas Battleship                   12
+Mckenna Battleship/flagship             12
+
+
+
+
+
+                         Battle Armor
+ This adds better costs per squad of 7 for each type of 
+battle armor:
+Name                                    Cost
+Standard Innersphere Battle armor            1,437,000 
+Sloth Innerpshere Battlearmor           2,000,000
+Inflitrator battlearmor                      1,500,000
+                    
+                         Colonization Section
+     This is the main section of the extened rules area.  
+It includes rules like purchasing colony
+equipment, colonizing planets, building an empire, ship 
+production, ship design, other
+construction, and other stuff.
+                    Colonization equipment
+
+  To purchase colonization equipment you can purchase it 
+from many diffrent factories here are
+the costs for the equipment:
+
+Equipment Name:               Size                Cost
+*Colonists pod 1 (1000 people)      200 tons               
+ 1000
+*Colonists Pod 2 (2000 people)      300 tons               
+ 1200
+*Colonists Pod 3 (5000 People)      500 tons               
+ 3000
+*Equipment Pod 1 (up to 200 tons) 300 tons                 
+ 1200
+*equipment Pod 2 (up to 500 tons) 600 tons                 
+ 2300 
+*Equipment Pod 3 (up to 1000 tons) 1000 tons           3100
+* note the pods are hooked on to the side of the ship and 
+launched toward the target planet with
+the colonists and equipment.  The pods include life 
+support, weapon lockers, and emergency
+systems.  Each pod moves at the following speed: Thrust 3 
+Overthrust 5.  Each can operate
+independetly in space for up to 30 days.  On planet Surface 
+they carry lots of supplies until the
+main pod (see below) lands.  Up to 1 year of supplies.
+Lander Pod                    5000 tons           10,000
+( contains all the basic structures like agriculture, 
+factories for basic equipment, hospital, and a
+habitat for everyone.  The pod is roughly half a mile in 
+length and only jumpships(except scout)
+and large warships (500,000 + tons) can have it hooked on.) 
+ 
+  All this stuff in the next section are put into equipment 
+pods.                    
+Weather statellite 1           50 tons                 3000
+Weather Satellite 2      120 tons                 4000
+Weather Satellite 3      300 tons                 5000
+The weather satellites are used to monitor the weather on 
+the planet and even in space.  It can
+warn planets of dangerous weather and can make predictions 
+that will be almost 90% in accuaracy. 
+They can also warn colonies of meteor showers and other 
+space threats.  Each satellite has diffrent
+abilities but Weather Satellite 3 can do all the other two 
+can do plus it can monitor (very limited of
+course) jump sites.  Class 1 can predict standard Earth 
+weather, class 2 monitors geological type
+disasters like Earthquaks, and volcanic eruptions.
+
+Planetary probe          500 tons                 2500
+ Launched toward solar systems to find if any planets are 
+in the system and are habitable.
+
+Solar Satellite               20 tons                  1000
+Microwave satellite      30 tons                  2000
+Solar Wind Satellite          40 tons                  500
+Siphoning satellite      50 tons                  3000
+ Solar satellites are used to direct solar power towards 
+many solar dishes giving it a wide range of
+planet based power systems yet only produces 1200MJ(Mega 
+Jouls) of energy, enough for a small
+city of 12,000 people.  Microwave satellite consentrates 
+the energy into one blast onto a
+microwave power plant.  It produces over 10,000MJ of 
+energy.  Solar wind satellites are the oldest
+and cheapest of the orbiting energy satellites.  Using 
+large solar fans these use solar winds to
+propell the blades to produce power.  This kind of 
+satellite produces only 100MJ of energy and
+can only power orbital units.  Siphoining satellite uses 
+gas from gasesous planets and nebulas to
+produce eneregy.  Only useful on orbital units.  Note the 
+solar satellite and microwave satellite can
+be also used as orbital cannons that can do massive damage. 
+ The Solar satellite can do up to 300
+points of damage on a radius of 300 miles.  While a 
+Microwave does 1000 on a single point on a
+surface at around 500ft in diamater.   
+
+Robot Worker(100)        5 tons                        
+10,000
+Robot Miner (50)         10

@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/mech/windows/tdb2_0_23.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_mech_windows_tdb2_0_23_zip_20261218.zip
+TITLE: tdb2_0_23.zip
+
+ZIP archive with 2 entries:
+  wpndata.bin (107079 bytes)
+  DBoard.exe (2949120 bytes)

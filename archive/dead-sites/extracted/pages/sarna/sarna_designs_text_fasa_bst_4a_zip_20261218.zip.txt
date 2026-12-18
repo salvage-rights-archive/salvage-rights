@@ -1,0 +1,117 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/bst-4a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_bst_4a_zip_20261218.zip
+TITLE: bst-4a.zip
+
+ZIP archive with 1 entries:
+  bst-4a.txt (4058 bytes)
+
+--- Preview: bst-4a.txt ---
+From: miurad@prism.CS.ORST.EDU (D. Miura)
+Date: 30 Jan 93 22:51:34 GMT
+
+Type: BST-4A Ballista II 
+Tonnage:                 75.0 Tons
+Engine:   375 XL GM     19.25 Tons
+MP's 
+  Walking Mp's: 5
+  Running Mp's: 8 (10)
+  Jumping Mp's: 5
+Int. Struct.: EndoSteel  3.75 Tons
+Cockpit:                  3.0 Tons
+Gyro:                     4.0 Tons
+Heat Sinks:     10(20)    0.0 Tons
+Armor Factor:   224      14.0 Tons
+
+Armor Allocation
+-----------------------------------
+Loc.         Armor         IS
+Hd            9            3
+Ct            32/11        23
+LT / RT       22/10        16
+LA / RA       24           12
+LL / RL       30           16
+
+Weapons:
+  AC/20              RT/CT 10 14.0 Tons
+  Ammo(AC) 10        LT    2  2.0 Tons
+  CASE               LT    1  0.5 Ton
+  Medium Laser       RT    1  1.0 Ton
+2 Medium Lasers      LA    2  2.0 Tons
+  Small Pulse Laser  H     1  1.0 Ton
+2 Jump Jets          LT    2  2.0 Tons
+2 Jump Jets          RT    2  2.0 Tons
+  Jump Jet           CT    1  1.0 Ton
+  ECM Suite          LT    2  1.5 Tons
+  MASC               LT    4  4.0 Tons
+
+-------------------------------------------------
+Head                       Center Torso
+1. Life Support      1. Engine     1. Gyro
+2. Sensors           2. Engine     2. Engine
+3. Cockpit        1  3. Engine  2  3. Engine
+4. Sm. Pulse Laser   4. Gyro       4. Engine
+5. Sensors           5. Gyro       5. JJ
+6. Life Support      6. Gyro       6. AC/20
+
+Left Arm                  Right Arm
+  1. Shoulder               1. Shoulder
+  2. Upper Arm Actuator     2. Upper Arm Actuator
+1 3. Lower Arm Actuator   1 3. Lower Arm Actuator
+  4. Medium Laser           4. Hand Actuator
+  5. Medium Laser           5. Medium Laser
+  6. EndoSteel              6. EndoSteel
+ 
+  1. "                      1. "
+  2. "                      2. "
+  3. "                      3. "
+  4. "                      4. "
+  5. "                      5. "
+  6. "                      6. "
+
+Left Torso               Right Torso
+  1. Engine                 1. Engine
+  2. "                      2. "
+1 3. "                    1 3. "
+  4. ECM Suite              4. AC/20
+  5. "                      5. "
+  6. CASE                   6. " 
+
+  1. Ammo(AC) 5             1. "
+  2. Ammo(AC) 5             2. "
+2 3. MASC                 2 3. "
+  4. "                      4. "
+  5. "                      5. "
+  6. "                      6. "
+
+Left Leg                 Right Leg
+  1. Hip                    1. Hip
+  2. Upper Leg Actuator     2. Upper Leg Actuator
+  3. Lower Leg Actuator     3. Lower Leg Actuator
+  4. Foot Actuator          4. Foot Actuator
+  5. JJ                     5. JJ
+  6. JJ                     6. JJ
+
+--------------------------------------------------------------------
+Originally the Ballista was built in limited numbers as a faster version
+of the popular Hunchback. It was 10 tons heavier than the HBK, but lost
+heat sinks for a bit more speed and armor. The original Ballista was
+judged to be equal, or perhaps slightly inferior, to the Hunchback.
+Before long, the design had died out from lack of interest.
+
+With recovered Star League technology, the old design has been improved
+greatly and ressurected. Increasing the Ballista's weight another 15 tons,
+the Ballista II is a formidable machine. Although the weight increase
+requires a larger engine, XL technology kept engine weight down for the
+same speed. EndoSteel was added, making its skeleton lighter. Although
+still only possessing 10 heat sinks, they are double heat sinks. The weight
+reductions and tonnage increase allowed the Ballista II to incorporate more
+maneuverability in the form of Jump Jets and MASC, as well as the defensive
+ECM and CASE systems. Finally, the Ballista II has slightly more firepower,
+and far more armor.
+
+So far, early tests show the Ballista II to be an excellent close combat
+design. About the only problem is its high price tag of over 19 million
+C-Bills. Due to the precision engineering involved, the Ballista II would
+be a hard 'Mech to modify, and so no variants have been attempted so far.
+

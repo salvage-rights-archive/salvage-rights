@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/maps/dos/scrview.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_maps_dos_scrview_zip_20261218.zip
+TITLE: scrview.zip
+
+ZIP archive with 19 entries:
+  INFO.SCR (3896 bytes)
+  INFO.OUT (2196 bytes)
+  INFO.STR (4897 bytes)
+  ORDER.FRM (1394 bytes)
+  VIEWER.EXE (150384 bytes)
+  VIEWER.OVR (94736 bytes)
+  SCRIBE.HLP (12407 bytes)
+  SAMPLE.FIL (583 bytes)
+  SAMPLE.KEY (5233 bytes)
+  SOL.2D (5383 bytes)
+  SOL.SNF (276 bytes)
+  EARTHINT.2D (162 bytes)
+  EARTHINT.SNF (275 bytes)
+  ASHFORK.2D (1610 bytes)
+  ASHFORK.SNF (258 bytes)
+  PORT.2D (644 bytes)
+  EARTH.2D (3084 bytes)
+  EARTH.SNF (700 bytes)
+  LATEST.MOD (2814 bytes)

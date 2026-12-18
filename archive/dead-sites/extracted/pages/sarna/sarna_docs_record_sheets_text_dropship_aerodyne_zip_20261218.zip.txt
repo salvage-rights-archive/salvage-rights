@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/dropship_aerodyne.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_dropship_aerodyne_zip_20261218.zip
+TITLE: dropship_aerodyne.zip
+
+ZIP archive with 1 entries:
+  dropship_aerodyne.txt (3026 bytes)
+
+--- Preview: dropship_aerodyne.txt ---
+Aerodyne Dropship Record Sheet
+Type__________________                                 | |     __________     |
+Name__________________                                 |A|    |--      --|    |  
+Thrust________________                                 | |    | | Nose | |    |
+Overthrust____________                                 |R|    | -------- |    |
+Structeral Int._______                                 | |   /  |Fus-  |  \   |
+o o o o o o o o o o                                    |M|  |   |elage |   |
+o o o o o o o o o o                                    | |  |   |      |   |  |
+o o o o o o o o o o                  Weapons           |O| / LS |______| RS \ |
+o o o o o o o o o o               Nose                 | | |    /      \    | |
+Heat Sinks____________            Fire Factor___       |R| |____|Engine|____| |
+o o o o o o o o o o               ______________       ------------------------
+o o o o o o o o o o               ______________   
+o o o o o o o o o o               ______________
+o o o o o o o o o o               ______________
+o o o o o o o o o o               ______________
+o o o o o o o o o o Left Side                   Right Side         
+o o o o o o o o o o Fire Factor___              Fire Factor___
+o o o o o o o o o o ______________              ______________
+                    ______________              ______________ 
+                    ______________     Aft      ______________ 
+                    __________________________________________ 
+                                  ______________               
+                                  ______________               
+                                  ______________
+                                      Armor
+                                      Nose
+                               oooooooooooooooooooo
+                               oooooooooooooooooooo
+          Left Side            oooooooooooooooooooo           Right Side
+     oooooooooooooooooooo      oooooooooooooooooooo      oooooooooooooooooooo
+     oooooooooooooooooooo      oooooooooooooooooooo      oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo                                oooooooooooooooooooo
+     oooooooooooooooooooo           Fuselage             oooooooooooooooooooo
+                               oooooooooooooooooooo
+                               oooooooooooooooooooo      
+                               oooooooooooooooooooo      
+                               oooooooooooooooooooo      
+                               oooooooooooooooooooo      
+                                    Engine              
+                               oooooooooooooooooooo     
+                               oooooooooooooooooooo     
+                               oooooooooooooooooooo    
+                               oooooooooooooooooooo    
+                               oooooooooooooooooooo
+
+                               
+

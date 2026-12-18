@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_castle_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_castle_v1_zip_20261218.zip
+TITLE: c_s_castle_v1.zip
+
+ZIP archive with 2 entries:
+  Castle.dpk (214578 bytes)
+  castle.txt (365 bytes)
+
+--- Preview: castle.txt ---
+Author: Bravo6
+
+Date: 9/13/1999
+
+E-Mail: 
+
+Mission Title: Domino
+
+Description (brief): Destroy the command building, orbital gun and enemy forces
+
+Planet: Cermak
+
+Mission Type: Solo
+
+Small Artillery: 2
+Large Artillery: 2
+Sensor Probes: 1
+Camera Drones: 1
+Time Limit: None
+Resource Points: 600K
+Drop Weight:  445T
+Technology Base: Inner Sphere
+

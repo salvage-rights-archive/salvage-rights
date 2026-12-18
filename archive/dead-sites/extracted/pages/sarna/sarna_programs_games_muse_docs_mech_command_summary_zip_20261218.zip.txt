@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/muse/docs/mech_command_summary.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_muse_docs_mech_command_summary_zip_20261218.zip
+TITLE: mech_command_summary.zip
+
+ZIP archive with 1 entries:
+  mech_command_summary.txt (1516 bytes)
+
+--- Preview: mech_command_summary.txt ---
+MECH Command Summary:
+HEADING <NUM> - Sets the heading to given value.
+SPEED <NUM> - Sets the speed to given value.
+STATUS - Prints the mech's status
+CRITS <SECTION> - Shows the Critical hits status
+TACTICAL [<X> <Y>] - Shows the tactical map at the mech's location or x,y
+LRS <MECH | TERRAIN | ELEV> [<X> <Y>] - Shows the long range map
+SETTARGET [<NUM> | <X Y>] - Sets the target to the value.
+SCAN [<NUM> | <X Y>] - Scans the default target, num, or x,y
+CONTACTS - List all current contacts
+FIRE <WEAPNUM> [<TARGET> or <X Y>] - Fires Weap at loc at def. target or specified target.
+RANGE [<X Y>] [<X Y>] - Range to target, range to x y, range to x,y, from x, y
+BEARING [<X Y>] [<X Y>] - Same format as RANGE.
+STARTUP <NUM> - Commences startup cycle, with NUM as the pilot.
+SHUTDOWN - Shuts down the mech.
+JUMP [<X Y>] - Jump on default target or jump to given map coords.
+ROTTORSO <LEFT | RIGHT | CENTER> - Rotates the torso 60 degrees right or left
+CLEARTIC <NUM> - Clears the TIC number given 
+ADDTIC  <NUM> <WEAPNUM> - Adds weapnum to given TIC
+DELTIC <NUM> <WEAPNUM> - Deletes weapnum from given TIC
+FIRETIC <NUM> [<TARGET> or <X Y>] - Fires the given TIC
+LISTTIC <NUM> - Lists weapons in the given TIC
+UPDATE - Updates movement, weapons, heat, etc. (restricted)
+SETTEAM <NUM> - Sets the teams (for internal use) (restricted)
+SETXY <X> <Y> - Sets the x & y value of the mech. (restricted)
+SETMAPINDX <NUM> - Sets the mech's map index to num. (restricted)
+DUMP - Dumps the Mech. (restricted)
+Jim has arrived.
+
+

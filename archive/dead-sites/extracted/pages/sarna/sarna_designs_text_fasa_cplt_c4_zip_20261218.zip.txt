@@ -1,0 +1,76 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cplt-c4.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cplt_c4_zip_20261218.zip
+TITLE: cplt-c4.zip
+
+ZIP archive with 1 entries:
+  cplt-c4.txt (1647 bytes)
+
+--- Preview: cplt-c4.txt ---
+_________CLPT-C4______________________________CATAPULT__________________
+
+
+
+TONNAGE:							65
+
+INTERNAL STRUCTURE:		endo steel			 3.25
+
+ENGINE:				260 XL				 6.75
+
+	WALKING MP:	4
+	RUNNING MP:	6
+	JUMPING MP:	4
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			168				10.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		21		24/10
+	Rt/Lt TORSO		15		20/10
+	Rt/Lt ARM		10		15
+	Rt/Lt LEG		15		18
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Long Range Missle 20 Rack	RA		5		10.0
+Artimis IV FCS			RA		1		 1.0
+ AMMO (LRM) 12			RT		2		 2.0
+CASE				RT		1		 0.5
+Long Range Missle 20 Rack	LA		5		10.0
+Artimis IV FCS			LA		1		 1.0
+AMMO (LRM) 12			LT		2		 2.0
+CASE				LT		1		 0.5
+Large Laser			RA		2		 5.0
+Large laser			LA		2		 5.0
+Medium Laser			 H		1		 1.0
+Jump Jets			RL		2		 2.0
+Jump Jets			LL		2		 2.0
+
+
+						****** ARMS FLIP ******
+
+
+___________________________________________________________________________
+-------------------------- Optional Configuration _________________________
+---------------------------------------------------------------------------
+
+Remove medium laser and replace with C-3 slave
+Remove one (or both) Large Laser(s) and replace with C-3 master(s)
+___________________________________________________________________________
+
+	I always liked the LRM 20 version of the 3025 Catapult so here is
+a 3050 upgrade.  If you think it looks alot like my Archer your right. 
+Hey, why mess with what works?  This one is just 5 tons lighter and can
+jump.  Never know when both just might come in handy.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+
+

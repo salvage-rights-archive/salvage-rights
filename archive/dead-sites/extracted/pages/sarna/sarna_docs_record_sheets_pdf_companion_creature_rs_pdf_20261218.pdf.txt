@@ -1,0 +1,80 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/companion_creature_rs.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_companion_creature_rs_pdf_20261218.pdf
+TITLE: companion_creature_rs.pdf
+
+Species:                                                                                                                                                              TM
+Homeworld:
+Environment:                                                    Creature Record Sheet
+Type:
+Body Shape:          Height:                  Weight:
+Coloring:
+Length
+
+ATTRIBUTES                                             TRAITS
+
+                                  Value
+
+    Strength                                           COMBAT INFORMATION                                                 HIT LOCATION DIAGRAM
+        Body                                           Armor                                                                   Fill in Armor Type (A, B)
+                                                                                                                              and Wounds per Location
+   Dexterity
+   Reflexes                                                                                                                                       20
+Intelligence                                                                                                                                    Head
+  Willpower
+
+        Edge
+ Size Level
+
+SKILLS                                                 Type A:                   AV (M/B/E/X)
+Name                                                   Type B:                   AV (M/B/E/X)
+
+                                  Bonus
+
+                                                       Fatigue                                                       14-15             9-11             7-8
+                                                                                                                     R. Arm           Chest            L. Arm
+                                                                    Fatigue WIL
+
+                                                        +1 TN per Fatigue> WIL
+
+                                                                                 Unconscious if Fatigue > (2 x WIL)
+
+                                                       Wounds                                                                           12-13
+                                                                                                                                      Abdomen
+                                                       Grazing Wounds (WV 2):
+                                                       Minor Wounds (WV 4):                        +1 TN ea.            16    17-18             4-5       6
+                                                       Serious Wounds (WV 8):                      +2 TN ea.         R. Hand  R. Leg           L. Leg  L. Hand
+                                                       Critical Wounds (WV 16):                    +3 TN ea.
+                                                       Deadly Wounds (WV 32):                      Knockout                   19             3
+                                                       Total Wound Value of all Wounds:           *
+
+                                                       * If total Wound Value > (BOD+WIL), Dying                              R. Foot L. Foot
+
+* Untrained Skill Check Possible                                                                                          Hit Location roll of 2 = Critical Hit AV-1
+
+ Four-Legged                        Six-Legged                   Eight Legged                          Winged                          Fishlike
+
+      20 � Head                         20 � Head                     20 � Head                          20 � Head                    19-20 � Head
+17-19 � R. Hind Leg               18-19 � R. Hind Leg           18-19 � R. Hind Leg                     19 � R. Leg                   10-18 � Body
+15-16 � R. Foreleg                16-17 � R. Mid leg                                              18 � R. Wing Critical*
+                                                                   17 � R. 3rd leg                   14-17 � W. Wing                     9 � Fins
+   10-14 � Body                     15 � R. Foreleg               16 � R. 2nd leg                      9-13 � Body                    3-8 � Tail-Fin
+      8-9 � Tail                     10-14 � Body                 15 � R. Foreleg                     5-8 � L. Wing
+                                                                   10-14 � Body                   4 � L. Wing Critical*               Snakelike
+  6-7 � L. Foreleg                      8-9 � Tail                                                       3 � L. Leg
+ 3-5 � L. Hind Leg                   7 � L. Foreleg                   8-9 � Tail                                                        20 � Head
+                                    5-6 � L. Mid Leg               7 � L. Foreleg                 * Incapable of flying               10-19 � Body
+      Plant                        3-4 � L. Hind Leg               6 � L. 2nd Leg                                                     3-9 � Tail-Fin
+                                                                   5 � L. 3rd Leg
+                                                                 3-4 � L. Hind Leg                                                    Notes
+
+MOVEMENT                          Tail Body            ATTACKS                   AP�Dmg #         Range
+
+Ground               Water            Air
+
+Sprinting:    Diving:             Burrowing:           Poison Damage Effect Vector Speed                                              Doses spent
+Jumping:
+
+       NOTES
+
+Permission given to photocopy. �2003 WizKids, LLC. Classic BattleTech and Classic BattleTech RPG are Trademarks and/or Registered Trademarks of WizKids, LLC. All Rights Reserved.

@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_1.2/mech12-e.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_1_2_mech12_e_zip_20261218.zip
+TITLE: mech12-e.zip
+
+ZIP archive with 15 entries:
+  MAPD.EXE (31973 bytes)
+  CURSOR.SPR (631 bytes)
+  GROUND.SPR (14513 bytes)
+  MECHS.SPR (7572 bytes)
+  FEATURES.SPR (16406 bytes)
+  EQUIP.SPR (8203 bytes)
+  RIVER.SPR (4417 bytes)
+  ROAD.SPR (4417 bytes)
+  EQUIP.DAT (60970 bytes)
+  VGA256.BGI (3289 bytes)
+  MAPS.DAT (98354 bytes)
+  READ.ME (178 bytes)
+  MAPD.PRN (38789 bytes)
+  MAPD.DOC (19063 bytes)
+  MAPD.PS (40667 bytes)

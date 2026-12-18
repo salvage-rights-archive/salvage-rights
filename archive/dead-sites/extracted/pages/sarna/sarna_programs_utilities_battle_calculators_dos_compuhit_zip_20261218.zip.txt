@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/dos/compuhit.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_dos_compuhit_zip_20261218.zip
+TITLE: compuhit.zip
+
+ZIP archive with 2 entries:
+  COMPUHIT.EXE (7568 bytes)
+  COMPUHIT.TXT (1730 bytes)
+
+--- Preview: COMPUHIT.TXT ---
+Compuhit Version 1.0 Produced by ScootNet Communications
+
+Disclaimer: Battletech is FASA's stuff.  This program was developed to be used
+as an aid to Fasa's Battletech Game. They hold all the rights and stuff and
+I hope they don't sue me.
+
+
+CompuHit Ver 1.0
+------------------
+Compuhit is produced for the avid Battletech'er who hates to roll
+individual missile hits. The program will ask how many missiles or LBX
+hits. Then what damage each hit does. This is because SRM's do 2 points of
+damage for each. I have left it to be open so custom warheads can be used
+in this program.
+
+The program asks you for the data, and then it will then display
+the locations of where the damage should be allocating. This program
+uses Level 2 Battletech to-hit charts to allocate damage to various locations.
+Also, it will display any critical hits produced by rolling a 2, and will 
+inform you how many times the head, if any, were hit.
+
+Aside:When making this program I used Pascal, and to make sure it is closer
+to normal dice rolls, I use two variables to randomly simulate dice throws
+so I believe it is a bit better.
+
+Freeware
+------------------------
+This is freeware, spread it around. If you really like it, you could send
+a cash donation, but really I made this for everyone do enjoy. But if you 
+really want to spend me money, well I won't stop you ;)
+
+If you have any suggestions or have noticed any programs, please give me a
+email ring ab376@sfn.saskatoon.sk.ca
+this is VERSION 1.0 so there got to be problems.
+
+Oh and THANX to DragonTails for his help debugging my program. I'm
+really rusty with my Pascal, used to program in C, but lost the program.
+
+And thanx to Fasa who made Battletech!
+

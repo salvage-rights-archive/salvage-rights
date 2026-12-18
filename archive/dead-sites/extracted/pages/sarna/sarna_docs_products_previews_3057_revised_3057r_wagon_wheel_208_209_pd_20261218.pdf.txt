@@ -1,0 +1,78 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3057_revised/3057r_wagon_wheel_208-209.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3057_revised_3057r_wagon_wheel_208_209_pd_20261218.pdf
+TITLE: 3057r_wagon_wheel_208-209.pdf
+
+WAGON WHEEL (FRIGATE)
+
+      The Wagon Wheel-class frigate was an amazing achievement for its time, not       Armor
+simply for its combat capabilities, but because it represented a sign of Periphery           Fore: 46
+solidarity in the face of a resurgent Inner Sphere. Intended both as a new breed of          Fore-Sides: 47
+WarShip to complement the Taurian Concordat's aging space fleet, as well as a                Aft-Sides: 47
+possible export sale to other Periphery realms--such as the Outworlds Alliance--             Aft: 40
+this new vessel barely entered service before the formation of the Star League gave
+all Periphery realms a common cause for alarm.                                         Cargo                                   4 Doors
+                                                                                             Bay 1: Fighters (12)              2 Doors
+      Initially planned as a heavy troop transport and carrier with a very long              Bay 2: Small Craft (4)            2 Doors
+operating range, the Wagon Wheel was planned to feature three large grav decks for           Bay 3: Cargo (92,790 tons)
+the benefit of crew and transporting troops alike and over a dozen docking collars
+for DropShips. Political wrangling, financial miscalculations and technical issues,    DropShip Capacity: 2
+however, forced engineers to change their plans and eliminate all but two docking      Grav Decks: 3 (2 300-meter diameter, 1 200-meter diameter)
+collars. Increasing the engine thrust to 3 Gs maximum and upgrading its firepower,     Escape Pods: 24
+they transformed the vessel into a fast attack ship rather than a heavy transport.     Life Boats: 35
+Legal obligations between various subcontractors involved in its construction forced   Crew: 40 officers, 150 enlisted/non-rated, 45 gunners, 44 bay personnel, 50 marines
+the designers to retain the oversized grav decks, though. These giant metallic rings,
+riding on pylons that look like great spokes of an old Terran wagon wheel, gave the    Ammunition: 240 White Shark missiles (9,600 tons), 80 rounds NAC/35 ammunition (80
+WarShip its dubious class name, but also limited its maneuverability, as the grav      tons), 40 rounds NAC/10 ammunition (8 tons), 120 rounds LRM 15 ammunition (15 tons),
+decks and pylons often suffered damage from the inertia of sudden, high-stress         600 rounds SRM 6 ammunition (40 tons), 400 rounds Autocannon/5 ammunition (20 tons),
+accelerations and evasive actions.                                                     120 rounds Autocannon/10 ammunition (12 tons)
+
+      The Taurian Concordat produced only a handful of Wagon Wheels before the         Notes: Equipped with 609 tons of standard armor. Also equipped with 10 first-class and 30
+Reunification War forced re-prioritization of military spending. Ironically, the       second-class passenger accommodations.
+destruction of two Wagon Wheels in 2573 by Davion WarShips at the infamous
+Malagrotta Affair led to the Reunification WAr, cementing the historical enmity        Weapons:                                           Capital Attack Values (Standard)
+between the Concordat and the Federated Suns that continues to this day.                                                                    Medium Long Extreme
+                                                                                       Arc (Heat) Type                         Short                                        Class
+WAGON WHEEL (FRIGATE)
+                                                                                       Nose (495 Heat)
+Tech: Star League
+Introduced: 2570                                                                                 3 NL-45                              14    14      14    14 Capital Laser
+Mass: 650,000 tons                                                                                                                          18      18
+Length: 700 meters                                                                               2 Medium NPPC                        18  3 (27)  3 (27)  18                Capital PPC
+Sail Diameter: 1,003 meters
+Fuel: 8,000 tons (20,000)                                                                        3 LRM 15 (120 rounds)         3 (27)                     --                LRM
+Tons/Burn-day: 39.52
+Safe Thrust: 4                                                                         FL/FR (109 Heat)
+Maximum Thrust: 6
+Sail Integrity: 4                                                                                3 White Sharks (60 missiles)         9   9       9       9 Capital Missile
+KF Drive Integrity: 14
+Heat Sinks: 2,000                                                                                1 NL35                               4   4       4       -- Capital Laser
+Structural Integrity: 47
+Battle Value: 102,313                                                                            3 SRM 6 (300 rounds)          2 (24)     --      --      --                SRM
+
+                                                                                       LBS/RBS (495 Heat)
+
+                                                                                                 2 NAC/35 (20 rounds)                 70  70      --      --                Capital AC
+
+                                                                                                 2 NAC/35 (20 rounds)                 70  70      --      --                Capital AC
+
+                                                                                                 6 Autocannon/5, (400 rounds), 6 (60)     6 (60)  --      --                Autocannon
+
+                                                                                                        3 Autocannon/10 (120 rounds)
+
+                                                                                       AL/AR (45 Heat)
+
+                                                                                                 3 White Sharks (60 missiles)         9   9       9       9 Capital Missile
+
+                                                                                       Aft (164 Heat)
+
+                                                                                                 2 NL35                               7   7       7       -- Capital Laser
+
+                                                                                                 2 NAC/10 (40 rounds)                 20  20      20      --                Capital AC
+
+208
+
+
+WAGON WHEEL (FRIGATE)
+
+                                                                                                                                                                                                        209

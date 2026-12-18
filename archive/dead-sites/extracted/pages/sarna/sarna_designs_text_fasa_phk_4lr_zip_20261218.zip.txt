@@ -1,0 +1,61 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/phk-4lr.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_phk_4lr_zip_20261218.zip
+TITLE: phk-4lr.zip
+
+ZIP archive with 1 entries:
+  phk-4lr.txt (1106 bytes)
+
+--- Preview: phk-4lr.txt ---
+___PHK-4LR___________________________PHEONIX_HAWK_______________________
+
+
+
+TONNAGE:							45
+
+INTERNAL STRUCTURE:		endo steel			 2.25
+
+ENGINE:				270 XL				 7.25
+
+	WALKING MP:	6
+	RUNNING MP:	9
+	JUMPING MP:	6
+
+HEAT SINKS:			13(26)				 3.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			152 				 9.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		14		21/6
+	Rt/Lt TORSO		11		17/5
+	Rt/Lt ARM		 7		14
+	Rt/Lt LEG		11		22
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Large Pulse Laser		RA		2		 5.0
+Large Pulse Laser		RA		2		 5.0
+Jump Jets			CT		2		 1.0
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+
+
+						*No Left Hand Actuator*
+
+
+	With the addition of Pulse technology this mech becomes one of 
+the greatest hunter/killers of light mechs anywhere.  With its normal 
+6/9/6 speed this mech has always been able to catch those light, fast 
+mechs, but due to targetinng dificulties an actual hit is almost 
+immpossible.  Not anymore.  This baby really saved my keister in one 
+fight for bragging rights.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

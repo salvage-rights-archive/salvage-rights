@@ -1,0 +1,88 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/random_planet_generation.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_random_planet_generation_zip_20261218.zip
+TITLE: random_planet_generation.zip
+
+ZIP archive with 1 entries:
+  random_planet_generation.txt (1860 bytes)
+
+--- Preview: random_planet_generation.txt ---
+RANDOM PLANET CONDITION GENERATOR FOR BATTLETECH V. 1.0
+-------------------------------------
+By Jason Gouger (oteal@geocities.com)
+-------------------------------------
+NOTE: If you are going to distribute
+this document, please do not modify
+it in any way, and be sure to give
+credit where credit is due.
+-------------------------------------
+For those of you who want to add some
+zip to a randomly picked planet, this
+is for you. To use this you need 2d6,
+and a copy of the Battletech Compendium:
+the rules of warfare. The first thing
+to determine is the tempeature Roll 2d6
+and consult the chart below. Use all
+heat rules for the compendium(P. 89 Extreme
+Tempeatures)
+
+
+ROLL   | Tempeature(in degrees Celcius)
+2      | -10   
+3      | 0
+4      | 10
+5      | 20 
+6      | 30
+7      | 40
+8      | 50
+9      | 60
+10     | 70
+11     | 80
+12     | 90
+
+If you rolled a 2 or 3 then use the
+flowing chart to determine if any water
+on the map froze.
+
+ROLL   | WATER FROZEN
+2      | 4 hexes of water
+3      | 3 hexes
+4      | 2 hexes
+5      | 1 hex
+6-     | NONE
+7-     | NONE
+8-     | NONE  
+9      | 1 hex
+10     | 2 hexs
+11     | 3 hexs
+12     | 4 hexes of water
+
+Use the rules for ice on p. 89-90
+in the section ICE in the compendium.
+Next, it's time to figure out what
+the gravity conditions are like on
+this world. roll 2d6 and consult the
+chart below
+
+ROLL | GRAVITY
+2    | .2 G
+3    | .4
+4    | .6
+5    | .8
+6    |  1
+7    |  1
+8    |  1
+9    |  1.2
+10   |  1.4
+11   |  1.6
+12   |  1.8
+
+Use the rules for gravity on pages 90-91
+of the compendium. Thanks for reading this,
+and I hope this helps..Well i'm off to blow
+up something.
+------------------------------------------------
+BATTLETECH is a regesterd trademark of FASA.
+This text is not autherized by FASA.
+FASA - www.fasa.com
+

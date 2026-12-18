@@ -1,0 +1,65 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/combat_equipment/combatequip_ba_preview.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_combat_equipment_combatequip_ba_preview_p_20261218.pdf
+TITLE: combatequip_ba_preview.pdf
+
+AERIE LIGHT POWER ARMOR                                   CBT: RPG Game Rules
+            Although Clan Snow Raven has developed numer-                 Aerie power armor mounts no integral weapons sys-
+  ous Zero-G and space variants of battle armor suits
+since first employing them in the Golden Century, none of           tems, but uses armored gloves and so may employ con-
+these designs had been built expressly for space-born               ventional infantr y weapons without penalty. Its stealth
+operations, either in free-flight or aboard larger vessels. In      armor provides the following modifiers: [ECM:6, IR:6]. In
+the 3060s, as the Clan began to expand out of its home-             addition, each Aerie features integral jump jets to enable
+world holdings and into the Deep Periphery, the Ravens              it to jump as much as 90 meters per turn, plus space
+gained access to new resources and areas of expertise,              adaptation gear (see p. 181-182, CBTComp) and extend-
+leading to the development of wholly new battlesuits.               ed life support systems for continuous operations up to
+      Although Raven scientists have pursued numerous               24 hours.
+avenues of investigation, only one design--the lightweight          Equipment Ratings: F/D/F
+Aerie--has entered widespread use. Built with Clan tech-            Cost: 329,500 C-bills + Hand Weapons
+nology and drawing on marine combat experience by both              Armor Value: 4/4/5/4
+Snow Raven troops and their Outworlds Alliance counter-             Coverage: Full
+parts, the suit masses just under 400-kg and is extremely           Attribute Modifiers: STR +1
+swift and agile, as at-home in free-flight between orbiting         Melee AP: 0
+vessels as it is on the ground. Its 35 kilograms of                 Target Size Modifier: -1
+advanced armor composites provide significant protection            Movement Modifier: +1/+2/+3, Jump Capable
+against the hazards of space--not to mention weapons
+fire, though this protection is minimal compared to that            BattleTech Rules
+available on combat-dedicated models. The suit's                    Class: Power Armor (Light)
+exoskeleton bolsters the wearer's strength, enhancing               Tech Base: Clan
+their load-shifting abilities and melee combat capabilities,        R&D Start Date: 3065
+but the lightweight design does not hamper freedom of               Prototype Design and Production: 3066
+movement. As such, it is ideal for close-quarters fighting          Standard Production: 3067
+aboard spacecraft (as when making or defending against              Cost (Point): 2,647,500 C-bills
+boarding operations).                                               BV (Point) with Pulse Laser Rifle: 25
+      The Aerie has no integral weapons but its lightweight         Swarm/Leg Attack/Mechanized Battle Armor:
+manipulators allow the user to wield standard weapons               Yes/Yes/Yes
+like a regular infantryman. Raven armored infantry
+equipped with the Aerie generally wield laser systems,                    Aeries deploy in Points of 5, have 2 MP of ground
+avoiding the recoil that might otherwise plague null-g oper-        movement (3 MP jumping movement), may travel aboard
+ations, but troopers also employ ballistic and missile              OmniMechs per the Mechanized Battle Armor rules, and
+weapons, the former commonly equipped with recoil-sup-              may make anti-BattleMech leg and swarm attacks. Each
+pression gear.                                                      suit has an Armor Value of 1, plus 1 additional point rep-
+      Almost all the Aeries currently deployed are in the           resenting the trooper inside, and includes stealth abilities
+hands of the Raven's Alpha Galaxy but a succession of               that increase the to-hit modifier against Aerie units by +1
+unverified reports suggests the Alliance's First Air Wing           at short and medium range, and +2 at long. Beagle active
+also employs several squads with their marines. If true, it         probes and their Clan equivalents cannot locate hidden
+is unclear whether this is repayment for assistance in the          Aerie units.
+design's development or sign of a closer relationship
+between the aerospace Clan and its periphery associates.                  Though Aeries lack integral weapons, they may use
+It seems likely, however, that if the Aerie has not yet see         standard infantry weapons. Attacks by an Aerie Point are
+combat it will soon do so in the feud brewing between the           resolved as a conventional direct fire attack, with ranges
+Ravens and the Draconis Combine following the destruc-              and damage as appropriate to the infantry weapons
+tion of the White Cloud over Kanzaka.                               being used.
+
+                                     BattleForce 2
+
+             Damage    Over-   Armor/                               Point
+                MP   PB/M/L
+Type             3J  --/--/--  heat                                 Class  Structure  Value      Specials
+Aerie Point                                                                   1/--      0    mec, soa, car5
+                               --                                   I
+
+                                                                28
+
+
+29

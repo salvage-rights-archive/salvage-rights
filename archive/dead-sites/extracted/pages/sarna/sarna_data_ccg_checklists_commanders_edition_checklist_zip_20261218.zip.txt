@@ -1,0 +1,117 @@
+SOURCE: https://www.sarna.net/files/download/data/ccg/checklists/commanders_edition_checklist.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_ccg_checklists_commanders_edition_checklist_zip_20261218.zip
+TITLE: commanders_edition_checklist.zip
+
+ZIP archive with 1 entries:
+  commanders_edition_checklist.txt (26656 bytes)
+
+--- Preview: commanders_edition_checklist.txt ---
+BattleTech(R): Commander's Edition(TM) Checklist
+Wizards of the Coast, Inc.
+(Released August 11, 1998)
+
+Name                                    Type     Artist                  Rarity
+Accelerated Turnaround                  Command  Doug Chaffee            U
+Adam Steiner                            Command  Mike Jackson            R
+Aerospace Fighter Mission               Command  Doug Chaffee            C
+Airstrikes Close to Home                Command  Thomas Milliorn         U
+Albatross Revised (ALB-3U)              Unit     Lee M. Fields           R
+Aletha Kabrinski                        Command  William Simpson         R
+Alex Mallory                            Command  Joel Biske              R
+Anastasius Focht                        Command  Tony Roberts            R
+Annihilator (ANH-2A)                    Unit     Clint Langley           R
+Anvil Revised (ANV-3M)                  Unit     Sam Wood                U
+Arms Reduction                          Command  Romas                   R
+Arrow IV Battery                        Command  Romas                   U
+Assassin (ASN-23)                       Unit     Doug Chaffee            U
+Assault on the Rear Echelon             Command  Doug Chaffee            R
+Atlas (AS7-D)                           Unit     Tom Baxa                C
+Atlas Revised (AS7-K)                   Unit     Mike Raabe              R
+Avatar (AV1-OC)                         Unit     Franz Vohwinkel         U
+Awesome (AWS-8Q)                        Unit     Doug Chaffee            C
+Awesome Revised (AWS-9M)                Unit     Doug Chaffee            C
+Bait and Switch                         Mission  Christina Wald          U
+Banshee (BNC-5S)                        Unit     Kelly D. Krantz         C
+Bearer of McKennsy Hammer               Command  Mike Kimble             R
+Behemoth (Stone Rhino)                  Unit     Mark Tedin              R
+Berserker Revised (BRZ-A3)              Unit     Ted Naifeh              R
+Black Hawk A (Nova)                     Unit     Clint Langley           C
+Black Hawk C Revised (Nova)             Unit     Clint Langley           U
+Black Hawk D (Nova)                     Unit     Clint Langley           C
+Black Hawk Prime (Nova)                 Unit     Clint Langley           C
+Black Knight (BL6-KNT)                  Unit     Charles Gillespie       U
+Black Lanner Prime                      Unit     Sam Wood                R
+Black Market Connections                Command  Patrick Beel            U
+Blackjack (BJ-2)                        Unit     Tom Baxa                C
+Blackjack (BJ2-OB)                      Unit     Jock                    U
+Blitzkrieg                              Mission  Colin MacNeil           R
+Blood of Kerensky                       Command  Mark Poole              U
+Blow the Pass!                          Mission  Zak Plucinsky           R
+Booty Cache                             Command  Clint Langley           R
+Brutal Punch                            Mission  Franz Vohwinkel         C
+C3 Retrofit                             Command  Tony Roberts            U
+Caesar Revised (CES-3R)                 Unit     Randy Gallegos          C
+Candace Liao                            Command  Liz Danforth            R
+Catapult (CPLT-C1)                      Unit     Kevin McCann            U
+Catapult (CPLT-C3)                      Unit     Charles Gillespie       C
+Cauldron-Born A                         Unit     Patrick Beel            R
+Centurion (CN9-D)                       Unit     David Seeley            U
+Cerberus (MR-V2)                        Unit     Christina Wald          U
+Charger Revised (CGR-3K)                Unit     Charles Gillespie       R
+Cicada (CDA-3M)                         Unit     Mike Jackson            C
+Civilian Settlement                     Command  Doug Chaffee            U
+Clint Revised (CLNT-2-3U)               Unit     Clint Langley           U
+Com Guard Response Team                 Mission  Thomas Milliorn         C
+Commando (COM-5S)                       Unit     David Seeley            C
+Communications Failure                  Mission  Douglas Shuler          R
+ComStar High Command                    Command  Steve White             D
+ComStar Investment                      Command  Zina Saunders           U
+ComStar Support                         Command  Zina Saunders           C
+Contract with 21st Centauri Lancers     Command  Doug Chaffee            R
+Contract with Black Thorns              Command  Janine Johnston         R
+Contract with Eridani Light Horse       Command  David Deitrick          R
+Contract with Gray Death Legion         Command  Jeff Miracola           R
+Contract with Hansen's Roughriders      Command  Thomas Milliorn         R
+Contract with Kell Hounds               Command  Mike Raabe              R
+Contract with Northwind Highlanders     Command  Christina Wald          U
+Contract with Snord's Irregulars        Command  Janet Aulisio           R
+Coordinator Theodore Kurita             Command  Zina Saunders           R
+Corridor of Fire                        Command  Cliff Upp               U
+Corvis                                  Unit     Dom!                    C
+Coventry Metal Works                    Command  Romas                   U
+Creative Terraforming                   Command  Simon Harrison          R
+Critical Hit                            Mission  Mike Jackson            C
+Crockett (CRK-5003-1)                   Unit     David Deitrick          U
+Cyclops (CP 10-Z)                       Unit     Colin MacNeil           U
+Daikyu (DA1-01)                         Unit     Mike Jackson            U
+Daimyo (DMO-1K)                         Unit     Dom!                    C
+Daishi Prime (Dire Wolf)                Unit     Joel Biske              R
+Dasher B (Fire Moth)                    Unit     Kelly D. Krantz         R
+Dasher Prime (Fire Moth)                Unit     Kelly D. Krantz         C
+Davion High Command                     Command  Steve White             D
+Death Commando Strike                   Command  Mike Kimble             R
+Death from Above                        Mission  Thomas Milliorn         U
+Defensive Formation                     Mission  Thomas Milliorn         C
+Deploy Reinforcements                   Mission  Patrick Beel            C
+Dervish (DV-7D)                         Unit     Charles Gillespie       C
+Difficult Terrain                       Command  Kevin McCann            U
+Disguised Coordinates                   Command  Zak Plucinski           U
+Double-Time Offense                     Command  Janet Aulisio           U
+Dr. Ariel Reed                          Command  Pat Morrissey           R
+Dragon (DRG-1N)                         Unit     Chris Moeller           C
+Dragonfly A (Viper)                     Unit     Thomas Milliorn         R
+Dragonfly B (Viper)                     Unit     Thomas Milliorn         U
+Dragonfly Prime (Viper)                 Unit     Thomas Milliorn         U
+DropShip Site                           Command  Chris Trevas            U
+Earthwerks Limited                      Command  Patrick Beel            R
+ECM Retrofit                            Command  Audrey Corman           R
+Enforcer (ENF-5D)                       Unit     Ron Spencer             C
+Evantha Fetladral                       Command  Douglas Shuler          R
+Exterminator (EXT-4D)                   Unit     David Seeley            U
+Falcon Hawk (FNHK-9K1A)                 Unit     Simon Gurr              C
+Falconer (FLC-8R)                       Unit     Chippy                  R
+Fanatical Leader                        Command  Douglas Shuler          U
+Feint                                   Mission  David Seeley            C
+Fenris C (Ice Ferret)                   Unit     Brian Dugan             C
+Fenris D (Ice Ferret)                   Unit     Brian Duga

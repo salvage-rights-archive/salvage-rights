@@ -1,0 +1,614 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/megamek/megamek-v0.29-stable-8.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_megamek_megamek_v0_29_stable_8_zip_20261218.zip
+TITLE: megamek-v0.29-stable-8.zip
+
+ZIP archive with 1359 entries:
+  data/ (0 bytes)
+  data/boards/ (0 bytes)
+  data/hexes/ (0 bytes)
+  data/hexes/boring/ (0 bytes)
+  data/hexes/bridge/ (0 bytes)
+  data/hexes/fluff/ (0 bytes)
+  data/hexes/hardened/ (0 bytes)
+  data/hexes/heavy/ (0 bytes)
+  data/hexes/light/ (0 bytes)
+  data/hexes/megaart/ (0 bytes)
+  data/hexes/singlehex/ (0 bytes)
+  data/hexes/swamp/ (0 bytes)
+  data/hexes/themes/ (0 bytes)
+  data/images/ (0 bytes)
+  data/mechfiles/ (0 bytes)
+  data/mechfiles/unsupported/ (0 bytes)
+  data/mechfiles/unsupported/infantry/ (0 bytes)
+  data/mechfiles/unsupported/infantry/Clan Infantry/ (0 bytes)
+  data/mechfiles/unsupported/infantry/Inner Sphere Infantry/ (0 bytes)
+  data/mechfiles/unsupported/mechs/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3025 IS/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3058 clan/ (0 bytes)
+  data/mechfiles/unsupported/mechs/3060 clan/ (0 bytes)
+  data/mechfiles/unsupported/vehicles/ (0 bytes)
+  data/mex/ (0 bytes)
+  data/scenarios/ (0 bytes)
+  data/widgets/ (0 bytes)
+  megamek/ (0 bytes)
+  megamek/client/ (0 bytes)
+  megamek/client/bot/ (0 bytes)
+  megamek/client/bot/ga/ (0 bytes)
+  megamek/client/util/ (0 bytes)
+  megamek/client/util/widget/ (0 bytes)
+  megamek/common/ (0 bytes)
+  megamek/common/actions/ (0 bytes)
+  megamek/common/options/ (0 bytes)
+  megamek/common/util/ (0 bytes)
+  megamek/server/ (0 bytes)
+  megamek/server/commands/ (0 bytes)
+  data/boards/_ReadMe.txt (1208 bytes)
+  data/boards/battleforce2.board (5140 bytes)
+  data/boards/battletech.board (4933 bytes)
+  data/boards/boxcanyon.board (4795 bytes)
+  data/boards/cityhillsresidential1.board (5743 bytes)
+  data/boards/cityhillsresidential2.board (5908 bytes)
+  data/boards/cityruins.board (5482 bytes)
+  data/boards/citystreet_grid_park1.board (5860 bytes)
+  data/boards/citystreet_grid_park2.board (5997 bytes)
+  data/boards/citytech.board (5436 bytes)
+  data/boards/deepcanyon1.board (4783 bytes)
+  data/boards/deepcanyon2.board (4755 bytes)
+  data/boards/deserthills.board (4744 bytes)
+  data/boards/desertmountain1.board (4983 bytes)
+  data/boards/desertmountain2.board (4976 bytes)
+  data/boards/desertsinkhole1.board (5146 bytes)
+  data/boards/desertsinkhole2.board (5081 bytes)
+  data/boards/heavyforest1.board (6102 bytes)
+  data/boards/heavyforest2.board (6186 bytes)
+  data/boards/lakearea.board (5087 bytes)
+  data/boards/largelakes1.board (5787 bytes)
+  data/boards/largelakes2.board (5528 bytes)
+  data/boards/largemountain1.board (4864 bytes)
+  data/boards/largemountain2.board (4941 bytes)
+  data/boards/moonscape1.board (5054 bytes)
+  data/boards/moonscape2.board (5056 bytes)
+  data/boards/mountainlake.board (5052 bytes)
+  data/boards/openterrain1.board (4779 bytes)
+  data/boards/openterrain2.board (4856 bytes)
+  data/boards/riverdelta1.board (6068 bytes)
+  data/boards/riverdelta2.board (6047 bytes)
+  data/boards/rivervalley.board (5445 bytes)
+  data/boards/rollinghills1.board (5017 bytes)
+  data/boards/rollinghills2.board (4905 bytes)
+  data/boards/scatteredwoods.board (5318 bytes)
+  data/boards/wideriver.board (5353 bytes)
+  data/boards/woodland.board (5073 bytes)
+  data/hexes/boring/beige_plains_0.gif (3041 bytes)
+  data/hexes/boring/beige_plains_1.gif (2952 bytes)
+  data/hexes/boring/beige_plains_10.gif (2975 bytes)
+  data/hexes/boring/beige_plains_2.gif (2973 bytes)
+  data/hexes/boring/beige_plains_3.gif (2985 bytes)
+  data/hexes/boring/beige_plains_4.gif (3003 bytes)
+  data/hexes/boring/beige_plains_5.gif (3023 bytes)
+  data/hexes/boring/beige_plains_6.gif (2931 bytes)
+  data/hexes/boring/beige_plains_7.gif (3018 bytes)
+  data/hexes/boring/beige_plains_8.gif (3033 bytes)
+  data/hexes/boring/beige_plains_9.gif (2928 bytes)
+  data/hexes/boring/beige_rough_0.gif (2789 bytes)
+  data/hexes/boring/beige_rough_1.gif (3551 bytes)
+  data/hexes/boring/beige_rough_3.gif (3870 bytes)
+  data/hexes/boring/beige_rough_5.gif (3630 bytes)
+  data/hexes/boring/beige_sinkhole_1.gif (3458 bytes)
+  data/hexes/boring/beige_sinkhole_2.gif (3603 bytes)
+  data/hexes/boring/beige_sinkhole_3.gif (2949 bytes)
+  data/hexes/boring/beige_sinkhole_rough_1.gif (3770 bytes)
+  data/hexes/boring/beige_sinkhole_rough_2.gif (3636 bytes)
+  data/hexes/boring/beige_sinkhole_rough_3.gif (3668 bytes)
+  data/hexes/boring/blue_water_1.gif (3517 bytes)
+  data/hexes/boring/blue_water_2.gif (3180 bytes)
+  data/hexes/boring/blue_water_3.gif (2515 bytes)
+  data/hexes/boring/blue_water_4.gif (2392 bytes)
+  data/hexes/boring/cropped_cannon_tower.png (2829 bytes)
+  data/hexes/boring/cropped_church.png (2998 bytes)
+  data/hexes/boring/cropped_farm.png (2301 bytes)
+  data/hexes/boring/cropped_mage_tower.png (2868 bytes)
+  data/hexes/boring/cropped_refinery.png (2646 bytes)
+  data/hexes/boring/fire.gif (2864 bytes)
+  data/hexes/boring/grey_pavement_0.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_1.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_2.gif (4503 bytes)
+  data/hexes/boring/grey_pavement_3.gif (4115 bytes)
+  data/hexes/boring/grey_pavement_4.gif (4331 bytes)
+  data/hexes/boring/grey_pavement_5.gif (4225 bytes)
+  data/hexes/boring/grey_pavement_6.gif (1516 bytes)
+  data/hexes/boring/grey_pavement_7.gif (1112 bytes)
+  data/hexes/boring/grey_pavement_8.gif (912 bytes)
+  data/hexes/boring/heavy_forest_0.gif (3323 bytes)
+  data/hexes/boring/heavy_forest_1.gif (2260 bytes)
+  data/hexes/boring/light_bldg.png (801 bytes)
+  data/hexes/boring/light_forest_0.gif (3443 bytes)
+  data/hexes/boring/light_forest_1.gif (3268 bytes)
+  data/hexes/boring/light_forest_2.gif (2338 bytes)
+  data/hexes/boring/road00.gif (1186 bytes)
+  data/hexes/boring/road01.gif (534 bytes)
+  data/hexes/boring/road02.gif (592 bytes)
+  data/hexes/boring/road03.gif (638 bytes)
+  data/hexes/boring/road04.gif (581 bytes)
+  data/hexes/boring/road05.gif (709 bytes)
+  data/hexes/boring/road06.gif (656 bytes)
+  data/hexes/boring/road07.gif (881 bytes)
+  data/hexes/boring/road08.gif (470 bytes)
+  data/hexes/boring/road09.gif (548 bytes)
+  data/hexes/boring/road10.gif (690 bytes)
+  data/hexes/boring/road11.gif (835 bytes)
+  data/hexes/boring/road12.gif (634 bytes)
+  data/hexes/boring/road13.gif (845 bytes)
+  data/hexes/boring/road14.gif (880 bytes)
+  data/hexes/boring/road15.gif (1001 bytes)
+  data/hexes/boring/road16.gif (558 bytes)
+  data/hexes/boring/road17.gif (711 bytes)
+  data/hexes/boring/road18.gif (724 bytes)
+  data/hexes/boring/road19.gif (951 bytes)
+  data/hexes/boring/road20.gif (729 bytes)
+  data/hexes/boring/road21.gif (895 bytes)
+  data/hexes/boring/road22.gif (946 bytes)
+  data/hexes/boring/road23.gif (1069 bytes)
+  data/hexes/boring/road24.gif (608 bytes)
+  data/hexes/boring/road25.gif (836 bytes)
+  data/hexes/boring/road26.gif (946 bytes)
+  data/hexes/boring/road27.gif (1042 bytes)
+  data/hexes/boring/road28.gif (889 bytes)
+  data/hexes/boring/road29.gif (1054 bytes)
+  data/hexes/boring/road30.gif (1062 bytes)
+  data/hexes/boring/road31.gif (1178 bytes)
+  data/hexes/boring/road32.gif (571 bytes)
+  data/hexes/boring/road33.gif (623 bytes)
+  data/hexes/boring/road34.gif (721 bytes)
+  data/hexes/boring/road35.gif (909 bytes)
+  data/hexes/boring/road36.gif (743 bytes)
+  data/hexes/boring/road37.gif (946 bytes)
+  data/hexes/boring/road38.gif (959 bytes)
+  data/hexes/boring/road39.gif (1054 bytes)
+  data/hexes/boring/road40.gif (716 bytes)
+  data/hexes/boring/road41.gif (836 bytes)
+  data/hexes/boring/road42.gif (900 bytes)
+  data/hexes/boring/road43.gif (1047 bytes)
+  data/hexes/boring/road44.gif (960 bytes)
+  data/hexes/boring/road45.gif (1066 bytes)
+  data/hexes/boring/road46.gif (1076 bytes)
+  data/hexes/boring/road47.gif (1188 bytes)
+  data/hexes/boring/road48.gif (624 bytes)
+  data/hexes/boring/road49.gif (885 bytes)
+  data/hexes/boring/road50.gif (954 bytes)
+  data/hexes/boring/road51.gif (1085 bytes)
+  data/hexes/boring/road52.gif (890 bytes)
+  data/hexes/boring/road53.gif (1081 bytes)
+  data/hexes/boring/road54.gif (1051 bytes)
+  data/hexes/boring/road55.gif (1261 bytes)
+  data/hexes/boring/road56.gif (871 bytes)
+  data/hexes/boring/road57.gif (1074 bytes)
+  data/hexes/boring/road58.gif (1062 bytes)
+  data/hexes/boring/road59.gif (1202 bytes)
+  data/hexes/boring/road60.gif (1085 bytes)
+  data/hexes/boring/road61.gif (1221 bytes)
+  data/hexes/boring/road62.gif (1232 bytes)
+  data/hexes/boring/road63.gif (1369 bytes)
+  data/hexes/boring/rubble.png (4819 bytes)
+  data/hexes/boring/rubble_hardened.gif (3602 bytes)
+  data/hexes/boring/rubble_heavy.gif (3614 bytes)
+  data/hexes/boring/rubble_light.gif (3024 bytes)
+  data/hexes/boring/rubble_medium.gif (3704 bytes)
+  data/hexes/boring/smoke.gif (1884 bytes)
+  data/hexes/defaulthexset.txt (36164 bytes)
+  data/hexes/fog.gif (263 bytes)
+  data/hexes/bridge/bridge_00.gif (1619 bytes)
+  data/hexes/bridge/bridge_01.gif (1857 bytes)
+  data/hexes/bridge/bridge_02.gif (1904 bytes)
+  data/hexes/bridge/bridge_03.gif (1611 bytes)
+  data/hexes/bridge/bridge_04.gif (1960 bytes)
+  data/hexes/bridge/bridge_05.gif (1478 bytes)
+  data/hexes/bridge/bridge_06.gif (1626 bytes)
+  data/hexes/bridge/bridge_07.gif (1743 bytes)
+  data/hexes/bridge/bridge_08.gif (1843 bytes)
+  data/hexes/bridge/bridge_09.gif (1342 bytes)
+  data/hexes/bridge/bridge_10.gif (1437 bytes)
+  data/hexes/bridge/bridge_11.gif (1662 bytes)
+  data/hexes/bridge/bridge_12.gif (1606 bytes)
+  data/hexes/bridge/bridge_13.gif (1691 bytes)
+  data/hexes/bridge/bridge_14.gif (1712 bytes)
+  data/hexes/bridge/bridge_15.gif (1942 bytes)
+  data/hexes/bridge/bridge_16.gif (1938 bytes)
+  data/hexes/bridge/bridge_17.gif (1477 bytes)
+  data/hexes/bridge/bridge_18.gif (1459 bytes)
+  data/hexes/bridge/bridge_19.gif (1781 bytes)
+  data/hexes/bridge/bridge_20.gif (1441 bytes)
+  data/hexes/bridge/bridge_21.gif (1794 bytes)
+  data/hexes/bridge/bridge_22.gif (1774 bytes)
+  data/hexes/bridge/bridge_23.gif (2049 bytes)
+  data/hexes/bridge/bridge_24.gif (1607 bytes)
+  data/hexes/bridge/bridge_25.gif (1659 bytes)
+  data/hexes/bridge/bridge_26.gif (1753 bytes)
+  data/hexes/bridge/bridge_27.gif (1978 bytes)
+  data/hexes/bridge/bridge_28.gif (1706 bytes)
+  data/hexes/bridge/bridge_29.gif (2055 bytes)
+  data/hexes/bridge/bridge_30.gif (1979 bytes)
+  data/hexes/bridge/bridge_31.gif (2196 bytes)
+  data/hexes/bridge/bridge_32.gif (1959 bytes)
+  data/hexes/bridge/bridge_33.gif (1626 bytes)
+  data/hexes/bridge/bridge_34.gif (1442 bytes)
+  data/hexes/bridge/bridge_35.gif (1738 bytes)
+  data/hexes/bridge/bridge_36.gif (1478 bytes)
+  data/hexes/bridge/bridge_37.gif (1807 bytes)
+  data/hexes/bridge/bridge_38.gif (1817 bytes)
+  data/hexes/bridge/bridge_39.gif (2014 bytes)
+  data/hexes/bridge/bridge_40.gif (1471 bytes)
+  data/hexes/bridge/bridge_41.gif (1674 bytes)
+  data/hexes/bridge/bridge_42.gif (1785 bytes)
+  data/hexes/bridge/bridge_43.gif (2049 bytes)
+  data/hexes/bridge/bridge_44.gif (1803 bytes)
+  data/hexes/bridge/bridge_45.gif (2024 bytes)
+  data/hexes/bridge/bridge_46.gif (2055 bytes)
+  data/hexes/bridge/bridge_47.gif (2233 bytes)
+  data/hexes/bridge/bridge_48.gif (1611 bytes)
+  data/hexes/bridge/bridge_49.gif (1735 bytes)
+  data/hexes/bridge/bridge_50.gif (1772 bytes)
+  data/hexes/bridge/bridge_51.gif (1989 bytes)
+  data/hexes/bridge/bridge_52.gif (1728 bytes)
+  data/hexes/bridge/bridge_53.gif (2061 bytes)
+  data/hexes/bridge/bridge_54.gif (2000 bytes)
+  data/hexes/bridge/bridge_55.gif (2299 bytes)
+  data/hexes/bridge/bridge_56.gif (1709 bytes)
+  data/hexes/bridge/bridge_57.gif (2035 bytes)
+  data/hexes/bridge/bridge_58.gif (2037 bytes)
+  data/hexes/bridge/bridge_59.gif (2251 bytes)
+  data/hexes/bridge/bridge_60.gif (1999 bytes)
+  data/hexes/bridge/bridge_61.gif (2250 bytes)
+  data/hexes/bridge/bridge_62.gif (2251 bytes)
+  data/hexes/bridge/bridge_63.gif (2454 bytes)
+  data/hexes/bridge/bridge_destroyed_00.gif (126 bytes)
+  data/hexes/bridge/bridge_destroyed_01.gif (671 bytes)
+  data/hexes/bridge/bridge_destroyed_02.gif (594 bytes)
+  data/hexes/bridge/bridge_destroyed_03.gif (934 bytes)
+  data/hexes/bridge/bridge_destroyed_04.gif (587 bytes)
+  data/hexes/bridge/bridge_destroyed_05.gif (931 bytes)
+  data/hexes/bridge/bridge_destroyed_06.gif (856 bytes)
+  data/hexes/bridge/bridge_destroyed_07.gif (1184 bytes)
+  data/hexes/bridge/bridge_destroyed_08.gif (569 bytes)
+  data/hexes/bridge/bridge_destroyed_09.gif (906 bytes)
+  data/hexes/bridge/bridge_destroyed_10.gif (824 bytes)
+  data/hexes/bridge/bridge_destroyed_11.gif (1159 bytes)
+  data/hexes/bridge/bridge_destroyed_12.gif (829 bytes)
+  data/hexes/bridge/bridge_destroyed_13.gif (1164 bytes)
+  data/hexes/bridge/bridge_destroyed_14.gif (1085 bytes)
+  data/hexes/bridge/bridge_destroyed_15.gif (1397 bytes)
+  data/hexes/bridge/bridge_destroyed_16.gif (502 bytes)
+  data/hexes/bridge/bridge_destroyed_17.gif (850 bytes)
+  data/hexes/bridge/bridge_destroyed_18.gif (766 bytes)
+  data/hexes/bridge/bridge_destroyed_19.gif (1114 bytes)
+  data/hexes/bridge/bridge_destroyed_20.gif (781 bytes)
+  data/hexes/bridge/bridge_destroyed_21.gif (1111 bytes)
+  data/hexes/bridge/bridge_destroyed_22.gif (1036 bytes)
+  data/hexes/bridge/bridge_destroyed_23.gif (1349 bytes)
+  data/hexes/bridge/bridge_destroyed_24.gif (748 bytes)
+  data/hexes/bridge/bridge_destroyed_25.gif (1096 bytes)
+  data/hexes/bridge/bridge_destroyed_26.gif (1001 bytes)
+  data/hexes/bridge/bridge_destroyed_27.gif (1327 bytes)
+  data/hexes/bridge/bridge_destroyed_28.gif (1007 bytes)
+  data/hexes/bridge/bridge_destroyed_29.gif (1335 bytes)
+  data/hexes/bridge/bridge_destroyed_30.gif (1263 bytes)
+  data/hexes/bridge/bridge_destroyed_31.gif (1566 bytes)
+  data/hexes/bridge/bridge_destroyed_32.gif (609 bytes)
+  data/hexes/bridge/bridge_destroyed_33.gif (951 bytes)
+  data/hexes/bridge/bridge_destroyed_34.gif (880 bytes)
+  data/hexes/bridge/bridge_destroyed_35.gif (1207 bytes)
+  data/hexes/bridge/bridge_destroyed_36.gif (871 bytes)
+  data/hexes/bridge/bridge_destroyed_37.gif (1215 bytes)
+  data/hexes/bridge/bridge_destroyed_38.gif (1130 bytes)
+  data/hexes/bridge/bridge_destroyed_39.gif (1449 bytes)
+  data/hexes/bridge/bridge_destroyed_40.gif (845 bytes)
+  data/hexes/bridge/bridge_destroyed_41.gif (1184 bytes)
+  data/hexes/bridge/bridge_destroyed_42.gif (1095 bytes)
+  data/hexes/bridge/bridge_destroyed_43.gif (1426 bytes)
+  data/hexes/bridge/bridge_destroyed_44.gif (1106 bytes)
+  data/hexes/bridge/bridge_destroyed_45.gif (1426 bytes)
+  data/hexes/bridge/bridge_destroyed_46.gif (1346 bytes)
+  data/hexes/bridge/bridge_destroyed_47.gif (1674 bytes)
+  data/hexes/bridge/bridge_destroyed_48.gif (784 bytes)
+  data/hexes/bridge/bridge_destroyed_49.gif (1130 bytes)
+  data/hexes/bridge/bridge_destroyed_50.gif (1054 bytes)
+  data/hexes/bridge/bridge_destroyed_51.gif (1378 bytes)
+  data/hexes/bridge/bridge_destroyed_52.gif (1059 bytes)
+  data/hexes/bridge/bridge_destroyed_53.gif (1363 bytes)
+  data/hexes/bridge/bridge_destroyed_54.gif (1306 bytes)
+  data/hexes/bridge/bridge_destroyed_55.gif (1604 bytes)
+  data/hexes/bridge/bridge_destroyed_56.gif (1017 bytes)
+  data/hexes/bridge/bridge_destroyed_57.gif (1350 bytes)
+  data/hexes/bridge/bridge_destroyed_58.gif (1265 bytes)
+  data/hexes/bridge/bridge_destroyed_59.gif (1599 bytes)
+  data/hexes/bridge/bridge_destroyed_60.gif (1278 bytes)
+  data/hexes/bridge/bridge_destroyed_61.gif (1589 bytes)
+  data/hexes/bridge/bridge_destroyed_62.gif (1506 bytes)
+  data/hexes/bridge/bridge_destroyed_63.gif (1839 bytes)
+  data/hexes/fluff/beacon1.gif (2101 bytes)
+  data/hexes/fluff/beacon2.gif (2402 bytes)
+  data/hexes/fluff/bevel1.gif (1441 bytes)
+  data/hexes/fluff/bevel2.gif (1600 bytes)
+  data/hexes/fluff/bevel3.gif (1663 bytes)
+  data/hexes/fluff/bevel4.gif (1555 bytes)
+  data/hexes/fluff/bevel5.gif (1644 bytes)
+  data/hexes/fluff/bevel6.gif (1574 bytes)
+  data/hexes/fluff/cars_1.gif (2632 bytes)
+  data/hexes/fluff/cars_2.gif (2216 bytes)
+  data/hexes/fluff/cars_2b.gif (2185 bytes)
+  data/hexes/fluff/cars_3.gif (1999 bytes)
+  data/hexes/fluff/cars_3b.gif (1547 bytes)
+  data/hexes/fluff/cars_4.gif (2662 bytes)
+  data/hexes/fluff/cars_5.gif (2288 bytes)
+  data/hexes/fluff/cars_6.gif (1734 bytes)
+  data/hexes/fluff/cars_7.gif (2742 bytes)
+  data/hexes/fluff/cars_8.gif (1911 bytes)
+  data/hexes/fluff/construction1.gif (2318 bytes)
+  data/hexes/fluff/construction2.gif (2620 bytes)
+  data/hexes/fluff/construction3.gif (2529 bytes)
+  data/hexes/fluff/garden1.gif (1475 bytes)
+  data/hexes/fluff/garden2.gif (1596 bytes)
+  data/hexes/fluff/garden3.gif (1597 bytes)
+  data/hexes/fluff/garden4.gif (1407 bytes)
+  data/hexes/fluff/garden5.gif (1596 bytes)
+  data/hexes/fluff/garden6.gif (1625 bytes)
+  data/hexes/fluff/heli1.gif (2078 bytes)
+  data/hexes/fluff/heli2.gif (2529 bytes)
+  data/hexes/fluff/heli3.gif (2221 bytes)
+  data/hexes/fluff/ledge1.gif (1336 bytes)
+  data/hexes/fluff/ledge2.gif (1508 bytes)
+  data/hexes/fluff/ledge3.gif (1508 bytes)
+  data/hexes/fluff/ledge4.gif (1363 bytes)
+  data/hexes/fluff/ledge5.gif (1520 bytes)
+  data/hexes/fluff/ledge6.gif (1453 bytes)
+  data/hexes/fluff/maglevstation1.gif (1589 bytes)
+  data/hexes/fluff/maglevstation2.gif (2198 bytes)
+  data/hexes/fluff/maglevstation3.gif (2110 bytes)
+  data/hexes/fluff/maglevtrack1.gif (390 bytes)
+  data/hexes/fluff/maglevtrack2.gif (1194 bytes)
+  data/hexes/fluff/maglevtrack3.gif (1151 bytes)
+  data/hexes/fluff/maglevtrain1.gif (1224 bytes)
+  data/hexes/fluff/maglevtrain2.gif (1681 bytes)
+  data/hexes/fluff/maglevtrain3.gif (1696 bytes)
+  data/hexes/fluff/maglevtrain4.gif (1769 bytes)
+  data/hexes/fluff/maglevtrain5.gif (2281 bytes)
+  data/hexes/fluff/maglevtrain6.gif (1647 bytes)
+  data/hexes/fluff/pillars1.gif (896 bytes)
+  data/hexes/fluff/pillars2.gif (851 bytes)
+  data/hexes/fluff/pillars3.gif (861 bytes)
+  data/hexes/fluff/pillars4.gif (894 bytes)
+  data/hexes/fluff/pillars5.gif (1629 bytes)
+  data/hexes/fluff/pillars6.gif (873 bytes)
+  data/hexes/fluff/pool1.gif (2285 bytes)
+  data/hexes/fluff/road_trees_00.gif (2998 bytes)
+  data/hexes/fluff/road_trees_01.gif (1717 bytes)
+  data/hexes/fluff/road_trees_02.gif (1798 bytes)
+  data/hexes/fluff/road_trees_03.gif (2198 bytes)
+  data/hexes/fluff/road_trees_04.gif (1781 bytes)
+  data/hexes/fluff/road_trees_05.gif (2494 bytes)
+  data/hexes/fluff/road_trees_06.gif (2201 bytes)
+  data/hexes/fluff/road_trees_07.gif (2632 bytes)
+  data/hexes/fluff/road_trees_08.gif (1651 bytes)
+  data/hexes/fluff/road_trees_09.gif (2448 bytes)
+  data/hexes/fluff/road_trees_10.gif (2477 bytes)
+  data/hexes/fluff/road_trees_11.gif (2781 bytes)
+  data/hexes/fluff/road_trees_12.gif (2196 bytes)
+  data/hexes/fluff/road_trees_13.gif (2793 bytes)
+  data/hexes/fluff/road_trees_14.gif (2664 bytes)
+  data/hexes/fluff/road_trees_15.gif (2971 bytes)
+  data/hexes/fluff/road_trees_16.gif (1755 bytes)
+  data/hexes/fluff/road_trees_17.gif (2468 bytes)
+  data/hexes/fluff/road_trees_18.gif (2686 bytes)
+  data/hexes/fluff/road_trees_19.gif (2881 bytes)
+  data/hexes/fluff/road_trees_20.gif (2509 bytes)
+  data/hexes/fluff/road_trees_21.gif (3342 bytes)
+  data/hexes/fluff/road_trees_22.gif (2926 bytes)
+
+--- Preview: data/boards/_ReadMe.txt ---
+The file standardmaps.zip contains:
+
+1.) all maps of Megamek 0.25.1 converted into the new map standard for Megamek 0.25.6 or        later:
+
+	battletech.board
+	citytech.board
+	deepcanyon1.board + deepcanyon2.board
+	deserthills.board
+	desertmountain1.board + desertmountain2.board
+	desertsinkhole1.board + desertsinkhole2.board
+	heavyforest1.board + heavyforest2.board
+	lakearea.board
+	largelakes1.board + largelakes2.board
+	openterrain1.board + openterrain2.board
+	rivervalley.board
+	rollinghills1.board + rollinghills2.board  
+	scatteredwoods.board
+	woodland.board
+
+2.) 6 more original fasa maps to be used with Megamek 0.25.6 or later:
+
+	battleforce2.board						(from map set #6)
+	boxcanyon.board							(from map set #6)
+	city_hills_residential1.board + city_hills_residential1.board	(from map set #3)
+	cityruins.board							(from map set #2)
+	wideriver.board							(from map set #6)
+
+
+
+***Important***
+
+As there are no real bridges in Megamek 0.25.6's Map Editor, I reduced all water hexes with roads over them to level 0
+
+
+
+*** Installation Instructions ***
+
+Simply unzip the contents of this file to the ../data/boards/ directory
+where you have installed MegaMek.
+
+
+And now, enjoy the game
+
+			shockmilk
+
+--- Preview: data/hexes/defaulthexset.txt ---
+# suggested hex tileset
+#
+# format is:
+# base/super <elevation> <terrains> <theme> <image>
+#
+
+super * "road:1:00" "" "boring/road00.gif"
+super * "road:1:01" "" "boring/road01.gif"
+super * "road:1:02" "" "boring/road02.gif"
+super * "road:1:03" "" "boring/road03.gif"
+super * "road:1:04" "" "boring/road04.gif"
+super * "road:1:05" "" "boring/road05.gif"
+super * "road:1:06" "" "boring/road06.gif"
+super * "road:1:07" "" "boring/road07.gif"
+super * "road:1:08" "" "boring/road08.gif"
+super * "road:1:09" "" "boring/road09.gif"
+super * "road:1:10" "" "boring/road10.gif"
+super * "road:1:11" "" "boring/road11.gif"
+super * "road:1:12" "" "boring/road12.gif"
+super * "road:1:13" "" "boring/road13.gif"
+super * "road:1:14" "" "boring/road14.gif"
+super * "road:1:15" "" "boring/road15.gif"
+super * "road:1:16" "" "boring/road16.gif"
+super * "road:1:17" "" "boring/road17.gif"
+super * "road:1:18" "" "boring/road18.gif"
+super * "road:1:19" "" "boring/road19.gif"
+super * "road:1:20" "" "boring/road20.gif"
+super * "road:1:21" "" "boring/road21.gif"
+super * "road:1:22" "" "boring/road22.gif"
+super * "road:1:23" "" "boring/road23.gif"
+super * "road:1:24" "" "boring/road24.gif"
+super * "road:1:25" "" "boring/road25.gif"
+super * "road:1:26" "" "boring/road26.gif"
+super * "road:1:27" "" "boring/road27.gif"
+super * "road:1:28" "" "boring/road28.gif"
+super * "road:1:29" "" "boring/road29.gif"
+super * "road:1:30" "" "boring/road30.gif"
+super * "road:1:31" "" "boring/road31.gif"
+super * "road:1:32" "" "boring/road32.gif"
+super * "road:1:33" "" "boring/road33.gif"
+super * "road:1:34" "" "boring/road34.gif"
+super * "road:1:35" "" "boring/road35.gif"
+super * "road:1:36" "" "boring/road36.gif"
+super * "road:1:37" "" "boring/road37.gif"
+super * "road:1:38" "" "boring/road38.gif"
+super * "road:1:39" "" "boring/road39.gif"
+super * "road:1:40" "" "boring/road40.gif"
+super * "road:1:41" "" "boring/road41.gif"
+super * "road:1:42" "" "boring/road42.gif"
+super * "road:1:43" "" "boring/road43.gif"
+super * "road:1:44" "" "boring/road44.gif"
+super * "road:1:45" "" "boring/road45.gif"
+super * "road:1:46" "" "boring/road46.gif"
+super * "road:1:47" "" "boring/road47.gif"
+super * "road:1:48" "" "boring/road48.gif"
+super * "road:1:49" "" "boring/road49.gif"
+super * "road:1:50" "" "boring/road50.gif"
+super * "road:1:51" "" "boring/road51.gif"
+super * "road:1:52" "" "boring/road52.gif"
+super * "road:1:53" "" "boring/road53.gif"
+super * "road:1:54" "" "boring/road54.gif"
+super * "road:1:55" "" "boring/road55.gif"
+super * "road:1:56" "" "boring/road56.gif"
+super * "road:1:57" "" "boring/road57.gif"
+super * "road:1:58" "" "boring/road58.gif"
+super * "road:1:59" "" "boring/road59.gif"
+super * "road:1:60" "" "boring/road60.gif"
+super * "road:1:61" "" "boring/road61.gif"
+super * "road:1:62" "" "boring/road62.gif"
+super * "road:1:63" "" "boring/road63.gif"
+
+super * "fluff:5:00" "" "fluff/cars_1.gif"
+super * "fluff:5:01" "" "fluff/cars_2.gif"
+super * "fluff:5:02" "" "fluff/cars_3.gif"
+super * "fluff:5:03" "" "fluff/cars_4.gif"
+super * "fluff:5:04" "" "fluff/cars_5.gif"
+super * "fluff:5:05" "" "fluff/cars_6.gif"
+super * "fluff:5:06" "" "fluff/cars_7.gif"
+super * "fluff:5:07" "" "fluff/cars_8.gif"
+
+super * "fluff:4:00" "" "fluff/square1.gif"
+super * "fluff:4:01" "" "fluff/square2.gif"
+super * "fluff:4:02" "" "fluff/square3.gif"
+super * "fluff:4:03" "" "fluff/square4.gif"
+super * "fluff:4:04" "" "fluff/square5.gif"
+super * "fluff:4:05" "" "fluff/square6.gif"
+super * "fluff:4:06" "" "fluff/pillars1.gif"
+super * "fluff:4:07" "" "fluff/pillars2.gif"
+super * "fluff:4:08" "" "fluff/pillars3.gif"
+super * "fluff:4:09" "" "fluff/pillars4.gif"
+super * "fluff:4:10" "" "fluff/pillars5.gif"
+super * "fluff:4:11" "" "fluff/pillars6.gif"
+
+super * "fluff:7:00" "" "fluff/construction1.gif"
+super * "fluff:7:01" "" "fluff/construction2.gif"
+super * "fluff:7:02" "" "fluff/construction3.gif"
+super * "fluff:7:03" "" "fluff/suburb1.gif"
+super * "fluff:7:04" "" "fluff/suburb2.gif"
+super * "fluff:7:05" "" "fluff/suburb3.gif"
+
+super * "fluff:8:06" "" "fluff/garden1.gif"
+super * "fluff:8:07" "" "fluff/garden2.gif"
+super * "fluff:8:08" "" "fluff/garden3.gif"
+super * "fluff:8:09" "" "fluff/garden4.gif"
+super * "fluff:8:10" "" "fluff/garden5.gif"
+super * "fluff:8:11" "" "fluff/garden6.gif"
+
+super * "fluff:9:00" "" "fluff/maglevtrack1.gif"
+super * "fluff:9:01" "" "fluff/maglevtrack2.gif"
+super * "fluff:9:02" "" "fluff/maglevtrack3.gif"
+super * "fluff:9:03" "" "fluff/maglevstation1.gif"
+super * "fluff:9:04" "" "fluff/maglevstation2.gif"
+super * "fluff:9:05" "" "fluff/maglevstation3.gif"
+super * "fluff:9:06" "" "fluff/maglevtrain1.gif"
+super * "fluff:9:07" "" "fluff/maglevtrain2.gif"
+super * "fluff:9:08" "" "fluff/maglevtrain3.gif"
+super * "fluff:9:09" "" "fluff/maglevtrain4.gif"
+super * "fluff:9:10" "" "fluff/maglevtrain5.gif"
+super * "fluff:9:11" "" "fluff/maglevtrain6.gif"
+
+super * "road:2:00" "" "fluff/road_trees_00.gif"
+super * "road:2:01" "" "fluff/road_trees_01.gif"
+super * "road:2:02" "" "fluff/road_trees_02.gif"
+super * "road:2:03" "" "fluff/road_trees_03.gif"
+super * "road:2:04" "" "fluff/road_trees_04.gif"
+super * "road:2:05" "" "fluff/road_trees_05.gif"
+super * "road:2:06" "" "fluff/road_trees_06.gif"
+super * "road:2:07" "" "fluff/road_trees_07.gif"
+super * "road:2:08" "" "fluff/road_trees_08.gif"
+super * "road:2:09" "" "fluff/road_trees_09.gif"
+super * "road:2:10" "" "fluff/road_trees_10.gif"
+super * "road:2:11" "" "fluff/road_trees_11.gif"
+super * "road:2:12" "" "fluff/road_trees_12.gif"
+super * "road:2:13" "" "fluff/road_trees_13.gif"
+super * "road:2:14" "" "fluff/road_trees_14.gif"
+super * "road:2:15" "" "fluff/road_trees_15.gif"
+super * "road:2:16" "" "fluff/road_trees_16.gif"
+super * "road:2:17" "" "fluff/road_trees_17.gif"
+super * "road:2:18" "" "fluff/road_trees_18.gif"
+super * "road:2:19" "" "fluff/road_trees_19.gif"
+super * "road:2:20" "" "fluff/road_trees_20.gif"
+super * "road:2:21" "" "fluff/road_trees_21.gif"
+super * "road:2:22" "" "fluff/road_trees_22.gif"
+super * "road:2:23" "" "fluff/road_trees_23.gif"
+super * "road:2:24" "" "fluff/road_trees_24.gif"
+super * "road:2:25" "" "fluff/road_trees_25.gif"
+super * "road:2:26" "" "fluff/road_trees_26.gif"
+super * "road:2:27" "" "fluff/road_trees_27.gif"
+super * "road:2:28" "" "fluff/road_trees_28.gif"
+super * "road:2:29" "" "fluff/road_trees_29.gif"
+super * "road:2:30" "" "fluff/road_trees_30.gif"
+super * "road:2:31" "" "fluff/road_trees_31.gif"
+super * "road:2:32" "" "fluff/road_trees_32.gif"
+super * "road:2:33" "" "fluff/road_trees_33.gif"
+super * "road:2:34" "" "fluff/road_trees_34.gif"
+super * "road:2:35" "" "fluff/road_trees_35.gif"
+super * "road:2:36" "" "fluff/road_trees_36.gif"
+super * "road:2:37" "" "fluff/road_trees_37.gif"
+super * "road:2:38" "" "fluff/road_trees_38.gif"
+super * "ro

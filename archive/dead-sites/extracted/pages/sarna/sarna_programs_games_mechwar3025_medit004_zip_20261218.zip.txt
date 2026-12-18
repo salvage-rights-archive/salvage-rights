@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar3025/medit004.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar3025_medit004_zip_20261218.zip
+TITLE: medit004.zip
+
+ZIP archive with 3 entries:
+  MAPEDIT.EXE (558981 bytes)
+  ICONS1.PCX (9880 bytes)
+  MAPICONS.PCX (4231 bytes)

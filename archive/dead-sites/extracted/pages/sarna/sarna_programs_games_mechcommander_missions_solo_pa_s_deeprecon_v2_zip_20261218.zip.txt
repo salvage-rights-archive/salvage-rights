@@ -1,0 +1,51 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_deeprecon_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_deeprecon_v2_zip_20261218.zip
+TITLE: pa_s_deeprecon_v2.zip
+
+ZIP archive with 2 entries:
+  DeepRecon.txt (1489 bytes)
+  DeepReco.dpk (168749 bytes)
+
+--- Preview: DeepRecon.txt ---
+Author : Gerald Boutwell
+
+Email address : mailger@prodigy.net
+
+Mission title : Deep Recon
+
+Mission description : Welcome to the Sacrien Sector, Commander. Clan movements in
+this sector have disrupted our normal advance plans. We need recon data from the
+Clans nearest outpost which is located on Port Sacrien. We are unable to assist in
+the recon process. Your Merc unit will have to rely on your stock of mechs for this
+one. In return your share of salvage taken from the next phase of the Port Sacrien
+campaign will be 80%. In addition successful completion of this recon will increase
+your ComStar account by 25,000,000 Credits.
+
+Planet : Port Arthur
+
+Solo or Multiplayer mission : Solo
+
+Primary Mission objective : Capture data center.
+
+Mission settings :
+
+Artillery: 0 small, 0 large
+Sensor Probes: 0
+Time Limit: 0
+Camera Drones: 1
+Resource Points 100000
+DropWeight: 150
+Tech. Base: I.S.
+
+Author comments :
+Although primarily Inner Sphere tech your Merc unit has claimed some choice Clan
+chassis's from the many battlefields that they have fought on. Additional Clan
+technology raids conducted in the Port Arthur and Cermak campaigns have yielded
+sufficient Clan weaponary to suppliment the chassis's. Good Luck, and Good Hunting.
+
+Mission creation date from fitabl.mdb: 10/28/99 12:55:21 PM
+Modified Logistics selection.
+
+Map and mission settings available upon request. (Zip format)
+The author would like to thank the playtesters of this map.

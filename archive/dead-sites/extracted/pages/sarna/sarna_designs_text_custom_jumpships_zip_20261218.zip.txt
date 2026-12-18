@@ -1,0 +1,398 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/jumpships.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_jumpships_zip_20261218.zip
+TITLE: jumpships.zip
+
+ZIP archive with 1 entries:
+  jumpships.txt (25771 bytes)
+
+--- Preview: jumpships.txt ---
+Inner Sphere Spacecraft
+
+Jumpships
+Scout Class
+
+Tech: Standard
+Introduced: 2712
+
+Mass: 90,000 tons
+Length: 273 meters
+Sail Diameter: 890 meters
+Fuel: 46 tons (184)
+Tons/Burn-day: 9.77
+Station-keeping Thrust: 0.2G (0.4 Thrust)
+
+Sail Integrity: 3
+KF Drfve Irnegrity: 3
+Heat Sinks:158
+Structural Integrity: 1
+
+Armor
+   Fore: 6
+   Fore-Sides: 6
+   Aft-Sides: 5
+   Aft: 4
+
+Weapons:  None
+
+Cargo: 26 tons
+   Bay 1: Cargo             1 Door
+   Bay 2: Small Craft (1)   1 Door
+   Bay 3: Gargo             1 Door
+
+DropShip Capacity: 1
+Grar Desk: None
+Escape Pods: 4
+Life Boats: 0
+
+Crew: 18
+Passengers: 0
+Marine Points: 6 
+
+Notes: The Scout also serves with the Clans. The Scout can
+only support small craft that weigh 150 tons and less.
+
+Merchant Class
+
+Tech: Standard
+Introduced: 2503
+
+Mass: 120,000 tons
+Length: 320 meters
+Sail Diameter: 950 meters
+Fuel: 85 tons (85)
+Tons Burn-day: 19.75
+Station-keeping Thrust: 0.1 G (0.2 Thrust)
+
+Sail Integrity: 3
+KF Drive Integrity: 3
+Heat Sinks: 99
+Structural Integrity: 1
+
+Armor
+   Fore: 4
+   Fore-Sides: 5
+   Aft-Sides: 4
+   Aft: 4
+
+Weapons: None
+
+Cargo: 667 tons
+   Bay 1: Cargo                  1 Door
+   Bay 2: Small Craft (2)        2 Doors
+   Bay 3: Cargo                  1 Door
+
+DropShip Capacity: 2
+Grav Deck: 1 (40-meter diameter)
+Escape Pods: 4
+Life Boats: 0
+
+Crew: 20
+Passengers: 0
+Marine Points: 7
+
+Notes: The Clans also use the Merchant
+
+Invader Class
+
+Tech: Standard
+Introduced: 2631
+
+Mass: 152,000 tons
+Length: 505 meters
+Sail Diameter: 1,024 meters
+Fuel: 50 tons (50)
+Tons/Burn-day: 19.75
+Station-keeping Thrust: 0.1G (0.2 Thrust)
+
+Sail Integrity: 4
+KF Drive Integrity: 4
+Heat Sinks: 116
+Structural Integrity: 1
+
+Armor
+   Fore: 7
+   Fore-Sides: 7
+   Aft-Sides: 6
+   Aft: 5
+
+Weapons                  Range Ualues
+Arc    Type   Heat   S   M   L   Extreme
+LF     PPC    10     1   1   -     -
+RF     PPC    10     1   1   -     -
+   or
+LF     Laser   8     1   1   -     -
+RF     Laser   8     1   1   -     -
+
+Cargo: 522 or 526 tons (depending on weapons configuration)
+   Bay 1: Cargo             1 Door
+   Bay 2: Small Craft (2)   2 Doors
+   Bay 3: Cargo             1 Door
+
+DropShip Capacity: 3
+Grav Deck: 1 (65-meter diameter)
+Escape Pods: 6
+Life Boats: 0
+
+Crew: 24
+Passengers: 0
+Marine Points: 9
+
+Armament:
+   2 PPCs or 2 Large Lasers
+
+Notes: The Clans also use the Invader.
+
+Magellan Class
+
+Tech: Star League
+Introduced: 2960
+
+Mass: 175,000 tons                      
+Length: 590 meters                     
+Sail Diameter: 1,080 meters             
+Fuel: 1,200 tons (1,200)                
+Tons/Burn-day: 19.75                    
+Station-keeping Thrust: 0.1G (0.2 Thrust)
+
+Sail Integrity: 4                                    
+KF Drive Integrity: 4
+Heat Sinks: 110                                  
+Structural Integrity: 1
+
+Armor
+   Fore: 8
+   Fore-Sides: 8
+   Aft-Sides: 7
+   Aft: 7
+
+Weapons                Range Values
+Arc    Type   Heat  S   M   L   Extreme
+Nose   LRM    6     2   2   2     -
+Nose   Point  2     1   -   -     -
+FL     Laser  12    1   1   1     -
+FL     Point  2     1   -   -     -
+FL     Pulse  10    1   1   -     -
+FR     Laser  12    1   1   1     -
+FR     Point  2     1   -   -     -
+FR     Pulse  10    1   1   -     -
+AL     Laser  12    1   1   1     -
+AL     Point  2     1   -   -     -
+AL     Pulse  10    1   1   -     -
+AR     Laser  12    1   1   1     -
+AR     Point  2     1   -   -     -
+AR     Pulse  10    1   1   -     -
+Aft    LRM    6     2   2   2     -
+Aft    Point  2     1   -   -     -
+
+Cargo: 434 tons
+   Bay 1: Small Craft (1 )   1 Door
+   Bay 2: Cargo              1 Door
+   Bay 3: Cargo              1 Door
+
+DropShip Capacity: 1
+Grav Deck: None
+Escape Pods: 0
+Life Boats: 8
+
+Crew: 20
+
+Armament:
+   4 ER Large Lasers
+   4 Large Pulse Lasers
+  12 Anti-Missile Systems
+   2 LRM-20s with Artemis
+  24 tons Anti-Missile System ammunition
+   4 tons LRM ammunition
+
+Notes: Equipped with Lithium-Fusion battery system.
+
+Chimeisho Class
+
+Tech: Star League
+Introduced: 3056
+
+Mass: 245,000 tons   
+Length: 645 meters   
+Sail Diameter: 1,070 meters
+Fuel: 600 tons (600) 
+TonsBurn-day: 39.52  
+Station-keeping Thrust: 0.1 G (0.2 Thrust)
+
+Sail Integrity: 4                         
+KF Drive Integrity: 5                     
+Heat Sinks: 122
+Structural Integrity: 1   
+
+Armor
+   Fore: 7
+   Fore-Sides: 5
+   Aft-Sides: 5
+   Aft: 6
+
+Weapons                    Range Values
+Arc    Type   Heat   S   M   L   Extreme
+Nose   Laser  24     2   2   2     -
+FL     Pulse  10     1   1   -     -
+FR     Pulse  10     1   1   -     -
+AL     Pulse  10     1   1   -     -
+AR     Pulse  10     1   1   -     -
+Aft    Laser  24     2   2   2     -
+
+Cargo: 726 tons
+   Bay 1: Small Craft (4)   2 Doors
+   Bay 2: Cargo             1 Door
+   Bay 3: Cargo             1 Door
+
+DropShip Capacity: 2
+Grav Deck: 1 (95-meter diameter)
+Escape Pods: 0
+Life Boats: 5
+
+Crew: 30
+
+Armament:
+   4 ER Large Lasers
+   4 Large Pulse Lasers
+
+Notes: Equipped with Lithium-Fusion battery system.
+
+Tramp Class
+
+Tech: Star League      
+Introduced: 2754       
+
+Mass: 250,000 tons     
+Length: 640 meters
+Sail Diameter: 1,160 meters    
+Fuel: 500 tons (250)          
+TonsBurn-day: 39.52
+Station-keeping Thrust: 0.1G (0.2 Thrust)
+
+Sail Integrity: 4
+KF Drive Integrity: 5
+Heat Sinks: 122
+Structural Integrity: 1
+
+Armor
+   Fore: 3
+   Fore-Sides: 3
+   Aft-Sides: 2
+   Aft: 3
+
+Weapons                Range Values
+Arc    Type   Heat  S   M   L   Extreme
+Nose   Laser  24    2   2   2     -
+Nose   Point  2     1   -   -     -
+FL     Laser  12    1   1   1     -
+FL     Point  2     1   -   -     -
+FR     Laser  12    1   1   1     -
+FR     Point  2     1   -   -     - 
+AL     Laser  12    1   1   1     -
+AL     Point  2     1   -   -     - 
+AR     Laser  12    1   1   1     -
+AR     Point  2     1   -   -     -
+Aft    Laser  24    2   2   2     -
+Aft    Point  2     1   -   -     -
+
+Cargo: 2,834 tons
+   Bay 1: Small Craft (2)   2 Doors
+   Bay 2: Cargo             1 Door
+   Bay 3: Cargo             1 Door
+
+DropShip Capacity: 3
+Grav Deck: 1 (140-meter diameter)
+Escape Pods: 5
+Life Boats: 0
+
+Crew: 21
+
+Armament:
+   8 ER Large Lasers
+  12 Anti-Missile. Systems
+  24 tons Anti-Missile System ammunition
+
+Notes: Clan version is equipped with Lithium-Fusion battery
+system, which greatly reduces the vessel's cargo capacity.
+
+Star Lord Class
+
+Tech: Standard
+Introduced: 2590
+
+Mass: 274,000 tons
+Length: 660 meters
+Sail Diameter: 1,140 meters
+Fuel: 100 tons (50)
+Tons/Burn-day: 39.52
+Station-keeping Thrust: 0.1 G (0.2 Thrust)
+
+Sail Integrity: 4
+KF Drive Integriiy: 6
+Heat Sinks: 130
+Structural Integrity: 1
+
+Armor
+   Fore: 6
+   Fore-Sides: 6
+   Aft-Sides: 5
+   Aft: 4
+
+Weapons: None
+
+Cargo: 60 tons
+   Bay 1: Cargo                             1 Door
+   Bay 2: Small Craft (4)                   2 Doors
+   Bay 3: Regular Passenger Quarters (50)   1 Door
+
+DropShip Capacity: 6
+Grav Deck: 1 (110-meter diameter)
+Escape Pods: 6
+Life Boats: 10
+
+Crew: 30
+Passengers: 50
+Marine Points: 12
+
+Notes: The Clans also use the Star Lord.
+
+Monolith Class
+
+Tech: Standard
+Introduced: 2776
+
+Mass: 380,000 tons
+Length: 750 meters
+Sail Diameter: 1,270 meters
+Fuel: 60 tons (30)
+Tons/Burn-day: 39.52
+Station-keeping Thrust: 0.1 G (0.2 Thrust)
+
+Sail Integrity: 5
+KF Drive Integrity: 7
+Heat Sinks: 140
+Structural Integrity: 1
+
+Armor
+   Fore: 11
+   Fore-Sides: 10
+   Aft-Sides: 11
+   Aft: 8
+
+Weapons: None
+
+Cargo: 37 tons
+   Bay 1: Cargo             1 Door
+   Bay 2: Small Craft (6)   2 Doors
+   Bay 3: Cargo             1 Door
+
+DropShip Capacity: 9
+Grav Deck: 2 (both 105-meter diameter)
+Escape Pods: 5
+Life Boats: 0
+
+Crew: 30
+Passengers: 0
+Marine Points: 12
+
+Notes: The Clans als

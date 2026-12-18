@@ -1,0 +1,15 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander_2/missions/parkcity.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_2_missions_parkcity_zip_20261218.zip
+TITLE: parkcity.zip
+
+ZIP archive with 9 entries:
+  textures/parkcity.burnin.jpg (441801 bytes)
+  textures/ (0 bytes)
+  missions/parkcity.fit (98367 bytes)
+  missions/parkcity.pak (526574 bytes)
+  missions/parkcity1.fit (98413 bytes)
+  missions/parkcity1.pak (545160 bytes)
+  missions/parkcity2.fit (98413 bytes)
+  missions/parkcity2.pak (539112 bytes)
+  missions/ (0 bytes)

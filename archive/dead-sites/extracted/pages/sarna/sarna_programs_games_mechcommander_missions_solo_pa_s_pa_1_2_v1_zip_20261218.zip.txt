@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_pa_1_2_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_pa_1_2_v1_zip_20261218.zip
+TITLE: pa_s_pa_1_2_v1.zip
+
+ZIP archive with 2 entries:
+  PA0102.dpk (157046 bytes)
+  PA1-2.txt (2245 bytes)
+
+--- Preview: PA1-2.txt ---
+Author: Bravo6
+
+E-mail: edpearce@dropshipcommand.com
+
+Title: PA 1-2 (Recue Captured Pilots)
+
+Mission Description: Assist Zulu Company in it's second mission. The Smoke Jaguars have
+sent in more forces. We have established a support base.
+
+
+Planet: Port Arthur  
+ 
+
+Primary objectives:  
+
+Complete the original objectives and defend Zulu Company.
+
+1- Capture Supplies from the Bondsman field camp.
+2- Capture Prison Barn and free the prisoners.
+3- Escort freed POWs to the Extraction Point  
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 150000
+                  Drop limit: 160
+                  Tech. Base: IS
+		  Hacks: Timberwolf patch
+		  Difficulty level: Regular - Veteran  
+
+
+Briefing:
+
+ Two of our Mechwarrior pilots and their supplies have been captured by Clan Bondsmen. 
+The pilots are being held temporarily in a "prison" barn somewhere in the area. The supplies 
+are at a small field base in the southwest.
+
+Zulu Company is assigned to free the POWs. Your unit will back them up and assume 
+responsibility for the mission if Zulu is unable to carry it out. 
+
+ Regular Smoke Jaguar forces will instantly respond to assis the Bondsmen. The combined force 
+could number up to a trinary of mechs and an assortment of light fighting vehicles.
+
+ We have established a refit field base as close to the area as possible. It is in an abandned 
+base on an island chain. Only jump capable mechs can access it.
+
+We have identified three separate dropzones for you to choose from. If you like having choices 
+we may continue the concept *smirk*.
+
+**************************
+
+Author comments: 
+
+This mission is the second in a series of providing the player with multiple and 
+dispersed drop zones from which to choose. I recreated the first Zulu Company 
+mission but with added challenges. I had to alter the fringe elements of the map to add 
+options or bases but the center area is untouched. 
+
+I DID NOT use the WolfCross utility to provide components and pilots. This time I stuck 
+with the standard.
+
+Nuff said. Have fun! 

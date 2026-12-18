@@ -1,0 +1,42 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/gothem.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_gothem_zip_20261218.zip
+TITLE: gothem.zip
+
+ZIP archive with 18 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Gothem Siege.tga (37650 bytes)
+  resource/UserMissions/gothem siege.mw4 (1746058 bytes)
+  resource/UserMissions/Gothem Siege.nfx (386 bytes)
+  resource/UserMissions/gothem siege.dep (13791 bytes)
+  resource/UserMissions/Gothem Stronghold.tga (37650 bytes)
+  resource/UserMissions/Gothem Stronghold.nfx (394 bytes)
+  resource/UserMissions/gothem stronghold.mw4 (1752705 bytes)
+  resource/UserMissions/gothem stronghold.dep (15127 bytes)
+  resource/UserMissions/Gothem.tga (37650 bytes)
+  resource/UserMissions/gothem.mw4 (1738011 bytes)
+  resource/UserMissions/Gothem.nfx (2454 bytes)
+  resource/UserMissions/gothem.dep (12477 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/gothem_city.mw4 (1473979 bytes)
+  resource/maps/gothem_city.dep (3891 bytes)
+  resource/Gothem Missions  Read Me.txt (717 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/Gothem Missions  Read Me.txt ---
+Gothem, Gothem Siege & Gothem StrongHolds
+Made by MechTech on 01-06-2002
+Map is a 1x1 and supported only for Black Knight Siege type game.
+Map surrpots the following game types,
+Attrition, Team Attrition, Absolute Attirition, Team Absolute Attrition,
+Destruction, Team Destruction, Capture the Flag, King of the Hill,
+Team King of the Hill, Clan vs Inner Sphere, Goliaths,
+Strong holds & Siege are included in zip as extra game type missions.
+In stronghold or siege type games the mission will respawns after an enemy base is destroyed.
+Just unzip directly to your mw4 directory 
+and folders will place files in the correct place.
+
+Email me any comments on the map a ScifiPrime@home.com
+
+Enjoy, Kudos.
+

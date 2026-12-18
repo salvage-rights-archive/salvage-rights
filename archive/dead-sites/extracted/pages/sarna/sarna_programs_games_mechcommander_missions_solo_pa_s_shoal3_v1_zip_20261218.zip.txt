@@ -1,0 +1,31 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_shoal3_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_shoal3_v1_zip_20261218.zip
+TITLE: pa_s_shoal3_v1.zip
+
+ZIP archive with 2 entries:
+  ShoalM3.txt (690 bytes)
+  ShoalM3.dpk (94040 bytes)
+
+--- Preview: ShoalM3.txt ---
+A Shoal Too Far- Part 3
+by Frozen_Warrior
+
+Solo Port Aurthur Mission
+
+Primary objective: 
+
+1- Find and destroy 2 Power Generators
+2- Escape to Extraction Point
+
+
+Mission Objective: Your clan has won the battle, but remnants of Fire Serpant have taken an island. You must jump across the river, find 2 power generators (they're next to one another), then escape within 10 minutes.
+
+Arty: 2 Small 2 Large
+Probes: 1
+Time Limit: 10 minutes
+Drop Weight: 300
+RP: 300000
+Tech BaseL Clan
+
+Author's Notes: Just like the 1st mission, you need jump mechs. This is a hard (on hard difficulty level) one, with 3 to 1 odds against. You have to play this one to believe how hard it is.

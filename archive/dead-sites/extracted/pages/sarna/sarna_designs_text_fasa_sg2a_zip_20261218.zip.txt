@@ -1,0 +1,63 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/sg2a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_sg2a_zip_20261218.zip
+TITLE: sg2a.zip
+
+ZIP archive with 1 entries:
+  sg2a.txt (2313 bytes)
+
+--- Preview: sg2a.txt ---
+
+
+
+
+
+
+
+                 Type: IS SG2a-Shotgun IIa                   Mass
+
+                 Tonnage:                                   75.00
+
+                 Internal Structure:   Endo Steel II         4.00
+
+                 Engine:               300                  19.00
+                    Walking MP's:      4
+                    Running MP's:      6
+                    Jumping MP's:      4                     4.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+
+                 Gyro & Cockpit                              6.00
+
+                 Heat Sinks:           12                    2.00
+                    Heat Points:       24
+
+                 Armor Factor:         231 Ferro-Fibrous    13.00
+
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      23        33/13
+                    Lt./Rt. Torso:     16        23/9
+                    Lt./Rt. Arm:       12         24
+                    Lt./Rt. Leg:       16         32
+
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 LRM-15                RT         2          7.00
+                 Ammo LRM-15           RT         2          2.00
+                 CASE                  RT         1          0.50
+                 SRM-6                 LT         2          3.00
+                 SRM-6                 LT         2          3.00
+                 SRM-6                 LT         2          3.00
+                 Ammo SRM-6            LT         2          2.00
+                 CASE                  LT         1          0.50
+                 Med. Laser            LA         1          1.00
+                 NARC Beacon           RA         2          3.00
+                 NARC Pods             RA         2          2.00
+                 Jump Jet              RL         1          0.00
+                 Jump Jet              RL         1          0.00
+                 Jump Jet              LL         1          0.00
+                 Jump Jet              LL         1          0.00
+
+

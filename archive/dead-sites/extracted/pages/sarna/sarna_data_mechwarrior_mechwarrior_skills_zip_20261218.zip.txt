@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/data/mechwarrior/mechwarrior_skills.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mechwarrior_mechwarrior_skills_zip_20261218.zip
+TITLE: mechwarrior_skills.zip
+
+ZIP archive with 1 entries:
+  mechwarrior_skills.txt (47122 bytes)

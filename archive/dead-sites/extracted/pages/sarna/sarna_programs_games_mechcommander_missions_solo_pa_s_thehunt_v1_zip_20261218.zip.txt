@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_thehunt_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_thehunt_v1_zip_20261218.zip
+TITLE: pa_s_thehunt_v1.zip
+
+ZIP archive with 2 entries:
+  THEHUNT.dpk (185192 bytes)
+  The Hunt.txt (319 bytes)
+
+--- Preview: The Hunt.txt ---
+Mission Name: THE HUNT
+Author: TB_Headhunter
+Date: 9.10.99
+File Size:  181K 
+Download
+Objective:  Destroy the Clan data center, terminate the mayor, destroy all enemies
+Artillery:  4 small, 2 large
+Sensor Probes:  1
+Camera Drones:  1
+Time Limit:  None
+RP Level:  650K
+Drop Weight:  600T
+Team:  Inner Sphere 

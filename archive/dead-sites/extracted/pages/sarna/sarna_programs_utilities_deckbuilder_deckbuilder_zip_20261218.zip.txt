@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/deckbuilder/deckbuilder.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_deckbuilder_deckbuilder_zip_20261218.zip
+TITLE: deckbuilder.zip
+
+ZIP archive with 16 entries:
+  _INST32I.EX_ (316789 bytes)
+  _ISDEL.EXE (8192 bytes)
+  _SETUP.1 (808731 bytes)
+  _SETUP.DLL (5984 bytes)
+  _SETUP.LIB (195823 bytes)
+  DISK1.ID (5 bytes)
+  SETUP.EXE (44608 bytes)
+  SETUP.INI (44 bytes)
+  SETUP.INS (66760 bytes)
+  SETUP.PKG (6102 bytes)
+  _SETUP.2 (1456019 bytes)
+  DISK2.ID (5 bytes)
+  _SETUP.3 (1456663 bytes)
+  DISK3.ID (5 bytes)
+  _SETUP.4 (258501 bytes)
+  DISK4.ID (5 bytes)

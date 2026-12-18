@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/par_3_v1.0.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_par_3_v1_0_zip_20261218.zip
+TITLE: par_3_v1.0.zip
+
+ZIP archive with 10 entries:
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Par_3.tga (37650 bytes)
+  resource/UserMissions/par_3.mw4 (1227570 bytes)
+  resource/UserMissions/Par_3.nfo (1585 bytes)
+  resource/UserMissions/par_3.dep (12275 bytes)
+  resource/maps/ (0 bytes)
+  resource/maps/tests.dep (2823 bytes)
+  resource/maps/tests.mw4 (1577538 bytes)
+  resource/par 3 readme.txt (408 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/par 3 readme.txt ---
+Map Name; Par 3 
+Created by; MechTech on 10-12-2001
+Email is Scifiprime@home.com
+
+Map features, Attrition, Destruction, King of the Hill, Tean Attrition, Team Destruction, Team King of the hill and Capture the Flag.
+
+Map size is 1x1
+
+Tempeture = 1.2 on the heating scale in the editor.
+
+have fun folks.
+
+
+Install maps flies in the corosponding folders in you mw4 vengence/resources dircetory
+
+

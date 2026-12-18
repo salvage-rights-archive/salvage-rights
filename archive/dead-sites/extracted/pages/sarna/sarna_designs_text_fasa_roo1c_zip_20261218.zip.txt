@@ -1,0 +1,288 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/roo1c.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_roo1c_zip_20261218.zip
+TITLE: roo1c.zip
+
+ZIP archive with 1 entries:
+  roo1c.txt (6179 bytes)
+
+--- Preview: roo1c.txt ---
+
+
+ROO-1C ROO
+
+
+
+Tech Base: IS 3050
+
+
+
+Mass:  30 Tons
+
+Chassis: Diplan Scout-B
+
+Power Plant: 240 Pitban XL
+
+Cruising Speed: 86.2 kph
+
+Maximum Speed: 129.8 kph
+
+Jump Jets: Northrup 12000
+
+ Jump Capacity: 240m
+
+Armour: Leopard V Ferro-Fibrous
+
+Armament:
+
+ 2 Martel Model 5 Meduim Lasers
+
+
+
+Manufacturer: Unity Defence Industries (Oliver)
+
+Communications System: Datacom 500 with C3 Slave
+
+Targeting and Tracking System: Apple Churchill 2000 with Narc
+
+
+
+MECH DATA
+
+
+
+Type:   ROO-1C Roo                                           Tons
+
+Tonnage:                                                      30
+
+Internal Structure:                                          3.0
+
+Engine:  240 Pitban XL                                      5.75
+
+ Walking MPs:   8
+
+ Running MPs:  12
+
+ Jumping MPs:   8                                              4
+
+Total Heat Sinks:  10 [20]
+
+Gyro:                                                          3
+
+Cockpit:                                                       3
+
+Armor Factor:    FFA   54                                      3
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 8
+
+     Center Torso:          10                 8
+
+Rear Center Torso:                             3
+
+      Rt/Lt Torso:           7                 5
+
+ Rear Rt/Lt Torso:                             2
+
+        Rt/Lt Arm:           5                 4
+
+        Rt/Lt Leg:           7                 7
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+Narc Missile Bea  LA    0             1-3   4-6   7-9      2      3
+
+Ammo (Narc) 12    LT                                       2      2
+
+Med Laser         RA    3    5        1-3   4-6   7-9      1      1
+
+Med Laser         LA    3    5        1-3   4-6   7-9      1      1
+
+C3 Slave           H                                       1      1
+
+Jump Jet          CT                                       1     .5
+
+Jump Jet          CT                                       1     .5
+
+Jump Jet          LT                                       1     .5
+
+Jump Jet          RT                                       1     .5
+
+Jump Jet          LL                                       1     .5
+
+Jump Jet          LL                                       1     .5
+
+Jump Jet          RL                                       1     .5
+
+Jump Jet          RL                                       1     .5
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Actuator
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Actuator
+
+   4 Hand Actuator            4 C3 Slave            4 Hand Actuator
+
+   5 Narc Missile Beacon      5 Sensors             5
+
+   6   "     "      "         6 Life Support        6
+
+
+
+   1                                                1
+
+   2                                                2
+
+2  3                                             2  3
+
+   4                                                4
+
+   5 Med Laser                                      5 Med Laser
+
+   6                                                6
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Ammo (Narc) 6            1 Engine              1 FFA
+
+   2   "    "    "            2 Engine              2  "
+
+1  3 FFA                   1  3 Engine           1  3  "
+
+   4  "                       4 Gyro                4  "
+
+   5  "                       5 Gyro                5  "
+
+   6  "                       6 Gyro                6  "
+
+
+
+   1 FFA                      1 Gyro                1 FFA
+
+   2  "                       2 Engine              2  "
+
+2  3 Jump Jet              2  3 Engine           2  3 Jump Jet
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 Jump Jet            5  "  "
+
+   6  "  "                    6 Jump Jet            6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Actuator
+
+   3 Lower Leg Actuator                             3 Lower Leg Actuator
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Jump Jet                                       5 Jump Jet
+
+   6 Jump Jet                                       6 Jump Jet
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Built as part of the Integrated Company Concept (ICC) by the
+
+Federated Commonwealth with technical assistance from the Draconis
+
+Combine the ROO-1C Roo was designed and built along with its sister
+
+'Mechs the KNG-3RG, -4CC, -5LC Kangas (Fire Support) and the LON-3A
+
+Lion (Protection), all of which are equiped with either a C3 Slave
+
+module or C3 Master Computer which can double as TAG for any Arrow
+
+IV Arty Missile units in range.
+
+
+
+Designed as a Recon 'Mech the ROO-1C is built for speed and sacrafices
+
+weapons and armor to mount a powerful XL engine and Jump Jets.  This
+
+high mobility and the ROO-1C's slender sillotte make it very good at
+
+getting in close to the enemy, launching its Narc Missiles, then
+
+getting out before the Kangas rain death upon the opposition.
+
+
+
+If the ROO-1C gets into a tight situation that its 2 Martell Model
+
+5 Medium Lasers can't handle it can use its high speed or its Jump
+
+Jets to get to safety and then call in a missile barrage to
+
+discourage pursuit.
+
+
+
+An ICC Company would normally consist of 3 ROO-1C's, 3 KNG-3RG's, 2
+
+KNG-5LC's, 1 KNG-4CC, and 3 LON-3A's.  Lance composition is left up
+
+to the Company Commander.
+
+
+
+Varients:
+
+
+
+Some thought has been given to droping one of the Medium Lasers in
+
+favor of a Flamer or 2 Small Lasers.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

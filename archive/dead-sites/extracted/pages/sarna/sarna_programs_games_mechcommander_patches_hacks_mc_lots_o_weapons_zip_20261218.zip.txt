@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/patches/hacks/mc_lots_o_weapons.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_patches_hacks_mc_lots_o_weapons_zip_20261218.zip
+TITLE: mc_lots_o_weapons.zip
+
+ZIP archive with 2 entries:
+  Weapons.txt (569 bytes)
+  Weapons start0.pkk (68470 bytes)
+
+--- Preview: Weapons.txt ---
+Lots 'O Weapons
+
+Instructions: Rename the file 'Weapons start0.pkk' included with the zip file to
+'start0.pkk'. Make a backup of the old 'start0.pkk' first. Then copy the new file into the 
+Mechcommander folder '...\data\savegame' Run Mechcommander and have fun!
+
+What's new: For this one I've given you 9 of each component (no need to buy any) and tons 
+of cash. Here's your chance to try out a Gauss slinging Cougar on the field! Sensors and 
+ECM are available too. 
+
+
+You may edit this to your needs in Notepad.
+
+Legend Slayer
+legend_slayer@hotmail.com

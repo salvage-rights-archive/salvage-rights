@@ -1,0 +1,68 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/fst-1a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_fst_1a_zip_20261218.zip
+TITLE: fst-1a.zip
+
+ZIP archive with 1 entries:
+  fst-1a.txt (1385 bytes)
+
+--- Preview: fst-1a.txt ---
+__________FST-1A____________________________FIST________________________
+
+
+
+TONNAGE:						80
+
+INTERNAL STRUCTURE:					 8
+
+ENGINE:				325 XL			11.25
+
+	WALKING MP:	4(5)
+	RUNNING MP:	6(8)
+	JUMPING MP:	0
+
+HEAT SINKS:			15(30)			 5.0
+
+GYRO:							 4.0
+
+COCKPIT:						 3.0
+
+ARMOR FACTOR:		 	247			15.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		25		34/16
+	Rt/Lt TORSO		17		25/9
+	Rt/Lt ARM		13		26
+	Rt/Lt LEG		17		34
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+Hatchet				RA		5		 5.0
+6 * Small Lasers		LA		6		 3.0
+Long Range Missle 10 Rack	RA		2		 5.0
+ AMMO (LRM) 12			RA		1		 1.0
+CASE				RT		1		 0.5
+ER PPC				RT		3		 7.0
+Long Range Missle 10 Rack	LA		2		 5.0
+ AMMO (LRM) 12			LA		1		 1.0
+CASE 				LT		1		 0.5
+ER Large Laser			LT		2		 5.0
+TS Myomer			CT		2		 0.0
+TS Myomer			RL		2		 0.0
+TS Myomer			LL		2		 0.0
+
+
+	This mech was designed for the Federated Commonwelth as a counter 
+to the Kuritan Hatomoto series mechs.  In fact, it was modified straight 
+from it.  The name of "Fist" is in honor of the Steiner protion of the 
+Federated Commonwealth.  Designed in the spirit of a hopefully united 
+future.  Built by Steiner factories using Davion technology, it is hoped 
+that eventually the Fist will be a premiere front-line mech for a 
+stronger and more united Federated Commonwealth.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+
+

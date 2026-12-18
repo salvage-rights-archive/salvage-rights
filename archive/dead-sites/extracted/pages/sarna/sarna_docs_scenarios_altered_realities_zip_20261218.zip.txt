@@ -1,0 +1,163 @@
+SOURCE: https://www.sarna.net/files/download/docs/scenarios/altered_realities.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_scenarios_altered_realities_zip_20261218.zip
+TITLE: altered_realities.zip
+
+ZIP archive with 10 entries:
+  MECHDSGN/descriptions/Scenario.txt (2195 bytes)
+  MECHDSGN/descriptions/New_rule.txt (4634 bytes)
+  MECHDSGN/descriptions/Contract.txt (2543 bytes)
+  MECHDSGN/descriptions/Expenses.txt (3315 bytes)
+  MECHDSGN/descriptions/Setting.txt (8983 bytes)
+  MECHDSGN/descriptions/Com_sys.tbl (5828 bytes)
+  MECHDSGN/descriptions/Heavy.txt (10878 bytes)
+  MECHDSGN/descriptions/Cast.txt (13123 bytes)
+  MECHDSGN/descriptions/Medium.txt (8976 bytes)
+  MECHDSGN/descriptions/light.txt (12960 bytes)
+
+--- Preview: MECHDSGN/descriptions/Scenario.txt ---
+                        *Scenario Settings and Rules*
+                                  revision A
+
+Scenario 1: Run the Gauntlet
+            4 lances are picked, and the they are randomly assigned to one
+            of two teams.  The teams must then start from randomly picked
+            sides of a "maze" and navigate to it's center avoiding mines
+            and other hidden traps and suripses, pick up the "prize" and
+            make it back to the side they started on before the other team
+            destroys them.
+
+Scenario 2: Round Robin
+            Start with 8 mechs picked from 8 different teams, eliminating in a
+            round robin style tournament until only two mechs are left.
+            Repairs may be made between matches at normal costs.  Please
+            note the figure below for estimation of how tourney works:
+
+        Mech 1--Mech 2   Mech 3--Mech 4   Mech 5--Mech 6  Mech 7--Mech 8
+           Winner 1----Winner 2               Winner 3-----Winner 4
+                Winner A----------------------------Winner B
+                                  Champion!
+
+            A time limit of 1 hour per match or until oppoent surrenders.
+            Contracts are in effect for all induvidual matches.  Champion
+            recieves bonus mech of choice.  Champion must defend against top
+            ranked challenger [highest CV opponent] in next tourney.  Help
+            may not be hired for tourney.
+
+Scenario 3: Team Face off
+            Team grudge match; force ejection of opposition or destroy their
+            mechs, whichever comes first. Standard contract rules apply.
+
+Scenario 4: King of the Hill.
+            Time limit of 2 hours.  Battle for king of the hill.  Free for all
+            battle between 8 mechs from 8 different teams. First mech to hold
+            the "hill" for 5 rounds wins.
+
+Scenario 5: Defend Fallen mech.
+            No time limit.  4 lances, 2 mechs from each 8 mechs total, pair up
+            for 4 teams of 2 mechs.  Each team must defend a fallen comrade
+            while trying to destroy the other teams downed comrades. Last team
+            with a friend left wins.
+
+
+
+
+
+--- Preview: MECHDSGN/descriptions/New_rule.txt ---
+                            *New rules for pilots & Guns*
+
+-All pilots are generated as according to table in mechwarrior RPG handbook.
+-Pilots cannot die unless the contract specifically states to the death.
+-Any pilot who takes a 'lethal' entry in the course of the match not
+ specifically called for in the contract must set out for 1 contest.
+-Temprary pilots may be hired at a cost of double the normal mechwarrior's
+ salary, plus, the injuried mechwarrior must still be payed for the match.
+-Mercanry assistants may be hired if the total CV of one lance is greater than
+ or equal to 1.5 times the other lances total CV.  Price is to be determined
+ at the time of hiring.  The total CV of hired mechs may not bring the total
+ CV of hiring lance to anything greater than the total CV of opposing lance.
+-Pilots may be traded with other "stables" or purchased from other stables.
+ The cost for trading a pilot is a pilot who's contract (salary) is equal.
+ Traded pilots must set out for 1 game.
+ The cost for buying a pilot is 1.5 times the actual worth of the pilot, and
+ this salary must be payed until the pilot is traded or fired.  Inflated salary
+ does not count in a trade. Purchased pilots may start immediately in any mech
+ of choosing.
+-Purchased pilots may have any skills and are generated randomly buy the GM.
+-No additional pilots maybe purchased until the stable owns sufficent mechs.
+
+                           *New Guns and New Gun Rules*
+
+Acid Thrower: For all practical purposes a modified falmer thrower which shoots
+              acid as found in the AX SRM warheads.   An AT can do a maxium of
+              6 damage to FF armor per turn, all other armor is two per turn.
+              This damage is continued for two turns after AT hits, making the
+              total damage from a AT equal to 18 for FFA and 6 for all other
+              types of armor. (6 per round or 2 per round for a total of three
+              rounds).  If an AT takes critical hit all crictical in location
+              are destroyed instantly. An AT occupies the same number of crits
+              and tonnage as a flamer.  Range is 1 hex only.
+
+Whip: A specially designed form of TSM and Glazed armor the whip occupies
+      the same criticals and tonnage as a hatchet.  The whip has a maxium range
+      of 1 hex. It may be used to trip the target [resulting in falling
+      damage] or hold the target still or draw the target closer. Whips also
+      do .5 damage for every five tons the mech weighs.  A whip may only
+      perform one of these three effects per turn [trip, hold, attack].
+      A hold attack is resolved the same as that of a claw (+2 to hit)
+      and if succesful gives attacker and all friendly mechs a -2 to hit
+      modifier.  The held mech must make a successful pilot roll to escape, or
+      if the held mech wishes to break the whip it must make a successful pilot
+      roll at +2 penalty or +4 if the mech has no hands.  A trip attack only
+      results in the target taking normal fall damage.  Normal to hit rolls
+      are made to determine if successful. And attack roll is also resolved
+      normally.  Whip equipped mechs may not use a whip to spoil the aim of
+      an enemy mech.  Whips produce 1 heat at all times and 3 heat when used.
+      Normal aiming modfiers to target a whip, consider same as head.  Due to
+      the glazed armor construction whips take 1/2 laser damage, 1.5 times
+      PPC damage and normal damage from all other weapons. Whips may asorb
+      10 damage before they break. Also note that a held mech can, in lieu
+      of attempting to break the whip, make the same roll and attempt to
+      make holding mech fall.  Fall does not break hold of whip unless pilot
+      fall unconscious or "dies."
+
+EMP cannon:  An EMP cannon is a specially modified PPC. The EMPC has the
+             same range and penalties as a PPC and takes the same tonnage
+             and crits as a PPC.  It causes 15 heat instead of normal ten.
+             The EMPC does not not do damage.  Instead it adds an additional
+             10 heat to mechs equipped with normal engines and 15 to those
+             equipped with XL engines.  Causes Gauss rifles coils to malfunction
+             and be useless for a period of 1 turn.  All active probes and ECM
+             suites are overloaded and destroyed.  A crit to an EMPC causes the
+             magnetic field generators to overload and cause 50 damage to
+             location and and additional 10 heat or 15 depending on type of
+             engine.
+
+
+
+
+
+
+--- Preview: MECHDSGN/descriptions/Contract.txt ---
+                                    Contracts
+                                    Revision B
+
+Contracts are used to add a little variety and flavor to battles.  The way the
+system works is each team captain picks a contract seperately.  The terms of
+this contract may or may nto be binding, depending on who wins.  Whomever wins
+may pick if their contract is binding or their defeated oppenents.  Winners
+are choosen by whomever looses the least CV during the battle.  Only the winner
+may pick contracts.  Please note that if the winner picks his contract as
+binding, he must choose the looser (only one team) who suffers the fate
+mentioned in his contract.  Otherwise, only the loosing team whose contract
+is picked as binding suffers the fate mentioned in it.  After the "loosing"
+team suffers any loses and the winner recieves any gains, winnings are tallied.
+
+                      
+The Winner agrees that it is fair to give the loser a 40 % share of total
+winnings and recieve no winnings if the loser agrees to sign over 1 mech
+of winners choice.
+
+
+The Winner agrees that it is fair to give the loser 20% of the total winnings
+and recieve 50% o

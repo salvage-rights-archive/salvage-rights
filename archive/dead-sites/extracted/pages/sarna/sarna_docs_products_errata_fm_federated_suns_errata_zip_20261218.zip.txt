@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_federated_suns_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_federated_suns_errata_zip_20261218.zip
+TITLE: fm_federated_suns_errata.zip
+
+ZIP archive with 1 entries:
+  fm_federated_suns_errata.txt (1274 bytes)
+
+--- Preview: fm_federated_suns_errata.txt ---
+Field Manual Federated Suns 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printings as of 10/1/00
+
+Credits (p. 3)
+Add 'Corrected 2nd Printing.'
+
+Random 'Mech Assingment Table: Federated Suns (p. 139)
+Under column A, row '3' of Heavy 'Mechs (60 to 75 tons), replace "CES-3D Caesar" with "CES-3R Caesar." 
+
+Tikinov Martial Academy Training Group (F, AFFC) (p. 149)
+Replace "Conroe Training Battalion" in the first sentence with "Tikinov Martial Academy Training Group."
+
+Federated Suns Weapons Table (p. 160)
+The numbers under the Tons column for both the Rotary AC/2 and Rotary AC/5 rows are incorrect. Replace 6 and 8 with 8 and 10 respectively.
+
+AeroTech 2 Weapons Supplement (p. 160)
+The headers Attack and Ammo should both be moved over one column.
+
+Alternate Configuration A (p. 162)
+The second row currently reads
+Double Heat Sink LA 1 3
+Change to
+Double Heat Sink LA 3 1
+
+Alterante Configuration B (p. 162)
+The second row currently reads
+Double Heat Sink LA 1 3
+Change to
+Double Heat Sink LA 3 1
+
+The third row currently reads
+3 RAC 2 RA 9 18
+Change to
+3 RAC 2 RA 9 24
+
+GRM-01C Garm Record Sheet (p. 167)
+The 'XL' preceding the six Engine Critical Slots in the Center Torso location of the Critical Hit Table should be deleted. 
+

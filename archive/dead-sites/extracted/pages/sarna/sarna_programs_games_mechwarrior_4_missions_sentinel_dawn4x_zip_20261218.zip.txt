@@ -1,0 +1,251 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/sentinel_dawn4x.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_sentinel_dawn4x_zip_20261218.zip
+TITLE: sentinel_dawn4x.zip
+
+ZIP archive with 20 entries:
+  Sentinel_Dawn4x/resource/ (0 bytes)
+  Sentinel_Dawn4x/resource/maps/ (0 bytes)
+  Sentinel_Dawn4x/resource/maps/SentDawn_Tactical_Map_Hi.png (1949957 bytes)
+  Sentinel_Dawn4x/resource/maps/sentinel_dawn.dep (33595 bytes)
+  Sentinel_Dawn4x/resource/maps/sentinel_dawn.mw4 (14752516 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/ (0 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/SDReadMe.txt (4973 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/SentDawn.txt (797 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/sentinel dawn a.dep (13949 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/sentinel dawn a.mw4 (1414331 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/Sentinel Dawn A.nfo (719 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/Sentinel Dawn A.nfx (999 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/Sentinel Dawn A.tga (40214 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/sentinel dawn b.dep (15532 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/sentinel dawn b.mw4 (1512416 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/Sentinel Dawn B.nfo (1890 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/Sentinel Dawn B.nfx (3361 bytes)
+  Sentinel_Dawn4x/resource/UserMissions/Sentinel Dawn B.tga (40214 bytes)
+  Sentinel_Dawn4x/SD_Terrain_4X_ReadMe.txt (2824 bytes)
+  Sentinel_Dawn4x/ (0 bytes)
+
+--- Preview: Sentinel_Dawn4x/resource/UserMissions/SDReadMe.txt ---
+***MECHWARRIOR 4: VENGEANCE***
+_______________________
+*** MISSION INFORMATION ***
+_______________________
+Map Name(s):		Sentinel Dawn A 4X (contains Free For All missions)
+			Sentinel Dawn B 4X (contains Team Missions)
+Terrain Required:	Sentinel Dawn 4X Terrain
+Compatibilty:		MechWarrior 4: Vengeance and Black Knight
+Author:			[HJ] Rick 'RedRaven' Burlow
+E-mail:			redraven@bigpond.net.au
+Version:		1.4X Final Release Build
+Build Date:		11th February 2002
+Packed File Name:	SentinelDawn_MissionFinal.zip
+Packed File Size:	2.84MB
+Gametypes Supported	MW4 Attrition
+			MW4 Team Attrition
+			MW4 Destruction
+			MW4 Team Destruction
+			MW4 Capture the Flag
+			BK  Abs Attrition
+			BK  Team Abs Attrition
+			BK  Clan vs Inner Shpere
+			BK  Goliaths
+Bots Supported:		Yes (All Gametypes, except CTF)
+
+_________________________________
+*** INSTALLATION INSTRUCTIONS ***
+_________________________________
+Extract ALL files into Mech4Vengeance\resource\UserMissions directory
+
+Open your favourite un-zipping utility (I use WinZip)
+Read SDReadMe.txt (this file) carefully :D
+Press "Extract".
+Navigate to your Mech4Vengeance\resource\UserMissions directory.
+Ensure "Extract All Files" is checked.
+Press "Extract".
+Files will be unzipped into directory.
+Finished.
+
+Files Installed:
+If you followed the above procedure, WinZip should have installed the following files in these directories. (If you prefer a manual installation, place the files in the following directories;
+
+DIR>>Mech4 Vengeance\resource\UserMissions
+sentinel dawn a.dep
+sentinel dawn a.mw4
+Sentinel Dawn A.nfo
+Sentinel Dawn A.nfx
+Sentinel Dawn A.tga
+sentinel dawn b.dep
+sentinel dawn b.mw4
+Sentinel Dawn B.nfo
+Sentinel Dawn B.nfx
+Sentinel Dawn B.tga
+SentDawn.txt
+SDReadMe.txt
+
+The 4X Mission files will overwrite any pre-existing Sentinel Dawn files. This is good. You want the latest version, don't you?
+
+
+Uninstallation:
+Delete the files listed above.
+Finished.
+
+______________________
+*** MAP BACKGROUND ***
+______________________
+You can read the following by pressing the "Map" Tab in the MW4 Game Lobby.  It is repeated here purely for convenience.
+
+LOCATION:
+Sentinel Mesa Field, Planet Trell I
+Lyran Commonwealth
+
+AMBIENT TEMPERATURE: 
+6 deg Celcius (dT=1.1)
+
+SITUATION:
+The morning Trell sunlight splashes liquid gold over the mesas and buttes of the Sentinel Mesa Field. Veils of mist hang between the peaks, blessing the black-grass and gene-spliced pines with enough moisture to survive.
+
+PLAYING TIPS:
+Sentinel Dawn supports up to four Teams. Each Team Base has a hardened 'Mech Repair Facility. Heavy structures such as walls and hangars cannot be destroyed. Use the in-game map grid to your advantage. Battle Area = 5120m x 5120m.
+
+TEAM PLAY:
+For the fairest team game, choose Teams 1 and 3. To close the gap between bases, choose Team 1 and 4, or 2 and 4.
+
+____________________
+*** MAP FEATURES ***
+____________________
+League Approved: Net BattleTech IV League
+IMPROVED Full-size 4 X 4 Zone Custom Terrain (5120m x 5120m)
+Improved Visibility - 1300m line of Sight
+Working Team Turrets and Calliope Emplacements
+IMPROVED 4 x Team Bases.
+IMPROVED 4 x 'Mech Repair Bays (now destroyable).
+IMPROVED 4 x Sub-bases (Airfield, Munitions Plant, Weapons Research and HPG Uplink).
+In team games, 'Mechs may spawn at each teams' forward Outpost.  Don't assume the enemy is a long way away!
+Attrition and Destruction are centred around the Airfield and Munitions Plant.
+BK Goliaths and BK Clan vs Inner Sphere gametypes are played between Team Base 1 and 2
+Large or obviously concrete buildings are indestructible.
+Watch out for mines in the lakes.
+IMPROVED Custom map description text and overview map.
+IMPROVED Custom in-game map with nav grid.
+Sentinel Dawn Tactical Map is available at www.nodachi.net/~redraven
+IMPROVED Building / Object alignment, effects
+
+
+__________________________
+*** MAP CREATION TOOLS ***
+__________________________
+PaintShop Pro v7.04 (Terrain HeightMap, Terrain ColourMap, Detail Texture)
+Bryce v5 (Terrain ColourMap, 28hour rendering time)
+MW4 Map Creator
+MW4 Editor
+NotePad
+WinAmp + Nine Inch nails  :P
+No Adobe PhotoShop?  *Ptooey, yuk!*
+
+_________________________
+*** SPECIAL THANKS TO ***
+_________________________
+Twisted_Left and Acidpoo for putting up with me in general.
+
+House Jurai - in particular [HJ]-Maxtac, [HJ]-Mayhem, [HJ]-Aug, [HJ]-DarkViper (hey bro), [HJ]-Elan, [HJ]-Balthain, [HJ]-Asmudius...and the rest of yas!
+
+Douglas Baker for likening a 'Mech to a "walking giant metal dildo", and putting up with me babbling about Sentinel Dawn at lunchtimes.
+
+The MW4 Editor Forums on MekTek.net, and Respawn.co.uk
+
+Fellow Mappers Thorgrim Skinhood, MechTech, WhiteFeather, Jehosephat, Giskard, SolarMech and Ash, for their ideas, input and support.
+
+
+Are you still here?
+Get out there and play it!!!!
+
+End Sentinel Dawn ReadMe file.
+
+
+--- Preview: Sentinel_Dawn4x/resource/UserMissions/SentDawn.txt ---
+LOCATION:
+Sentinel Mesa Field, Planet Trell I
+Lyran Commonwealth
+
+AMBIENT TEMPERATURE: 
+6 deg Celcius (dT=1.1)
+
+SITUATION:
+The morning Trell sunlight splashes liquid gold over the mesas and buttes of the Sentinel Mesa Field. Veils of mist hang between the peaks, blessing the black-grass and gene-spliced pines with enough moisture to survive.
+
+PLAYING TIPS:
+Sentinel Dawn supports up to four Teams. Defend your 'Mech Repair Facility. Heavy structures such as walls and hangars cannot be destroyed. Use the in-game map grid to your advantage. Battle Area = 5120m x 5120m.
+
+TEAM PLAY:
+For the fairest team game, choose Teams 1 and 3. To close the gap between bases, choose Team 1 and 4, or 2 and 4.
+
+AUTHOR:
+[HJ] Rick 'RedRaven' Burlow
+redraven@bigpond.net.au
+Sydney, Australia
+
+
+--- Preview: Sentinel_Dawn4x/SD_Terrain_4X_ReadMe.txt ---
+***MECHWARRIOR 4: VENGEANCE***
+
+SENTINEL DAWN TERRAIN FILES (UPDATED 4X DETAIL VERSION)
+
+These files will add the Sentinel Dawn Terrain to your MechWarrior4: Vengeance or MechWarrior4: Black Knight game. It is designed to replace any Sentinel Dawn Terrain already on your PC.
+
+You will need to download a Sentinel Dawn Mission File to play on this map.
+
+_______________________
+*** TERRAIN INFORMATION ***
+_______________________
+Terrain Name:		Sentinel Dawn
+Author:			[HJ] Rick 'RedRaven' Burlow
+E-mail:			redraven@bigpond.net.au
+Version:		1.14X
+Build Date:		17th January 2002
+Packed Filename:	SentinelDawn_Terrain.zip
+Packed File Size:	13.1MB
+Gametypes Supported:	Depends on Mission
+Black Knight Supported:	Depends on Mission
+Bots Supported:		Depends on Mission
+
+_________________________________
+*** INSTALLATION INSTRUCTIONS ***
+_________________________________
+WinZip Installation:
+Open your favourite un-zipping utility (I use WinZip)
+Press "Extract".
+Navigate to your Mech4 Vengeance\resource\maps directory.
+Ensure "Extract All Files" is checked.
+Press the "Extract" button to unpack the files.
+Press "Yes" to replace files if you have an earlier version of the Sentinel Dawn Terrain installed.
+Finished.
+
+Files Installed:
+If you followed the above procedure, WinZip should have installed the following files in these directories. (If you prefer a manual installation, place the files in the following directories;
+
+DIR>>Mech4 Vengeance\resource\maps
+sentinel_dawn.mw4
+sentinel_dawn.dep
+SD_Terrain_4X_ReadMe.txt
+
+Uninstallation:
+Delete the files listed above.
+Finished.
+
+______________________
+*** TERRAIN DESCRIPTION ***
+______________________
+You can read the following by pressing the "Map" Tab in the MW4 Game Lobby.  It is repeated here purely for convenience.
+
+LOCATION:
+Sentinel Mesa Field, Planet Trell I
+Lyran Commonwealth
+
+AMBIENT TEMPERATURE: 
+6 deg Celcius (dT=1.1)
+
+SITUATION:
+The morning Trell sunlight splashes liquid gold over the mesas and buttes of the Sentinel Mesa Field. Veils of mist hang between the peaks, blessing the black-grass and gene-spliced pines with enough moisture to survive.
+
+PLAYING TIPS:
+Use the in-game map grid to your 

@@ -1,0 +1,145 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/windows/mektrakr.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_windows_mektrakr_zip_20261218.zip
+TITLE: mektrakr.zip
+
+ZIP archive with 64 entries:
+  readme.txt (3023 bytes)
+  wtwo.ic_ (219 bytes)
+  wthree.ic_ (218 bytes)
+  WSP-1A.ME_ (874 bytes)
+  wsix.ic_ (229 bytes)
+  wone.ic_ (218 bytes)
+  wfour.ic_ (226 bytes)
+  wfive.ic_ (227 bytes)
+  weapchar.da_ (710 bytes)
+  warwalk2.bm_ (4563 bytes)
+  ammoload.da_ (149 bytes)
+  warhammer2.bm_ (60324 bytes)
+  WAR.BM_ (31419 bytes)
+  ven2232.ol_ (23683 bytes)
+  VB40032.DL_ (471787 bytes)
+  two.ic_ (253 bytes)
+  TITLEMEC.BM_ (45260 bytes)
+  three.ic_ (258 bytes)
+  systems.da_ (729 bytes)
+  stkit432.dl_ (12439 bytes)
+  STG-3R.ME_ (856 bytes)
+  ST4UNST.EX_ (32997 bytes)
+  six.ic_ (248 bytes)
+  setup132.ex_ (68972 bytes)
+  SETUP.LST (10190 bytes)
+  setup.exe (58880 bytes)
+  ROCKS.BM_ (232877 bytes)
+  readme.tx_ (1963 bytes)
+  one.ic_ (237 bytes)
+  olepro32.dl_ (69066 bytes)
+  msvcrt40.dl_ (23357 bytes)
+  msvcrt20.dl_ (157366 bytes)
+  MFC40.DL_ (545176 bytes)
+  mektrak.ex_ (2191999 bytes)
+  MECH2.ic_ (349 bytes)
+  MECH.IC_ (224285 bytes)
+  maddog.bm_ (81279 bytes)
+  hitrt.bm_ (4095 bytes)
+  hitrl.bm_ (4068 bytes)
+  hitra.bm_ (4083 bytes)
+  hitlt.bm_ (4106 bytes)
+  hitloc.da_ (83 bytes)
+  hitll.bm_ (4076 bytes)
+  hitla.bm_ (4086 bytes)
+  hithd.bm_ (4066 bytes)
+  hitct.bm_ (4052 bytes)
+  hitbase.bm_ (4031 bytes)
+  heattab.da_ (365 bytes)
+  GRDKRN32.DL_ (103233 bytes)
+  four.ic_ (249 bytes)
+  five.ic_ (260 bytes)
+  DBLIST32.OC_ (77228 bytes)
+  DBGRID32.OC_ (150972 bytes)
+  DAO350.DL_ (308657 bytes)
+  cvtsystems.da_ (25 bytes)
+  cvtsysname.da_ (1248 bytes)
+  ctl3d32.dl_ (15385 bytes)
+  COMDLG32.OC_ (66924 bytes)
+  CATS.BM_ (29968 bytes)
+  btlogo.bm_ (12239 bytes)
+  btech.bm_ (159119 bytes)
+  ASTEROID.BM_ (127648 bytes)
+  AS7-D.ME_ (977 bytes)
+  WARWALK.BM_ (3875 bytes)
+
+--- Preview: readme.txt ---
+mekTRAKKER© 1998
+
+By Tim Barnett <wulf359@mlc.net>
+
+-Pre Alpha non-functional release-
+
+Overview:
+
+mekTRAKKER is a utility program used in conjunction with
+FASA Coprporation's BattleTech© board game.  The maps supplied
+with BattleTech are used for movement and ranging.  Ownership of the
+BattleTech game/maps is REQUIRED to use mekTRAKKER.  Access to files
+created with MechEngineer Pro are REQUIRED to use mekTRAKKER.
+
+Mech files are imported from MechEngineer Pro to be used in mekTRAKKER.
+mekTRAKKER maintains the mech record sheets electronically for
+a game of BattleTech.  All record keeping information will be
+displayed on the PC screen for review and editing.  Combat,
+piloting skill rolls, and most game functions will be directed
+by the utility so that users will not need to calculate and
+perform die rolls and record sheet editing.
+
+NOTE:  THIS IS A NON-FUNCTIONAL RELEASE TO BE USED FOR CONCEPT
+	VALIDATING PURPOSES ONLY.
+
+Further enhancements and a fully functional program will be
+available in the near future.  The alpha, beta, ect.
+release will have help files and/or documentation
+
+Warnings and Cautions:
+
+1.  To end the mekTRAKKER program as is you MUST use CTL-ALT-DEL
+	within Windows and end the mekTRAKKER task.  The
+	end turn/end game functionality has NOT yet been
+	implemented.
+2.  During MechEngineer Pro file retrieval, if a system is found
+	that has not yet been added to the "conversion file",
+	the identified system requests a mekTRAKKER system
+	conversion number for cross reference.  These system
+	numbers can be found in the file "systems.dat" in the
+	files directory under the application directory.  Load
+	this file into notepad.exe to view and obtain the
+	cross reference number.
+3.  Most program functions are pretty straight-forward, however if
+	a user is unsure of what a button does on a dialog, try it
+	out a few times and they should become self-evident.
+
+Again, sorry for the inconvenience, but this is NOT even an
+alpha release so don't expect a bug-free program.  (yes, I know,
+functional would be nice though.)
+
+If during the run of the program, a user notices that I have
+misinterpreted any rules or even has suggestions to improve the
+interface, please feel free to e-mail me with your comments at:
+
+Tim Barnett <wulf359@mlc.net>
+
+This project has had numerous platform and coding environment changes
+starting way back in 1987 on the Commodore 128 as a text based
+program.  New rules sets from FASA have, on more than a few occasions,
+wrecked havoc with the programming aspect and a number of restarts had
+to be performed.  Hopefully in the near future, a fully functional utility
+will be available and maybe will help players like myself cope with
+the huge amount of record keeping that goes with such a fantastic game
+as BattleTech.  
+
+Again, for now, don't expect a lot, but for the future look for 
+'extreme possibilities'.
+
+Sincerely,
+
+Tim Barnett
+"War is hell, I just make it easier to deal with."

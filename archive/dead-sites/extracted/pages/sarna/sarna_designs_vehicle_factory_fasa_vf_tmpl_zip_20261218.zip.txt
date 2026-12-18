@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/designs/vehicle_factory/fasa/vf_tmpl.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_vehicle_factory_fasa_vf_tmpl_zip_20261218.zip
+TITLE: vf_tmpl.zip
+
+ZIP archive with 4 entries:
+  IS2750.VDT (5530 bytes)
+  IS3026.VDT (7736 bytes)
+  IS3058.VDT (11667 bytes)
+  IS3025.VDT (4090 bytes)

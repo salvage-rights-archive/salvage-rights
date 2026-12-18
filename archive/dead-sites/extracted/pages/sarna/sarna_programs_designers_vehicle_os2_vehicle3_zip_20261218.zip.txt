@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/vehicle/os2/vehicle3.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_vehicle_os2_vehicle3_zip_20261218.zip
+TITLE: vehicle3.zip
+
+ZIP archive with 3 entries:
+  VEHICLE1.EXE (100219 bytes)
+  README.TXT (1154 bytes)
+  VROBJ.DLL (819593 bytes)
+
+--- Preview: README.TXT ---
+Battletech Vehicle Designer
+Version 1.0
+
+Designed by Stacy John Behrens
+Copyright (c) 1994 -  Stacy John Behrens
+Copyright (c) 1994 - FASA Corporation
+All Rights Reserved
+
+This is the first beta edition of my OS/2 based Battetech Vehicle Designer 
+I am looking for suggestions and comments as well as bug reports.  If you 
+find any problems please report them to me at sjb3@lehigh.edu .  I hope to 
+have the entire app finished by the end of May 1994.  You will need to 
+install the VROBJ.DLL file either in the same directory as the program or 
+include the directory it is in in the Libpath.
+
+
+The program is released "as is" with no warenties either expressed or 
+implied for its suitability for a given task.  The author claims no 
+resposibility for any problems resulting from the use, installation, or 
+deletion of this program.
+
+This program was written in Watcom's VX-REXX (c) 1994
+VROBJ.DLL is owned and copyrighted by Watcom International Corporation.
+
+I hereby release Watcom from any and all responsibility for problems 
+relating to or resulting from the use of my program or any of the files 
+distributed with it.
+

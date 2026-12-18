@@ -1,0 +1,44 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_bmr_terrain_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_bmr_terrain_tables_zip_20261218.zip
+TITLE: rus_bmr_terrain_tables.zip
+
+ZIP archive with 14 entries:
+  BMR Terrain Tables/Badland Terrain.txt (154 bytes)
+  BMR Terrain Tables/Flatlands Terrain.txt (140 bytes)
+  BMR Terrain Tables/Hill Terrain.txt (135 bytes)
+  BMR Terrain Tables/Mountain Terrain.txt (153 bytes)
+  BMR Terrain Tables/Random Terrain 1.txt (140 bytes)
+  BMR Terrain Tables/Random Terrain 2.txt (151 bytes)
+  BMR Terrain Tables/Random Terrain 3.txt (174 bytes)
+  BMR Terrain Tables/Random Terrain 4.txt (184 bytes)
+  BMR Terrain Tables/Random Terrain 5.txt (184 bytes)
+  BMR Terrain Tables/Random Terrain 6.txt (134 bytes)
+  BMR Terrain Tables/Urban Terrain.txt (229 bytes)
+  BMR Terrain Tables/WetlandsTerrain.txt (164 bytes)
+  BMR Terrain Tables/Wooded Terrain.txt (144 bytes)
+  BMR Terrain Tables/ (0 bytes)
+
+--- Preview: BMR Terrain Tables/Badland Terrain.txt ---
+Desert Sinkhole #1 (MS3),1
+Desert Sinkhole #2 (MS3),1
+Moonscape #1 (MS5),1
+Moonscape #2 (MS5),1
+Desert Mountain #1 (MS3),1
+Desert Mountain #2 (MS3),1
+
+--- Preview: BMR Terrain Tables/Flatlands Terrain.txt ---
+Open Terrain #1 (MS5),1
+Open Terrain #2 (MS5),1
+Desert Hills (MS2),1
+City Ruins (MS2),1
+Citytech Map (CT/MS2),1
+Scattered Woods (MS2),1
+
+--- Preview: BMR Terrain Tables/Hill Terrain.txt ---
+Desert Hills (MS2),1
+Rolling Hills #1 (MS3),1
+Rolling Hills #2 (MS3),1
+Woodland (MS6),1
+Box Canyon (MS6),1
+Battleforce Map (MS6),1

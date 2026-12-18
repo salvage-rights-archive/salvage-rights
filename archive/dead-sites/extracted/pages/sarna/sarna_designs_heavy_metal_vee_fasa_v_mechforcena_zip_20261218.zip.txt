@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_vee/fasa/v-mechforcena.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_vee_fasa_v_mechforcena_zip_20261218.zip
+TITLE: v-mechforcena.zip
+
+ZIP archive with 8 entries:
+  Gausspanzer Mk III.hmv (2705 bytes)
+  Hammer Assault Hovertank.hmv (4273 bytes)
+  Michaelson Heavy Attack Chopper.hmv (2195 bytes)
+  Michaelson Sprint Scout Chopper.hmv (3549 bytes)
+  Plainsmaster.hmv (1928 bytes)
+  Talos Hovercraft B.hmv (1039 bytes)
+  Talos Hovercraft.hmv (1052 bytes)
+  Trailblazer Heavy Tank.hmv (1382 bytes)

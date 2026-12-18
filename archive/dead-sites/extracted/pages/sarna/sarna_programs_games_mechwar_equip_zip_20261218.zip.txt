@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/equip.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_equip_zip_20261218.zip
+TITLE: equip.zip
+
+ZIP archive with 3 entries:
+  EQUIP.NDX (6145 bytes)
+  EQUIP.LST (15402 bytes)
+  EQUIP.DAT (88270 bytes)

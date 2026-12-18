@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_foolsgoal_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_foolsgoal_v1_zip_20261218.zip
+TITLE: c_s_foolsgoal_v1.zip
+
+ZIP archive with 2 entries:
+  C_S_FoolsGoal.dpk (210986 bytes)
+  foolsgol.txt (515 bytes)
+
+--- Preview: foolsgol.txt ---
+Author: MaddMaxx
+Email address:Maddmaxx@istar.ca
+Mission Title: Fools_Goal
+Mission Description: Destroy three Research facilities, Destroy three Targeting Arrays, Kill all enemies.
+Planet: Cermak
+Mission Type:Solo 
+Primary Mission objective: Get out alive... 
+Authors Comments: A basic FIND, KILL, CAPTURE and SURVIVE Mission type. An armored column in the area could ruin your day.
+Camera Drones:0
+Large Artillery:0
+Small Artillery:0
+Resource Points:265000
+Drop Weight:365
+Tech Base:IS
+
+
+
+
+
+
+
+

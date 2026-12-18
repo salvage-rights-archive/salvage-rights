@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/total_annihilation/ta_nsa-minipack.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_total_annihilation_ta_nsa_minipack_zip_20261218.zip
+TITLE: ta_nsa-minipack.zip
+
+ZIP archive with 1 entries:
+  nsa-minipack.exe (333279 bytes)

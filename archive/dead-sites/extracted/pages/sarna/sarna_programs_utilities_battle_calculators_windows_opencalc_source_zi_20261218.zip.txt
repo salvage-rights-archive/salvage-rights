@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/battle_calculators/windows/opencalc-source.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_battle_calculators_windows_opencalc_source_zi_20261218.zip
+TITLE: opencalc-source.zip
+
+ZIP archive with 8 entries:
+  mdlBattleCalc.bas (7345 bytes)
+  frmBattleTech.frx (12 bytes)
+  frmDamage.frx (4 bytes)
+  frmAbout.frm (4707 bytes)
+  frmBattleTech.frm (44394 bytes)
+  frmDamage.frm (1206 bytes)
+  frmAbout.frx (12 bytes)
+  OpenCalc.vbp (666 bytes)

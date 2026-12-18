@@ -1,0 +1,41 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_reddawn_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_reddawn_v1_zip_20261218.zip
+TITLE: c_s_reddawn_v1.zip
+
+ZIP archive with 2 entries:
+  RedDawn.dpk (191686 bytes)
+  RedDawn.txt (931 bytes)
+
+--- Preview: RedDawn.txt ---
+Author: CobraMech
+
+Date: 01/22/2000
+
+E-Mail: mattw@gvtel.com
+
+Mission Title: Red Dawn
+
+{brief} Description: Capture two turret controls, Destroy Command Stations and
+Mechwarrior Barracks also Destroy all Enemies. 
+
+Planet: Terkon = Cermak Map
+
+Mission Type: Solo
+
+Small Artillery: 0
+Large Artillery: 0
+Sensor Probes: 4
+Camera Drones: 0
+Time Limit: 40 Minutes
+Resource Points: 825,000
+Technology Base: Clan
+Tonnage Load: 575
+
+Author Comments:  Notice you'll need to get to turret controls when you first enter the mission.
+If you don't game over! I've finished this game in 32.67 minutes with all my 8 mechs that i 
+started with in game no losses of mechs. And that was luck. I took the map from one of the 
+multi player maps in MCG redesign it a little bit. Thanks MicroProse for alowing us to use maps.
+P.S. Don't rush though this map it may kill your mechs or use the cheat codes and kill them. :)
+
+

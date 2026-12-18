@@ -1,0 +1,1830 @@
+SOURCE: https://www.sarna.net/files/download/data/factions/innersphere/star-league-defense-forces-1.1.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_factions_innersphere_star_league_defense_forces_1_1_pdf_20261218.pdf
+TITLE: star-league-defense-forces-1.1.pdf
+
+Star League Defense Forces 1.1
+
+The information provided in this PDF is taken from the BattleTech sourcebook "The Star League"(published by FASA in 1988) and should not differ from that source. Exceptions are the yellow fields that seem to have questionable
+data, green fields where data was changed because of information found in the SL sourcebook or because of obvious errors like typos and blue fields where additional information was found, details for all those fields can be found
+at the end of the table. I also added details on the dates and names for the different campaigns in brackets under Explanation and Abbreviations.
+In case something is different from the sourcebook and doesn't provide a colored field & an endnote please inform me either by posting in the corresponding CBT forum thread or by PM over that forum.
+Please do that too if you have any additional info about a unit, where it was, what it did, where it went, etc. just everything that brings more light into this table, especially regarding the units that just disappeared.
+
+Strength Tables
+
+Explanation
+The following tables show the strength of the SLDF in 2764 and an overview of the SLDF units participating in the various campaigns & the Exodus. The tables show more detail to further distinguish the various
+unit types and also add some columns where it was necessary for clarification and to provide more detail.
+
+Star League Defense Forces in 2764
+
+Royal BattleMech Divisions           25
+
+BattleMech Divisions                 100
+
+Royal Mechanized Infantry Divisions 29
+
+Mechanized Infantry Divisions        171
+
+Royal Jump Infantry Divisions        9
+
+Jump Infantry Divisions              66
+
+Royal Infantry Divisions             7
+
+Infantry Divisions                   43
+
+Independent Regiments                304
+
+Forces fighting Periphery Uprising(2765-2767)
+
+                                     Taking part Destroyed Disbanded Joined Rebels
+
+Royal BattleMech Divisions                15   4                        0
+BattleMech Divisions
+                                     701 26 94
+
+Royal Mechanized Infantry Divisions       21   2                        1
+
+Mechanized Infantry Divisions        116       43                       11  1
+
+Royal Jump Infantry Divisions             6    3                        1
+
+Jump Infantry Divisions                   42   16                       2
+
+Royal Infantry Divisions                  6    2                        0
+
+Infantry Divisions                   262 10 25
+
+Independent Regiments                1963      61                       66  6
+
+1 SL sourcebook states altogether 87 BattleMech Divisions, there are altogether only 85 in the 2765 column, the 2 missing seem to be the 359th(is in the Periphery in 2764 but doesn't seem to fight in 2765) and
+
+the 275th(entry is unclear)BattleMech Division.
+2 SL sourcebook states altogether 217 Infantry Divisions, there are altogether 217, but it could be 218 if you also count in the 31st Infantry Division(is in the Periphery in 2764 but doesn't seem to fight in 2765)
+
+similar to the need to count in the 359th & 275th BattleMech Division.
+
+
+3 SL sourcebook states 205 Independent Regiments, there are only 196, from the 9 missing 8 seem to be the 277th, 396th Dragoon; 167th Light Horse; 238th Striker; 211th, 242nd, 258th Hussar; 509th Battle
+
+regiments(all in the Periphery in 2764 but don't seem to fight in 2765) and 1 the 38th Dragoon regiment(entry is unclear).
+4 SL sourcebook states altogether 9 BattleMech Divisions, 8 in the 2766 column(129th, 208th, 263rd, 284th, 298th, 318th, 370th, 428th BMD), 1 in 2767-79 column(262nd BMD).
+5 SL sourcebook states altogether 17 Infantry Divisions, 16 in the 2766 column(36th, 47th ID; 48th, 192nd JID; 29th, 66th, 81st, 108th, 161st, 165th, 200th, 225th, 238th, 265th MID; 191st RJID; 251st RMID), 1 in
+
+the 2767-79 column(186th MID).
+6 SL sourcebook states 6 Independent Regiments, 5 in the 2766 column(38th Royal CAAN Marine; 201st, 605th Battle; 247th Heavy Assault; 335th Royal Dragoon Regiment)and 1 in the 2767-79 column(19th
+
+Hussar Regiment)
+
+Forces fighting the Amaris Coup(2766)
+
+Royal BattleMech Divisions           Taking part Destroyed Disbanded
+                                          31 13
+
+BattleMech Divisions
+
+Royal Mechanized Infantry Divisions  1     1                   0
+
+Mechanized Infantry Divisions        3     3                   0
+
+Royal Jump Infantry Divisions                                  0
+
+Jump Infantry Divisions              2     2                   0
+
+Royal Infantry Divisions
+
+Infantry Divisions                                             04
+
+Independent Regiments                72 7
+
+1 SL sourcebook states altogether 3 BattleMech Divisions, there are altogether 10 but only 2 count for the Amaris Coup(48th, 191st RBMD), 1 MD in the 2767-79 column(34th RBMD destroyed over Epsilon Indi
+
+in 2767 who was neither a target of the Amaris Coup nor part of the Terran Campaign).
+2 SL sourcebook states 7 Independent Regiments, there are 12 but 5(38th Royal CAAN Marine; 201st, 605th Battle; 247th Heavy Assault; 335th Royal Dragoon Regiment) count for the Periphery uprising.
+3 SL sourcebook states altogether 1 BattleMech Divisions, there are 0 but 1(34th RBMD destroyed over Epsilon Indi in 2767 who was neither a target of the Amaris Coup nor part of the Terran Campaign) is
+
+listed in the 2767-79 column.
+4 SL sourcebook states altogether 0 Infantry Divisions, there are altogether 16 ID in the 2766 column but those(36th, 47th ID; 48th, 192nd JID; 29th, 66th, 81st, 108th, 161st, 165th, 200th, 225th, 238th, 265th
+
+MID; 191st RJID; 251st RMID)count for the Periphery uprising.
+
+Forces fighting the Terran Campaign(2767-2779)
+
+                                     Taking part Destroyed     Disbanded
+                                                                    27
+Royal BattleMech Divisions           19    7
+BattleMech Divisions                                                13
+                                     631 364                        6
+                                                                    58
+Royal Mechanized Infantry Divisions  25    6                       119
+
+Mechanized Infantry Divisions        108   63
+
+Royal Jump Infantry Divisions        5     1
+
+Jump Infantry Divisions              46    24
+
+Royal Infantry Divisions              5      2
+Infantry Divisions                   302   185
+Independent Regiments
+                                     2113  1016
+
+
+1 SL sourcebook states altogether 82 BattleMech Divisions, there are altogether 84 but 1(34th RBMD) counts for the Amaris coup, 1(262nd BMD) for the Periphery uprising.
+2 SL sourcebook states altogether 218 Infantry Divisions, there are altogether 220 but 1(186th MID) counts for the Periphery uprising, so it's 219, maybe only 1 of the duplicate 210th MID is counted or it's an
+
+counting error as the overall number of 512 units taking part in the Terran Campaign still fits.
+3 SL sourcebook states 212 Independent Regiments, there are 213 but 1(19th Hussar Regiment) counts for the Periphery Campaign and 1(9th Royal CAAN Marine Regiment) is unclear, maybe it's an counting
+
+error as the overall number of 512 units taking part in the Terran Campaign still fits.
+4 SL sourcebook states altogether 44 BattleMech Divisions, there are altogether 44 but 1(34th RBMD) counts for the Amaris coup, so it's only 43 MD, maybe it's an counting error as the overall number of 258
+
+units destroyed in the Terran Campaign still fits.
+5 SL sourcebook states altogether 112 Infantry Divisions, there are altogether 114, maybe it's an counting error as the overall number of 258 units destroyed in the Terran Campaign still fits.
+6 SL sourcebook states 102 Independent Regiments, there are 101, maybe it's an counting error as the overall number of 258 units destroyed in the Terran Campaign still fits.
+7 SL sourcebook states altogether 2 BattleMech Divisions, there is altogether 1 but that(34th RBMD) counts for the Amaris coup and 2 are in the 2784 column(251st, 368th BMD).
+8 SL sourcebook states altogether 24 Infantry Divisions, there is altogether 1(186th MID) but that counts for the Periphery uprising and 24 are in the 2784 column(18th, 43th, 48th, 61st, 70th ID; 7th, 38th,
+
+133rd, 168th, 189th, 200th JID; 5th 20th, 63rd, 101st, 116th, 118th, 166th, 202nd, 209th, 222nd, 268th, 282nd, 297th MID).
+9 SL sourcebook states 12 Independent Regiments, there is 1(19th Hussar Regiment) but that counts for the Periphery uprising and 11 are in the 2784 column(259th Battle; 267th, 359th Dragoon; 457th Heavy
+
+Tank; 7th, 306th Hussar; 205th Light Horse; 125th Royal Hover Armour; 112th Royal Hussar; 32nd, 235th Striker Regiment).
+
+Forces taking part in the Exodus(2784)
+
+                                     Joined Exodus Joined IS & P Disbanded Unknown
+
+Royal BattleMech Divisions           12        1
+BattleMech Divisions
+                                     211 1 03 5
+
+Royal Mechanized Infantry Divisions  19
+
+Mechanized Infantry Divisions        27  1  0  9
+
+Royal Jump Infantry Divisions        4
+
+Jump Infantry Divisions              16     0
+
+Royal Infantry Divisions             2         1
+
+Infantry Divisions                   72     04 1
+
+Independent Regiments                63 34 05 15
+
+1 SL sourcebook states altogether 32 BattleMech Divisions, there are 33, maybe it's a counting error as the overall number of 171 units joining the exodus still fits.
+
+2 SL sourcebook states altogether 76 Infantry Divisions, there are altogether 75, maybe it's a counting error as the overall number of 171 units joining the exodus still fits.
+
+3 SL sourcebook states altogether 0 BattleMech Divisions, there is altogether 2(251st, 368th BMD) in the 2784 column but those count for the Terran Campaign.
+
+4 SL sourcebook states altogether 0 Infantry Divisions, there are 24(18th, 43th, 48th, 61st, 70th ID; 7th, 38th, 133rd, 168th, 189th, 200th JID; 5th 20th, 63rd, 101st, 116th, 118th, 166th, 202nd, 209th, 222nd,
+
+268th, 282nd, 297th MID) in the 2784 column but those count for the Terran Campaign.
+5 SL sourcebook states altogether 0 Independent Regiments, there are 11(259th Battle; 267th, 359th Dragoon; 457th Heavy Tank; 7th, 306th Hussar; 205th Light Horse; 125th Royal Hover Armour ; 112th Royal
+
+Hussar; 32nd, 235th Striker Regiment) in the 2784 column but those count for the Terran Campaign.
+
+Deployment
+
+Explanation and Abbreviations
+The following table shows the deployment of the Star League units in 2764, the redeployment in 2765 due to uprising in the Periphery(2765 - May 2767), units that defended the Terran Hegemony from
+Stefan Amaris's coup in 2766(27th December 2766 - 31st December 2766), units that participated in General Kerensky's campaign to recapture Terra from 2767 to 2779(Rim Worlds Republic campaign: August
+
+
+2767 - autumn 2770, Terran Hegemony campaign: 14th July 2772 - November 2779), and the eventual disposition of units when the SLDF ceased to exist in the Inner Sphere in 2784(Beginning of the Exodus:
+8th July 2784).
+
+The table uses the following abbreviations:
+
+TMR:        Terran Military Region
+
+FWLMR:      Free Worlds League Military Region
+
+LCMR:       Lyran Commonwealth Military Region
+
+DCMR:       Draconis Combine Military Region
+
+FSMR:       Federated Suns Military Region
+
+CCMR:       Capellan Confederation Military Region
+
+D1:         District One
+
+D2:         District Two
+
+D3:         District Three
+
+                                                            2764  2765                                 2766       2767-2779     2784
+
+Terran Military Region
+
+1st Army, HQs: Terra & Mars (7 BattleMech Divisions, 16 Infantry Divisions, 18 Independent Regiments)
+
+1st Corps
+
+48th Royal BattleMech Division (The Goliath Division)       TMR   -                                    survived   destroyed
+                                                                                                       survived   destroyed
+191st Royal BattleMech Division (The Zavijava Division)     TMR   -                                    destroyed
+                                                                                                       destroyed
+6th Royal Mechanized Infantry Division                      TMR   -                                    destroyed
+                                                                                                       destroyed
+74th Mechanized Infantry Division                           TMR   -                                    destroyed
+                                                                                                       destroyed
+156th Mechanized Infantry Division                          TMR   -                                    destroyed
+                                                                                                       destroyed
+290th Mechanized Infantry Division                          TMR   -                                    destroyed
+                                                                                                       destroyed
+89th Jump Infantry Division (The Gotchas)                   TMR   -                                    destroyed
+                                                                                                       destroyed
+175th Jump Infantry Division (The Luzon Knifers)            TMR   -                                    destroyed
+
+34th Royal CAAN Marine Regiment                             TMR   -                                    -
+                                                                                                       -
+277th Light Horse Regiment (Terran RCT)                     TMR   -                                    -
+                                                                                                       -
+138th Hussar Regiment (Terran RCT)                          TMR   -                                    -
+                                                                                                       -
+118th Dragoon Regiment (Terran RCT)                         TMR   -                                    -
+
+593rd Striker Regiment (Terran RCT)                         TMR   -
+
+406th Battle Regiment                                       TMR   -
+
+269th Independent Aero Wing                                 TMR   -
+
+10th Corps
+
+7th Royal BattleMech Division (The Keid Division)           TMR   LCMR D1                                         destroyed
+                                                                                                                  destroyed
+29th BattleMech Division (The Polypheme Division)           TMR   CCMR D1                                         heavy losses
+                                                                                                                  survived
+70th Infantry Division                                      TMR   DCMR D1                                         destroyed     disbanded
+                                                                                                                  heavy losses  Exodus
+26th Mechanized Infantry Division                           TMR   FSMR D1                                         destroyed
+                                                                                                                                disbanded
+36th Mechanized Infantry Division                           TMR   CCMR D1
+
+282nd Mechanized Infantry Division (The Denebola Division)  TMR   FSMR D1
+
+56th Royal Jump Infantry Division                           TMR   FWLMR D1
+
+
+209th Light Horse Regiment                                  2764  2765         2766                            2767-2779     2784
+112th Royal Hussar Regiment (The Jokes of Joseph)           TMR   FWLMR D1     -                               destroyed     disbanded
+114th Hussar Regiment                                       TMR   LCMR D1      -                               heavy losses  joined DC
+20th Dragoon Regiment                                       TMR   DCMR D1      -                               survived      Exodus
+                                                            TMR   FSMR D1      -                               survived
+21st Corps                                                                                                                   Exodus
+99th BattleMech Division (The Gog Division)                 TMR   FSMR D1      -                               destroyed
+138th BattleMech Division (The Stonewall Jackson Division)  TMR   FWLMR D1     -                               destroyed     Exodus
+164th BattleMech Division (The Hannibal Division)           TMR   DCMR D1      -                               survived      Exodus
+10th Infantry Division (The Welsh Foot Division)            TMR   LCMR D1      -                               destroyed     Exodus
+92nd Mechanized Infantry Division                           TMR   FWLMR D1     -                               destroyed     disbanded
+111th Mechanized Infantry Division                          TMR   LCMR D1      -                               survived      Exodus
+203rd Mechanized Infantry Division                          TMR   DCMR D1      -                               destroyed     joined LC1
+17th Jump Infantry Division (The Golden Talon)              TMR   CCMR D1      -                               survived
+                                                            TMR   FSMR D1      -                               destroyed     disbanded
+8th Royal CAAN Marine Regiment (The Black Sea Regiment)     TMR   CCMR D1      -                               survived      joined LC
+35th Light Horse Regiment                                   TMR   CCMR D1      -                               destroyed     Exodus
+51st Dragoon Regiment (The Green Devils)                    TMR   FWLMR D1     -                               heavy losses  Exodus
+32nd Striker Regiment                                       TMR   DCMR D1      -                               survived      Exodus
+201st Striker Regiment                                      TMR   LCMR D1      -                               survived      Exodus
+12th Heavy Assault Regiment                                 TMR   DCMR D1      -                               destroyed     disbanded
+305th Royal Heavy Assault Regiment                                                                                           Exodus
+                                                                                                               heavy losses
+Free Worlds League Military Region                                                                                           Exodus
+                                                                                                               destroyed
+8th Army, Army & Region HQ: Talitha (6 BattleMech Divisions, 16 Infantry Divisions, 27 Independent Regiments)  survived
+                                                                                                               survived
+3rd Corps                                                                                                      destroyed
+                                                                                                               survived
+43rd Infantry Division                                      FWLMR D1 FWLMR D2  -                               destroyed
+                                                                                                               survived
+3002nd Heavy Tank Regiment                                                                                     destroyed
+                                                                                                               heavy losses
+100th Royal Mechanized Infantry Division                    FWLMR D1 FWLMR D3  -                               survived
+                                                                                                               destroyed
+194th Mechanized Infantry Division                          FWLMR D1 FWLMR D2  -
+                                                                                                               survived
+185th Jump Infantry Division                                FWLMR D1 FWLMR D3  -
+
+11th Royal CAAN Marine Regiment                             FWLMR D1 FWLMR D2  -
+
+48th Hussar Regiment                                        FWLMR D1 FWLMR D3  -
+
+305th Dragoon Regiment                                      FWLMR D1 FWLMR D2  -
+
+367th Royal Dragoon Regiment                                FWLMR D1 FWLMR D3  -
+
+211th Striker Regiment                                      FWLMR D1 FWLMR D2  -
+
+457th Heavy Tank Regiment                                   FWLMR D1 FWLMR D3  -
+
+587th Royal Artillery Regiment                              FWLMR D1 FWLMR D2  -
+
+5008th Mechanized Infantry Regiment                         FWLMR D1 FWLMR D3  -
+
+7th Corps
+
+316th Royal BattleMech Division (The Rio Grande Division) FWLMR D1 FWLMR D2 -
+
+
+335th BattleMech Division (The Joan of Arc Division)     2764      2765      2766  2767-2779     2784
+246th Mechanized Infantry Division                       FWLMR D1  FWLMR D2  -     destroyed
+275th Mechanized Infantry Division                       FWLMR D1  FWLMR D2  -     destroyed     disbanded
+297th Mechanized Infantry Division                       FWLMR D1  FWLMR D2  -     destroyed     joined FS
+                                                         FWLMR D1  FWLMR D2  -     heavy losses  Exodus
+          2004th Battle Regiment                                                                 Exodus
+86th Jump Infantry Division                              FWLMR D1  FWLMR D2  -     survived      joined DC2
+                                                         FWLMR D1  FWLMR D2  -     survived      joined FS
+35th Royal CAAN Marine Regiment                          FWLMR D1  FWLMR D2  -     destroyed
+19th Light Horse Regiment                                FWLMR D1  FWLMR D2  -     survived      Exodus
+28th Light Horse Regiment                                FWLMR D1  FWLMR D2  -     destroyed
+78th Hussar Regiment                                     FWLMR D1  FWLMR D2  -     destroyed     disbanded
+81st Dragoon Regiment                                    FWLMR D1  FWLMR D2  -     survived
+149th Dragoon Regiment                                   FWLMR D1  FWLMR D2  -     destroyed     joined CC
+221st Dragoon Regiment                                                                           Exodus
+                                                         FWLMR D1  FWLMR D2  -     destroyed     joined CC
+19th Corps                                               FWLMR D1  FWLMR D3  -     survived      Exodus
+67th BattleMech Division (The Epsilon Eridani Division)  FWLMR D1  FWLMR D2  -     destroyed
+131st BattleMech Division (The Hercules Division)        FWLMR D1  FWLMR D3  -     destroyed
+7th Royal Infantry Division                              FWLMR D1  FWLMR D2  -     destroyed
+30th Infantry Division                                   FWLMR D1  FWLMR D3  -     destroyed
+3rd Jump Infantry Division                               FWLMR D1  FWLMR D2  -     destroyed
+49th Jump Infantry Division                              FWLMR D1  FWLMR D3  -     destroyed
+                                                         FWLMR D1  FWLMR D2  -     destroyed
+68th Royal Light Horse Regiment                          FWLMR D1  FWLMR D3  -     heavy losses
+89th Light Horse Regiment                                FWLMR D1  FWLMR D2  -     destroyed
+205th Hussar Regiment                                    FWLMR D1  FWLMR D3  -     destroyed
+306th Hussar Regiment                                    FWLMR D1  FWLMR D2  -     destroyed
+31st Dragoon Regiment
+399th Battle Regiment                                    FWLMR D1  FWLMR D3  -     destroyed
+105th Heavy Assault Regiment                             FWLMR D1  FWLMR D3  -     survived
+                                                         FWLMR D1  FWLMR D3  -     destroyed
+25th Corps                                               FWLMR D1  FWLMR D3  -     destroyed
+157th BattleMech Division (The Napoleon Division)        FWLMR D1  FWLMR D3  -     survived
+360th BattleMech Division (The Bannockburn Division)     FWLMR D1  FWLMR D3  -     destroyed
+66th Infantry Division                                   FWLMR D1  FWLMR D3  -     destroyed
+14th Mechanized Infantry Division                        FWLMR D1  FWLMR D3  -     survived
+46th Mechanized Infantry Division                        FWLMR D1  FWLMR D3  -     survived
+70th Mechanized Infantry Division                        FWLMR D1  FWLMR D3  -     destroyed
+                                                         FWLMR D1  FWLMR D3  -     destroyed
+451st Striker Regiment
+189th Battle Regiment
+312th Heavy Assault Regiment
+2nd French Infantry Regiment
+256th Independent Aero Wing
+
+
+                                                         2764  2765                     2766                        2767-2779  2784
+
+9th Army, Army & District 2 HQ: Chalouba (6 BattleMech Divisions, 11 Infantry Divisions, 27 Independent Regiments)  survived   Exodus
+                                                                                                                    destroyed
+18th Corps3                                                                                                         destroyed  Exodus
+                                                                                                                    destroyed  Exodus
+352nd BattleMech Division (The Attila Division)          FWLMR D2 Periphery, destroyed                              survived   unknown
+                                                                                                                               Exodus
+91st Mechanized Infantry Division                        FWLMR D2 Periphery, destroyed                              survived   Exodus
+                                                                                                                    -          joined DC4
+120th Royal Mechanized Infantry Division                 FWLMR D2 Periphery             -                           destroyed  Exodus
+                                                                                                                    survived
+108th Jump Infantry Division                             FWLMR D2 Periphery             -                           survived   Exodus
+                                                                                                                    destroyed
+20th Royal CAAN Marine Regiment (The Saipan Regiment) FWLMR D2 Periphery -                                          survived
+                                                                                                                    survived
+183rd Hussar Regiment                                    FWLMR D2 Periphery, destroyed                              destroyed
+                                                                                                                    destroyed
+245th Royal Hussar Regiment                              FWLMR D2 Periphery             -
+                                                                                                                    destroyed
+42nd Dragoon Regiment                                    FWLMR D2 Periphery, destroyed                              destroyed
+                                                                                                                    destroyed
+102nd Dragoon Regiment                                   FWLMR D2 Periphery             -
+                                                                                                                    survived
+312th Dragoon Regiment                                   FWLMR D2 Periphery, destroyed                              destroyed
+
+12th Corps
+
+15th BattleMech Division (The Bryant Division)           FWLMR D2 Periphery             -
+
+151st Royal BattleMech Division (The Ulysses S. Grant Division) FWLMR D2 Periphery -
+
+32nd Infantry Division                                   FWLMR D2 Periphery             -
+
+13th Royal Mechanized Infantry Division                  FWLMR D2 Periphery             -
+
+32nd Royal CAAN Marine Regiment (The Iwo Jima Regiment)  FWLMR D2 Periphery, destroyed
+
+13th Light Horse Regiment                                FWLMR D2 Periphery             -
+
+22nd Light Horse Regiment                                FWLMR D2 Periphery             -
+
+502nd Battle Regiment                                    FWLMR D2 Periphery, destroyed
+
+52nd Heavy Assault Regiment                              FWLMR D2 Periphery             -
+
+189th Heavy Assault Regiment                             FWLMR D2 Periphery             -
+
+34th Corps
+
+405th BattleMech Division (The Golden Pharaoh Division) FWLMR D2 Periphery -
+
+44th Mechanized Infantry Division                        FWLMR D2 Periphery, destroyed
+
+59th Mechanized Infantry Division (The New Kyoto Samurai) FWLMR D2 Periphery -
+
+62nd Mechanized Infantry Division                        FWLMR D2 Periphery, destroyed
+
+301st Hussar Regiment                                    FWLMR D2 Periphery, destroyed
+
+19th Dragoon Regiment                                    FWLMR D2 Periphery             -
+
+187th Royal Striker Regiment                             FWLMR D2 Periphery             -
+
+3555th Independent Aero Wing                             FWLMR D2 Periphery, destroyed
+
+471st Medium Tank Regiment                               FWLMR D2 Periphery             -
+
+257th Hover Armor Regiment                               FWLMR D2 Periphery, destroyed
+
+85th Marine Infantry Regiment                            FWLMR D2 Periphery, destroyed
+
+9999th Mechanized Infantry Regiment                      FWLMR D2 Periphery             -
+
+41st Corps
+
+245th BattleMech Division (The Marne Division)           FWLMR D2 Periphery             -
+
+
+                                                       2764      2765                     2766                     2767-2779  2784
+                                                                                                                   survived   Exodus
+275th BattleMech Division (The Altair Division) FWLMR D2 5 -                                                       survived   joined DC6
+                                                                                                                              Exodus
+          104th Striker Regiment                       FWLMR D2 Periphery                 -                        destroyed
+172nd Mechanized Infantry Division                                                                                 destroyed  joined FWL
+218th Mechanized Infantry Division                     FWLMR D2 Periphery, joined Rebels                           survived
+                                                                                                                              Exodus
+35th Jump Infantry Division                            FWLMR D2 Periphery, destroyed                               destroyed
+                                                                                                                   survived
+30th Royal CAAN Marine Regiment                        FWLMR D2 Periphery, destroyed                               destroyed
+51st Light Horse Regiment                                                                                          destroyed
+13th Hussar Regiment                                   FWLMR D2 Periphery, destroyed                               destroyed
+                                                                                                                   destroyed
+                                                       FWLMR D2 Periphery                 -
+                                                                                                                   destroyed
+384th Striker Regiment                                 FWLMR D2 Periphery, destroyed
+387th Battle Regiment                                                                                              survived
+1st French Cavalry Regiment                            FWLMR D2 Periphery                 -                        destroyed
+802nd Independent Aero Wing                                                                                        survived
+                                                       FWLMR D2 Periphery, destroyed
+                                                                                                                   survived
+                                                       FWLMR D2 Periphery                 -                        destroyed
+
+10th Army, Army & District 3 HQ: Cirebon (6 BattleMech Divisions, 13 Infantry Divisions, 9 Independent Regiments)
+
+4th Corps
+
+125th BattleMech Division (The Talitha Division)       FWLMR D3 Periphery                 -
+
+149th BattleMech Division (The Erwin Rommel Division) FWLMR D3 Periphery -
+
+168th Mechanized Infantry Division                     FWLMR D3 Periphery                 -
+
+190th Royal Mechanized Infantry Division               FWLMR D3 Periphery                 -
+
+41st Jump Infantry Division                            FWLMR D3 Periphery, destroyed
+
+147th Light Horse Regiment                             FWLMR D3 Periphery                 -
+42nd Hussar Regiment (1st RCT)
+                                                       FWLMR D3 Periphery                 -
+
+13th Corps
+
+254th BattleMech Division (The Terra Firma Division)   FWLMR D3  Periphery, destroyed
+39th Infantry Division                                 FWLMR D3  Periphery, destroyed
+63rd Royal Infantry Division                           FWLMR D3  Periphery, destroyed
+160th Jump Infantry Division                           FWLMR D3  Periphery, destroyed
+
+237th Hussar Regiment                                  FWLMR D3 Periphery, joined Rebels
+11th Dragoon Regiment
+                                                       FWLMR D3 Periphery                 -
+
+26th Corps                                             FWLMR D3 Periphery, destroyed
+372nd BattleMech Division (The Asia Division)
+
+14th Infantry Division                                 FWLMR D3 Periphery                 -                                   Exodus
+190th Jump Infantry Division                                                                                                  Exodus
+210th Jump Infantry Division                           FWLMR D3 Periphery                 -
+                                                                                                                              Exodus
+                                                       FWLMR D3 Periphery                 -
+
+9th Royal CAAN Marine Regiment                         FWLMR D3 Periphery                 -                                               unknown7
+
+75th Light Horse Regiment (1st RCT)                    FWLMR D3 Periphery, destroyed
+138th Dragoon Regiment (1st RCT)
+                                                       FWLMR D3 Periphery                 -
+
+39th Corps                                             FWLMR D3 Periphery                 -
+21st Royal BattleMech Division (The Antaeus Division)
+
+
+58th BattleMech Division (The Pollux Division)      2764      2765                  2766                           2767-2779            2784
+42nd Mechanized Infantry Division                   FWLMR D3  Periphery, destroyed  -
+82nd Mechanized Infantry Division                   FWLMR D3  Periphery             -                              destroyed            Exodus
+146th Mechanized Infantry Division                  FWLMR D3  Periphery, destroyed  -                                                   Exodus
+120th Jump Infantry Division                        FWLMR D3  Periphery                                            survived      joined DC8
+                                                    FWLMR D3  Periphery             -                              survived             disbanded
+          4674th Striker Regiment
+                                                    FWLMR D3 Periphery, destroyed                                  heavy losses         Exodus
+195th Royal Light Horse Regiment (1st RCT)          FWLMR D3 Periphery
+7th Hussar Regiment                                                                                                survived             unknown
+                                                                                                                   destroyed            Exodus
+Lyran Commonwealth Military Region                                                                                 destroyed            Exodus
+                                                                                                                   survived             Exodus
+11th Army, Army & Region HQ: Zollikofen (6 BattleMech Divisions, 18 Infantry Divisions, 18 Independent Regiments)  survived
+                                                                                                                   survived             disbanded
+5th Corps                                                                                                          survived             joined FWL
+                                                                                                                   destroyed            Exodus
+331st Royal BattleMech Division (The North American Division) LCMR D1 LCMR D3 -                                    destroyed            joined LC
+                                                                                                                                        joined FS9
+151st Mechanized Infantry Division                  LCMR D1 LCMR D3                 -                              destroyed            Exodus
+                                                                                                                   destroyed
+153rd Mechanized Infantry Division (The Vein-Openers) LCMR D1 LCMR D3 -                                            heavy losses         unknown10
+
+184th Mechanized Infantry Division                  LCMR D1 LCMR D3                 -                              destroyed
+                                                                                                                   survived
+80th Royal Jump Infantry Division                   LCMR D1 LCMR D3                 -                              destroyed
+                                                                                                                   survived
+135th Royal Striker Regiment                        LCMR D1 LCMR D3                 -                              survived
+                                                                                                                   destroyed
+208th Striker Regiment                              LCMR D1 LCMR D3                 -                              survived
+                                                                                                                   destroyed
+257th Battle Regiment                               LCMR D1 LCMR D3                 -                              destroyed
+
+541st Battle Regiment                               LCMR D1 LCMR D3                 -                              destroyed
+                                                                                                                   survived
+27th Corps                                                                                                         destroyed
+
+413th BattleMech Division (The Grand Association Division) LCMR D1 LCMR D2 -
+
+3rd Infantry Division                               LCMR D1 LCMR D3                 -
+
+61st Infantry Division (The Michigan 61st)          LCMR D1 LCMR D2                 -
+
+346th Heavy Tank Regiment
+
+55th Mechanized Infantry Division                   LCMR D1 LCMR D3                 -
+
+129th Mechanized Infantry Division                  LCMR D1 LCMR D2                 -
+
+92nd Jump Infantry Division                         LCMR D1 LCMR D3                 -
+
+11th Royal Heavy Assault Regiment                   LCMR D1 LCMR D2                 -
+
+23rd Heavy Assault Regiment                         LCMR D1 LCMR D3                 -
+
+2nd French Cavalry Regiment                         LCMR D1 LCMR D2                 -
+
+188th Royal Independent Aero Wing                   LCMR D1 LCMR D3                 -
+
+687th Hover Armor Regiment                          LCMR D1 LCMR D2                 -
+
+958th Artillery Regiment                            LCMR D1 LCMR D3                 -
+
+49th Corps
+
+280th BattleMech Division (The Hall Division)       LCMR D1 LCMR D2                 -
+
+295th BattleMech Division (The Blue Star Division)  LCMR D1 LCMR D2                 -
+
+185th Mechanized Infantry Division                  LCMR D1 LCMR D2                 -
+
+
+                                                                  2764  2765                        2766        2767-2779     2784
+                                                                                                                destroyed     joined LC
+205th Mechanized Infantry Division                                LCMR D1 LCMR D2                   -           survived
+                                                                                                                destroyed     joined DC
+236th Mechanized Infantry Division                                LCMR D1 LCMR D2                   -           destroyed
+                                                                                                                destroyed     Exodus
+9th Jump Infantry Division (The Meteors)                          LCMR D1 LCMR D2                   -           survived      Exodus
+                                                                                                                destroyed
+25th Jump Infantry Division                                       LCMR D1 LCMR D2                   -           destroyed     Exodus
+
+110th Hussar Regiment                                             LCMR D1 LCMR D2                   -           destroyed     Exodus
+                                                                                                                survived
+294th Hussar Regiment                                             LCMR D1 LCMR D2                   -           destroyed     elements joined DC
+                                                                                                                destroyed     Exodus
+97th Dragoon Regiment                                             LCMR D1 LCMR D2                   -           survived      Exodus
+                                                                                                                destroyed     disbanded
+170th Dragoon Regiment                                            LCMR D1 LCMR D2                   -           destroyed     unknown
+                                                                                                                destroyed
+51st Corps                                                                                                      survived
+                                                                                                                destroyed
+5th BattleMech Division (The Alula Australis Division)            LCMR D1 LCMR D2                   -
+                                                                                                                survived
+146th Royal BattleMech Division (The George S. Patton Division) LCMR D1 LCMR D2 -
+                                                                                                                destroyed
+67th Infantry Division                                            LCMR D1 LCMR D2                   -
+                                                                                                                -
+11th Mechanized Infantry Division                                 LCMR D1 LCMR D2                   -
+                                                                                                                survived
+27th Royal Mechanized Infantry Division                           LCMR D1 LCMR D2                   -
+                                                                                                                destroyed
+37th Mechanized Infantry Division                                 LCMR D1 LCMR D2                   -           survived
+
+14th Royal CAAN Marine Regiment (The Tripoli Regiment) LCMR D1 LCMR D2 -                                        heavy losses
+                                                                                                                survived
+16th Light Horse Regiment                                         LCMR D1 LCMR D2                   -           destroyed
+
+59th Royal Light Horse Regiment                                   LCMR D1 LCMR D2                   -
+
+69th Hussar Regiment                                              LCMR D1 LCMR D2                   -
+
+12th Army, Army & District 2 HQ: Deia (6 BattleMech Divisions, 13 Infantry Divisions, 9 Independent Regiments)
+
+2nd Corps
+
+11th Royal BattleMech Division (The Orion Division)               LCMR D2 Periphery                 -
+
+92nd BattleMech Division (The Sheridan Division)                  LCMR D2 Periphery, destroyed
+
+28th Infantry Division                                            LCMR D2 Periphery                 -
+
+18th Royal Mechanized Infantry Division (The Pride of Leningrad)  LCMR D2 Periphery, destroyed
+
+29th Mechanized Infantry Division                                 LCMR D2 Periphery, heavy losses disbanded
+
+29th CAAN Marine Regiment                                         LCMR D2 Periphery, joined Rebels
+
+38th Light Horse Regiment                                         LCMR D2 Periphery                 -
+
+30th Corps
+
+118th BattleMech Division (The Jotun Division)                    LCMR D2 Periphery                 -
+
+229th BattleMech Division (The Chara Division)                    LCMR D2 Periphery                 -
+
+97th Mechanized Infantry Division                                 LCMR D2 Periphery, destroyed
+
+118th Mechanized Infantry Division                                LCMR D2 Periphery                 -
+
+123rd Mechanized Infantry Division                                LCMR D2 Periphery                 -
+
+99th Light Horse Regiment (The Brights of Brewler)                LCMR D2 Periphery                 -
+
+51st Hussar Regiment                                              LCMR D2 Periphery, destroyed
+
+42nd Corps
+
+259th BattleMech Division (The Formalhaut Division)               LCMR D2 Periphery, destroyed
+
+
+                                                       2764     2765                                 2766          2767-2779                            2784
+                                                       LCMR D2  Periphery, destroyed
+127th Mechanized Infantry Division                     LCMR D2  Periphery, destroyed                               survived                             Exodus
+154th Mechanized Infantry Division                                                                                                                      joined CC
+                                                                                                                   survived
+164th Mechanized Infantry Division                     LCMR D2 Periphery                             -                                                  Exodus
+                                                                                                                   destroyed                            unknown
+101st Royal Hussar Regiment                            LCMR D2 Periphery, destroyed                                survived                             Exodus
+258th Dragoon Regiment                                                                                             -                                    joined LC
+                                                       LCMR D2 Periphery                             -             survived                             Exodus
+                                                                                                                   destroyed
+61st Corps                                                                                                         heavy losses
+
+322nd BattleMech Division (The Antarctica Division)    LCMR D2 Periphery                             -             survived
+41st Mechanized Infantry Division
+54th Mechanized Infantry Division                      LCMR D2 Periphery                             -
+65th Royal Mechanized Infantry Division
+                                                       LCMR D2 Periphery                             -
+
+                                                       LCMR D2 Periphery                             -
+
+126th Jump Infantry Division                           LCMR D2 Periphery                             -
+
+25th Striker Regiment (2nd RCT)                        LCMR D2 Periphery                             -
+299th Heavy Assault Regiment
+2369th Independent Aero Wing                           LCMR D2 Periphery, destroyed
+
+                                                       LCMR D2 Periphery                             -
+
+13th Army, Army & District 3 HQ: Zaprudy (6 BattleMech Divisions, 13 Infantry Divisions, 9 Independent Regiments)
+
+6th Corps
+
+62nd Royal BattleMech Division (The Rephaim Division)  LCMR D3 Periphery, destroyed
+142nd BattleMech Division (The Ingress Division)
+44th Royal Infantry Division                           LCMR D3 Periphery, destroyed
+103rd Mechanized Infantry Division
+                                                       LCMR D3 Periphery                             -             survived                             Exodus
+
+                                                       LCMR D3 Periphery, destroyed
+
+133rd Mechanized Infantry Division                     LCMR D3 Periphery, destroyed
+
+111th Light Horse Regiment                             LCMR D3 Periphery                             -             destroyed
+                                                                                                                   disbanded 11
+19th Hussar Regiment                                   LCMR D3 Periphery, heavy losses
+
+20th Corps                                             LCMR D3 Periphery                             -             destroyed
+209th BattleMech Division (The Ardennes Division)                                                                  survived
+308th BattleMech Division (The Punjab Pass Division)   LCMR D3 Periphery                             -             destroyed                            Exodus
+                                                                                                                   -
+148th Mechanized Infantry Division                     LCMR D3 Periphery                             -             survived                             unknown
+173rd Mechanized Infantry Division                                                                                                                      Exodus
+174th Mechanized Infantry Division                     LCMR D3 Periphery                             -
+
+                                                       LCMR D3 Periphery                             -
+
+100th Hussar Regiment                                  LCMR D3 Periphery, joined Rebels
+
+902nd Royal Hussar Regiment                            LCMR D3 Periphery                             -             survived                             Exodus
+
+28th Corps
+
+409th BattleMech Division (The League Division)        LCMR D3 Periphery                             -             destroyed
+                                                                                                                   disbanded, elements joined rebels12
+181st Royal Mechanized Infantry Division (The King's Own Scots Rifles) LCMR D3 Periphery, destroyed
+
+186th Mechanized Infantry Division                     LCMR D3 Periphery, heavy losses
+
+195th Mechanized Infantry Division                     LCMR D3 Periphery, destroyed
+
+203rd Striker Regiment                                 LCMR D3 Periphery                             -             destroyed
+305th Battle Regiment
+                                                       LCMR D3 Periphery, destroyed
+
+
+31st Corps                                             2764     2765                  2766                     2767-2779     2784
+438th BattleMech Division (The Commonwealth Division)                                                                        Exodus
+196th Mechanized Infantry Division                     LCMR D3  Periphery             -                        destroyed     disbanded, elements joined CC & DC
+133rd Jump Infantry Division                           LCMR D3  Periphery             -                        survived
+178th Jump Infantry Division                           LCMR D3  Periphery             -                        heavy losses  Exodus
+204th Jump Infantry Division                           LCMR D3  Periphery, destroyed
+                                                       LCMR D3  Periphery             -                        destroyed     Exodus
+10th Heavy Assault Regiment                            LCMR D3  Periphery             -                        destroyed13   Exodus
+1002nd Independent Aero Wing                           LCMR D3  Periphery             -                        survived      disbanded, elements joined FWL
+687th Artillery Regiment                               LCMR D3  Periphery, destroyed                                         Exodus
+                                                                                                               survived
+Draconis Combine Military Region                                                                               destroyed     joined LC
+                                                                                                               survived
+14th Army, Army & Region HQ: Dieron (7 BattleMech Divisions, 27 Infantry Divisions, 18 Independent Regiments)  destroyed     disbanded, elements joined FS
+                                                                                                               destroyed     Exodus
+8th Corps                                                                                                      heavy losses
+                                                                                                               survived      Exodus
+135th Royal BattleMech Division (The Van Diemen Division) DCMR D1 DCMR D2 -                                    destroyed     Exodus
+                                                                                                               destroyed
+160th BattleMech Division (The Sirius Division)        DCMR D1 DCMR D2                -                        destroyed
+                                                                                                               destroyed
+11th Infantry Division                                 DCMR D1 DCMR D2                -                        survived
+                                                                                                               destroyed
+65th Infantry Division                                 DCMR D1 DCMR D2                -
+                                                                                                               destroyed
+3rd Mechanized Infantry Division (The Junkers Division) DCMR D1 DCMR D2 -                                      heavy losses
+                                                                                                               destroyed
+5th Mechanized Infantry Division                       DCMR D1 DCMR D2                -                        destroyed
+                                                                                                               survived
+17th Royal Mechanized Infantry Division                DCMR D1 DCMR D2                -                        destroyed
+                                                                                                               destroyed
+23rd Mechanized Infantry Division                      DCMR D1 DCMR D2                -                        destroyed
+                                                                                                               survived
+179th Jump Infantry Division                           DCMR D1 DCMR D2                -                        survived
+                                                                                                               destroyed
+102nd Royal Light Horse Regiment                       DCMR D1 DCMR D2                -                        destroyed
+
+139th Light Horse Regiment                             DCMR D1 DCMR D2                -
+
+231st Light Horse Regiment                             DCMR D1 DCMR D2                -
+
+75th Royal Hussar Regiment                             DCMR D1 DCMR D2                -
+
+14th Corps
+
+185th BattleMech Division (The Northwind Division)     DCMR D1 DCMR D3                -
+
+251st BattleMech Division (The Lipton Division)        DCMR D1 DCMR D3                -
+
+28th Mechanized Infantry Division                      DCMR D1 DCMR D3                -
+
+32nd Mechanized Infantry Division (The Aztec Division) DCMR D1 DCMR D3 -
+
+34th Royal Mechanized Infantry Division                DCMR D1 DCMR D3                -
+
+51st Mechanized Infantry Division                      DCMR D1 DCMR D3                -
+
+53rd Mechanized Infantry Division                      DCMR D1 DCMR D3                -
+
+64th Mechanized Infantry Division                      DCMR D1 DCMR D3                -
+
+159th Jump Infantry Division                           DCMR D1 DCMR D3                -
+
+22nd Royal CAAN Marine Regiment                        DCMR D1 DCMR D3                -
+
+12th Light Horse Regiment                              DCMR D1 DCMR D3                -
+
+149th Hussar Regiment                                  DCMR D1 DCMR D3                -
+
+
+                                                       2764  2765                    2766                              2767-2779  2784
+                                                                                                                       survived   Exodus
+152nd Hussar Regiment                                  DCMR D1 DCMR D3               -                                            Exodus
+                                                                                                                       destroyed  Exodus
+22nd Corps                                                                                                             survived   unknown
+                                                                                                                       survived   Exodus, elements joined DC
+305th BattleMech Division (The Nirasaki Division)      DCMR D1 DCMR D2               -                                 destroyed
+                                                                                                                       survived   Exodus
+349th Royal BattleMech Division (The King Henry Division) DCMR D1 DCMR D3 -                                            destroyed
+                                                                                                                       survived   Exodus
+68th Mechanized Infantry Division                      DCMR D1 DCMR D2               -                                 destroyed  Exodus
+                                                                                                                       destroyed
+77th Mechanized Infantry Division                      DCMR D1 DCMR D3               -                                 destroyed  joined CC
+                                                                                                                       destroyed  Exodus
+79th Mechanized Infantry Division                      DCMR D1 DCMR D2               -                                 survived
+                                                                                                                       destroyed  Exodus
+94th Royal Mechanized Infantry Division (The Bavarian Division) DCMR D1 DCMR D3 -                                                 Exodus
+                                                                                                                       destroyed  Exodus
+95th Mechanized Infantry Division                      DCMR D1 DCMR D2               -                                 destroyed
+                                                                                                                       survived
+124th Mechanized Infantry Division                     DCMR D1 DCMR D3               -                                 destroyed
+                                                                                                                       destroyed
+131st Jump Infantry Division                           DCMR D1 DCMR D2               -                                 survived
+                                                                                                                       destroyed
+229th Hussar Regiment                                  DCMR D1 DCMR D3               -                                 destroyed
+                                                                                                                       destroyed
+64th Dragoon Regiment                                  DCMR D1 DCMR D2               -                                 survived
+                                                                                                                       destroyed
+108th Dragoon Regiment                                 DCMR D1 DCMR D2               -                                 destroyed
+                                                                                                                       survived
+181st Dragoon Regiment                                 DCMR D1 DCMR D3               -
+                                                                                                                       destroyed
+32nd Corps                                                                                                             survived
+
+410th BattleMech Division (The United Member States Division) DCMR D1 DCMR D2 -                                        survived
+
+137th Mechanized Infantry Division                     DCMR D1 DCMR D2               -                                 survived
+                                                                                                                       destroyed
+192nd Mechanized Infantry Division                     DCMR D1 DCMR D3               -
+
+210th Mechanized Infantry Division14                   DCMR D1 DCMR D2               -
+
+99th Jump Infantry Division                            DCMR D1 DCMR D3               -
+
+106th Royal Jump Infantry Division                     DCMR D1 DCMR D2               -
+
+125th Jump Infantry Division (The Portuguese Men of War) DCMR D1 DCMR D3 -
+
+320th Dragoon Regiment                                 DCMR D1 DCMR D2               -
+
+369th Striker Regiment                                 DCMR D1 DCMR D3               -
+
+3rd French Infantry Regiment                           DCMR D1 DCMR D2               -
+
+169th Independent Aero Wing                            DCMR D1 DCMR D3               -
+
+235th Royal Artillery Regiment                         DCMR D1 DCMR D2               -
+
+9873rd Mechanized Infantry Regiment                    DCMR D1 DCMR D3               -
+
+15th Army, Army & District 2 HQ: Hassi R'mel (7 BattleMech Divisions, 27 Infantry Divisions, 9 Independent Regiments)
+
+15th Corps
+
+52nd Royal BattleMech Division (The King of Bashan Division) DCMR D2 Periphery -
+
+81st BattleMech Division (The Devils of Devil's Rock)  DCMR D2 Periphery             -
+
+47th Infantry Division                                 DCMR D2 Periphery, heavy losses disbanded
+
+1st Royal Mechanized Infantry Division                 DCMR D2 Periphery             -
+
+8th Mechanized Infantry Division                       DCMR D2 Periphery, destroyed
+
+24th Mechanized Infantry Division (Division du Aquitaine) DCMR D2 Periphery -
+
+33rd Mechanized Infantry Division                      DCMR D2 Periphery             -
+
+39th Mechanized Infantry Division                      DCMR D2 Periphery, destroyed
+
+
+58th Jump Infantry Division                                  2764     2765                     2766                               2767-2779     2784
+16th Royal CAAN Marine Regiment                              DCMR D2  Periphery                -                                  destroyed
+20th Light Horse Regiment                                    DCMR D2  Periphery                -                                  destroyed     disbanded, elements joined FWL &
+23rd Corps                                                   DCMR D2  Periphery, destroyed                                                      LC
+199th BattleMech Division (The Kursk Division)                                                                                                  Exodus
+284th BattleMech Division (The Caph Division)                DCMR D2  Periphery, destroyed     disbanded, elements joined rebels  destroyed     Exodus
+29th Infantry Division                                       DCMR D2  Periphery, heavy losses  -                                  heavy losses  Exodus
+                                                             DCMR D2  Periphery                -                                  destroyed     joined CC
+63rd Mechanized Infantry Division                                                              -                                                unknown
+                                                             DCMR D2  Periphery                                                                 Exodus
+73rd Mechanized Infantry Division (The Turkistan Hunters)                                      -                                  survived      unknown
+106th Mechanized Infantry Division                           DCMR D2  Periphery
+132nd Royal Mechanized Infantry Division                     DCMR D2  Periphery, destroyed     -                                  survived      Exodus
+142nd Mechanized Infantry Division                           DCMR D2  Periphery                                                                 Exodus
+82nd Royal Jump Infantry Division (The All Americans)        DCMR D2  Periphery                -                                  survived
+84th Light Horse Regiment                                    DCMR D2  Periphery                                                                 unknown
+189th Light Horse Regiment                                   DCMR D2  Periphery                -                                  -             disbanded, elements joined CC & DC
+35th Corps                                                   DCMR D2  Periphery                                                                 joined FS15
+326th BattleMech Division (The Manteufel Division)                                             -                                  destroyed     Exodus
+341st Royal BattleMech Division (The Black Prince Division)
+13th Royal Infantry Division (The Superstition Division)     DCMR D2 Periphery                 -                                  -
+155th Mechanized Infantry Division                                                                                                survived
+160th Mechanized Infantry Division                           DCMR D2 Periphery                 -                                  survived
+167th Mechanized Infantry Division
+212th Mechanized Infantry Division                           DCMR D2 Periphery                 -                                  destroyed
+243rd Mechanized Infantry Division                                                                                                survived
+119th Jump Infantry Division                                 DCMR D2 Periphery, destroyed
+29th Royal Dragoon Regiment                                                                                                       survived
+291st Dragoon Regiment                                       DCMR D2 Periphery, destroyed                                         destroyed
+40th Corps
+398th BattleMech Division (The European Division)            DCMR D2 Periphery                 -
+8th Infantry Division
+259th Mechanized Infantry Division                           DCMR D2 Periphery                 -
+267th Mechanized Infantry Division
+272nd Mechanized Infantry Division                           DCMR D2 Periphery, destroyed
+7th Jump Infantry Division
+13th Jump Infantry Division (The Blackcats)                  DCMR D2 Periphery, destroyed
+310th Dragoon Regiment
+91st Heavy Assault Regiment (The Armadillos)                 DCMR D2 Periphery                 -
+687th Independent Aero Wing
+                                                             DCMR D2 Periphery                 -
+
+                                                             DCMR D2 Periphery                 -                                  destroyed
+
+                                                             DCMR D2 Periphery, destroyed                                         destroyed
+                                                                                                                                  destroyed
+                                                             DCMR D2 Periphery                 -                                  -
+                                                                                                                                  heavy losses
+                                                             DCMR D2 Periphery                 -
+                                                                                                                                  survived
+                                                             DCMR D2 Periphery                 -                                  survived
+
+                                                             DCMR D2 Periphery                 -
+
+                                                             DCMR D2 Periphery, destroyed
+
+                                                             DCMR D2 Periphery, destroyed
+
+                                                             DCMR D2 Periphery                 -
+
+                                                             DCMR D2 Periphery                 -
+
+
+                                                              2764  2765                    2766                  2767-2779    2784
+
+16th Army, Army & District 3 HQ: Casere (7 BattleMech Divisions, 27 Infantry Divisions, 9 Independent Regiments)  destroyed16  Exodus
+                                                                                                                  survived     Exodus
+11th Corps                                                                                                        survived
+                                                                                                                               elements joined DC
+34th Royal BattleMech Division (The Epsilon Indi Division) DCMR D3 Periphery -                                    destroyed    Exodus
+                                                                                                                  destroyed    joined FWL
+168th BattleMech Division (The Czar Peter Division)           DCMR D3 Periphery             -                     -            joined FWL
+                                                                                                                  survived     joined FWL
+49th Infantry Division                                        DCMR D3 Periphery             -                     destroyed
+                                                                                                                  survived     Exodus
+38th Mechanized Infantry Division (The New Delhi Grenadiers)  DCMR D3 Periphery, destroyed                        survived     Exodus
+                                                                                                                  destroyed
+47th Royal Mechanized Infantry Division                       DCMR D3 Periphery             -                     survived     unknown
+                                                                                                                               Exodus
+57th Mechanized Infantry Division                             DCMR D3 Periphery             -                     destroyed
+                                                                                                                  destroyed
+66th Mechanized Infantry Division                             DCMR D3 Periphery, heavy losses disbanded           destroyed
+
+67th Mechanized Infantry Division (The Indiana Division) DCMR D3 Periphery -                                      survived
+
+68th Jump Infantry Division                                   DCMR D3 Periphery             -                     survived
+                                                                                                                  destroyed
+71st Light Horse Regiment (3rd RCT)                           DCMR D3 Periphery             -
+                                                                                                                  destroyed
+151st Light Horse Regiment (3rd RCT)                          DCMR D3 Periphery             -                     -
+                                                                                                                  survived
+19th Striker Regiment (3rd RCT)                               DCMR D3 Periphery             -                     destroyed
+                                                                                                                  destroyed
+21st Striker Regiment (3rd RCT)                               DCMR D3 Periphery             -
+
+36th Corps
+
+196th BattleMech Division (The Gettysburg Division)           DCMR D3 Periphery, destroyed
+
+208th BattleMech Division (The Thorin Division)               DCMR D3 Periphery, heavy losses disbanded
+
+21st Infantry Division                                        DCMR D3 Periphery, destroyed
+
+71st Mechanized Infantry Division                             DCMR D3 Periphery, destroyed
+
+75th Mechanized Infantry Division                             DCMR D3 Periphery             -
+
+80th Mechanized Infantry Division (The Texas Rangers) DCMR D3 Periphery -
+
+89th Mechanized Infantry Division                             DCMR D3 Periphery             -
+
+99th Mechanized Infantry Division                             DCMR D3 Periphery, destroyed
+
+59th Jump Infantry Division (The King's Own Jump Troops) DCMR D3 Periphery -
+
+40th Dragoon Regiment                                         DCMR D3 Periphery, destroyed
+
+44th Corps
+
+299th Royal BattleMech Division (The Protector Division) DCMR D3 Periphery -
+
+355th BattleMech Division (The Africa Division)               DCMR D3 Periphery             -
+
+1st Infantry Division (The Big Red One)                       DCMR D3 Periphery, destroyed
+
+114th Mechanized Infantry Division                            DCMR D3 Periphery             -
+
+126th Mechanized Infantry Division (The Bullfighters from Seville) DCMR D3 Periphery -
+
+131st Royal Mechanized Infantry Division (The Los Angeles Division) DCMR D3 Periphery -
+
+158th Mechanized Infantry Division                            DCMR D3 Periphery             -
+
+138th Mechanized Infantry Division (The Chicago Division) DCMR D3 Periphery -
+
+100th Jump Infantry Division                                  DCMR D3 Periphery, destroyed
+
+124th Royal Heavy Assault Regiment                            DCMR D3 Periphery, destroyed
+
+5th Dragoon Regiment                                          DCMR D3 Periphery, destroyed
+
+
+                                                         2764     2765                     2766                               2767-2779  2784
+
+50th Corps                                               DCMR D3  Periphery, destroyed     disbanded, elements joined rebels  destroyed  Exodus
+441st BattleMech Division (The Federation Division)      DCMR D3  Periphery, heavy losses                                     survived   Exodus
+165th Mechanized Infantry Division                       DCMR D3  Periphery, destroyed     -                                             Exodus
+171st Mechanized Infantry Division (The Paris Surgeons)  DCMR D3  Periphery, destroyed     -                                  survived
+189th Mechanized Infantry Division                       DCMR D3  Periphery                                                   survived   Exodus
+193rd Mechanized Infantry Division                       DCMR D3  Periphery                -                                             Exodus
+30th Jump Infantry Division (Murphrid Lightning)         DCMR D3  Periphery, destroyed     -                                  destroyed  Exodus
+46th Jump Infantry Division (Rain of Steel)              DCMR D3  Periphery                                                   survived
+                                                         DCMR D3  Periphery                                                   destroyed  Exodus
+287th Heavy Assault Regiment                                                                                                  survived
+2525th Independent Aero Wing                                                                                                  destroyed  Exodus
+                                                                                                                              destroyed  joined FS
+Federated Suns Military Region                                                                                                survived   Exodus
+                                                                                                                              destroyed
+2nd Army, Army & Region HQ: Small World (6 BattleMech Divisions, 17 Infantry Divisions, 9 Independent Regiments)
+                                                                                                                              destroyed
+9th Corps                                                                                                                     destroyed
+                                                                                                                              survived
+9th BattleMech Division (The Oliver Division)            FSMR D1 FSMR D2                   -                                  destroyed
+                                                                                                                              destroyed
+39th Royal BattleMech Division (The Denebola Division) FSMR D1 FSMR D2 -                                                      destroyed
+                                                                                                                              destroyed
+69th Infantry Division                                   FSMR D1 FSMR D2                   -                                  destroyed
+
+9th Mechanized Infantry Division (The Pride of Puget Sound) FSMR D1 FSMR D2 -                                                 survived
+
+78th Mechanized Infantry Division                        FSMR D1 FSMR D2                   -                                  destroyed
+                                                                                                                              destroyed
+111th Jump Infantry Division                             FSMR D1 FSMR D2                   -                                  survived
+                                                                                                                              destroyed
+90th Royal Light Horse Regiment                          FSMR D1 FSMR D2                   -                                  destroyed
+
+76th Royal Dragoon Regiment                              FSMR D1 FSMR D2                   -
+
+16th Corps
+
+75th BattleMech Division (The Atlas Division)            FSMR D1 FSMR D3                   -
+
+100th BattleMech Division (The Castor Division)          FSMR D1 FSMR D3                   -
+
+53rd Infantry Division                                   FSMR D1 FSMR D3                   -
+
+105th Mechanized Infantry Division (The Cameron Highlanders) FSMR D1 FSMR D3 -
+
+136th Mechanized Infantry Division                       FSMR D1 FSMR D3                   -
+
+128th Jump Infantry Division                             FSMR D1 FSMR D3                   -
+
+125th Light Horse Regiment                               FSMR D1 FSMR D3                   -
+
+62nd Hussar Regiment                                     FSMR D1 FSMR D3                   -
+
+29th Corps
+
+159th BattleMech Division (The Welligton Division)       FSMR D1 FSMR D3                   -
+
+1008th Heavy Assault Regiment
+
+46th Infantry Division                                   FSMR D1 FSMR D2                   -
+
+163rd Mechanized Infantry Division                       FSMR D1 FSMR D3                   -
+
+169th Royal Mechanized Infantry Division                 FSMR D1 FSMR D3                   -
+
+215th Mechanized Infantry Division                       FSMR D1 FSMR D2                   -
+
+148th Jump Infantry Division                             FSMR D1 FSMR D2                   -
+
+
+                                                                2764  2765                       2766       2767-2779     2784
+                                                                                                 -          destroyed     Exodus
+184th Light Horse Regiment                                      FSMR D1 FSMR D2                  -          survived
+                                                                                                                          disbanded
+38th Hussar Regiment                                            FSMR D1 FSMR D3                  -          destroyed     joined LC
+                                                                                                 -          destroyed     Exodus
+52nd Corps                                                                                       -          destroyed     joined Periphery
+                                                                                                 -          heavy losses
+175th BattleMech Division (The Katukov Division)                FSMR D1 FSMR D3                                           Exodus
+                                                                                                 -          survived      Exodus
+90th Mechanized Infantry Division (The Old Abe Division)        FSMR D1 FSMR D3                  -          destroyed     elements joined DC & FS
+                                                                                                 -          survived
+152nd Mechanized Infantry Division                              FSMR D1 FSMR D2                  -          destroyed     Exodus
+                                                                                                                          Exodus
+222nd Mechanized Infantry Division                              FSMR D1 FSMR D2                  -          survived      Exodus
+                                                                                                 -          survived
+567th Striker Regiment                                                                                                    disbanded
+                                                                                                 disbanded  -             unknown
+1st Jump Infantry Division (The Hellraisers from Heaven)        FSMR D1 FSMR D3                  -          destroyed     Exodus
+
+84th Hussar Regiment                                            FSMR D1 FSMR D3                  disbanded  survived      Exodus
+                                                                                                 -          destroyed
+35th Dragoon Regiment                                           FSMR D1 FSMR D2                  -          survived
+                                                                                                 -
+57th Dragoon Regiment                                           FSMR D1 FSMR D3                             destroyed
+                                                                                                 -          survived
+3rd Army, Army & District 2 HQ: Sullivan (6 BattleMech Divisions, 19 Infantry Divisions)         -
+                                                                                                            heavy losses
+17th Corps                                                                                       -          -
+                                                                                                 -          survived
+8th BattleMech Division (The Teutobochus Division)              FSMR D2 Periphery, destroyed     -          destroyed
+                                                                                                 -
+26th Royal BattleMech Division (The Graham Division)            FSMR D2 Periphery                           destroyed
+                                                                                                 -
+159th Royal Mechanized Infantry Division (The Athena Division)  FSMR D2 Periphery                           survived
+                                                                                                 -
+219th Mechanized Infantry Division                              FSMR D2 Periphery, destroyed
+
+225th Mechanized Infantry Division                              FSMR D2 Periphery, heavy losses
+
+235th Mechanized Infantry Division                              FSMR D2 Periphery
+
+33rd Corps
+
+129th BattleMech Division (The Despair Division)                FSMR D2 Periphery, heavy losses
+
+154th BattleMech Division (The Small World Division)            FSMR D2 Periphery
+
+59th Infantry Division                                          FSMR D2 Periphery
+
+242nd Royal Mechanized Infantry Division                        FSMR D2 Periphery
+
+247th Mechanized Infantry Division                              FSMR D2 Periphery, destroyed
+
+253rd Mechanized Infantry Division                              FSMR D2 Periphery
+
+257th Mechanized Infantry Division                              FSMR D2 Periphery
+
+66th Corps
+
+179th BattleMech Division (The New Home Division)               FSMR D2 Periphery, destroyed
+
+261st Mechanized Infantry Division                              FSMR D2 Periphery, destroyed
+
+268th Mechanized Infantry Division                              FSMR D2 Periphery
+
+280th Mechanized Infantry Division                              FSMR D2 Periphery
+
+294th Mechanized Infantry Division                              FSMR D2 Periphery
+
+296th Mechanized Infantry Division (The Oregonians)             FSMR D2 Periphery
+
+69th Corps
+
+205th BattleMech Division (The Alamo Division)                  FSMR D2 Periphery
+
+299th Mechanized Infantry Division                              FSMR D2 Periphery, destroyed
+
+300th Mechanized Infantry Division (The Martians)               FSMR D2 Periphery
+
+
+                                                             2764     2765                      2766            2767-2779     2784
+                                                                                                                destroyed
+53rd Jump Infantry Division (The Cyclones of Castle Rock)    FSMR D2 Periphery, destroyed                                     disbanded, elements joined CC &
+                                                                                                                destroyed     FWL
+123rd Jump Infantry Division                                 FSMR D2 Periphery                  -               destroyed
+                                                                                                                heavy losses  Exodus
+132nd Royal Jump Infantry Division                           FSMR D2 Periphery, destroyed                                     Exodus
+                                                                                                                survived      Exodus
+4th Army, Army & District 3 HQ: Hobbs (6 BattleMech Divisions, 18 Infantry Divisions, 9 Independent Regiments)  survived      Exodus
+                                                                                                                survived      unknown
+37th Corps                                                                                                      destroyed     Exodus
+                                                                                                                survived      Exodus
+35th BattleMech Division (The Anak Division)                 FSMR D3 Periphery                  -               -             disbanded
+                                                                                                                              Exodus
+60th Royal BattleMech Division (The Anakim Division)         FSMR D3 Periphery, destroyed                       survived      Exodus
+                                                                                                                destroyed
+62nd Infantry Division                                       FSMR D3 Periphery                  -               destroyed     elements joined LC & rebels
+                                                                                                                survived
+166th Mechanized Infantry Division (Red Diamond Division) FSMR D3 Periphery -                                   heavy losses
+                                                                                                                destroyed
+229th Mechanized Infantry Division                           FSMR D3  Periphery, destroyed                      survived
+142nd Jump Infantry Division                                 FSMR D3  Periphery, destroyed                      survived
+                                                             FSMR D3  Periphery, destroyed                      destroyed
+29th Hussar Regiment                                         FSMR D3  Periphery, joined Rebels
+159th Hussar Regiment                                                                                           -
+                                                             FSMR D3  Periphery                 -
+54th Corps                                                   FSMR D3
+116th BattleMech Division (The Gargantua Division)           FSMR D3  Periphery                 -
+173rd BattleMech Division (The New Earth Division)           FSMR D3
+50th Royal Infantry Division (The Flame Keepers of Greece)   FSMR D3  Periphery                 -
+248th Mechanized Infantry Division                           FSMR D3
+249th Mechanized Infantry Division (The Force From Ford)     FSMR D3  Periphery                 -
+208th Jump Infantry Division
+                                                             FSMR D3  Periphery, destroyed
+90th Dragoon Regiment                                        FSMR D3
+                                                             FSMR D3  Periphery                 -
+62nd Corps                                                   FSMR D3
+202nd BattleMech Division (The Waterloo Division)            FSMR D3  Periphery                 -
+255th Royal Mechanized Infantry Division                     FSMR D3
+270th Mechanized Infantry Division (The Rhodes Rifles)       FSMR D3  Periphery, destroyed
+281st Mechanized Infantry Division                           FSMR D3
+101st Jump Infantry Division (The Screaming Eagles)          FSMR D3  Periphery                 -
+168th Jump Infantry Division                                 FSMR D3
+                                                                      Periphery                 -
+255th Light Horse Regiment (4th RCT)                         FSMR D3
+111th Dragoon Regiment (4th RCT)                             FSMR D3  Periphery                 -
+55th Royal Light Horse Regiment (4th RCT)                    FSMR D3
+247th Dragoon Regiment (4th RCT)                             FSMR D3  Periphery                 -
+                                                             FSMR D3
+70th Corps                                                            Periphery                 -
+263rd BattleMech Division (The Zollikofen Division)
+41st Infantry Division                                                Periphery                 -
+52nd Mechanized Infantry Division (The Pride of Sevastopol)
+238th Mechanized Infantry Division (The Czech Lancers)                Periphery                 -
+152nd Jump Infantry Division
+                                                                      Periphery                 -
+
+                                                                      Periphery                 -
+
+                                                                      Periphery, heavy losses   disbanded
+                                                                      Periphery, destroyed      disbanded
+                                                                      Periphery, destroyed
+                                                                      Periphery, heavy losses
+                                                                      Periphery, destroyed
+
+
+191st Royal Jump Infantry Division                         2764     2765                     2766                     2767-2779     2784
+31st Light Horse Regiment                                  FSMR D3  Periphery, heavy losses  disbanded                              Exodus
+129th Dragoon Regiment                                     FSMR D3  Periphery, destroyed                              survived
+                                                           FSMR D3  Periphery                -                                      Exodus
+                                                                                                                      destroyed     Exodus
+Capellan Confederation Military Region                                                                                survived      disbanded, elements joined FWL
+                                                                                                                      survived      joined FS
+5th Army, Army & Region HQ: Epsilon Eridani (6 BattleMech Divisions, 13 Infantry Divisions, 9 Independent Regiments)  destroyed
+                                                                                                                      destroyed     Exodus
+24th Corps                                                                                                            heavy losses  unknown
+                                                                                                                      destroyed
+83rd BattleMech Division (The Balan Division)              CCMR D1 CCMR D2                   -                        destroyed     Exodus
+                                                                                                                      survived      unknown
+150th Royal BattleMech Division (The Rigil Kentarus Division) CCMR D1 CCMR D2 -                                       destroyed     Exodus
+                                                                                                                                    Exodus
+72nd Infantry Division                                     CCMR D1 CCMR D2                   -                        destroyed     Exodus
+                                                                                                                      survived      Exodus
+175th Royal Mechanized Infantry Division (The Desert Rats) CCMR D1 CCMR D2 -                                          destroyed     joined CC20
+                                                                                                                      survived
+187th Mechanized Infantry Division (The Brandenburg Lancers) CCMR D1 CCMR D2 -                                        destroyed
+                                                                                                                      destroyed
+189th Jump Infantry Division (The New Orleans Division) CCMR D1 CCMR D2 -                                             destroyed
+                                                                                                                      destroyed
+197th Jump Infantry Division                               CCMR D1 CCMR D2                   -                        survived
+
+281st Light Horse Regiment                                 CCMR D1 CCMR D2                   -                        destroyed
+                                                                                                                      survived
+5th Hussar Regiment                                        CCMR D1 CCMR D2                   -                        destroyed
+                                                                                                                      survived
+90th Hussar Regiment                                       CCMR D1 CCMR D2                   -                        survived
+                                                                                                                      destroyed
+55th Corps                                                                                                            survived
+                                                                                                                      survived
+171st BattleMech Division (The Zhukov Division)            CCMR D1 CCMR D3                   -                        Survived
+
+189th BattleMech Division (The Marshal Ney Division)       CCMR D1 CCMR D3                   -
+
+71st Infantry Division (The Sydney Division)               CCMR D1 CCMR D3                   -
+
+197th Mechanized Infantry Division (The Florida Swamp Foxes) CCMR D1 CCMR D3 -
+
+210th Mechanized Infantry Division (The Errai Laserers)17  CCMR D1 CCMR D3                   -
+
+116th Jump Infantry Division (The Arizona Devils)          CCMR D118 CCMR D3 -
+
+235th Light Horse Regiment                                 CCMR D1 CCMR D3                   -
+
+145th Hussar Regiment                                      CCMR D1 CCMR D3                   -
+
+121st Royal Dragoon Regiment                               CCMR D1 CCMR D3                   -
+
+60th Corps
+
+201st BattleMech Division (The Errai Division)             CCMR D1 CCMR D2                   -
+
+213th BattleMech Division (The Carver Division)            CCMR D1 CCMR D3                   -
+
+64th Infantry Division (The Free South Africans)           CCMR D1 CCMR D3                   -
+
+191st Mechanized Infantry Division (The Upper Silesian Division) CCMR D1 CCMR D2 -
+
+145th Jump Infantry Division (The Pride of Berlin)         CCMR D1 CCMR D2                   -
+
+155th Jump Infantry Division                               CCMR D1 CCMR D3                   -
+
+221st Light Horse Regiment                                 CCMR D1 CCMR D2                   -
+
+146th Dragoon Regiment                                     CCMR D1 CCMR D3                   -
+
+15th Dracon Regiment19                                     CCMR D1 CCMR D2                   -
+
+6th Army, Army & District 2 HQ: Yuris (6 BattleMech Divisions, 9 Infantry Divisions)
+
+38th Corps
+
+
+                                                       2764  2765                       2766                     2767-2779                            2784
+                                                                                                                 survived                             Exodus
+89th BattleMech Division (The Cyclops Division)        CCMR D2 Periphery                -
+
+190th BattleMech Division (The Procyon Division)       CCMR D2 Periphery, destroyed
+
+23rd Infantry Division                                 CCMR D2 Periphery, destroyed
+
+19th Mechanized Infantry Division                      CCMR D2 Periphery, destroyed
+
+51st Jump Infantry Division                            CCMR D2 Periphery, destroyed
+
+63rd Corpse21
+
+231st BattleMech Division (The Fletcher Division)      CCMR D2 Periphery, destroyed
+
+249th BattleMech Division (The Agincourt Division)     CCMR D2 Periphery                -                        destroyed
+                                                                                                                 destroyed
+4th Royal Infantry Division (The Gurkha Rifles)        CCMR D2 Periphery                -
+
+85th Mechanized Infantry Division                      CCMR D2 Periphery, destroyed
+
+29th Jump Infantry Division                            CCMR D2 Periphery, destroyed
+
+57th Corps22
+
+262nd BattleMech Division (The Chief Joseph Division)  CCMR D2 Periphery, heavy losses                           disbanded, elements joined rebels23
+                                                                                                                 survived
+309th Royal BattleMech Division (The Black Charger Division) CCMR D2 Periphery -                                 survived                             Exodus
+                                                                                                                 heavy losses                         Exodus
+49th Mechanized Infantry Division (The Colony Commanders) CCMR D2 Periphery -                                    survived                             disbanded, elements joined LC
+                                                                                                                                                      Exodus
+101st Mechanized Infantry Division                     CCMR D2 Periphery                -
+
+12th Jump Infantry Division                            CCMR D2 Periphery                -
+
+7th Army, Army & District 3 HQ: Sadurni (6 BattleMech Divisions, 9 Infantry Divisions, 4 Independent Regiments)
+
+53rd Corps
+
+218th BattleMech Division (The Quentin Division)       CCMR D3 Periphery                -                        survived                             Exodus
+                                                                                                                 destroyed
+225th BattleMech Division (The Battle of Moscow Division) CCMR D3 Periphery -                                    destroyed                            disbanded
+                                                                                                                 heavy losses                         Exodus
+26th Infantry Division                                 CCMR D3 Periphery                -                        survived
+
+20th Mechanized Infantry Division                      CCMR D3 Periphery                -
+
+50th Royal Mechanized Infantry Division                CCMR D3 Periphery                -
+
+58th Corps
+
+246th Royal BattleMech Division (The Saffel Division)  CCMR D3 Periphery, destroyed
+
+250th BattleMech Division (The Stalingrad Division)    CCMR D3 Periphery                -                        survived                             Exodus, elements joined FS
+                                                                                                                                                      joined CC24
+19th Infantry Division (The Philippine Division)       CCMR D3 Periphery, destroyed
+
+81st Mechanized Infantry Division                      CCMR D3 Periphery, heavy losses disbanded
+
+4th Tau Ceti Ranger
+
+28th Jump Infantry Division                            CCMR D3 Periphery, destroyed
+
+71st Corps
+
+268th BattleMech Division (The Geronimo Division)      CCMR D3 Periphery, destroyed
+
+272nd BattleMech Division (The Custer Division)        CCMR D3 Periphery                -                        destroyed
+
+17th Infantry Division                                 CCMR D3 Periphery, destroyed                              destroyed
+                                                                                                                 survived
+2221st Mechanized Infantry Division25                  CCMR D3 Periphery                -                        survived
+
+60th Jump Infantry Division                            CCMR D3 Periphery                -                                                             Exodus
+                                                                                                                                                      Exodus
+1003rd Light Horse Regiment (5th RCT)                  CCMR D3 Periphery                -
+
+
+1010th Light Horse Regiment (5th RCT)                          2764     2765                  2766                               2767-2779     2784
+982nd Royal Striker Regiment (5th RCT)                         CCMR D3  Periphery             -                                  destroyed
+997th Striker Regiment (5th RCT)                               CCMR D3  Periphery, destroyed                                                   unknown
+                                                               CCMR D3  Periphery             -                                  -
+                                                                                                                                               Exodus, elements joined LC
+Magistracy of Canopus                                                                                                                          Exodus
+                                                                                                                                               Exodus
+17th Army (6 BattleMech Divisions, 15 Infantry Divisions, 30 Independent Regiments)
+                                                                                                                                               Exodus
+43rd Corps                                                                                                                                     unknown
+                                                                                                                                               Exodus
+219th BattleMech Division (The Bull Run Division)              Periphery destroyed                                                             Exodus
+
+255th Royal BattleMech Division (The Sherman Division)         Periphery destroyed                                                             Exodus
+                                                                                                                                               Exodus
+68th Infantry Division (The Thai Division)                     Periphery Periphery            -                                  survived      elements joined CC & rebels
+                                                                                                                                               disbanded
+2nd Mechanized Infantry Division                               Periphery destroyed                                                             joined FS
+
+16th Mechanized Infantry Division                              Periphery Periphery            -                                  survived      Exodus
+                                                                                                                                               joined FS
+279th Royal Mechanized Infantry Division (The Chara Cossacks)  Periphery Periphery            -                                  survived
+
+21st Royal Jump Infantry Division                              Periphery destroyed
+
+38th Royal CAAN Marine Regiment                                Periphery heavy losses         disbanded, elements joined rebels
+
+43rd Royal Light Horse Regiment (The Steeds of Nicholas)       Periphery Periphery            -                                  survived
+
+119th Light Horse Regiment                                     Periphery destroyed
+
+321st Hussar Regiment                                          Periphery Periphery            -                                  survived
+
+1st Dragoon Regiment                                           Periphery destroyed
+
+16th Dragoon Regiment                                          Periphery Periphery            -                                  survived
+                                                                                              disbanded                          survived
+605th Battle Regiment                                          Periphery heavy losses         -
+
+114th Heavy Assault Regiment (The Titans of Tymons)            Periphery Periphery
+
+3687th Royal Independent Aero Wing                             Periphery destroyed
+
+589th Heavy Tank Regiment                                      Periphery destroyed
+
+48th Corps
+
+260th BattleMech Division (The Little Big Horn Division)       Periphery destroyed
+
+271st BattleMech Division (The Outreach Division)              Periphery Periphery            -                                  survived
+                                                                                              -                                  destroyed
+60th Infantry Division                                         Periphery Periphery
+                                                                                              -                                  survived
+22nd Mechanized Infantry Division                              Periphery destroyed            disbanded
+                                                                                              -                                  heavy losses
+31st Royal Mechanized Infantry Division                        Periphery Periphery            -                                  survived
+
+265th Mechanized Infantry Division (The Pride of Pittsburgh)   Periphery heavy losses         -                                  survived
+                                                                                              -                                  destroyed
+38th Jump Infantry Division                                    Periphery Periphery            -                                  survived
+                                                                                              -                                  destroyed
+1894th Light Horse Regiment                                    Periphery Periphery
+
+11th Hussar Regiment                                           Periphery joined rebels
+
+106th Hussar Regiment                                          Periphery destroyed
+
+405th Royal Dragoon Regiment                                   Periphery Periphery
+
+412th Dragoon Regiment                                         Periphery Periphery
+
+8th Striker Regiment                                           Periphery Periphery
+
+599th Battle Regiment                                          Periphery Periphery
+
+
+205th Heavy Assault Regiment                                    2764       2765          2766                               2767-2779     2784
+658th Marine Infantry Regiment                                  Periphery  Periphery     -                                  survived      joined LC
+1007th Jump Infantry Regiment                                   Periphery  Periphery     -                                  survived      Exodus
+                                                                Periphery  Periphery     -                                  survived      Exodus
+18th Corps26
+279th BattleMech Division (The Bunker Hill Division)            Periphery  destroyed     -                                  destroyed     Exodus
+286th Royal BattleMech Division (The Minsk Division)            Periphery  Periphery                                                      Exodus
+55th Infantry Division                                          Periphery  Periphery     -                                  destroyed     Exodus
+93rd Mechanized Infantry Division                               Periphery  destroyed                                                      joined LC
+108th Mechanized Infantry Division                              Periphery  heavy losses  disbanded, elements joined rebels                unknown
+256th Mechanized Infantry Division (The Belgium Fusiliers)      Periphery  destroyed                                                      Exodus
+48th Jump Infantry Division                                     Periphery  heavy losses  disbanded, elements joined rebels  survived      Exodus
+                                                                Periphery  Periphery     -                                  survived
+31st Royal CAAN Marine Regiment                                 Periphery  Periphery     -                                  survived      unknown
+149th Light Horse Regiment                                      Periphery  Periphery     -
+300th Hussar Regiment                                           Periphery  destroyed                                                      disbanded
+302nd Hussar Regiment                                           Periphery  Periphery     -                                  survived
+22nd Dragoon Regiment                                           Periphery                                                                 Exodus
+                                                                Periphery  27            28                                 29            Exodus
+38th Dragoon Regiment                                           Periphery
+                                                                Periphery  Periphery     -                                  survived      joined FS
+741st Royal Striker Regiment                                    Periphery  destroyed
+125th Battle Regiment                                                      Periphery     -                                  survived
+3058th Independent Aero Wing                                               destroyed
+698th Light Tank Regiment
+
+Outworlds Alliance
+
+18th Army (6 BattleMech Divisions, 15 Infantry Divisions, 30 Independent Regiments)
+
+45th Corps
+
+287th BattleMech Division (The Tobruk Division)                 Periphery Periphery      -                                  survived
+
+292nd BattleMech Division (The Dieron Division)                 Periphery destroyed
+
+52nd Infantry Division                                          Periphery destroyed
+
+110th Mechanized Infantry Division (The Royal Irish Fusiliers)  Periphery destroyed
+
+116th Mechanized Infantry Division (The Flanders Division)      Periphery Periphery      -                                  heavy losses
+
+206th Royal Mechanized Infantry Division (The Democrats of Brazil) Periphery Periphery   -                                  destroyed
+
+208th Mechanized Infantry Division                              Periphery destroyed
+
+279th Light Horse Regiment                                      Periphery Periphery      -                                  survived
+
+128th Hussar Regiment                                           Periphery Periphery      -                                  survived
+
+150th Hussar Regiment                                           Periphery Periphery      -                                  destroyed
+
+192nd Royal Hussar Regiment                                     Periphery destroyed
+
+395th Dragoon Regiment                                          Periphery destroyed
+
+396th Dragoon Regiment                                          Periphery -              -                                  -
+
+199th Striker Regiment                                          Periphery destroyed
+
+
+587th Battle Regiment                                                2764       2765          2766       2767-2779     2784
+247th Heavy Assault Regiment                                         Periphery  Periphery     -          destroyed
+125th Independent Aero Wing                                          Periphery  heavy losses  disbanded                disbanded, elements joined FWL
+                                                                     Periphery  destroyed                heavy losses  Exodus
+64th Corps                                                                                    disbanded                Exodus
+298th BattleMech Division (The Battle of Thorin Division)            Periphery  heavy losses             survived      unknown
+311th BattleMech Division (The Red Plains Division)                  Periphery  destroyed     -          destroyed     joined FWL
+209th Mechanized Infantry Division                                   Periphery  Periphery                survived
+217th Mechanized Infantry Division (The Altair Division)             Periphery  destroyed     -          destroyed     unknown
+226th Royal Mechanized Infantry Division (The Wild Ones From Yorii)  Periphery  Periphery     -          -             Exodus
+252nd Mechanized Infantry Division                                   Periphery  Periphery     -                        disbanded
+61st Royal Jump Infantry Division                                    Periphery  Periphery     -          survived      Exodus
+                                                                     Periphery  Periphery     -          destroyed     disbanded
+27th Royal CAAN Marine Regiment (The Guadalcanal Regiment)           Periphery  -                        destroyed     Exodus, elements joined CC
+167th Light Horse Regiment                                           Periphery  destroyed     -          -             Exodus
+178th Light Horse Regiment (The Stone Throwers)                      Periphery  Periphery     -          survived      joined LC
+288th Hussar Regiment                                                Periphery  Periphery     -                        disbanded
+45th Dragoon Regiment                                                Periphery  Periphery     -          heavy losses  joined CC
+68th Dragoon Regiment                                                Periphery  -             -                        Exodus
+238th Striker Regiment                                               Periphery  Periphery     disbanded  survived      unknown
+512th Striker Regiment                                               Periphery  heavy losses  -                        joined DC
+201st Battle Regiment                                                Periphery  Periphery                heavy losses  unknown
+125th Royal Hover Armour Regiment                                                             -                        joined DC
+                                                                     Periphery  Periphery     disbanded  survived
+68th Corps                                                           Periphery  heavy losses  -
+315th BattleMech Division (The Yorii Division)                       Periphery  Periphery                survived
+318th BattleMech Division (The Swamp Fox Division)                   Periphery  destroyed     -          survived
+48th Infantry Division (The Black Watch Division)                    Periphery  Periphery
+135th Mechanized Infantry Division                                   Periphery  destroyed     -          heavy losses
+147th Mechanized Infantry Division                                   Periphery  Periphery     -          -
+149th Mechanized Infantry Division                                   Periphery  Periphery                survived
+157th Royal Mechanized Infantry Division                             Periphery  destroyed     -          survived
+                                                                     Periphery  Periphery     -          survived
+199th Light Horse Regiment                                           Periphery  -             -
+200th Royal Light Horse Regiment                                     Periphery  Periphery     -          survived
+205th Light Horse Regiment                                           Periphery  Periphery     -          survived
+258th Hussar Regiment                                                Periphery  Periphery
+74th Royal Dragoon Regiment (The Dogs of Dogarish)                   Periphery  destroyed     -
+89th Dragoon Regiment                                                Periphery  Periphery     -
+361st Dragoon Regiment                                               Periphery  Periphery
+228th Striker Regiment
+231st Striker Regiment
+963rd Independent Aero Wing
+
+
+                                                           2764  2765                2766                               2767-2779     2784
+
+Taurian Concordat                                                                                                                     Exodus
+
+19th Army (6 BattleMech Divisions, 15 Infantry Divisions, 30 Independent Regiments)                                                   Exodus
+                                                                                                                                      unknown
+46th Corps
+                                                                                                                                      unknown
+321st BattleMech Division (The Andrew Jackson Division)    Periphery Periphery       -                                  destroyed     Exodus
+                                                                                     -                                  survived
+328th BattleMech Division (The Lion-Hearted Division)      Periphery Periphery       disbanded, elements joined rebels                unknown
+                                                                                     disbanded, elements joined rebels  destroyed     Exodus
+36th Infantry Division                                     Periphery heavy losses    -                                  destroyed
+                                                                                     -                                  survived      joined DC31
+161st Mechanized Infantry Division                         Periphery heavy losses    -                                  destroyed     unknown
+                                                                                     -                                                unknown
+162nd Mechanized Infantry Division (The Soldiers of Troy)  Periphery Periphery                                                        disbanded
+                                                                                                                                      unknown
+62nd Jump Infantry Division                                Periphery Periphery                                                        Exodus
+
+65th Jump Infantry Division (The Tornadoes)                Periphery Periphery
+
+216th Light Horse Regiment                                 Periphery Periphery
+
+218th Royal Light Horse Regiment                           Periphery destroyed
+
+242nd Hussar Regiment                                      Periphery -               -                                  -
+
+94th Dragoon Regiment                                      Periphery destroyed
+
+105th Dragoon Regiment                                     Periphery Periphery       -                                  destroyed
+
+126th Dragoon Regiment                                     Periphery destroyed
+
+509th Battle Regiment                                      Periphery -               -                                  -
+
+265th Heavy Assault Regiment                               Periphery destroyed
+
+309th Heavy Assault Regiment                               Periphery Periphery       -                                  survived
+
+568th Grunt Infantry Regiment30                            Periphery Periphery       -                                  destroyed
+
+56th Corps
+
+329th BattleMech Division (The Asta Division)              Periphery destroyed
+
+359th BattleMech Division (The Montgomery Division)        Periphery -               -                                  -
+                                                                                     -                                  survived
+35th Infantry Division                                     Periphery Periphery
+                                                                                     disbanded
+176th Mechanized Infantry Division                         Periphery destroyed
+
+251st Royal Mechanized Infantry Division                   Periphery heavy losses
+
+95th Royal Jump Infantry Division                          Periphery destroyed
+
+129th Jump Infantry Division (The Jumpers of Mars)         Periphery destroyed
+
+267th Light Horse Regiment                                 Periphery destroyed
+
+208th Hussar Regiment                                      Periphery Periphery       -                                  survived
+
+211th Hussar Regiment                                      Periphery -               -                                  -
+
+349th Dragoon Regiment                                     Periphery Periphery       -                                  survived
+
+351st Dragoon Regiment                                     Periphery destroyed
+
+359th Dragoon Regiment                                     Periphery Periphery       -                                  heavy losses
+
+1st French Regiment32                                      Periphery Periphery       -                                  destroyed
+
+13th Royal French Demi Brigade                             Periphery Periphery       -                                  survived
+
+605th Independent Aero Wing                                Periphery destroyed
+
+105th Wheeled Armor Regiment                               Periphery Periphery       -                                  survived
+
+
+                                                                2764       2765          2766       2767-2779     2784
+                                                                                                                  disbanded, elements joined LC
+65th Corps                                                      Periphery  destroyed     -          heavy losses  unknown
+364th BattleMech Division (The Zulu Division)                   Periphery  Periphery     -          -
+368th BattleMech Division (The Apache Division)                 Periphery  -             -                        Exodus
+31st Infantry Division                                          Periphery  destroyed     -          destroyed
+33rd Infantry Division                                          Periphery  Periphery     disbanded  destroyed     Exodus
+177th Mechanized Infantry Division                              Periphery  Periphery     -                        disbanded
+156th Jump Infantry Division (The Moscow Blizzard)              Periphery  heavy losses  -          destroyed     Exodus
+192nd Jump Infantry Division (The Angels of Orleans)            Periphery  Periphery                survived
+                                                                Periphery  Periphery     -
+241st Hussar Regiment                                           Periphery  destroyed     -          survived
+131st Dragoon Regiment                                          Periphery  destroyed     -          heavy losses
+141st Dragoon Regiment                                          Periphery  destroyed     -          destroyed
+206th Dragoon Regiment                                          Periphery  Periphery                survived
+239th Dragoon Regiment                                          Periphery  Periphery     disbanded
+261st Dragoon Regiment                                          Periphery  Periphery
+267th Dragoon Regiment                                          Periphery  Periphery     -
+331st Battle Regiment                                           Periphery  destroyed     -
+458th Battle Regiment                                                                    -
+477th Battle Regiment                                                                    -
+                                                                                         -
+Rim Worlds Republic(Originally)                                                          -
+                                                                                         -
+20th Army (7 BattleMech Divisions, 1433 Infantry Divisions, 30 Independent Regiments)    -
+                                                                                         disbanded
+47th Corps                                                                               -
+
+370th BattleMech Division (The Bonnie Prince Charlie Division)  Periphery heavy losses
+
+376th BattleMech Division (The Giap Division)                   Periphery destroyed
+
+22nd Royal Infantry Division                                    Periphery destroyed
+
+179th Mechanized Infantry Division                              Periphery destroyed
+
+183rd Royal Mechanized Infantry Division                        Periphery Periphery                 survived      Exodus
+                                                                                                                  disbanded, elements joined DC & FS
+245th Mechanized Infantry Division (The Latvian Rifles)         Periphery destroyed                 heavy losses
+                                                                                                    destroyed     unknown
+200th Jump Infantry Division                                    Periphery Periphery                 destroyed
+                                                                                                    destroyed     Exodus
+235th Royal Hussar Regiment                                     Periphery Periphery                 -             Exodus
+
+151st Royal Dragoon Regiment                                    Periphery Periphery                 destroyed
+
+179th Dragoon Regiment                                          Periphery Periphery                 survived
+
+277th Dragoon Regiment                                          Periphery -                         survived
+
+279th Dragoon Regiment                                          Periphery destroyed
+
+280th Dragoon Regiment                                          Periphery Periphery
+
+296th Dragoon Regiment                                          Periphery destroyed
+
+315th Dragoon Regiment                                          Periphery Periphery
+
+335th Royal Dragoon Regiment                                    Periphery heavy losses
+
+345th Dragoon Regiment                                          Periphery Periphery
+
+
+                                                                   2764       2765           2766                               2767-2779     2784
+                                                                                                                                              Exodus
+59th Corps                                                         Periphery  Periphery      -                                  survived
+382nd BattleMech Division (The Westmoreland Division)              Periphery  destroyed                                                       disbanded, elements joined CC
+406th BattleMech Division (The Grand Rift Division)                Periphery  Periphery      -                                  destroyed     Exodus
+199th Mechanized Infantry Division                                 Periphery  heavy losses   disbanded, elements joined rebels                Exodus
+200th Mechanized Infantry Division                                 Periphery  Periphery      -                                  heavy losses
+202nd Mechanized Infantry Division (The Pride of Cuba)             Periphery  Periphery      -                                  survived      Exodus
+237th Mechanized Infantry Division                                 Periphery  Periphery      -                                  survived      disbanded
+206th Jump Infantry Division (Death From Above)                    Periphery  Periphery      -                                  destroyed
+                                                                   Periphery  destroyed                                                       disbanded, elements joined DC & LC
+213th Dragoon Regiment                                             Periphery  Periphery      -                                  destroyed
+218th Dragoon Regiment                                             Periphery  Periphery                                                       Exodus
+229th Royal Dragoon Regiment                                       Periphery  Periphery      -                                  survived      joined FS
+300th Dragoon Regiment                                             Periphery  Periphery                                                       Exodus
+308th Dragoon Regiment                                             Periphery  Periphery      -                                  destroyed     disbanded
+235th Striker Regiment                                             Periphery  destroyed
+287th Royal Battle Regiment                                        Periphery  Periphery      -                                  heavy losses
+298th Battle Regiment                                              Periphery  destroyed
+325th Royal Heavy Assault Regiment                                                           -                                  destroyed
+2555th Royal Jump Infantry Regiment
+                                                                                             -                                  destroyed
+67th Corps
+416th BattleMech Division (The Association Division)               Periphery  destroyed      -                                  destroyed
+423rd Royal BattleMech Division (The Enterprise Division)          Periphery  Periphery      disbanded, elements joined rebels  heavy losses
+428th BattleMech Division (The Concordance Division)               Periphery  heavy losses   -
+18th Infantry Division                                             Periphery  Periphery
+227th Mechanized Infantry Division                                 Periphery  destroyed      -                                  destroyed
+233rd Mechanized Infantry Division (The King of Denmark Division)  Periphery  Periphery
+211th Jump Infantry Division (The Troopers from Lipton)            Periphery  destroyed      -                                  destroyed
+                                                                   Periphery  destroyed
+26th Royal CAAN Marine Regiment (The Ducks of Recba)               Periphery  Periphery      -                                  destroyed
+228th Light Horse Regiment                                         Periphery  Periphery
+232nd Light Horse Regiment                                         Periphery  Periphery      -                                  survived
+218th Hussar Regiment                                              Periphery  destroyed
+223rd Hussar Regiment                                              Periphery  joined rebels  -                                  survived
+192nd Dragoon Regiment                                             Periphery  Periphery
+199th Dragoon Regiment                                             Periphery  Periphery      -                                  survived
+200th Dragoon Regiment                                             Periphery  Periphery
+205th Dragoon Regiment                                             Periphery  Periphery      -                                  destroyed
+259th Battle Regiment
+                                                                                             -                                  heavy losses
+
+
+1 Mentioned in House Steiner p.43.
+2 Mentioned in House Kurita p.52.
+3 There are two 18th Corps, one in the 9th Army & one in the 17th Army.
+4 Mentioned in House Kurita p.52.
+5 All armies in the outer districts move into the periphery except this unit?
+6 Mentioned in House Kurita p.52.
+7 It is unclear in which column entry should be but 2784 seems more plausible.
+8 It is unclear in which column entry should be.
+9 Mentioned in House Kurita p.54.
+10 Their fate is described in "The Periphery"(2nd Edition) p.91.
+11 Seems to be disbanded because of the Periphery fighting, should it be listed under the 2766 column like the other disbanded units?
+12 Seems to be disbanded because of the Periphery fighting, should it be listed under the 2766 column like the other disbanded units?
+13 Mentioned in House Steiner p.73 as part of later so-called 12th Star Guards but the regiment was destroyed in the Terran campaign.
+14 There are two 210th Mechanized Infantry Divisions, one in the 32nd Corps & one in the 55th Corps were that one has a nickname.
+15 Deserted to FS in September 2783.
+16 Decided to leave the Periphery in 2767 and head for their home Epsilon Indi over which they were destroyed later by SDS.
+17 There are two 210th Mechanized Infantry Divisions, one in the 32nd Corps & one in the 55th Corps were that one has a nickname.
+18 Changed DDMR D1 to CCMR D1, obvious typo as there is no DD used & army lies in CC.
+19 Unknown regiment type, but is mentioned in the SL sourcebook and the House Liao sourcebook(p.45).
+20 Mentioned in House Liao p.45.
+21 Sorting seems strange, should it be 57th and then 63rd?
+22 Sorting seems strange, should it be 57th and then 63rd?
+23 Seems to be disbanded because of the Periphery fighting, should it be listed under the 2766 column like the other disbanded units?
+24 Mentioned in House Liao p.45.
+25 Number seems much to high, could it be 221st?
+26 There are two 18th Corps, one in the 9th Army & one in the 17th Army.
+27 No entry not even an -, something missing?
+28 No entry not even an -, something missing?
+29 No entry not even an -, something missing?
+30 Unknown regiment typ, could it be a typo?
+31 Mentioned in House Marik p.97.
+32 Regiment type missing, but is mentioned in this form in the SL sourcebook.
+33 SL sourcebook states 15 ID but there are only 14 listed.
+
+�2009 WizKids, Inc. All Rights Reserved. Classic BattleTech, BattleTech, BattleMech, 'Mech, and WK Games are registered trademarks and/or trademarks of WizKids, Inc. in the United States and/or other countries.Catalyst Game
+
+Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Productions, LLC.

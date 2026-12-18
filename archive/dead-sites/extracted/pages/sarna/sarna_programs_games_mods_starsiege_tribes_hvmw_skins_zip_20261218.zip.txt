@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/starsiege_tribes/hvmw-skins.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_starsiege_tribes_hvmw_skins_zip_20261218.zip
+TITLE: hvmw-skins.zip
+
+ZIP archive with 3 entries:
+  Mech_Template.vol (328251 bytes)
+  Mech_Vagoroth.vol (496114 bytes)
+  Mech_Visitors.vol (493314 bytes)

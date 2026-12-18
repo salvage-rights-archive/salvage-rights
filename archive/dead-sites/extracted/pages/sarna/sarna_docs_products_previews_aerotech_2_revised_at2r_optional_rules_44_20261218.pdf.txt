@@ -1,0 +1,256 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/aerotech_2_revised/at2r_optional_rules_44-47.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_aerotech_2_revised_at2r_optional_rules_44_20261218.pdf
+TITLE: at2r_optional_rules_44-47.pdf
+
+AEROTECH 2 : REVISED
+
+OPTIONAL RULES
+
+      This section provides rules for resolving situations not           OBLIQUE VECTORS
+covered by the basic rules for AeroTech 2, Revised (AT2).
+Players should review the optional rules and agree on those to           If both vectors marked with arrows are active, subtract an
+be included in their game before beginning play.                         equal amount from both and add that amount to vector X.
+
+ADVANCED AA                                                          ADVANCED MOVEMENT
+
+     The core AT2 rules utilize the Movement Phase/Combat                 The basic AT2 rules represent a simplification of the
+Phase breakdown common to BattleTech games. However,                 mechanics governing movement in space. The advanced move-
+when looking at the interaction of aerial and ground units this      ment rules simulate a more realistic version of movement in
+allows AT2 units to minimize the effect of return fire as range      space, where a unit's heading (direction of movement) may
+is determined based on the target aircraft's end position            differ from the unit's facing (the direction in which the nose of
+rather than its closest approach to the AA unit.                     the unit is pointing). For example, in the advanced movement
+                                                                     rules a unit may not decelerate; it must alter its speed and
+      To more closely represent real-world AA, players may           direction by changing facing and applying thrust in a direction
+choose to allow the horizontal range at which the AA engage-         that counters its current movement. These rules accommo-
+ment takes place to be based on the closest approach the aer-        date a unit flying sideways or even backward, though tracking
+ial unit makes to the ground unit (or to hex 0909 if the aerial      such maneuvers requires extra recordkeeping.
+unit simply passes over the ground map hex). Modify the effec-
+tive range to the target according to the standard altitude                In the advanced movement system, facing changes do not
+range rules (i.e. +2 hexes per altitude level). When using this      affect a unit's heading. A unit's facing affects firing arcs
+rule, apply a to-hit modifier to the AA attack equal to the          according to the standard rules and determines the vector to
+velocity of the target.                                              which thrust is applied. Units can change their facing by one
+                                                                     hexside by spending 1 Thrust Point. A unit can change facing
+     For example, a fighter passes within 5 hexes (at alti-          as long as it has Thrust Points available.
+     tude at Level 3 and Velocity of 5) of a ground unit
+     that wishes to engage it but ends its movement 15                     A unit's heading and velocity are determined by a system
+     hexes away. In the standard rules, the attack would             of vectors. There are six vectors, which correspond to the six
+     be made at range 21 (15 ground hexes + 2 hexes per              sides of each hex, labeled A-F. The A side of each hex is
+     altitude level) but suffers no to-hit modifiers for the         always toward the top of the map, regardless of a unit's fac-
+     fighter's speed. Using the advanced AA rules, the               ing. A vector is active if thrust is applied while the unit is fac-
+     ground unit can engage the fighter at is closest hori-          ing that hexside. A vector is inactive if the unit spends no
+     zontal point--5 hexes for a total range of 11 hexes             thrust to move through that hexside.
+     including altitude modifications--but if it does so the
+     attack suffers as +5 to-hit penalty for the fighter's                 To use this system, each time a unit spends thrust, record
+     speed (equal to its velocity).                                  that number on the record sheet in the appropriate vector (the
+                                                                     vector of the unit's facing). Next, determine the effect of
+    OPPOSING VECTORS                                                 spending Thrust by consolidating the active vectors.
+
+    If both vectors marked with arrows are active, subtract an             First, consolidate any active opposing vectors (see
+    equal amount from both until only one of them is active.         Opposing Vectors diagram, at left, by subtracting the lowest
+                                                                     thrust value from both vectors, reducing one vector to 0.
+
+                                                                 44
+
+
+OPTIONAL RULES
+
+      Next, consolidate the oblique vectors (see                        amount subtracted from each (1) is added to the vec-
+Oblique Vectors diagram, p. 44). Oblique vectors are                    tor in between, in this case C, increasing it to 4.
+pairs of vectors that are both adjacent to the same                     Because there are no more active opposing or oblique
+hexside (i.e., F and B; A and C; B and D and so on).                    vectors, and there are only two active vectors, the
+When any pair of oblique vectors is active, subtract                    fighter's final vectors are now known (Figure 3).
+the lowest of the two Thrust values from both vec-
+tors (reducing one vector to 0), and add the same                             After spending 5 Thrust Points on movement as
+value to the Thrust value of the vector in between.                     described above, the fighter's final position and
+For example, if a unit had an A vector of 4 and an C                    facing would be as shown in Hex C. Note that there is
+vector of 2, you would subtract 2 from both values.                     no chance of the fighter colliding with the asteroid
+The C vector would become 0 and thus inactive; the                      in Hex E.
+A vector would be reduced to 2, and the B vector
+between them would be increased by 2.                              ADVANCED INITIATIVE
+
+      After consolidating all vectors, a unit should have                The Advanced Initiative rules determine Initiative on a
+no more than two active vectors. A unit with more                  unit-by-unit basis using a modified Control Roll (all applicable
+than two active vectors must be consolidated again.                modifiers to a Controll Roll apply). This system takes longer
+                                                                   than rolling Initiative for each opponent, but it gives better-
+      After the player has spent the Thrust planned                quality crews an advantage. The unit with the lowest Initiative
+for the current movement and the active vectors                    moves first, followed by the unit with the second lowest, and
+have been consolidated to one or two, the unit com-                progressing to the highest Initiative. For ties, units with the
+pletes its movement by moving the number of hexes                  lowest MoS move first. If both units possess the same MoS,
+and direction indicated by each vector. The unit is                re-roll the Control Roll. This system eliminates the use of
+actually assumed to move in a straight line: if the                movement subphases.
+exact path needs to be determined (for example, to
+decide whether a collision occurred), lay a straight                          John's fighter pilot has a Piloting Skill of 4. He
+edge between the center of the origin and destina-                      rolls 2D6 with a result of 6--a MoS of 2. Adding the
+tion hexes. If the path passes directly between two                     fighter modifier of +3, the fighter has an Initiative of
+hexes, the controlling player chooses which hex the
+unit moves through.
+
+           The Advanced Movement diagram
+     shows the advanced movement system in action. The
+     small arrow in the fighter's hex indicates facing, and
+     the small numbers surrounding its hex show the fight-
+     er's vectors.
+
+           A fighter begins the turn in Hex A with a Velocity
+     of 5 in vector D and a Velocity of 3 in vector C. If the
+     player spent no Thrust at all, his unit would move to
+     the position and facing shown in Hex B by moving 5
+     hexes aft and 3 hexes aft-right. The fighter would not
+     check for a collision with either of the asteroids; the
+     actual path of movement is shown by the dotted line.
+
+           Rather than leaving the fighter's movement as is,
+     the player spends 3 Thrust Points at its current fac-
+     ing, increasing vector A from 0 to 3. He then spends 1
+     Thrust to change facing one hexside to the right, and
+     spends 1 Thrust increasing vector B to 1 (Figure 1).
+
+           After the thrust expenditure, the vectors are con-
+     solidated. First, opposing vectors are consolidated. In
+     this case, there is one pair of opposing active vectors:
+     A and D. The lesser of the two, A, is reduced by 3 to
+     0, and the opposing vector is reduced by 3 to 2
+     (Figure 2).
+
+           Next, the player checks for oblique vectors. There
+     is one pair, D and B. The lesser of the two, B, is
+     reduced by 1 to 0, and D is reduced by 1 to 1. The
+
+                                                               45
+
+
+                                   OPTIONAL RULES
+
+5. Simon's DropShip crew also has a Piloting Skill of                         Capital missiles cannot be destroyed by point-defense fire
+4. His 2D6 roll results in a 9, a MoS of 5. For a                       but suffer a +1 to-hit penalty for each point of armor damage
+DropShip, the modifier is 0. The two units tie.                         they sustain from passing through a defended hex.
+However, because the fighter's MoS was lower than
+the MoS of the DropShip, John must move first.                                     John controls a Dante-class WarShip. He switch-
+                                                                             es the appropriate systems into "point defense
+      ADVANCED                                                               mode" in the End Phase of the current turn. In the fol-
+INITIATIVE TABLE                                                             lowing turn, a 50-point LRM attack is aimed at the
+                                                                             frigate. Before the attacker makes his to-hit roll, John
+Initiative = Control Roll MoS/MoF                                            declares that he will use the point-defense weapons.
+              + Class Modifier                                               The LRM attack passes through the front hex of the
+                                                                             WarShip, which contains a 30-point point-defense
+Class Modifiers                                                              bay. The point-defense bay reduces the LRM attack
+                                                                             by (30 � 2) 15 points.
+Fighter          +3
+                                                                        AMMUNITION EXPENDITURE
+Small Craft +0
+                                                                              All units carry a limited amount of ammunition for their
+DropShip         +0                                                     ballistic and missile weapons. The AT2 rules ignore ammuni-
+                                                                        tion restrictions in favor of ease of play. If the game is on a rel-
+WarShip          -3                                                     atively small scale or is part of an ongoing campaign where
+                                                                        ammunition must be carefully conserved, players may choose
+JumpShip         -5                                                     to track ammunition expenditure.
+
+Station          -5                                                           The standard ammunition load (available shots) for an
+                                                                        ammunition weapon is listed in the unit's description. Note
+ADVANCED POINT                                                          that, as in Classic BattleTech, a single "shot" represents the
+DEFENSE WEAPONS                                                         single use of the weapon, not a single shell or missile. For
+                                                                        example, a ton of LRM-20 ammunition contains six shots--
+      Many large vessels, such as DropShips and larger ships,           120 individual missiles.
+carry weapons that are too small to use offensively against
+other ships. Weapons such as machine guns, anti-missile sys-                  When a player fires a weapon that requires ammunition,
+tems, flamers, and small lasers can, however, function in "point        he should place a tally mark next to the ammunition line for
+defense mode" to target incoming enemy missiles (but not                that weapon. When the ammo bay is empty, the weapon can-
+autocannon or Gauss rifle shells; they travel too quickly for tar-      not be fired for the remainder of the game.
+geting computers to track). Weapons capable of functioning in
+this way are labeled as Point Defense or AMS in the Class col-                Ultra AC: Ultra AC weapons use two shots of ammunition
+umn of the Weapon and Equipment Tables, p. 73. Weapons can              every time they are fired. If only one shot remains for an Ultra
+only be switched into or out of point defense mode in the End           AC, it is treated as though it were out of ammo. Players using
+Phase and cannot be fired normally while in this mode.                  the optional Individual Weapons rules (see p. 52) may opt to
+                                                                        fire an Ultra AC at less than its maximum rate with commen-
+      A weapon in point defense mode has a range of 1 hex.              surate reductions in the ammo consumed.
+The weapon defends the hex containing the point defense
+weapon and one hex in its firing arc. Reduce the effect of                    Rotary AC: By default, Rotary Autocannons (RACs) use 6
+enemy missile attacks (SRM, MRM, LRM, ATM, and Rocket                   shots of ammunition every time they fire. If less than 6 shots
+Launchers) aimed at or passing through defended hexes by an             remains for a RAC, it is treated as though it were out of
+amount equal to half the point-defense weapon's Attack Value.           ammo. Players using the optional Individual Weapons rules
+If a missile attack passes along the line between two arcs,             (see p. 52) may opt to fire a RAC at less than its maximum
+the defending player may choose to use the point-defense                rate with commensurate reductions in the ammo consumed.
+weapons in one or both arcs.
+                                                                              AMS: Each firing of an AMS uses half a ton of ammuni-
+      Point defense bays can only be used once each turn. The           tion. If an AMS has less than half a ton of ammunition avail-
+player must declare that he will use point-defense weapons              able it is treated as though it were out of ammo.
+before the to-hit roll is made for the missile attack. AMS bays
+may be used against every attack that passes through the                      Single-Shot: One-shot (OS) weapons may be fired once after
+hexes it defends (i.e. they may fire multiple times per turn),          which they are considered out of ammo and may not be used.
+expending ammunition for each missile they engage. Each use
+of an AMS system generates heat, and the AMS system may                 AMMO CRITICALS
+not fire if doing so would cause the vessel's heat to exceed its              Players may wish to add ammunition explosions to their
+dissipation capacity.
+                                                                        games. In such cases, roll 2D6 whenever a Weapons critical
+                                                                        occurs on an ammunition-fed weapon to determine whether the
+                                                                        damage is to the ammunition rather than the weapon itself.
+
+                                                                    46
+
+
+OPTIONAL RULES
+
+On a result of 10 or greater, the ammunition suffers damage;          inflicts 120 points of normal damage (the number of missiles
+otherwise the weapon is destroyed. If the ammunition is explo-        it contains), while five tons of AC/5 ammo cause 500 points
+sive (i.e. any other than Gauss ammo), an ammunition critical         of normal damage (5 points per shot, 20 shots per ton). Break
+causes damage equal to the weapon's damage value multiplied           this damage into 20-point groups and apply it to the nose arc
+by the number of rounds remaining of that ammunition associ-          of the vessel, rolling 2D6 to determine the specific location
+ated with that weapon/bay. Apply this damage in a single              according to the normal damage rules. Each location damaged
+block to the same facing as the weapon (i.e. if the critical was      by the ammo explosion has a chance of critical damage (rolled
+to a Nose/Weapon facing, the damage is to the nose armor              normally) over and above any chance for exceeding Damage
+while Right Side/Weapon damage results in damage to the               Thresholds, i.e. if the hit-location roll is 6 (Nose/FCS), there is
+right side). Fighters equipped with CASE suffer damage equal          automatically a chance of critical damage to the FCS even if
+to a single attack rather than the full ammunition associated         the Damage Threshold is not exceeded and two chances of
+with the weapon.                                                      critical damage if the Damage Threshold is also exceeded.
+
+     As per standard Classic BattleTech rules, players may                  Re-arming that takes place outside of combat automati-
+wish Gauss rifles to explode and cause damage when they               cally succeeds and has no chance of an accident occurring.
+sustain damage. In such cases, when a gauss weapon critical           However, in such cases it takes 10 minutes to load each ton
+occurs, the location also suffers the effects of an ammunition        of ammo.
+explosion (20 points for a standard Gauss rifle, 16 for a Light
+Gauss Rifle and 25 points for a Heavy Gauss Rifle). Naval             ASTEROIDS
+Gauss weapons do not explode if they suffer critical damage.
+                                                                            Some battles take place in or near asteroid fields. These
+           For example, if an LRM 20 with 1 ton of unused             large rocks, massing hundreds or even thousands of tons, can
+     ammo suffers an ammo critical hit, it would suffer               be a boon or a curse in space combat. Most DropShips and
+     120 points of damage (20 x 6 shots/ton). If the dam-             JumpShips carry a series of small guns (usually lasers or
+     aged unit was a fighter whose ammo was protected                 PPCs) used to destroy small pieces of debris. However, all
+     by CASE, it would suffer only 20 points of damage                units must steer around any large obstacles. Before beginning
+     (i.e. the damage of a single attack).                            the game, players should agree on what constitutes a large
+                                                                      obstacle.
+RE-ARMING
+      Most combat units carry additional stores of ammunition               To add an asteroid field to the game, place asteroid coun-
+                                                                      ters on the map before play begins. Players should agree on a
+for their weapons and for the small craft they transport. Re-         system for placing the asteroid counters and determine the
+arming during combat is a difficult and dangerous procedure           number of counters to be placed, if that number is not specified
+but one which many crews and pilots must carry out to prevail.        in the scenario set-up rules. For purposes of determining the
+DropShips, JumpShips, WarShips, and space stations may re-            amount of damage an asteroid can withstand (see below), each
+arm from ammunition stored in their cargo bays. Fighters may          asteroid should be designated as small, medium, or large.
+re-arm by landing on a friendly carrier (DropShip with
+fighter/small craft bays; see Launching/Recovering Small                    The asteroids may be stationary or mobile. Mobile aster-
+Craft, p. 54) that has appropriate ammo stores. Re-arming a           oids may all move in the same direction at the same velocity,
+unit uses the same rules, irrespective of unit type.                  or each asteroid can move at a unique heading and velocity.
+                                                                      To give each asteroid a unique movement, roll 1D6 for velocity
+      Any number of tons of ammunition may be reloaded in a           and 1D6 for direction using the Dive-Bombing Scatter Diagram
+single turn. However, the more types of ammunition being              (see p. 37). If an asteroid moves off the map edge or enters a
+moved and the more tons of each type, the greater the chance          space-atmosphere interface hex, it is removed from play. If the
+of a delay or mishap. Roll 2D6 for each ammunition type being         players want to keep the map crowded with asteroids, each
+moved (SRM, LRM, AC, RAC, NAC, and so on), adding 1 to the            one that moves off the map can be replaced by a new asteroid
+result for every ton of that type of ammunition being moved. On       that enters the map from the opposite map edge in the follow-
+a result of 1 through 7, the reloading is successful and that         ing turn.
+ammunition is available to the weapon (assuming there was
+sufficient space in the weapon's magazine--for example, a                   A unit may fly through or end its movement in a hex occu-
+fighter designed to carry 2 tons of LRM ammo can't be "re-            pied by an asteroid, but it risks colliding with the asteroid.
+armed" with ammo that would increase the amount carried               When a unit enters an asteroid hex or an asteroid enters the
+over 2 tons). On a result of 8 through 11, the reloading attempt      same hex as a unit, make a Control Roll against a target num-
+fails but the ammo remains available for future re-loading            ber equal to Piloting Skill +2, modified for critical damage or
+events. On a die result of 12 or greater, an accident occurs and      thrust. A successful roll means the unit and asteroid miss
+the ammunition being moved explodes, damaging the unit.               each other.
+
+      The amount of damage caused depends on the type and                   On a failed roll, the unit and the asteroid collide. The unit
+quantity of ammunition being moved; a ton of LRM ammo                 sustains a number of points of capital-scale damage equal to
+                                                                      1D6 x MoF. Regardless of whether the unit moved into the
+                                                                      asteroid hex or the asteroid moved into the unit's hex, the
+
+                                                                  47

@@ -1,0 +1,92 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/pdf/companion_charactersheet_front.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_pdf_companion_charactersheet_front_pdf_20261218.pdf
+TITLE: companion_charactersheet_front.pdf
+
+Name                                                                                                                                                    TM
+Affiliation
+Age                Height                Weight   Character Record Sheet
+
+ATTRIBUTES                               COMBAT INFORMATION                                                 HIT LOCATION DIAGRAM
+                                         Armor                                                                Fill in Armor Type (A, B, C, D)
+                                  Value                                                                         and Wounds per Location
+
+         Strength                        Type A:           AV (M/B/E/X)                                                              20
+             Body                                                                                                                   Head
+                                         Type B:           AV (M/B/E/X)
+        Dexterity                        Type C:           AV (M/B/E/X)
+        Reflexes
+    Intelligence                         Type D:           AV (M/B/E/X)
+      Willpower
+       Charisma                          IR:      ECM:     CAMO:                                            14-15      9-11                    7-8
+                                                                                                            R. Arm    Chest                   L. Arm
+             Edge
+Social Standing                          Fatigue                                                                       12-13
+                                                                                                                     Abdomen
+                                                      Fatigue WIL
+
+                                          +1 TN per Fatigue> WIL
+
+                                                                        Unconscious if Fatigue > (2 x WIL)
+
+Initiative (2D10+RFL)                    Wounds                                                                      17-18    4-5
+                                                                                                                     R. Leg  L. Leg
+                                         Grazing Wounds (WV 1):
+                                         Minor Wounds (WV 2):                                                  16                       6
+                                         Serious Wounds (WV 4):                                             R. Hand                  L. Hand
+                                         Critical Wounds (WV 8):
+MOVEMENT                                 Deadly Wounds (WV 16):                      +1 TN ea.                19                       3
+                                         Total Wound Value of all Wounds:            +2 TN ea.              R. Foot                  L. Foot
+Walking                                  * If total Wound Value > (BOD+WIL), Dying   +3 TN ea.
+                                                                                     Knockout
+(RFL+STR)                                                                           *
+
+Run/Evade/Disengage                                                                                         Hit Location roll of 2 = Critical Hit AV-1
+
+(RFL+STR+Running Skill Bonus+10)         WEAPONS
+                                           Name
+Sprint
+
+(Run Meters x 2)
+
+                                                           AP�Dmg Type              Range                            Shots Notes
+
+BASE COMBAT                              Ammo/Power Packs
+TARGET NUMBERS
+Standing/Walking
+
+(INT or RFL, higher ATT)
+
+Run/Evade/Sprinting/Disengage
+
+(INT+RFL)
+
+Suprised
+
+(INT or RLF, lower ATT)
+
+BATTLE ARMOR
+
+Type
+
+Armor Value
+
+Coverage
+
+Melee AP                                 TRAITS
+
+Target Size Modifier
+
+Modified Movement
+
+Walking      Running       Sprinting
+                           Reflexes
+Jump         Misc
+
+Modified Attributes
+
+Strength     Dexterity
+
+       EXPERIENCE POINTS:
+
+Permission given to photocopy. �2003 WizKids, LLC. Classic BattleTech and Classic BattleTech RPG are Trademarks and/or Registered Trademarks of WizKids, LLC. All Rights Reserved.

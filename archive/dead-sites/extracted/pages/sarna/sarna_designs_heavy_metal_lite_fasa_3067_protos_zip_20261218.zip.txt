@@ -1,0 +1,14 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal_lite/fasa/3067_protos.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_lite_fasa_3067_protos_zip_20261218.zip
+TITLE: 3067_protos.zip
+
+ZIP archive with 8 entries:
+  Gorgon 3.hml (851 bytes)
+  Centaur 3.hml (682 bytes)
+  Harpy 3.hml (883 bytes)
+  Hydra 3.hml (680 bytes)
+  Minotaur 3.hml (819 bytes)
+  Roc 3.hml (637 bytes)
+  Satyr 3.hml (709 bytes)
+  Siren 3.hml (671 bytes)

@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/docs/record_sheets/text/small_warship_damage.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_record_sheets_text_small_warship_damage_zip_20261218.zip
+TITLE: small_warship_damage.zip
+
+ZIP archive with 1 entries:
+  small_warship_damage.txt (2334 bytes)
+
+--- Preview: small_warship_damage.txt ---
+Die #1 |        1  to  3        |         4  to  6        | 
+       |--------------------------------------------------|
+Die #2 | 1   2   3   4   5   6  | 1   2   3   4   5   6   | 
+Hit #  |--------------------------------------------------|
+    1  | DC    | NL     |      DC       |   T   |   DC    | 
+       |_______|________|_______________|_______|_________|
+    2  | FL W  | N W    | FR W  | AL W  |  A W  | AR W    |
+       |_______|________|_______|_______|_______|_________|
+    3  | FL C- | N C -  | FR C- | AL C- | A C-  | AR C-   |
+       |__W____|___W____|____W__|___W___|___W___|____W____|
+    4  | FL C- | N C -  | FR C- | AL C- | A C-  | AR C-   |
+       |__W____|__W_____|___W___|__W____|__W____|____W____|
+    5  |L B C W| Main Br|R B C W|L B C W| JS A  |R B C W  |
+       |_______|________|_______|_______|_______|_________|
+    6  |COMMS  | Main Br| Radar |L Thr  | JS A  | R Thr   |
+       |_______|________|_______|____ __|_______|_________|
+    7  | Bay Dr| Bay Dr | Bay Dr|L Thr  |Nav sys| R Thr   |
+       |_______|________|_______|_______|_______|_________|
+    8  | Bay 1 | Bay 2  | Bay 3 |Grav Deck 1| Aux Computer|
+       |_______|________|_______|___________|_____________|
+    9  | Crew Quarters  |Comp Cr|Aux Br |      CIC        |
+       |________________|_______|_______|_________________|
+    9  | Crew Quarters  |Comp Cr|Aux Br |  Eng  | Esc sys |
+       |________________|_______|_______|_______|_________|
+    11 |                Helium    Tank                    |
+       |__________________________________________________|
+    12 | Fusion Plant   |Fld Int|Dr Coil|R Mass | Life Sup|
+       |___Damaged______|_______|_______|_______|_________|
+    13 | Fusion Plant   |Fld Int|Dr Coil|R Mass | Life Sup|
+       |___Damaged______|_______|_______|_______|_________|
+    14 | Fusion Plant   |Dr Cont|Charge |L. Bat |Transit  |
+       |___Damaged______|_______|_______|_______|_________|
+    15 | Fusion Plant   |Dr Cont|Charge |L. Bat |Transit  |
+       |___Damaged______|_______|_______|_______|_________|
+    16 | Fusion Plant   |KF Drive Destr.|Hull   |Drive    |
+       |___Destroyed____|_______________|Coll.__|___Dest__|
+    17 |              Ship      Destroyed                 |
+       |__________________________________________________|
+       
+  
+

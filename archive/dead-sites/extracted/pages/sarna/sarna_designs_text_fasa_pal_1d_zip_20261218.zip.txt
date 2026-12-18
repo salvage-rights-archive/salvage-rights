@@ -1,0 +1,52 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/pal-1d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_pal_1d_zip_20261218.zip
+TITLE: pal-1d.zip
+
+ZIP archive with 1 entries:
+  pal-1d.txt (2254 bytes)
+
+--- Preview: pal-1d.txt ---
+One of my newer Battlemech Designs
+
+
+PAL-1D Paladin
+Tonnage:	70 tons
+Engine:	280 Vox		16 tons
+	Walking:  4
+	Running:  6
+	Jumping:  2
+Gyro:					  3 tons
+Cockpit:				  3 tons
+Internal Structure:			  7 tons
+Jumpjets:				  2 tons
+Heatsinks:	20			10 tons
+Armor:		192			12 tons
+
+Loc.		Internal		External
+Head		    3			     9
+CenterTosro	    22			     28/7
+Right/LeftTorso   15           		     23/7
+Right/Left Arm     11			     22
+Right/Left Leg     15			     22
+
+Weapons:		Loc.		Crit.		Tons
+PPC			 RT		  3		  7
+PPC			 LT                    3		  7
+Medium Laser		  H		  1		  1
+Medium Laser		 RA		  1		  1
+Medium Laser             LA		  1		  1
+
+History:
+	The Paladin is the precursor to Kong Interstellar's Black Knight.   The mech was one of the first to be equipped solely with energy weapons.  That, and jump capability made this a mech to be feared.  The 20 heat sinks proved quite capable of dissipationg most of the heat produced, an ability found lacking in both the Flashman and Black Knight.  1000 of these were left after the exodus.  With there capabilities, the Paladin was used as a front-line unit and saw heavy fighting throughout both the First and Second Succession wars.  The greatest flaw was probably that with no need to resupply, pilots usually stay on the battlefield too long.  With only 12 tons of armor, this mech may be well armored, but prolonged fighting will usually result in a ruined Paladin.  By the end of the Third Succession War, only a handful remain, most in a sorry state of disrepair.
+
+Variants:
+	The PAL-1L variant replaced the PPC's with Large Lasers.  Added another medium laser to each arm, and placed a medium laser in the rear left and right torsos.  The PAL-2D, seen during the last days of the Star League,  used a 280 XL, added 4 heatsinks, added a medium laser to each leg, and upped the arm lasers to pulse.  The PAL-2L also used XL technology.  This model also carried 18 double heatsinks, and added 2 jumpjets.  The PPC's are replaced with ER Large Lasers.  The arm lasers are upgraded to Large Pulse.  With the recovery of lost technology, it remains to be seen whether the Paladin will make a comeback.
+
+
+
+This mech was brought to you by gkullava@nyx.cs.du.edu
+
+
+
+

@@ -1,0 +1,58 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/war1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_war1_zip_20261218.zip
+TITLE: war1.zip
+
+ZIP archive with 9 entries:
+  WAR1B2.MWC (875 bytes)
+  WAR1B1.MWC (1940 bytes)
+  WAR1B2.MAP (832 bytes)
+  WAR1.MAP (832 bytes)
+  WAR1B3.MAP (832 bytes)
+  WAR1B3.MWC (1153 bytes)
+  WAR1B4.MAP (832 bytes)
+  WAR1B4.MWC (2235 bytes)
+  README.TXT (2241 bytes)
+
+--- Preview: README.TXT ---
+Notes and various other ramblings from the Author of these maps, etc.:
+
+The War1b* series represents a war between the Blue and Red forces. As of
+the date of 6/18/97 there are only 4 maps/descriptions/conflicts. I am
+planning on a whole heck of a lot more if you do like them. I am going
+to introduce into this campagin new mechs which will be almost always
+100t bethemoths bent on total destruction. I've created two so far but
+am not going to include them until their respective maps/conflicts and
+so forth have been created. They will be the cause of several of the
+battles I am planning.
+I would really love to do huge battles in this sucker but limited to
+only 4 mechs on a side really limits me. I can't wait till the next
+version (not the beta, though, no mechs but everything else, but my
+battles tend to rely heavily upon the mech aspect in the next version)
+where I can add actual support to the mechs as they are battling it
+out for postion or what not.
+I can see the War1b* series stretching out to atleast a battle 15 or so.
+
+If you have any suggestions, mechs you would like me to throw in or
+story ideas (which would be greatly appreciated if you sent me a mech,
+I'd like to think of the new mech as a fresh weapon of death rolled off
+the construction line so a short background description would help me
+to blend it into the series).
+You can reach me at this E-mail address: tgriesem@mail.orion.org
+
+Author: Toby Griesemer
+
+About me: Why do I write these really long .mwc files? I found that I
+could increase the replay value of Mechwar by putting in an interesting
+story line. I pretty much base my map building on what I've done with
+the Civil War VGA Battle Set. Plus I try to keep my maps as realistic
+as possible. Hills usually build up in steps. I use the tar hex as
+a cement lot type hex. Plus the road hexs don't have any Y junctions
+so you have to create your own.
+Well I probably had more to say but I stopped writting this at 2 in the
+morning. It's 12pm right now and I can't remember what I was goning to
+finish with. I'll be coming up with some more maps in a few days. Again
+any praise, suggestions, questions, and insurrections can be sent to
+the E-mail address above.
+
+

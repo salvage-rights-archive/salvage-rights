@@ -1,0 +1,85 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/wvr-td_wolverine.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_wvr_td_wolverine_zip_20261218.zip
+TITLE: wvr-td_wolverine.zip
+
+ZIP archive with 1 entries:
+  wvr-td_wolverine.txt (2700 bytes)
+
+--- Preview: wvr-td_wolverine.txt ---
+                          BattleMech Technical Readout
+
+WVR-TD Wolverine
+
+Mass: 55 tons
+Chassis: Endo Steel
+Power Plant: Core Tek 275 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 150 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 9
+Tech Factory #13
+"Tricky Dick" conversion of 3050 Wolverine
+
+(1/2 ton over; ignores 1/4 ton round-up rule)
+
+RT listed as having XL engine, 1 ML, 1 ERPPC, 2 
+SSRM6, 2 JJ; I assume a misprint, placing the ERPPC in 
+the RA, which meshes well with other known Wolverine 
+variants.
+
+Type: WVR-TD Wolverine
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 55
+
+Equipment                                                Mass
+Internal Structure: ES                                    3.0
+Engine:               275 XL                              8.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            13 [26]                            3
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         192                                12.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            18               26
+   Center Torso (Rear):                      10
+   R/L Torso:               13               20
+   R/L Torso (Rear):                          6
+   R/L Arm:                  9               18
+   R/L Leg:                 13               26
+
+  BV : 1534   Cost : 10496808
+Weapons and Ammo          Location   Critical   Heat     Mass
+Streak SRM-6                  RT         2        4       4.5
+Streak SRM-6                  RT         2        4       4.5
+@Streak SRM-6 (15)            LT         1        0       1.0
+Medium Pulse Laser             H         1        4       2.0
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   RT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   LT         1        0       0.5
+Jump Jet(s)                   CT         1        0       0.5
+ER PPC                        RA         3       15       7.0
+Medium Laser                  RT         1        3       1.0
+Small Laser                   CT         1        1       0.5
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+*** HS RA1 LA1 
+*** ES LA1 LA1 LA1 LA1 LA1 RA1 RA1 LT1 LT1 LT1 LT1 LT1 RT1 RT1 
+ 
+*** END
+
+

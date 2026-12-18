@@ -1,0 +1,139 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/crescent_hawks_inception/chiwalkthru2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_crescent_hawks_inception_chiwalkthru2_zip_20261218.zip
+TITLE: chiwalkthru2.zip
+
+ZIP archive with 1 entries:
+  chiwalkthru2.txt (14377 bytes)
+
+--- Preview: chiwalkthru2.txt ---
+Battletech: The Crescent Hawk's Inception [ENGL. LvSUNG]
+--------------------------------------------------------
+
+BATTLETECH WALKTHRU
+
+BATTLETECH, THE CRESCENT HAWK'S INCEPTION, is based on concepts designed by
+Michael Goldberg, Westwood Associates, Infocom, Inc., and FASA Corporation.
+Where once the Star League reigned, five Successor States now struggle for
+control. Battles are waged for control of now-scarce storehouses of repair
+parts. The field of combat is dominated by huge man-like fighting machines
+known as BattleMechs. The ultimate engines of destruction, these titans
+mount more firepower than a battalion of 20th-Century tanks. This
+particular scenario places you as a son of the Captain of the Planetary
+Security Force for Pacifica, in the Lyran Commonwealth, ruled by the House
+of Steiner. Your main antagonist is The House of Kurita which holds several
+strategic star systems formerly controlled by the House of Steiner.
+
+There are a number of random factors in the game. Among these factors,
+which make a definitive walkthru virtually impossible, are the names of
+people you'll find to join your team, the number of possible members, and
+their locations. Thus, complete exploration will be necessary if you are to
+complete the game, even with this walkthru in hand. There are several
+cities in the game, all of which are easily found (they have no names, and
+most have no special features). Beware: One of the friends you find to join
+your team will probably be a counterspy for the House of Kurita. You may
+find him in a hospital in the city northwest of Starport, or in a jail in a
+city northeast of Starport. After this friend joins your team, he will turn
+against you during the first battle in which he engages; the situation will
+resolve itself.
+
+Note that these random elements can change every time you restart the game
+from scratch. If you want your game to be consistent, you should save the
+game early on and always restart from that save: Do not restart the game
+from the very beginning!
+
+As the game begins, you find yourself in the Pacifica Training School, and
+your only immediate objective is to complete the training necessary to
+graduate as a Mech Warrior in the Lyran Commonwealth Armed Forces. Explore
+the area. You start out opposite the Citadel, where you should meet Katrina,
+and take gunnery classes. Next door is Comstar, where the stock market can
+be played. To your far left you will find your barracks. Southeast of the
+barracks is the entrance to the Mech training center. Other buildings you
+can enter are a Weapons shop, an Armor shop, a Lounge, and a Mechit-Lube.
+
+The first thing you need to do is make some money. You do have a small
+income (allowance from Dad?) that arrives regularly, but it isn't enough to
+pay for your needs in the game. Proper use early on of the Comstar stocks
+can net you more than enough money to last you the rest of the game. Here's
+how "I Made a Fortune in the Stock Market Without Really Trying." Stand
+right outside the Comstar building and save your game. Enter the building
+and put every cent into Baker Pharmaceutical (BAKPHAR). Go outside and
+while away the time by walking around and checking out the buildings. Re-
+enter Comstar. If you've made money, go outside again, and save the game.
+If you haven't made money, don't play any further; go outside and RESTORE
+your previous game, putting your money in Nashan Diversified (NASDIV)
+instead. Then go outside, waste some time, and go back in. Once again, if
+you've made money, go outside and save; if not, go outside and restore,
+trying the third stock.
+
+What you're basically doing is going in and out of Comstar, saving the game
+every time you make money, and restoring every time you don't. BAKPHAR will
+net you the greatest gains and greatest losses; therefore, try BAKPHAR
+first every time you're reinvesting.
+
+Eventually, the computer will seem to make time stop passing; your stocks
+will remain unchanged. You may not even be earning any more allowance! Go
+into the Training Center and take a class. Then, go out and walk around
+some more; you may find that time has begun to pass again. In any event,
+you should earn major bucks in short order. If you like, you can even go
+into the Training Center and purposely _fail_ the introductory test, just
+to keep the time cycle going longer without inviting the end of the Citadel
+section.
+
+In the meantime, you need to buy a Flak Suit, a Machine Gun, get trained to
+Excellent in the use of Rifles and Machine Guns, and pay for an
+apprenticeship at the Mechit-Lube. Get these items late in the Stock
+Market/Mech Training process. When you perform exercises in the training
+center (not the Citadel), you will usually be asked to choose which Mech
+you'd like to use for the exercise. Think carefully about which Mech to use,
+and keep the Mech Recognition Guide handy. Your stats will improve if your
+decisions are optimal. For example, don't pick a Locust for an exercise
+requiring you to retrieve an object on the training field: A Locust has no
+hands or arms! You'll end up embarrassing yourself, and that training
+session will be a waste of time.
+
+Eventually, the Citadel will be invaded by the Kuritan, effectively ending
+your organized training. (The stock market is active in all other cities,
+though, so don't worry about your investments disappearing.) This will
+occur during one of the training sessions, usually either the 6th or 7th;
+however, this is also random, and you may end up in the very last training
+session before the invasion occurs.
+
+There are two different ways of playing the invasion. The first is to be
+ready for it with Flak Suit and Machine Gun, and when your Mech is
+destroyed along with the Citadel, make your way to Starport. The other way
+is to escape with a Chameleon Mech. It _is_ possible, but it's not easy.
+Hide out of range of the Kurita Mechs until the Citadel is destroyed; then,
+make your way to the northwest city gate. Leave via an alleyway just north
+of the Training Building as soon as the fence is down. Continue a short way
+to the northwest, and you'll come across Starport. Use the overhead map
+function to find your way there.
+
+Once in Starport, save your game. Kurita soldiers are plentiful here, and
+you will almost assuredly see combat before long. Find the Clothes shop and
+change out of the uniform. Kurita forces in the city will attack you
+otherwise. Then proceed to the Inauguration Hall and watch the proceedings.
+Do this twice, and you'll find a friend to join your party (this happened
+in every game I played). When you have the money, use the Mechit-Lube to
+modify your Mechs. You will find a Mapper in a store to the north of the
+Arena. It's useful for showing a larger map area.
+
+You will also find an Arena where you can rent a Mech and battle for money.
+It doesn't pay to use your own Mech: The repairs eat up the winnings, and
+there are certain repairs that _cannot_ be fixed by anybody in the entire
+game. Moreover, the save/restore stock market gambit works just as well
+here, and it's a faster way to make money than the Arena. As for getting in
+battle practice, it's better to leave the city and do your battling while
+searching for other cities.
+
+There are numerous other cities in the game, all of which should be
+explored for the purpose of finding additional party members. Talk to
+everybody you see in every lounge, shop, and store you can. Do not be
+misled by the back of BATTLETECH's box; you will not find nine members to
+join your party. You will probably only be able to find four to six members,
+possibly slightly more, but even that's doubtful. Strictly speaking, you
+only need four to win.
+
+In one of the other cities, you'll find the Mayor's House. Here you may
+choose from among three actions. You should either attempt to play your
+holodisk, or read the newspaper. Reading the newspaper may giv

@@ -1,0 +1,29 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_surgical_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_surgical_v1_zip_20261218.zip
+TITLE: pa_s_surgical_v1.zip
+
+ZIP archive with 2 entries:
+  Surgical.dpk (175693 bytes)
+  Surgical Strike.txt (914 bytes)
+
+--- Preview: Surgical Strike.txt ---
+Author:  Spectre
+Email:  spectre@gridusa.net
+Mission Name:  Surgical Strike
+Description:  You are commander of a small strike force to eliminate the orbital defenses so the rest of 	      your unit can drop to the planet. 
+Planet:  Port Arthur
+Type:  Solo
+Mission Objectives:  1) Destroy the Stationary Orbital Gun in the base to the northwest
+	             2) Destroy the Command 'Mech in the Base
+		     3) Destroy the hidden Mobile Orbital Gun
+		     4) Get to the extraction point before time runs out.
+Small Arty:  2
+Large Arty:  none
+Camera Drones:  1
+Sensor Probes:  none
+RP:  200K
+Drop Limit:  110 tons
+Tech Base:  Clan
+
+Comments:  This is my first Mechcommander level, I welcome any ideas.  Please email me if something doesn't work like it should, I playtested the level, and everything looks OK, but I may have missed something.  This is the first of a set of unlinked campaign levels.

@@ -1,0 +1,115 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/starsiege_tribes/hvmw-all-mappack.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_starsiege_tribes_hvmw_all_mappack_zip_20261218.zip
+TITLE: hvmw-all-mappack.zip
+
+ZIP archive with 37 entries:
+  hvAL_HILLAH-ctf.dsc (567 bytes)
+  hvAL_HILLAH-ctf.mis (88125 bytes)
+  hvAL_HILLAH-ctf.txt (707 bytes)
+  hvALEGEDI-ctf.dsc (707 bytes)
+  hvALEGEDI-ctf.mis (43253 bytes)
+  hvALEGEDI-ctf.txt (703 bytes)
+  hvALEGEDI-duel.dsc (517 bytes)
+  hvALEGEDI-duel.mis (23001 bytes)
+  hvALEGEDI-duel.txt (717 bytes)
+  hvCORSICA_NUEVA-ctf.dsc (566 bytes)
+  hvCORSICA_NUEVA-ctf.mis (54193 bytes)
+  hvCORSICA_NUEVA-ctf.txt (712 bytes)
+  hvKANSU-ch.dsc (589 bytes)
+  hvKANSU-ch.mis (24672 bytes)
+  hvKANSU-ch.txt (697 bytes)
+  hvORESTES-ctf.dsc (541 bytes)
+  hvORESTES-ctf.mis (39190 bytes)
+  hvORESTES-ctf.txt (701 bytes)
+  hvPOINT_BARROW-ctf.dsc (709 bytes)
+  hvPOINT_BARROW-ctf.mis (53784 bytes)
+  hvPOINT_BARROW-ctf.txt (706 bytes)
+  hvTINACA-ctf.dsc (627 bytes)
+  hvTINACA-ctf.mis (54887 bytes)
+  hvTINACA-duel.dsc (505 bytes)
+  hvTINACA-duel.mis (17960 bytes)
+  hvTINAKA-ctf.txt (710 bytes)
+  hvTINAKA-duel.txt (723 bytes)
+  hvTRONDHEIM-ctf.dsc (595 bytes)
+  hvTRONDHEIM-ctf.mis (55588 bytes)
+  hvTRONDHIEM-ctf.txt (714 bytes)
+  hvWHITTINGTON-ctf.dsc (648 bytes)
+  hvWHITTINGTON-ctf.mis (30551 bytes)
+  hvWHITTINGTON-ctf.txt (762 bytes)
+  hvWOODSTOCK-ctf.dsc (610 bytes)
+  hvWOODSTOCK-ctf.MIS (52608 bytes)
+  hvWOODSTOCK-ctf.txt (711 bytes)
+  -hvMechWarriorMapList.txt (1706 bytes)
+
+--- Preview: hvAL_HILLAH-ctf.txt ---
+
+   Map Name:   hvAL_HILLAH-ctf
+   Author: hvPALANTIRION
+   Type: CTF
+   SS/CS:   SS
+   Terrain:   Swamp
+   Size:   Medium
+   Altitude:   Ground
+   Time of Day:   Midday
+   Visibility: Foggy
+   Description: This is my seventh CTF map. I optimized it for hvMechWarrior, but you can use it with Base, or any other mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown
+
+--- Preview: hvALEGEDI-ctf.txt ---
+
+   Map Name:   hvALEGEDI-ctf
+   Author: hvPALANTIRION
+   Type: CTF
+   SS/CS:   SS
+   Terrain:   Desert
+   Size:   Large
+   Altitude:   Ground
+   Time of Day:   Morning
+   Visibility: Hazy
+   Description: This is my fifth CTF map. I optimized it for hvMechWarrior, but you can use it with Base, or any other mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown
+
+--- Preview: hvALEGEDI-duel.txt ---
+
+   Map Name:   hvALEGEDI-duel
+   Author: hvPALANTIRION
+   Type: Duel
+   SS/CS:   SS
+   Terrain:   Desert
+   Size:   Large
+   Altitude:   Ground
+   Time of Day:   Morning
+   Visibility: Hazy
+   Description: This is my second Duel map. I optimized it for hvMechDuel, but you can use it with Base Duel, or any other Dueling mod.
+ 
+-----------------------------------------------------------------------
+Comments/Feedback/Suggestions
+-----------------------------
+email . . . palantirion@geocities.com
+
+URL: House Vagoroth . . . www.geocities.com/TimesSquare/Fortress/5514
+
+"The time has come to speak of many things...
+The ups and downs of flying clowns, 
+and cannons wearing wings"--Author Unknown

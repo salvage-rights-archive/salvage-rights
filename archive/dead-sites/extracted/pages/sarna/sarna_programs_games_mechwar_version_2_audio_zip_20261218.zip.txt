@@ -1,0 +1,22 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_2/audio.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_2_audio_zip_20261218.zip
+TITLE: audio.zip
+
+ZIP archive with 16 entries:
+  MechWar/Audio/Default/Splish.wav (11022 bytes)
+  MechWar/Audio/Default/Shot3.wav (10412 bytes)
+  MechWar/Audio/Default/Shot2.wav (13036 bytes)
+  MechWar/Audio/Default/Shot.wav (10764 bytes)
+  MechWar/Audio/Default/Ricochet.wav (9360 bytes)
+  MechWar/Audio/Default/AC.wav (12792 bytes)
+  MechWar/Audio/Default/Missile.wav (11306 bytes)
+  MechWar/Audio/Default/MG2.wav (10970 bytes)
+  MechWar/Audio/Default/MG1.wav (3348 bytes)
+  MechWar/Audio/Default/ManDies.wav (24204 bytes)
+  MechWar/Audio/Default/LASER.WAV (12598 bytes)
+  MechWar/Audio/Default/Cheer.wav (24282 bytes)
+  MechWar/Audio/Default/Button.wav (2426 bytes)
+  MechWar/Audio/Default/Boom.wav (11416 bytes)
+  MechWar/Audio/Default/Blip.wav (1938 bytes)
+  MechWar/Audio/Default/Pop.wav (3160 bytes)

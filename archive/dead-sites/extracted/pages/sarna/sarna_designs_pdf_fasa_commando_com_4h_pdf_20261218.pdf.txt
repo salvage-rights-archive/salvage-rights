@@ -1,0 +1,114 @@
+SOURCE: https://www.sarna.net/files/download/designs/pdf/fasa/commando_com-4h.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_pdf_fasa_commando_com_4h_pdf_20261218.pdf
+TITLE: commando_com-4h.pdf
+
+�                  Mech Data
+
+BATTLEMECH RECORD SHEET                                                                                                      Type: COM-4H Commando                Tonnage: 25
+
+ARMOR DIAGRAM                                                    Center                                                      Movement Points:             Technology Base: 3062
+                                                                 Torso                                                                                               Inner Sphere
+                                                                  Rear                                                            Walking: 6
+                                                                                                                                  Running: 9
+                                                                                                                                  Jumping: 0
+
+                                                     Left Torso          Right Torso                                         Weapons Inventory
+                                                        Rear                 Rear
+                                                                                                                                 Type Location Heat Damage Min. Short Med. Long
+                      Head
+
+Left Torso                              Right Torso                                                                          2 Rocket Launcher 15 RA 4 1    -4       9 15
+                                                                                                                               2 Medium Laser LA 3 5        -3       69
+                                                                                                                                                            -4       9 15
+                                                                                                                             2 Rocket Launcher 15 RT 4 1    -4       9 15
+                                                                                                                             2 Rocket Launcher 15 LT 4 1
+
+                                                                                 Left Torso Head Right Torso                 Ammo Type                    Rounds
+
+Left Arm              Center            Right Arm                        Left Arm           Center          Right Arm
+                      Torso                                                                 Torso
+
+                                                                                   Left Leg  Right Leg                       Total Heat Sinks: 10                         Single
+                                                                                                                                                            Disabled
+                                                                                                                             Auto Eject
+
+                                                                                                                                  Operational
+
+            Left                 Right               Damage                           Internal                                   Warrior Data
+                                                     Transfer                        Structure
+            Leg                  Leg                 Diagram                          Diagram
+
+          Left Arm                      Critical Hit Table                  Right Arm                                        Name:                  Piloting Skill:
+                                                                                                                             Gunnery Skill:
+                                             Head                               1. Shoulder
+       1.  Shoulder                                                             2. Upper Arm Actuator                               Hits Taken 1 2 3 4 5 6
+       2.  Upper Arm Actuator                     1. Life Support               3. Lower Arm Actuator                        Consciousness # 3 5 7 10 11 Dead
+       3.  Lower Arm Actuator                     2. Sensors
+           Hand Actuator                          3. Cockpit             1-3 4. Hand Actuator                                                Heat Scale
+1-3 4.     Medium Laser                           4. Roll Again
+           Medium Laser                           5. Sensors                    5. Rocket Launcher 15                                        Heat Overflow
+       5.                                         6. Life Support               6. Rocket Launcher 15
+       6.  Roll Again                                                                                                        30              Shutdown
+           Roll Again                        Center Torso                       1. Rocket Launcher 15
+       1.  Roll Again                                                           2. Rocket Launcher 15                        29
+       2.  Roll Again                              1. Engine
+           Roll Again                              2. Engine             4-6 4. Roll Again 3. Roll Again                     28              Ammo Explosion, avoid on 8+
+4-6 3.4.   Roll Again
+                                         1-3 4. Gyro 3. Engine                  5. Roll Again                                27
+       5.                                                                       6. Roll Again
+       6.                                          5. Gyro                                                                   26              Shutdown, avoid on 10+
+                                                   6. Gyro                  Right Torso
+          Left Torso                               1. Gyro                                                                   25              -5 Movement Points
+                                                   2. Engine                    1. Heat Sink
+                                                                                2. Heat Sink                                 24              +4 Modifier to Fire
+                                          4-6 3. Engine 4. Engine
+       1.  Heat Sink                                                     1-3 4. Rocket Launcher 15 3. Rocket Launcher 15     23              Ammo Explosion, avoid on 6+
+       2.  Heat Sink                               5. Roll Again
+           Rocket Launcher 15                      6. Roll Again                5. Rocket Launcher 15                        22              Shutdown, avoid on 8+
+1-3 4.3.   Rocket Launcher 15                                                   6. Rocket Launcher 15
+           Rocket Launcher 15                Engine Hits                                                                     21
+       5.  Rocket Launcher 15                 Gyro Hits                         1. Roll Again
+       6.                                    Sensor Hits                        2. Roll Again                                20              -4 Movement Points
+                                            Life Support
+                                                                         4-6 3. Roll Again 4. Roll Again                     19              Ammo Explosion, avoid on 4+
+                                                    Cost: 1,923,750
+                                                    Battle Value: 628           5. Roll Again                                18              Shutdown, avoid on 6+
+                                                                                6. Roll Again
+                                                                                                                             17              +3 Modifier to Fire
+                                                                            Right Leg
+       1. Roll Again                                                                                                         16
+       2. Roll Again                                                            1. Hip
+                                                                                2. Upper Leg Actuator                        15              -3 Movement Points
+4-6 3. Roll Again 4. Roll Again                                                 3. Lower Leg Actuator
+                                                                                4. Foot Actuator                             14              Shutdown, avoid on 4+
+       5. Roll Again                                                            5. Roll Again
+       6. Roll Again                                                            6. Roll Again                                13              +2 Modifier to fire
+
+                                                                                                                             12
+
+                                                                                                                             11
+
+                                                                                                                             10              -2 Movement Points
+
+          Left Leg                                                                                                           09
+
+                                                                                                                             08              +1 Modifier to Fire
+
+                                                                                                                             07
+
+          1. Hip                                                                                                             06
+          2. Upper Leg Actuator
+          3. Lower Leg Actuator                                                                                              05              -1 Movement Points
+          4. Foot Actuator
+          5. Roll Again                                                                                                      04
+          6. Roll Again
+                                                                                                                             03
+
+                                                                                                                             02
+
+                                                                                                                             01
+
+                                                                                                                             00
+
+                                                                 BATTLETECH is a Registered Trademark of FASA Corporation. Copyright 2001. Permission to photocopy for personal use.

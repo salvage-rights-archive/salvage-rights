@@ -1,0 +1,331 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/historicals_war_of_3039/3039_00-01_credits_and_intro_1-6.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_historicals_war_of_3039_3039_00_01_credit_20261218.pdf
+TITLE: 3039_00-01_credits_and_intro_1-6.pdf
+
+TABLE OF CONTENTS
+
+THE HARDER THEY FALL             4    Lima (March)                49     Harrow's Sun (July)           100
+
+Introduction                     5    McComb (March-July)         50     Lima                          100
+
+HOW THINGS CAME TO PASS          7    New Aberdeen (March-July)   50     McComb                        100
+
+The Rise of Teddy K              7    Royal (March-April)         50     New Aberdeen
+
+   Independence Fever            8    Galedon Thrust              51            (August-December)      101
+
+   "I Will Fight No More Forever" 11  An Ting (April-June)        51     Royal                         101
+
+The War of 3039                  11   Capra (May)                 52     Galedon Thrust                102
+
+   Allied Preparations           11   Delacruz (May-July)         52     An Ting (July-August)         102
+
+   DCMS Preparations             15   Elidere IV (April)          53     Capra (July-October)          104
+
+Rank and File                    15   Huan (April)                55     Delacruz (August-September) 105
+
+PERSONALITIES                    16   Thestria (May-July)         56     Elidere IV (July-August)      106
+
+First Prince Hanse Davion        16   Other Wave One Actions      57     Huan (August-September)       107
+
+Archon Melissa Steiner           17   Lyran Operations            58     Thestria (August-September) 107
+
+Archon-Emeritus Katrina Steiner 17    DCMS Operations             59     Other Actions                 108
+
+Coordinator Takashi Kurita       18   FWL Operations              63     DCMS Counter-Invasion         111
+
+Gunji-no-Kanrei Theodore Kurita 19    SHADOW WARS                 64     Breed (July-November)         112
+
+General Nondi Steiner            20   The Irregular War           64     Cartago (September)           113
+
+Field Marshal Ran Felsner        21   The ISF War                 64     Clovis (August-September)     114
+
+Field Marshal Vanessa Bisla      22   The LIC and MIIO War        66     Dobson (September)            114
+
+Field Marshal Ardan Sortek       23   The Media Conflict          67     Doneval II (September-October) 115
+
+Field Marshal Duke                    Communications              68     Exeter (September-October) 116
+
+   James Sandoval                24   WAVE TWO AND COUNTERATTACK 69      Le Blanc (July-September)     117
+
+Tai-shu Michi Noketsuna          25   Commonwealth Thrust         69     New Ivaarsen (August-October) 118
+
+WAVE ONE                         26   Alnasi (July-August)        70     Rochester (August-October) 118
+
+Commonwealth Thrust              28   Alrakis (July-August)       70     Xhosa VII (August-November) 119
+
+   Alnasi (April-May)            28   Altais (November)           74     Other Wave Two Actions        119
+
+   Alrakis (April)               28   Kessel (July-December)      74     Combine Operations            119
+
+   Altais (April-June)           29   Konstance (August-November) 75     Free Worlds League Operations 120
+
+   Kessel (April-June)           30   Vega (July-August)          76     Capellan Operations           122
+
+   Konstance (April-July)        31   Dieron Thrust               78     The Mac Attack                123
+
+   Vega (April-June)             32   Ancha (July-September)      78     Countering the Big Mac        127
+
+Dieron Thrust                    33   Athenry (July-December)     79     AFTERMATH                     131
+
+   Ancha (April-June)            33   Biham (July-September)      80     Aftershocks                   131
+
+   Athenry (April-May)           34   Dieron (July)               82     Repercussions: The Combine 134
+
+   Biham (April-June)            34   Halstead Station (August)   83     Repercussions: The Allies     134
+
+   Dieron (April-June)           35   Kervil (August)             83     DEPLOYMENT TABLE              135
+
+   Halstead Station (April-May)  36   Nashira (July-November)     83     RULES ANNEX                   142
+
+   Kervil (April-June)           37   Pike IV (July-November)     84     Prototypes and Developmental
+
+   Nashira (May-June)            37   Sadachbia (July-December)   86     Dead Ends                     142
+
+   Pike IV (May-June)            38   Telos IV (July-October)     86     Listen-Kill Missiles          144
+
+   Sadachbia (April-June)        38   Miscellaneous Actions       88     Prototype Systems             144
+
+   Telos IV (April-June)         39   Benjamin Thrust             88     Force-Specific Abilities      145
+
+Benjamin Thrust                  39   Fellanin II (August-September) 89  Unit Assignment Tables        145
+
+   Fellanin II (April-July)      41   Klathandu IV (August-October) 90   Assigning Units               146
+
+   Klathandu IV (May)            42   Marduk (August-October)     91     Assigning Pilots              146
+
+   Marduk (May-July)             42   Matar (September-December) 93      BattleForce 2 Command Lists 152
+
+   Matar (April-July)            44   New Mendham (July-October) 94      The Inner Sphere in Flames:
+
+   New Mendham (April-July)      45   Sadalbari (July-October)    96     War of 3039 Annex             153
+
+   Sadalbari (April-May)         45   Other Actions               97     Special Rules                 153
+
+Mercenary-Supported Actions 47        Mercenary-Supported Actions 98     Force Compositions            153
+
+   Bergman's Planet (March)      48   Bergman's Planet (August-          Force Listings                155
+
+   Galtor III (February-March)   48   September)                  99     Leaders and Factions          165
+
+   Harrow's Sun (March)          48   Galtor III (3041 and 3042)  99     INDEX                         166
+
+2
+
+
+CREDITS                                  Petersen, Jr.), the various Field Manual      Taylor, Roland "Ruger" Thigpen, Todd
+                                         authors (you know who you are) and in         Thrash, Jason "Panzerfaust 150" Weiser,
+Writing                                  particular Robert Charrette for the novel     Patrick "Roosterboy" Wynne
+   Chris Hartford                        Heir to the Dragon, for building the frame-
+   Christoffer Trossen                   work off of which the War of 3039 could       �2004 WizKids Inc. All Rights Reserved.
+                                         be fully fleshed out.                         Historical: War of 3039, AeroTech 2,
+Product Development                                                                    Revised, Classic BattleTech, BattleTech,
+   Randall N. Bills                      Special Thanks                                'Mech, BattleMech, Classic BattleTech
+                                            To the Fact Checkers, who were shang-      RPG, MechWarrior, BattleForce 2, and WK
+Product Editing                                                                        Games are registered trademarks and/or
+   Diane Piron-Gelman                    haied from their work on the Handbook         trademarks of WizKids, Inc. in the United
+                                         series to work on this book: Paul Bowman,     States and/or other countries. No part of
+BattleTech Line Developer                Peter La Casse, Mike Miller, Ben "Ghost       this work may be reproduced, stored in a
+   Randall N. Bills                      Bear" Rome, Chris "Chinless" Wheeler; as      retrieval system, or transmitted in any
+                                         well as additional comments by Daniel Ball,   form or by any means, without the prior
+Production Staff                         Herbert Beas, Randall N. Bills, Warner        permission in writing of the Copyright
+Art Direction                            Doles, Paul Sjardijn and �ystein Tvedten. To  Owner, nor be otherwise circulated in any
+                                         the ever helpful proof checkers: Peter La     form other than that in which it is pub-
+   Randall N. Bills                      Casse, Rich Cencarik, Mike Miller, David      lished. Printed in the USA.
+Cover Art                                McCulloch, Ben Rome, Paul Sjardijn and
+                                         �ystein Tvedten.                              Published by FanPro LLC � 1608 N.
+   Klaus Scherwinski                                                                   Milwaukee � Suite 1005 � Chicago, IL
+Cover Design                             Playtesters                                   60647
+                                            Joel Agee, Ron "Steel Hawke" Barter,
+   Jason Vargas                                                                        Find us online:
+Layout                                   Rich Cencarik, Brent Dill, John "Quentil"     Precentor_mar tial@classicbattletech.com
+                                         Dzieniszewski, John Alexander Gordon,         (e-mail address for any Classic BattleTech
+   Jason Vargas                          Jeff Green, Aaron "Bear" Gregor y,            questions)
+Illustrations                            Anthony "Shadhawk" Hardenburgh, John          http://www.mwdarkage.com (official
+                                         "Worktroll" Haward, Glenn "Lobsterback"       MechWarrior: Dark Age web pages)
+   Kevin McCann                          Hopkins, Michael "Konan" Koning,              http://www.classicbattletech.com (offi-
+   Chris Lewis                           Edward "TenakaFurey" Laffer ty, Chris         cial Classic BattleTech web pages)
+   Matt Plog                             "SCUG" Lewis, Darrell "FlamingDeath"          http://www.fanpro.com (FanPro web pages)
+Maps                                     Myers, Lou "Nukeloader" Myers, Aaron          http://www.wizkidsgames.com (WizKids
+   �ystein Tvedten                       Pollyea, Simon "Big Ken" Pratt, Rick          web pages)
+                                         Raisley, Joel "Septicemia" Steverson,
+Acknowledgements                         Geoff "97jedi" Swift, Scott "Clutch"
+   To the authors of the 20 Year Update
+
+(Jim Musser, Donna Ippolito and Boy F.
+
+                                                                                       3
+
+
+   THE HARDER THEY FALL
+
+Orbital Assault Trajectory, Telos IV                              cocoon, the Panther began to shudder violently, its controlled
+Dieron Military District, Draconis Combine                        spin threatening to turn into an uncontrolled tumble. Fujimori
+13 August 3039                                                    wrenched the humanoid body around into the traditional para-
+                                                                  chutist's pose and slowly drew its legs down so that the in-
+      The rocking of the falling 'Mech made Chu-i James           built jump jets could slow its descent. Without the jets, this
+Fujimori feel queasy, the fifteen-meter ceramic ovoid continu-    last phase was going to be ver y swift and end messily. He
+ing to oscillate after its drogue chute deployed and yanked it    needed to concentrate on the movement controls and the
+upright. Now high in the atmosphere, the temperature inside       attitude indicators. One wrong move or ill-timed distraction
+the pod began to fall and Fujimori no longer expected to be       could make the difference between life and death. He need-
+burned to a crisp.                                                ed another twenty seconds, fifteen, ten ...
+
+      "Hell of a way to gain my jump wings," he muttered as he          The proximity alert sounded. Fujimori's attention
+fought nausea. He hadn't suffered space sickness on the           snapped to the small drop-radar. With the pilot no longer
+transport and had refused the tablets offered by the medical      focusing on posture and attitude, the 'Mech began to tumble.
+orderly prior to the jump. Now he understood why the more
+experienced troops had sniggered at his bravado. His stom-              "Kuso," he swore, as much at his own incompetence as
+ach heaved again as his inner ear reported wild oscillations      at the inbound fighter that lit up the Threat Warning Indicator.
+while his eyes disagreed. Only another thirty seconds.            For a moment panic gripped him, followed by steely calm. All
+Please, only another thirty seconds! He counted them down.        thoughts of the Dieron Regulars' assault landing at Triumph
+                                                                  Spacepor t left his mind. The Way of the Samurai may be
+      Almost perfectly on cue, his neurohelmeted head             death but I'm not going to die here, he thought.
+slammed forward, the sudden deceleration more than his
+scrawny neck muscles could support. The restraint fitted to             A dot appeared on the horizon and then, almost faster
+his couch kept Fujimori from slamming headfirst into his com-     than his eyes could register, closed the gap with the falling
+mand console, but didn't keep him from mashing his face           `Mech. In his brief glimpse of the flying machine Fujimori rec-
+against the inner facing of the fragile helmet. He tasted         ognized it as a Sparrowhawk, presumably one of the Avalon
+blood, either from biting his lip or from his injured nose. He'd  Hussars. Its speed carried it flashing past, spitting fire as it
+have to wait until he was on the ground to check.                 went. The jammers and noisemakers concealed in the cocoon
+                                                                  shards drew some of its fire, but one laser beam struck the
+      The deceleration faded, or at least his perception of it,   Panther high in the torso. The shot scored a long rent in the
+and the cockpit instrumentation signaled a perfect deploy-        armor but failed to breach its protective layers. The impact
+ment of the main chute. The pod was now sub-sonic, a far cry      accelerated the 'Mech's tumble.
+from the almost 20,000 kph it had been traveling when it
+punched into Telos' upper atmosphere. Fujimori counted a                The Threat Warning Indicator remained on. Fujimori knew
+dozen seconds under his breath. He reached twenty-five and        what that meant. The falling Panther was still the Davion fight-
+his stomach lurched again as the plummeting drop-pod              er's target, the Sparrowhawk's tracking radar maintaining a lock
+passed 10km altitude and the back-shell disengaged from           on the vulnerable descending `Mech. Fujimori realized he'd
+the cocoon, freeing the ceramic egg from its parachute har-       been lucky. The pod shards had protected him from the brunt of
+ness. The floor seemed to fall away. Rather than being            the attack, but on a second pass they would be a lot farther
+pressed down on the couch, he returned to freefall. This time     from the Panther and the 'Mech would be much more vulnera-
+Fujimori barely managed to lift the visor before he fouled his    ble. He fought to maintain control of the falling machine, swear-
+faceplate with vomit. The stomach spasms stopped, but now         ing at the sluggish controls while pulling, pushing and kicking
+the stench assailed his sore nose. Something else to deal         with all his might. The tumbling machine slowed, but Fujimori
+with on the ground.                                               winced as he caught sight of his attacker's contrails. At first
+                                                                  they were heading away, but then they looped up and over
+      The cocoon began to spin, propelled in part by the back-    before heading back toward him, an arrow pointed at his heart.
+shell release and accelerated by small pyrotechnic charges in
+anticipation of the final stage of separation. In carefully             I'm dead, he thought. How do I get out of this?
+choreographed sequence, additional charges detonated                    He rolled the Panther on its side and pointed his particle
+throughout the ceramic casing, some in solid blocks and oth-      cannon at the approaching streak. His bolt of man-made light-
+ers in linear arrangements. The artificial eggshell splintered    ning missed the approaching fighter by dozens of meters. Last
+and cracked, sloughing off into the thickening air, thrown        chance, he thought desperately as he aimed again. His finger
+away from the valuable cargo by centrifugal force. No longer      tightened on the trigger as tracer fire lanced out across the
+protected from the buffeting of the wind by its aerodynamic       Sparrowhawk's path. The Davion fighter pulled up and rolled,
+                                                                  now more prey than hunter. A second fighter passed briefly
+
+4
+
+
+into Fujimori's field of vision, this time a sleek Samurai in            Time to join this war, he thought, and bring the Dragon's
+Dieron Regulars colors. It pulled up sharply too, its contrails    vengeance to his enemies. Fujimori advanced the throttle and
+entwining with those of the Davion fighter.                        the 'Mech accelerated into a long-legged lope that would
+                                                                   quickly eat up the kilometers.
+      Fujimori in his Panther continued to fall. He became sud-
+denly, crashingly aware of the ground rushing up to meet him.            The Davion teki won't know what hit them.
+Twisting desperately he aligned his 'Mech's body with its feet
+downward. Then he stamped hard on the jump pedals. The             INTRODUCTION
+Panther's jets roared to life, slowing the descent. The `Mech
+continued to spin. From the corner of his eye he could see         Victor,
+the spacepor t complex and beyond it the city, some dozen                You may wish to circulate this treatise among your troops.
+kilometers distant, but he didn't have time to make a course
+correction. He would need every ounce of skill to survive the      I have not corrected any of General Caradoc Trevena's mis-
+landing, let alone worry about where he came down.                 conceptions about the participants or their motivations--I'm
+                                                                   sure you can understand why--but even as it stands, it pro-
+      He arched the 'Mech's body again, seeking to control the     vides a comprehensive overview of the War of 3039 and cer-
+spin, all the while maintaining pressure on the jet triggers. Air  tainly avoids the political bias of Misha Auburn. I have always
+speed bled off. An impact now would still be fatal, but at         liked Misha and her father, but neither of them has ever let go
+least he wouldn't leave a smear across the landscape. An           of their Steiner roots. Trevena has generally managed to bal-
+alert sounded as his altimeter recognized 500 meters. Only         ance his heritage with an unbiased view of events. He doesn't
+seconds remained of the descent. Fujimori triggered the            put your mother and father on a pedestal, nor does he paint
+booster pack strapped to the Panther's back. Solid rocket          Theodore as the bogeyman--a portrayal unfortunately preva-
+motors cut in, further slowing the plunging `Mech. The altime-     lent in contemporary AFFS and LCAF accounts. He looks at the
+ter warning rose in pitch to a scream. Fujimori began to pray.     facts, not the image, and understands why the war happened
+                                                                   the way it did and what we can learn from it.
+      Namu Amida Butsu. O Amida, I take refuge in you.
+      There was a bone-shaking blow as the thirty-five ton               Trevena used the DCMS, LCAF and AFFS archives to build
+'Mech touched down, its actuators struggling to absorb the         his picture of the conflict, providing unparalleled insights into the
+impact. Artificial bones and muscles creaked ominously and         actions on both sides. Where he errs is in the interpretation of
+sensors flashed for attention. Yet the 'Mech remained intact,      material that remains classified, and also in seeking to examine
+legs bending to absorb the stress. One knee grazed the             the motivations of the participants. As regards the latter, he can
+ground, tearing a jagged rent in the turf, and the Panther fell    do little more than make educated guesses, though his "wild
+forward. Fujimori's right hand shot out. The sensor mesh built     stabs in the dark" are often more insightful than those of thirty-
+into his gloves recognized the action and produced a near-per-     year veterans in the Lyran military--in particular some of those
+fect mimicry with the Panther's own right arm. The massive         buffoons now seeking to ingratiate themselves with young Peter.
+hand dug into the turf but the machine remained upright.
+Fujimori breathed heavily for what seemed like hours but was             One thing is wor th noting. Trevena por trays your great-
+probably only half a minute, then triggered the command            aunt Nondi in a favorable light that is at odds with current
+macro that stood the 'Mech upright once more. Dirt clung to        perceptions of her. He depicts her as a strong and insightful
+the leg and hand that had braced the unsteady machine, but         leader, moody but competent--a far cr y from the caricature
+those were minor concerns now.                                     put about during her regency. She and I never got on par ticu-
+      Pulling the Panther fully erect, Fujimori gave the 'Mech's   larly well--childhood rivalries and all that--but I did respect
+throttle a shove and the humanoid machine took a step for-         her accomplishments and abilities. It is refreshing to see a
+ward. He spun the massive war machine so that he could             report that does her justice and stands as a testament to a
+observe his immediate surroundings. Scorched grass marked          fine General of the Armies.
+his landing site, some of it still burning from the rocket boost-
+er strapped to his back. He reached up to the overhead con-              I commend the manuscript to your hands. Take it to
+sole and armed a pair of switches before opening the cover         Tharkad and the Star League conference and share it with
+over a third. He pressed it. Dull detonations sounded in his       Hohiro and his colleagues. I should see you there, but I admit
+cockpit as small pyrotechnic charges detonated and separat-        my new garden here is most distracting. You should visit me
+ed the smoking rocket backpack from the 'Mech. He stepped          soon and I will tell you tales of this place and its distin-
+forward again, clear of the straps and cables, and then            guished visitors that will prove valuable in your present role.
+turned toward his objective, now lost beyond the horizon but
+clearly identifiable by the rising plume of smoke.                 --Anastasius Focht,
+                                                                   Mimir House, Fort Odin,
+                                                                   Dromini IV, Lyran Alliance
+
+                                                                   5
+
+
+AUTHOR'S NOTES: BUILDING A WAR                            Classic BattleTech Historical: War of 3039 is the first of a new range of
+      Okay, so we're late. Writing the Historical:  products that explores the major--and so far little-detailed--conflicts in the past
+                                                    of the BattleTech universe. Each book of the Historical series is par t sourcebook
+War of 3039 turned into a mammoth undertak-         and part campaign pack, describing in detail the background and major events
+ing for all concerned and forced a succession       of the conflicts as well as providing tools relevant to players who wish to recre-
+of overruns and delays, some because of out-        ate battles of the historical era in question. The War of 3039 has two distinct
+side factors but mainly caused by the sheer         sections, the sourcebook and the rules annex, each of which is subdivided into
+scale of the project. Originally planned as a       smaller sections.
+compact 70,000-word book, this volume grew
+considerably to do the tale justice, finally com-         The sourcebook opens with How Things Came to Pass, describing the war's
+ing in at around 125,000 words.                     background along with the plans and alliances made by the combatants prior to
+                                                    the outbreak of war. Wave One covers the conflict between April and mid-July of
+      The War of 3039 has long been a specter       3039, including major attacks by the LCAF and AFFS as well as counter-raids by
+of the BattleTech universe, a testament to          the DCMS and exploitation attacks by the Free Worlds League. Shadow Wars
+Theodore Kurita's determination to save his         examines the less well-known aspects of the conflict, involving Special Forces,
+realm and a demonstration of Hanse Davion's         the media and communications. Wave Two and Counterattack describes DCMS
+fallibility. That being said, despite how large     efforts to liberate worlds seized by the LCAF and AFFS, as well as Theodore
+the war loomed in the setting, surprisingly lit-    Kurita's audacious counter-invasion of the Draconis March. Aftermath provides
+tle information existed about it--a section in      information on the war's conclusion and immediate aftereffects in each of the
+the 20 Year Update, several chapters in the         par ticipating states, including the rapprochement between Takashi and Theodore
+novel Heir to the Dragon and a scattering of        Kurita in the Combine and the decision to merge the LCAF and AFFS into a single
+references in Field Manuals, scenario packs         fighting force. The Deployment Tables show the initial positions of the major units
+and sourcebooks that had to be systematically       involved in the conflict and their principal movements prior to and during the war.
+pieced together. On more than one occasion,
+the authors or fact checkers uncovered a                  The Rules Annex includes a diverse range of items designed to aid players
+buried reference that necessitated the rewriting    who wish to recreate the War of 3039 in their own games. Prototypes and
+of text and/or redrawing of maps.                   Development Dead Ends contains experimental technologies that first saw light in
+                                                    that conflict, and Unit Assignment Tables shows which units were fielded by each
+      Assembling this information was a formi-      combatant. Inner Sphere in Flames: War of 3039 Annex provides the information
+dable task requiring the writers to comb            required to replay the War of 3039 using the Inner Sphere in Flames strategic
+almost the entire range of BattleTech source-       rules found in the Combat Operations sourcebook.
+books and novels in order to make the story
+we tell fit as closely as possible the established        As a stylistic consideration, all named military operations in this volume
+facts. That being said, undoubtedly some of         appear in upper case. For example, the AFFC assault on the Capellan
+the information presented here deviates from        Confederation in 3028 appears as Operation RAT, while Operation
+an existing source. In some cases this may be       G�TTERD�MMERUNG designates the LCAF attacks against the Draconis Combine
+a genuine mistake (for which we will blame          in that same conflict. Operation's WINTERSCHNEE (Commonwealth Thrust),
+Caradoc Trevena), but often the authors were        STURMHAMMER (Dieron Thrust), GAHERIS (Benjamin Thrust) and LAUNCELOT
+presented with contradictory information and        (Galedon Thrust) represent the allied offensives into the Combine in 3039 and
+had to either pick one option (or at least ratio-   Operation OROCHI indicates the DCMS counteroffensive.
+nalize it) or attempt to synthesize a new all-
+encompassing version. Have our endeavors
+succeeded? Only you, the readers, can judge.
+We have attempted to give you a comprehen-
+sive insight into the War of 3039, including its
+origins and after-effects, and we hope we've
+managed to set a solid benchmark for future
+Historical books.
+
+6

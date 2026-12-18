@@ -1,0 +1,67 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/cda-4rb.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_cda_4rb_zip_20261218.zip
+TITLE: cda-4rb.zip
+
+ZIP archive with 1 entries:
+  cda-4rb.txt (1361 bytes)
+
+--- Preview: cda-4rb.txt ---
+________CDA-4RB__________________________CICADA__________________________
+
+
+
+TONNAGE:							40
+
+INTERNAL STRUCTURE:		endo steel			 2.0
+
+ENGINE:				320 XL				11.25
+
+	WALKING MP:	 8(16)
+	RUNNING MP:	12(16)
+	JUMPING MP:	 0
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 4.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			134 ff				 7.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		12		18/5
+	Rt/Lt TORSO		10		15/5
+	Rt/Lt ARM		 6		11
+	Rt/Lt LEG		10		20
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RT		2		 5.0
+Machine Gun			RA		1		 0.5
+Machine Gun			RA		1		 0.5
+Machine Gun			RA		1		 0.5
+Machine Gun			RA		1		 0.5
+Machine Gun			LA		1		 0.5
+Machine Gun			LA		1		 0.5
+Machine Gun			LA		1		 0.5
+Machine Gun			LA		1		 0.5
+Machine Gun			LA		1		 0.5
+AMMO (MG) 100			 H		1	 	 0.5
+MASC				CT		2		 2.0
+
+
+	A blending of both of the strategies of the other 2 versions.  
+This mech has the multiple attacks with its 9 Machine Guns, and the long 
+range punch with its ER Large Laser.  The AMMO is of coursed stored in 
+the head because if it were to explode, the mech is going to be toast 
+anyways ;) besides it is a central location and the feed lines would be
+less complex.  Besides it is always a real bummer when your ejection
+seat doesn't bounce you quite far enough.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+
+

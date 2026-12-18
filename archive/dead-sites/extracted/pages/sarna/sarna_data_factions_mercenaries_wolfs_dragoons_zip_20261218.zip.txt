@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/data/factions/mercenaries/wolfs_dragoons.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_factions_mercenaries_wolfs_dragoons_zip_20261218.zip
+TITLE: wolfs_dragoons.zip
+
+ZIP archive with 4 entries:
+  history.rtf (61525 bytes)
+  organization.rtf (29248 bytes)
+  personal.rtf (27639 bytes)
+  wolfpac_roster.rtf (8954 bytes)

@@ -1,0 +1,50 @@
+SOURCE: https://www.sarna.net/files/download/programs/utilities/misc/windows/mechtest.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_utilities_misc_windows_mechtest_zip_20261218.zip
+TITLE: mechtest.zip
+
+ZIP archive with 3 entries:
+  MECHTEST.INI (57 bytes)
+  README.TXT (1327 bytes)
+  MECHTEST.EXE (71227 bytes)
+
+--- Preview: README.TXT ---
+
+   M   M EEEE  CC   H   H TTTTT EEEE  SSS  TTTTT
+   MM MM E    C     H   H   T   E    S       T
+   M M M EEE  C     HHHHH   T   EEE    S     T
+   M   M E    C     H   H   T   E       S    T
+   M   M EEEE  CC   H   H   T   EEEE SSS     T
+
+
+	MechTest Version 1.0 The BattleMech Designer Combat Testing Utility
+
+        Copyright (c) 1993 by James St. Clair
+        MechTest is shareware. See help in program
+	for details on the copyright restrions.	
+
+        Contact the author at:
+        James St. Clair
+        765 Westwood Dr., Suite 4B
+        Clayton, Missouri  63105
+               
+
+---------------------------------------------------------------------------
+WHAT IS MECHTEST
+
+Mech test is designed to be used with the boardgame Battletech published by 
+FASA Corporation. Battletech is a trademark of FASA Corporation. This program
+has not been endorsed by FASA.
+---------------------------------------------------------------------------
+
+INSTALLING AND RUNNING MECHTEST:
+
+    If the program has not been installed, run the program 'SETUP.EXE' from 
+the Windows Program Manager (menu File/Run) and follow the instructions 
+given. 
+
+    You will need Windows version 3.1, VBrun300, and a SuperVGA monitor.
+ 
+    Once installed, to play the game, double-click on the 
+MechTest icon.
+

@@ -1,0 +1,2338 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/the_mech_factory_issue_2.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_the_mech_factory_issue_2_pdf_20261218.pdf
+TITLE: the_mech_factory_issue_2.pdf
+
+$4.25                                                     ISSUE #2 �
+
+                     ALN-ASSAULT-2 ADVANCED ASSAULT MECH
+
+FACTORY
+
+
+ Editors Notes: Welcome to our second issue of the The Mech Factory. The Mech Factory is a fanzine
+ written for use with the Battletech game system. This is a reissue of the Mech Factory Volume #1, Issue #2.
+ Originally, the Mech Factory was designed as a magazine for use by our game club. We had the magazine
+ available locally, and we decided to take it to both Origins, and Gen Con, where it was very well received.
+ One thing led to another, and soon we were negotiating to get the magazine distributed not only in the
+ United States, but in Germany as well! Before reprinting the magazines, we had a lot of work to do. First
+ and foremost, was to make corrections to the few typos we had (and hopefully we haven't introduced any
+ new ones). Also, we had to find a new printing method, as the process we originally used to do the original
+ magazine was too costly for a distribution magazine. With all that said, let's get back to the 'zine.
+
+            This issue we focus on Advanced Technology, or 3050/3055 Inner Sphere mechs. Additionally, we
+ have included an article about a fascinating way to play Battletech- The Battletech Blind. We also
+ continue our sections dealing with construction tricks, and rules questions answered by FASA. Several
+ more Play Aids have been included. This time we have decided to reduce the number of new mechs, which
+ allowed more room for articles and scenarios. As a service to our readers, we have also provided sheets for
+ two mechs FASA has described in their books, but has not yet published a Mech Display Sheet.
+ On the Horizon: The Clan Invades next issue! The majority of new mechs in the magazine will be Clan.
+ Summary sheets listing all published clan mechs will be provided.
+ Issue #4: Vehicles. We plan on focusing our attention on vehicles. New vehicles and anti-vehicle mechs
+ will be presented, along with vehicle summary sheets.
+
+                                                   Submission Guidelines
+ We are always looking for submissions. Ifyou have an article or mech, send it to us! If we use it, we
+ will send you a free issue, or credit your subscription one free issue. To make sure you get the credit you
+ deserve, follow these simple submission guidelines.
+
+ 1) Please type or print legibly all material sent in.
+ 2) All submissions become the property of The Mech Factory. If you would like our comments about
+ your submission, send along a self addressed stamp envelope.
+ 3) Print your name and address on every page of the submission.
+ 4) Keep a copy ofyour submission. This way we may call for a replacement if necessary.
+ 5) Submitted mechs should not only list the statistics of the mech, but should also include background,
+ and comments about the mechs intended mission. All mechs must be 'legal' and follow rules in the
+ battletech compendium.
+ 6) Articles should be a minimum of one page oftext, but not more than three.
+ 7) Ask Alvin, Tactical advice, and New Technology are not considered 'articles' for purposes of
+ compensation. Authorship credit will be given. Multiple submissions published in the same magazine
+ will only result in one free issue.
+ 8) Failure to comply with these submission guidelines will result in immediate rejection of material.
+ Mech Factory Staff: Gregg Dieckhaus, Kent Logsdon, Jay Clendenny, Allen Phelps.
+ Mech Displays: Kent Logsdon. Drawn on a Mac Ilcx, using Kanvas 3.01. Cover Art: Gregg Dieckhaus
+ Playtesting: Dick Herbert, Willie Clay.
+ Submissions. Nate Barnes submitted a mech that was used as a basis for the Thanatos. Karl Johnson submitted
+ the Heavy LRM Carrier. NOTE: The BZK Hollander is described in FASA's 3055 Technical Readout. The CN-
+ 9X Centurian is described in FASA's Novel Blood Legacy
+ The Mech Factory is published three times a year , and focuses on FASA's Battletech game system. The
+ Mech Factory can be ordered by Mail, or found in better game stores throughout the country.
+ Subscription rates: A one year subscription (3 issues) is $11.00. Subscriptions are only available to an
+ address in the U.S. or Canada. Due to circumstances beyond our control, we are unable to take
+ subscriptions to addresses in the State of Missouri. All subscription payments should be sent to:
+ The Mech Factory, Care of Gregg Dieckhaus, 1223 Dunloe, St.Louis, MO. 63021
+ Please make checks payable to Gregg Dieckhaus
+ All material published in The Mech Factory becomes the exclusive property of the publisher, and may not
+ be repuWshed without permission. BATTLETECH is a registered trademark owned by FASA.
+ DISCLAIMER: All material in the Mech Factory has been written exclusively by Mech Factory Staff or
+ has been submitted by our readers. No mech, article, or rule discussed in this magazine is official. Any
+� questions about material in the Mech Factory should be sent to us and not FASA.
+
+                                                       The Mech Factory Volume #I Issue #2 Page 1
+
+
+                                              ASKFASA
+
+Ask FASA is a forum for Battletech rules questions. These are questions that have been sent to FASA, in
+the Battletech support area of GEnie, and FASA's response to them.
+
+Q: Is a vehicle flamer considered an energy based      Q: Can someone explain the rules for CASE? The
+weapon, and thus when constructing a vehicle           way they are explained !n the compendium, a lot
+with a flamer, you have to purchase heat sinks for     of published mechs do not mech sense.
+that flamer? Or, because a vehicle flamer uses         A: I assume you are talking about Inner Sphere
+ammo, it is not considered an energy                   mechs with XL engines. CASE confines the
+based weapon, and therefore does not require heat      damage to the side torso. If the explosion is large
+sinks to be added to the vehicle?                      enough, (and 99.9% of the time it is), all of the
+A: The vehicle class flamer (the one with the          internal structure in that section is destroyed,and
+ammo) is not a energy class weapon.                    the mech loses everything mounted in that torso.
+                                                       This means that all three critical hit locations on
+Q: Is heat received from being hit by flamers          the IS XL engine are hit and the mech is out of
+cumulative? If so, is there a limit? For example,      the game. So, why waste CASE on a Inner
+a Firestarter hits a P-Hawk with its four flamers,     Sphere XL engined Mech? When we design a
+doing 2 heat each. Does the P-Hawk suffer 2            mech we do so from the standpoint of a fictional
+heat, 8 heat, or something else. (Some players         designer in the Inner Sphere, not someone trying
+have argued that the maximum heat is 6 - this          to optimize a design to win BattleTech games.
+has been extrapolated from the rules about             This allows us to add a lot of flavor to the game.
+maximum inferno heat)                                  We take into account operational consideration
+A: The P-Hawk takes 8 heat.                            where mobility and logistics have a greater
+                                                       impact. Thus the speed of the mech, its' ammo
+Q: What is the proper procedure for conducting         load, ease of repair, etc. gains greater importance.
+rerolls on critically hit torsos/arms.                 From an Inner Sphere standpoint CASE in an XL
+Option 1: Rolll die for upper /lower, then roll        engined mech makes sense. The CASE protects
+the second die. If tl1e result is reroll, continue     the rest of the mech for salvage (in real life the
+rolling the second die, but stay in the same           damage transfer of an ammo explosion would not
+upper/lower location. Option 2: If the result is       stop in the center torso but continue to spread).
+reroll, roll both dice again. Potentially a different  Just as important, CASE protects the
+upper/lower result could be achieved.                  MechWarrior and allows him to survive to fight
+A: Use Option 1.                                       another day. For these reasons, CASE is
+                                                       important to the Inner Sphere military and the
+Q: Are dual hatchet attacks legitimate? Are they       pilots of their mechs. That's why the designs are
+covered under club attacks where only one club         the way they are.
+attack may be made per tum? Or, since you can
+make dual punch attacks and a hatchet means you        Q: Does a gauss rifle need a power amplifier to
+don't need both hands to execute a club attack,        be used with an internal combustion engine? If
+that dual hatchet attacks are allowed?                 mounted on a vehicle, does it need a heatsink?
+A: Only one hatchet attack a tum is allowed. The       A: Gauss weapons are classified as ballistic in the
+advantage of a hatchet over a club, is that only       rules, not energy. Thus it does not need a power
+one hand is needed, freeing the other hand/arm         amplifier, or heat sinks.
+for weapon attacks. Allowing duel hatchets make
+the hatchet attack too powerful.                       Q: If a mech is prone and has 2 gyro hits, can it
+                                                       still prop up on one arm and fire? If so, are there
+Q: When a single LRM launcher carries 2 tons of        any penalties?
+ammo, may it switch between the tons (fire a           A: A prone mech with 2 gyro hits can still prop
+volley from ton A, then from ton B, then from A        up on one arm and fire. There are no penalties.
+again) or inust it use them up consecutively?
+A: The LRM's may switch between ton lots of            Q: The ranges for infantry weapons are different
+ammo.                                                  than for mechs. Are elemental weapons ranged as
+                                                       infantry, or as battlemcchs?
+                                                       A: As mechs.
+
+The Mech Factory Volume #1 Issue #2 Page 2
+
+
+                                  ASK FASA, continued
+
+Q: Ifa mech is "hidden" can this mech still be        down, per carrying-capacity rules, right?
+used to spot for C3 lance mates or does the act of    A: No. For ease of play you don't slow down.
+spotting for the C3 net reveal the mech as any use
+ofweapons would?                                      Q: What happens if two mechs attempt to charge
+A: The act of spotting for C3 does not reveal a       a third mech at the same time. I suppose this
+mechs position. Use of active sensors such as         would go for death from above too.
+TAG, or Narc would reveal its' position.              A: Yes, two Mechs can simultaneously charge a
+                                                      single target. Resolve all of the attacks, before
+Q: Do battlearrnor (elemental) units have to roll     you do any displacements, and displace by the
+8+ to avoid being destroyed when in a hex that is     initiative of each mech (I.E. when they moved in
+on fire?                                              the tum sequence).
+A: Battlearmor does have to roll an 8+ to avoid
+being destroyed.                                      Q: A Stalker has fallen down on the previous
+                                                      turn. During the movement phase the Stalker
+Q: If elementals are swarming a mech, can             player declares that he will stand up walking. The
+another mech take a shot at them?                     first attempt fails and because the Stalker only has
+A:No.                                                 1 MP left the mech cannot stand. Can the Stalker
+                                                      now use the remaining movement point to change
+Q: What attacks can a prone batlemech make            facing one hexside, or is the act of standing up the
+against elementals that are swarming                  only movement that may be attempeted on that
+him? If he was standing he could punch, but           turn.
+prone mechs may not punch. A thrash attack            A: The Stalker can expend that movement point
+could be used, but that doesn't sound quite right.    to change its' facing.
+A: Thrash attacks are the only thing they can do.
+                                                      Q: If ammo is in a section and all the internal
+Q: How does Arrow IV work with TAG? I'm               structure in that section is destroyed, docs the
+specificly looking at a situation where the firer is  ammo explode?
+2 or less boards from the target. Here is what we     A: You have to actually crit the ammo to get an
+are currently doing. Tum 1: Fire shot in air.         explosion.
+Tum 2: TAG-equipped unit attempts to TAG his
+target. Ifhe hits, the target takes a world of hurt.  Q: Ifa clan mech or an Inner Sphere mech with
+If not, it explodes off-board. The firer, then fires  an XL engine loses all of the internal structure of
+another round. He has to keep a round in the air      a left or right torso, without taking a critical, does
+at all times. This is a bit unwieldly, but it seems   it lose the engine as if it took at engine hits.
+to work. Is it anywhere close to the way it's         A: Yes, the destruction of the side torso caused by
+supposed to work?                                     internal structure damage results in everything
+A: Yes your description is the way it is suppose to   mounted in the side being destroyed. Clan mechs
+work.                                                 with XL engines would therefore take 2 engine
+                                                      hits, while Inner Sphere mechs would take 3.
+Q: Can a mech that has a leg missing change his
+hex facing while it is down? If so, may it change     Q: Why does the Masakari Omni Mech
+just one hexside or his full MPs? .                   (Configuration B) have a targeting computer.that
+A: Yes. It may change its facing by its full MP.      is 4 Tons/4 Criticals, when it only has 15 Tons
+                                                      weapons, which would only be 3 Tons/3 Criticals
+Q: How much do elementals weigh?
+                                                      (Gauss Rifle[l2], 3xER Medium Lasers[3] = 15
+A: One ton.  �
+                                                      Tons) Does the Masakari get to use the targeting
+Q: You earlier mentioned that elementals weigh        computer on its 2 SRM-6's? The additional
+one ton: Ifa point is riding on a mech, that would    weight would make it 4 Tons/4 Criticals.
+mean it is carrying 5 tons and hence would slow       A: The Masakari B was a mistake. (We make
+                                                      more of those than we care to admit.)
+
+             ll1c Mcch Factory Volume II I Issue #2 Page 3
+
+
+                                    Uncle Alvin's Body Shop
+
+We~co?Ie to the Body Shop. The body shop is a column in which we will discuss ideas and tricks for
+desrgmng and constructing your own battlemechs and vehicles.
+
+Critical Applications.                                  are the perfect weapon for attacking vehicles. By
+When designing your own mech, one of the                getting multiple rolls on the hit location chart, you
+biggest advantages you have is critical slot            increase your chances of getting critical hits.
+allocation. Several standard mechs have ammo in         SRMs are good at this type of attack. LB-X
+a location by themselves and any critical in that       Autocannons using cluster ammo are the best way
+location guarantees an ammo explosion. When             to deploy this type of attack. Not only do they get
+allocating your systems to critical slots, try to fill  multiple hit location rolls, but they also gain the
+up locations with less vital systems that 'protect'     minus 1 to-hit modifier needed to counteract most
+the more important systems. Try to fill the center      vehicles' high speed. �
+torso as this helps avoid engine and gyro hits, and
+put as many systems as possible with your ammo          Anti-Missile Systems on Vehicles
+to lower the chance of an ammo explosion. By            by Karl Johnson
+taking advantage of the reroll procedure (sec ask       Always try to work in at least one anti-missile
+FASA) further optimizations may be made. The            system on your vehicle designs. Vehicles are
+reroll procedure states that once an upper or lower     especially vulnerable to SRMs due to their crit
+location has been hit, all rerolls continue on that     capability and LRMs for their range. Multiple
+same upper or lower area. Placing a heat sink (or       anti-missile systems can make it even tougher to
+other relatively unimportant critical) by itself in a   get a critical. Furthermore, anti-missile systems
+lower torso becomes extremely wise. Fifty percent       can stop inferno rounds which are almost a
+of the time, a torso critical will hit the heat sink!   guaranteed death to a vehicle.
+Meanwhile the ammo in the filled upper torso
+now only has a I in 12 chance ofbeing hit!              CASE and XL Engines
+
+Weapons Configurations.                                 by Nate Barnes
+When designing your own mech, there arc                 When designing an Inner Sphere mech, do not
+generally two schools of thought for weapons.           bother using CASE with an XL engine. Case will
+The first type is centered around one weapon type.      only prevent an ammo explosion from spreading
+Examples of these are the Awesome with its'             to other locations. But, the ammo explosion will
+PPCs, and the Archer with its' LRMs. Enough             still destroy every critical in the section of the
+heat sinks arc usually available to shoot the           explosion. This will still destroy the XL engine
+primary weapons. These mechs are usually used           and result in a dead mech. Ifdesigning a mech
+for a specific missions (fire support, heavy assault,   for use in a campaign or role playing setting, you
+etc.) and can perform that mission well. A              may wish to consider using CASE with an XL
+disadvantage to a mech of this design is terrain        engine. While it is true case does not protect your
+where the mech is forced to operate outside of its'     mech, it is also true that CASE protects your pilot.
+mission parameters. The second type of mech has         Keeping a well trained mech pilot alive is worth
+a mix of long and short ranged weapons, with            the additional weight and critical that is required
+enough heat sinks provided to fire one group or         for CASE.
+the other. Which group ofweapons fired depends
+upon the range to the target. The classic example       Ferro Fibrous Armor Vs. Endo Steel
+of this type ofmech is the Stalker. Mechs of this       by Nate Barnes
+group are better equipped for general combat in         Always consider using endo steel instead of ferro
+most any terrain, but may be inferior for specific      fibrous armor on Inner Sphere mechs. While both
+missions. Consider what you want your mech to           require the same amount of critical slots, endo
+accomplish, and design accordingly.                     steel provides a much better weight savings.
+                                                        Consider the following example: A 75 ton Inner
+Vehicle Killers                                         Sphere mech with maximum ferro fibrous armor
+Weapons that generate multiple hit location rolls       has 50 tons available for weapons and an engine.
+                                                        That same mech with endo steel has 52.25 tons
+                                                        available for its' weapons and engine.
+
+The Mech Factory Volume #I Issue #2 Page 4
+
+
+Battletech- Blind Combat
+
+           One of the most fascinating ways to play    icates the location to alliance members. This
+Battletech is to play a blind scenario. In a blind,    allows a lance member to fire on a unit not seen
+all battlemechs start concealed from the view of       by that lance member but spotted by someone else.
+the enemy, and remain hidden until an enemy unit
+can actually see the battlemech. �                     Torso Twists: A unit may twist during the torso
+                                                       twist phase. Effectively, this changes the forward
+           The largest drawback to the blind           firing arc, the area that the unit has vision in, and
+scenario is the requirement of a referee. This         the targets it may fire at.
+neutral person is responsible for judging and
+announcing the sightings of all enemy mechs.           Movement: Each player moves his units on his
+Just because you can not play does not mean that       map in accordance with normal movement rules.
+judging a blind is not fun. Many times it is more      When the unit begins moving it should be made
+exciting to see the players engage in a "dance of      clear to the referee whether the movement is a
+death" as they cautiously creep into each others       walk or a run. Once all hexes have been moved,
+trap. To set up a blind scenario, two identical        the referee will check to see if any sightings have
+maps are required. A city, with its tall buildings,    occurred. At the point of movement where a new
+and winding roads, is the perfect location to run a    sighting occurs, the referee stops the moving unit,
+blind. Once the maps are prepared, a barrier           places the appropriate units on both maps, and
+should be placed between the two. A sheet of           explains to the players what has been sighted. At
+cardboard, a large box, or nearly anything could       this point, the moving player can continue his
+be used to hide the maps from the two opposing         movement, or choose to expend his remaining
+sides. There are several variations to a blind         movement points in a different manner.
+scenario. They will be discussed in detail below.
+Remember the rules we lay out are guidelines.          Jumping: When a unit jumps, it is assumed to
+Much like Role Playing games, the referee may          jump as many hexes high as the jump was long.
+have to make a judgement call about a new              For sighting purposes, a jumping mech may spot,
+situation not covered by the rules. If, as a referee,  and be spotted by enemy mechs. Unlike other
+you feel that a specific rule is not fair, or would    forms of movement, a jumping mech does not get
+like to experiment with others, feel free to           an exact ID of mechs he has spotted. Rather, it
+experiment. Remember, it is not the rules of the       gets an approximate location and size of the
+blind that is important. It is the concept, the        enemy mech. If the jumping unit was facing in a
+concept of fighting a totally unknown and              different direction than it is landing, the unit is
+concealed opponent, that makes the blind an            assumed to make all facing changes before the
+exciting Battletech variation.                         jump actually took place. A jumping mech must
+                                                       declare its' target hex before the jump actually
+Basic Rules.                                           takes place. A jumping unit can not change its'
+                                                       target hex in mid jump, even if it spots enemy
+Vision: Battlemechs have a 120 degree arc of           mechs during its' jump. An exception may be
+vision. This area of vision is the forward firing      made if an enemy unit is currently occupying the
+arc of the battlemech. Note that page 22 of the        target hex. In this case, allow the jumping mech
+Battletech Compendium illustrates the forward          to change its' jump by I hex provided the new
+firing arc. A battlemech may not see an opponent       target hex is at the same or a shorter distance. If
+that is not in his forward firing arc. Note the        no hexes are available, the mech is forced to make
+concept of continuous lock-on is not valid. When       an involantary death from above attack. The
+a unit is sighted, its' location is momentarily        mech that shortens its' jump by one hex still
+known. The unit could continue moving and              generates heat as if it completed the entire jump,
+move out of the forward firing arc and become          but is only considered to have moved the lesser
+'hidden' once again.                                   number of hexes for purposes of the jump bonus.
+
+Targets: A unit may not fire at a target unless the    Fire:
+target is spotted. Note that one players units may     All units fire must be written down at the start of
+not have not spotted the others, and may be fired      the fire phase and then resolved accordingly.
+upon, without any response. Once a member of           Prior to the firing phase, the referee will let each
+your lance (or unit) spots a mech, he commun-
+
+The Mech Factory Volume #1 Issue #2 Page 5
+
+
+Battletech - Blind Combat, continued
+
+player know the movement modifier for all              "color" for each mech location. In this variation,
+possible target mechs within sight. The normal         a player is told that the a1mor in an area is
+procedure of announcing fire according to initiative   "white" for no damage, "yellow" for up to 50%
+will not work, as it will give away a units presence,  damage, "red" for over 50% damage, and "black"
+before all fire is announced. Ifa mech is blindsided   if all armor in an area has been destroyed.
+or fired on from an unspotted mech, he gets no
+return fire. A player will know what weapons were      Advanced Spotting Rules: The basic spotting
+fired at him, even weapons that miss.                  rules do not take into account that a mech pilot is
+                                                       busy doing many things while moving. Advanced
+Rear Firing Weapons: Certain mechs carry rear          spotting rules take into account whether a mech is
+firing weapons. While rear firing weapons do not       walking, running, or jumping, and assigns a die
+give a mech pilot 360 degree vision, they do           roll that is required to spot the enemy mech.
+provide some big advantages. In the normal             Chances are also given for spotting units that are
+sequence of fire, if a mech is 'blindsided' or fired   outside of the mechs foreward firing arc.
+on from a unseen mech, he gets no return fire.         These pictures define the arcs used in the spotting
+But if the mech is carrying rear firing weapons,       charts.
+and the target is in the mechs' rear firing arc, the
+mech may return fire. This weapons fire is after                                               S: Side
+damage has been resolved. Thus they must
+survive the initial surprise attack to fire. Rear
+firing weapons may fire in the 'normal' fire phase
+if they are firing at an already spotted unit.
+
+Damage: Each player still rolls his own dice, and
+determines hits and damage location. Damage
+and criticals are not kept secret, but a units heat
+status is.
+
+Physical Attacks: After weapons attacks, units         To spot an enemy mech, you must roll greater
+that were 'blindsided' during the fire phase may       than or equal to the number on the chart. (on a
+torso twist to face an enemy that just shot at him.    2D6 Roll)
+If the enemy is at range 1, the unit may attempt       There are three times when player gets to roll for
+physical combat.                                       spotting. These are when he is moving, when an
+                                                       enemy mech is moving, and at the end of the tum.
+VARIATIONS.                                            The first is when a players' mech is moving and
+                                                       by that movement, an enemy mech enters a zone
+Secret Modifiers: A mechs' defensive modifier is       of vision. The second is when he is is not moving
+not announced until all fire has been plotted.         (either is done moving or has not moved yet) and
+                                                       an enemy mech moves into his zone of vision.
+Secret Weapons Fire: The referee conducts all          And finally, after all movement is done and mechs
+weapons fire and reports to each player what           have made their torso twists, a roll is made before
+weapons hit. In this case, weapons that missed         fire is plotted.
+are not reported.
+                                                                YOUR MECH ACTION
+Secret Damage: The referee conducts all damage
+location rolls, and reports to the player what         Arc      WALK  RUN         JUMP
+locations have been hit and criticals have been        Primary                    5
+suffered. The player shooting is only told what        F01ward  2     3           7
+weapons hit, not where and what damage they            Side                       11
+caused.                                                Rear     4     5           14
+
+Limited Damage Knowledge: A variation of                        8     9
+secret damage tells players a targetting system
+                                                                12    13
+
+The Mech Factory Volume #I Issue #2 Page 6
+
+
+                            Blind rules, continued
+
+         ENEMY MECH ACfiON             FINAL PHASE
+                                       Arc
+Arc      WALK  RUN          JUMP       Primary      (After Torso Twist)
+Primary                     1          Forward      0
+Forward  0     4            5          Side         2
+Side                        10         Rear         7
+Rear     2     5            13                      11
+
+         1     5
+
+         0     2
+
+Pilot Skill: The above charts are based on a pilot skill level of four. Pilots with skill levels less than four
+have a better chance of success, those with pilot skills greater than 4 have a worse chance of success. To
+
+calculate your die roll modifier, subtract the pilots skill level from 4. Add this number to your die roll for
+
+spotting. Example: A pilot 3, that is running, has a mech enter his side arc. Normally he would have to
+
+roll 9 or better on 206 to spot the mech. But his piloting skill would give him 4-3 =+ 1 modifier to the
+
+die roll. Thus he would have to roll 8 or better to succeed. Note that a 5 pilot in the same situation would
+have to roll a 10 or better to succeed.
+
+Nighttime: A fascinating variation of the blind is to play in normal terrain, but play at night. Use the
+spotting rules above, but subtract 1 from the die roll for every hex (greater than one) away that the enemy
+mech is. Example: To spot an enemy mech that is 5 hexes away subtracts 4 from the die roll. To spot an
+enemy mech one hex away has no penalty. Of course if a mech with a spotlight turns its' spotlight on,
+these modifiers are negated.
+
+                                     CITY BLIND
+
+Now that you have read all the rules, you are ready to run your first Blind scenario. The first time you
+referee stick with the basic rules. As you get more comfortable experiment with some of the optional
+rules.
+
+SETUP:                                                                   e� Building
+                                                                               Road
+
+                                  X
+
+                                   0
+
+                                  m
+
+                                  "C
+                                  L.
+                                  m
+                                  0                                      N
+
+                                  ..0
+
+                                  "C
+
+                                   L.
+
+                                  m
+
+                                  u
+
+Use the Hills/Residential map from map set 3 and ignore all elevation changes. Every "open" space is a
+actually a building. Alii hex buildings are Ievell: 15 CF, 2 hex buildings are level2: 40 CF, 3 hex
+buildings are level2: 65 CF, 4+ hex buildings are level3: 90 CF. Ifyou do not have map set 3, feel free
+to design your own city.
+
+Forces: Allow each player to select a force of 4 mechs whose total weight is 250 tons or less. Do not let
+
+the players know what mechs the opponents have chosen. Have the forces enter on opposite sides of the
+map.
+
+Special Rules: Use the basic blind rules. All hexes that are not building hexes are considered concrete
+
+hexes. Remember, skidding rules are in effect. If buildings are entered, use the basement chart on page
+51 of the Battletech Compendium to determine if a basement is present.
+
+                                                       The Mech Factory Volume #I Issue #2 Page 7
+
+
+Legend for Mech Summary Sheets
+
+Name= Name of BattleMech                                    Tons= Weight ofBattleMech
+WIR/J =walking speed/running speed/ jumping distance of
+BattleMech                                                  TS =Triple Strength Myomer
+HS = Total # of heat sinks
+Armor= Total number of Armor pips on DattleMech             M=MASC
+EPC =Total# of ER Particle Projection Cannons on
+DattleMech                                                  D = Double Heat Sinks
+SLIMULL =Total# of small lasers/ medium lasers/large
+lasers                                                      PPC =Total #of Particle Projection Cannons on BattleMech
+AC '115/10/20 =Total# of Autocannons (amount of ammo) i.e.
+AC2s/AC5s/AC10s/AC20s                                       GR = Total # of Gauss Rifles (amount of ammo)
+LRM 5/10/15/20 =Total# ofLRMs(amount of ammo) i.e.
+LRM5s/LRM10s/LRM15s/LRM20s                                  ERL ==Total #.of ER large lasers
+ArUBAP/Narffag =Total# of Artemis IV FCSs/Beagle
+Active Probes/Narc Missile Beacons (amount of ammo)/TAGs    SP/MP/LP =Total# of small pulse/ medium pulse/large
+MG =Total# of Machine Guns (MG ammo is not listed)
+                                                            pulse lasers           .
+
+                                                            UL5/LB10 = Total #of Ultra AC5s/LBX-10s (amount of
+
+                                                            ammo)
+
+                                                            SRM 'JJ4/6 = Total #of SRMs, Streaks are denoted by aS
+
+                                                            following the# i.e. 1S(50)/0/0 would be 1 SRM 2 Streak
+
+                                                            AMS =Total# of Anti-Missile Systems (amount of ammo)
+
+                                                            ECM = Guardian ECM Suite
+
+                                                            Flamer =Total# of Aamers
+
+Source = Where the BattleMech record sheet or where the     BL= Mech described in the "Blood of Kerensky" Trilogy
+Mech is described if there is no record sheet               Vol. 2 "Blood Legacy"
+V1 = Record Sheets Vol. I Light Mechs                       V2 =Record Sheets Vol. 2 Medium Mechs
+V3 =Record Sheets Vol. 3 Heavy Mechs                        V4 =Record Sheets Vol. 4 Assault Mechs
+V6 =Record Sheets Vol. 6 3055 Mechs                         R2 = Reinforcement Sheets 3050 Mechs
+3055 =Variant described in 3055 Technical Readout           MAC= Mech described in McCarron's Armored Cavalry
+RI = Mech described in Rhonda's Irregulars                  MF# = Mech Factory Issue #
+
+         ALN-ASSAULT-1
+
+The Mech Factory Volume #1 Issue #2 Page 8
+
+
+LiRhl Ad?. Tech Meehs Tons W/Rfl HS Arm. pp( EP< GR ~L/Ml.JU SP/MP/Lf ERL AC 2/S/10/20 ULSILBH LRM 5110115120 ArtiB AP/Narlra~ SRM 214/6 AMS MG Flam ECM Source
+
+FIREBAll.ALM-70     20 11117~ 10 64                                                                                 1S(S0)~               I                                                                                                    R6
+
+FIREBAll. ALM-7E    20 11/17~ 10 (:f)              0~                                                                                     I                                                                                                    3055
+
+FIREBAll. ALM-7F    20 11117~ 10 69                0/1~                                                             !S(S0)~/0                                                                                                                  3055
+
+A..EAFLE-17         20 619~M 10 48                 2~~    0~                                                                                 I                                                                                                 Rl
+
+HORNET HNT-171      20 51813 10 63                 0/1~                                 1(24)~~~                                   1(12)                                                                                                       R2
+
+LOCUST LCI'-1L      20 8/lWI"S 10 64               0/1~                                                                                   2                                                                                                    VI
+!f.?.�Y.g_!�!::2!?........�.......-�--~-9.. 8/1~ ..!.9�. 45 ..... .... ...... .��....�...... ..._.......... ..... ..�................. ............... �����~.\?-.~).'!!!.9!.9���� �������������������������� ������������������ ......... -��� ........ ....... VI
+LOCUST LCf-3M       20 8/1~ 10 53                  411~                                                                            1(12)                                                                                                       R2
+
+LOCUST LCI'-3S      20 8/12~ 10 45                 011~                                                             2S(50)~/0                                                                                                                  VI
+
+MERCURY MCY-97      20 8/l~M 10 54                 111~                                               0/1~~                                                                                                                                    R2
+
+MERCURY MCY-99      20 8/lWM 10 54                 2~                                                                                                                                                                                          VI
+
+STINGER STG-5M      20 61916 10 56                 011~                                                                            1(12)     I                                                                                                 R2
+
+TIIORN TIIE-N       20 619~ 10 69                  0~                                   1(24)~~/0                                                                                                                                              VI
+
+WASPWSP-IS          20 61916 10 54                 2/0~   01110                                                                              I                                                                                                 VI
+
+WASPWSP-3M          20 61916 10 45                        01110                                                     1(50)~~                                                                                                                    R2
+
+WASPWSP-3W          20 61916 10 36                 4~/0   W/0                                                                                                                                                                                  V1
+
+ARACHNOID ARC-1     2S I0/15~M 100 88              0/1~   01210                                                                                                                                                                                MF#2
+
+COMMANDO            2S 619~ 10 54                  0/1~                                               1~~~          1S(50)/011(30)                                                                                                             R2
+
+DARTORT-3S          2S 9/14~ 10 S6                        31010                                                                                                                                                                                V6
+
+DARTORT-3T          2S 9/14~ 10 56                 01310                                                                                                                                                                                       3055
+
+KOTOKT�P2           2S 8/12/0 100 80               1~/0   0/0/1                                                                           2                                                                                                    SOL
+
+MONGOOSE MON-66     2S 8/12~ 10 89                 11310                                              0/1~/0                                                                                                                                   VI
+
+TARAN11ll.A ZPH-IA  2S 8112/8 100 72               0~                                                               IS(50)/0/0                                                                                                                 V6
+
+BATTLEHAWKBH-K305 30 51815 liD 101                        01310                                                     IS(50)/0/0 U12)                                                                                                            V6
+
+FALCON FLC-4P       30 61915 12 96                 2~/0   0/1/0                                                                    1(12)                                                                                                       R2
+
+FIREFLY FFL-4B      30 51814 10 104                01310                                1(24)~~/0                                  1{12)                                                                                                       R2
+
+HAMMER HMR-3M       30 518~ 11 96                  01310                                2(48)/0/0/0   W/010                                                                                                                                    V6
+
+HERMES HER-IS       30 9/14/0 10 90                0~                                                                                        I                                                                                                 VI
+~~..~.13;:2~.....................:~.. 9114/0M 10 45 ..... .... ...... 0~ ............... ...... .................... ............... ......................... ........0../..1..~...~......... ..........�....... ......... ..... ........
+HERMES HER-3SI      30 "9i14iiiM. 10 45            0~                                                                                                                                                                                       I    R2
+
+                                                                                                                                                                                                                                               ���vr���
+
+HERMES HER-3S2      30 9114/0M 10 45               01110                                              0101011                                                                                                                               I VI
+                                                                                                      1111010                                                                                                                               1 V6
+IDTMAN HM-1         30 7/li~M 10 so                01310                                I (24)/0/0/0
+
+HUSSAR HSR-2000     30 9114/0 100 27                             I                                                                                                                                                                             VI
+
+JACKALJA-KL-1532    30 7111~ II 96       1                                                                          IS(50)/0/0 1(12)                                                                                                           V6
+
+JAVELIN JVN-IOP     30 61916 10 64                                                                                  2S(50)/011(15                                                                                                              R2
+
+MANTIS SA-MN        30 9114/0M 12D 89              211~             CLAWRA&LA                                                                                                                                                                  SOL
+
+SCARAB US SCB-9A    30 10/15~ 10 99                2~               HATCHET                           0101011                                                                                                                               I V6
+
+SCARABUS SCB-TSM    30 10115/0TS 10 99             2/3/0            HATCHET                                                                                                                                                                 I 3055
+
+SLAMMER HMR-3M2     30 51810 11 96                 01110                                2(96)/0/0/0   210/0~                                                                                                                                   3055
+
+SPIDER SOR-7M       30 8112/8 10 54                       01210                                                                                                                                                                                R2
+
+URBANMECH UM-R63    30 21312 II 96                 1~/0   1/0/0                011(10)                                                                                                                                                         R2
+
+VALKYRIE VLK-QO     30 51815 10 105                       01110                         0/1(12)10/0   1101010                                                                                                                                  R2
+
+FIRSTARTER FS9-S    35 61916 10 88                 ~~                                                 0111010                      1(12)     4                                                                                                 R2
+
+FIRESTARTER FS9-SI  35 61916 10 88                 ~~                                                                              1(12)     4 I VI
+
+HOLLANDER BZK-F3    35 518~ 10 71           1(16)                                                                                                                                                                                              V6
+
+HOLLANDER BZK-Gl    35 518~ 10 108                 0~                          0/1(20)                                                                                                                                                         3055
+
+JENNER JR7-K        35 7/11/5 10 63                01410                                                            011J2S)_~                                                                                                                  R2
+
+LONGSHOT LNB-IB     35 7/11~ 100 96                2~                                                 0/0/1(6)/0 0/012(30)                                                                                                                     SOL
+
+OSTSCOUTOTT-7K      35 8/12/8 10 72                                                                   0101011                                                                                                                                  R2
+
+PANTIIER PNT-!OK    35 4/6/4 13 104      1                                                            1101010       011(25)~                                                                                                                   R2
+
+RAVEN RVN-IX        35 51810 12 64                 0~                                                               0/011(15)                                                                                                               I VI
+
+RAVEN RVN-3L        35 61910 II 81                 0~                                                 01111 (_6)/1  0~11(15)                                                                                                                I R2
+
+SPECfOR SPR-5F      35 7/llfi 100 119              11211                                                                                                                                                                                    I MAC
+
+VENOM SOR-9K        35 8/12/8 12 63                       01410                                                                                                                                                                                V6
+
+VENOM SOR-9KA       35 8/12/8 12 99                       01310                                                                                                                                                                                3055
+
+VENOM SOR-9KB       35 8/12/6 13 81                       01310                                                                           I                                                                                                    3055
+
+VIPER VPR-3X        35 61910 10 116                                            0/1(20)                              15(50)/0/0                                                                                                                 MF#l
+
+WOLFHOUND WLF-2     35 61910 IOD 119               0/4/0         I                                                                                                                                                                             R2
+
+
+     Medium Ad�. Tech. Mec:ht  Tons WIR/J HS Arm. PP<: EP<: GR SUMUL SP/MPILF ERI AC '215/10120 ULSILBI  lRM 5/10/15120 Art/BAP/Nar/Ta SRM 2/416 AMS MG Flam EO. Source
+ ASSASSIN ASN-23
+CICADA CDA-3M                  40 7/lln 10 72                         0/1/0                              I (24 )IOKl/0  1/0/0Kl                                   R2
+ CHEETAH CliT-2P
+ CliNT Cl.NI'-2-3U             40 8112/0 lOD 64      01210 lKl/0                              1(201'0                                                             R2
+ DAIMYO DMO-lK
+ HERMES ll HER-5S              40 11nn 12D 136                        01510                                                                                       MF#l
+SENTINEL S1N-3l
+SENTINEL S1N-3M                40 61916 lOD 72    1                   01210                                                                                       R2
+TSUNAMI TS-Pl
+VULCAN VT-SM                   40 S/810 110 134   1  01210                                                                          00/1(30)                      V6
+VULCAN VT-5S
+WATCHMAN WTC-4M                40 619/0 lOD 120                       0/1/0                   1(20)10                                                          1  R2
+WHTIWORTH WTH-2
+BLACKJACK-BJ-2                 40 61910 10 88        1/0/0                                    1(201'0                               1S(50)10Kl                    V2
+DAEDALUS DAD-3C
+HATCHETMAN HCT-SS              40 6/9/0 10 88        011/0                                    1(201'0                               l(S0)/00                      R2
+KOMODO KIM-2
+KOMODO KIM-2A                  40 61916 lOD 136      01210                                                                          IS(50)10Kl             2      SOL
+PHOENIX HAWK PXH-3D
+PHOENIX HAWK PXH-3K            40 619/6 11D 80                        0/1/1                                                                                I I    R2
+PHOENIXHAWK PHX-3M
+PHOENIX HAWK PXH-3S            40 6/9KlM 10 90       0/1/0                                    1(201'0                                                      1 1    V2
+SNAKE SNK-lV
+STEALTH STH-10                 40 S/815 12 136       01211                                                                                                 2      V6
+VINDICATOR VND-3L
+WOLFrRAP WFI'-1                40 41614 10 128       0/1/0                                               012(24 )Kl/0   2/0/0Kl                                   R2
+WYVERN WVE-SN
+CENruRION CN9-D                45 41614 11D 136                               2                                                     4S(l 00)/Q.l::                R2
+CENruRION CN9-X
+CRABCRB-27                     45 619/6 lOD 128      lKl/0 OKl/1                                                                    012(25)/1 (15)         1      SOl
+ENFORCER ENF-SD
+HUNCHBACK HBK-SM               45 41614 10 152                        Of3/0      1 HATCHET 0/1(10)                                                                R2
+HURON WARRIOR R4L
+NIGHTSKY NGS-4S                45 S/815 14D 120      0/l<YO                                                             0/0/0/1                     2(24)         1 V6
+RONINSA-RN
+STARSLAYER STY-3C              45 S/815 14D 120      0/S/0                    1                                         0/0/011                     2(24          1 3055
+TREBUCHETTBT-7M
+APPOLLO APL-lM                 45 619/6 120 114                       012/0 2                                                                       1(24)         V2
+DERVISH DV-70
+GRIFFIN GRF-IDS                45 619/6 12D 143                       01210 2                                                                                     ~
+GRIFFIN GRF-lM
+GRIM REAPER GRM-PR29           45 61916M lOD 128                      01210 2                                                                       1(24) 1          R2
+HOPUI'E HOP-40
+KINTARO K.T0-19                45 61916M 12D 152     01210 0/0/1                                                                                    1(24 2        V2
+KINTARO K.T0-20
+SCORPION SCP-10                45 S/815 11D 112                                               011(20)                               3S(S0)10Kl                    V6
+SHADOWHAWK SHD-202
+SHADOWHAWK SHD-SM              45 7/11nM 10D !52     0/210                                                              0/1/0Kl 1S(S0_10/1(15)                    V6
+THANOTOS THS-4A
+WOLVERINEWVR-70                45 41614 lSD 144   1                   0/1/0                              1(24)IOKl/0                                              R2
+WOLVERINE WVR-7K
+WOLVERINEWVR-7M                45 619/0 10 128       01210                                    0/1(20)    0/1 (12)Kl/O                                             R2
+WRAITHTRI
+                               45 41614 12 152                W/1                                        0/1 (12)/0/0               0/0/1(15)                     V2
+                                                              01210
+                               so 619/0 10 136       1(8)                                     0/1(20)    0/1(24)/010                                              R2
+                               so S/8/0TS 10 168               11112
+                               so S/8/0 16 161                 lKl/0  Of3/0                              011 (12)Kl/O                                             BL
+                               so S/815 12 161                01210
+                               so 41610 130 160      1(16             lKl/0                   I                                                                   R2
+                               so S/810 11 160                        0/110
+                               so 61916 110 152                11212  11211   1               0/1(20)                                                             R2
+                               so S/810 !OD 161               Of3/0   OK>/ I
+                               so S/815 110 169                                  0/0/0/1(5)                                                                       R2
+                               so S/815 lOD 120
+                               ss 41610 lOD 184                               1                                                                                   V6
+
+                                                                                 1 HATCHET                                                                        V6
+
+                                                                                 CLAW LA                                4/0/0Kl     0/4(SO)Kl                     SOL
+
+                                                                                                                                    0/1(2S)Kl                     MAC
+
+                                                                                                         OKl/2(1~0      0/0/1(6)Kl                                R2
+
+                                                                      W/0                                0012(32)10     2/0/0Kl                                   V6
+
+                               55 S/815 lOD 143      01210                                               0/2(24)Kl/O    0/1/0/0     25(100)10~                    R2
+                                                                 OKl/1
+                               ss S/815 140 !52                                                          00/0/1(12)     1/0/0/0                                   V2
+
+                               55 S/815 140 152   1                   lKl/0                              OKl/0/1 (12)                                             R2
+                                                                      0/1/0 1
+                               ss S/810 !OD 184                01210                                     0/0/0/1 (12)               00/1(15) 1(12)                V6
+                               ss 41610 16 184                 01211
+                               ss S/810 10 179    1                                           0/1(20)    1(24)/00/0                                               R2
+                                                               01210
+                               ss S/810 100 179                0/1/0                                     1(24)101010    0/011(6)Kl 0012(30)                       V2
+                               ss 6/9/0 10 112       1(16
+                               ss 51813 12 104                                                           1(24 )101010               0012(30)                      R2
+                               ss S/8/S 100 168
+                               ss 518100 10D 184                                                                                    00/1(15)                      R2
+                               ss 518/SM 13 179
+                               ss 51815 130 184                                  0/1(20)/010             1(24)10/010                25(50)100                     V2
+                               ss S/8/SM 120 160
+                                                                                              1(20)10    01010/1(6)                 !S(S0)/010                    R2
+
+                                                                                                                                                           16     MFI2
+
+                                                                      0/1/0                   1(20)10                               0/011(15)                     R2
+                                                                      111/1
+                                                                      01210 2                                                       0012(30)                      Vl
+
+                                                                                                                                    00/1(15)                      V2
+
+                               55 1111n IOD 161                       012/1                                                                                       V6
+
+
+   Heavy Adv. Tech. Mechs  Ton W/Rfl HS Ann. PPC EP< GR <::T /Ml/1 SP/MP/Lf ERl AC 2151! 0120 ULSILBH LRM 5/!IY15/20 Art/BAP/Nar!Ta SRM 21416 AMS MG Flam ECM Source
+ANVIL ANV�3M
+CHAMPION CHP-IN            60 518/3 120 !52                 012/0 01012                                                                                                                       V6
+DRAGON DRG-SN
+GRAND DRAGON DRG-5K        60 S/810 10 145                  WJO                                0/1{20)                           1101010                010/1{15)                             R2
+LANCELOT LNC-25-01
+NECROMANCER NC0-13         60 S/810 10 160                  0/110                              1{20)10 0/1{24)10/0                                                                            V3
+OSTROC OSR-20
+OSTSOL OTL-SM              60 61910 130 160       I         01310                                             0/1(24)1010                                                                     R2
+PALADIN PAL-2A
+QUICKDRAW QHD-SK           60 61910 130 !52 I               0/1/2                                                                                                                             V3
+;QUICKDRAW QHD-SM
+RifLEMAN RFL-SO            60 S/810 100 201          1{16)                                     0/1(20)                                                                                        MF#2
+RIFLEMAN RFL-SM
+WARLORD WLD-JP             60 51810 IS 144                  0/210             2                                                                         0/1(25)/0                             R2
+BOMBARDIER BMB-120
+AXMAN AXM-IN               60 51810 160 144                            0/4/2                                                                                            1(12)                 R2
+CATAPULT CPLT-C3
+CRUSADER CRD-40            60 51810 100 197                            0/0/1                                                     !1010/0 2S{50)/0/1{15                         7              SOL
+CRUSADER CRD-4K
+CRUSADER CRD-SM            60 518/S 170 143                 01610                                                                                       0/1(25)/0                             V3
+CRUSADER CRD-5S
+EXTERMINATOR EXT-40        60 51815 130 143                 0/4/0                                             0/1{12)10/0                               0/l{OS)/0                             R2
+JAGERMECH JM6-DD
+MORPHEUS MR-Pl             60 4/610 170 144       2         01212                                                                                                                             V3
+TEMPEST TMP-3M
+THUNDERBOLTTDR-7M          60 4/610 120 136                 0/212                              2(20)/0                                                                                          R2
+THUNDERBOLT TDR-9S         60 51815M 120 201                                                                                                                                                  MF#l
+THUNDERBOLT TDR-9SE                                                    01312
+ARCHER ARC-4M
+ARCHER ARC-5R              6S 51810 100 200                                                                   0/0/0/2(12)                               0/1(25)/0 1/(12)                      V3
+
+-AR-C�H-ER-A�R-C--5-S      65 4/614 IOD 197 I HATCHET 01310 0/0/1                0/0/0/1{10)                                                                                                  R2
+
+ARCHER ARC-SW              6S 4/614 15 160                  0/4/0                                             ARROWIV{S)                                                                      R2
+CAESAR CES-3R
+CATAPHRACT CTF-30          6S 4/610 13 192                             012/0                                  010/2(16)/0                               2S(50)/0/0                            V3
+CATAPHRACT CTF-3L
+DAIKYU DAI-01              6S 4/610 ~ 192         --- 0/210            012/0 r--� �-�-�--- - - - ~Q.~).!Q~ 0/0/2(16)/0 ---�----- _010~!-~- 2S(50)/0/0 1(12) 1                            f - - V3
+EXCAUBUR EXC-Bl                                                                                                                                                                   1           R2
+GALLOWGLAS GAL-IGLS        65 4/614 130 192                     0/210
+GALLOWGLAS GAL-2GLS        65 4/6/0 IOD 192                                                                   0/0/2{16)/0                               0/012{15)                 I           V3
+GRASSHOPPER GHR-51
+GUILLOTINE GLT-3N          65 61916 IOD 168                 114/0                                             0/1 ( 12)/0/0                                             1{12)                 V3
+GUILLOTINE GLT-SM
+HERCULES HRC-LS-9000       65 41610 10 116                             012/0     I(45)10/0/0 2_(40)10                                                                                         R2
+THUNDER THR-IL
+WARHAMMER WMH-7M           6S 61916 IOD 208                 0/1/0 012/0                                                          0/1/0/0                                1{12)            I SOL
+WARHAMMER WMH-7S
+BANDERSNATCH OIA           65 4/6/4 liD 208          1(16 01310 0/0/1                                                                                   0/0/1{15)                             V6
+BLACK KNIGHT BL6-KNT
+FALCONER FLC-SR            65 4/6/0 ISO 206                 0/3/0             I                               0/0/1(16)/0                               IS{50)/0/0             2              R2
+FLASHMAN FLS-SK
+MARAUDER MAD-SO            6S 41610 ISO 208       I         0/3/0                                                                                       0/011{15) 1(12) 2 2                   V3
+MARAUDER MAD-SM
+MARAUDER MAD-5S            65. 41614 ISO 208                0/3/0 0/0/1                                       0/1(12)/0/0                                                                     V3
+ONSLAUGHT SA-OS
+ORIONONI-M                 70 4/610 IOD 216                 0/4/0             .J_ �-�----..-- .............-  0/0/012{24)        210/0/0                                                      R2
+RAKSHASA MDG-JA
+PENETRATOR PTR-40          70 4/6/0 .J.~Q. 184    -�- -� - � �                                                __9!.Q!.~Q}).{p__  ......... ---��-�--��  ����--�-��-�--  �---r--   --�-�  ~--     V3
+WAR DOG WR-DG-02FC
+                           7ii"" �-416io- -208 -                       0/4/0                                  0/012(32)/0        0/0/1(6)/0 2S(IOO)/O/O                                       ���-:v3-�
+                           IOD
+
+                           70 4/610 100 208                                                                   0/0/012(24)        0/0/1(12)10            012{50)/0                             V3
+
+                           70 4/610 160 168       I 1(16               0/4/0                                                                                                                  R2
+
+                           70 4/614 16 176                  0/4/0                              I (20)/1 (20)                                                                                  R2
+
+                           70 4/6/0M 160 176      I                    0/4/0                   0/1(20)                                                                                        V3
+
+                           70 5/S/0 liD 192       I         0/1/0                              2(40)10 1(24)/010/0                                                                            V6
+
+                           70 51810 12 120           1(16)             1/0/0                                  O/O/IYI(l2)        1/0/0/0                                1{12)                 RI
+
+                           70 4/613 lSD 192       I         1/012 0/210                                                                                                                       V6
+
+                           70 4/6/3 IOD 192          1(16) 1/012 0/1/0                                                                                                                        3055
+
+                           70 4/6/4 22 20S                  0/210             I                                                                         IS(I00)/0/0 1(12)                     R2
+
+                           70 4/614 25 192                  014/1                                                                                       0/011(15)                             V3
+
+                           70 4/614 25 192                  0/4/0             I                                                                         0/011{15)                             R2
+
+                           70 518/0 120 197       I                    2/110                   011(20)                                                  IS(50)10/0 1(12)                      V6
+
+                           70 5/S/0 liD 216                            0/3/0     0/0/0/1( 15)                 I (24 )/0/0/0                                                                   V6
+
+                           70 4/610 lSD 160       2                    012/0                                                                            0/0/1(15) 1(12) I                     ~
+                                                                       012/0                                                                            2S(50)10/0
+                           70 4/610 lSD 16S       2         210/0                                                                                                                                V3
+
+                           75 4/610 JOD 176                 0/610                              012(40) 3(4S)/0/0/0                                                                            V6
+
+                           75 4/6/0 20 20S I                1/412                                                                                                                             V3
+
+                           75 51815 !OD 192       I 1(16 0/4/0                                                                                                                                V6
+
+                           75 51810 ISO 216                 0/5/3                                                                                                       1(12)     I           V3
+
+                           75 4/614 160 224       2                    0/211                                                                            IS{S0)/0/0                            R2
+
+                           75 4/614 160 IS4                            01212                   0/1(10)                                                                                        V3
+
+                           75 4/610 160 IS4       2 l(S)               012/0                                                                                                                  V3
+
+                           75 51815 JOD 192                 0/0/1                              1(20)/0                                                  0/012(30)              6              SOL
+
+                           75 41610 liD 224                 012/0                              0/1(20) 0/0/0/1(12)               0/0/1(6)10             0/1(50)/0                             R2
+
+                           75 5/S/0 !50 215                 012/0 01110 2                                     012(24)/0/0        2/0/0/0                                                      V6
+
+                           75 4/6/4 120 20S                            016/0 2                                                                                          1(12)                 V6
+
+                           75 41610 IOD 197          1(40              11211                                                                            2S{OS)/O/O 1{24)                 I V6
+
+
+Assault Adv. Tech. Mechs Tons W/RJJ                                                               HS Arm. PPC EPC GR ~LIMLILI SP/MPILP ERl AC 215/!0fl.O                                     UL5/LBIC LRM 5/1 0/15fl.O An!BAP/Nar/Ta  SRM 2/4/6       AMS MG Flam                                                        ECM       Source
+                                                                                                                                                                                                                                      2S(50)/0/0                                                                                     R2
+AWESOME AWS-9M         80 4/6/0                                                                   20D 247    3         1/0/0 01110                                                                                                                              10                                                       ........    R2
+                                                                                                                                                                                                                                       0/0/1(15)                 2                                                                  SOL
+CHARGER CGR-3K         80 5/8/5                                                                   12D 179                      01410                                                                  0/0/0/1(12)    1/0/0/0                                                                                               I         R2
+                                                                                                                                                                                                                                       0/012(30)                                                                                     R2
+CUDGEL CDG-IB          80 5/8/0M                                                                  16D 232              MACE 21010                                                                                                                                                                                          I         V4
+                                                                                                                                                                                                                                                                                                                                     V4
+GOLIATH GOL-3M         80 4/6/0                                                                   17 240        1(8)                                                                                  0{2(24)/0/0                                                                                                                    V4
+                                                                                                                                                                                                                                                                                                                                     V4
+HATAMOTO-CHI HTM-27T   80 4/6/0                                                                   18 247 2                                                                                                                                                                                                                           R2
+                                                                                                                                                                                                                                                                                                                                     V6
+HATAMOTO-HI HTM-27U    80 416/0                                                                   19 247 2                     014/0                                                         onooonooooooooo ......f.<?.!?)!.Q!QP...�.� ............................ ......................... ......._........ ouooouo              V4
+                                                                                                                                                                                                                                                                                                                                     V4
+.H...A...T..A...M....O...T..O...-..K...A...Z..E....H...T..M....-.2..7...V..........8..0... 4/6/0  18 247 2 ..... ......... ................ ................ ...... .......................                                                                                                                                          R2
+HATAMOTO-KU IITM-27W   80 4/6/0                                                                   18 247 2                                0/1(20)/0/0                                                                                                                                                                                R2
+                                                                                                                                                                                                                                                                                                                                     V4
+HATAMOTO-MIZO HTM-27Y 80 416/0                                                                    22 247 2                             1                                                                                                                                                                                             V4
+                                                                                                                                                                                                                                                                                                                                     V6
+VICTOR VTR-9K          80 4/6/4                                                                   15 184        1(16)          Ofl./0                                                                                                 011(25)/0                                                                                      R2
+                                                                                                                                                                                                                                                                                                                                     R2
+SALAMANDER PPR-5S      80 4/6/0                                                                   IOD 247              0/210                                                                          0/0/0/3(54)                                                                                                                    R2
+                                                                                                                                                                                                                                                                                                                                     V4
+SPARTAN SPT-N1         80 4/6/0                                                                   13 226     I                 0/3/0                                                                                  0/0/0/1         2S( 100)/0/0 1(24)                                                                             R2
+                                                                                                                                                                                                                                       0/012(30)                                                                                     V4
+THUG THG-11E           80 4/6/0                                                                   18D 247 2                                                                                                           0/1/0/0                                                                                                       SOL
+                                                                                                                                                                                                                     010/1(6)/0                                                                                                      R2
+ZEUS ZEU-9S            80 4/6/0                                                                   17D 197    1                 Ofl./0 1                                                               0/0/1(8)/0                                                                                                                     V6
+                                                                                                                                                                                                                                                                                                                                     R2
+BA~STERBL~3M           85 4/6/0                                                                   18D 232    1                 016/0                                                                  0/0/0/1(12)                     010/1(30)              1                                                                       V6
+                                                                                                                                                                                                                                                                                                                                    3055
+BATTLEMASTER BLR-3S    85 41610                                                                   22 224               016/0                                                                          010fl.(l6 )/0                   0/0/1(30)                                                                                     SOL
+                                                                                                                                                                                                      Ofl.(48)/0/0                                                                                                                   R2
+CROCKETT CRK 5CJ03-l   85 31513                                                                   15D 263              21010           2                                                     011(30)  Of2(24 )/0/0                    01012(30)
+                                                                                                                                                                                             011(20)  0/1 (24)/0/0                                                                                                                 MF#2
+GUNSLINGER GUN-1ERD    85 3/Sfl.                                                                  10D 248       2(40) 01410 Ofl./0                                                                    0/0/0/1(12)                                                                                                                    R2
+                                                                                                                                                                                             011(20)                                                                                                                                 R2
+KATANA CRK 5003-2      85 31513                                                                   20 200               2/0fl.                                                                         O/Of2(32)/0                     010f2(30)                                                                                      V4
+                                                                                                                                                                                                      0/0/1(16)/0                     010fl.(30)                                                                                     V6
+SHOGUN SHG-2F          85 31513                                                                   17 248     I                                                                                                                        01012(30)
+                                                                                                                                                                                                                                      010f2(30)                                                                                    MAC
+STALKER STK-5M         85 3/510                                                                   17D 232              01410           1                                                                                              011(25)/0                                                                                      R2
+                                                                                                                                                                                                                                      0/0/1(30)                                                                                      R2
+STALKER STK-SS         85 31510                                                                   20 216               0/210 0/0fl.                                                                                                                   1(12)                                                                          V4
+                                                                                                                                                                                                                                                                16                                                                   R2
+CYCLOPS CP 11-A        90 4/6/0                                                                   12 160        1(16) 0/210
+
+HIGHLANDER HGN-732     90 3/5/3                                                                   12 278        1(16) 0/210
+
+JUGGERNAUT SA-JG       90 31510                                                                   12D 264                      4/3/3
+
+MAULER MAL-IR          90 3/5/0                                                                   liD 206                              2 4(90)/0/0/0
+
+ALBATROSS ALB-3U       95 4/6/0                                                                   14D 208              0/210 0/0/1 I                                                                                                  0/0/1(15)
+                                                                                                                                                                                                                                      0/0/1(15)
+BANSHEE BNC-5S         95 4/6/0                                                                   14D 240    2 1(8) 21410
+
+CERBERUS MR-V2         95 4/6/0                                                                   120 191       2(32)          0/4/0                                                                                                                  1(12) 2
+
+CERBERUS MNT-ARY-5M    95 4/6/0                                                                   13D 251    I 1(32)           0/6/0
+                                                                                                  I 3D 288
+COLOSSUS CL-P3         95 3!5fl.                                                                                               on.n.      0/0/0/1(5)                                         4 COOLANT INJECTORS
+
+NAGINATA NG-C3A        95 3/5/0                                                                   lSD 240    I                 C3 MASTER CPU                                                          0/0/3(48)/0    3/0/0/0
+
+ALN-ASSAULT-2          100 3/5/0TS                                                                16D 307    2 1(16)           01910
+
+ANNIHILATOR ANH-2      100 213/0                                                                  17 200                       0/4/0                                                         0/4(40)
+
+ATI.ASAS7-K            100 31510                                                                  20 304        1(16)          012/0 2                                                                0/0/011(12)                                     1(12)
+
+ATI.AS AS7-S           100 31510                                                                  15D 304              01410              0/0/0/1( 15)                                                0/0/0/1(12)                     2S(50)/0/1(15)
+
+BERSERKER BRZ-A3       100 4/6/0M                                                                 16D 296    I                 OIOfl.     I HATCHET                                                                                                   1(12)         I
+
+DEVASTATOR DVS-2       100 31510                                                                  liD 304 2     2(32) 015/0                                                                                                                           1(12)
+
+GRAND TITAN T-IT-N10M  100 4/6/0                                                                  !OD 289                      2J2fl.                                                                 0/0/1(8)/0     3/0/0/0 2S(OS)IOI2(30 1(12)
+
+IMPIMP-3E              100 3/5/0                                                                  30 288     2         0/210 01211                                                                    0/0/1(16)/0
+
+KING CRAB KGC-000      100 3/5/0                                                                  15 287               0/0/1              0101012( I0)                                                0/0/1(8)/0
+
+MARAUDER II MAD-SA     100 31513                                                                  29 304     2                 Ofl./0                                                        0/1(30)
+
+
+Type: PNT-9G Grand Panther      Tons        Type: Thunder Hawk                Tons       Type: ALN-ASSAULT-2               Tons
+                                40                                            90                                           100
+Tonnage:   40 Tons              4           Tonnage:       90 Tons                       Tonnage:         100 Tons         10
+                                8.5                                            9                                           9.5
+Internal Structure:                         Internal Structure:               8.25       Internal Structure:
+                                2                                                                                          6
+Engine:    Nissan 200           3           Engine:        Pitban 285 XL      5          Engine:          Vlar 300 XL      3
+                                2                                             3                                            3
+Walking MP's: 5                             Walking MP's: 4                   3          Walking MP's: 3
+
+Running MP's: 8                             Running MP's: 6                              Running MP's: 5
+
+Jumping MP's: 4                             Jumping MP's: 0                              Jumping MP's: 0
+
+Total Heat Sinks: 12                        Total Heat Sinks: 15 (30)                    Total Heat Sinks: 16 (32)
+
+Cockpit:                                    Cockpit:                                     Cockpit:
+
+Gyro:                                       Gyro:                                        Gyro:
+
+Armor Factor: 136 8.5                       Armor Factor:  279         17.5              Armor Factor: 304 19.0
+
+           Internal   Annor                                Internal    Annor                              Internal  Annor
+
+           Structure Value                                 Structure Value                                Structure Value
+
+Head:      3          9                     Head:          3           9                 Head:            3         9
+
+Center Torso: 12      18/5                  Center Torso: 29           44/14             Center Torso: 31           45/16
+
+Rt./Lt. Torso: 10     15/5                  Rt./Lt. Torso: 19          27/11             Rt./Lt. Torso: 21          30/12
+
+Rt./Lt. Arm: 6        12                    Rt./Lt. Arm: 15            30                Rt./Lt. Arm: 17            34
+
+Rt./Lt. Leg: 10       20                    Rt./Lt. Leg: 19            38                Rt./Lt. Leg: 21            41
+
+Weapons and Ammo:                           Weapons and Ammo:                            Weapons and Ammo:
+
+Type       Loc        Critical              Type           Loc Critical                  Type             Loc Critical
+
+PPC        RA         3         7.0         LRM-20         LA 4               5.0        ERPPC            LA 3             7.0
+
+SRM4       CT         1         2.0         LRM-20         RA 4               5.0        ERPPC            LA 3             7.0
+
+Ammo, SRM4 LT         1         1.0         Artemis IV FCS LA 1               1.0        Small Laser H              1      0.5
+
+Jump Jets  RL         2         1.0         Artemis IV FCS RA 1               1.0        Md. Pulse Laser RA 1              2.0
+
+Jump Jets  LL         2         1.0         Ammo, LRM-20 LA 1                 1.0        Md. Pulse Laser CT 1              2.0
+
+                                            Ammo, LRM-20 RA 1                 1.0        Md. Pulse Laser CT 1              2.0
+
+                                            Ammo, LRM-20 H             1      1.0        Md. Pulse Laser RT         1      2.0
+
+                                            AC/20 Ultra LT 8                  12.0       Md. Pulse Laser RT 1              2.0
+
+                                            LB20-XAC RT 9                     12.0       Md. Pulse Laser RT 1              2.0
+
+                                            Ammo, LB 20-X RT 1                1.0        Md. Pulse Laser LT         1      2.0
+
+OVERVIEW:                                   Ammo, LB 20-X CT 1                1.0        Md. Pulse Laser LT         1      2.0
+
+The Grand Panther improved on the           Ammo, Ultra 20 CT 1               1.0        Md. Pulse Laser LT         1      2.0
+original Panther scheme. Designed as a
+slightly larger Panther, deception was its  Ammo, Ultra 20 LT 2               2.0        Gauss Rifle      RA 7                15.0
+forte'. Often, the Grand Panther would
+be mistaken by a enemy mech's fire          CASE installed on all ammo locations         Ammo, Gauss RA 2                  2.0
+control as the smaller Panther and it was
+not until it was too late that the                                                       Triple Strength            6      0
+difference registered. The Grand Panther
+increased the amount of armor over the      OVERVIEW:                                    OVERVIEW:
+Panther by 30 percent, thus raising its'
+survivability. Powered by a GM 200          This mech predates most Clan                 Aerospace Limited North followed their
+engine, the mechs' increased speed would    Omnimech designs. It was designed for
+also take an opponent by surprise.          heavy assualts against fixed                 successful ASSAULT-I, with a new
+                                            emplacements, where its reliance on a
+                                            relatively short supply of ammo is not       mech design that took advantage of the
+                                            important. It is rarely seen in the Clans,
+                                            except for the Smoke Jaguars, who still      newly available advanced technology.
+                                            maintain several ThunderHawks for use
+                                            in quick overpowering assaults. By           Aerospace Limited North attempted to
+                                            mounting a combination of four of tl1e
+                                            largest weapons in existence, this mech      maintain their initial design concepts in
+                                            has unparralled ballistic and missile
+                                            firepower. Even the most hardened            the ASSAULT-2. Again, the heavy long
+                                            building could fall in a single salvo from
+                                            its weapons. As of this time, there have     range weapons were placed in the arms,
+                                            been no confirmed sightings of this mech
+                                            in the Inner Sphere.                         and the medium pulse lasers were torso
+
+                                                                                         mounted; leaving the arms free for triple
+
+                                                                                         strength assisted physical combat. Left
+
+                                                                                         and right rear torso armor was increased
+
+                                                                                         slightly to handle danlage from two
+
+                                                                                         medium pulse lasers. Test runs indicated
+
+                                                                                         the addition of a small laser was required
+
+                                                                                         to allow the mechwarrior to fine tune his
+
+                                                                                         heat buildup.
+
+                                            The Mech Factory Volume #I Issue #2 Page 13
+
+
+Type: ARC-1 Arachnoid                Tons Type: THS-4A Thanotos                 Tons Type: NC0-13 Necromancer Tons
+
+Tonnage:    25 Tons                  25     Tonnage:     55 Tons                55         Tonnage:    60 Tons                   60
+
+Internal Structure: (Quad, Endo) 1.25 Internal Structure: (Endo Steel) 2.75 Internal Structure: (Endo Steel) 3
+
+Engine:     Magna250XL 6.25 Engine: Core Tek 275 XL                             7.75 Engine:           Vlar 300 XL 9.5
+
+Walking MP's: 10 (20)                       Walking MP's: 5                                Walking MP's: 5
+
+Running MP's: 15 (20)                       Running MP's: 8                                Running MP's: 8
+
+Jumping MP's: 0                             Jumping MP's: 0                                Jumping MP's: 0
+
+Total Heat Sinks: 10 (20)            0      Total Heat Sinks: 10 (20)           0          .Total Heat Sinks: 10 (20)            0
+
+Cockpit:                             3      Cockpit:                            3          Cockpit:                              3
+
+Gyro:                                3      Gyro:                               3          Gyro:                                 3
+
+Armor Factor: 88           5.5              Armor Factor: 184 11.5                         Armor Factor: 201           11. 5 (Ferro Fibrous)
+
+            Internal       Ann or                        Internal      Annor                           Internal        Ann or
+                           Value                                       Value                                           Value
+            Structwe                                     Structwe                                      Structure
+
+Head:       3              8                Head:        3             9                   Head:       3               9
+
+                           12/4             Center Torso: 18           27/8                                                                   �
+' Center Torso: 8
+                                                                                           Center Torso: 20            33/7
+
+Rt./Lt. Torso: 6           9/3              Rt./Lt. Torso: 13          20/6                Rt./Lt. Torso: 14           21/7
+
+Rt./Lt. Arm: 4             8                Rt./Lt. Arm: 9             18                  Rt./Lt. Arm: 10             20
+
+Rt./Lt. Leg: 6             12               Rt./Lt. Leg: 13            26                  Rt./Lt. Leg: 14             28
+
+Weapons and Ammo:                           Weapons and Ammo:                              Weapons and Ammo:
+
+Type        Loc            Critical         Type         Loc Critical                      Type        Loc             Critical
+
+MASC        CT             1         1.0    Gauss Rifle  RA 7                   15.0       LB 10-XAC LA                6         11.0
+
+Med. Laser  H              1 . 1.0          Machine Gun (7) LT 7                3.5        GaussRifle  RA              7         15.0
+
+Med Pulse Laser LT         1         2.0    Machine Gun (7) RT 7                3.5        Ammo (LB-10) LA             2         2.0
+
+Med Pulse Laser RT         1         2.0    Machine Gun (2) CT 2                1.0        Ammo (Gauss) RT             2         2.0
+
+                                            Ammo(MG) LT                1        1.0
+
+                                            Ammo(MG) RT 1                       1.0
+
+                                            Ammo (Gauss) RT 1                   1.0
+
+                                            Ammo (Gauss) CT 1                   1.0
+
+OVERVIEW:                                   OVERVIEW:                                      OVERVIEW:
+
+With the discovery of the lost Star         Notable mechwarrior Ace McCaine, was           Aerospace Limited North recognized that
+League technologies, engineers at                                                          the gauss rifle, and LB 10-X auto cannon
+Carllek Enterprises continued to improve    the designer, engineer and operator of         were soon becoming the most popular
+their four legged battlemech designs. By                                                   weapons with mechwarriors and the
+mounting a Magna 250 XL engine in a         this unique mech design. McCaine               houses they fought for. Furthermore,
+small endo steel quad frame and                                                            Aerospace Limited North noticed no
+installing MASC, they were able to          earned his reputation in a Griffin, but        other company had, as of yet, fielded a
+achieve one the fastest and most                                                           mech that utilized both of these systems.
+maneuverable mechs in existence. The        when he took his Griffin to the games of       They designed the Necromancer to
+Arachnoid's primary weaponry of two                                                        satisfy these needs. By fielding both a
+Tron-XX medium pulse lasers is light,       Solaris, he lost the majority of his battles.  gauss rifle, and an LB 10PX auto cannon
+but acceptable for a mech of its' size.                                                    Aerospace Limited North hoped
+Because the mech usually gets in close to   McCaine pondered long and hard over            potential customers would no longer have
+dish out its' damage, there are persistent                                                 to decide which weapon better suited
+rumors that Carllek Enterprises will soon   his battles, and reached the conclusion        their needs, but rather would opt for a
+be offering a field upgrade that replaces                                                  nice mixture of the two. The major
+the medium laser with two small lasers.     that his Griffin suffered from two             drawback of the design is its' total
+Although in direct competition with                                                        reliability on ammo and the lack of any
+Corean's Tarantula design, Carrlek's        problems. First, it exclusively deployed       secondary weaponry. Used as a fire
+public relations dept. has joined with                                                     support platform, it will quickly run out
+Corean in promoting the quad                long range weapons. Second, the                of ammo. Once the relatively short
+philosophy. The addition of the                                                            supply of ammo runs out, the mech is
+Arachnoid will go a long way to erasing     weapons made the mech vulnerable to            virtually useless.
+the painful memories of the Scorpion.
+                                            the massive heat build ups that were so
+
+                                            deadly in the Solaris arenas. McCaine
+
+                                            retrofitted his Griffin, optimizing it for
+
+                                            Solaris combat. The theory behind the
+
+                                            mech is simple, use its' gauss rifle to
+
+                                            open up holes in enemy mechs at a
+
+                                            distance, and then close to finish them
+
+                                            off with the machine guns. The design
+
+                                            was so successful that McCaine sold the
+
+                                            design specifications to Vandenberg
+
+                                            Mechanized Industries who will soon be
+
+                                            offering this variant.
+
+                                            The Mech Factory Volume #1 Issue #2 Page 14
+
+
+Type: PKT-1 Pocket Titan            Tons     Name: Fulminator                             Name: Heavy LRM Carrier
+                                    75
+Tonnage:       75 Tons              7.5      Movement Type: Hover Craft         Tons      Movement Type: Tracked          Tons
+                                    19.0                                        35
+Internal Structure:                          Tonnage:         35 Tons           3.5       Tonnage:         100 Tons       100
+                                    10.0                                        7.0
+Engine:        Vlar 300             3.0      Internal Structure:                          Internal Structure:             10.0
+                                    3.0                                         1.75
+Walking MP's: 4                              Power Plant: GM 210 XL Fusion      3.5       Power Plant: Nissan 200 XL Fusion 6.4
+                                                                                0
+Running MP's: 6                              Cruising Speed: 11                 0         Cruising Speed: 2
+                                                                                0.75
+Jumping MP's: 0                              Flank Speed: 17                              Flank Speed: 3
+
+Total Heat Sinks: 20                         Control:                                     Control:                        5
+
+Cockpit:                                     Lift Equipment:                              Lift Equipment:                 0
+
+Gyro:                                        Power Amplifier                              Power Amplifier                 0
+
+Armor Factor:  216        13.5               Total Heat Sinks: 10                         Total Heat Sinks: 10            0
+
+               Internal   Annor              Turret:                                      Turret:                         4.8
+               Structure  Value
+
+Head:          3          9                  Armor Factor:    107        6.0              Armor Factor:    232        13 (Fmo Fibrous)
+
+Center Torso: 23          32/9                                Internal   Annor                             Internal   Annor
+                                                              Structure  Value                             Structure  Value
+
+Rt./Lt. Torso: 16         2517               Front:           4          35               Front:           10         70
+
+Rt./Lt. Arm: 12           21                 Rt./Lt. Side: 4             15               Rt./Lt. Side: JO            40
+
+Rt./Lt. Leg: 16           30                 Back:            4          15               Back:            10         30
+
+                                             Turret:          4          27               Turret:          10         52
+
+Weapons and Ammo:
+
+Type           Loc        Critical           Weapons and Ammo:                            Weapons and Ammo:
+                                             Type                                         Type
+PPC            LT         3         7.0      Flamer (14)                  Loc             LRM 15 (6)                    Loc
+                                             Anti Missile Sys.           Turret 7.0       Artemis IV FCS (6)          Turret 42.0
+Large Laser RT            2         5.0      Ammo (Flamer)               Turret 0.5       Anti Missile Sys.(3)        Turret 6.0
+                                             Ammo(AMS)                   Body 4.0         Ammo (AMS)                  Turret 1.5
+SRM-4          LT         1         2.0                                  Body 1.0         Ammo (LRM-15)               Body 2.0
+                                                                                          C3 - Slave Unit             Body 8.0
+SRM-4          LT         1         2.0                                                                               Body 1.0
+
+SRM-4          RT         1         2.0
+
+Ammo (SRM 4) RT           1         1.0
+
+OVERVIEW:                                    OVERVIEW:                                    OVERVIEW:
+
+To ease production problems associated       One of Aerospace Limited North's most        KJ Enterprises had this design in final
+with the 100 ton Titan, engineers            popular vehicle designs, the Fulminator      testing when it quickly got put to the test.
+redesigned the Titan to fit on a heavy       is capable of intensely heating up an        Faced with a Clan assault on their
+mech chassis. The concept for this 75        enemy mech. Often operating in pairs,        production facilities, every unit was
+tonner is the same as its' big brother; The  Fulminators can cause shutdowns or           scraped together and thrown into battle.
+PPC and the large laser fire at long         ammo explosions in almost any mech,          While the design had initially been
+range, while lots of SRMs and the large      even those which do not fire any             frowned upon because the large amount
+laser fire at short range. Armor is very     weapons. In addition, a combination of       of new technology it employed, and the
+abundant, and its mobility is standard for   good armor, speed and an anti-missile        units' low speed, it proved to be very
+a heavy mech, but was actually an            system make it a difficult vehicle to kill.  successful in actual combat. The reason
+improvement over its predecessor. A          Its' main drawback is the incredible rate    for this is twofold. The artemis increases
+test dual between the Pocket Titan and       at which its' ammo is used. But after five   the accuracy of the missiles, while the
+the WarHammer-6R resulted in an              complete salvos, its' opponents are rarely   slave unit allows the carrier to keep the
+outstanding victory for the Pocket Titan.    in a position to take advantage of this.     range great while getting a much better
+With a better heat sink situation, it was    Sales to desert garrisons were so high       probability to hit, due to its' lance mates.
+able to blast away and close the range to    that Aerospace Limited North eventually      Anti-missile systems were installed to
+where the SRMs were devastating              came out with a version specifically         protect the carrier from any sporadic
+                                             designed to ease maintenance in that         missile fire. Moderate to good armor
+                                             environment.                                 protects the carrier otherwise. It is
+                                                                                          rumored that KJ enterprises may now be
+                                                                                          working on other designs after the Heavy
+                                                                                          LRM Carrier's successful baptism of fire.
+
+                                             The Mech Factory Volume #I Issue #2 Page 15
+
+
+                                                        ArmorPts: 136 TYPE: INNER-SPHERE
+                                                                           NAME: PNT-9G GRAND PANTIIER
+                                                                          TONNAGE: 40 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+
+                                                                                               RUNNING: 8
+
+                                                                                               JUMPING: 4
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                                       Type:       Location:
+                                                                                               PPC                   RA
+                                                                                               SRM4
+                                                                                                                     cr
+
+                                                                                               AMMO:
+
+~==============================================~                                               SRM4 Ammo (25)      LT
+
+WARRIOR DATA NAME:        GUNNERY:                      PILOTING:
+
+lUTS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+   LEFf ARM                                                                                    0000000000
+                                                           RIGHT ARM                           00                  SINGLE
+    l. Shoulder           CRITICAL HIT TABLE
+   2. Upper Arm Actuator                                    1. Shoulder                                            12
+                                     HEAD                   2. Upper Arm Actuator
+1 3. Lower Arm Actuator                                                                        HEAT SCALE
+                                       l. Life Support  1 3. Lower Ann Actuator
+   4. Hand Actuator                    2. Sensors                                              Shutdown
+                                       3. Cockpit           4. PPC
+   5. Reroll                         4. Reroll                                                 Ammo Explosion, avoid on 8+
+   6. Reroll                         5. Sensors            5. PPC
+                                       6. Life Support                                         Shutdown, avoid on 10+
+   l. Reroll                                                6. PPC                             -5 Movement Points
+   2. Reroll                                                                                   +4 Modiftier to Fire
+                                                            1. Reroll                          Ammo Explosion, avoid on 6+
+2 3. Reroll                                                2. Reroll                           Shutdown, avoid on 8+
+
+   4. Reroll                                            2 3. Reroll
+   5. Reroll
+   6. Reroll                                               4. Reroll
+                                                           5. Reroll
+                                                           6. Reroll
+
+  LEFfTORSO                 CENTER TORSO                   RIGHT TORSO                         -4 Movement Points
+                                                                                               Ammo Explosion, avoid on 4+
+   1. SRM4Ammo               1. Engine                     1. Heat Sink                        Shutdown, avoid on 6+
+                                                           2. Reroll                           +3 Modi flier to Fire
+   2. Heat Sink             2. Engine                      3. Reroll
+                                                                                               -3 Movement Points
+1 3. Heat Sink            1 3. Engine                   1 4. Reroll                            Shutdown, avoid on 4+
+                                                                                               +2 Modiffier to Fire
+   4. Reroll                 4. Gyro                       5. Reroll
+   5. Reroll                                               6. Reroll                           -2 Movement Points
+   6. Reroll                 5. Gyro
+                                                           1. Reroll                           +1 Modiffier to Fire
+   1. Reroll                 6. Gyro                       2. Reroll
+   2. Reroll
+                             1. Gyro                    2 3. Reroll
+2 3. Reroll                  2. Engine
+                                                           4. Reroll
+   4. Reroll              2 3. Engine                      5. Reroll
+   5. Reroll                                               6. Reroll
+   6. Reroll                 4. Engine
+
+                             5. SRM4
+                             6. Heat Sink
+
+LEFfLEG                   EngineHits 000                RIGHT LEG                              -1 Movement Points
+
+1. Hip                    Gyro Hits 00                  l. Hip
+                          Sensors Hits 0 0              2. Upper Leg Actuator
+2. Upper Leg Actuator                                   3. Lower Leg Actuator
+
+3. Lower Leg Actuator                                   4. Foot Actuator
+
+4. Foot Actuator                                        5. JumpJet
+                                                        6. Jump Jet
+5. Jump Jet
+6. Jump Jet
+
+                          The Mech Factory Volume #I Issue #2 Page 16
+
+
+                                                        Armor Pts: 279                         TYPE: CLAN
+                                                                                               NAME: THUNDER HAWK
+
+                                                                                               TONNAGE: 90 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 4
+                                                                                                      RUNNING: 6
+
+                                                                                                      JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                  Location:
+
+                                                                                               LRM20                  RA
+                                                                                               I...RM20               LA
+                                                                                               LBX-20                 Rf
+
+                                                                                               ULTRAAC/20             LT
+
+                                                                                               AMMO:
+
+                                                                                               LRM 20 (6)             RA
+
+                                                                                               LRM 20 (6)             LA
+
+                                                                                               LRM 20 (6)             H
+
+                                                                                               LBX-20 (5)             Rf
+                                                                                                                      cr
+                                                                                               LBX-20 (5)             cr
+
+                                                                                               ULTRA AC/20 (5)
+
+                                                                                               ULTRA AC/20 (5)        LT
+
+                                                                                               ULTRA AC/20 (5)        LT
+
+WARRIORDATA NAME:_ _ _ _ _ _ __ GUNNERY:                PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10}, 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE               RIGHT ARM                          0000000000
+                                                            1. Shoulder
+    1. Shoulder                        HEAD                 2. Upper Arm Actuator                                                 DOUBLE
+   2. Upper Arm Actuator               1. Life Support                                                                              10(20)
+                                       2. Sensors       1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                3. Cockpit                                                 HEAT SCALE
+                                       4. LRM 20 Ammo       4. Hand Actuator
+   4. Hand Actuator                   5. Sensors           5. Atrernis IV FCS                      Shutdown
+   5. Atrernis IV FCS                  6. Life Support      6. LRM 20 Ammo
+   6. LRM 20 Ammo                                                                                  Ammo Explosion, avoid on 8+
+                                                            1. LRM20
+   1. LRM20                                                 2. LRM20                              Shutdown, avoid on 10+
+   2. LRM20
+                                                        2 3. LRM20                                -5 Movement Points
+2 3. LRM20
+                                                            4. LRM20                              +4 Mo<liffier to Fire
+   4. LRM20                                                                                       Ammo Explosion, avoid Oil 6+
+   5. Heat Sink                                            5. Heat Sink                            Shutdown, avoid on 8+
+   6. Heat Sink
+                                                            6. Heat Sink                           -4 Movement Points
+    LEFT TORSO                                                                                     Ammo Explosion, avoid on 4+
+    1. Ultra AC/20            CENTER TORSO                  RIGHT TORSO                            Shutdown, avoid on 6+
+   2. Ultra AC/20             1. Engine                     1. LDX-20                              +3 Mo<liffier to fire
+
+1 3. Ultra AC/20              2. Engine                    2. LBX-20                               -3 Movement Points
+                                                           3. LDX-20                               Shutdown, avoid on 4+
+   4. Ultra AC/20          1 3. Engine                                                             +2 Mo<liffier to fire
+   5. Ultra AC/20                                       1 4. LDX-20
+   6. Ultra AC/20             4. Gyro
+                              5. Gyro                      5. LBX-20
+    1. Ultra AC/20                                         6. LBX-20
+   2. Ultra AC/20             6. Gyro
+
+2 3. Ammo Ultra AC/20         1. Gyro                      1. LDX-20                           -2 Movement Points
+                                                           2. LBX-20
+   4. Ammo Ultra AC/20        2. Engine                                                        +1 Mo<lifficr to fire
+   5. XL Engine                                         2 3. LBX-20
+   6. XLEngine             2 3. Engine
+                                                           4. Ammo LBX-20
+    LEFT LEG                  4. Engine                    5. XLEngine
+    l. Hip                   5. Ammo LDX-20
+    2. Upper Leg Actuator                                  6. XL Engine
+   3. Lower Leg Actuator      6. Ammo Ultra AC/20
+   4. Foot Actuator
+   5. Heat Sink            Engine Hits 0 0 0            RIGHT LEG                              -1 Movement Points
+   6. Heat Sink            GyroHits 00                  1. Hip
+                           Sensors Hits 0 0             2. Upper Leg Actuator
+                                                        3. Lower Leg Actuator
+                                                        4. Foot Actuator
+                                                        5. Heat Sink
+
+                                                        6. Heat Sink
+
+                           The Mech Factory Volume #I Issue #2 Page 17
+
+
+                                                                               Annor Pts: 304            TYPE: INNER SPHERE
+                                                                                                         NAME:ALN-ASSAULT-2
+                                                                                                         TONNAGE: 100 TONS
+
+                                                                                                         MOVEMENT POINTS:
+                                                                                                                 WALKING: 3
+
+                                                                                                               RUNNING: 5
+
+                                                                                                                 JUMPING: 0
+
+                                                                                                         WEAPONS INVENfORY:
+
+                                                                                                         Type:               Location:
+
+                                                                                                         ERPPC               LA
+
+                                                                                                         ERPPC               LA
+
+                                                                                                         GAUSS RIFLE         RA
+
+                                                                                                         MD. PULSE LASER RA
+
+                                                                                                         MD. PULSE LASER LT
+
+                                                                                                         MD. PULSE LASER LT
+
+                                                                                                         MD. PULSE LASER LT
+
+                                                                                                         MD. PULSE LASER Rf
+
+                                                                                                         MD. PULSE LASER RT
+
+                                                                                                         MD. PULSE LASER RT
+
+                                                                                                         MD. PULSE LASER cr
+                                                                                                         MD. PULSE LASER cr
+
+                                                                                                         SMALL LASER         H
+
+                                                                                                         AMMO:
+
+WARRIORDATA NAME:                         GUNNERY:                             PILOTING:                 GAUSS AMMO (16)     RA
+
+lllTS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)           TOTAL HEAT SINKS
+
+    LEFI' ARM                                                               RIGHT ARM                    OOOOOOOOOOoounLE
+   1. Shoulder                                                              1. Shoulder                  000          000 16(32)
+   2. Upper Ann Actuator                  CRITICAL HIT TABLE               2. Upper Arm Actuator
+                                                                                                         HEAT SCALE
+1 3. Lower Ann Actuator 4. Hand Actuator               HEAD             1 3. Md. Pulse Laser
+                                                      1. Life Support                                    Shutdown
+   5. ERPPC                                            2. Sensors           4. Gauss Rifle
+   6. ERPPC                                           3. Cockpit            5. Gauss Rifle               Ammo Explosion, avoid on 8+
+                                                      4. Small Laser        6. Gauss Rifle
+   1. ERPPC                                            5. Sensors                                        Shutdown, avoid on 10+
+   2. ERPPC                                            6. Life Support      1. Gauss Rifle               -5 Movement Points
+                                                                            2. Gauss Rifle               +4 Modifier to Fire
+2 3. ERPPC                                                                                               Ammo Explosion, avoid on 6+
+                                                                        2 3. Gauss Rifle 4. Gauss Rifle  Shutdown, avoid on 8+
+   4. ERPPC
+   5. Triple Str. Myomer                                                   5. Gauss Rifle Ammo
+   6. Triple Str. Myomer
+                                                                            6. Gauss Rifle Ammo
+
+   LEFI'TORSO                                CENTER TORSO                   RIGHT TORSO                  -4 Movement Points
+   1. XL Engine                              1. Engine                     1. XLEngine                   Ammo Explosion, avoid on 4+
+   2. XL Engine                              2. Engine                      2. XLEngine                  Shutdown, avoid on 6+
+                                                                            3. XL Engine                 +3 Modifier to Fire
+1 3. XL Engine                            1 3. Engine
+                                                                        1 4. Heat Sink                   -3 Movement Points
+   4. Heat Sink                              4. Gyro                                                     Shutdown, avoid on 4+
+   5. Heat Sink                              5. Gyro                        5. HeatSink                  +2 Modifier to Fire
+   6. Heat Sink                              6. Gyro                        6. Heat Sink
+                                                                                                         -2 Movement Points
+   1. Heat Sink                              1. Gyro                       1.  Heat Sink
+   2. Heat Sink                              2. Engine                         Heat Sink                 +1 Modifier to Fire
+                                                                           2.  Heat Sink
+2 3. Heat Sink                            2 3. Engine                          Md. Pulse Laser
+                                                                        2 3.   Md. Pulse Laser
+   4. Md. Pulse Laser                        4. Engine                         Md. Pulse Laser
+   5. Md. Pulse Laser                        5. Md. Pulse Laser            4.
+   6. Md. Pulse Laser                        6. Md. Pulse Laser            5.
+                                                                           6.
+
+LEFI'LEG                                  EngineHits 000                RIGHT LEG                        -1 Movement Points
+1. Hip                                    GyroHits 00                   1. Hip
+2. Upper Leg Actu~tor                     Sensors Hits 00               2. Upper Leg Actuator
+3. Lower Leg Actuator                                                   3. Lower Leg Actuator
+
+4. Foot Actuator                                                        4. Foot Actuator
+
+5. Triple Str. Myomer                                                   5. Triple Str. Myomer
+6. Triple Str. Myomer                                                   6. Triple Str. Myomer
+
+                                          The Mech Factory Volume #1 Issue #2 Page 18
+
+
+                                                     Armor Pts: 88                             TYPE: INNER-SPHERE
+                                                                                               NAME: ARC-1 ARACHNOID
+
+                                                                                                TONNAGE: 25 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 10
+
+                                                                                               RUNNING: 15(20)
+
+                                                                                               JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                                 . Type:           Location:
+                                                                                               MEDIUM lASER          H
+                                                                                               MD. PULSE LASER       LT
+
+                                                                                               MD. PULSE LASER       RT
+
+                                                                                               AMMO:
+
+WARRlORDATA NAME:                          GUNNERY:  PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+CRITICAL HIT TABLE QUAD                                                                        0 0 0 0 0 0 0 0 0 0DOUBLE
+
+LEFT LEG FRONT             HEAD             RIGHT LEG FRONT                                                                          10(20)
+
+1. Hip                    1. Life Support    1. Hip                                               HEAT SCALE
+2. Upper Leg Actuator     2. Sensors         2. Upper Leg Actuator
+3. Lower Leg Actuator     3. Cockpit         3. Lower Leg Actuator                                 Shutdown
+4. Foot Actuator          4. Medium Laser    4. Foot Actuator
+5. Endo Steel             5. Sensors         5. Em/a Steel                                        Ammo Explosion, avoid on 8+
+6. Endo Steel             6. Life Support    6. Endo Stt�el
+                                                                                                  Shutdown, avoid on 10+
+  LEFT TORSO                  CENTER TORSO     RIGHT TORSO                                        -5 Movement PoinU
+                                                                                                  +4 Modiffier to Fire
+   1. XL Engine                1. Engine       1. XLEngine                                        Ammo Explosion, avoid on 6+
+   2. XL Engine                2. Engine       2. XLEngine                                        Shutdown, avoid on 8+
+                                               3. XLEngine
+1 3. XL Engine             1 3. Engine                                                            -4 Movement Points
+                                            1 4. Endo Steel                                       Ammo Explosion, avoid on 4+
+   4. EndoSteel                4. Gyro                                                            Shutdown, avoid on 6+
+   5. Endo Steel               5. Gyro         5. Enc/o Steel                                     +3 Modiffier to Fire
+   6. Endo Steel               6. Gyro         6. Endo Steel
+                                                                                                  -3 Movement Points
+   1. Medium Pulse Laser       1. Gyro         1. Medium Pulse Laser                              Shutdown, avoid on 4+
+                               2. Engine       2. Reroll                                          +2 Modiffier to Fire
+   2. Reroll
+                           2 3. Engine      2 3. Reroll                                           -2 Movement Points
+2 3. Reroll
+                               4. Engine       4. Reroll                                          +1 Modiffier to Fire
+   4. Reroll                   5. MASC         5. Reroll
+   5. Reroll                   6. Reroll       6. Reroll                                          -1 Movement Points
+   6. Reroll
+                          Engine Hits 00 0     RIGHT LEG REAR
+   LEFT LEG REAR          GyroHits 00
+                          Sensors Hits 0 0      1. Hip
+   1. Hip                                       2. Upper Leg Actuator
+   2. Upper Leg Actuator                        3. Lower Leg Actuator
+   3. Lower Leg Actuator                       4. Foot Actuator
+   4. Foot Actuator                            5. Endo Steel
+   5. Endo Steel                               6. Endo Steel
+   6. Endo Steel
+
+                          The Mech Factory Volume Ill Issue 112 Page 19
+
+
+                                                        Annor Pts: 184 NAME: THS-4A THANOTOS TYPE: INNER-SPHERE
+
+                                                                                               TONNAGE: 55 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 5
+
+                                                                                                      RUNNING: 8
+
+                                                                                               JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                Location:
+
+                                                                                               GAUSS RIFLE          RA
+
+                                                                                               MACHINE GUN (7)      RT
+
+                                                                                               MACHINE GUN (2)      CT
+
+                                                                                               MACHINE GUN (7)      LT
+
+                                                                                               AMMO:
+
+                                                                                               GAUSS RIFLE (8)      RA                       �.
+
+                                                                                               GAUSS RIFLE (8)      RT
+
+                                                                                               MACHINE GUN (200)    RT
+
+                                                                                               MACHINE GUN (200)    LT
+
+WARRIORDATA NAME:_ _ _ _ _ _ __ GUNNERY:                PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+   LEFT ARM               CRITICAL HIT TABLE               RIGHT ARM                           OOOOOOOOOOoounLE
+
+   1. Shoulder                         HEAD                 1. Shoulder                                                              10(20)
+   2. Upper Arm Actuator               1. Life Support      2. Upper Arm Actuator
+                                       2. Sensors                                                 HEAT SCALE
+1 3. Lower Arm Actuator                3. Cockpit       1 3. Lower Arm Actuator
+                                      4. Endo Steel                                                Shutdown
+   4. Hand Actuator                  5. Sensors             4. Hand Actuator
+   5. Endo Steel                      6. Life Support       5. Gauss Rifle                        Ammo Explosion, avoid on 8+
+   6. EndoSteel                                             6. Gauss Rifle
+                                                                                                  Shutdown, avoid on 10+
+   1. EndoSteel                                             1. Gauss Rifle                        -5 Movement Points
+   2. EndoSteel                                             2. Gauss Rifle                        +4 Modifier to Fire
+                                                                                                  Ammo Explosion, avoid on 6+
+2 3. Endo Steel                                         2 3. Gauss Rifle                          Shutdown, avoid on 8+
+
+   4. Endo Steel                                            4. Gauss Rifle
+   5. EndoSteel                                             5. Gauss Rifle
+   6. EndoSteel                                             6. Gauss Rifle Ammo
+
+  LEFT TORSO               CENTER TORSO                    RIGHT TORSO                         -4 Movement Points
+                                                                                               Ammo Explosion, avoid on 4+
+   1. XLEngine               I. Engine                      1. XLEngine                        Shutdown, avoid on 6+
+                                                                                               +3 Modifier to Fire
+   2. XLEngine               2. Engine                     2. XLEngine
+
+1 3. XL Engine            1 3. Engine                       3. XLEngine
+
+   4. Machine Gun            4. Gyro                    1 4. Machine Gun
+
+5. Machine Gun            5. Gyro                       5. Machine Gun                         -3 Movement Points
+6. Machine Gun            6. Gyro
+                                                        6. Machine Gun Shutdown, avoid on 4+ ..
+1. Machine Gun            1. Gyro                       I. Machine Gun                         +2 Modifier to Fire
+
+2. Machine Gun            2. Engine                     2. Machine Gun
+
+2 3. Machine Gun          2 3. Engine                   2 3. Machine Gun                       -2 Movement Points
+
+   4. Machine Gun           4. Engine                      4. Machine Gun
+
+5. Machine Gun Ammo       5. Machine Gun                5. Machine Gun Ammo                    +1 Modifier to Fire
+6. EndoSteel              6. Machine Gun                6. Gauss Rifle Ammo
+
+LEFT LEG                  Engine Hits 00 0              RIGHT LEG                              -1 Movement Points
+
+I. Hip                    Gyro Hits 00                  I. Hip
+                          Sensors Hits 00               2. Upper Leg Actuator
+2. Upper Leg Actuator                                   3. Lower Leg Actuator
+                                                        4. Foot Actuator
+3. Lower Leg Actuator                                   5. EndoSteel
+4. Foot Actuator                                        6. EndoSteel
+5. Endo Steel
+6. Endo Steel
+
+                          The Mech Factory Volume #1 Issue #2 Page 20
+
+
+                                                        Armor Pts: 201                           TYPE: INNER-SPHERE
+                                                                                                 NAME: NC0-13 NECROMANCER
+
+                                                                                                 TONNAGE: 60 TONS
+
+                                                                                                 MOVEMENT POINTS:
+
+                                                                                                       WALKING: 5
+
+                                                                                                 RUNNING: 8
+
+                                                                                                 JUMPING: 0
+
+                                                                                                 WEAPONS INVENTORY:
+
+                                                                                                 Type:             Location:
+
+                                                                                                 GAUSS ruFLE       RA
+
+                                                                                                 LBX-IOAC          IA
+
+                                                                                                 AMMO:
+
+                                                                                                 GAUSS RIFLE (16)  RT
+
+                                                                                                 LBX-10 AC (20)    LA
+
+WARruORDATA NAM~�---------------- GUNNERY:              PILOTING:
+
+1-llTS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTALHEATSINKS
+                                                                                                 OOOOOOOOOODOUBLE
+    LEFfARM                CRITICAL HIT TABLE                RIGHT ARM
+                                                            1. Shoulder                                                                10 (20)
+   1. Shoulder                          HEAD
+   2. Upper Arm Actuator               1. Life Support     2. Upper Arm Actuator                    HEAT SCALE
+
+1 3. LBX-lOAC 4. LBX-lOAC             2. Sensors        1 3. Gauss Rifle 4. Gauss Rifle             Shutdown
+                                       3. Cockpit
+   5. LBX-lOAC                       4. Ferro-Fibrous       5. Gauss Rifle                          Ammo Explosion, avoid on 8+
+                                     5. Sensors             6. Gauss Rifle
+   6. LBX-lOAC                                                                                      Shutdown, avoid on 10+
+                                       6. Life Support      1. Gauss Rifle                          -5 Movement Points
+   1. LBX-lOAC                                              2. Gauss Rifle                          +4 Modifier to Fire
+   2. LBX-lOAC                          CENTER TORSO                                                Ammo Explosion, avoid on 6+
+                                       1. Engine        2 3. Gauss Rifle                            Shutdown, avoid on 8+
+2 3. LBX-10 AC Ammo                     2. Engine
+                                                           4. Endo Steel                            -4 Movement Points
+   4. LBX-lOACAmmo               1 3. Engine                5. Endo Steel                           Ammo Explosion, avoid on 4+
+   5. Ferro-Fibrous                                                                                 Shutdown, avoid on 6+
+                                       4. Gyro              6. Endo Steel                           +3 Modifier to Fire
+   6. Ferro-Fibrous                    5. Gyro
+                                        6. Gyro             RIGHT TORSO                             -3 Movement Points
+    LEFfTORSO                                               1. XL Engine                            Shutdown;avoid on 4+
+   1. XL Engine                        1. Gyro              2. XLEngine                             +2 Modifier to Fire
+   2. XLEngine                          2. Engine           3. XLEngine
+                                                                                                    -2 Movement Points
+1 3. XL Engine                   2 3. Engine            1 4. Gauss Rifle Ammo
+                                                                                                    +1 Modifier to Fire
+   4. Ferro-Fibrous                    4. Engine            5. Endo Steel
+   5. Ferro-Fibrous                    5. Endo Steel        6. Endo Steel                           -1 Movement Points
+   6. Ferro-Fibrous                    6. Endo Steel
+                                                            1. Gauss Rifle Ammo
+   1. Ferro-Fibrous           EngineHits 000                2. Endo Steel
+   2. Ferro-Fibrous            GyroHits 00
+                              Sensors Hits 00           2 3. Endo Steel
+2 3. Ferro-Fibrous
+                                                            4. Endo Steel
+   4. Ferro-Fibrous                                         5. Endo Steel
+                                                            6. Endo Steel
+   5. Ferro-Fibrous
+                                                            RIGHT LEG
+   6. Ferro-Fibrous                                         1. Hip
+                                                            2. Upper Leg Actuator
+    LEFT LEG                                                3. Lower Leg Actuator
+   1. Hip                                                   4. Foot Actuator
+   2. Upper Leg Actuator                                    5. Endo Steel
+    3. Lower Leg Actuator                                   6. Endo Steel
+   4. Foot Actuator
+   5. Ferro-Fibrous
+   6. Ferro-Fibrous
+
+                           The Mech Factory Volume #1 Issue #2 Page 21
+
+
+                                                        AnnorPts: 216                             TYPE: INNER-SPHERE
+                                                                                                  NAME: PKT-1 POCKET TITAN
+
+                                                                                                  TONNAGE: 75 TONS
+
+                                                                                                  MOVEMENT POINTS:
+                                                                                                         WALKING: 4
+
+                                                                                                  RUNNING: 6
+
+                                                                                                  JUMPING: 0
+
+                                                                                                  WEAPONS INVENTORY:
+
+                                                                                                          Type:         Location:
+
+                                                                                                  PPC                     LT
+                                                                                                                         RT
+                                                                                                  LARGE LASER
+                                                                                                                         LT
+                                                                                                  SRM4                   LT
+                                                                                                  SRM4
+                                                                                                  SRM4                   RT
+
+                                                                                                  AMMO:
+
+                                                                                                  SRM4 (25)             RT
+
+WARRIORDATA NAME:_ _ _ _ _ _ __ GUNNERY:                POILETING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)       TOTAL HEAT SINKS
+
+   LEFfARM                CRITICAL HIT TABLE               RIGHT ARM                              0000000000 SINGLE
+                                                                                                  0000000000 20
+    1. Shoulder                     HEAD                    1. Shoulder
+   2. Upper Arm Actuator                                    2. Upper Arm Actuator                  HEAT SCALE
+                                       1. Life Support
+1 3. Lower Arm Actuator               2. Sensors        1 3. Lower Arm Actuator 4. Hand Actuator  Shutdown
+                                      3. Cockpit
+   4. Hand Actuator                  4. Reroll             5. Reroll                              Ammo Explosion, avoid on 8+
+   5. Reroll                         5. Sensors            6. Reroll
+   6. Reroll                          6. Life Support                                             Shutdown, avoid on 10+
+                                                            1. Reroll                             -S Movement Points
+   1. Reroll                        CENTER TORSO           2. Reroll                              +4 Modiffier to Fire
+   2. Reroll                                                                                      Ammo Explosion, avoid on 6+
+                                      1. Engine         2 3. Reroll                               Shutdown, avoid on 8+
+2 3. Reroll                           2. Engine
+                                                           4. Reroll                              -4 Movement Points
+   4. Reroll                    1 3. Engine                5. Reroll                              Ammo Explosion, avoid on 4+
+   5. Reroll                                               6. Reroll                              Shutdown, avoid on 6+
+   6. Reroll                          4. Gyro                                                     +3 Modiffier to Fire
+                                     5. Gyro               RIGHT TORSO
+   LEFfTORSO                          6. Gyro                                                     -3 Movement Points
+                                                            1. Large Laser                        Shutdown, avoid on 4+
+    1. PPC                                                  2. Large Laser                        +2 Modiffier to Fire
+   2. PPC                                                   3. SRM4
+
+1 3. PPC                                                1 4. AmmoSRM4
+
+   4. SRM4                                                 5. Heat Sink
+   5. SRM4                                                  6. Heat Sink
+   6. Reroll
+
+   1. Heat Sink                1. Gyro                     1. Heat Sink                           -2 Movement Points
+   2. Reroll                   2. Engine                   2. Reroll                              +1 Modiffier to Fire
+
+2 3. Reroll                2 3. Engine                  2 3. Reroll                               -1 Movement Points
+
+  4. Reroll                    4. Engine                   4. Reroll
+   5. Reroll                   5. Heat Sink                5. Reroll
+   6. Reroll                    6. Heat Sink               6. Reroll
+
+   LEFfLEG                EngineHits 000                   RIGHT LEG
+                          Gyro Hits 00
+   1. Hip                 Sensors Hits 0 0                 1. Hip
+   2. Upper Leg Actuator                                   2. Upper Leg Actuator
+   3. Lower Leg Actuator                                   3. Lower Leg Actuator
+   4. Foot Actuator
+   5. Heat Sink                                            4. Foot Actuator
+  6. Reroll                                                5. Heat Sink
+                                                           6. Reroll
+
+                          The Mcch Factory Volume #I Issue #2 Page 22
+
+
+            Vehicle Record Sheet
+
+Unit Type: RJLMINATOR                       Driving Skill:
+                                            Gunnery Skill:
+Move. Type:   Cruise          Flank
+HOVER         Speed:          Speed:             Weapons & Ammo
+ Tonnage:
+35TONS          11              17
+
+                                            FLAMER X 14 (14)            Turret
+                                                                        Turret
+Control Tonnage:         Uft Equipment:     ANTI MISSILE SYS. (.5)
+      1.7                    3.5            FLAMER Ammo � 80 (4)        Body
+                                                                        Body
+Power Amplifer:          Heat Sinks:
+        0                      0
+
+Internal Structure:           Turret:       AMS Ammo � 12 (1)
+     3.5                        .75
+
+Armor Tons: Armor Points:
+
+6(FF)                    107
+
+Front:               35
+
+Left Side:           15
+
+Right Side:          15
+
+Rear:                15
+
+Turret:              27                                                                    REAR ARMOR
+                                                                                          FRONT ARMOR
+             Vehicle Record Sheet
+                                                                                         0000000000
+Unit Type: HEAVY LRM CARRIER Driving Skill:                                              0000000000
+                                                                                         0000000000
+Move. Type:   Cruise          Flank         Gunnery Skill:                               0000000000
+TRACKED       Speed:          Speed:                                                     0000000000
+                                                                                         0000000000
+I Tonnage:        2                3             Weapons &     Ammo                      0000000000
+
+lOOTONS       Tonnage:        Engine Type:  LRM 15 X 6 (42)             Turret           0000000000
+Engine Rating:  6.4            FUSION                                   Turret
+� 200XL                                                                 Turret             REAR ARMOR
+
+Control Tonnage:         Uft Equipment:     ARTIMES IV FCS X 6 (6)      Body
+                               0            ANTI MISSILE SYS X 3 (1.5)  Body
+     5
+                         Heat Sinks:
+Power Amplifer:                0
+       0
+
+Internal Structure:           Turret:       LRM 15 Ammo � 64 (8)
+      10                       4.8
+
+Armor Tons:   Armor Points:                 AMS Ammo � 24 (2)
+   13(FF)        232
+
+Front:               70                     C3 Slave Unit (1)           Body
+
+Left Side:           40
+
+Right Side:          40
+
+Rear:                30
+
+Turret:              52
+
+                                            The Mech Factory Volume #I Issue #2 Page 23
+
+
+                                                         AnnorPts: 108 TYPE: INNER-SPHERE
+                                                                           NAME: BZK-G1 HOLLANDER
+                                                                            TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+
+                                                                                               RUNNING: 8
+
+                                                                                               JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                                       Type:        Location:
+                                                                                               LBX-10                 Rr
+                                                                                               MEDIUM lASER           RA
+                                                                                               MEDIUM LASER           I.A
+
+                                                                                               AMMO:
+
+                                                                                               LBX-10 (10)          Rr
+
+                                                                                               LBX-10 (10)          Rr
+
+WARRIOR DATA NAME:_ _ _ _ _ _ _ _ _ GUNNERY:             PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+   LEFT ARM                CRITICAL HIT TABLE               RIGHT ARM                          0000000000 SINGLE
+
+   1. Shoulder                        HEAD                   1. Shoulder                                                            10
+   2. Upper Arm Actuator                                     2. Upper Arm Actuator
+                                       1. Life Support                                          HEAT SCALE
+1 3. Lower Arm Actuator                 2. Sensors       1 3. Lower Arm Actuator
+                                        3. Cockpit                                             Shutdown
+   4. Hand Actuator                   4. Reroll              4. Hand Actuator
+                                      5. Sensors                                               Ammo Explosion, avoid on 8+
+   5. Medium Laser                      6. Life Support     5. Medium Laser
+   6. Reroll                                                6. Reroll                          Shutdown, avoid on 10+
+                                     CENTER TORSO                                              -5 Movement Points
+   1. Reroll                                                 I. Reroll                         +4 Modifier to Fire
+   2. Reroll                            I. Engine           2. Reroll                          Ammo Explosion, avoid on 6+
+                                        2. Engine                                              Shutdown, avoid on 8+
+2 3. Reroll                                              2 3. Reroll
+                                 1 3. Engine                                                   -4 Movement Points
+   4. Reroll                                                4. Reroll                          Ammo Explosion, avoid on 4+
+   5. Ferro-Fibrous                     4. Gyro             5. Ferro-Fibrous                   Shutdown, avoid on 6+
+   6. Ferro-Fibrous                                         6. Ferro-Fibrous                   +3 Modifier to Fire
+                                       5. Gyro
+   LEFT TORSO                                               RIGHT TORSO                        -3 Movement Points
+                                        6. Gyro                                                Shutdown, avoid on 4+
+   1. Heat Sink                                              I. LBX Ammo(IO)                   +2 Modifier to Fire
+    2. Heat Sink                       I. Gyro               2. LBXAmmo(IO)
+                                        2. Engine            3. LBX-10                         -2 Movement Points
+1 3. Reroll                                                                                    +1 Modifier to Fire
+                                  23. Engine             1 4. LBX-10
+   4. Reroll                                                                                   -1 Movement Points
+   5. Reroll                            4. Engine           5. LBX-10
+   6. Reroll
+                                      5. Ferro-Fibrous       6. LBX-10
+   I. Reroll                           6. Ferro-Fibrous
+   2. Reroll                                                 I. LBX-10
+                              Engine Hits 000                2. LBX-10
+2 3. Reroll                    Gyro Hits 00
+                               Sensors Hits 0 0          2 3. Heat Sink
+   4. Reroll
+   5. Ferro-Fibrous                                          4. Heat Sink
+   6. Ferro-Fibrous
+                                                            5. Ferro-Fibrous
+   LEFT LEG                                                  6. Ferro-Fibrous
+
+    1. Hip                                                  RIGHT LEG
+    2. Upper Leg Actuator
+    3. Lower Leg Actuator                                    I. Hip
+    4. Foot Actuator                                         2. Upper Leg Actuator
+   5. Ferro-Fibrous
+   6. Ferro-Fibrous                                         3. Lower Leg Actuator
+
+                                                             4. Foot Actuator
+
+                                                             5. Ferro-Fibrous
+                                                             6. Ferro-Fibrous
+
+                           The Mech Factory Volume #1 Issue #2 Page 24
+
+
+                                                            ArmorPts: 160 TYPE: INNER-SPHERE
+                                                                               NAME: CN -9X CEN1URION
+
+                                                                               TONNAGE: 50 TONS
+
+                                                                                                MOVEMENT POINTS:
+                                                                                                        WALKING: 4
+
+                                                                                                RUNNING: 6
+
+                                                                                                JUMPING: 0
+
+                                                                                                WEAPONS INVENTORY:
+
+                                                                                                Type:               LocaUon:
+
+                                                                                                GAUSS RIFLE         RA
+
+                                                                                                MEDIUM PULSE lASER LA
+
+                                                                                                MEDIUM PULSE lASER LA
+
+                                                                                                MEDIUM PULSE LASER Cf(R)
+
+                                                                                                LRMlO               LT
+
+                                                                                                AMMO:
+                                                                                                Gauss Rifle (8)     Rf
+~=========================~ LRMlO (12) LT
+WARRIORDATA NAME:_ _ _ _ _ _ __ GUNNERY:                    POILETING:
+
+IDTS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3n.l (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEITARM               CRITICAL HIT TABLE                    RIGHT ARM                       0000000000 SINGLE
+    I. Shoulder                                                I. Shoulder
+   2. Upper Arm Actuator              HEAD                     2. Upper Arm Actuator                                                 10
+                                      1. Life Support
+1 3. Lower Arm Actuator               2. Sensors            1 3. Lower Arm Actuator                HEAT SCALE
+                                     3. Cockpit
+   4. Hand Actuator                  4. EndoSteel              4. Gauss Rifle                      Shutdown
+   5. Medium Pulse Laser             5. Sensors                5. Gauss Rifle
+   6. Medium Pulse Laser              6. Life Support          6. Gauss Rifle                      Ammo Explosion, avoid on 8+
+
+   I. Heat Sink                                                1. Gauss Rifle                      Shutdown, avoid on 10+
+   2. Heat Sink                                                2. Gauss Rifle                      -5 Movement Points
+2 3. Heat Sink                                              23. Gauss Rifle                        +4 Modiflier to fire
+                                                               4. Gauss Rifle                      Ammo Explosion, avoid on 6+
+   4. Reroll                                                   5. Reroll                           Shutdown, avoid on 8+
+   5. Reroll                                                   6. Reroll
+
+   6. Reroll
+
+   LEFT TORSO                    CENTER TORSO                  RIGHT TORSO                      -4 Movement Points
+   1. LRM 10                     1. Engine                     1. Ammo Gauss Rifle              Ammo Explosion, avoid on 4+
+   2. LRM 10                     2. Engine                     2. EndoSteel                     Shutdown, avoid on 6+
+                                                               3. Endo Steel                    +3 Modiflier to fire
+1 3. Ammo LRM 10              1 3. Engine
+                                                            14. Endo Steel                      -3 Movement Points
+   4. Endo Steel                 4. Gyro                                                        Shutdown, avoid on 4+
+   5. Endo Steel                 5. Gyro                       5. EndoSteel                     +2 Modiflier to fire
+   6. Endo Steel                 6. Gyro                       6. EndoSteel
+                                                                                                -2 Movement Points
+   1. XLEngine                   1. Gyro                       1. XL Engine
+   2. XLEngine                   2. Engine                    2. XL Engine                      +1 Modiffier to fire
+
+2 3. XL Engine                23. Engine                    23. XL Engine
+                                                              4. Triple Strength Myomer
+   4. Triple Strength Myomer     4. Engine
+   5. Triple Strength Myomer     5. Medium Pulse Laser (R)    5. Triple Strength Myomer
+   6. Triple Strength Myomer     6. Reroll                    6. Triple Strength Myomer
+
+LEFT LEG                      Engine Hits 00 0              RIGHT LEG                           -I Movement Points
+1. Hip                        GyroHits 00                   1. Hip
+2. Upper Leg Actuator                                       2. Upper Leg Actuator
+3. Lower Leg Actuator         Sensors Hits 00               3. Lower Leg Actuator
+4. Foot Actuator                                            4. Foot Actuator
+5. Endo Steel                                               5. Endo Steel
+6. Endo Steel                                               6. Endo Steel
+
+                              The Mech Factory Volume #I Issue #2 Page 25
+
+
+                                            ARCTIC FORCE 500
+
+     The below forces are intended for operation on ice planets. The mech combinations you see here are optimized to take
+advantage of the cold temperature.
+
+     The (#/#) following each mech name is the gunnery/piloting skills for the Mechwarrior. HS stands for heat sinks. The 1st #
+is the number of heat sinks, and the 2nd# is the adjusted heat sink cooling capacity (a 25% increase).
+
+DAVION                     Ton Arm HS               MARIK                       Ton Arm               HS
+
+Titan TIA-1A (212)         100 304 22(28)           Atlas AS7-0 (2/2)           100 304 20(25)
+                                                    Awesome AWS-8Q (413)        80 240 28(35)
+Stalker STK-3F (413)       85 216 20(25)            Orion ON1-K (3/4)           75 224 10(13)
+WarHamrner WHM-60 (3/4)    70 216 20(25)            ThunderBolt TOR-5S (4/4)    65 208 15(19)
+Crusader CRD-3R (4/4)
+                           65 192 10(13)            Ostsol OTL-40 (313)         60 144 16(20)
+Griffin GRF-lN (313)       55 152 12(15)            Wolverine WVR-6M (4/5)
+Enforcer ENF-4R (4/5)                               FireStarter FS-90M (3/4)    55 168 14(18)
+BlackJack BJ-lDB (3/4)     50 144 12(15)            Javelin JVN-10F (413)
+Valkyrie VLK-QA (4/3)      45 120 17(21)                                        35 120 11(14)
+                           30 96 11(14)
+                                                                                30  96   12(15)
+
+                    TOTALS: 500 1440 124(156)                             TOTALS: 500 1504 126(159)
+
+5 PPCs, 5 Large Lasers, 17 Medium Lasers, 3 Small   3 PPCs, 4 Large Lasers, 21 Medium Lasers, 3 Small Lasers, 1
+Lasers, 1 AC/10, 2 LRM 15s, 4 LRM lOs, 5 SRM 6s, 4
+                                                    AC/20, 1 AC/10, 1 LRM 20, 2 LRM 15s, 2 SRM 6s, 1
+SRM4s, & 2 Machine Guns. #of Jumpers: 4
+                                                    SRM4s, 1 SRM2, & 2 Machine Guns. #of Jumpers: 3
+
+KURITA                     Ton Arm HS               LIAO                        Ton Arm               HS
+
+Imp IMP-2E(212)            100 288 30(38)           Marauder II MAD-4A (212)    100 304 29(36)
+
+Awesome AWS-8Q (413)       80 240 28(35)            Marauder MAD-3L (413)       75  184 18(23)
+Crusader CRD-3K (3/4)
+Grand Ora~on ORG-1G_(4/4}  65 192 16(20)            Cataphract CTF-1X (3/4)     70 176 16(20)
+                                                    Catapult CPLT-CI (4/4)
+                           60 160 12(15)                                        65 160 15(19)
+
+Wolverine WVR-6K (313)     55 176 14(18)            Ostroc OSR-2C (313)         60 144 15(19)
+Wolverine WVR-6K (4/5)     55 176 14(18)
+Centurion CN9-AH (3/4)                              Hunchback HBK-4H (4/5)      50 160 13(16)
+Jenner JR7-F (4/3)         50 136 10(13)            Hunchback HBK-4P (3/4)
+                                                    Urbanmech UM-R60(_413)      50 160 23(29)
+                           35 112 10(13)
+                                                                                30  96 11(14)
+
+                    TOTALS: 500 1480 134(170)                             TOTALS: 500 1384 140(176)
+
+6 PPCs, 2 Large Lasers, 19 Medium Lasers, 3 Small   4 PPCs, 4 Large Lasers, 26 Medium Lasers, 3 Small Lasers, 3
+
+Lasers, 1 AC/20, 1 LRM 15, 4 LRM lOs, & 4 SRM 6s.   AC/10, 1 AC/5, 2 LRM 15s, & 1 SRM4. #of Jumpers: 3
+
+# of Jumpers: I
+
+STEINER                    Ton Arm HS               MERCENARY FORCE Ton Arm HS
+
+Banshee BNC-3S (212)       95 240 21(26)            AlN-Assault-1 (212)         100 304 30(38)
+
+Zeus ZEU-6T (4/3)          80 176 19(24)            Goliath GOL-IE (413)        80 232 14(18)
+
+Victor VTR-9B (3/4)        80 184 15(19)            Pocket Titan PKT-1 (3/4)    75 216 20(25)
+ThunderBolt TOR-5SS (4/4)
+Griffin GRF-IN (313)       65 208 21(26)            Archer ARC-2R (4/4)         70 208 10(131
+Trebuchet TBT-5N (4/5)     55 152 12(15)
+                                                    Cricket CRK-7J I (313)      55 168 13(16)
+                           50 120 10(13)            Scorpion SCP-1N (4/5)       55 112 10(13)
+
+Whitworth WTH-1S (3/4)     40 120 14(18)            Grand Panther PNT-4G (3/4)  40 136 12(16)
+                                                    Yellow Jacket YJ-3A (413)
+Wolfuound WLF-1 (413)      35 119 10(13)                                        25  88   10(13)
+
+                    TOTALS: 500 1319 122(154)                             TOTALS: 500 1464 119(152)
+
+5 PPCs, 2 Large Lasers, 21 Medium Lasers, 2 Small   5 PPCs, 5 Large Lasers, 14 Medium Lasers, 1 AC/10, 2 LRM
+
+Lasers, 1 AC/20, 1 AC/10, 3 LRM 15s, 1 LRM 10, 4    20, 1 SRM 6, & 8 SRM4s. # of Jumpers: 3, # of Quads: 4
+
+SRM 6s, 1 SRM4, & 1 Flamer. #of Jumpers: 3
+
+     You can design your own mercenary force or house force by following these guidelines:
+1. Each force should consist of 8 mechs that weigh at or close to 500 tons.
+2. House forces must consist only of standard rnech types available to them or their specific house variant(s) i.e. only House
+
+     Oavion can have Enforcer Mechs, and they could use the standard Phoenix Hawk PHX-1 or the variant PHX-10.
+3. Mercenary forces can have standard mechs or variants of any house with which they are friendly. They may also have mech
+
+     designs that are specific to a house that they work for or just finished working for. (i.e. the Ken Hounds may have any
+     standard design, any House Steiner design, & any House Davion design. The mercenary force listed above worked for House
+     Kurita for years and now they work for House Davion, the Grand Panther came from Kurita and the Pocket Titan from
+     Davion.
+
+                           111c Mcch Factory Volume #I Issue 112 Page 26
+
+
+                                      Ice Planet Probe
+
+Year: 3039
+Planet: Thar 292, an ice mining planetoid sitting on the border between two great houses.
+Location: Alpha Garrison Base Recreation Hall.
+
+"Garrison Duty is so boring", Staves told Tom Alat. "It's not too bad when you're new, but after 6 months or so,
+you're ready to go bonkers. Imagine just waiting to do calisthenics because there is nothing else to do."
+"When I signed up I was told there were holovid and game rooms."
+
+"Sure there are kid, but how many times can you watch the same bolo? And it's not like you can just go out and
+
+take a friendly stroll either. What, with the temperature below -90 degrees and all. About the only excitement we
+get is when we get to take our mechs outside on duty, and then you have to be careful to avoid skidding the entire
+time. It's almost enough to make you wish we could get some real action."
+"Skidding?", the new recruit questioned.
+"Yeah, skidding. That ice out there is worse than concrete. You shouldn't have it too bad though. Your Scorpion,
+being a quad, is a more stable mech than the two leggers, and the cold temperature should help cool that little hot
+box of yours."
+He was interrupted by the blazing of the intruder alarm.
+Staves leapt to his feet and quickly started down the hall. "C'mon Tom let's go. You know, I need to be more
+careful about those wishes. It seems like only the worst ones come true."
+Tom followed, moving a little slower than Staves, fighting off both excitement and fear. As he moved to his first
+battle in his father's old Scorpion, he hoped he could live up to everyone's expectations.
+
+SETUP:                                                             0 Ice & Snow covered
+
+                                                                   (/) Lv Change
+
+                                                                   N
+
+Use the Rolling Hills #1 and #2 from Map Set 3. Ignore all trees.  +
+
+DEFENDER: The defender consists of the two mercenary lances listed on the previous page. You are stationed
+on this planet to protect the mines and their equipment.
+DEPLOYMENT: The defender enters from the east map edge during movement of the first tum. Entering the
+first numbered hex counts as the first movement point expended.
+
+ATTACKER: The attacker consists of one of the house forces listed on the previous page. You are probing the
+defenses of an ice mining planetoid.
+DEPLOYMENT: The attacker enters from the west map edge during movement ofthe first tum. Entering the
+first numbered hex counts as the first movement point expended.
+
+VICTORY CONDITIONS: The battle lasts 12 turns or until one side has either been destroyed or disengaged. If
+no side is destroyed or retreated by tum 12, � victory is determined by adding up the tonnage of the surviving
+mechs. Damaged mechs are treated as follows: No functioning weapons, 1 gyro hit and I engine hit, 2 engine hits,
+or 1leg destroyed (2 for quads) = 1/2 tonnage. Both legs destroyed (three for quads), or two gyro hits =No
+tonnage. The s~de with the most tonnage wins. A Unit that disengaged may not reenter the map and does not
+count towards victory conditions.
+SPECIAL RULES: The cold temperature adds a 25% heat sink gain to all mechs (round .5 up). The entire map is
+considered to be ice coated, you must make skidding rolls every time you tum and enter a new hex whether you
+walk or run. Use the chart from the Battletech Compendium, page 17, for skidding rolls.
+VARIATIONS: Use any of the forces from the previous page as the attacker/defender, or design your own house
+force using the given guidelines.
+
+        The Mech Factory Volume #I Issue #2 Page 27
+
+
+                                        Information at Intrauk
+
+                                                                                                                eLt Trees
+                                                                                                                .Hvy. Trees
+                                                                                                                          �;}Rough
+                                                                                                                          (/) Lv. Change
+                                                                                                                <I) Building
+                                                                                                                          .GWl Emplacement
+                                                                                                                          ~-lLV Concrete Platform
+
+     ~~+N
+
+SETUP: Use the Standard battletech maps, and place them end to end as show in the picture. Add the
+following to map 2. Hexes 0909, 1008, and 1009 make up a Ievell, 60 C.F. building. Hex 1109 is a
+concrete platform that enters the building. This is considered to be Ievel-l. Gun emplacements are
+located in hexes 0807 and 0811.
+DEFENDER:
+
+           Seargeant David Drake (Gunnery 4, Piloting 5) ASN-23 Assassin
+           Jo Anne Wallaby (Gunnery 4, Piloting 5) STN-3L Sentinel
+           2x Savannah Master (Gunnery 4, Piloting 5)
+           2x Maxim Hover Tank (Gunner 4, Piloting 5)
+           2 Infantry Platoons: Rifle, 1 Infantry Platoon: Jump Laser.
+           Gun Emplacements: Each gun emplacement is a 1 hex, 2 level tall, 40 C.F. building. Mounted
+           in a turret on the emplacement is an AC/5 and 3 Machine Guns, with 3 tons of AC/5 and 3 tons
+           ofMachine Gun ammo. The turret is protected by 32 points of armor. (Gunnery 4)
+DEPLOYMENT: Defending mechs start within two hexes of the repair facility. Hover tanks start in the
+repair facility and their first move must be into hex 1109. The infantry units start hidden and must be
+placed on map 2.
+ATTACKER:
+           Captain Dannielle Fox (Gunnery 4, Piloting 4) Mongoose Mon-66
+           William Aleman (Gunnery 4, Piloting 5) Firestarter FS9-S
+           Frank Hughes (Gunnery 4, Piloting 5) Wolftrap WFT-1
+           Janet Powers (Gunnery 4, Piloting 5) Vulcan VT-5M
+DEPLOYMENT: The attacker enters at the east edge (15xx hex row) of map 1.
+SPECIAL RULES:
+INFORMATION: The building in hexes 0909, 1008, and 1009 is an lntrauck Industries repair facility.
+The attacker is trying to gather information about the status and supply of mechs in the repair facility. To
+gather information, a mech must be at a range of 1, 2, or 3 hexes away from the building. If the mech is
+3 hexes away, he rolls on the SRM 2 chart to see how many information points is gathered, 2 hexes away
+and the roll is made on the SRM 4 chart. Finally, if the mech is only 1 hex away, the roll is made on the
+SRM 6 chart. Ifa mech is carrying a functioning Beagle active probe, all ranges are tripled. (i.e. mechs
+with Beagle active probes can start gathering information at a range of 9).
+SCENARIO LENGTH: The scenario continues until all units of one side have been destroyed or have
+disengaged. At the start of turn 10, an Archer ARC-4M enters the mapboard from the repair facility at
+hex 1109.
+VICTORY CONDITIONS: The attacker is attempting to find out information about the repair facility.
+To successfully gather enough information, they must gather and disengage with a total of 20 information
+points. Each mech must keep the information points separate from the others, and those points are only
+counted when the mech successfully disengages. The attackers' mechs may only disengage from the hex
+row in which they entered.
+
+                                                       The Mcch Factory Volume #1 Issue #2 Page 28
+
+
+In This Issue:
+
+      l'Jine NEW Battlemechs, T\vo NEW Vehicles-
+
+             Complete With Historical Background, Technical
+             Readouts, And Status Displays.
+
+      Scenarios-
+
+             Three New Challenging Scenarios.
+
+      Play Aids-
+
+             Quick Reference Summary Sheets Describing Every
+             3050/3055 Inner Sphere Mech Published By FASA.
+
+      Ask FASA-
+
+             Rules Questions And Answers from FASA.
+
+      Battletech Blind Combat -
+
+             Enhance Your Battletech Games With Hidden
+             Opponents.
+
+      The Body Shop -
+
+             Tactical Notes To Help You Build Better Battlemechs.
+
+BATTLETECH Is a Registered Trademark owned by FASA and is used without
+their permission.
+Disclaimer
+All material in the Mech Factory has been written exclusively by Mech Factory
+Staff or submitted by our readers. No mech, article, or rule discussed in this
+magazine is approved or sanctioned.

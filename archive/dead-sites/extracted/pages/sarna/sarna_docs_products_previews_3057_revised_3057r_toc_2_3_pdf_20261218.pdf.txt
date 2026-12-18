@@ -1,0 +1,140 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3057_revised/3057r_toc_2-3.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3057_revised_3057r_toc_2_3_pdf_20261218.pdf
+TITLE: 3057r_toc_2-3.pdf
+
+TABLE OF CONTENTS                                                                                            2
+
+INTRODUCTION                4   INNER SPHERE                          ST-46 Shuttle                          168
+IS DROPSHIP INTRODUCTION
+                            6   JUMPSHIP INTRODUCTION            90   S-7A Bus                               169
+     Avenger
+     Claymore               8   Scout                            92   KR-61 Long-Range Shuttlecraft          170
+     Leopard
+     Leopard CV             10  Merchant                         94   Mark VII and Mark VII-C Landing Craft  171
+     Fury
+     Gazelle                12  Invader                          96   NL-42 "Battle Taxi" Troop Transport    172
+     Kuan Ti
+     Lung Wang              14  Magellan                         98   K-1 and K-1C DropShuttles              173
+     Intruder
+     Buccaneer              16  Chimeisho                        100  SPACE STATIONS                         174
+     Union
+     Hamilcar               18  Tramp                            102  Factories                              176
+     Seeker
+     Nagumo                 20  Star Lord                        104  Habitats                               177
+     Achilles
+     Condor                 22  Monolith                         106  Recharge Stations                      178
+     Okinawa
+     Hannibal               24  CLAN JUMPSHIP INTRODUCTION       108  Shipyards                              179
+     Monarch
+     Triumph                26  Hunter                           110  System-Defense Stations                180
+     Fortress
+     Hercules               28  Odyssey                          112  Battlesat                              181
+     Overlord
+     Vengeance              30  Comitatus                        114  LOST WARSHIP INTRODUCTION              182
+     Mule
+     Model 97 "Octopus"     32  INNER SPHERE                          Nightwing (Surveillance)               184
+     Excalibur
+     Rose                   34  WARSHIP INTRODUCTION             116  Tracker (Surveillance)                 186
+     Mammoth
+     Behemoth               36  Fox (Corvette)                   118  Vigilant (Corvette)                    188
+CLAN DROPSHIP INTRODUCTION
+     Broadsword             38  Impavido (Destroyer)             120  Pinto (Corvette)                       190
+     Confederate
+     Noruff                 40  Suffren (Destroyer)              122  Mako (Corvette)                        192
+     Sassanid
+     Union-C                42  Kyushu (Frigate)                 124  Bonaventure (Corvette)                 194
+     Carrier
+     Lion                   44  Kirishima (Cruiser)              126  Sylvester (Transport)                  196
+     Miraborg
+     Overlord-C             46  CLAN WARSHIPS                    128  Carrack (Merchant)                     198
+     Titan
+                            48 Fredasa (Corvette/Raider)         130 Naga (Destroyer) 200
+                            50 Vincent Mk 42 (Corvette)          132 Baron (Destroyer) 202
+                            52 Whirlwind (Destroyer)             134 Carson (Destroyer) 204
+                            54 York (Destroyer/Carrier)          136 Davion (Destroyer) 206
+                            56 Essex (Destroyer)                 138 Wagon Wheel (Frigate) 208
+                            58 Lola III (Destroyer)              140 Lola I & Lola II (Destroyers) 210
+                            60 Aegis (Heavy Cruiser)             142 Dart (Cruiser) 212
+                            62 Volga (Transport)                 144 Winchester (Cruiser) 214
+                            64 Congress (Frigate)                146 Riga (Frigate) 216
+                            66 Black Lion (Battlecruiser)        148 Kimagure (Pursuit Cruiser) 218
+                            68                                   150 Quixote (Frigate) 220
+                                Sovetskii Soyuz (Heavy Cruiser)
+                            70                                   152 Avatar (Heavy Cruiser) 222
+                                Liberator (Cruiser)
+                            72                                   154 Luxor (Heavy Cruiser) 224
+                                Cameron (Battlecruiser)
+                            74                                   156 Atreus (Battleship) 226
+                                Nightlord (Battleship)
+                            76                                   158 Monsoon (Battleship) 228
+                                Potemkin (Troop Cruiser)
+                            78                                   160 Farragut (Battleship) 230
+                                Texas (Battleship)
+                            80
+                                McKenna (Battleship)             162
+                            82
+                                SMALL CRAFT                      164
+                            84 Life Boat
+                            86 Escape Pod                        166
+
+                            88                                   167
+
+
+CREDITS                                                    Cover Art                                                                                                                 3
+                                                                 Gregory Bridges
+TECHNICAL READOUT: 3057 ORIGINAL EDITION                                                                                 Illustrations
+                                                           Cover Design                                                        Doug Chaffee
+Writing & Design                                                 Mark Ernst                                                    Duane Loose
+      Chris Hartford
+                                                           Interior Design                                               Special Thanks
+Development                                                      Mike Nielsen and Mark Ernst                                   To �ystein Tvedten for once again translating the
+      Michael Mulvihill
+                                                           Illustrations                                                 text and game stats out of the HeavyMetal Plus program
+Additional Development                                           Duane Loose                                             for this book.
+      Robert "Sputnik" Cruz
+      Sam Lewis                                            Layout                                                              To Rick Raisley and all those who've helped to
+      Bryan Nystul                                               Mark Ernst                                              develop the HeavyMetal series of programs; my job (as
+                                                                                                                         well as those of the additional authors) would've been
+Leviathan Original Design                                  Keyline and Paste up                                          much more difficult without such an amazing resource
+      L. Ross Babcock III                                        Mark Ernst and Mike Nielsen                             to call upon.
+      Sam Lewis
+      Jordan Weisman                                       Thanks to:                                                          To the usual proofing crowd: Rich Cencarik, Peter
+                                                                 John Hague-Moody, Neil Dale and Richard Eaton (for      La Casse, Jeff Morgan, �ystein Tvedten, Paul Sjardijn.
+AeroTech Original Design
+      L. Ross Babcock III                                  helping out), the Sandpiper crowd (for the use of the Mac           To Christopher K. Searls, Max Prohaska and
+      Jordan Weisman                                       gear), Bob Nicholls and Paul Austin (for things               especially David McCulloch, for pouring over the final
+                                                           Battletechy), and Sam Lewis (for publishing things I write).  edits and proofs--WarShips are cool, but their game
+JumpShips and DropShips Original Design                                                                                  stats are a nightmare to get right even with HeavyMetal
+      Clare Hess                                           TECHNICAL READOUT: 3057 REVISED EDITION                       Aero--and helping to correct an error in judgment.
+                                                                                                                         Thanks!
+Technical Readout 2750 Original Design                     Additional Writing & Design
+      Clare Hess, Dale Kemper, Jim Long, Blaine Pardoe,          Herb Beas                                               � 2004 WizKids LLC. All Rights Reserved. Classic
+                                                                 Warner Doles                                            BattleTech Technical Readout: 3057, Revised, Classic
+Boy Petersen Jr.                                                 Chris Hartford                                          BattleTech, BattleTech, 'Mech, BattleMech, AeroTech 2,
+                                                                 David L. McCulloch                                      and WK Games are registered trademarks and/or
+Technical Readout 3025 Original Design                           Christopher "Bones" Trossen                             trademarks of WizKids, LLC in the United States and/or
+      Blaine Pardoe, Boy Petersen Jr, Anthony Pryor, Dale                                                                other countries. No part of this work may be
+                                                           Product Development                                           reproduced, stored in a retrieval system, or transmitted
+Kemper, Shaun Duncan, L.R. Butch Leeper, L. Ross                 Randall N. Bills                                        in any form or by any means, without the prior
+Babcock III, Jordan Weisman, Forest Brown, Kevin Stein                                                                   permission in writing of the Copyright Owner, nor be
+                                                           Product Editing                                               otherwise circulated in any form other than that in which
+Editorial Staff                                                  Michelle Lyons                                          it is published. Printed in the USA.
+Senior Editor
+                                                           BattleTech Line Developer                                     Published by FanPro LLC � 1608 N. Milwaukee
+      Donna Ippolito                                             Randall N. Bills                                        Suite 1005 � Chicago, IL 60647
+Managing Editor
+                                                           Production Staff                                              Find us online:
+      Sharon Turner Mulvihill                              Art Direction                                                 Precentor_martial@classicbattletech.com (e-mail
+Associate Editors                                                                                                        address for any Classic BattleTech questions)
+                                                                 Randall N. Bills                                        http://www.mechwarriordarkage.com (official
+      Robert "Sputnik" Cruz                                Cover Art                                                     MechWarrior: Dark Age web pages)
+      Diane Piron-Gelman                                                                                                 http://www.classicbattletech.com (official Classic
+                                                                 Gregory Bridges                                         BattleTech web pages)
+Production Staff                                           Cover Design                                                  http://www.fanpro.com (FanPro web pages)
+Art Director                                                                                                             http://www.wizkidsgames.com (WizKids web pages)
+                                                                 Jason Vargas                                            http://www.fastforwardgames.com (online ordering,
+      Jim Nelson                                           Layout                                                        sales and distribution)
+Project Managers
+                                                                 Jason Vargas
+      Mike Nielsen and Mark Ernst

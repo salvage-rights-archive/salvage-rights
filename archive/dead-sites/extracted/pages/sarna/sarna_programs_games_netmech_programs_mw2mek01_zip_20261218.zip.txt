@@ -1,0 +1,66 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/netmech/programs/mw2mek01.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_netmech_programs_mw2mek01_zip_20261218.zip
+TITLE: mw2mek01.zip
+
+ZIP archive with 2 entries:
+  MW2-MEK.EXE (39124 bytes)
+  README.MEK (2320 bytes)
+
+--- Preview: README.MEK ---
+MW2-MEK a mech editor for Mechwarrior II. Yet another BUGGY product.
+
+This little program allows you to edit the .mek files (in the \mek
+directory) that are created when you save a custom mech built in
+the mech lab of MW2.
+
+It allows you to edit:
+  * number of heat sinks
+  * number of jump jets
+  * amount of armour on each mech part (torso, legs etc)
+  * weight of a mech
+  * engine rating
+
+Again, you use this program at your own risk.
+
+Some notes about mw2-mek:
+* when you finish editing the mech, the total weight used may be well
+  over what the maximum weight is. This is ok - the tonnage value
+  (which you can edit :) is what is used for the Keshik. So your 40000
+  ton monster will be acceptable for a mission of max weight 50 ton, and
+  you will even get an underweight bonus if you set the tonnage value
+  low.
+* most of it is pretty straight forward, really. Only the engine rating
+  is a bit tricky. Basically each mech has an engine rating based on their
+  weight (the tonnage). There is a maximum size of 400 for an engine (the
+  400XL or 400std). This is worked out by multiplying the engine rating with
+  the tonnage (eg. 85 ton * 4 rating = 340XL). I'm not entirely sure whether
+  entering a massive value for the engine rating makes your mech really fast
+  but I managed to get a kit fox up to 500kph when running.
+  Note that momentum is simulated in MW2, so trying to turn quickly at
+  500kph is a bit of a challenge :)
+* a hint for maximizing weapon space. In the mech lab, get rid of all the
+  heat sinks and jump jets, and get the lowest engine possible. Then fill
+  it up with weapons and cheat :)
+
+
+Some things for me to do:
+* look into editing weapons (already started, but not much point with the
+  10 weapon limit)
+
+I'd appreciate an email if you use this just to let me know that it wasn't
+a waste of my time. Any ideas about what can be added are welcome, as are
+bug reports.
+
+Enjoy,
+Andrew Griffin       buggy@adam.com.au
+http://adam.com.au/~buggy            <-- you can get all my editors here
+
+
+Other BUGGY products
+--------------------
+* mw2-ed        a weapons editor for Mechwarrior 2
+* mw2missn      a mission selector for Mechwarrior 2
+* grimoire      an editor for Master of Magic
+* wshop         an inventory editor for JA
+

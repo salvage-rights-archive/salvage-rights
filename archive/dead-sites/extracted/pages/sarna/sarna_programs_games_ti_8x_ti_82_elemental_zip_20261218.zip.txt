@@ -1,0 +1,48 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/ti-8x/ti_82_elemental.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_ti_8x_ti_82_elemental_zip_20261218.zip
+TITLE: ti_82_elemental.zip
+
+ZIP archive with 2 entries:
+  Readme.txt (1369 bytes)
+  Elementl.82g (7905 bytes)
+
+--- Preview: Readme.txt ---
+Program:	Elemental
+Author: 	Mike Rauscher
+E-mail:  	Mecha_DudeIIC@hotmail.com
+Version: 	1.0
+System:  	TI-82
+Released:	12-22-2001 , 00:35:20
+Description:	Blast soldiers in a maze
+
+
+I. INSTALLATION 
+===============
+1)Send Elementl.82g to your TI-82
+2)Run Elementl
+
+II. DESCRIPTION
+===============
+Welcome To Elemental! This game is set in the battletech universe/mechwarrior universe and uses the uDoom82 engine if it seems familiar. You are an elemental, a warrior who  uses a high powered armor suit. After being captured by the enemy, you are taken to an underground complex... but you escape,  you find that your armor has been badly ravaged, your right arm laser is gone and they have taken off the missile backpack. You also find the submachine gun replaced with a shotgun. Suiting up, you make your way through the complex...
+If you see a box with a "+" on it, that's a medipack, ammo is also scattered about, if you see a blank box, that's your missile backpack, you have to kill 20 soldiers to secure each level so you can get to the next floor, there are six levels.
+
+III. KEYS
+=========
+Arrow Keys - Move
+Mode - Pause
+2nd - Change Gun
+Enter - Shoot
+
+IV. SUPPORT
+===========
+Send comments and suggestions to:
+Mecha_DudeIIC@hotmail.com
+
+V. SPECIAL THANKS
+=================
+Bryan Rabeler
+Acropolis Software
+Texas Instruments
+
+

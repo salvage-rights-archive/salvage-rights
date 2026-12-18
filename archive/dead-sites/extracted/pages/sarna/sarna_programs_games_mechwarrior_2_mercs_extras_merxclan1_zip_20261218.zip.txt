@@ -1,0 +1,23 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/merxclan1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_merxclan1_zip_20261218.zip
+TITLE: merxclan1.zip
+
+ZIP archive with 3 entries:
+  PKZIP.EXE (42166 bytes)
+  Tecs_Meks(c).com (4479 bytes)
+  readme.txt (638 bytes)
+
+--- Preview: readme.txt ---
+Tecumseh's MW2:MERCENARIES Mech Archival Utility (CLAN VERSION)
+
+	First, extract to your Mercs/Mek directory.  A set of files will be loaded into that directory.  These will be accessed by the Archival Program.
+	Double Click on the Tecs_Meks(c).com to clean files of all plr and tmp.mek files.  After this is done, pkzip will create archives of all your clan meks!  These ARCHIVES will be place into a subdirectory of your MEK directory for your archival use!
+
+	FILES INCLUDED IN ZIP:
+		TecsMeks(c).com
+		PKZIP.EXE
+		README.ZIP
+
+Tecumseh
+(for problems, questions or comments in the program, contact me at bbarnes@edumaster.net)

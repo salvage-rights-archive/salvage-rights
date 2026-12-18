@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/docs/rules/alternate/dual_cockpit_system.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_rules_alternate_dual_cockpit_system_zip_20261218.zip
+TITLE: dual_cockpit_system.zip
+
+ZIP archive with 1 entries:
+  dual_cockpit_system.txt (3343 bytes)
+
+--- Preview: dual_cockpit_system.txt ---
+Dual Cockpit System Rules.
+Found in Battletechnology Issue 17
+
+
+All Characters MUST have the skill DCC Training of level 3 and designated
+partner.
+New Characters must purchase skill at cost of 3 pts for three levels.
+If they bought a university or academy package, they may exchange either
+a level 2 skill or a level 1 skill +1 skill point.
+Already existing characters may purchase DCC Training at normal costs.
+After four months of training with  the Designated partner, they may 
+purchase level 2.  Level 3 may be purchased after 8 months, or free
+after 12 months.
+Two Characters not training to gether must train together to rebuy the 3rd
+level for  4 months. If they train for 9 months, the 3rd level is free.
+You can only have ONE partner at a time.
+Training is 4 hrs a day, 6 days a wk.
+To modify a mech, you must have a tech with tech/mech 4, tech/elec 3,
+engineering 4, computer 3, and a facility capable of Mech reconstruction.
+Level 1 DCC pilots have a +1 on the Base-To-Hit # of all rolls
+Level 2 DCC pilots have normal modifiers
+Level 3 DCC pilots gain these advatages:
+        Pilot: -1 added to Base-To-Hit # on all piloting rolls
+                The pilot is required to make a roll after the mech has sustained
+30 pts of damage.  Not the usual 20.
+                If successful with a +6 roll, the pilot can keep the mech standing
+after the loss of a leg.  MPs and stability are not affected by the first actua-
+tor hit.  After the second actuator is lost, normal modifiers apply.
+                Successful +8 roll, the pilot can keep the mech standing after
+2nd gyro hit.  Successful +6 allows pilot to move mech without 1 gyro.
+
+        Attacker:  if a DCC mech moved:
+                                                0-2 hexes +1 base-to-hit
+                                                3-4 hexes +2 base-to-hit
+                                                5-6 hexes +3 base-to-hit
+                                                7-9 hexes +4 base-to-hit
+                                                10+ hexes +5 base-to-hit
+                                                Jumped 6 hexes +4 base-to-hit
+        Gunner: -1 to all gunnery base-to-hit
+                      If the DCC mech moved:
+                                                Stationary: 0
+                                                Walked:0
+                                                Ran:+2 base-to-hit
+                                                Jumped:+2 base-to-hit
+                                                Sensor hits add +1 base-to-hit
+                                                Prone: +1 base-to-hit
+        The gunner may engage two targets without modifiers.  Third target is
+at +1 base-to-hit
+
+        If the gunner or pilot be unable to perform his/her duties, the other can
+with these modifiers:
+        Pilot:Piloting bonuses lost.  Gunnery rolls have +1 base-to-hit
+        Gunner:Gunnery bonuses lost.  Piloting rolls at +1 base-to-hit
+ 
+        Mech:
+                DCC adds one ton and one critical space to the head.
+                label cockpits COCKPIT:PILOT and COCKPIT:GUNNER
+                Hit to one does not destroy other.  Unless it's a Battlemaster. . .
+
+
+This article was shortened by myself.
+I hope you find this helpful.
+GK
+
+

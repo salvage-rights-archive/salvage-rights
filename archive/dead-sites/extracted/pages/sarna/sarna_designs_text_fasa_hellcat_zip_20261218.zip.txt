@@ -1,0 +1,199 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/hellcat.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_hellcat_zip_20261218.zip
+TITLE: hellcat.zip
+
+ZIP archive with 1 entries:
+  hellcat.txt (36907 bytes)
+
+--- Preview: hellcat.txt ---
+Greetings, all.
+
+	This file was spawned by a post to rec.games.mecha about creating a
+mech design for the 2750 era, then creating variants and writing a history for
+the mech and its variants through the "present day" (ca. 3060).  These designs
+were posted separately to r.g.m.  This file contains all of those posts.
+
+	This is the "Original Star League Variant."  Though not quite optimal,
+I have tried to stick with the 2750 style (mix of old and newtech,) and I like
+to think it has some personality.
+
+
+HLT-51 Hellcat 
+Tech:  Star League/2750
+
+Mass: 75 tons
+Chassis: Standard
+Power plant:  375XL
+Actuators removed: Right Hand
+
+EQUIPMENT						Mass
+
+Internal structure:		Endo Steel		3.75
+Engine:				375XL			19.25 
+	Walk MP: 5
+	Run MP : 8  
+	Jump MP: 0
+Heatsinks:			13[26]			3
+Gyro:							4
+Cockpit:						3
+Armor:				Standard		13.00
+Armor factor:			208
+
+Location			Internal Structure	Armor Factor
+Head				3			9
+Center torso			23			32
+(rear)							11
+Right/Left torso		16			22
+(rear)							8
+Right/Left arms			12			20
+Right/Left legs			16			28
+
+Weapons and ammo:
+			Location	Critical		Tons
+PPC			RA		3			7
+AC/5 Ultra		RA		5			9
+UAC/5 ammo (20)		RT		1			1
+Large Laser		RT		2			5
+Large Laser		LT		2			5
+Medium Laser		CT		1			1
+Medium Laser		CT		1			1
+
+
+	Background:  The original HellCat design was created as part of the
+design proposal/competition from which both the Warhammer and Marauder mechs
+stem:  a heavy battlemech with average speed and significant long-ranged
+firepower.  However, the Warhammer and Marauder mechs were chosen for
+manufacture over the HLT due to lower overall cost and ease of maintainance.
+
+(note:  the original design had a top speed of only 64 kph, but utilized a
+standard engine for lower cost and greater durability.  No mechs of this
+design were ever made, not even a prototype.) 
+
+	Sometime later, both the Flashman and Bombardier mechs came into
+production.  As these designs were tested and saw their first combats
+togeather, a gap was noticed: while the FLS had excellent firepower consisting
+of all-energy weapons, it lacked the ranged weapons necessary for a standoff
+battle.  The BMB, on the other hand, did a fine job at standoff ranges...for
+the three minutes the ammunition lasted, that is.  A mech was needed that
+filled the gap:  something with the speed to keep up with the FLS and BMB, the
+ranged weaponry for standoff fighting, significant damage potential, and a
+minimal ammo dependance.  
+
+	Rather than start from scratch, the firm which had initially designed
+the HLT to hit with MAD's and WHM's updated their design to run with the FLS
+and the BMB.  The HLT-51 was born.  The design was shortly thereafter accepted
+by the SL regular army, who approved a prototype.  After seeing the
+prototype's performance, the SL approved small scale production to begin in
+2741, at the mech production faucility on Hesperus II.
+
+	USE:  The SL HLT-51's were never produced in great numbers, and as
+such are fairly rare even in the 2750 era.  However, they are sometimes seen
+operating in conjunction with the FLS and BMB mechs on heavy strike raids. 
+Additionally, the HLT-51 is knows to serve as the command mech for some
+medium/strike battalions, and even see occasional action as a close-support
+mech in heavy and assault lances.
+
+	PERFORMANCE:  The Hellcat is a heavy mech, possessed of above average
+speed, necessary to keep up with the SL's advanced battlemechs.  It's
+long-ranged punch is adequate, doing 15-20 points of damage...the high-tech
+ultra autocannon was utilized to allow the mech to keep it's ranged firepower
+on par with the heavy twin-PPC mechs.  The mech's strength, however, is in
+it's medium-range hitting capability.  The PPC, the UAC, and both LLs may be
+fired with a minimal over heat (3-4), even while running, thanks to the double
+heatsinks.  At close range, one LL is traded for the MLs, minimizing overheat
+(1-2 while running).  As to durability, an average amount of standard armor
+covers the HLT's velnurable XL engine, and a single ton of explosive
+ammunition is carried.  However, the speed allows the HLT to disengage and
+retreat for repairs, as well as making the mech a bit more difficult to hit.
+
+---------------------------------------------------------------------------
+
+	This is the second battlemech in the series, which is produced a bit
+later on in the Battletech timeline...the accompanying stories should explain
+most everything.
+
+
+HLT-42 Hellcat 
+Tech:  Star League (circa 2790)
+
+Mass: 75 tons
+Chassis: Endo Steel
+Power plant:  300
+Actuators removed: Right Hand
+
+EQUIPMENT						Mass
+
+Internal structure:	Endo Steel			3.75
+Engine:				300			19.00 
+	Walk MP: 4
+	Run MP : 6  
+	Jump MP: 0
+Heatsinks:			16			6
+Gyro:							3
+Cockpit:						3
+Armor:				Standard		12.00
+Armor factor:			192
+
+Location			Internal Structure	Armor Factor
+Head				3			9
+Center torso			23			29
+(rear)							10
+Right/Left torso		16			22
+(rear)							8
+Right/Left arms			12			18
+Right/Left legs			16			24
+
+Weapons and ammo:
+			Location	Critical		Tons
+PPC			RA		3			7
+AC/5 			RA		5			8
+AC/5 ammo (20)		RT		1			1
+Large Laser		RT		2			5
+Large Laser		LT		2			5
+Medium Laser		CT		1			1
+Medium Laser		CT		1			1
+
+
+	By the fourth year of the First Succession War, the mech production
+capabilities of most states were in ruin.  Between Kerensky's destruction of
+the Amaris forces, and the widespread destruction of the First War, the
+manufacturing facilities on Hesperus II were badly damaged.  The Lyrans,
+however, realized what important commodities mechs and mech factories were,
+and did their best to keep up the production of battlemechs.  Every possible
+mech was manufactured, including the Hellcat (it was, after all, easier than
+re-tooling the production line.) Still, no more than 3 Hellcats per year were
+manufactured, and these joined fewer than 100 HLT-51's already produced (more
+than half of which were destroyed in the retaking of Earth by Kerensky and the
+first succession war.) 
+
+	However, the Hellcats manufactured by the Lyran Commonwealth were not
+of the same design (or quality) as they had been under the Star League. 
+Extralight engines were no longer produced, and those already in existance went
+into keeping already existing battlemechs operational.  As such, a standard
+engine had to be used for the redesigned Hellcat, which reduced the mechs
+previously formidable speed to average. 
+
+	Additionally, as the availability of advanced weapons declined,
+engineers decided to use a standard Autocannon-5, as opposed to the Ultra
+model previously utilized.  This also freed up an additional ton.  This ton,
+plus a ton taken out of the armor, went into additional heatsinks, the
+equipment for producing double heatsinks having been long since been destroyed
+by a raid on the factory.  
+
+	In fact, the only remaining advanced technology the mech could boast
+was its endosteel frame.  Though nearly every orbital endo-steel factory had
+been destroyed in the first few years of war, a tiny trickle continued to make
+its way to Hesperus.  And by some miracle, some second-rate beaurocrat decided
+that the Hellcat line should continue to get it.  And so, between this trickle
+and the existing (but dwindling) stockpiles, the Hellcat was able to save a
+few tons.  However, these few tons allowed the re-designed "HLT-42", as
+it was designated, to remain a viable, even powerful fighting machine.  As
+such, small-scale production of the -42 variant continued well into the First
+Succession War.  
+
+	PERFORMANCE:  Though lacking the double heatsinks of it's predecessor,
+the HLT-42 does retain all of its weaponry, the only change being the
+standard AC/5 instead of the ultra model.  However, heat generation becomes a
+severe problem at medium range, where both the PPC and the Large Lasers can be
+fired.  Pilots of the -42 model must watch their heat closely

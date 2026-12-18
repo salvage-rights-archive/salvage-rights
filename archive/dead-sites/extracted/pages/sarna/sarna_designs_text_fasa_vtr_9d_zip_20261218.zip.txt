@@ -1,0 +1,49 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/vtr-9d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_vtr_9d_zip_20261218.zip
+TITLE: vtr-9d.zip
+
+ZIP archive with 1 entries:
+  vtr-9d.txt (1297 bytes)
+
+--- Preview: vtr-9d.txt ---
+VTR-9D Victor                    80 tons
+
+Equipment                          Mass
+Internal Structure:    Endo         4
+Engine:                320         22.5
+   Walking MP: 4
+   Running MP: 6
+   Jumping MP: 4
+Heat Sinks:          10 [20]        0
+Gyro:                               4
+Cockpit:                            3
+Armor Factor:          240          15
+                Internal   Armor
+               Structure   Value
+Head               3         9
+Center Torso       25        32
+Center Torso (rear)          15
+R/L Torso          17        24
+R/L Torso (rear)             10
+R/L Arm            13        25
+R/L Leg            17        33
+
+Weapons and AmmoLocationCritical  Tonnage
+Gauss Rifle        RA      7        15
+Ammo (Gauss) 16    RT      2        2
+Medium Pulse Laser LA      1        2
+Medium Pulse Laser LA      1        2
+Medium Pulse Laser RT      1        2
+SRM-4              LT      1        2
+Ammo (SRM) 25      LT      1        1
+CASE               LT      1       0.5
+Small Laser        LT      1       0.5
+Small Laser        LT      1       0.5
+Jump Jets          CT      2        2
+Jump Jet           RL      1        1
+Jump Jet           LL      1        1
+  
+  Cost & CV
+  Cost:4,871,567 C-bills
+  Combat Value:     3226

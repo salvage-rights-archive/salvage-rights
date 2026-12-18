@@ -1,0 +1,64 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/vnd-4l.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_vnd_4l_zip_20261218.zip
+TITLE: vnd-4l.zip
+
+ZIP archive with 1 entries:
+  vnd-4l.txt (2020 bytes)
+
+--- Preview: vnd-4l.txt ---
+Newsgroups: rec.games.mecha
+From: cekstrom@plains.NoDak.edu (Siona Atreides )
+Subject: VND-4L Vindicator II
+Date: Thu, 28 Oct 1993 21:29:43 GMT
+
+This is the prototype for the VND-4L Vindicator II.  
+
+  Type:      VND-4L  Vindicator II        Tons
+  Tonnage:       $10,510,400.00          60.00
+  Internal Structure:                     6.00
+  Engine:           240 Pitban XL         5.75
+    Walking MP's:     4
+    Running MP's:     6
+    Jumping MP's:     4
+  Total Heat Sinks:  13[26]               3.00
+  Gyro:                                   3.00
+  Cockpit:                                3.00
+  Armor Factor:          151              9.50
+                   Internal   Armor
+                   Structure  Value
+           Head:       3       9
+   Center Torso:      20      18/12
+  Rt./Lt. Torso:      14      17/7
+    Rt./Lt. Arm:      10      14
+    Rt./Lt. Leg:      14      18
+
+  Weapons and Ammo:
+  Type                Loc.   Critical
+  ----                ----   --------
+  Laser (Medium)       HD       1         1.00
+  ER PPC               RA       3         7.00
+  Laser (Large)        LA       2         5.00
+  Laser (Medium)       LA       1         1.00
+  Laser (Medium)       LA       1         1.00
+  Jump Jet             RT       2         2.00
+  LRM-10               LT       2         5.00
+  LRM10 Ammo (12) Thu  LT       1         1.00
+  CASE                 LT       1         0.50
+  Artemis FCS          LT       1         1.00
+  Laser (Medium)       LT       1         1.00
+  Jump Jet             LT       2         2.00
+  Laser (Medium)       CT       1         1.00
+  Laser (Medium)       CT       1         1.00
+
+  Total Free Crits/Tons        11         0.25
+
+-- 
+All flames and mailbombs may be sent to:
+vsdavion@nagelring.tharkad.lc.fc       hkurita@szma.new-samarkand.dc
+kaliao@nama.new-avalon.fs.fc           daziz@wob.gibson.fwl
+tmarik@merle.acns.nwu.edu              nakerens@bloodname.khan.cw.sm
+ <<<BattleTech--the only TRUE combat game.  All else is just a waste of dice.>>>
+
+
+

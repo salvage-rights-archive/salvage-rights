@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/extras/fakecd.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_extras_fakecd_zip_20261218.zip
+TITLE: fakecd.zip
+
+ZIP archive with 2 entries:
+  fakecd.exe (9114 bytes)
+  fakecd.doc (10752 bytes)

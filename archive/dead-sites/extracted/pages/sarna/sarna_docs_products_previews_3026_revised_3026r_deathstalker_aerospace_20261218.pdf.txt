@@ -1,0 +1,85 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/3026_revised/3026r_deathstalker_aerospace_fighter.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_3026_revised_3026r_deathstalker_aerospace_20261218.pdf
+TITLE: 3026r_deathstalker_aerospace_fighter.pdf
+
+F-77 DEATHSTALKER
+
+     Mass: 80 tons                                   Armament:
+     Frame: F-77/X                                      1 Imperator X AutoCannon-10
+                                                        4 Hellion-a III Extended-Range Large Lasers
+         Power Plant: VOX 240a                          2 Hellion-b II Medium Lasers
+            Armor: StarSlab Lite/2
+                                                     Manufacturer: Andurien AeroTech (FWDI)
+                                                        Primary Factory: Andurien
+
+                                                     Communications System: Telestar F-61
+                                                     Targeting and Tracking System: SynCom VAX
+
+                       Overview                      some dating as far back as the late 20th        comparable fighters used by the SLDF and
+                             Though regarded by its  century on Terra. Rather than create drag,      its member states. During trial flights, test
+                                                     however, engineers at Andurien AeroTech (a      pilots were repeatedly outmaneuvered and
+                  own designers and military         division of Free Worlds Defense Industries)     "killed" by opposing craft, though even with
+              aerospace experts of the day as a      realized that when properly applied, this       each "death", the F-77 managed to claim a
+           visionary concept, the F-77               alternate wing design could not only produce    number of "kills" for itself. Far worse,
+       Deathstalker was perhaps just a few years     a remarkably stable flight profile, but also    however, were flaws in the airframe
+     too far ahead of its time. Unveiled in 2744     allowed for the use of lighter, thinner         design--primarily stemming from a weight
+     in response to a call by House Marik for a      materials in construction. In a supreme         imbalance between the wings and the
+     cutting-edge attack fighter, Andurien           example of thinking "outside the box",          fuselage. This imbalance became
+     AeroTech's Deathstalker was designed to         Andurien AeroTech moved on this                 devastatingly apparent during a much-
+     compete with some of the best craft flown       unorthodox plan and debuted the                 publicized demonstration flight for potential
+     by the Star League Defense Force.               Deathstalker in 2744.                           customers, when one of prototype's wings
+     Unfortunately, the revolutionary wing design,                                                   suddenly ripped off, sending it to a fiery
+     combined with the old-fashioned mindset of            Intended for an air supremacy role, the   crash that permanently grounded the
+     the reviewing generals and a much-              Deathstalker mounted a powerful Imperator       Deathstalker and led to a massive redesign
+     publicized crash of one prototype during        X Heavy AutoCannon in its nose, backed up       that would ultimately produce the F-90
+     flight trails prompted the stillborn death of   by twin Hellion Extended-Range Large Lasers     Stingray.
+     this revolutionary aircraft.                    in each wing. Twenty-five double-strength
+                                                     freezers permitted the craft to fire all of     Deployment
+     Capabilities                                    these weapons at once, though any pilot               Free Worlds Defense Industries only
+           The F-77 Deathstalker began as an         doing so would still notice the spike from
+                                                     the powerful VOX 240a fusion plant. Even        manufactured twenty F-77s, none of which
+     experimental concept, a departure from          so, an additional pair of wing-mounted          ever saw action in live combat. All but four
+     conventional aerospace theory. The main         medium lasers provided a reliable fallback      of these craft--which today are the
+     wings of the Deathstalker sweep forward         when cooling down. The combination of this      centerpiece of air museums throughout the
+     from the aft quarter of the craft, rather than  weapon load and the thick armor made the        League--were destroyed in the centuries
+     toward the back from the nose or mid-           Deathstalker formidable in combat.              since its debut.
+     fuselage. As unorthodox as this might
+     seem, this design is hardly original, based           Unfortunately, the Deathstalker's
+     largely on various older aircraft models--      airspeed was too slow to compete with
+
+100
+
+
+F-77 DEATHSTALKER
+
+Type: F-77 Deathstalker               Weapons and Ammo Location Tonnage Heat SRV  MRV  LRV  ERV
+Technology Base: Inner Sphere
+Tonnage: 80                           Autocannon/10      Nose 12  3 10            10   --   --
+Battle value: 1,603
+                                      Ammo (AC) 10       --  1
+
+                                      2 ER Large Lasers  LW  10   24 8            8    8    --
+
+                                      2 ER Large Lasers  RW  10   24 8            8    8    --
+
+Equipment                       Mass  Medium Laser       LW  1    6  5            --   --   --
+Engine:                         11.5
+                         240          Medium Laser       RW  1    6  5            --   --   --
+      Safe Thrust:         5     15
+      Max Thrust:          8      5
+Structural Integrity:      8      3
+Heat Sinks:                     10.5
+Fuel:                  25 [50]
+Cockpit:                 400
+Armor Factor:
+                         168
+      Nose              Armor
+      Wings             Value
+      Aft
+                          55
+                       41/41
+
+                          31
+
+                                                                                                 101

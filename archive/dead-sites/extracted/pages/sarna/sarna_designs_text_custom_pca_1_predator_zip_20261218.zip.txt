@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/pca-1_predator.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_pca_1_predator_zip_20261218.zip
+TITLE: pca-1_predator.zip
+
+ZIP archive with 1 entries:
+  pca-1_predator.txt (2334 bytes)
+
+--- Preview: pca-1_predator.txt ---
+                          BattleMech Technical Readout
+
+PCA-1 Predator
+
+Mass: 65 tons
+Chassis: Endo Steel
+Power Plant: VOX 325 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: 5
+   Jump Capacity: 150 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Tech Factory #9
+(1/2 ton over; ignores the 1/4 ton round-up rule)
+
+Type: PCA-1 Predator
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 65
+
+Equipment                                                Mass
+Internal Structure: ES                                    3.5
+Engine:               325 XL                             12.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          5
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         208                                13.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            21               31
+   Center Torso (Rear):                      10
+   R/L Torso:               15               22
+   R/L Torso (Rear):                          8
+   R/L Arm:                 10               20
+   R/L Leg:                 15               29
+
+  BV : 1677   Cost : 14144682
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Pulse Laser            LT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+Medium Pulse Laser            CT         1        4       2.0
+Medium Pulse Laser             H         1        4       2.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   RL         1        0       1.0
+Jump Jet(s)                   LL         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+Gauss Rifle                   LA         7        1      15.0
+Gauss Rifle Ammo              LA         2        0       2.0
+*** ACTUATORS RA RH LA 
+*** ES RL1 LL1 LT1 LT1 RT1 RT1 RA1 RA1 RA1 RA1 RA1 RA1 RA1 RA1 
+ 
+*** END
+
+

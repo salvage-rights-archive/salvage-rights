@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/vulcansforge.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_vulcansforge_zip_20261218.zip
+TITLE: vulcansforge.zip
+
+ZIP archive with 10 entries:
+  resource/maps/ (0 bytes)
+  resource/maps/vulcans-forge.dep (3522 bytes)
+  resource/maps/vulcans-forge.mw4 (1771411 bytes)
+  resource/UserMissions/ (0 bytes)
+  resource/UserMissions/Vulcans-Forge.tga (37650 bytes)
+  resource/UserMissions/vulcans-forge.dep (14507 bytes)
+  resource/UserMissions/vulcans-forge.mw4 (1597191 bytes)
+  resource/UserMissions/Vulcans-Forge.nfx (3253 bytes)
+  resource/Vulcans-Forge.txt (514 bytes)
+  resource/ (0 bytes)
+
+--- Preview: resource/Vulcans-Forge.txt ---
+Vulcans-Forge
+A map made just for fun and only compatible with BlackKnight,
+
+Map created by MechTech, email comments to scifiprime@home.com
+Map was made just for fooling around with my wings in pratice but was very fun and
+they asked me to release it for the general public.
+
+map is a 1x1 and supports.
+Attrition, Destruction, Team Att, Team Dest, CTF, KOTH & TKOTH.
+Also Goilaths, Clan vs IS, Absolute Attrition & Team Absolute Attrition.
+
+Just unzip the file directly into you mw4 directory.
+
+Enjoy!

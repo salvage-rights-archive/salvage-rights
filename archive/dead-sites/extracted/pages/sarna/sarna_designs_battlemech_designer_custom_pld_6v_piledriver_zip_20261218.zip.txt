@@ -1,0 +1,7 @@
+SOURCE: https://www.sarna.net/files/download/designs/battlemech_designer/custom/pld-6v_piledriver.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_battlemech_designer_custom_pld_6v_piledriver_zip_20261218.zip
+TITLE: pld-6v_piledriver.zip
+
+ZIP archive with 1 entries:
+  pld-6v_piledriver.bmc (3267 bytes)

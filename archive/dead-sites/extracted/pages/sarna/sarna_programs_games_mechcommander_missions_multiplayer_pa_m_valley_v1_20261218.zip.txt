@@ -1,0 +1,43 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_valley_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_valley_v1_20261218.zip
+TITLE: pa_m_valley_v1.zip
+
+ZIP archive with 2 entries:
+  valley.txt (1139 bytes)
+  ShdwVlly.dpk (133888 bytes)
+
+--- Preview: valley.txt ---
+Mission Author: Tom McLaughlin (A.K.A. Skunk) skunk187@netscape.net
+
+Mission Title: Valley of the Shadow of Death
+
+This mission takes place in a mountainous region of Port Arthur.  
+Each team must capture the enemy's base and another base while 
+defending their own.  Numerous lakes and cliffs along with hilly 
+terrain make for an interesting map. 
+
+Planet: Port Arthur
+
+Multiplayer Mission
+
+
+Primary Objective: Capture 2 enemy bases while defending you own base. 
+
+Mission Settings:
+
+Small Artillery: None (unless captured from container stack)
+Large Artillery: None (unless captured from container stack)
+Sensor Probes: None (same as above)
+Camera Drones: None
+Resource Points: 425000 RP per team
+Drop Weight: 990
+
+Author Comments:
+
+This is my first serious map that I ever created.  I tried to take the 
+best features from Capture Base, Many Bases, and SwampRat and roll them 
+all into one totally awesome map.  Any feedback you can give me will be 
+greatly appreciated, as it will allow me to make even better maps in 
+the future.  My email address is skunk187@netscape.net.  Have Fun and
+Enjoy Valley!

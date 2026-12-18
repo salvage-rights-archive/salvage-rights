@@ -1,0 +1,25 @@
+SOURCE: https://www.sarna.net/files/download/designs/heavy_metal/fasa/m-solaris.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_heavy_metal_fasa_m_solaris_zip_20261218.zip
+TITLE: m-solaris.zip
+
+ZIP archive with 19 entries:
+  Cudgel.hmp (1049 bytes)
+  Colossus.hmp (959 bytes)
+  Copperhead CPR-HD-002.hmp (1012 bytes)
+  Bombard BMB-O1D.hmp (990 bytes)
+  Daedelus.hmp (1047 bytes)
+  Daedelus-Drago DAD-3D.hmp (1091 bytes)
+  Flashfire FLS-P2.hmp (926 bytes)
+  Flashfire FLS-P3.hmp (958 bytes)
+  Juggernaut.hmp (1014 bytes)
+  Koto.hmp (998 bytes)
+  Longshot.hmp (965 bytes)
+  Mantis.hmp (961 bytes)
+  Morpheous.hmp (958 bytes)
+  Onslaught.hmp (1059 bytes)
+  Paladin.hmp (905 bytes)
+  Ronin.hmp (1047 bytes)
+  Sasquatch SQS-TH-001.hmp (987 bytes)
+  Tsunami.hmp (925 bytes)
+  Werewolf WRW-LF-004.hmp (1010 bytes)

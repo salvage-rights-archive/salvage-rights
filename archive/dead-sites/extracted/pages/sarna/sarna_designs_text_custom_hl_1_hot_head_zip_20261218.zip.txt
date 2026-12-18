@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/hl-1_hot_head.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_hl_1_hot_head_zip_20261218.zip
+TITLE: hl-1_hot_head.zip
+
+ZIP archive with 1 entries:
+  hl-1_hot_head.txt (2223 bytes)
+
+--- Preview: hl-1_hot_head.txt ---
+                          BattleMech Technical Readout
+
+HL-1 Hot Head
+
+Mass: 65 tons
+Chassis: Standard
+Power Plant: Magna 260
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 180 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #26
+6.5 tons underweight; movement is 4/6/6.
+
+Type: HL-1 Hot Head
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 65
+
+Equipment                                                Mass
+Internal Structure:                                       6.5
+Engine:               260                                13.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          6
+Heat Sinks:            14                                 4
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         200                                12.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            21               34
+   Center Torso (Rear):                       7
+   R/L Torso:               15               23
+   R/L Torso (Rear):                          7
+   R/L Arm:                 10               19
+   R/L Leg:                 15               26
+
+  BV : 1110   Cost : 5608461
+Weapons and Ammo          Location   Critical   Heat     Mass
+Jump Jet(s)                   CT         1        0       1.0
+Jump Jet(s)                   CT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   LT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+Jump Jet(s)                   RT         1        0       1.0
+ER PPC                        LT         3       15       7.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  RA         1        3       1.0
+Medium Laser                  LA         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+*** HS RL1 RL1 LL1 LL1 
+ 
+*** END
+
+

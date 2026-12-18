@@ -1,0 +1,77 @@
+SOURCE: https://www.sarna.net/files/download/designs/drawing_board/fasa/3060.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_drawing_board_fasa_3060_zip_20261218.zip
+TITLE: 3060.zip
+
+ZIP archive with 61 entries:
+  Assault/ (0 bytes)
+  Assault/Highlander IIC.dbm (3421 bytes)
+  Assault/Blood Asp.dbm (15184 bytes)
+  Assault/Thunder Stallion.dbm (3038 bytes)
+  Assault/Canis.dbm (3265 bytes)
+  Assault/SRC-3C Sirocco.dbm (3057 bytes)
+  Assault/HA1-O Hauptmann.dbm (11845 bytes)
+  Assault/Y-H9G Yu Haung.dbm (3260 bytes)
+  Assault/VKG-2F Viking.dbm (3516 bytes)
+  Assault/TSH-7S Tai-Sho.dbm (3191 bytes)
+  Assault/BKW-7R Black Watch.dbm (3238 bytes)
+  Heavy/ (0 bytes)
+  Heavy/Orion IIC.dbm (3274 bytes)
+  Heavy/Guillotine IIC.dbm (3164 bytes)
+  Heavy/Ha Otoko.dbm (3300 bytes)
+  Heavy/Nova Cat.dbm (14904 bytes)
+  Heavy/Fire Scorpion.dbm (2952 bytes)
+  Heavy/Matador.dbm (3431 bytes)
+  Heavy/Predator.dbm (3218 bytes)
+  Heavy/TYM-1A Toyama.dbm (3282 bytes)
+  Heavy/SJA-7D Shugenja.dbm (3167 bytes)
+  Heavy/BGS-1T Barghest.dbm (2811 bytes)
+  Heavy/JN-G8A Jinggau.dbm (3177 bytes)
+  Heavy/JM6-D3 JagerMech III.dbm (3186 bytes)
+  Heavy/YMN-6Y Yeoman.dbm (3270 bytes)
+  Heavy/TSG-9N Ti Ts'ang.dbm (3357 bytes)
+  Heavy/HEL-3D Helios.dbm (3173 bytes)
+  Heavy/BSN-3K Bishamon.dbm (2820 bytes)
+  Light/ (0 bytes)
+  Light/Commando IIC.dbm (3224 bytes)
+  Light/Cougar.dbm (13707 bytes)
+  Light/Pack Hunter.dbm (3039 bytes)
+  Light/UrbanMech IIC.dbm (3042 bytes)
+  Light/Mandrill.dbm (3232 bytes)
+  Light/Icestorm.dbm (3077 bytes)
+  Light/Snow Fox.dbm (2728 bytes)
+  Light/GRM-01A Garm.dbm (3166 bytes)
+  Light/AF1 Artic Fox.dbm (12710 bytes)
+  Light/EGL-2M Eagle.dbm (3112 bytes)
+  Light/D9-G9 Duan Gung.dbm (3157 bytes)
+  Light/KBO-7A Kabuto.dbm (3109 bytes)
+  Light/C-SK1 Cossack.dbm (3176 bytes)
+  Medium/ (0 bytes)
+  Medium/Corvis.dbm (3186 bytes)
+  Medium/Stooping Hawk.dbm (15436 bytes)
+  Medium/Ursus.dbm (3281 bytes)
+  Medium/Stalking Spider.dbm (2825 bytes)
+  Medium/Wyvern IIC.dbm (3428 bytes)
+  Medium/Great Wyrm.dbm (3190 bytes)
+  Medium/Clint IIC.dbm (3183 bytes)
+  Medium/Artic Wolf.dbm (3380 bytes)
+  Medium/MHL-X1 Marshal.dbm (3291 bytes)
+  Medium/MS1-O Men Shen.dbm (13438 bytes)
+  Medium/BCN-3R Buccaneer.dbm (3304 bytes)
+  Medium/BEO-12 Beowulf.dbm (3198 bytes)
+  Medium/BTZ-3F Blitzkrieg.dbm (3130 bytes)
+  Medium/ENF-6M Enforcer III.dbm (3148 bytes)
+  Medium/CBR-02 Cobra.dbm (3203 bytes)
+  Medium/SNT-04 Sentry.dbm (3276 bytes)
+  Medium/INI-02 Initiate.dbm (3314 bytes)
+  3060.txt (307 bytes)
+
+--- Preview: 3060.txt ---
+These are the designs from the 3060 Tech Redout.
+The Drawing Board Program has one mistake. They listed
+Clan Heavy Medium Lasers as weighing 2 ton instead of 
+1 ton. So a couple of the designs that are suppose to have
+Heavy Medium Lasers have alternate weapons such as 
+ER Medium Lasers.
+
+David Bruce

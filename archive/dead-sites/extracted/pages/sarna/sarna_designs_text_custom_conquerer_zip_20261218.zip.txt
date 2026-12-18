@@ -1,0 +1,74 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/conquerer.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_conquerer_zip_20261218.zip
+TITLE: conquerer.zip
+
+ZIP archive with 1 entries:
+  conquerer.txt (2280 bytes)
+
+--- Preview: conquerer.txt ---
+                          BattleMech Technical Readout
+
+Conquerer
+
+Mass: 60 tons
+Chassis: Standard
+Power Plant: Vlar 300
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 3
+Future Wars #24, by Herb Barents
+Side armor illegal by 2 points each; 3/4 total tons of armor
+added beyond mech's weight limit; 4 points unallocated.
+
+Type: Conquerer
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 60
+
+Equipment                                                Mass
+Internal Structure:                                       6.0
+Engine:               300                                19.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            10                                 0
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         172                                11.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            20               24
+   Center Torso (Rear):                      11
+   R/L Torso:               14               20
+   R/L Torso (Rear):                         10
+   R/L Arm:                 10               18
+   R/L Leg:                 14               18
+
+  BV : 899   Cost : 5248960
+Weapons and Ammo          Location   Critical   Heat     Mass
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+SRM-4                         LT         1        3       2.0
+@SRM-4 (25)                   LT         1        0       1.0
+LRM-10                        RA         2        4       5.0
+LRM-10                        LA         2        4       5.0
+@LRM-10 (12)                  LA         1        0       1.0
+@LRM-10 (12)                  RA         1        0       1.0
+@LRM-10 (12)                   H         1        0       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

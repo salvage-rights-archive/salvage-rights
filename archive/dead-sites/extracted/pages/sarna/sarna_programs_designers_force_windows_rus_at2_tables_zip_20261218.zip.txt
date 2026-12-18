@@ -1,0 +1,105 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_at2_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_at2_tables_zip_20261218.zip
+TITLE: rus_at2_tables.zip
+
+ZIP archive with 54 entries:
+  RUS AT2 Tables/ReadMe.txt (523 bytes)
+  RUS AT2 Tables/Lyran Alliance/ (0 bytes)
+  RUS AT2 Tables/Lyran Alliance/Lyran Light Aerospace.txt (194 bytes)
+  RUS AT2 Tables/Lyran Alliance/Lyran Medium Aerospace.txt (198 bytes)
+  RUS AT2 Tables/Lyran Alliance/Lyran Heavy Aerospace.txt (186 bytes)
+  RUS AT2 Tables/Lyran Alliance/Lyran Military Dropship.txt (125 bytes)
+  RUS AT2 Tables/Draconis Combine/ (0 bytes)
+  RUS AT2 Tables/Draconis Combine/DracCom Light Aerospace.txt (165 bytes)
+  RUS AT2 Tables/Draconis Combine/DracCom Medium Aerospace.txt (199 bytes)
+  RUS AT2 Tables/Draconis Combine/DracCom Heavy Aerospace.txt (180 bytes)
+  RUS AT2 Tables/Draconis Combine/DracCom Military Dropships.txt (123 bytes)
+  RUS AT2 Tables/Capellan Confederation/ (0 bytes)
+  RUS AT2 Tables/Capellan Confederation/Capellan Light Aerospace.txt (181 bytes)
+  RUS AT2 Tables/Capellan Confederation/Capellan Medium Aerospace.txt (185 bytes)
+  RUS AT2 Tables/Capellan Confederation/Capellan Heavy  Aerospace.txt (199 bytes)
+  RUS AT2 Tables/Capellan Confederation/Capellan Military Dropship.txt (124 bytes)
+  RUS AT2 Tables/FedSuns/ (0 bytes)
+  RUS AT2 Tables/FedSuns/FedSuns Med Aerospace.txt (193 bytes)
+  RUS AT2 Tables/FedSuns/FedSuns Military Dropships.txt (123 bytes)
+  RUS AT2 Tables/FedSuns/FedSuns Hvy Aerospace.txt (184 bytes)
+  RUS AT2 Tables/FedSuns/FedSuns Lt Aerospace.txt (201 bytes)
+  RUS AT2 Tables/Free Worlds League/ (0 bytes)
+  RUS AT2 Tables/Free Worlds League/FreeWorldsLeague LiteAero.txt (176 bytes)
+  RUS AT2 Tables/Free Worlds League/FreeWorldsLeague MediumAero.txt (190 bytes)
+  RUS AT2 Tables/Free Worlds League/FreeWorldsLeague Heavy Aero.txt (187 bytes)
+  RUS AT2 Tables/Free Worlds League/FreeWorldsLeague Military Dropships.txt (124 bytes)
+  RUS AT2 Tables/Comstar/ (0 bytes)
+  RUS AT2 Tables/Comstar/Comstar Lite Aero.txt (185 bytes)
+  RUS AT2 Tables/Comstar/Comstar Medium Aero.txt (215 bytes)
+  RUS AT2 Tables/Comstar/Comstar Heavy Aero.txt (181 bytes)
+  RUS AT2 Tables/Comstar/Comstar Military Dropships.txt (118 bytes)
+  RUS AT2 Tables/Word of Blake/ (0 bytes)
+  RUS AT2 Tables/Word of Blake/Wob Lite Aero.txt (192 bytes)
+  RUS AT2 Tables/Word of Blake/Wob Medium Aero.txt (205 bytes)
+  RUS AT2 Tables/Word of Blake/Wob Heavy Aero.txt (193 bytes)
+  RUS AT2 Tables/Word of Blake/Wob Military Dropship.txt (120 bytes)
+  RUS AT2 Tables/Periphery/ (0 bytes)
+  RUS AT2 Tables/Periphery/Periphery Light Aero.txt (177 bytes)
+  RUS AT2 Tables/Periphery/Periphery Medium Aero.txt (189 bytes)
+  RUS AT2 Tables/Periphery/Periphery Heavy Aero.txt (191 bytes)
+  RUS AT2 Tables/Periphery/Periphery Military Dropship.txt (130 bytes)
+  RUS AT2 Tables/Clan-Front Line/ (0 bytes)
+  RUS AT2 Tables/Clan-Front Line/Clan Frontline Aero-Light.txt (109 bytes)
+  RUS AT2 Tables/Clan-Front Line/Clan Frontline Aero-Medium.txt (122 bytes)
+  RUS AT2 Tables/Clan-Front Line/Clan Frontline Aero-Heavy.txt (122 bytes)
+  RUS AT2 Tables/Clan- Second Line/ (0 bytes)
+  RUS AT2 Tables/Clan- Second Line/Clan Secondline Aero Heavy.txt (162 bytes)
+  RUS AT2 Tables/Clan- Second Line/Clan Secondline Aero Medium.txt (177 bytes)
+  RUS AT2 Tables/Clan- Second Line/Clan Secondline Aero Light.txt (152 bytes)
+  RUS AT2 Tables/OutWorlds Alliance/ (0 bytes)
+  RUS AT2 Tables/OutWorlds Alliance/OutworldsAlliance Light Aero.txt (198 bytes)
+  RUS AT2 Tables/OutWorlds Alliance/OutworldsAlliance Medium Aero.txt (200 bytes)
+  RUS AT2 Tables/OutWorlds Alliance/OutworldsAlliance Heavy Aero.txt (187 bytes)
+  RUS AT2 Tables/ (0 bytes)
+
+--- Preview: RUS AT2 Tables/ReadMe.txt ---
+AT2 Charts for RUS
+
+Thanks to Rick Raisley for the program.
+And Thanks to my wife for putting up with my obsessions with battletech. 
+
+Place these folders where ever you installed rus. If ya don't have rus,
+find it at heavymetalpro.com
+
+These charts are taken from AeroTech2, 2nd corrected edition.
+These are freeware, and may be distributed with no re-embursment 
+as you wish. The Outworlds Alliance tables are from the Field Manual: 
+Periphery.
+
+Questions? Comments?  
+E-mail me at discordian555us@yahoo.com
+
+--- Preview: RUS AT2 Tables/Lyran Alliance/Lyran Light Aerospace.txt ---
+SL-21 Sholagar,2
+SYD-Z1 Seydlitz,3
+SYD-Z3A Seydlitz,4
+Sabre,5
+SYD-Z3 Seydlitz,6
+SYD-Z2 Seydlitz,7
+Centurion,6
+SYD-Z2A Seydlitz,5
+SYD-Z4 Seydlitz,4
+SPR-8H Sparrowhawk,3
+F-10 Cheetah,2
+
+
+--- Preview: RUS AT2 Tables/Lyran Alliance/Lyran Medium Aerospace.txt ---
+F-90S Stingray,2
+SL-17 Shilone,3
+HCT-213 Hellcat,4
+LCF-R16 Lucifer,5
+LCF-R16 Lucifer,6
+LCF-R15 Lucifer,7
+CSR-V20 Corsair,6
+CSR-V12 Corsair,5
+LCF-R20 Lucifer,4
+Lightning,3
+F-90 Stingray,2
+

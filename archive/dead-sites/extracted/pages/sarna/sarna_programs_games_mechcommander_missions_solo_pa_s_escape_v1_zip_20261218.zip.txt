@@ -1,0 +1,36 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_escape_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_escape_v1_zip_20261218.zip
+TITLE: pa_s_escape_v1.zip
+
+ZIP archive with 2 entries:
+  Escapereadme.txt (635 bytes)
+  Escape01.dpk (179571 bytes)
+
+--- Preview: Escapereadme.txt ---
+Author: John Williamson	
+
+Email address: Jonwill@pronetonline.com
+
+Mission title: Escape  v1.01
+
+Mission description: Your dropship has been shot down behind enemy lines,
+get whats left of your lances to the extraction point.
+
+Planet: Port Arthur / Solo mission 
+
+Primary Mission Objective: Move all units to the extration point.
+Secondary Mission Objective: Destroy the local cammand post.
+
+Mission settings
+	Small Artillery:  2
+	Large Artillery:  0
+	Sensor Probes:    2
+	Camera Drones:    1
+	Resource Points:  470,000
+	Weight Limit:     570
+	Tech Base:  Inner Sphere
+	Time Limit: None
+
+Author comments: None
+

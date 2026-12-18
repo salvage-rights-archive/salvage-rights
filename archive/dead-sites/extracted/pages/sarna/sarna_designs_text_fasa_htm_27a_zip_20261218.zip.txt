@@ -1,0 +1,53 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/htm-27a.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_htm_27a_zip_20261218.zip
+TITLE: htm-27a.zip
+
+ZIP archive with 1 entries:
+  htm-27a.txt (1643 bytes)
+
+--- Preview: htm-27a.txt ---
+
+
+
+
+
+
+
+                 Type: IS HTM-27a Hatamoto-ar                Mass
+
+                 Tonnage:                                   80.00
+
+                 Internal Structure:   Endo Steel II         4.00
+
+                 Engine:               320                  22.50
+                    Walking MP's:      4
+                    Running MP's:      6
+                    Jumping MP's:      0                     0.00
+                    MASC MP's:         0                     0.00
+                    LAM Equiped:       No                    0.00
+
+                 Gyro & Cockpit                              7.00
+
+                 Heat Sinks:           16                    6.00
+                    Heat Points:       32
+
+                 Armor Factor:         247                  15.50
+
+                                    Internal     Armor
+                                    Structure    Value
+                    Head:              3          9
+                    Center Torso:      25        34/16
+                    Lt./Rt. Torso:     17        25/9
+                    Lt./Rt. Arm:       13         26
+                    Lt./Rt. Leg:       17         34
+
+                 Weapons and Ammo:
+                 Type                 Loc.       Critical
+                 PPC                   RA         3          7.00
+                 PPC                   LA         3          7.00
+                 Large Laser           RT         2          5.00
+                 Large Laser           LT         2          5.00
+                 C3 Slave Computer     HD         1          1.00
+
+

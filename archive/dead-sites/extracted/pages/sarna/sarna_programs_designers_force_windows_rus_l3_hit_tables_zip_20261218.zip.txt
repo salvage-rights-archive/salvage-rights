@@ -1,0 +1,69 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/force/windows/rus_l3_hit_tables.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_force_windows_rus_l3_hit_tables_zip_20261218.zip
+TITLE: rus_l3_hit_tables.zip
+
+ZIP archive with 21 entries:
+  Level 3 VTOL Hit Table Side.txt (392 bytes)
+  Level 3 Quad-Prone Mech Hit Table Left Side.txt (69 bytes)
+  Level 3 Quad-Prone Mech Hit Table Rear.txt (81 bytes)
+  Level 3 Quad-Prone Mech Hit Table Right Side.txt (69 bytes)
+  Level 3 Vehicle Critical Hits Front.txt (4243 bytes)
+  Level 3 Vehicle Critical Hits Rear.txt (4252 bytes)
+  Level 3 Vehicle Critical Hits Side.txt (4252 bytes)
+  Level 3 Vehicle Critical Hits Turret.txt (4254 bytes)
+  Level 3 Vehicle Hit Tables Front.txt (2477 bytes)
+  Level 3 Vehicle Hit Tables Large Front.txt (2464 bytes)
+  Level 3 Vehicle Hit Tables Large Rear.txt (2466 bytes)
+  Level 3 Vehicle Hit Tables Rear.txt (2469 bytes)
+  Level 3 Vehicle Hit Tables Side.txt (2457 bytes)
+  Level 3 VTOL Critical Hits Front.txt (357 bytes)
+  Level 3 VTOL Critical Hits Rear.txt (363 bytes)
+  Level 3 VTOL Critical Hits Rotors.txt (378 bytes)
+  Level 3 VTOL Critical Hits Side.txt (370 bytes)
+  Level 3 VTOL Hit Table Front.txt (407 bytes)
+  Level 3 VTOL Hit Table Rear.txt (402 bytes)
+  Level 3 Quad-Prone Mech Hit Table Front.txt (69 bytes)
+  Level 3 readme.txt (197 bytes)
+
+--- Preview: Level 3 VTOL Hit Table Side.txt ---
+Side (crit),1
+Turret **,2
+Side,3
+Front,4
+Side,5
+Side,6
+Side,5
+Rear,4
+Rotors,3
+Rotors,2
+Rotors (crit),1
+
+* A result of 2 or 12 may inflict a critical hit on the VTOL. Apply damage normally to the armor in that section; the attacking player also rolls once on the Advanced VTOL Critical Hits Table.
+** If the VTOL has no turret, a turret hit strikes the armor on the side attacked.
+
+--- Preview: Level 3 Quad-Prone Mech Hit Table Left Side.txt ---
+LT(crit),1
+LL,2
+LA,3
+LA,4
+LL,5
+LT,6
+CT,5
+RT,4
+RA,3
+RL,2
+H,1
+
+--- Preview: Level 3 Quad-Prone Mech Hit Table Rear.txt ---
+CT(r)(crit),1
+RA,2
+RL,3
+RL,4
+RT(r),5
+CT(r),6
+LT(r),5
+LL,4
+LL,3
+LA,2
+H,1

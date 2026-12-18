@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/jm6-aws_awesome_jaeger.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_jm6_aws_awesome_jaeger_zip_20261218.zip
+TITLE: jm6-aws_awesome_jaeger.zip
+
+ZIP archive with 1 entries:
+  jm6-aws_awesome_jaeger.txt (2232 bytes)
+
+--- Preview: jm6-aws_awesome_jaeger.txt ---
+                          BattleMech Technical Readout
+
+JM6-AWS Awesome Jaeger
+
+Mass: 90 tons
+Chassis: Standard
+Power Plant: 270
+Cruising Speed: 32.4 km/h
+Maximum Speed: 54.0 km/h
+Jump Jets: 0
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #27
+Overcooled.  Overweight by 1/2 ton.
+
+Type: JM6-AWS Awesome Jaeger
+Technology Base: Inner Sphere Level 1 Custom
+Tonnage: 90
+
+Equipment                                                Mass
+Internal Structure:                                       9.0
+Engine:               360 XL                             14.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          4
+Heat Sinks:            22                                12
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         280                                15.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            29               38
+   Center Torso (Rear):                      19
+   R/L Torso:               19               24
+   R/L Torso (Rear):                         10
+   R/L Arm:                 15               24
+   R/L Leg:                 19               33
+
+  BV : 1807   Cost : 22586060
+Weapons and Ammo          Location   Critical   Heat     Mass
+AC5                          RA         4        1       8.0
+AC5                          LA         4        1       8.0
+AC2                          RA         1        1       6.0
+AC2                          LA         1        1       6.0
+AC5 ammo (20)                RT         1        0       1.0
+AC5 ammo (20)                LT         1        0       1.0
+Medium Laser                 RT         1        3       1.0
+Medium Laser                 LT         1        3       1.0
+Small Laser                   H         1        0       0.5
+AC2 ammo (45)                CT         1        0       1.0
+
+*** ACTUATORS RA RH LA LH 
+*** HEAT SINKS RA2 LA2 RT3 LT3 RL1 LL1
+ 
+*** END
+
+

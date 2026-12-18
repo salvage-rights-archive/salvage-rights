@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/designs/bt_utils/fasa/btudata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_bt_utils_fasa_btudata_zip_20261218.zip
+TITLE: btudata.zip
+
+ZIP archive with 3 entries:
+  3025.EXE (43277 bytes)
+  3050.EXE (31607 bytes)
+  CLAN.EXE (24789 bytes)

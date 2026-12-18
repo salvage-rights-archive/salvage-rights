@@ -1,0 +1,2695 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/the_tech_factory_issure_13.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_the_tech_factory_issure_13_pdf_20261218.pdf
+TITLE: the_tech_factory_issure_13.pdf
+
+$4.75  ISSUE #13
+
+             A Gaming Journal . .
+
+� v ....,..
+
+
+�          Tlie Tech -:factory .
+
+   Page          TABLE OF CONTENTS
+   1:
+   2-10:   Article
+   11-12:  Table of Contents, Publishing Information.
+   14-15:  SFB:- The Federation Republic
+   16:     Legions of Steel
+   17:     Review Maximum Tech
+   19:     Uncle Alvin: Maximum Tech
+   20:     'Mech Descriptions
+   22-30:  'Mech Descriptions
+   32-34:  'Mech Descriptions
+   35:     'Mech Sheets.
+   36:     Batt1eTech Desert Force 500
+           Tech Factory BPV System- Max Tech Update
+           Editors Notes, Submission Guidelines.
+
+   Tech Factory Staff: Gregg Dieckhaus: Editor, Kent Logsdon, Jay Clendenny, Allen Phelps
+                                      Special Assistance: Dick Herbert
+                                          Cover Art- Steven Sanders
+
+             'Mech Displays: Kent Logsdon. Drawn on a Mac Hex, using Canvas 3.01.
+
+The Tech Factory is published two times a year and can be ordered by mail or found in better game stores throughout the country.
+Subscription rates: A one year subscription (2 issues) is $9.00. (U.S. Funds). Please state which issue number you would like
+your subscription to start with. Subscriptions are only available to an address in the U.S. or Canada. Due to circumstances
+beyond our control, we are unable to take subscriptions to addresses in the state of Missouri.
+All subscription payments should be sent to: The Tech Factory, Care of Gregg Dieckhaus, 1223 Dunloe, St.Louis, MO. 63021.
+Please make checks payable to Gregg Dieckhaus, we cannot accept checks made to Tech Factory
+
+The Tech Factory, Issue #13: Published Dec, 1997. All material published in The Tech Factory becomes the exclusive property of
+the publisher, and may not be republished without permission.
+We welcome submissions of material and artwork. Items used will be paid for by our standard rates.
+
+BATTLETECH is a registered trademark owned by FASA and is used without their permission.
+STAR FLEET BATTLES material is owned by Amarillo Design Bureau, and Agents of Gaming and is used with their
+permission.
+LEGIONS OF STEEL is a registered trademark owned by Global Games and is used with their permission.
+DISCLAIMER: All Battletech material in the Tech Factory has been written exclusively by Tech Factory Staff or has been
+submitted by our readers. No 'Mech, article, or rule discussed in this magazine is official. Any questions about material in the
+Tech Factory should be sent to us and not FASA.
+
+
+(OR24.0) THE FEDERAL REPUBLIC                                             The Aurora colony chose the republic as their
+OF AURORA                                                           governmental form (allowing each citizen an equal vote), named
+                                                                    their new nation the Republic of Aurora, and set out to fulfilling
+BACKGROUND                                                          the basic needs of any self-sufficient colony: food, shelter, and
+      During the period Y116-Y135, the Federation was actively      defense. The first two were easy; the last was the tricky part. It
+                                                                    was obvious that defense of the world required more ships than
+involved in setting up colonies throughout their territory,         the remaining pair of CLs and several POLs (plus a number of
+particularly near the Kzinti and Klingon borders. The idea was to   freighters and other support ships) that had made the transit
+consolidate their hold on these areas, eventually upgrading the     with Aurora. The handful of worn-out CLs that had been
+defenses to form a solid line outposts in the event of future       intended for scrapyard or colonial use were quickly refitted for
+conflicts. In Y120, when base stations were developed, the          local defense, at least making the Auroran forces look more
+Federation began the slow process of constructing these             powerful than they actually were. The base was completed in
+facilities in orbit. In the days before tugs were available to      haste near the end of Y131, allowing the ships to leave for short
+support this operation, base stations might take years (and a       periods to recon the nearby star systems. The colonists also
+considerable workforce) to complete.                                received aid from an unexpected source (OR24.99), one which
+                                                                    proved quite helpful in gathering information.
+      In concert with this operation, the Federation decided to
+commence a serious exploration and expansion drive towards                The nearby systems, as it turned out, were in the middle of
+the galactic core, an area not previously surveyed. The focal       the Mresron Empire. The exploring ships returned without being
+point of this effort was to be a star system known as Aurora.       detected, bringing reports of a powerful nation surrounding the
+Aurora Ill was a beautiful, Eden-like world which seemed a          new Republic. Exploration was severely curtailed, and
+perfect choice for a future major Federation planet, and had        construction of new ships and defenses beg~n in earnest. The
+been first colonized in Y112. To this end, a small shipyard         Aurorans were forced to reverse-engineer the vessels they had
+(capable of building POLs) and maintenance dock (able to            (old CLs and POLs), resulting in a line of ships greatly
+service CLs) had been constructed, a base station (then a long-     resembling these designs. Fortunately, the CL maintenance
+term project) was started, and several self-contained colonies      dock present at the site could be upgraded to produce new
+were already on the planet awaiting only the final political vote   ships, and new CLs (and later CLAs) were soon being built.
+to launch the exploration. A few old CLs due for the scrapyard
+had also been flown in under their own power, the intent being            When the new Republic was finally discovered by the
+to scrap them for raw materials and useful subsystems               Mresrons in Y141, they had no hope of surviving a conflict with
+(hydraulic pumps, computer chips, etc.). Some were even going       the enormous Empire. Instead, they returned the freighter that
+to be used as colonial platforms, landing directly on a planet's    had discovered them and its crew unharmed, and the gesture
+surface to be dismantled for shelter and other building             was looked upon favorably by the Emperor. After various
+materials. Everything seemed perfect.                               diplomatic exchanges, the Republic was invited to join the
+                                                                    Empire, but was given a five-year period in which to make the
+      Then, disaster struck. In Y130, while the base station was    decision. By the time that period ended, the Empire was in
+undergoing the last stages of construction, the entire star         collapse and the Aurorans wisely chose to remain independent.
+system vanished! A fleet of ships was sent to investigate, but no
+trace of the sun, planet, colony, or patrol ships were ever found.  THE COSMIC NEXUS
+Only a static-filled message reporting an unusual cosmic storm
+approaching the area provided any clue to the mystery. Afraid       The cosmic storm which brought Aurora into the Omega
+that news of a vanishing star system (and the Federation's
+inability to explain the event or prevent a future occurrence)      Sector was not a one-time occurrence. When the colonists
+might cause a panic, the Federation Council covered it up as
+best they could, launching a desperate investigation to discover    a~rived and began exploring their immediate vicinity, they
+(and hopefully eliminate) the cause. Unfortunately, it proved
+impossible to keep a lid on a secret of this magnitude, and         discovered several other recent arrivals in the area. These
+when the news broke, half the Council lost their seats in the
+next election (most of the rest had already resigned), and the      included a long-dead civilization in ruins, a planet with a former
+idea of launching a major expansion into the coreward area of
+the Galaxy was delayed for several decades.                         colonial base of some kind (now abandoned), a plague-
+
+ANEW HOME                                                           devastated world complete with factories and other
+      From the colonists' point of view, the cosmic storm had
+                                                                    infrastructure, and a war-torn planet with a surface blasted by
+descended on the Aurora system, causing electrical disruptions
+and cutting off subspace communications, and when it passed         nuclear fires. There were also a small number of dead or
+the sky had changed! The stars now dotting the sky were not
+only unfamiliar, they could not be identified by astrological       useless planets, rocks and other spacegoing debris. The
+computer data. Observations of more distant phenomena (such
+as the galactic core) soon proved, however, that Aurora had         Republic exploited these resources and (eventually) colonized
+been moved almost a quarter of the way across the galaxy to
+the other side of the Void-and into an area whose stars had         the ones that were useful (the prepackaged colonies stockpiled
+never been seen by any telescope or scanner-the area
+referred to as the "Omega Sector."                                  on Aurora were a Godsend in this instance), once their own
+
+      The colony's leaders soon realized no return to the           rapidly growing population allowed it. Population was critical for
+Federation would ever be possible and set out building a new
+nation. A few among them believed strongly that a return to         the first two decades, but the various biological races of the
+Federation space was not only necessary but was their duty,
+and refused to participate in this grand venture. Almost all of     Republic were convinced by their government (and a
+these were Star Fleet officers, and they were given one of the
+ships (the CL Leinstet') to make the attempt. They departed in      charismatic religious leader) to have more children as rapidly as
+Y132 and were never heard from again.
+                                                                    possible. While the social norm in the Federation was for each
+
+                                                                    couple to produce about two offspring, they were certainly
+
+                                                                    capable of producing five or six and there was no shortage of
+
+                                                                    space for new families.
+
+                                                                    In Y146 the cosmic storm returned, depositing a dead star
+
+                                                                    system into the vicinity of the Republic (and causing no harm to
+
+                                                                    the Republic itself). Scientists gathered data anc !iSCovere�J
+
+                                                                    that the space around Aurora was a kind of naxus 1e, formf. J
+
+                                                                    just a century earlier when a pair of black holes pr; Jd close
+
+                                                                    each other in the region The spatial fabric had ~n torn, b11t
+
+                                                                    was slowly repairing itself; in a millennia or t� it would I. ~
+
+                                                                    completely sealed. in he mterim, however, the AUS could l a
+
+                                                                    opened by unusually OC"�Verful ion storms e ,vhere in the
+
+                                                                    Galaxy. When the ��mt )rary rip in space torn whatever the
+
+                                                                    storm on the othe' snd e11Countered could bP dted through to
+
+                                                                    the nexus area :>tudi .:s showed no wa  predict these
+
+                                                                    occurrences, though they could easily be Ot:::!ected once they
+
+                                                                    had happened.            .                                      �
+
+
+NEW ARRIVALS                                                                The FRA possessed a Senate, made up of representatives
+      In Y171 the nexus flared again, and a new star system           from each world or colony (the actual number of representatives
+                                                                      determined by population). One member of the Senate was
+appeared within two light-years of Aurora. Ships were                 elected President by the senators themselves each five years,
+dispatched and came upon a surprise: five Klingon ships firing        with no re-election possible. Members of the Senate were
+at settlements in a planetary system. Reinforcements were             themselves elected by popular vote (or, in the case of Kraknora,
+called for, and the home fleet of the Republic arrived shortly        appointed). The individual worlds were free to govern
+thereafter. The Klingons, it seemed, were attempting to put           themselves as they saw fit, but deferred to the Senate in
+down a revolt on one of their slave colonies, Kraknora. While         matters of national policy.
+the Republic attempted to explain the new facts of life to the
+officers in charge of the operation, the slaves complicated the       (OR24.02) TECHNOLOGY: The Federal Republic built ships
+issue by requesting asylum (which the Aurorans agreed to              using reverse-engineered "old" Federation designs {based on
+consider). Unwilling to accept the truth being told to them (and      the POLs and CLs they had in their possession). No ships were
+baffled by the presence of Federation ships in what they              present at the colony with separable saucer sections (the only
+believed was the heart of Klingon space), the small fleet             possibilities might have been old Early Years designs, as the
+departed. Shortly thereafter the Aurorans admitted Kraknora           "new" CAs, FFs and DDs had not yet come on-line in
+(with a population of perhaps 1,000,000 former slaves of              Federation space). Development of the Republic's line of
+various Klingon races) to the Republic (now renamed the               starships thus followed a totally different technological path (i.e.,
+Federal Republic, or FRA).                                            without saucers). Photons and phaser-1s were the weapons of
+                                                                      choice (drones had not yet been adopted by the Federation),
+      A year later, the Klingon fleet returned, minus one frigate     though other weapons were later developed.
+and with heavy damage on the D7. In trying to figure out what
+was going on, they had blundered into first a Tazol force (which            The technology found in the ruins of the otherwise
+they avoided) and later a small fleet of Vulpa (which they            unoccupied planets that had arrived before the Aurorans was
+defeated after a fierce battle). Reluctantly, they had realized       quickly studied and incorporated into the Republic's industrial
+that they were no longer in the Home Sector (and worse, were          base. These included several factories able to make
+in the middle of a war zone), so with nowhere else to go for          components usable in starshiips (allowing more to be built more
+supplies and repairs, they returned to the FRA.                       quickly) and one factory that produced a unique weapon
+                                                                      (OJ2.0) the Aurorans had not seen before.
+      The Klingons aboard the four surviving ships agreed at first
+to try joining the Republic {though they wisely refused to go               With the arrival of Kraknora, the Republic found itself with
+anywhere near the now-free Kraknora). Some were successful,           access to certain Klingon technologies. Whereas the Federation
+but most found the social atmosphere impossible to deal with.         might have discarded these weapons as non-standard items too
+In Y173, the malcontents hijacked the D6 (which was being             difficult to reproduce, the FRA decided it could not afford to
+used tor weapon trials) and set out to return to the Home             ignore any resource and began installing disrupters on some of
+Sector. Like the Leinster 26 years before, their fate was never       its ships in Y164. ADDs (which were of little use in the Omega
+determined.                                                           Sector) were quickly modified into more effective weapons
+                                                                      known as short-range cannons, which began appearing on
+      The remaining three ships (a D7, F5C, and F5) were used         mixed-technology ships as early as Y162.
+in various ways by the Republic. The ships had emptied their
+drone racks during the bombardment of Kraknora (and their                   Note: Drone racks, while feasible, were eventually deemed
+reloads in battle with the Vulpa), and were at first simply refitted  too wasteful for general use, as the fissionable material needed
+to use Federal technologies. The disrupters, once removed,            for the warheads was in short supply and was usually diverted
+were studied in detail and eventually reproduced (they began to       to transporter bomb production. Some experiments with drone-
+appear on mixed-weaponry ships as early as Y173). The F5C             armed ships were performed, and a drone cruiser design
+was heavily damaged in battle during the Superpower Wars,             (based on the CL) was field tested and rejected; this SSD may
+and was later taken apart and used as the basis for the FAA's         appear in a future product.
+new destroyer design (which first appeared in Y176).
+                                                                            The arrival of a Lyran ship in Y171 provided the FRA with
+      The Aurora Nexus activated several other times, both            samples of ESG technology, but it took years to reproduce and
+before and after the arrival of Kraknora. In Y168 it brought a        was never widely seen, and then only on carrier escorts. (The
+dense asteroid field rich in much-needed resources. In Y173 a         typical job of such an escort was to raise the ESGs to protect
+Lyran light cruiser was brought through when it dove into an ion      the carrier from Vulpa tachyon missiles, sweep the area of
+storm to avoid pursuit after a raid. In Y178 a large ISC mining       Nucian light mines, or block the effective use of Vari particle
+settlement was brought through and soon integrated itself into        probes, which cannot penetrate ESGs.)
+FRA society. A cloaked Romulan ship may have appeared in
+Y168, but if so it fled the area without making contact. Even               During the Second Great War, the FRA (fighting alongside
+Andromedans were not immune; a satellite base (which self-            the Mresrons as part of the United Alliance) began installing
+destructed before it could be examined) appeared briefly in           tachyon missiles on certain ships, but these were never a
+Y186. These are just examples; many other transfers were              fleetwide refit. When seen, tachyon-S racks would replace each
+documented, and several others (some a great distance from            short-range cannon on a given ship with no change in BPV.
+the heart of the Nexus) were known to have occurred.
+                                                                      (OR24.1) LIGHT CRUISER (CL): The Federal CL is identical to
+       The Federal Republic was designed by Bruce Graw. Much          an unrefitted Federation CL except tor slightly increased shield
+ of the original background was heavily detailed and refined by       strengths, and because of its high warp speed it was a much-
+Steve Cole and Steve Petrick. The appearance of the Throne of         feared opponent by Federal enemies. An assembly line was
+Ozymondas was suggested by Dan O'Connor.                              quickly built to create these ships in the early days of the
+                                                                      Republic. The"+" refit is not available for Federal CLs.
+(OR24.01) GOVERNMENT: The original Aurora colony chose
+to use a Republican style of government, but as new colonies                No SSD is provided; add 3 boxes to all shields on the
+were formed, these were allowed to select their own                    Federation CL and increase the BPV by 3 points.
+governmental styles (which were usually Republics or any of
+several variations on this theme). The arrival of Kraknora and its    (OR24.2) FRIGATE (FF): In reverse-engineering the Federation
+admittance (which basically transformed the Aurorans into a           POLs they had on hand, the Aurorans were able to optimize
+Federation) convinced them to rename their nation the Federal         excess space to add a few additional systems to the POL (the
+Republic. Although it was no longer based strictly in the Aurora      same space which the Federation had later used for the POL+
+system, it is formally known as the Federal Republic of Aurora.       refit). The resulting ship was redesignated the Federal FF.
+                                                                      There is no"+" refit.
+
+
+(OR24.3) ARMORED CRUISER (CLA): In Y137 the Aurorans                  cargo box usually carried spare tachyon missiles-the Orions
+had learned enough about ship construction to create an               never revealed the source of their ammunition.
+enlarged CL design. The hull was basically widened and
+lengthened and existing systems increased in size and power.                The Throne served the Republic for many years, narrowly
+For all intents and purposes it was treated as a heavy cruiser,       escaping destruction on numerous occasions, and earned an
+and although its power curve was not on the same line as a            almost legendary status among the people of Aurora. From time
+Federation CA, it was still faster than most CAs in the Omega         to time, the Orions would acquire replacement crew members
+Sector. The ship proved so popular it was soon being produced         and never found a shortage of volunteers. The Orions did not
+at almost the same rate as CLs.                                       discriminate against any race or gender, and soon found their
+                                                                      ship competently manned by perhaps the most diverse group of
+(OR24.4) DESTROYER (DD): The FRA did not build a                      crewmen in the Galaxy.
+destroyer at first, believing the class to be unnecessary (and
+preferring to build CLs and CAs whenever possible). However,          (OE22.0) ALTEAED-SCALE PHOTON
+in Y162 they signed a treaty with the New Alliance and began          TORPEDOES
+patrolling Meesron space (in exchange for protection from
+Superpower incursions). They quickly found their cruisers were              When the Federal Republic began reverse-engineering
+too valuable for such a role, and the FF too small for the            their ships, they found that the photon torpedo could be altered
+assignment. Several designs were considered, but the Senate's         in scale without affecting the accuracy or range of the original
+War Department soon decided on this hybrid Klingon-                   weapon. The Federation had (apparently) decided to
+Federation design based partially on the recently dismantled          standardize on the single, ubiquitous "normal" photon design to
+F5C. The rapid-fire ability of the disruptor and the punch of the     avoid complex assembly and repair issues (as well as the
+photons made the ship ideal for facing any sort of opponent           tactical training needed to train captains to think in terms of
+wherever it might go in Meesron space.                                altered-scale heavy weapons). The Federal Republic, on the
+                                                                      other hand, had no such limitations. Instead, they needed to
+      The boom on this ship, designed along the lines of the          outfit their ships with the maximum possible firepower and
+F5C, can separate using the rules of (G12.1). Treat the ship as       flexibility to meet the challenge of new and unknown foes.
+an F5-class for all relevant rules (i.e., it must have ,at least 4
+undestroyed systems, the phaser arcs become FA+LS/RS, 6                     The result of their innovations were two kinds of torpedoes
+crew and 3 boarding parties will remain with the boom, etc.).         not seen in the galaxy since the earliest days of Federation
+                                                                      research: "light" and "heavy" photons. As a general rule, light
+      Note: Preliminary reports suggest this ship might be            photons appeared on size class 4 ships and civilian vessels,
+overgunned and subject to shock. For now, assume there are            though sometimes they found their way onto cruisers to
+no shock effects, but if you wish to playtest this option, the ship   enhance firepower. Heavy photons, on the other hand,
+has a rating of 17 and must roll for shock if it fires all its heavy  appeared only on dreadnoughts and bases.
+weapons within the space of 16 impulses. In addition, it
+receives one SEP if it fires the disruptor as an overload.                   These rules made their first (basic) appearance in Module
+                                                                      P6. In those rules, the size class of a ship determined the scale
+(OR24.5) BATTLECRUISER (BC): TheCLA was thought to be                 of photon used. The Federal Republic generally followed this
+the largest ship the FRA could produce from their jury-rigged         design concept, but were known to mix torpedo types on their
+shipyard, but the Maesrons provided them with technological           ships so as to maximize firepower whenever possible. However,
+improvements in Y163 that enabled the yard to be enlarged and         there are no ships which field all three types simultaneously!
+enhanced. A battlecruiser design was soon selected, resulting
+in this powerful ship, the first of which appeared in Y167. A         I<OE22.1) GENERAL RULES
+favorite of Auroran captains, the battlecruiser employed the
+latest in FRA technologies, including short-ranged cannons, a         (OE22.11) DISCLAIMER: Altered-scale photon torpedoes
+mixed disruptor-photon armament, and multiple shuttle bays for        operate exactly as normal torpedoes in all ways except as
+maximum shuttle bomb firepower.                                       defined below. For example, the range and hit probability of all
+                                                                      photons are identical regardless of scale; only the energy cost
+      Note: As above, early reports suggest this ship might need      and damage output change.
+to be subject to shock. To playtest this option, assume the ship
+has a rating of 21 and must roll for shock if it fires all three      (OE22.12) TACTICAL INTELLIGENCE: Altered-scale photons
+photons and at least one light photon within the space of 16          can be distinguished from each other (i.e., identified as light,
+impulses. In addition, if it fires more than one standard photon      normal, or heavy types) at tactical intelligence level G.
+as an overload during a turn, it receives one SEP for each
+additional one that fires beyond the first.                           (OE22.13) NO DOWNLOADS: Photon torpedoes cannot be
+                                                                      downloaded to smaller types; e.g., a heavy photon cannot fire a
+(OR24.99) ORION RAIDER (CR): The Orion raider cruiser                 light or standard photon.
+ Throne of Ozymondas (a privateer) was lurking under cloak
+near Aurora when the cosmic storm relocated the entire system         (OE22.14) NO HASTY REPAIRS: Photon torpedoes cannot be
+to the Omega Sector. The pirates quickly realized there would         hastily repaired as smaller scale types.
+be no more easy freighter raids in their future-but they didn't
+want to settle down for boring colonial life, either. Instead, they   I(OE22.2) HEAVY PHOTON TORPEDO
+ offered their services to the Federal Republic, agreeing to scout
+ nearby stars and gather intelligence on the races and politics of    (OE22.21) DESIGNATION: Heavy photons are designated
+the region. In exchange, the Orions received a friendly base          "HPHT" on the SSD and are destroyed on "torpedo" hits. For
+they could return to for repairs, supplies and shore leave. They      purposes of damage priority, they rank just above normal
+ made their first scouting run for free (in exchange for amnesty      photon torpedoes.
+for previous crimes against the Federation), and thereafter were
+ paid well for their services.                                        (OE22.22) ARMING: Heavy photons cost 50% more power to
+                                                                      arm than standard photons. Thus, a standard-load heavy
+      The original CR was armed with two photons (one in each _       photon will require 3 warp energy points on each of two
+wing) and a phaser-1. In Y165, it replaced the phaser-1 with a        consecutive turns.
+disruptor (range-30). In Y171, it brought back a captured
+ tachyon-S missile rack (refusing to say where they got it) and
+ agreed to turn it over to the FRA if they would install it on the
+ ship (replacing the singular battery); after this conversion, one
+
+
+                                                                                   .    .
+
+(OE22.23} HOLDING: Heavy photons can be held for 1.5 points        (OE22.36) REPAIR COST: Light photons are repaired for 4
+of energy per torpedo per turn.
+                                                                   repair points.
+
+(OE22.24) EFFECT: Heavy photons score 50% more damage              (OE22.37) SIZE LIMITATION: Light photon torpedoes are not
+when they hit (i.e., 12 points of damage rather than the 8 points  restricted to any specific size class of ship, although in general
+of standard photons).                                              they appear only on size class 4 units and a few of size class 3.
+
+(OE22.25) PROXIMITY FUZES can be used by heavy photons,            (OE19.0) SHORT-RANGE CANNON
+reducing their damage output to six points.
+                                                                         The short-range cannon was a Klingon anti-drone system
+(OE22.26) OVERLOADS: Heavy photons can be overloaded               heavily altered by the Federal Republic for use against a variety
+with a maximum of six additional points of warp power. See the     of targets. The ADD system would cause only small amounts of
+table below for a summary of warhead strengths, feedback, and      damage to tachyon missiles (which the Republic considered the
+hold costs.                                                        greatest seeking weapon threat in their vicinity). To improve the
+                                                                   ADD's tactical usefulness, they replaced the hyper-velocity
+ Total  Warhead   Feed-          Hold Cost                         missiles (which were designed for killing drones) with a kind of
+Energy  Strength  back   Standard Fractional                       energy-assisted explosive shell. While the explosion would not
+                                                                   necessarily kill a tachyon missile, it would damage it much more
+  6.5       13       3   2  1.75                                   than an ADD would. In addition, the explosion was also strong
+    7       14       3                                             enough to damage ships. The only drawbacks of the system are
+  7.5       15       4   2  1.75                                   a weakening at longer ranges, and the fact that energy is
+    8       16       4                                             required to activate it.
+   8.5      17       4   2             2
+    9       18       4                                             I(OE19.1) DESCRIPTION
+   9.5      19       5   2             2
+   10       20       5                                             (OE19.11) DESIGNATION: Short-range cannons are labeled
+  10.5      21       5   3  2.25                                   "SRC" on the SSD and are destroyed on "drone" hits. On the
+   11       22       5                                             priority of damage chart (Annex #7E), SRCs are ranked just
+  11.5      23       6   3  2.25                                   above ADDs.
+   12       24       6
+                         3  2.5                                    (OE19.12) SIMILARITY TO ADDs: Unless noted otherwise
+                                                                   below, SRCs are treated as ADDs for all purposes. Note that
+                         3  2.5                                    under Tactical Intelligence, SRCs cannot be told apart from
+                                                                   ADDs except under level M (and then only if energy is actually
+                         3  2.75                                   being used to arm the weapon), except by its action (i.e., if it
+                                                                   fires).
+                         3  2.75
+
+                         3             3
+
+                         3             3
+
+(OE22.27) REPAIR COST: Heavy photons are repaired for 12           I<OE19.2) OPERATION
+repair points.
+                                                                   (OE19.21) ENERGY COST TO ACTIVATE: SRCs require 1/2
+(OE22.28) SIZE LIMITATION: Only size class 2 units and             point of energy to fire one shot, which could come from
+bases can mount heavy photon torpedoes. (Some records exist        allocated or reserve power. The energy used to arm an SRC
+to show that the Aurorans attempted to mount a heavy photon        can come from any source.
+on a super-heavy cruiser hull during the Invasions, but the
+shock effects made this configuration undesirable and the          (OE19.22) HOLDING: SRCs cannot be held. If not fired by the
+project was abandoned.)                                            end of the turn in which they are armed, any energy put into
+                                                                   them is discharged (E1.24). This does not result in the loss of
+I(OE22.3) LIGHT PHOTON TORPEDOES                                   any ammunition from the weapon.
+
+(OE22.31) DESIGNATION: Light photons are designated                (OE19.23) RATE OF FIRE: The SRC can fire at most once per
+""LPHT" on the SSD and are destroyed on "torpedo" hits. For        impulse (in the same way as an ADD), and can fire as many
+purposes of damage priority, they rank just below normal           times per turn as the player chooses, subject to power
+photon torpedoes.                                                  availability and ammunition limitations.
+
+(OE22.32) ARMING: Light photons cost 50% less power to arm         (OE19.24) PROCEDURE: The SRC is fired in the same manner
+than a standard photon. Thus, a standard-load light photon will    as an ADD, with the same effective ranges and chances to hit.
+require one warp energy point on each of two consecutive           The difference is that the SRC scores different amounts of
+turns. Light photons can be held for 0.5 energy points per         damage based on the size class of the target, causing greater
+torpedo per turn.                                                  damage to smaller targets (such as shuttles or missiles); see
+                                                                   (OE19.4).
+(OE22.33) EFFECT: Light photons score 50% less damage              (OE19.241) SRCs score damage against asteroids as though
+when they hit (i.e., 4 points of damage rather than the 8 points   they were firing at size class 7 units.
+of standard photons).                                              (OE19.242) Like ADDs, SRCs cannot fire through ESGs, and
+                                                                   cannot fire through anything that an ADD cannot penetrate. The
+(OE22.34) PROXIMITY FUZES can be used by light photons,            explosive shell portion of the SRC shot simply impacts on the
+reducing their damage output to two points.                        ESG surface and is destroyed, not damaging the ESG in any
+                                                                   way.
+(OE22.35) OVERLOADS: Light photons can be overloaded
+with a maximum of two additional points of warp power. See the     (OE19.25) ALTERNATIVE AMMUNTION: SRCs cannot launch
+chart below for a summary of resulting warhead strengths,          type-VI drones; the alterations made to the original ADD system �
+feedback values, and hold costs.                                   made this impossible.
+
+ Total  Warhead   Feed-     Hold Cost
+Energy  Strength  back
+                         Standard Fractional
+  2.5        5       1
+    3        6       1   1  0.75
+  3.5        7       2
+    4                2   1  0.75
+           e
+                         1             1
+
+                         1             1
+
+
+(OE19.26) FIRING ARC: The firing arc of an SRC is more            I<OJ2.1) CARRIAGE
+restricted than that of an ADD. Usually, SACs have 180� arcs,
+such as the LS and RS pair on the Federal Republic CA. SACs       (OJ2.11) SHUTTLE REPLACEMENT: Shuttle bombs do not
+with expanded arcs, usually 240�, appeared on certain small       have boxes on the SSD, but occupy shuttle boxes, taking the
+escorts. Larger vessels were often limited to 120� SACs, but      place of admin shuttles.
+tended to compensate with more weapons to ensure a 360�           (OJ2.112) Any administrative shuttle (except spare shuttles) on
+coverage around the ship.                                         a Federal Republic ship may, after Y149, be traded for two
+                                                                  shuttle bombs. The shuttle bombs occupy one shuttle box and
+I<OE19.3) TYPES OF SHORT-RANGE CANNONS                            are destroyed with that box. The cost is 2 BPV to make this
+                                                                  trade (this includes the cost of the shuttle).
+      There are three types of SACs:                              (OJ2.113) After Y182, advances in miniaturization technology
+                                                                  allowed three shuttle bombs to replace a single administrative
+(OE19.31) NORMAL: The standard SAC has 12 shots (it was           shuttle. The cost is 3 BPV to make this trade, including the cost
+based on the ADD found on the Klingon F5C) and one set of         of the shuttle.
+reloads.                                                          {OJ2.114) Shuttle bombs may not use overcrowding (J1.64).
+
+(OE19.32) FIGHTERS: The Federal Republic mounted SACs             I (OJ2.2) ARMING
+on some of their fighters and MRS shuttles. These have six
+shots and no reloads (but can be reloaded by the carrier at the   {OJ2.21) WARHEAD: Shuttle bombs are armed much like
+same rate as ADDs can be reloaded onto MASs). The carrier         suicide shuttles (J2.221 ), except that the power and time
+must pay the arming cost (1/2 energy per shot) at reload-time or  requirements are reduced. A shuttle bomb requires 2 turns t<;>
+the shots may not be fired by the fighter.                        arm, not 3 turns, and can be armed with anywhere from 0.5 to
+                                                                  2.0 points of warp energy each turn. The warhead strength is
+(OE19.33) BASES: The FAA supplied their starbase with             equal to four times the amount of total warp energy used during
+special SACs which had 18 shots and double reloads, but were      the arming process (minimum 4, maximum 16).
+otherwise identical to the normal SRC. (SACs on base and          {OJ2.211) In Y175, the strength of the magnetic bottle on the
+battle stations possessed 12 shots and double reloads.)           shuttle bomb was increased to allow it to be armed with up to
+                                                                  2.5 points of energy in any turn, bringing the maximum warhead
+HOE19.4) SRC COMBAT CHART                                         strength up to 20.
+                                                                  (OJ2.212) In Y188, the magnetic bottle was again increased,
+      See the combat chart provided on the relevant Federal       allowing up to 3.0 energy to be added in any turn and
+Republic SSDs.                                                    increasing the maximum warhead to 24.
+                                                                  {OJ2.213) Regardless of the warhead strength, the holding cost
+I (OE19.5) RELOADING                                              of a shuttle bomb is always 1 point of energy from any source.
+                                                                  (OJ2.214) Each shuttle bomb counts as a single "special
+(OE19.51) GENERAL: Reloading of an SRC is accomplished in         shuttle" for purposes of weapons armed status. Thus, at WS-111
+the same manner as ADDs are reloaded except as noted              a ship could have at most two shuttle bombs armed and held at
+below.                                                            the start of the scenario.
+(OE19.511) SACs cannot use type-VI drones and thus cannot
+use such drones as reloads.                                       I<OJ2.3) STATISTICS
+(OE19.512) SACs do not automatically reload as ADDs do
+(E5.74); a player must specifically note that a given SAC is      (OJ2.31) SIMILARITY TO SHUTTLES: Shuttle bombs possess
+being reloaded, and if so, no energy can be allocated (during     the same statistics as shuttlecraft (i.e., maximum speed of 6
+Energy Allocation Phase) to that SRC. If any power is later       and damage points of 6).
+applied using reserve power (presumably so a shot may be
+fired), reloading is cancelled.                                   I (OJ2.4) ADDITIONAL RULES
+
+I (OE19.6) OTHER RULES                                            (OJ2.41) LAUNCH: Shuttle bombs are launched and operate
+                                                                  exactly like suicide shuttles except as noted. Though they
+(OE19.61) WEAPONS STATUS: At WS-111, an SAC can be                occupy only half (or one-third, depending on the year) of a
+assumed to be armed with any amount of energy desired at the      shuttle box, any launch of a shuttle bomb still counts as a full
+start of the scenario. At WS-11, a maximum of 2 points of energy  shuttle launch for launch rate purposes (J1.50).
+can be assumed to have been applied in prior turns. At all
+lesser weapons status levels, the weapon can have no energy       {OJ2.42) NO PILOT: Shuttle bombs have no cockpit, being
+at the start of the scenario.                                     designed specifically for suicide use. They cannot operate as an
+                                                                  administrative shuttle for any purpose except as dummy bombs;
+ OJ2.0 SHUTTLE BOMBS                                              use (J2.226). They cannot be boarded (by enemy units or for
+                                                                  recovery) and can only be recovered by tractor beam.
+      When the Aurora colonists arrived in the Omega Sector,
+they found a number of planetary systems already present, one     (OJ2.43) TACTICAL INTELLIGENCE: Due to their smaller size
+of which had some factories and infrastructure in place (but its  and distinctive shape, shuttle bombs are immediately identified
+people killed by some unknown plague). One of the                 as such (though the warhead strength and other attributes
+construction facilities was set up to produce weapons, in this    cannot be detected without labs) by any unit with tactical
+case shuttle-like devices which operated using antimatter         intelligence level H. If not using tactical intelligence, they are
+bombs. FRA scientists were able to develop this technology into   automatically identified by any unit within range 12 of the shuttle
+a kind of enhanced suicide shuttle in Y149.                       bomb.
+
+                                                                  {OJ2.44) Shuttle bombs possess the same statistics as
+                                                                  shuttlecraft (i.e., maximum speed of 6 and damage points of 6).
+
+
+ CREW UNITS               ADMINISTRATIVE SHUTILES                                   FEDERAL REPUBLIC
+                                                                                           FRIGATE
+I I 1*1 I I I                         NUMBER       HIT POINTS   NOTES
+
+ BOARDING PARTIES                                I I I I I
+                                                 I I I I I
+I I I 141
+                           T�BOMBS                                                            SHIELD#1
+ PROBES
+                          rn [[[[!                                                  111111111
+I I I I lsi
+
+                                                                          SHIELD#6                                           SHIELD#2
+
+                                                   SHIP DATA TABLE
+
+                                              TYPE             = FF                 FA                            FA
+                                              POINT VALUE      = 73
+                                              BREAKDOWN        = 6                         L                      R
+                                                               = 1/2+1/2
+LIGHT PHOTON TORPEDO TABLE                    SHIELD COST      = 1/2
+                                              LIFE SUPPORT     = 4
+RANGE           ().1 2 3-4 5�8 9�12 13-30     SIZE CLASS       = OR24.2
+                                              REFERENCE
+
+HIT,STD         NA 1�5 1-4 1�3 1�2 1
+
+HIT,PROX        NA NA NA NA 1�4 1�3
+
+HIT, OVERLOAD 1�6 1�5 1-4 1�3 NA NA           TURN MODE        SPEED
+
+DAMAGE.STD NA 4 4 4 4 4                       A                  2-6                          APR PH-3 SHTL
+DAMAGE, PROX NA NA NA NA 2 2                                    7-12
+DAMAGE, OVLD ���-���VARIES---- NA NA               1           13-19      SHIELD#S  ~ ttl ~ rn~a 0 0 .----1 EMER
+
+                                              HET  2
+
+                                                   3                                                   BTTY
+
+                                                   4 20-26                          LWARP     PH-1                RWARP
+                                                                                              m CARGO
+TYPE Ill DEFENSE PHASER                            5           27+                                     TRAN       ~
+                                                                                              o rn~o
+DIE      RANGE     4� g.                           NIMBLE SHIP                                CHULL
+
+ROLL 0 1 2 3 8 15
+
+1         4443 1 1
+
+2        44421 0
+
+3        4 44 10 0
+
+4        44300 0
+
+5        43200 0
+
+6        33100 0
+
+                                                                                                                             DAM       EX
+
+TYPE I OFFENSIVE PHASER TABLE                                             II                              SHIELD#4           CON DAM
+
+DIE      RANGE            6- 9� 16- 26- 51�                                                   1111111                        w ~
+
+ROLL 0 1 2 3 4 5 8 15 25 50 75                                                      ~ APR CONVERTED TO AWR BY THE AWR REFIT
+
+1        9876554 32 11
+
+2        8 76 5543 2 1 10
+
+3        7554443 1000
+
+4        64444 32 0000                                                                     WARP ENERGY MOVEMENT COST= 1/3 ENERGY POINTS PER HEX
+
+5        5 4 4 4 3 3 1 0 0 0 0                                             1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+                                                                          0.3 0.7 1.0 1.3 1.7 2.0 2.3 2.7 3.0 3.3 3.7 4.0 4.3 4.7 5.0 5.3 5.7 6.0 6.3 6.7 7.0 7.3 7.7 8.0 8.3 8.7 9.0 9.3 9.7 10.0
+6        4 43 3 2 20 000 0
+
+
+ CREW UNITS                         ADMINISTRATIVE SHUTTLES
+
+1111*111111:1                           NUMBER      HIT POINTS  NOTES                     FEDERAL REPUBLIC
+                                                                                              DESTROYER
+ BOARDING PARTIES
+                                  T�BOMBS                                                                       SHIELD #1
+I I I I I I I 181
+                                 rn lTI�J                                                       W111111W
+ PROBES
+                                                    SHIP DATA   TABLE           SHIELD#6                                                        SHIELD#2
+I I I I lsi
+                                                                = DO
+ SHOR~RANGECANNON                                               = 96
+                                                                = 4-6
+RANGE            0 1 2 3 4+                      TYPE           = 1/2+1/2
+                                                                = 1/2
+                 .                               POINT VALUE    = 4
+                                                                = OR24.4
+HIT#                1�2 1�3 1-4                  BREAKDOWN
+                     8 6 4
+DMG, SC7            6 4 3                        SHIELD COST
+                     32 1
+DMG,SC6
+
+DMG,SC5&UP �                                     LIFE SUPPORT
+
+  SRC AMMUNITION TRACK                           SIZE CLASS
+
+111ddddddddddd                   d               REFERENCE
+
+LIGHT PHOTON TORPEDO TABLE
+
+RANGE            0�1 2 3-4 5-8 9-12 13�30       TURN MODE       SPEED
+
+HIT,STD          NA 1-5 1�4 1�3 1�2 1           B 1               2�5           SHIELD#S              PH-3 APR PH-3                             SHIELD#3
+HIT,PROX         NA NA NA NA 1�4 1�3                   2         6-10
+HIT, OVERLOAD    1�6 1�5 1�4 1�3 NA NA                          11 � 15                         BEEB LF rn~rn RF
+                                                HET 3           16. 21
+DAMAGE, STD NA 4 4 4 4 4                               4        22.28                           L TRAN A HULL TRAG R
+DAMAGE, PROX NA NA NA NA 2 2                           5          29+
+DAMAGE, OVLD ------VARIES---- NA NA                    6
+
+                                                                                                   SHTL  L�PHO RF
+
+                                                                                                I I I I   @] R
+                                                                                                    IMP
+                                                                                                         RWRP
+RANGE               0 1 2 3-4 5-8 9�15 16-22 23�30  TYPE Ill DEFENSE PHASER                     I I I Im m LF L�PHO
+
+HIT(STD)         NA 1�5 1�5 1-4 1�4 1-4 1-3 1�2     DIE  RANGE           4� g.                  L [[]
+
+HIT(UIM)         NA 1�5 1�5 1-4 1�4 1-4 1-4 1�2     ROLL 0 1 2 3 8 15                                LWRP
+
+HIT (DERFACS) NA 1�5 1�5 1-4 1-4 1-4 1�3 1�3        1    4 4 4 3 1 1
+
+HIT (OVERLOAD) 1�6 1�5 1�5 1-4 1-4 NA NA NA         2    4442 1 0
+
+HIT(OUUIM)       1�6 1�5 1�5 1�5 1�5 NA NA NA       3    444 10 0
+
+                                                    4    44300 0                SEN       SCAN
+
+DAMAGE, STD 0 5 4 4 3 3 2 2                         5    43200 0                                                                           DAM  EX
+DAMAGE, OVLD 10 10 8 8 6 0 0 0
+                                                    6    33100 0                I I m ~ SHIELD#4                                           CON  DAM
+
+TYPE I OFFENSIVE PHASER TABLE                                                                          111111111
+                                                                                                lZ) APR CONVERTED TO AWR BY THE AWR REFIT
+DIE       RANGE                  6� g. 16� 26�      51�
+                                                    75
+ROLL 0 1 2 3 4 5 8 15 25 50
+                                                     1
+1         98 76554 321                              0
+                                                    0
+2         8 7 6 5 54 3 2 11                         0
+                                                    0
+3         7 554 44 3 100                            0                                            WARP ENERGY MOVEMENT COST= 1/2 ENERGY POINTS PER HEX
+
+4         64 44 432 000                                                          1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+                                                                                0.5 1 1.5 2 2.5 3 3.5 4 4.5 5 5.5 6 6.5 7 7.5 8 8.5 9 9.5 10 10.5 11 11.5 12 12.5 13 13.5 14 14.5 15
+5         54 4 4 3 3 1 00 0
+
+6         44 33220000
+
+                                                                                                         �
+
+
+ CREW UNITS                                  ADMINISTRATIVE SHUTTLES                          FEDERAL REPUBLIC
+                                                                                              ARMORED CRUISER
+     * 2010                                  NUMBER  HIT POINTS       NOTES
+                                                                                                                           SHIELD#1
+                                         30
+                                         40   T�BOMBS                                         111111111
+
+...._ ...._                                  I I I I I I DID I DID I
+
+ BOARDING PARTIES
+
+I I I I I I I I I l10l
+
+ PROBES                                                                         SHIELD#6                            SHIELD#2
+
+I I I I lsi                                          SHIP DATA TABLE
+
+PHOTON TORPEDO TABLE                                 TYPE             = CLA
+                                                     POINT VALUE
+RANGE          ~1 2 3-4 5-8 9-12 13-30               BREAKDOWN        = 120
+                                                     SHIELD COST      = 5-6
+                                                     LIFE SUPPORT     = 1+1
+                                                     SIZE CLASS       = 1
+                                                     REFERENCE        = 3
+                                                                      = OR24.1
+HIT, STD       NA 1-5 1-4 1-3 1-2 1
+HIT, PROX      NA NA NA NA 1-4 1-3                                                                  I I
+HIT, OVERLOAD  1-6 1-5 1-4 1-3 NA NA
+                                                                                                    FHULL
+DAMAGE,STD NA 8 8 8 8 8                              TURN MODE        SPEED         SHIELD#S                                         SHIELD#3
+DAMAGE, PROX NA NA NA NA 4 4                         D 1                        SEN SCAN            I I
+DAMAGE, OVLD -------VARIES------- NA NA                                 2-4
+LIGHT PHOTON DOES 50% DAMAGE AND HAS A                      2           5-8                         A HULL
+                                                                       9-12
+50% SMALLER ARMING COST.                                    3         13-17                         I I I I
+                                                     HET 4            18-24
+                                                                        25+                   TRAC  SHTL      TRAN
+                                                           5                                  rn I I I I rn
+TYPE Ill DEFENSE PHASER                                     6                                 AUX PH-3-360� BTTY
+                                                                                              rn [ill] rn
+DIE    RANGE   4- 9-
+ROLL
+       0 1 2 3 8 15                                                                           IMP   APR       IMP
+ 1                                                                                            rn ~ rn
+ 2     4 4431 1
+ 3     4442 1 0                                                                               WARP            WARP
+ 4     44410 0
+ 5     4 4300 0                                                                               II
+ 6     43200 0
+       33100 0
+
+                                                                                                                    DAM                        EX
+
+                                                                                                                    CON DAM
+
+TYPE I OFFENSIVE PHASER TABLE
+
+DIE    RANGE                                 6- 9- 16- 26- 51�                                      SHIELD#4
+
+ROLL 0 1 2 3 4 5 8 15 25 50 75
+
+1      9876 5 5 4 3211                                                                             111111111
+
+2      8 7 655 4 3 2110                                                                             ~ APR CONVERTED TO AWR BY THE AWR REFIT
+
+3      7 55 4 4 4 3 100 0                                                       MOVEMENT COST =1 ENERGY POINT PER HEX
+
+4      64444 32 0000
+
+5      5444 3 310000
+
+6      4433220 000 0
+
+
+CREW UNITS                       ADMINISTRATIVE SHUTTLES                                      FEDERAL REPUBLIC
+                                                                                                BATTLECRUISER
+       * 10                               NUMBER       HIT POINTS  NOTES
+
+                        20
+
+                        30
+
+                        40
+
+ BOARDING PARTIES                                 THREE BAYS- NO TRANSFERS                    1111Tn1111
+
+I I I I I I I I I l10l                                                                                       FA
+
+ PROBES                                                SHIP DATA TABLE             SHIELD #6                     SHIELD #2
+
+I I I I lsi                                       TYPE             = BC
+                                                  POINT VALUE      = 149
+ T-BOMBS                                          BREAKDOWN        = 5-6
+                                                  SHIELD COST      = 1+1
+I I I I I IDJDIDIDI                               LIFE SUPPORT     = 1
+                                                  SIZE CLASS       = 3
+SHORT-RANGE CANNON                                REFERENCE        = OR24.5
+
+RANGE          0   1 2 3 4+
+
+HIT#              1�2 1�3 1-4                     TURN MODE        SPEED
+DMG, SC7          8 6 4                           D 1
+DMG,SC6                                                              2-4
+DMG, SC 5 & UP �  643 -                                 2            5-8
+                                                         3          9. 12
+                  32 1                            HET 4            13. 17
+                                                                   18.24
+SRC AMMUNITION TRACK                                    5            25+
+                                                        6
+                                                                                                                 SHIELD#3
+
+PHOTON TORPEDO TABLE
+
+RANGE          ().1 2 3-4 5-8 9-12 13-30
+
+HIT, STD       NA 1�5   1-4 1-3  1�2 1            TYPE Ill DEFENSE PHASER
+HIT, PROX      NA NA    NA NA    1-4 1�3
+HIT, OVERLOAD  1-6 1�5  1-4 1�3  NA NA            DIE  RANGE                4- 9-
+
+DAMAGE,STD NA 8 8 8 8 8                           ROLL 0 1 2 3 8 15
+DAMAGE, PROX I~A NA NA NA 4 4
+                                                  1    4443 1 1
+DAMAGE, OVLD ��--�����VARIES��--�- NA NA
+LIGHT PHOTON DOES 50% DAMAGE AND HAS A            2    444 2 1 0
+
+- 50% SMALLER AFIMING COST.                       3    444 10 0
+
+                                                  4    44300 0                                                   DAM                             EX
+
+                                                  5    43200 0                     SEN SCAN                      CON DAM
+
+                                                  6    33100 0
+
+TYPE I OFFENSIVE PHASER TABLE
+               -
+DIE    RANGE                     6- 9- 16- 26- 51�                                                                            SHIELD #4
+
+ROLL 0 1 2 3 4 5 8 15 25 50 75                                                                         111111111 II
+
+1      9876554 3211                                                                                     ~ APR CONVERTED TO AWR BY THE AWR REFIT
+
+2      8 7 65543 2 110                                                             MOVEMENT COST = 1 ENERGY POINT PER HEX
+
+3      7554443 1000
+
+4      6444432 0000
+
+5      544433 10000
+
+6      4433220 0000
+
+                                                                                              ..
+
+
+Legions of Stee{- New 'Units
+
+Recceth Drakkar:                                             Arecceth Drakkar - Full     Combat    Load
+
+Recceth Drakkar are the sons/daughters of Nobles, or are     LOS UPV = 113, Planetstorm  UPV = 85
+lesser Noble Warriors of the Black Empire. These warriors    S'Rakk P.B.A.
+are outfitted with S'Rakk P.B.A. instead of the normal Rakk  Assault Shield
+P.B.A. They are utilized in special recon units, where the   D-B lade
+armors enhanced speed allows the Recceth Drakkar to more     Disintegrator
+easily close the range where it can utilize its powerfull    2 Parallex Bombs
+disintegrator, or attack with the D-Blade.                   1 Hero Points
+                                                             This unit is Elite
+Recceth Drakkar - Full Combat Load
+LOS UPV = 77, Planetstorm UPV = 65                           New Equipment
+
+S'Rakk P.B.A.                                                S'Rakk P.B.A. (Protector of the Wind):
+Assault Shield
+D-B lade                                                     This modified Rakk armor enhances the speed of the Rakk
+Disintegrator                                                armor at the expense of protection.
+2 Parallex Bombs
+This unit is Elite                                           * This armor has a +1 General Modifier (In Planetstorm
+
+Arecceth Drakkar:                                            terms, this is a -1 General Modifier) a 5 walking speed, 1
+                                                             kill, and is sprint capable.
+Arecceth Drakkar are "Veteran" Recceth Drakkar. Again.
+these commandoes are outfitted with S'Rakk P.B.A instead                         Reccon Triad
+of the normal Rakk P.B.A. Unlike the Seth Drakkar which
+are almost exlusivly male, the ranks of the Recceth and      2 Recceth Drakkar
+Arecceth Drakkar contain a large number of female            1 Arecceth Drakkar
+warriors. Arraith Reece Angels are often promoted from the
+female ranks of the of the Arecceth Drakkar.                                          Reece Guard
+
+                                                             1 Reccon Triad
+                                                             1 Sarraith Reece Angel
+
+Th~ Tech Fa9tory ��� Issue # 13 .�.� Page ll
+
+
+   Legions ()_f- Stee[ Scenario - Re[oacf
+
+Black Empire                    E  B                                                     Machine
+Background:                                                                              Background:
+
+Duchess Megen quickly                                                         E assembled : Internal Security Horde
+followed the sleek moving
+Storm Angel. Still at awe                                                                  : Reload and redeploy
+with the speed and
+firepower provided by the                                                                   : Intruders detected
+augmentented Strass armor
+she could only smile -                                                                      : Eliminate intruders
+knowing that one day she
+would inherit the right to                                                                  :Interrupt
+where such armor.
+Meanwhile armed in her                                                                      : Retreat Internal Security
+own S'Rakk P.B.A.                                                                           horde.
+she still had to prove herself
+- soon she would have the                                                                   : Prepare for ammunition
+opportunity for as they                                                                     reload procedures.
+entered the next section
+sensors were picking up            M M
+machine activity.
+
+Forces and Setup:                                                             (Marked with a "B")
+
+Black Empire:
+One Reece Guard enters on turn 1 at the designated Black Empire entry point.
+
+           A Reece Guard consists of the following units:
+                      2 Recceth Drakkar
+                      1 Arecceth Drakkar
+                       l Sarraith Reece Angel
+
+Machine:                                                                                      (Marked with an "M")
+Remnants from several Machine Hordes enter on turn 1 at the designated Machine entry points.
+The machine units are low on ammunition and need to reload- see special rules below.
+
+           1 Mark l Assault Fiend
+           6 G 1 Nightmares
+           2 G3 Predators
+           1 Cl Succubot
+
+Objective:
+
+The Black Empire force is scouting the area, attempting to sweep it of all machine units.
+The Machines are attempting to move to the lower levels where they their ammunition can be reloaded.
+
+Special Rules:
+
+1) Victory is determined in the following manner. Each unit destroyed is equal to the UPV of the unit. In addition, each machine
+that disengages is gets its UPV added to the Machine players total. To successfully disengage a unit, the Machines must exit the
+unit through the entry points marked "E". The player that accumulates the most UPV points wins.
+2) The Machines are very low on ammunition. To determine the number of shots each deadbolt launcher, carbine, or ice rifle has
+-roll a d6 and subtract 2. (Results less than 0 become 0) This is the number of normal firings the weapon has remaining, so for
+
+example, an ice rifle with an initial roll of 4 would have (4-2 =2) 2 shots at a rate of fire 2 during the game. To determine
+
+grenade/spaz rocket availability roll a d6. On a 1-4 the grenade has been used, 5-6 the grenade in question is still available.
+
+r                                                                                                  .;�<<�.�����< ...��..�.....��� _.��.�����
+
+
+
+
+The Tech :factory - Revie111
+
+BATTLETECH: MAXIMUM TECH                                        are really unbalancing. This book is what the Tactical
+                                                                Handbook should have been.
+            Have you been fighting some strange 'Mechs lately?
+Chances are that someone has been using the new                            In addition to "old" or revised material, there is a
+ BattleTech supplement - Maximum Tech and trying out            lot of new stuff in the book as well. This includes new
+ some of the new goodies. This article will tell you about      equipment and weapons not seen before, as well as a new
+ some of the new things in Maximum Tech and what impact         CPV system for the units that is based more on their combat
+ they might or might not have.                                  capabilities. Infantry was given new goodies and vehicles
+                                                                c.an no~ ~e larger and heavier. (More on that later). Repair
+            Before you start playing with Maximum Tech,         hme, nggmg, and salvage of equipment are also covered in
+ make sure you read the first section of the book. There are    great detail.
+ some important disclaimers there; notably that most of these
+ items are experimental at best and only on computers in                   One of the most important items for the Inner
+ other cases.                                                   Sphere is the inclusion of weapons to round out certain
+                                                                categories (ER Lasers, LBX Autocannons, Streak SRMs
+            Maximum Tech contains a lot of items that will      and Ultra class Autocannons). What really makes this
+ look familiar to you if you get everything in the Battle Tech  important is that they are included as level 2 additions.
+ universe. Some terrain information is from Explorer Corps      Level 2 is defined by FASA as advanced tech and would be
+ and weapons/equipment from the New House Kurita and            tournament legal. This is an important dividing line as many
+ House Marik books. Much of the other weapons/equipment         groups will play with these weapons, but not some of the
+ are brought back from the Tactical Handbook, but while that    other additions. Also added is a nifty Kurita weapon called
+ book had many errors and much of the items made no sense       Medium Range Missiles {MRM). MRM's are a new level2
+ or were unplayable in the regular game; this book cleans up    weapon that deliver a very heavy load of ordinance out to a
+ a lot of the problems and there are not that many items that   range of 15. They work exactly like LRM's, except the rack
+                                                                size goes up to a massive 40 missiles. Heat is not bad and
+I                                                               the size, weight considerations are also within good
+                                                                parameters. Problems with the MRM include a low ammo
+                                                                count for each ton, a +1 to hit, and the inability to combine
+                                                                with special ammo or special targeting. For Clan fans; sorry,
+                                                                no new level 2 weapons or equipment is included.
+
+                                                                           Level3 is defined as experimental and/or more
+                                                                exotic weapons and systems. Many players do not play with
+                                                                them, but if you are looking for something different; this is
+                                                                the stuff for you. Clan and Inner Sphere get all kinds of new
+                                                                play toys. Clan additions include Streak LRMs (heavy for
+                                                                what they are, but work the same way as the Streak SRM),
+                                                                ER Pulse (more range, heat and only -1). Inner Sphere
+                                                                additions include X-pulse laser (more heat and range, but
+                                                                maintains the -2 to hit), light auto cannons (weigh less but
+                                                                do not shoot as far), and the Thunder Bolt missile system
+                                                                (great for 'Mechs and vehicles both). Both sides get a laser
+                                                                AMS, a variety of armor types, internal structure types,
+                                                                engine types. gyro types, and heat sink types. The internal
+                                                                structure types give various trade offs between taking extra
+                                                                damage, taking less damage, more weight, less weight. The
+                                                                gyros come in heavy duty. extra light, and compact and
+                                                                deserve a look. Armor types are pretty interesting and you
+                                                                may want to experiment with the harden armor and the
+                                                                glazer armor. Both of these armors have some great
+                                                                 ~dvant~ges. Harden armor has some drawbacks, but packing
+                                                                 tt on a Mech means that it can take an AC20 to the head
+                                                                 and live! Just the thought that a 100 ton 'Mech may take
+
+
+The Tech :factory - Review
+
+over 500 points of damage to kill makes the staff here drool.                 There arc some other rules changes on how vehicles
+Draw backs to harden armor is you need twice as much (38           move. They do not go to the craziness of the Tactical
+tons for a 100 ton 'Mech). suffer a penalty of 1 off your run      Handbook. but do have vehicles declaring how many MP's
+speed, and add+ 1 to your pilot check. However, the snake-         they will use before movement starts and they must move in
+eyes critical chance suffers -2 for a check (no cheap kills        units of 4. (This gives the 'Mechs an idea of what they will
+here                                                               be up to). There are also some special movement maneuvers
+                                                                   units can perform (A bootlegger for example). There are
+                                                                   some new rules for VTOL's; they get a limited form of
+                                                                   strafing. Vehicles also have rules for crew and other rules to
+                                                                   enhance them. One of these rules is to allow vehicles that
+                                                                   have gunners to ignore any attacker movement penalty for
+                                                                   firing weapons. Oh. by the way; you can now build tanks up
+                                                                   to 200 tons.
+
+                                                                              Infantry was given some additional attention with a
+                                                                   new unit; LRM infantry, as well as Tag infantry. There arc
+                                                                   also special rules for infantry that place some restrictions
+                                                                   and give additional capabilities to those units.
+
+                                                                              Once again, special sighting rules arc included to
+                                                                   make the game more realistic. There is also a double blind
+                                                                   system included to allow players limited intelligence about
+                                                                   what their opponent is up to.
+
+                                                                              The material in Maximum Tech is vast and varied.
+                                                                   There is almost certainly something for everyone and the
+                                                                   new weapons and systems should have many designers
+                                                                   racing for their drawing boards. It would be an excellent
+                                                                   addition to any group looking for something new.
+
+           Some of the better equipment includes a super           1400 Kra-Nur Dr. Burton, MI 48509
+charger for the engine. A supercharger works just like                      Phone:(810) 742-8830
+MASC, but takes less space on a standard engine or XL
+engine if the 'Mech is 45 tons or more (Inner Sphere).                 http://www.tir.com/-warzone/
+Supercharging requires a success roll (just like MASC). but
+failure will result in a possible crit check on your engine
+instead oflocking up your 'Mech. A further advantage is it
+weighs less than MASC. Another piece of equipment offered
+is Case II. Case II does not blow out the section containing
+the Case. but rather. gives the section a good chance to
+survive. This is very important for Inner Sphere 'Mechs as it
+means an XL engine probably will survive an ammunition
+explosion.
+
+           One note on construction; because many new pieces
+of equipment are balanced based on the number of critical
+slots they take. there is a restriction in level 3 rules for crit
+slot availability on smaller 'Mechs. The smaller your 'Mech
+is the fewer crit slots it has. We STRONGLY recommend
+playing with this rule (so does the book) and our 'Mechs are
+designed with this restriction.
+
+The Tech Factory Issue # 13 Page 15                                                                                                I
+
+
+Tfie Tecfi :factory - 'Unc{e .Jt{vin's ~ody Shoy
+
+by Jay Clendenny                                                  heat managment (you can attempt to fire and if they hit, it
+
+           This is the first of a two part Uncle Alvin as we      will be productive heat). The Streak 6 is the the one to
+take a look at one ofFASA's latest releases; Maximum
+Tech. This particular article is going to look at a lot of the    consider the most. This is because regular SRM-4s will
+weapon systems and some of the implications they have. The
+next article will primarily deal with new equipment and           normally hit with 3 missiles anyway. It should be noted that
+some good combinations that seem to work well together.
+(Just look at some of the 'Mechs in this issue for a preview).    all the new missile and AC stuff looks good on vehicles. The
+
+           Maximum Tech should be looked at as what a             ER lasers will hard to fit on a vehicle because of the heat
+previous FASA product (The Tactical Handbook) was
+supposed to be. Maximum Tech does not have the bugs,              sink situation.
+errata, and unbalance items (along with a lot of 'junk') that
+plagued the Tactical Handbook. Many of the weapon                          Some new entrants to the level 2 weapons include
+systems are viable and some are workable. There are very
+few that you would hesitate to try out on a 'Mech.                MRM's. This missle system first appeared in the Kurita
+
+           First off, Maximum Tech is divided into two tiers of   Handbook. MRM' s are revolutionary in a couple of respects
+rules; that of level 2 (generally thought of as advance -tech
+and legal for tournament play) and oflevel 3 (experimental        for Battle Tech weapons. The first is the range chart is not
+only, and may never be brought into service). The
+InnerSphere has many weapons in both categories and the           linear (I.E. each range bracket is not the same size). Short
+Clan only has new stuff to choose from iflevel 3 is being
+used.                                                             range is very short (0-3) and medium range goes to 8. Long
+
+            The easy stuff for the Innersphere is the 'rounding   range goes 9-15. This is not too bad, but MRM's also have a
+out' of ER lasers (there is a small and a medium available
+now), LBX (all sizes), Ultra (all sizes) and Streak (all sizes).  +I penalty to hit in addition to all other normal modifiers.
+Some new stuff includes Medium Range Missiles (MRMs),
+and a 'light' gauss rifle.                                        That means you are +5 at long range (assuming no other
+
+            In the realm of ER's; the small laser is not a bad    modifiers) and that is a tall order for most normal gunners.
+addition as it matches the medium pulse laser range brackets
+at short and medium and goes to range 5. Double the heat          (NOTE: if you like to play with elite <or better> gunners;
+cost (it now costs two) is a small price to pay for this. The
+same can't be said of the medium laser. There is a good           MRMs are going to rock your opponent big time; load up on
+increase in range (it uses Clan medium pulse chart) but the
+heat is 5 for 5 points of damage. Only ERPPC's and ERLL's         them and peel armor). The last problem is they may not be
+have a worse damage to heat ratio. (Old PPC's are the
+same). For the same heat (15) you can shoot 5 medium              combined with any other missile enhancements (Artemis or
+lasers for 25 damage or 3 ER medium lasers for 15 damage.
+They do have a use, but I believe it is a minimal one. (Much      Swarm).
+like Clan ER mediums are shunned compared to Clan
+Medium Pulse Lasers).                                                      MRM's are very economical of weight, size, and
+
+            In the Ultra and LBX department; we will discuss      heat for the amount of damage they do. A MRM 30 weighs
+ the big boys first (the ones you look for first). The LBX is
+ the clear winner here. 2 less heat, 1 ton less and a better      I 0 tons, takes 5 slots and generates I 0 heat. Each ton holds
+ range table against 1 more crit slot is a excellent trade off.
+ The Ultra 20 also has the typical problem of having a less       8 shots and will do an average of 18 damage in 5 point
+ than 50% chance of hitting with the second shot and locking
+ up on a 2. The LBX 5 also deserves a look as it has range        blocks. To take advantage of this weapon system, a 'Mech
+ like a LRM and adds some useful 'sandpaper' at range.
+                                                                  with a good turn of speed is going to be needed to help you
+            The streak SRM's are definitely worth a look at.
+ They weigh the same as the Clan counter-part; they just          get into range to use them. MRMs are ideal against slower
+ don't have the increase in range. Streaks are good for two
+ reasons; ammo conservation (every shot is going to hit) and      opponent 'Mechs that can't get a big "to hit"modifier on
+
+                                                                  themselves. A last saving grace is they do work with C3 and
+
+                                                                  you should use it with C3 whenever you can.
+
+                                                                           A light gauss rifle has been included for the Inner
+
+                                                                  Sphere, but with a weight of 12 tons, an explosion strength
+
+                                                                  of 16, and damage of 8, it is hard to justify putting the
+
+                                                                  weapon on a 'Mech.. Additional ammuniton of 16 shots per
+
+                                                                  ton does help a little.
+
+                                                                  ~�������������������������.�.����� ..>.......  Tech Factory is now ()~4Jill~~>����
+                                                                                                                                          '  _-:._-:-~�-:::-:=.-::::::::::::�:::_::::-:::��:. _ ::::::��-:--� �:
+
+                                                                           Checkout .the Tech Factory Home .!'.age ~t                                    ���
+                                                                         http://webusers.Met~stl.com/-gdieck/tfll()ffi~lijtffi().���
+
+                                                                         The ~ebpage. conta.i1lS an Qverviewof allthe tech Fa~tory�����
+
+                                                                          iss1.1es, as weU as sample articles, scenatios, and ~M:echs �.�.
+
+                                                                  I.���                                             .fromeachissue. �
+
+                                                                         In addition to info:tion on eachissue,thewebpage
+                                                                         cqr1tains links tositesde~lingwith gam~s, �and. pr()duptS
+                                                                         . send..E-Ma~ ;:~~:!r!J~j~:bh ~~~ory��starr�}ft��������������������01
+
+                                                                                                                    gdi�cl<.@~t.,stt.co#i � � � � �� ��
+
+� �� � The 'fech Factory< Issue #13 � Pagel6
+
+
+The Tech :factory - New 'Batt{emechs
+
+Type: 3055 - Level 2
+
+Name: CGR-9ZJ Charger                 Tons
+
+Submitted by Scott Bonney             80
+                                      4
+Tonnage:   80 Tons                    26.25
+
+Internal Structure: (Endo Steel)      4
+                                      3
+� Engine:  400 XL                     4
+
+Walking MP's:           5
+
+Running MP's:           8
+
+Jumping MP's:           5
+
+Total Heat Sinks:       14 (28)
+
+Cockpit:
+
+Gyro:
+
+Armor Factor: 247 15.5
+
+           Intemal      Armor
+
+           Structure    Value
+
+Head:      3            9
+
+Center Torso: 25        35/15 �
+
+Rt./Lt, Torso: 17       24/10
+
+Rt./Lt. Arm: 13         26
+
+Rt./Lt. Leg: 17         34
+
+           and Ammo:    Critical
+                   Loc
+                   LT   3             7
+                   H
+                   CT   1             1
+                   LA
+                   RT   1             1
+                   LT
+                   LT                 1
+                   LT
+                   LT   1             1
+                   RT
+                   RA   1             0.5
+                   LT
+                   RT   1             0.5
+                   CT
+                        6             0
+
+                        5             4
+
+                                      2
+
+                                      2
+
+                                      1
+
+           attack 'Mechs and the success of ��" '�"�"� ccc�.x cc
+
+' Kimono, Luthien Armor Works was IPt~l').l:isfi<)qilf'IF #)'}
+commissioned to update the Charger. The I~;~~~~~;~~a~l~~~~tiill)0t2~~;~!1
+       of the initial tests are very
+
+           The use of Endo Steel and a l4;ga!J)J!U�Sm()n~tP!PI~c~
+
+engine saved enough tonnage to                                    'nr.Civiint>,t'th,"
+
+mount a single ER PPC. Several tons of
+
+armor were added to allow the CGR-9ZJ
+
+to handle damage while it gets close to hit ICClffi)*nJen�;::dt)yasqtgt~tet
+
+with the Katana. The six medium lasers
+
+
+ Wizards of ~hi! [oas~� Cus~oml!r
+
+ 60-card !it.artl!r dl!ck!i: $8.95
+ 15-card boo!iter packs: $~.95
+laHieTech, MechWarrior, and 'Mech ore registered trademorlc:s of FASA Corporation. The BaHieTech univene is owned by FASA Corporation nnd nca..l """"'-~ ��
+
+
+Tfie Tecfi :factory - New Batt{emecfis
+
+Type: 3058- Level 3              Tons
+Name: Armadillo ADO-S
+
+Tonnage:  70 Tons                69.93
+
+Internal Structure: (Endo Steel) 3.5
+
+Engine:   350 XL                 14.75
+
+Walking MP's:        5
+
+Running MP's:        7 *
+
+Jumping MP's:        5
+
+* Reduction in speed is due to the
+
+Hardened Armor
+
+Total Heat Sinks:    10 (20) 0
+
+Cockpit:                         3
+
+- Gyro:                          4
+
+Special Armor: Hardened Armor
+
+         Factor: 199 24.88
+
+          Internal   Armor
+
+          Structure  Value
+
+Head:     3          9
+
+Center Torso: 22     36/8
+
+Rt./Lt. Torso: 15    22/8
+
+Rt.!Lt. F Leg: 15    22
+
+Rt.!Lt. R Leg: 15    21
+
+Weapons and Ammo:
+
+Type      Loc Critical
+
+ERPPC     RT 3                   7
+
+Med. Pulse Lsr RT    1           2
+
+Med. Pulse Lsr RT    1           2
+
+Med. Pulse Lsr RT    I           2
+
+Turret    RT         1           1.3
+
+Variable Range Targeting system
+
+          H          1           0
+
+                                                  ESCRIPTION:
+
+                                                          Carllek Enterprises - the leading
+                                                          developer in four legged battlemech
+                                                          construction, is always looking for ways to
+                                                          improve their designs and push forward
+                                                          the development of quad 'mechs. When
+                                                          Carllek engineers learned of the newly
+                                                          designed hardened armor - they became
+                                                          ecstatic as they saw the armor as a perfect
+
+           m;���it$'-YI!a~mtx.J}t:tfit~itilll is~;: :tl fit for a new quad design. The key to the [()'tJtpJ~tcifij~~ :gatlS$'�~�-a
+
+                                                          design was that the piloting problems
+                                              ditf'ictll.tlcreated by hardened armor are almost
+
+                   .,.,M_..-. ~�~""''-""':}' _q~~iJhatlne~;ate:ll by quad stability. An incredible Iadlyalll.t~Jg� ~qf1;@@ifettsi�e bqn\~~�s g!V�J'l/)I
+
+                                                                         of 298 points of armor is put
+                                                          on this quad frame. Firepower for a
+                                                          'Mech of this size is reduced, but the
+t~l~�~~~~; oJ~tl1e high prc)l)altJHtty Dle ,Jaguar-- . 'Mechs extraordinary durability and still
+                                                         - good maneuverability should more than
+                                                      - make for its light "'"'""'~""
+
+                                                   The Tech Factory Issue #13
+
+
+_ Tlie Tecli :factory - New 'Batt{emeclis
+
+Type: CLAN                       Tons
+Name: Mad Cat "E"
+
+Tonnage:    75 Tons              75
+
+          Structure: Endo Steel 3.75
+
+            375XL                19.25
+
+Walking MP's:          5
+
+Running MP's:          8
+
+Jumping MP's:          5
+
+Total Heat Sinks:      20 (40) 10
+
+Cockpit:                         3
+
+Gyro:                            4
+
+Armor Factor: 230 12 (Ferro Fibrous)
+
+            Internal   Armor
+
+            Structure  Value
+
+Head:       3          9
+
+Center Torso: 23       36/9
+
+Rt./Lt. Tprso: 16      2517
+
+Rt./Lt. Arm: 12        24
+
+Rt./Lt. Leg: 16        32
+
+                       Critical
+
+Large Laser LT         1         4
+Large Laser LA
+Large Laser RA         1         4
+Small Laser LT
+Small Laser LT         1         4
+
+                       1         0.5
+
+                       1         0.5
+
+                       1         0.5
+
+                       1         0.5
+
+                       1         0.5
+
+ER Small Laser RA      1         0.5
+
+Targetting CPU RT      3         3
+
+Jump Jets      LT      2         2
+
+       Jet     CT      1         1
+
+               RT      2         2
+
+                                                  ESCRIPTION:                                                        ���i�:.t.�@.lc:l~Mq
+                                                                                                                     � �
+                                                        There is very little information known
+                                                        about this new variant of the Mad Cat                        tii;'q�)~st~ltih~t
+lJbieJjl~r~��*l?(}t1S~mf,liffl.9~t.t�:s\lltM~~J(~ >IOmniMech that has recently been making
+fetl�G~J:ll&i�ng. JJ~n~pf'~lilM~~gg:�1\1tl.lt~Qgl�~1$.lappearances. It is unknown whether this
+
+I()t~the hew� MrR~~t~wt~lltiiwa.s ~;l~pK(;lf} Iis a new1y encountered design represents
+
+                                                              construction and design philosopy or
+                                                        is just a newly discovered unit.
+
+             sI~d~~~~i::t!it~~~dbi&������������l;~~~ "Ela"rgvearliaesnetrrsealineds mupoobniliittsyetoxteenngdaegde
+
+                                                        the inner sphere at ranges where their
+                                                        weapons can not even reach. As it is
+                                                       � often attacking at long range, a targetting
+                                                        computer aids the attack. Once an enemy
+                                                        is sufficiently softened up, the Mad Cat
+                                                        "E" can then move in and take advantage
+
+                                                        of its' close
+
+
+28-.644 PTR Penetrator  20-645 Marat.tder lie                                                              20-652 KRAKEN
+
+                        20-664 LINEBACKER                                 20-668 DRT-35 Dart               20-797 WR-DG-02FC
+                                                                                                                     Wardog
+
+20-672 SHADOW                                   20.()758 Robert Kyde                                 20-676 PIRANHA
+
+  Ral Partfif'fl~i~~ti showcase �the ',fork of Robert Kyde. Robert, a long-time devotee of the
+
+Battlet~~ll�:~ence, has taken his hoifly�o the next level by coming on-board at Partha to create
+
+ the towering machines of :de'$truction He once only led into battle. His hobbies include designing
+
+          m~~c��l't$<::UIJ!>ting mechs and jumpin!(mechs up and do."'jn place, on infantry units.
+
+                                                ~~OUR PHOTO CATAL()(;:
+
+                        CALL TOLL fii.E.t IN THf, USA OR. CANADA, MONDAY THROUGH FRIDAY, 8:30 TO 5:00
+
+                        EST, 1(800) 543-0272 OR SEND $4.00 TO:
+
+                        RAL P.AiliHA I.NTERPRISES, INC.
+
+                                                5938 CARTHAGE COURT
+
+                                                CINCINNATI, OH 452t2-t1 '                                  CORPORATION
+
+RALPARTHA               .a� PHON.�:�(�5� t. 3) ~1. �� :;._'{.~.3.f~..���.. FA. X. : (.513) 63t-OOZ8
+                        Email: rpaltbt9@1mall.... \\lebslte; , btlip;//www.ralparth.c.om
+                        ..': :_ ...--- -.- ~ -  -- - - -~- -� -- - -- --
+                                                                          . .  �' : �~
+
+                        RAL PARTHA MINIA . . , A.ltf. ALSO A VAILABU ftOM 111�S��UCf.NStD MANUfACTURERS:
+
+                        UNm.D KINGDOM: ~ 1/5 GRNIAMROAI), SOUIIlAMPrONr~D,.S014 OAX'
+
+                        FRANCE: JEUX DESC~ t ,JtU� ou coLoNEL MERRiA'ilrA'o PARJS cti:\Wt'5. 75503 FRANCE
+
+                        BAmEU�1115 a registered trademark owned by FASA Corporation.
+
+                        �1996 FASA Corportaion. All rights resereved.
+
+
+                Tfie Tecfi :factory #13- r.Batt{e:Mecfi Sfieet
+
+                                                             6             AnnorPts: 185 TYPE: INNER-SPHERE 3058
+                                                                            BPV:94 NAME: WVR-TDWOLVERINE
+
+                                                                                               TONNAGE: 55 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 5
+
+                                                                                                      RUNNING: 8
+
+                                                                                                      JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               ERPPC               RA
+
+                                                                                               STREAK SRM-6        RT
+
+                                                                                               STREAKSRM-6         LT
+
+                                                                                               MEDIUM PULSE LASER H
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               SMALL LASER         CT
+
+                                                                                               AMMO:
+
+                                                                                               STREAK SRM-6 (15)       RT
+
+                                       GUNNERY:                 PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFfARM                                                      RIGHT ARM                     000000000QDOUBIE
+                                                                l. Shoulder                    000
+    1. Shoulder           CRITICAL HIT TABLE                    2. Upper Arm Actuator                              13(26)
+   2. Upper Arm Actuator
+                                       HEAD                  1 3. Lower Arm Actuator                  HEAT SCALE
+1 3. Lower Arm Actuator                1. Life Support
+                                      2. SensoJS                4. Hand Actuator
+    4. Hand Actuator                  3. Cockpit                5. ERPPC
+   5. EndoSteel                       4. Medium Pulse Laser     6. ERPPC
+    6. EndoSteel                      5. SensoJS
+                                      6. Life Support           l. ERPPC
+    1. EndoSteel                                                2. Endo Steel
+   2. EndoStee/
+                                                             23. Endo Steel
+2 3. Endo Steel
+                                                                4. Endo Steel
+    4. Endo Steel                                               5. EndoSteel
+    5. EndoSteel                                                6. EndoSteel
+    6. EndoSteel
+
+LEFfTORSO                 CENTER TORSO                       RIGHT TORSO
+l. XL~ngine               1. Engine                          l. XLEngine
+
+2. XLEngine .             2. Engine                          2. XL Engine
+
+1 3. XL Engine            1 3. Engine                        13. XL Engine
+
+4. HeatSink               4. Gyro                            4. HeatSink
+
+5. Heat Sink              5. Gyro                            5. Heat Sink                                                    ~
+
+6. HeatSink �             6. Gyro                            6. Heat Sink
+
+   1. Jump Jet                 I. Gyro                          1. Jump Jet
+                                2. Engine
+   2. Jump Jet                                                 2. Jump Jet
+                            2 3. Engine
+2 3. Streak SRM-6                                            2 3. Streak SRM-6
+                               4. Engine
+   4. Streak SRM-6             5. Small Laser                  4. Streak SRM-6
+   5. Ammo Streak SRM-6        6. Jump Jet
+   6. Case                                                     5. Medium Laser
+                          Engine Hits 00 0                     6. ReroU
+    LEFfLEG               GyroHits 00
+   1. Hip                 Sensors Hits 00                       RIGHT LEG
+   2. Upper Leg Actuator                                        l. Hip
+   3. Lower Leg Actuator                                        2. Upper Leg Actuator
+   4. Foot Actuator
+   5. Endo Steel                                               3. Lower Leg Actuator
+   6. ReroU
+                                                                4. Foot Actuator
+                                                               5. ReroO
+
+                                                               6. ReroU
+
+
+'rlie 'recli :factory #13 - Batt{e:Mecli Slieet .
+
+                                                                                               TYPE: INNER SPHERE 3058
+                           10                            Anmr Pts: 247 NAME: CHARGER CGR-9ZJ
+
+                                                                    BPV: 141 TONNAGE: 80 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 5
+
+                                                                                                       RUNNING: 8
+
+                                                                                               JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:       Location:
+                                                                                               Type:                      RA
+                                                                                                                           LT
+                                                                                               SWORD                       H
+                                                                                               ERPPC                      LA
+                                                                                               MEDIUM LASER               RT
+                                                                                               MEDIUM LASER                LT
+                                                                                               MEDIUM LASER                LT
+                                                                                               MEDIUM LASER                LT
+                                                                                               MEDIUM LASER                LT
+                                                                                               MEDIUM LASER                LT
+                                                                                               SMALL LASER
+                                                                                               SMALL LASER
+
+                                                                                               AMMO:
+
+                               GUNNERY:                  PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                 RIGHT ARM                         OOOOOOOOOODOUBLE
+                                                             l. Shoulder                       0000
+    1. Shoulder            CRITICAL HIT TABLE               2. Upper Arm Actuator                                  14(28)
+    2. Upper Arm Actuator
+                                        HEAD             1 3. Lower Arm Actuator               HEAT SCALE
+1 3. Lower Arm Actuator                 l. Life Support
+                                        2. Sensms           4. Hand Actuator
+    4. Hand Actuator                    3. Cockpit          5. Sword
+   5. Medium Laser                      4. Medium Laser     6. Sword
+    6. ReroU                           5. SensoiS
+                                        6. Life Support      l. Sword
+    l. Endo Steel                                           2. Sword
+    2. Endo Steel                       CENTER TORSO      23. Endo Steel
+                                        l. Engine           4. Endo Steel
+2 3. Endo Steel                         2. Engine           5. Endo Steel
+                                                            6. Endo Steel
+    4. Endo Steel                 1 3. Engine
+    5. Endo Steel                                            RIGHT TORSO
+    6. Endo Steel                       4. Gyro              1. XLEngine
+                                       5. Gyro               2. XLEngine
+    LEFT TORSO                          6. Gyro             3. XLEngine
+    1. XLEngine
+    2. XLEngine                         1. Gyro          1 4. Medium Laser
+                                        2. Engine
+1 3. XL Engine                       2 3. Engine             5. Jump Jet
+                                        4. Engine            6. Jump Jet
+    4. ERPPC                            5. Medium Laser
+    5. ERPPC                            6. Jump Jet         1. Triple Str. Mynomer
+    6. ERPPC                                                 2. Triple Str. Mynomer
+                              Engine Hits 0 0 0
+    1. Medium Laser           Gyro Hits 00               2 3. Triple Str. Mynomer
+    2. Medium Laser            Sensors Hits 00
+2 3. Small Laser                                            4. Triple Str. Mynomer
+    4. Small Laser                                           5. Triple Str. Mynomer
+    5. Jump Jet                                              6. Triple Str. Mynomer
+    6. Jump Jet
+                                                             RIGHT LEG
+     LEFT LEG                                                l. Hip
+    1. Hip                                                   2. Upper Leg Actuator
+    2. Upper Leg Actuator                                    3. Lower Leg Actuator
+    3. Lower Leg Actuator                                    4. Foot Actuator
+    4. Foot Actuator                                        5. Endo Steel
+    5. Endo Steel                                            6. Endo Steel
+    6. Endo Steel
+
+
+The Tech :factory #13 - 13att{e:Jvlecli Slie~t
+
+                           8                             Armor Pts: 279 TYPE: INNER-SPHERE 3058
+                                                                   CPV: 159 NAME: SLG-3F SLUG
+
+                                                                                                TONNAGE: 90 TONS
+
+                                                                                                MOVEMENT POINTS:
+                                                                                                        WALKING: 3
+
+                                                                                                        RUNNING: 5
+
+                                                                                                       JUMPING: 0
+
+                                                                                                WEAPONS INVENTORY:
+
+                                                                                                Type:               Location:
+
+                                                                                                GAUSS RIFLE         RA
+
+                                                                                                GAUSS RIFLE         LA
+
+                                                                                                ERPPC               LT
+
+                                                                                                MEDIUM LASER        RT
+
+                                                                                                MEDIUM LASER        RT
+
+                                                                                                MEDIUM LASER        LT
+
+                                                                                                MEDIUM LASER        H
+
+                                                                                                MEDIUM LASER        CT
+
+                                                                                                SMALL LASER         CT
+
+                                                                                                AMMO:
+
+                                                                                                GAUSS RIFLE (16)        RA
+
+                                                                                                GAUSS RIFLE (16)        LA
+
+                              GUNNERY:                   PIWTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11 ), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                RIGIIT ARM                         0000000000 DOUBlE
+    1. Shoulder                                             1. Shoulder
+    2. Upper Arm Actuator               HEAD                2. Upper Arm Actuator                                                         10(20)
+1 3. Lower Arm Actuator                 1. Life Support  1 3. Lower Arm Actuator
+    4. Gauss Rifle                      2. SensoiS          4. Gauss Rifle                          HEAT SCALE
+    5. Gauss Rifle                      3. Cockpit          5. Gauss Rifle
+    6. Gauss Rifle                      4. Medium Laser     6. Gauss Rifle                      25 -5 Movement Points
+                                        5. SensoiS
+    1. Gauss Rifle                      6. Life Support     1. Gauss Rifle                      u�tiiE.Bi(i:r.~:::::::::::::::::::::::::::::::II::::IIII:::
+    2. Gauss Rifle                                          2. Gauss Rifle
+2 3. Gauss Rifle                        CENTER TORSO      23. Gauss Rifle                       23 Annno Explosion, avoid on 6+
+    4. Gauss Rifle                     1. Engine            4. Gauss Rifle
+    5. Ammo Gauss Rifle                 2. Engine           5. Ammo Gauss Rifle                 ~z: ::~mWwi~ii!�UiKilf:IJ:::::::::::::t::J::::J
+    6. Ammo Gauss Rifle                                     6. Ammo Gauss Rifle
+                                  1 3. Engine                                                    I
+    LEFT TORSO                                               RIGIIT TORSO
+    1. ERPPC                            4. Gyro              1. Medium Laser                    .a:" ��::a:~iii�.r-.:::::::::::::::::::::::::::::::::::::::::::::::::::
+    2. -ERPPC                           5. Gyro              2. Medium Laser
+1 3. ERPPC                              6. Gyro              3. CASE                            1:~:::: ::i.ii~i~~iri;i~~:::if:::ii::::::::::::
+    4. Medium Laser                                      14. ReroU
+    5. CASE                            1. Gyro              5. Reroll                           17 +3 Modifier to Fire
+    6. ReroU                            2. Engine            6. Reroll
+                                     23. Engine                                                 Jl!t :::::::::::::::::::::::::::::::::::::::::::::::;,;::::�:::::::::::::::::::::�\.;:::::::::; ::::;:::::::::::::,
+    1. ReroU                            4. Engine            1. Reroll
+    2. Endo Steel                       5. Medium Laser      2. Endo Steel                       9
+ 2 3. Endo Steel                        6. Small Laser    2 3. Endo Steel
+    4. Endo Steel                                            4. Endo Steel                      ��1::: :;;;t::M�.tilt.MF.�.:It:::::::J::::::::::::t:t::::r:::::
+    5. Endo Steel             Engine Hits 000                5. Endo Steel
+    6. Endo Steel             Gyro Hits 00                   6. Endo Steel                       7
+                              Sensors Hits 00
+     LEFT LEG                                                RIGIITLEG                          :I{
+     I. Hip                                                  1. Hip
+    2. Upper Leg Actuator                                    2. Upper Leg Actuator              5 -1 Movement Points
+    3. Lower Leg Actuator                                    3. Lower Leg Actuator
+    4. Foot Actuator                                         4. Foot Actuator
+    5. Endo Steel                                            5. Endo Steel
+    6. Endo Steel                                            6. Endo Steel
+
+
+                 Tlie Tecli :factory #13 - 13att(e:Mecli Slie~t
+
+                                                               Laser Reflective ArmorPts: 154  TYPE: INNER-SPHERE 3058
+
+                                                               RIOHT~EAR         BPV: 86       NAME: JAG-4U JAGUAR
+                                                                                               TONNAGE: 50 TONS
+                                                               TORSO
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 7
+                                                                                                      RUNNING: 11
+
+                                                                                                       JUMPING: 7
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER LT
+
+                                                                                               MEDIUM PULSE LASER CT
+
+                                                                                               MEDIUM PULSE LASER H
+
+                                                                                               AMMO:
+
+ 23
+FASA Conbat value: 1215
+
+                            GUNNERY:                                  PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                       RIGIIT ARM                  0000000000 DOUBLE
+                                                                  1. Shoulder �                00                  12(24)
+    1. Shoulder             CRITICAL HIT TABLE                    2. Upper Arm Actuator
+    2. Upper Arm Actuator                                      1 3. Lower Arm ActualOr                HEAT SCALE
+1 3. Lower Arm ActualOr                 HEAD                      4. Hand ActualOr
+    4. Hand Actuator                    1. Life Support           5. Laser Reflect Armor
+   5. Laser Reflect Armor               2. Sensors                6. Laser Reflect Armor
+    6. Laser Reflect Armor              3. Cockpit
+                                        4. Medium Pulse Laser     l. Laser Reflect Armor
+    1. Laser Reflect Armor              5. Sensors                2. Laser Reflect Armor
+    2. Endo Steel                        6. Life Support
+                                                               23. Laser Reflect Armor
+2 3. Endo Steel                                                                                                         : .:~
+                                                                  4. Laser Reflect Armor
+    4. Endo Steel                                                 5. Laser Reflect Armor
+    5. Endo Steel                                                 6. Dead Space
+    6. Dead Space
+                                                                   RIGIIT TORSO
+    LEFT TORSO                 CENTER TORSO                       1. XLEngine
+    l. XLEngine                1. Engine                          2. XL Engine
+
+   2. XLEngine                 2. Engine                          3. XL Engine
+1 3. XL Engine              1 3. Engine
+                                                               14. Jump Jet
+   4. Jump Jet                 4. Gyro                            5. Jump Jet
+                                                                  6. Jump Jet
+   5. JumpJet                  5. Gyro
+   6. Jump Jet                 6. Gyro                             1. Medium Pulse Laser
+                                                                  2. Targeting Computer
+   I. Medium Pulse Laser       1. Gyro                                                                                  =~: .
+                                                               2 3. Targeting Computer
+   2. Endo Steel              2. Engine
+                                                                  4. Endo Steel
+2 3. Endo Steel             2 3. Engine                           5. Endo Steel
+                                                                  6. Dead Space
+   4. Endo Steel              4. Engine
+                                                                   RIGIITLEG
+   5. Endo Steel              5. Medium Pulse Laser               1. Hip
+   6. Dead Space              6. Jump Jet                         2. Upper Leg Actuator
+
+LEFT LEG                    Engine Hits 00 O                      3. Lower Leg Actuator
+I. Hip                      GyroHits 00
+2. Upper Leg ActualOr       Sensors Hits 00                       4. Foot Actuator
+                                                                  5. Endo Steel
+3. Lower Leg Actuator                                             6. Endo Steel
+4. Foot ActualOr
+5. Endo Steel
+6. Endo Steel
+
+
+    'llie 'lecli :factory #13 - 'Batt{e.Jvlecli Sheet
+
+                                                             8 Hardened Armor Pts: 199         TYPE: INNER-SPHERE 3058
+                                                                        BPV: 119               NAME: AD0-5 ARMIDILLO
+
+                                                         RIGHTREAR                             TONNAGE: 70 TONS
+
+                                                         ro
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 5
+
+                                                                                                      RUNNING: 7
+
+                                                                                                      JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               ERPPC                    RT
+
+                                                                                               MEDIUM X-PULSE LASER RT
+
+                                                                                               MEDIUM X-PULSE LASER RT
+
+                                                                                               MEDIUM X-PULSE LASER RT
+
+21                         21                                                                  AMMO:
+
+FASA Corrbat value: 1875                                                                           TOTAL HEAT SINKS
+
+                               GUNNERY:                      PILOTING:                          0000000000 DOUBlE
+
+HITS TAKEN: (Consciousness Number): lst (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)                                               10(20)
+
+                           CRITICAL HIT TABLE                                                         HEAT SCALE
+
+    LEFT FRONT LEG             HEAD                          RIGIIT FRONT LEG
+                               I. Life Support              1. Hip
+    1. Hip                                                  2. Upper Leg Actuator
+    2. Upper Leg Actuator      2. Sensors
+                               3. Cockpit                1 3. Lower Leg Actuator
+1 3. Lower Leg Actuator
+                               4. Var. Targeting System     4. Foot Actuator
+    4. Foot Actuator           5. Sensors
+    5. Endo Steel              6. Life Support              5. Endo Steel
+    6. Dead Space
+                                                            6. Dead Space
+
+    LEFT TORSO                       CENTER TORSO            RIGIIT TORSO
+    I. XL Engine                     l. Engine              1. XLEngine
+   2. XL Engine                     2. Engine               2. XL Engine
+                                                            3. XL Engine
+1 3. XL Engine                   1 3. Engine
+   4. Jump Jet                     4. Gyro               14. Turret
+                                                           5. ERPPC
+   5. Jump Jet                      5. Gyro
+   6. Endo Steel                    6. Gyro                 6. ERPPC
+
+    I. Endo Steel                    I. Gyro                I. ERPPC
+   2. Endo Steel                     2. Engine              2. Medium Pulse Laser
+
+2 3. Endo Steel                  23. Engine              23. Medium Pulse Laser
+   4. Endo Steel                                           4. Medium Pulse Laser
+                                    4. Engine
+   5. Endo Steel                    5. Jump Jet             5. Jump Jet
+   6. Endo Steel                    6. Endo Steel           6. Jump Jet
+
+    LEFT REAR LEG              Engine Hits 000              RIGIIT FRONT LEG
+    l. Hip                     Gyro Hits 00                 1. Hip
+   2. Upper Leg Actuator                                    2. Upper Leg Actuator
+   3. Lower Leg Actuator       Sensors Hits 00              3. Lower Leg Actuator
+                                                            4. Foot Actuator
+   4. Foot Actuator
+                                                           5. Endo Steel
+   5. Endo Steel
+   6. Endo Steel                                            6. Endo Steel
+
+
+Tlie Tecli :factory #13 - ~att{e:Jvlech Sheet
+
+                                                                    Armoc Pts: 247              TYPE: INNER SPHERE 3058
+                                                                         BPV: 149               NAME: PEACEMAKER PCM-4
+                                                                                                TONNAGE: 80 TONS
+
+                                                                                                MOVEMENT POINTS:
+                                                                                                      WALKING: 4
+                                                                                                       RUNNING: 6
+
+                                                                                                        JUMPING: 0
+
+                                                                                                WEAPONS INVENTORY:
+
+                                                                                                Type:               Location:
+
+                                                                                                GAUSS RIFLE              RA
+
+                                                                                                GAUSS RIFLE              LA
+
+                                                                                                MEDIUM X-PULSE LASER H
+
+                                                                                                MEDIUM X-PULSE LASER CT
+
+                                                                                                MEDIUM LASER             LT
+
+                                                                                                MEDIUM LASER             RT
+
+                                                                                                AMMO:
+
+                                                                                                GAUSSRIFLE(l6)           RA
+
+                                                                                                GAUSS RIFLE (16)         LA
+
+                             GUNNERY:                               PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)     TOTAL HEAT SINKS
+
+    LEFT ARM                 CRITICAL HIT TABLE                         RIGHT ARM               QQQQQQQQQQDOUBLE
+                                                                        I. Shoulder
+    1. Shoulder                           HEAD                         2. Upper Arm Actuator                                            10(20)
+    2. Upper Arm Actuator                 l. Life Support
+                                          2. Senson;                1 3. Gauss Rifle                 HEAT SCALE
+1 3. Gauss Rifle
+                                     3. Cockpit                        4. Gauss Rifle
+    4. Gauss Rifle                                                     5. Gauss Rifle
+   5. Gauss Rifle                         4. Medium X-Pulse Laser      6. Gauss Rifle
+    6. Gauss Rifle                       5. Senson;
+                                          6. Life Support              l. Gauss Rifle
+    I. Gauss Rifle                                                     2. Gauss.Rifle
+    2. Gauss Rifle                        CENTER TORSO
+                                          1. Engine                 23. Gauss Rifle
+2 3. Gauss Rifle                          2. Engine
+                                                                       4. Ammo Gauss Rifle
+    4. Ammo Gauss Rifle            13. Engine                          5. Ammo Gauss Rifle
+    5. Ammo Gauss Rifle                                                6. Null Signature Field
+    6. Null Signature Field               4. Gyro
+                                         5. Gyro                        RIGHT TORSO
+    LEFT TORSO                            6. Gyro                       l. XLEngine
+    l. XLEngine                                                         2. XLEngine
+    2. XLEngine                          l. Gyro
+                                          2. Engine                   3. XLEngine
+1 3. XLEngine                                                       1 4. Medium Laser
+                                    23. Engine
+    4. Medium Laser                                                    5. CASE/I
+    5. CASE/l                             4. Engine                    6. Null Signature Field
+    6. Null Signature Field              5. [,1edium X-Pulse Laser
+                                         6. Null Signature Field       1. Endo Steel
+    l. Endo Steel                                                      2. Endo Steel
+    2. Endo Steel                Engine Hits 0 0 0
+                                 Gyro Hits 0 0                      23. Endo Steel
+2 3. Endo Steel                  SensorsHits 00
+                                                                       4. Endo Steel
+    4. Endo Steel                                                      5. Endo Steel
+    5. Endo Steel                                                      6. Endo Steel
+    6. Endo Steel
+                                                                        RIGHT LEG
+     LEFT LEG                                                           1. Hip
+     l. Hip                                                             2. Upper Leg Actuator
+    2. Upper Leg Actuator                                              3. Lower Leg Actuator
+                                                                        4. Foot Actuator
+   3. Lower Leg Actuator                                               5. Null Signature Field
+                                                                       6. Endo Steel
+    4. Foot Actuator
+    5. Null Signature Field
+    6. Endo Steel
+
+
+                 The Tech :factory #13 - 'Batt(e:Jvlech Sheet
+
+                                                                    Armor Pts: 200             TYPE: INNER SPHERE 3058
+                                                                          CPV: 106             NAME: KSA-30M KATYUSHA
+                                                                                               TONNAGE: 60 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+                                                                                                      RUNNING: 8
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                Location:
+
+                                                                                               MRM-30               RT
+
+                                                                                               MRM-30               LT
+
+                                                                                               MEDIUM LASER         RT
+
+                                                                                               MEDIUM LASER         RT
+
+                                                                                               MEDIUM LASER         CT
+
+                                                                                               SMALL LASER          CT
+
+                                                                                               AMMO:
+
+                                                                                               MRM-30(24)               LT
+
+                                           GUNNERY:      PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)     TOTAL HEAT SINKS
+
+    LEFT ARM                                                 RIGIIT ARM                        0000000000 DOUBlE
+                                                            1. Shoulder                        0
+    1. Shoulder            CRITICAL HIT TABLE               2. Upper Arm Actuator                                   ll(22)
+    2. Upper Arm Actuator
+                                        HEAD             1 3. Lower Arm Actuator                      HEAT SCALE
+1 3. Lower Arm Actuator                 1. Life Support
+                                       2. Sensors           4. Hand Actuator
+    4. Hand Actuator                   3. Cockpit           5. Endo Steel
+    5. Endo Steel                      4. C3 Slave          6. Endo Steel
+    6. Endo Steel                     5. Sensors
+                                       6. Life Support      l. EndoSteel
+    1. Endo Steel                                           2. EndoSteel
+    2. Endo Steel
+                                                         23. EndoSteel
+2 3. Endo Steel
+                                                            4. EndoSteel
+    4. Endo Steel                                           5. EndoSteel
+    5. Endo Steel                                           6. Reroll
+    6. Reroll
+
+   LEFT TORSO                 CENTER TORSO                  RIGIIT TORSO
+   1. XLEngine                l. Engine                     1. XLEngine
+
+   2. XLEngine                2. Engine                     2. XLEngine
+                                                            3. XLEngine
+1 3. XL Engine             1 3. Engine
+                                                         14. MRM-30
+   4. MRM-30                  4. Gyro
+                                                            5. MRM-30
+   5. MRM-30                  5. Gyro                       6. MRM-30
+   6. MRM-30
+                              6. Gyro
+
+1. MRM-30                  1. Gyro                       1. MRM-30
+
+2. MRM-30                  2. Engine                     2. MRM-30                                                             �
+
+2 3. AmmoMRM-30            2 3. Engine                   23. Medium Laser
+
+4. AmmoMRM-30              4. Engine                     4. Medium Laser
+
+5. AmmoMRM-30              5. Medium Laser               5. Reroll
+
+6. Case                    6. Small Laser                6. Reroll
+
+LEFT LEG                   Engine Hits 00 0              RIGIITLEG
+l. Hip                     GyroHits 00                   1. Hip
+2. Upper Leg Actuator      Sensors Hits 0 0              2. Upper Leg Actuator
+
+3. Lower Leg Actuator                                    3. Lower Leg Actuator
+4. Foot Actuator                                         4. Foot Actuator
+5. ReroO                                                 5. Reroll
+6. ReroU                                                 6. Reroll
+
+
+    Tlie Tecli :factory #13 - 'Batt[e:Mecli Slieet -
+
+                                                         Anna: Pts: 230                        TYPE: CLAN 3058
+                                                              BPV: 156                         NAME:MADCATE
+                                                                                               TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 5
+                                                                                                      RUNNING: 8
+
+                                                                                                       JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ER LARGE LASER      RA
+
+                                                                                               ER LARGE LASER      LA
+
+                                                                                               ER LARGE LASER      LT
+
+                                                                                               ER SMALL LASER      RA
+
+                                                                                               ER SMALL LASER      RA
+
+                                                                                               ER SMALL LASER      LA
+
+                                                                                               ER SMALL LASER      LA
+
+                                                                                               ER SMALL LASER      LT
+
+                                                                                               ER SMALL LASER      LT
+
+32                         32                                                                  AMMO:
+
+FASA Conilat value: 2898                                                                           TOTAL HEAT SINKS
+
+                               GUNNERY:                  PILOTING:                              0000000000DOUBLE
+                                                                                                0000000000 20(40)
+HITS TAKEN: (Consciousness Number): lst (3), 2nd (5}, 3rd (7), 4th (lO), 5th (11), 6th (Dead)
+                                                                                                     HEAT SCALE
+    LEFT ARM               CRITICAL HIT TABLE                RIGIIT ARM
+    1. Shoulder                                             1. Shoulder
+    2. Upper Arm Actuator              HEAD                 2. Upper Arm Actuator
+                                        l. Life Support
+1 3. Lower Arm Actuator                 2. Sens01s       1 3. Lower Arm Actuator
+                                        3. Cockpit
+    4. Hand Actuator                  4. Fe1ro-Fibrous      4. Hand Actuator
+    5. ER Large Laser                   5. Sensor.;         5. ER Large Laser
+   6. ER Small Laser                    6. Life Support     6. ER Small Laser
+
+    1. ER Small Laser                  CENTER TORSO         1. ER Small Laser
+   2. Ferro-Fibrous                    1. Engine            2. Ferro-Fibrous
+2 3. HeatSink                           2. Engine        23. Heat Sink
+    4. HeatSink
+    5. HeatSink                  1 3. Engine               4. Heat Sink
+   6. HeatSink
+                                        4. Gyro             5. Reroll
+    LEFT TORSO                          5. Gyro             6. Reroll
+    1. XLEngine                         6. Gyro
+    2. XLEngine                                              RIGIIT TORSO
+                                       1. Gyro              l. XLEngine
+1 3. ER Large Laser                     2. Engine           2. XL Engine
+                                     23. Engine             3. Targeting Computer
+    4. ER Small Laser                   4. Engine
+    5. ER Small Laser                   5. Jump Jet      14. Targeting Computer
+    6. HeatSink                        6. Endo Steel
+                                                            5. Targeting Computer
+    1. HeatSink               Engine Hits 000               6. Heat Sink
+    2. Jump Jet               Gyro Hits 0 0
+2 3. Jump Jet                 Sensors Hits 00               1. Heat Sink
+    4. Endo Steel                                           2. Jump Jet
+    5. Ferro-Fibrous                                     23. Jump Jet
+    6. Ferro-Fibrous
+                                                           4. Endo Steel
+    LEFT LEG
+    1. Hip                                                  5. Ferro-Fibrous
+    2. Upper Leg Actuator                                   6. Ferro-Fibrous
+    3. Lower Leg Actuator
+    4. Foot Actuator                                        RIGIITLEG
+    5. Endo Steel                                            I. Hip
+    6. Endo Steel                                           2. Upper Leg Actuator
+                                                            3. Lower Leg Actuator
+                                                            4. Foot Actuator
+                                                            5. Endo Steel
+                                                            6. Endo Steel
+
+
+                     'Tiie 'recti :factory #13 - Batt(e:Mecli Slieet
+
+                                                          Anna Pts: 230 TYPE: CLAN 3058
+                                                                               NAME: HYDRA
+
+                                                               BPV: 137 TONNAGE: 75 TONS
+
+                                                                                              MOVEMENT POINTS:
+
+                                                                                                    WALKING: 5
+                                                                                                     RUNNING: 8
+
+                                                                                                      JUMPING: 0
+
+                                                                                              WEAPONS INVENTORY:  Location:
+                                                                                              Type:                  RA
+                                                                                                                     LA
+                                                                                              LB 10-XAC              RT
+                                                                                              LB 10-XAC              LT
+                                                                                              STREAK SRM-4           CT
+                                                                                              STREAK SRM-4           RT
+                                                                                              STREAK SRM-4           LT
+                                                                                              ER MEDIUM LASER
+                                                                                              ER MEDIUM LASER
+
+                                                                                              AMMO:
+
+                                                                                              LB 10-XAC(20)       RA
+
+                                                                                              LB 10-X AC (20)     LA
+
+                                                                                              STREAK SRM-4 (25)   LT
+
+                            GUNNERY:                      PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st(3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFfARM                 CRITICAL HIT TABLE                RIGHT ARM                       OOOOOOOOOOooUBu:
+                                                             l. Shoulder
+    l. Shoulder                          HEAD                2. Upper Arm Aclllator                                              10(20)
+    2. Upper Arm Aclllator               l. Life Support  1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                 2. Sensms            4. LB 10-XAC                          HEAT SCALE
+    4. LB 10-XAC                        3. Cockpit           5. LB 10-XAC
+   5. LB 10-XAC                        4. Ferro-Fibrous      6. LB 10-XAC
+    6. LB 10-XAC                       5. SensoJS
+                                        6. Life Support       l. LB 10-XAC
+    l. LB 10-XAC                                             2. LB 10-XAC
+    2. LB 10-XAC
+                                                          23. AmmoLB 10-X
+2 3. AmmoLB 10-X
+                                                             4. AmmoLB 10-X
+    4. AmmoLB 10-X                                           5. Reroll
+   5. Reroll                                                 6. Ferro-Fibrous
+    6. Ferro-Fibrous
+                                                              RIGHT TORSO
+    LEFfTORSO                  CENTER TORSO                   l. XLEngine                                         {
+    l. XLEngine                l. Engine                     2. XL Engine
+
+   2. XLEngine                 2. Engine                     3. ER Medium Laser
+1 3. ER Medium Laser
+                            1 3. Engine                   14. Streak SRM-4
+   4. Streak SRM-4             4. Gyro                       5. Reroll
+   5. Ammo Streak SRM-4                                      6. Reroll
+   6. ReroO                    5. Gyro
+                               6. Gyro                       l. Reroll
+                                                             2. Reroll
+   l. Reroll                   l. Gyro                    23. Reroll
+                              2. Engine                      4. EndoSteel
+   2. Reroll                                                 5. Ferro-Fibrous
+                            23. Engine                       6. Ferro-Fibrous
+2 3. Reroll                   4. Engine
+                              5. Streak SRM-4                 RIGHT LEG
+   4. EndoSteel               6. Endo Steel                   l. Hip
+                                                             2. Upper Leg Actuator
+   5. Ferro-Fibrous
+   6. Ferro-Fibrous                                          3. Lower Leg Actuator
+
+LEFT LEG                    Engine Hits 00 0                 4. Foot Actuator
+l. Hip                      GyroHits 00                      5. Endo Steel
+2. Upper Leg Actuator       Sensors Hits 00                  6. Endo Steel
+
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Endo Steel
+6. Endo Steel
+
+
+SOIJ\RIS VII
+
+... with GEO-HEX�, the revolutionary,               At
+
+patented, tabletop terrain simulation                  Your
+
+system. Unlike a series of boring                      fingertips � � �
+
+rectangles or one off hills that limit your     . . 2126 NORIH LPI/IS PORTLAND, OR 97227
+
+possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+
+comprised of seven shapes engineered to                Check out our web site at: www.geohex.com
+
+simulate any portion of the earth's surface                                                    BATTLETECH STRUCTURES
+
+you wish to duplicate. Whether you play                                                                       Made under license from FASA, this new line will
+                                                                                                              have buildings and structures based on the Bat-
+historical, fantasy role-play, or Sci-Fi this                                                                 tletech universe. Our first offering, the Somerset
+                                                                                                              University Mech Facility is shown above on our
+system is designed for you. If you                                                                            City Blox Set 02, Downtown Blocks. Our current
+                                                                                                              release, The Comstar FTL Message Center, a five
+campaign, GEO-HEX� is the key to                                                                              building set, will be complete by Christmas '95!
+                                                                                                              Future planned releases include a farm and a spce-
+simulating those battlefield maps you've                                                                      port. Check your local hobby store!!
+
+studied for hours. If you just like to
+
+game, the GEO-HEX� system will
+
+provide beautiful, challenging terrain for
+
+you to explore. Turn your entire tabletop
+
+into a single hillside; run streams or
+
+waterfalls downhill to a river below; fight
+
+a battle on the beaches of some far away
+
+ancient sea; assault an enemy in
+
+mountainous terrain... All this and much
+
+more can be done with the unique shapes
+
+in the GEO-HEX� system. All our
+
+systems come finished and ready to use in
+
+your choice of green or desert flocking in
+
+two formats: Gamescape� our award
+
+winning original terrain;                  and
+
+Batt/escape�, a revolution in gameboard
+
+design with a I Yz" hex grid printed on the
+
+surface, a 1991 GAMA Origins award
+
+winner pictured here. Available at your
+
+local store, or contact us for a catalog.
+
+                                                ...... ..... 4 ...
+                                                  ;
+
+
+The Tech :factory - Desert :force soo
+
+The Forces listed below are inteneded for operations on desert planets.
+The 'Mech cominations you see here weight a total of 500 tons (300 tons for Clan Forces), and are optimized
+for fighting on desert planets. To create a variety of scenarios using these forces, match up two historical
+groups against each other. The scenario maps should be wide open, and vegitation sparse or non-existant.
+Heat sink capacity is reduced by 25% when fighting on a desert planet.
+The(#/#) following each 'Mech Name is the gunnery/piloting skills for the 'Mechwarrior.
+The HS colum stands for heat sinks. The first number is the number ofheat sinks, and the second number is
+the adjusted heat sink cooling capacity.
+
+INNER SPHERE FORCES
+
+KURITA                           TON   ARMOR                        HS(HP)    MOVE
+NAGINATA, NG-C3A (3/4)             95     240                        30_{231   3/5/0
+SUNDER-A, SDl-0 (4/3)              90     264                        30(23)    4/6/0
+DRAGONFIRE, DGR-3F(2/2)            75     231                        20(15)    4/6/0
+MAELSTROM. MTR-5K (4/4)                   231                        38(29)    5/8/0
+AVATAR-A, AV1-0 (3/3)         ' 75         192                       20(15)    4/6/4
+OWENS-A, OW1-0 (3/4)               70      112                        1Q{8}_   8/12/0
+OWENS-P, OW1-0 (4/5)               35      112                        10(8)    8/12/0
+RAPTOR-D, RTX-0 (3/4)              35      56                        20(15)   7/11/0
+TOTALS                             25     1438                      178(136)
+                                  500
+
+2 GR, 2 ERPPC, 3 LRM15, 5 LRMS, 1 LL, 1 AC20, 1 LB-10X, 1 ERLL, 6 MPL. 1 SPL, 4 SL, 4 MG. 2 SRM6, 1 ML, 1 ECM, 3
+BEAGLE, 3 TAG, C3 MASTER, 3 C3 SLAVE, 5 SRM2 STREAK,# OF JUMPERS: 1.
+
+DAVION                        TON      ARMOR                        H~HPJ     MOVE
+DEVASTATOR, DVS-2 (3/4)        100        296                                  3/5/0
+GUNSLINGER, GUN-1ERD (4/3)     85         248                        28(21)    3/5/2
+BANDERSNATCH, BNDR-OlA (2/2)   75          176                       20(15)    4/6/0
+CAESER,CES-3R (4/4)            70          168                       20(15)    4/6/0
+CESTUS, CTS-6Y (3/3)           65         211                        32(24)    4/6/4
+FIRESTARTER-P, FS9-0 (3/4)     45          136                                 6/9/6
+SPECTOR, SPR-SF (4/5)          35          119                       2~2Q)_    7/11/7
+TARANTULA, ZPH-lA (3/4)        25          72                                  8/12/8
+TOTALS                         500        1426                       24{1li}
+                                                                     22(17)
+                                                                     20(15)
+                                                                    192(145)
+
+6 GR, 1 ERPPC, 2 PPC. 3 LL, 3 LRM5, 2 LB-10X, 6 MPL, 2 ML, 1 SL. 2
+FLAM. 1 SRM2 STREAK, 2 ECM, 1 BEAGLE.# OF JUMPERS: 5.
+
+LYRAN                         TON      ARMOR                        HS(HP)    MOVE
+THUNDERHAWK,TDK-7X (3/4)       100        307                         10(8)    3/5/0
+NIGHTSTAR, NSR-9J (4/3)        95         293                        28(21)
+EMPEROR, TZ-7EA (2/2)          90         279                        24{18}_   31510
+LYNX, LNX-9Q (4/4)             55          185                       30(23)    3/513
+ENFIELD, END-6Q (3/3)          50          169                       22(17)
+FIRESTARTER-B. FS9-0 (3/4)     45          136                       24(18)    5/8/5
+TALON, TLN-5W. (4/5)           35          119                       22(17)    5/8/0
+BATTLEHAWK, BH-K305 (3/4)      30          99                        22_(17)
+TOTALS                         500        1587                                 61916
+                                                                    182(139)
+                                                                               8/12/0
+                                                                               5/8/5
+
+�.............�.�����������������������������������������������������.����������<��1'~~~@.~1i~~9t9w ����������~~~ij~~t$������~~g~~@ +i��������������<�������������I�.������������������������������������������������ F�.����������������������������������v.������� )�����I
+
+
+                                                                                                                 -
+
+                The Tech :factory - 'Desert :force sao
+
+5 GR, 3 ERPPC, 3 LL, 3 LB-1 OX, 2 LPL, 9 MPL, 13 ML. 3 SL, 1 SRM2 STREAK, I AMS, 1 TAG. 1 C3 SLAVE,# OF
+JUMPERS:4.
+
+MARIK                                     TON   ARMOR           HS(HP)    MOVE
+CERBERUS, MR-V2 (3/4)                      95       197          24(18)    4/6/0
+HERCULES.HRC-LS-9000 (4/3)                 70       197          24(18)    5/8/0
+ARCHER, ARC-4M (2/2)                       70      216           20(15)    4/6/0
+TEMPEST, TMP-3M (4/4)                      65      208           22(17)    4/6/4
+RIFLEMAN, RFL-5M,(3/3l                     60       136          24(18)    4/6/0
+SHADOWHAWK. SHD-5M (3/4)                   55       168          20(15)    5/8/5
+BLACKJACK-A, BJ2-0 (4/5)                   50       152          20(15)    4/6/4
+FALCON HAWK, FNHK-9K (3/4)                 35       119          26(20)    5/8/0
+TOTALS                                     500     1393         180(136)
+
+3 GR. 2 ERPPC, 5 LRM20, 1 LB-10X. 3 AC5 ULTRA, 2 LL, 1 LPL, 7 MPL. 13 ML. 3 SPL, 1 SL, 2 MG. 2 SRM2 STREAK, 1
+
+SRM6, 2 AMS, #OF JUMPERS: 3.           ,
+
+LIAO                                      TON   ARMOR           HS(HP)    MOVE
+EMPEROR, EMP-6A (3/4)                      90      279           24( 18)   3/5/3
+WARDOG,WR-DG-02FC (4/3)                    75      215           20(15)    4/6/0
+THUNDER, THR-1L (2/2)                      70      216           22(17)    5/8/0
+CATAPHRACT, CTF-3L (4/4)                   70       176          32(24)   4/6/0M
+GRIFFEN. GRF-3M (3/3)                      55       152          28(21)    5/8/5
+BLACKJACK-B. BJ2-0 (3/4)                   50       152          20(15)    4/6/4
+VINDICATOR, VND-3L (4/5)                   45       144          30(23)    4/6/4
+SNAKE, SNK-1V (3/4)                        45       112          22(17)    5/8/5
+TOTALS                                     500     1446         198(150)
+
+2 GR. 3 ERPPC, 1 LRM20, 1 LRM10. 1 LRM5. 4 LB-10X. 1 AC20. 2 LL, 1 LPL, 12 MPL, 1 ML. 1 SPL, 2 SL, 5 SRM2
+STREAK, 1 AMS. 1 ECM, 1 C3 SLAVE,# OF JUMPERS: 5.
+
+TECH FACTORY (Mercenary)                  TON   ARMOR           HS(HP)    MOVE
+BEHEMOTH-IS, (3/4) {ISSUE 3}               95      296           20(15)    3/5/0
+GATOR, GTR-42 (4/3) {ISSUE 6}              85      256           20(15)    4/6/0
+CYCLONE-A, (2/2) {ISSUE 11}                75      224           30(23)    5/8/0
+NECROMANCER, NC0-13 (4/4) {ISSUE 2}        60      201           20(15)    5/8/0
+WOLVERINE-TO, WVR-TD (3/3) {ISSUE 13}      55       185          26(20)    5/8/5
+THANATOS, THS-4A (3/4) {ISSUE 2}           55       184          20(15)    5/8/0
+CHEETAH. CHT-4P (4/5) {ISSUE 1}            40       136          24(18)    7/1117
+EAGLE, EGL-1E (3/4) {ISSUE 8}              35       116          20(15)    8/12/0
+TOTALS                                     500     1598         180(136)
+
+7 GR. I ERPPC, 1 PPC. 1 ERLL, 2 LRM20. 1 LB-1 OX. 6 MPL, 15 ML. 2 SL, 2 SRM6 STREAK. 16 MG.# OF JUMPERS: 2.
+
+L. :.. �..���.                The Tech Factory lssudH3 Page 33                                                      .�.:I
+
+
+      Tlie Tecli :factory - 'Desert :force sao
+
+CLAN FORCES
+
+JADE FALCON                   TON      ARMOR   HS(HP)                                 MOVE
+                                                                                       3/5/3
+TURKINA-A (2/3)               95       288     30(23)                                  4/6/4
+                                                                                       5/8/5
+NIGHT GYR-B (112)             75       221     24(18)                                  6/9/0
+                                                                                       9/14/0
+THOR-B (3/4)                  70       173     28_(21)
+
+ULLER-A (3/4)                 30       77      20(15)
+
+VIXEN (2/3)                   30       105     20(15)
+
+TOTALS                        300      864     122(92)
+
+5 GR. 4 LRM20, 1 LPL, 2 LB-2X, 4 ER ML, 2 SRM4, 5 MG, 1 NARC, 1 AMS, #OF JUMPERS: 3.
+
+GHOST BEAR                    TON      ARMOR   HS(HP)                                 MOVE
+GLADIATOR-P (2/3)              95         211   38(29)                                4/6/4M
+
+GRIZZLY (112)                 70       208     22(17)                                 4/6/4
+
+RYOKEN-C (3/4)                55       185     2Qf)~_                                 6/9/0
+
+DRAGONFLY-P (3/4)             ' 40     134     20(15)                                 8112/8
+DRAGONFLY-C (2/3)                  40
+                                       134     20(15)                                 8/12/8
+
+TOTALS                        300      872     120(91)
+
+2 GR, 2 ER LL, 2 LPL, 1 LRM10, 1 LB-10X, 2 ER ML, 5 MPL, 1 SPL. 1 SRM4, 7 MG, 3 FL, 1 AMS, #OF JUMPERS: 4.
+
+SMOKE JAGUAR                  TON      ARMOR   H~(HP)                                 MOVE
+
+DAISHI-A (2/3)                100      304     42(32)                                 3/5/0
+
+CAULDRON-BORN-P (1/2)         65       182     26(20)                                 5/8/0
+
+VULTURE-C (3/4)               60       160     20(15)                                 5/8/0
+
+SHADOWCAT-P (3/4)             45       134     2Qfl~                                  6/9/0M
+
+HANKYU-P (2/3)                30       77      2Q(15)                                 8/12/6
+
+TOTALS                        300      857     132(100)
+
+5 GR, 3 LPL, 1 LRM10, 2 LRM5, 1 LB-5X, 5 ER ML, 2 SRM6 STREAK, 1 SRM2, 1 FL, 1 AMS, 2 BEAGLE, 1 ECM, 1 TAG.
+
+WOLF                          TON      ARMOR   HS(HP)                                 MOVE
+
+MADCAT-A (2/3)                75       230     42(32)                                 5/8/0
+
+LINEBACKER-B (112)            65       192     28(211                                 6/9/0
+
+LINEBACKER-D (3/4)            65       192     28(211                                 6/9/0
+
+GALAHAD (3/4)                 60       201     20J15l                                 4/6/0
+
+PUMA-C (2/3)                  35       115     20(151                                 6/9/0
+
+TOTALS                        300      930     138(104)
+
+3 GR, 2 ERPPC, 2 LRM15. 5 ER ML, 4 MPL, 2 ER SL, 5 SRM6 STREAK, I FL, 1 NARC,# OF JUMPERS: 0.
+
+TECH FACTORY                  TON      ARMOR   HS(HP)                                 MOVE
+
+FULLBACK-P (2/3) {ISSUE 3}    90       272     36(27)                                 4/6/0
+
+BLACKSHARK (I/2) {ISSUE 6}    70       211     26(20)                                 5/8/5
+
+TIGHT END (3/4) {ISSUE 9}     55       182     32_{24)                                5/8/0
+
+HALFBACK-A (3/4) {ISSUE 3}    50       I69     22(I7)                                 6/9/0M
+
+SKYBLAZER-A (2/3) {ISSUE I2}  35       115     24(18)                                 7/11/0
+
+TOTALS                        300      949     140(I06)
+
+2 GR, 2 ERPPC, 1 LPL, 2 LRM20, 1 LB-20X, 3 ER ML, 1I ER SL, 2 MPL, 4 SRM6 STEAK, 3 SRM4 STREAK, 6 SRM4,
+
+# OF JUMPERS: I.
+
+
+                                                                                  'The Tech :factory                                                                                  .
+
+Back m Issue #6 and 7, The Tech Factory pubhshed a BPV system for BattleTech.
+With the release of Maximum Tech. we are providing for our readers an updated list of weapons. with their respective
+Tech Factory BPV's.
+
+        IS WEAPONS                                   BPV DAM. Hea                   SM L                                         C'LAN WEAPONS BPV DAM. Heat S M                                 L
+PPC; 3min.
+~~-~~~................................                11 10 10                     1-6 7-12 13-18                                ER PPC                       20 15 15 1-7 8-14       15-23
+~~-L~~_Lase~--- -~---                                ...t}.. ...)Q.... ---~~--                                                   Eii~~g~-~~~-~�������...............i.2... ����10......i.i' "i-~8-- �--9~15... �������16~2�5.......
+ER Medium Laser                                                                   �--~~1.. --~~}.~ .. )~.~~~-
+-~~-~~~J.~.!":-~~~~---��������--������                 9 8 12_                                                                   ER Medium Laser              7 7 5 1-5 6-10          11-15
+Large Laser                                            5 55                        1-?_ -~:}=--4 1_5__~IJ
+Medium Laser                                                                                                                     ER Small Laser        3.5 5 2 1-2 3-4                5-6
+                                                     .J.....J .....J ..           14 5_-8 9 12                                   Ei~~g~-i>~i~~--~~;~��������� ...i.4.. ����10.... "i�a� --i-~7.. �--8~15... �������1~23.......
+�.~~!!.~~~~~---����������������������
+                                                       8 88                       .J::?. ..}~... .....?......                    ER Medium Pulse Laser 8 7 4 1-5 6-9                  10-14
+Large Pulse Laser                                      4 53
+Medium Pulse Laser                                                                 1-5 6-10 11-15                                ER Small Pulse Laser         5 3 2 1-2 3-4           5-6
+                                                     .L?.. ......~..... ........                                                 i~~g~-P~i;;�~~~������--������� ...i3... ����10......i�o� ..i.~6.....7~14... �������15~2o......
+�.~!!.~.\~.~--~~~-~!. ...............                                              1-3 4-6 7-9
+                                                       9 9 10                                                                    Medium Pulse Laser           8 7 4 l-4 5-8           9-12
+                                                                                  ......... .....?...... ...J....
+                                                       5 64                                                                      Small Pulse Laser     2.5 3 2 1-2 3-4                5-6
+                                                                                   1-3 4-7 8-10                                  iii~~~~................................................2"''"' '"'3"' ...............i ................3..........
+                                                     .J .. ....J .... .J ..
+                                                                                   1-2 3-4 5-6
+
+                                                                                  ....I.........?...... ...J....
+
+X-Large Pulse Laser                                  10 9 14 1-5 6-10 I 1-15                                                     :'\!~!!~~-~~!~.~>:~!~~............. ..} .... .....::........!.......:...........:.................~...........
+X-Medium Pulse Laser                                 6 6 6 1-3 4-6 7-9
+                                                                                                                                 Laser Anti-Missle System 3            2d6
+
+X-Small Pulse Laser                                  2.5 3 3 1-2 3-4 5                                                           Machine Gun                  I 2           1 2                  3
+ii~~0-�iii~~~~�����������������--��� ...3.........4.......5... �--i~i" �--3~4......5~6--�                                        g~~~~~~:(~~~~~:~!.::::::::::::::: ::::c: ::::::::::: ::::::: ::::c: :::::::::::::: :::::::::::::::::::::::
+
+Flamer                                                  2 3                                           2  3                       LBX-2; 4min.          3.5 2                1-10 ll-20 21-30
+
+~~-~~:~~~!.:.�Y..~~!:.I!!:............ .J .. ......:.........L ....::........~...........::.....                                 LBX-5: 3min                  6 5 1 1-8 9-15          16-24
+
+Laser AMS                                            3      206                                                                  LBX-10                       l2 10 2 l-6 7-12        13-18
+
+M~~~\!!~.9.~.................................J ..........................?..... ...J....                                         !:.~~~.?~...................................?g___ ....~2......?... ..!.:~......~.:~............?.:.!~........
+9.!.~~~~--~~~~~~............... .............................................................
+                                                                                                                                 Ultra AC/2; 2min             4 2           1-9 10-18 19-27
+
+Autocannon/2; 4min.                                  3 2 I l-8 9-16 17-24                                                        Ultra AC'J5           7.5 5 I 1-7 8-14               15-21
+
+Autocannon/5; 3min                                   5 5 I 1-6 7-12 13-18                                                        Ultra AC'/10                 15 10 3 1-6 7-12        13-18
+
+Autocannon/10                                        10 10 3 1-5 6-10 ll-15                                                      Y.!!~~-~-q~-~......................... .}}... ....~2.......?... ..!.:~.......~.~~---� ........?.:.!~........
+~~-~?.~!'!.1'!.?.1!!.~2.................... J?... ..J~.....J .. ...!::~.....~.?......}::?....
+                                                                                                                                 Gauss Rifle; 2min            18 15 1 1-7 8-15        16-22
+
+LAC' 2                                               2 2                          1-6 7-12 13-18                                 Streak LRM-5; no min. 6 5* 2 1-7 8-14                15-21
+
+LAC' 5                                               5 5                          1-5 6-10 11-15                                 Streak LRM-10; no min. 12 10* 4 1-7 8-14             15-21
+
+Ultra AC/2; 3min                                     3.5 2                        1-8 9-17 18-25                                 Streak LRM-15; no min. 18 15* 5 1-7 8-14             15-21
+
+Ultra AC'/5; 2min                                    7.5 5                        1-6 7-13 14-20                                 ~~!.~~-~..!:~M:~Q.:.....!!~..~!!:...P ......~2~.....?.....!.:?.....~::!.~........).?.~~.!.......
+Ultra AC/10                                          14 10 4 1~6 7-12 13-18
+                                                                                                                                 LRM-5; no min.               4 1/Msl 2 1-7 8-14      15-21
+
+.Y.'J.~~~.!\q?.2...........................?.?.......~Q........~....)::~.. ...~.!... ..~::!.2..                                  LRM-10; no min.              8 1/Msl 4 1-7 8-14      15-21
+
+LB 2-X AC; 4min.                                     3 2                          1-9 10-18 19-27                                LRM-15; no min.              12 1/Msl 5 1-7 8-14     15-21
+
+LB 5-X AC 3min.                                      6 5                          1-7 8-14 15-21                                 !:.~M~.?.~!....!!~..~!!:................!.?... )/!:1.~\. ...?.....!.:?.....~::!.~........J?.:~.!.......
+LB 10-X AC'
+                                                     12 10 2 1-6 7-12 13-18                                                      Streak SRM-2                 4 2/Msl 2* 1-4 5-8      9-12
+
+~~.?2:~--~~..........................?.Q.. ...}Q.... ....~....J::-:1:....?.~.~--- ..?.::!.?...                                   Streak SRM-4                 8 2/Msl 3* 1-4 5-8      9-12
+
+Lt. Gauss Rifle; 3min                                9 8         1-8 9-17 18-25                                                  ~~-~~~-~-~~M.:~.........................!~... }(!':1.~.\ ..:!::':. ..!.:~......~::~............?.:.!~........
+Gauss Rifle; 2min                                    18 15  I 1-7 8-15 16-22
+                                                                                                                                 SRM-2                        2 2/Msl 2 1-3 4-6       7-9
+
+LRM-5: 6min                                          4 1/Msl 2 1-7 8-14 15-21                                                    SRM-4                        5 2/Msl 3 1-3 4-6       7-9
+
+LRM-10; 6min                                         7 1/Msl 4 1-7 8-14 15-21                                                    ~~M:~......................................?.... .?.(!':1.~! ...:!:.. ..!.:?.......:!-.~?..............?.:2.........
+
+LRM-15: 6min                                         10 I!Msl 5 1-7 8-14 15-21                                                   Narc Missle Beacon           3        0 1-4 5-8      9-12
+                                                                                                                                 A:~~~�rv�s;;~~;~���������������� "2"4.. �2o1i�o ..i�o� �����s�s~~~d~-~~-..................
+~~~:?.gi.....~.~!!'!................. J?... .~!.M.~!. ...f!... ..L:?....~~.!.:!:.. }~::?.!..
+MRM-10                                               5 1/Msl 4 1-3 4-8 9-18
+
+MRM-20                                               10 1/Msl 8 1-3 4-8 9-18                                                             NAME          BPV                  BPV NAME
+
+MRM-30                                               15 1/Msl 10 l-3 4-8 9-18                                                                  Hardened IS Mech Tonnage/5 I Artemis IV FCS
+
+MRM-40                                               20 1/Msl 12 1-3 4-8 9-18                                                        Null-Signature Sys. Mech Tonnage/IC I Beagle Active Probe
+
+SRM-2 Streak                                         3 2/Msl 2* l-3 4-6 7-9                                                              Reactive Armor IArmor Points/6 2 Bloodhound Probe
+                                                                                                                                 Laser-Reflective Armor IArmor Points/5 2 Guardian ECM
+SRM-4 Streak                                         6 2/Msl 3* 1-3 4-6 7-9
+
+SRM-6 Streak                                         9 2/Msl 4* 1-3 4-6 7-9                                                              Hardened Armor Armor Points/4      3 AngleECM
+��������������������������--������������������ ----��������������������������������� ������������-��-��������                                                                    PPC' Capacitor
+SRM-2                                                2 2/Msl 2 1-3 4-6 7-9                                                                 Coolant Pod I# of HS/2
+
+SRM-4                                                5 2/Msl 3 1-3 4-6 7-9                                                              Triple Str. Myomer Mech Tonnage/IC.r--=-~Ac:S:::.:E:::....::II:.___ _ ___.
+
+.S..R...M....-.6...................................  ���7-������2��/�M����s�l������4��������1�-��3�-    4-6 7-9                                     MASC' Walk/2
+
+                                                                                                      ....................... .                Supercharger IRun/2
+
+TunderBolt 5; 5min.                                  5 5 3 1-6 7-12 13-18
+
+TunderBolt 10; 5min.                                 10 10 5 1-6 7-12 13-18                                                                          Turret Lt: l.Md:2.Hv:3,As:4
+
+TunderBolt 15; 5min.                                 15 15 7 1-6 7-12 13-18                                                      Variable Targeting Sys. Weapon BPV/10
+
+ThunderBolt20; 5min. 20 20 8 1-6 7-12 13-18                                                                                      Targeting Computer Dir. Fire BPV/5
+
+.T..A...G...........................................I............................l.-.5... ��6-�-��1��0������1��1��-��1�5���              C'3 C'PU Master 24
+
+Narc Missle Beacon                                   3      0 1-3 4-6 7-9                                                                        C'3 Slave 5
+
+Long Tom Cannon; 4min. 25 20/10 20 1-6 7-13 14-20                                                                                                   Hatchet = Tonnage
+
+Sniper Cannon; 2min.                                 12 10/5 10 1-4 5-8 9-12                                                                         Sword = Tonn~e
+
+I~~~~-~~?.!!i.}~.J.1:�.......~.......?.(?......J?....}:::1:....?.~.9.... }Q::!.~.
+Arrow IV System                                      24 20/10 10 5 Boards Max
+
+. -.:::.:::::.:-;.�.� .                                     ..�.�. The Tech Factoi:Y �� .� issue #1J P~~ 35                                                                 �.� ;._                                                                    . �;. . I
+
+
+   The Tech :factory: StLhmission (jtLideflnes
+
+Editors Notes:
+           Hello and welcome to issue #13 of The Tech Factory.
+           First of all, as you probably noticed. this issue larger than our previous issues as it contains 36 whopping pages full of
+
+stuff for you garners out there. The section responsible for this increase is Star Fleet Battles. We are proud to present a new Star
+Fleet Battles race- The Federal Republic- complete with background and ships. The Federal Republic is one of the many new
+races that will be seen in the new SFB universe "The Omega Sector." We are not sure when this product will be released (we only
+know it will be after the infamous "deal" has been worked out) but until that time, enjoy these pieces as we bring them to you.
+
+           The second big change in Tech Factory is our inclusion of Level 3 Items from Maximum Tech. Unlike the Tactical
+Handbook, the new equipment in Maximum Tech seems to be balanced and really useful. This new equipment put us in a
+dilemma- should we use it or not? In the past, we have avoided Level 3 equipment, because we know many of you out there do
+not play with these rules. But, after a lot of consideration, we decided to go ahead and use the Maximum Tech equipment. We
+decided this mostly because as the official universe expanded, we felt that we must also expand, and because of the new variety
+that it brings to the BattleTech universe. With the 'Mechs already published by FASA, plus the 96 or so 'Mechs published by
+Tech Factory, we felt that we would need to start including this equipment to continue to bring our readers the high quality 'Mech
+designs they have come to expect from The Tech Factory. If you have any opinions about whether we should continue using the
+new level 3 stuff, please let me know. One fmal note about the Maximum Tech equipment- because the old FASA BPV system
+does not have values for the Maximum Tech Equipment, the BPV's listed on the 'Mech sheets use the new BPV system that was
+given in Maximum Tech.
+
+           On the down side ... Effective immediately, Tech Factory will only be published two times a year- January and July.
+There are two reasons for this. The first reason is the gaming industry seems to be in a downturn right now. As I talk to the
+distributors - many of them tell me they are losing a lot of game stores. Of particular interest to us, magazine sales in the gaming
+industry have fallen sharply in the past year and a half. Not just Tech Factory, but other established magazines like Scrye and
+Dragon have had there circulation's drastically reduced. The distributors- having seen this, are being very cautious in their
+magazine orders. The second and most important reason we are cutting back to two issues, is that as most of you know in the last
+year and a half we have really struggled to get The Tech Factory out on time and meet our schedules. It is becoming more
+apparent than ever that I will not be able to meet a schedule of three issues per year. I feel it is best to be up front and honest with
+my readers about this - I hate making commitments I know I can't or won't make. By going to two issues, I feel we will be able to
+dedicate the time required to produce a quality product that you deserve.
+
+           Until next time ...
+           Gregg
+
+
+                      The Tech FactQ:ry
+                           Issue Jtl3.
+
+IN THIS ISSUE:
+
+BATTLETECH:
+
+   Nine new BattleMechs.
+
+   Maximum Tech
+       - Review of the new BattleTech supplement.
+
+       - Uncle Alvin looks at some of the new equipment
+       introduced in Maximum Tech and evaluates its'
+       uses.
+
+   Scenarios-
+       Desert Force 500:
+           Choose from six Inner Sphere or five Clan forces -
+           each designed to fight in the inhospitable
+           environment and challenges presented by desert
+           warfare.
+
+STAR FLEET BATILES:
+
+   A special oversized section featuring a new race - The
+    Federal Republic. This section is complete with
+    background and ships. The Federal Republic is one of
+    the many new races that will be seen in the new SFB
+    universe ''The Omega Sector."
+
+Legions Of Steel:
+   Two new units' for the Black Empire, plus a
+   scenario pitting these units against a desperate
+   Machine force.

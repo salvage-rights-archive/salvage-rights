@@ -1,0 +1,8 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar3025/dbmc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar3025_dbmc_zip_20261218.zip
+TITLE: dbmc.zip
+
+ZIP archive with 2 entries:
+  DBMC.CPP (19807 bytes)
+  DBMC.EXE (147935 bytes)

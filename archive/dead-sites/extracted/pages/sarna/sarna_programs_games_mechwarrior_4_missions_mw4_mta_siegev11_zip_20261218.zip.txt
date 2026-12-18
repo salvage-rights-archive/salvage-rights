@@ -1,0 +1,134 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/missions/mw4_mta_siegev11.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_missions_mw4_mta_siegev11_zip_20261218.zip
+TITLE: mw4_mta_siegev11.zip
+
+ZIP archive with 19 entries:
+  Siege.abl (3746 bytes)
+  building_team2.abl (2878 bytes)
+  Generic_Turret.abl (5375 bytes)
+  Generic_Turret_Team1.abl (5587 bytes)
+  Generic_Turret_Team2.abl (5565 bytes)
+  player.abl (1318 bytes)
+  Sentry.abl (5405 bytes)
+  building_team1.abl (2878 bytes)
+  narrow miss.bmp (921654 bytes)
+  screen0061.bmp (921654 bytes)
+  screen0053.bmp (921654 bytes)
+  screen0005.bmp (921654 bytes)
+  siege.dep (13699 bytes)
+  siege.mw4 (1317959 bytes)
+  Siege.nfo (644 bytes)
+  readme.txt (5274 bytes)
+  newatt.txt (988 bytes)
+  Siege.tga (37650 bytes)
+  siege.nfx (645 bytes)
+
+--- Preview: readme.txt ---
+README FILE FOR MW4 Siege Beta V1.1
+
+To Install:  Unzip to your mw4 folder/resource/usermissions
+
+Background: 
+I got tired of levels where all it is another way to deathmatch.  I can use unreal tournament for that.  I actually didn't play the game for several months.  Then my friend showed me the map editor.  I really haven't changed this map at all.  It's a stock map (desert 4 I think) .. but I stripped it of everything, and built from scratch.  I built something similar to those campaign games that were so much fun.
+
+After all, attrition should be TRUE attrition.
+
+So I designed a map where you have two opposing, well dug in bases.  They are VERY difficult to overcome.  It can be done with coordinated assaults.  It can also be successfully defended if you know what you are doing.  I designed this level ENTIRELY for team attrition. Nothing else so far.  You have two bases, each with 22 calliope turrets (each base has them arrayed differently) and 11 mobile turrets around the command center for each base.  
+
+I love strategy, large scale warfare, and team tactics.  This map will definately bring your sense of that into play.  So break out your friends, setup some bots, and rock this map.  Have fun.  
+
+POINT VALUES FOR BUILDINGS ----
+Enemy Vehicles (any)  - 100 Points Each
+Enemy Turrets (any)   - 500 Points Each
+Enemy Comm Relay      - 1500 Points
+Enemy Mech Bay        - 1000 Points
+Enemy Factory         - 500 Points
+Enemy Generator       - 500 Points
+Enemy Vehicle Hangars - 700 Points Each
+Enemy Command Center  - 10000 Points
+
+Over 30,000 points can be obtained by playing a true attrition game (wiping their base off the map). 
+
+This map alone has completely renewed my love of mechwarrior and large scale warfare.  I have included three appropriate screenshots of the bots (which will not walk in the center mound of the map since I took out those lattices because there's no good screenshots on the top of a mountain like that) to give you a feel for how the game will be.
+
+All the modified game code is yours if you check the usermissions folder.  You'll see my abl code in there.
+Feel free to look at it, most of it is documented.
+Modified code:
+Siege.abl -- IGNORED and I WILL NEVER KNOW WHY
+Generic_turret - Generic turret code, modified slightly.  No points for killing
+Generic_turret_team1 - Same as generic turret, but adds 500 points to team 2 for killing.
+Generic_turret_team2 - Same as generic turret, but adds 500 points to team 1 for killing.
+Sentry - Modified to sense what team the vehicle was on and give the opposite team 100 points.  
+Buildings_team1 - Building ai of sorts.. distro's points via memory cell 0.  It does a switch/case on 0 to tell what building it is.  
+Buildings_team2 - Same as above except this just distros to team1 instead.
+Feel free to mail your comments-questions to mmessina@mindspring.com
+
+I will probably not ever touch the map-maker or notepad in regards to this map again, since I have been through total hell and nearly lost my sanity dealing with the ablscript and mw4 editor. Both have more holes than swiss cheese, and it shows as soon as you try to do something simple.
+
+** NOTES ** 
+Make sure you play with LOTS of units.  That really makes it fun.  Coordinated assaults with lances of your friends are alot of fun.  The bots WILL defend the base if you set them to ai level 6 (that's the only one I found that makes em hang out and defend).  7 is a good offensive ai, and 8 is absolutely scary on this map.
+9 actually does fairly poorly.  Perhaps since it's primarily a deathmatch aimbot.
+4's and 5's are fun regulars who aren't cheap.  I prefer using 6's and 7's (6 def, and 7 off) with 8 as a leader of sorts.
+
+And above all, enjoy!  I made this map for those fans of mechwarrior who wanted the strategy of a campaign game but the fun of multiplayer.
+** What's still broke: **
+Navpoints.
+The buildings don't do exactly what I wanted them to do (I wanted them to do specific things, but honestly, this has been
+such a coding nightmare for what seems like something simple that I'm just going to take what I can get.)
+That's about all though.
+
+
+Version History:
+
+This version: v1.1 - Production Release
+Fixed culturals
+Added points system for enemy turrets, buildings and vehicles.
+Added the turrets so you can see them to the map. Buildings are radar-invisible to make it sheerly line of sight, and that much more difficult.  Many of these buildings can take a pounding too, so if you're sniping, you're gonna need to dole out ALOT of damage.  My 4 gauss rifle daishi had to frequently hit twice (8 gauss shots) to kill buildings.  Some are insanely tough to kill (generator).  You'll see.
+Fixed the agromech repair bay in the small town.
+Extensively betatested the towns to make sure points distro was correct.  Fixed several minor bugs (alignment mostly) with that.. I beat this thing to death.
+
+Previous:
+
+Version v1.0 or .01 depending on how you look at it - Beta Release
+Created map
+Tested it a bit
+Added bot support
+Added culturals (unworking)
+Added Paranoid Petrol Company
+Added Town
+Got turret and sentry code working.
+Threw it together and released it
+
+Prior to that:
+Never released so don't worry about it.
+
+
+--- Preview: newatt.txt ---
+Attrition
+---------
+
+Like Destruction, but points are awarded by damage dealt, not just kills.
+For this map additional points are available.
+
+Point of damage inflicted on opponent...+1
+Destroying enemy weapon...+50
+Destroying enemy 'Mech...+500 + Tonnage Bonus
+Tonnage bonus for kills...(target tonnage - attacker tonnage) x5 = bonus (if negative number, then it's 0)
+The following is awarded to your entire team:
+Killing enemy vehicle...+100 (each)
+Killing enemy turret...+500 (each)
+Killing enemy comm relay...+1500
+Killing enemy mechbay...+1000
+Killing enemy factory...+500
+Killing enemy generator...+500
+Killing enemy vehicle hangar...+700 (each)
+Killing enemy command center...+10000
+
+Point of self-inflicted damage...-1
+Destroying own weapon...-50
+Destroying own 'Mech...-1500
+Killing teammate...-500
+
+Note that the score losses are generally only for self-inflicted damage.  Being killed by another player only adds to their score, it doesn't hurt yours.
+

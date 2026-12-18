@@ -1,0 +1,9 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/version_2/mapdesign.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_version_2_mapdesign_zip_20261218.zip
+TITLE: mapdesign.zip
+
+ZIP archive with 3 entries:
+  MechWar/MechWar.INI (163 bytes)
+  MechWar/MapDesign/MapDesign.exe (642560 bytes)
+  MechWar/MapDesign/MapDesign.Doc (23040 bytes)

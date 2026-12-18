@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_hydro_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_hydro_v1_zip_20261218.zip
+TITLE: pa_s_hydro_v1.zip
+
+ZIP archive with 2 entries:
+  Hydro.dpk (197668 bytes)
+  Hydro.txt (1108 bytes)
+
+--- Preview: Hydro.txt ---
+Mission Name: Hydro
+Mission Type: Solo
+Mission Planet: Port Arthur
+Author: Arioch
+Date: 9.21.99
+File Size:  194K 
+
+Objective:  
+Primary - (Marker 1,2) Destroy both HQ buildings
+Secondary - (Marker 3) Protect Air Control tower at dropzone
+Secondary - Protect Hydro Electric Dam
+
+Description:
+Clan forces currently have control of the Hydro Electric Dam facility in quadrent delta.  Destroy the HQ buildings on each side of the river.  Command would like the Dam left intact, if possible.  Also, expect clan forces to try to destroy the Air control Tower at your dropzone.
+
+Tatical Warnings:
+Be aware that a previous direct assault on the east base failed. This base is well defended, Gorilla tactics are advised.
+
+Tatical Notices:
+Intelligence indicates that the base defenses are powered by the Dam. It may be possible to mount an offensive from the outpost at the river fork.  Mission Command advises Jump capable Mechs for this mission.
+
+
+Artillery:  2 small, 0 large
+Sensor Probes: 0
+Camera Drones: 0
+Time Limit:  35min
+RP Level:  200K
+Drop Weight:  200T
+Team:  Inner Sphere 
+

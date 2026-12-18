@@ -1,0 +1,69 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/sfn-t5_storm_front.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_sfn_t5_storm_front_zip_20261218.zip
+TITLE: sfn-t5_storm_front.zip
+
+ZIP archive with 1 entries:
+  sfn-t5_storm_front.txt (1963 bytes)
+
+--- Preview: sfn-t5_storm_front.txt ---
+                          BattleMech Technical Readout
+
+SFN-T5 Storm Front
+
+Mass: 70 tons
+Chassis: Standard
+Power Plant: Magna 350 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 2
+Future Wars #26, by Philip J Deluca
+1.5 tons underweight
+
+Type: SFN-T5 Storm Front
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 70
+
+Equipment                                                Mass
+Internal Structure:                                       7.0
+Engine:               350 XL                             15.0
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         216                                13.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            22               35
+   Center Torso (Rear):                       8
+   R/L Torso:               15               22
+   R/L Torso (Rear):                          8
+   R/L Arm:                 11               22
+   R/L Leg:                 15               30
+
+  BV : 1604   Cost : 15788808
+Weapons and Ammo          Location   Critical   Heat     Mass
+Gauss Rifle                   RA         7        1      15.0
+@Gauss Rifle (8)              RA         1        0       1.0
+@Gauss Rifle (8)              RT         1        0       1.0
+ER PPC                        LT         3       15       7.0
+Medium Laser                   H         1        3       1.0
+Medium Laser                  CT         1        3       1.0
+*** ACTUATORS RA RH LA LH 
+ 
+*** END
+
+

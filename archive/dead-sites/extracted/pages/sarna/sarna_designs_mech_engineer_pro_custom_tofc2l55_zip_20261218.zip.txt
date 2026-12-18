@@ -1,0 +1,45 @@
+SOURCE: https://www.sarna.net/files/download/designs/mech_engineer_pro/custom/tofc2l55.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_mech_engineer_pro_custom_tofc2l55_zip_20261218.zip
+TITLE: tofc2l55.zip
+
+ZIP archive with 10 entries:
+  TOFVIXEN.MEP (2034 bytes)
+  TOFVIPER.MEP (2170 bytes)
+  TOFPRGRN.MEP (2003 bytes)
+  TOFKRAKN.MEP (2188 bytes)
+  TOFHLHND.MEP (2261 bytes)
+  TOFGSHWK.MEP (2463 bytes)
+  TOFGALHD.MEP (2115 bytes)
+  TOFBHMTH.MEP (2226 bytes)
+  TOFBABON.MEP (2054 bytes)
+  README.TXT (2161 bytes)
+
+--- Preview: README.TXT ---
+These are my versions of the clan second line mechs from 3055.  All of them are named based
+on the inner sphere names.  They are generally more heat efficient, better armored, often 
+more accurate, and almost always have higher CV's than the original FASA designs.  This was 
+usually done through adding XL engines to make more tonnage available, but I feel that the 
+fact that most are thus better armored makes up for the added engine vulnerability.  In a 
+few cases, some of the original weapons were removed, like small pulse lasers, which are 
+fairly useless in my book.  To short range, not a very good damage to heat ratio, etc.  Often 
+in these cases it was done to add armor and a targeting computer, making the remaining 
+weapons far more accurate.  If you have any comments on these designs, or designs of your own 
+you would like to share, or just want to talk about Battletech, please e-mail me at 
+raccoon_tof@hotmail.com.
+
+Note on TOF:  TOF stands for Tears of Fire, which is both my real-world consulting company, 
+and the name given to my mercenary group in Battletech.  Basically, they are a group of 
+defectors from clan Jade Falcon, who have set up a base in the periphery, where they have 
+discovered manufacturing facilities for the creation of battlemechs, vehicles, and aerospace 
+fighters.  Since most of their dealings are with the inner sphere houses now, especially the 
+Federated Commonwealth, most of their new designs incorporate both clan and inner sphere 
+technology.  In general, anything available to the clans, the FC, and occasionally ComStar is 
+available to them for mech construction.  (Technology, not facilities...)  For more 
+information regarding TOF, e-mail me at the above address.  Also, I am almost finished 
+writing the history of the group, and will be posting it bit by bit on my web page when I get 
+it (and my page) finished.  My old page is at www.geocities.com/SiliconValley/Lakes/8023.  
+There isn't much there though, so just keep checking it to see when I get the new page up.  
+It will be the same address, but vastly different...
+
+Until then, have fun and keep on 'teching...

@@ -1,0 +1,34 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_base_v2.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_base_v2_zip_20261218.zip
+TITLE: c_s_base_v2.zip
+
+ZIP archive with 2 entries:
+  baseonthehill.txt (628 bytes)
+  Basehill.dpk (156471 bytes)
+
+--- Preview: baseonthehill.txt ---
+Author: B
+
+E-mail: b_hammy@hotmail.com
+
+Title: Base on the Hill
+
+Mission Description: Make your way throught cermaks 
+forests and capture the clan base and mobile HQ
+
+Planet: Cermak (sp?)
+
+Primary objective: Capture clan HQ
+
+Mission settings: Small artillery: 0
+		  Large artillery: 0
+                  Sensor probes: 0
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 250000
+                  Drop limit: 990
+                  Tech. Base: Inner Sphere
+
+Author coments: MAJOR BUGFIX this saved wrong the first time, please
+                notify ppl

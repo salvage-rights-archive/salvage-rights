@@ -1,0 +1,40 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/megamek/hmpreada8.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_megamek_hmpreada8_zip_20261218.zip
+TITLE: hmpreada8.zip
+
+ZIP archive with 16 entries:
+  hmpread/hmpread.cpp (41927 bytes)
+  hmpread/hmpread.plg (1250 bytes)
+  hmpread/hmpread.ncb (66560 bytes)
+  hmpread/hmpread.opt (59904 bytes)
+  hmpread/Release/hmpread.exe (163840 bytes)
+  hmpread/Release/ (0 bytes)
+  hmpread/hmpread.clw (244 bytes)
+  hmpread/hmpread.h (329 bytes)
+  hmpread/hmpread.rc (1458 bytes)
+  hmpread/Resource.h (448 bytes)
+  hmpread/StdAfx.cpp (294 bytes)
+  hmpread/StdAfx.h (1106 bytes)
+  hmpread/hmpread.aps (16872 bytes)
+  hmpread/ReadMe.txt (185 bytes)
+  hmpread/hmpread.dsp (4148 bytes)
+  hmpread/hmpread.dsw (631 bytes)
+
+--- Preview: hmpread/ReadMe.txt ---
+All Hex:
+
+09	=	Heat Sink
+0A	=	Double Heat Sink
+
+11	=	Hatchet
+1F	=	Sword
+16	=	Triple Myomer
+27	=	Null Signiture System
+
+01	=	Shoulder
+
+
+
+39	=	Small Laser
+38	=	Medium Laser

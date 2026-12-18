@@ -1,0 +1,131 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/wrl-1d.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_wrl_1d_zip_20261218.zip
+TITLE: wrl-1d.zip
+
+ZIP archive with 1 entries:
+  wrl-1d.txt (5149 bytes)
+
+--- Preview: wrl-1d.txt ---
+From: miurad@mundania.CS.ORST.EDU (D. Miura)
+Date: 8 Feb 93 19:14:21 GMT
+
+Type: WRL-1D Warlord
+Tonnage:                100.0 Tons 
+Engine:   300 Vlar       19.0 Tons
+MP's 
+  Walking Mp's: 3
+  Running Mp's: 5
+  Jumping Mp's: 0
+Int. Struct.:            10.0 Tons
+Cockpit:                  3.0 Tons
+Gyro:                     3.0 Tons
+Heat sinks:     30       20.0 Tons
+Armor Factor:   304      19.0 Tons
+
+Armor Allocation
+-----------------------------------
+Loc.         Armor         IS
+Hd            9            3
+Ct            42/17        31
+LT / RT       32/10        21
+LA / RA       34           17
+LL / RL       42           21
+
+Weapons :
+   PPC            RA    3   7.0 Tons
+   LRM 5          LT    1   2.0 Tons
+   Ammo(LRM) 24   LT    1   1.0 Tons
+ 3 Medium Lasers  LT(R) 3   3.0 Tons
+ 3 Medium Lasers  RT    3   3.0 Tons
+ 2 Medium Lasers  LL    2   2.0 Tons
+ 2 Medium Lasers  RL(R) 2   2.0 Tons
+   Flamer         H     1   1.0 Ton
+   Coolant 20     RT    1   1.0 Ton
+   Medium Laser   CT(R) 1   1.0 Ton
+   Medium Laser   CT    1   1.0 Ton
+   Small Lasers   RT(R) 3   1.5 Tons
+   Small Laser    LT    1   0.5 Ton
+   
+----------------------------------------
+Head                       Center Torso
+1. Life Support      1. Engine     1. Gyro
+2. Sensors           2. Engine     2. Engine
+3. Cockpit        1  3. Engine  2  3. Engine
+4. Flamer            4. Gyro       4. Engine
+5. Sensors           5. Gyro       5. Medium Laser
+6. Life Support      6. Gyro       6. Medium Laser(R)
+
+Left Arm                  Right Arm
+  1. Shoulder               1. Shoulder
+  2. Upper Arm Actuator     2. Upper Arm Actuator
+1 3. Lower Arm Actuator   1 3. Lower Arm Actuator
+  4. Hand Actuator          4. Hand Actuator
+  5. HS                     5. HS
+  6. HS                     6. HS
+   
+  1.                        1. PPC
+  2.                        2. "
+2 3.                      2 3. "
+  4.                        4. HS
+  5.                        5. HS
+  6.                        6. HS
+
+Left Torso               Right Torso
+  1. LRM 5                  1. Small Laser(R)
+  2. Ammo(LRM) 24           2. Small Laser(R)
+1 3. HS                   1 3. Small Laser(R)
+  4. Small Laser            4. Medium Laser
+  5. HS                     5. HS
+  6. Medium Laser(R)        6. Medium Laser
+
+  1. Medium Laser(R)        1. Coolant 20 
+  2. Medium Laser(R)        2. Medium Laser
+2 3. HS                   2 3. HS
+  4. HS                     4. HS
+  5. HS                     5. HS
+  6. HS                     6. HS
+
+Left Leg                 Right Leg
+  1. Hip                    1. Hip
+  2. Upper Leg Actuator     2. Upper Leg Actuator
+  3. Lower Leg Actuator     3. Lower Leg Actuator
+  4. Foot Actuator          4. Foot Actuator
+  5. Medium Laser           5. Medium Laser(R)
+  6. Medium Laser           6. Medium Laser(R)
+
+--------------------------------------------------------------------
+ After hearing reports of complaints by Pillbox pilots, the manufacturer
+decided to build a 'better' 'Mech as incentive. Like the Pillbox, it was
+to be built solely with cheap, rugged components. The slightly faster and
+greater ranged Warlord was the result. Anticipating greater demand, 100
+Warlords were built before the announcement of a new design was made.
+ Unfortunately, it was not to be. Commanders preferred to keep pilots in
+Pillboxes, and the company contract required that only veteran Pillbox
+pilots be given the new Mech. The final straw was that the pilots who did
+get the Mech proved unhappy about trading so much firepower, claiming that
+the Mech simply wasn't that much faster, that trading a PPC for an LRM 5
+simply wasn't worth the range, and the absence of jump capability deprived
+them of one of the few pleasures of piloting the Pillbox - jumping on
+crippled foes.
+ By the time the requirement was dropped, Warlords practically had to be
+given away. The factory line producing them was quietly shifted to Pillbox
+production after no more than 150 were built. Only in 2766, a year before
+the Terra factories were slagged, did an acceptable series of Pillbox
+upgrades appear using the best technology available, the Glory and Juggernaut.
+
+Variants: The 2D merely removed 2 small lasers (one front and rear) to mount
+a second flamer in the left arm. The 3D was a (failed) attempt to placate
+former Pillbox pilots, exchanging LRM, flamer, and small lasers for three
+more front and back mediums (a total of 9 front, 9 rear). In 2768, a variant
+4D mimicing the Juggernaut series appeared mounting two right arm PPCs, eight
+left arm medium lasers, and two mediums in each leg. (with the right leg
+lasers pointing rearwards.) The WRL-4D also shifted armor... 40/21 CT, 30/12
+L/RT, 41 L/RL. Finally, in 2987, a Steiner variant based on the 4D appeared.
+The 5D replaced the leg lasers with smalls, also moving one from each leg
+to the head and center. A PPC was replaced by an LRM 20 with two tons of ammo,
+and the other PPC was moved to the torso. Three heat sinks were sacrificed as
+well.
+ The 5D conversion seems to be the current favorite of the remaining Warlords.
+The LRM 20 provides the extra long range punch that the 1D's LRM 5 failed to.
+

@@ -1,0 +1,19 @@
+SOURCE: https://www.sarna.net/files/download/programs/designers/vehicle/windows/vf3_weapons.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_designers_vehicle_windows_vf3_weapons_zip_20261218.zip
+TITLE: vf3_weapons.zip
+
+ZIP archive with 2 entries:
+  readme.txt (613 bytes)
+  VF-3-503.BIN (32460 bytes)
+
+--- Preview: readme.txt ---
+1. Install the file VF-3-503.BIN to your "The Vehicle Factory" directory.
+
+2. Rename the file WEAPONS.BIN to something else. Be sure not to delete this file because you may need to restore this if my file wouldn't work in your computer.
+
+3. Copy the file VF-3-503.BIN to WEAPONS.BIN then cross your fingers and run 'The Vehicle Factory'.
+
+This binary file contains 503 weapons and equipment compared to the previous and original 432.  I tried to add more but the program crashes due to stack overflow probably caused by its sorting procedure.  For a remedy, the program had to be re-written.
+
+Matang Lawin

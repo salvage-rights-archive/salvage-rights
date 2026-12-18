@@ -1,0 +1,119 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechforce_amiga/idiotguide.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechforce_amiga_idiotguide_zip_20261218.zip
+TITLE: idiotguide.zip
+
+ZIP archive with 1 entries:
+  idiotguide.txt (3810 bytes)
+
+--- Preview: idiotguide.txt ---
+Files you will need to download from this site.
+mechforce_beta_incl_winuae.zip
+hq-1.0.lha
+warrior-1.57.lha
+mechforce-3.71.lha
+Note:If you are familiar with Mechforce and/or Battletech you may only need 
+the zip file.  We are
+only downloading the lha files for documents in them.
+
+I put mechforce on my computer in the directory c:\games\
+Put yours wherever, and substitute your path for mine for the rest of this 
+doc.
+
+Extract zip file into c:\games\
+
+From the lha archives we need the following, only 2 files from each
+hq-1.0: HQ_Doc , HQ_Doc.info
+warrior-1.57: Warrior_Doc , Warrior_Doc.info
+mechforce-3.71: BattleManual , BattleManual.info
+Extract these 6 files into c:\games\amiga\harddisks\mech\
+
+Run winuae.exe
+select the configurations tab
+select "Mech  UAE default configuration"
+click the load botton
+select the hard drives tab
+select "Battletech  c:\hans\do...."
+click remove
+click Add Directory
+for the volume name "sys" will make things easier later, but you can call it 
+whatever you want
+in the path box put "c:\games\amiga\harddisks\mech"
+select the ROM tab
+change the ROM file path to "c:\games\amiga\kick.rom"
+go back to configurations and select Save
+winuae is now set up for Mechforce
+
+Whenever you want to run Mechforce just:
+run winuae.exe
+select configurations
+select "Mech  UAE def...."
+click Load
+click OK
+
+The Amiga emulator will now start, and you will have icons for Mechforce in 
+the desktop.
+If you doubleclick on the disk in the top right you will find your three 
+documents.
+
+The first time you run Mechforce you will need to run CongigEd
+In configed you'll find the paths Mechforce uses for its files.
+If you put "sys" as the hard disk volume name in winuae like I suggested 
+you'll only need to
+change the mechs path to "sys:mechs"
+(Note: Amiga paths have the form sys:mechs/light/aaa/aaa/aaa/filename. The 
+equivelant of
+c:\games\game\ in dos, would be sys:games/game/ on an Amiga. And no, I did 
+not miss a foward
+slash after the colon)
+If you didnt name the hard drive "sys", change "sys" in all the paths to 
+your new name.
+Go to the Orders menu, (Amiga menus appear at the top of the screen when you 
+hold the right mouse
+button down) and save then quit.
+
+To play Mechforce, doulbleclick on the mechcombat icon.
+The quickest, easiest way to start playing is to change the mode button to 
+training
+pick the type of fight you want
+pick the players(see battlemanual document)
+when you are prompted to select you mechs, click the Unit button until it 
+says Mech
+pick the directory you want to choose a mech from(light,medium,heavy,assult) 
+and select a mech.
+you'll be prompted to name the mechs pilot
+repeat until you have as many mechs as you want
+click on Done in the green box on the far right
+if there are more teams to choose mechs for click on the Team1 button
+and so on, click on the left Done button to start playing.
+(note clicking once or twice on the / button goes to the parent directory)
+
+
+You dont have to play training, but if you want to play combat you will have 
+to create warriors
+and units(groups of warriors, mechs, and technicians) in the Warrior 
+program.
+
+I recommend making a Custom directory in 
+c:\games\amiga\harddisks\mech\mechs\ to put mechs that
+you create into.
+
+When you try to load a map in the map editor you will notice that no 
+mapnames appear in the box.
+Click on the path, type the correct path in (sys:maps or yourdiskname:maps) 
+and press enter.
+Now you'll see all the available maps.  I dont know why you have to do this.
+
+The document files are helpfull, suggest you read them.
+
+If you want to know how to make a good mech, go here, he knows what he's 
+talking about:
+www.stanford.edu/~legruei/mdm/mdmcontents.html
+
+
+
+
+
+
+
+

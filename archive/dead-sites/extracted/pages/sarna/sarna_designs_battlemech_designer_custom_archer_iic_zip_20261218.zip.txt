@@ -1,0 +1,224 @@
+SOURCE: https://www.sarna.net/files/download/designs/battlemech_designer/custom/archer_iic.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_battlemech_designer_custom_archer_iic_zip_20261218.zip
+TITLE: archer_iic.zip
+
+ZIP archive with 1 entries:
+  Archer_IIC.htm (7249 bytes)
+
+--- Preview: Archer_IIC.htm ---
+<HTML>
+
+<HEADER>
+
+<META NAME="GENERATOR" CONTENT="BattleMech Designer Version 9.7">
+
+<TITLE>Archer IIC</TITLE>
+
+</HEADER>
+
+<!-- BattleMech Designer is sensitive to modifications of the HTML -->
+
+<!-- format.  To ensure that BattleMech Designer can properly load -->
+
+<!-- from HTML, it is advisable that you heed the following -->
+
+<!-- warnings: -->
+
+<!--  * Do NOT remove ANY information or comments from this file -->
+
+<!--  * Do NOT modify the tables in this file. -->
+
+<!--  * Do NOT add text to any line that contains design information -->
+
+<!--  * HTML editors my reformat the file, making it unreadable -->
+
+<!-- You may however add some items such as horizontal rules, -->
+
+<!-- links, or other HTML code, provided that these modifications -->
+
+<!-- are included on their own lines.  Such addidtional information -->
+
+<!-- sould not effect the loading of the design. -->
+
+<!-- Even more information may be added as a header or footer -->
+
+<!-- Using the head & foot .TXT files found in the program -->
+
+<!-- directory.  For more information, refer to the HTML sections in -->
+
+<!-- the online help. -->
+
+<BODY TEXT="000000" BGCOLOR="FFFFFF">
+
+<!-- VER 0907 -->
+
+<CENTER>BattleMech Technical Readout</CENTER><BR>
+
+<STRONG>Archer IIC</STRONG><BR>
+
+<DL>
+
+<DT><STRONG>Mass:</STRONG> 70 tons</DT>
+
+<DT><STRONG>Chassis:</STRONG> Endo Steel</DT>
+
+<DT><STRONG>Power Plant:</STRONG> 280 XL</DT>
+
+<DT><STRONG>Cruising Speed:</STRONG> 43.2 km/h</DT>
+
+<DT><STRONG>Maximum Speed:</STRONG> 64.8 km/h</DT>
+
+<DT><STRONG>Jump Jets:</STRONG> None</DT>
+
+<DD><STRONG>Jump Capacity:</STRONG> 0 meters</DT>
+
+<DT><STRONG>Armor:</STRONG> Ferro-Fibrous</DT>
+
+<DT><STRONG>Armament:</STRONG></DT>
+
+<!-- 4 -->
+
+<DD>2 Large Pulse Lasers</DD>
+
+<DD>2 Medium Pulse Laser (Rear)</DD>
+
+<DD>2 LRM-20</DD>
+
+<DD>1 ER Medium Laser</DD>
+
+<DT><STRONG>Manufacturer(s):</STRONG></DT>
+
+<!-- 1 -->
+
+<DD>Unknown</DD>
+
+<DT><STRONG>Communications System:</STRONG> Unknown</DT>
+
+<DT><STRONG>Targeting & Tracking System:</STRONG> Unknown</DT>
+
+<BR><BR>
+
+<DT><STRONG>Overview:</STRONG></DT>
+
+<!-- 0 -->
+
+<DIR><PRE>
+
+</PRE></DIR>
+
+<DT><STRONG>Type:</STRONG> Archer IIC</DT>
+
+<DT><STRONG>Technology Base:</STRONG> Clan 3050</DT>
+
+<DT><STRONG>Tonnage:</STRONG> 70</DT>
+
+</DL><BR>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH="100%">
+
+<!-- Equipment -->
+
+<TR><TH ALIGN=LEFT WIDTH="5%"></TH><TH ALIGN=LEFT WIDTH="35%"></TH><TH ALIGN=CENTER WIDTH="15%"></TH><TH ALIGN=CENTER WIDTH="15%"></TH><TH ALIGN=CENTER WIDTH="15%"></TH><TH ALIGN=RIGHT WIDTH="15%"></TH></TR>
+
+<TR><TD COLSPAN=2><STRONG><U>Equipment</U></STRONG></TD><TD COLSPAN=3> </TD><TD ALIGN=RIGHT><STRONG><U>Mass</U></STRONG></TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Internal Structure:</STRONG></TD><TD ALIGN=CENTER>ES</TD><TD></TD><TD></TD><TD ALIGN=RIGHT> 3.5</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Engine:</STRONG></TD><TD ALIGN=CENTER>280 XL</TD><TD></TD><TD></TD><TD ALIGN=RIGHT> 8.0</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Walking MP:</STRONG></TD><TD ALIGN=CENTER>4</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Running MP:</STRONG></TD><TD ALIGN=CENTER>6 </TD></TR>
+
+<TR><TD></TD><TD><STRONG>Jumping MP:</STRONG></TD><TD ALIGN=CENTER>0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Heat Sinks:</STRONG></TD><TD ALIGN=CENTER>15 [30]</TD><TD></TD><TD></TD><TD ALIGN=RIGHT>5.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Gyro:</STRONG></TD><TD></TD><TD></TD><TD></TD><TD ALIGN=RIGHT>3.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Cockpit:</STRONG></TD><TD></TD><TD></TD><TD></TD><TD ALIGN=RIGHT>3.0</TD></TR>
+
+<TR><TD COLSPAN=2><STRONG>Armor Factor:</STRONG></TD><TD ALIGN=CENTER>221 FF</TD><TD></TD><TD></TD><TD ALIGN=RIGHT>11.5</TD></TR>
+
+<TR><TD></TD><TD></TD><TD ALIGN=CENTER><STRONG>Internal</STRONG></TD><TD ALIGN=CENTER><STRONG>Armor</STRONG></TD></TR>
+
+<TR><TD></TD><TD></TD><TD ALIGN=CENTER><STRONG><U>Structure</U></STRONG></TD><TD ALIGN=CENTER><STRONG><U>Value</U></STRONG></TD></TR>
+
+<TR><TD></TD><TD><STRONG>Head:</STRONG></TD><TD ALIGN=CENTER>3</TD><TD ALIGN=CENTER>9</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Center Torso:</STRONG></TD><TD ALIGN=CENTER>22</TD><TD ALIGN=CENTER>34</TD></TR>
+
+<TR><TD></TD><TD><STRONG>Center Torso (Rear):</STRONG></TD><TD></TD><TD ALIGN=CENTER>10</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Torso:</STRONG></TD><TD ALIGN=CENTER>15</TD><TD ALIGN=CENTER>22</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Torso (Rear):</STRONG></TD><TD></TD><TD ALIGN=CENTER>8</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Arm:</STRONG></TD><TD ALIGN=CENTER>11</TD><TD ALIGN=CENTER>22</TD></TR>
+
+<TR><TD></TD><TD><STRONG>R/L Leg:</STRONG></TD><TD ALIGN=CENTER>15</TD><TD ALIGN=CENTER>30</TD></TR>
+
+</TABLE><BR>
+
+ BV : 2067 Cost : 14687774<BR>
+
+<TABLE BORDER=0 CELLPADDING=0 CELLSPACING=0 WIDTH="100%">
+
+<!-- Fixed -->
+
+<TR><TH ALIGN=LEFT WIDTH="38%">Weapons and Ammo</TH><TH ALIGN=CENTER WIDTH="2%"></TH><TH ALIGN=CENTER WIDTH="15%">Location</TH><TH ALIGN=CENTER WIDTH="15%">Critical</TH><TH ALIGN=CENTER WIDTH="15%">Heat</TH><TH ALIGN=RIGHT WIDTH="15%">Mass</TH></TR>
+
+<TR><TD>LRM-20</TD><TD> </TD><TD ALIGN=CENTER>LT</TD><TD ALIGN=CENTER>4</TD><TD ALIGN=CENTER>6</TD><TD ALIGN=RIGHT> 5.0</TD></TR>
+
+<TR><TD>LRM-20</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>4</TD><TD ALIGN=CENTER>6</TD><TD ALIGN=RIGHT> 5.0</TD></TR>
+
+<TR><TD>Artemis IV FCS</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>Artemis IV FCS</TD><TD> </TD><TD ALIGN=CENTER>LT</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>Large Pulse Laser</TD><TD> </TD><TD ALIGN=CENTER>RA</TD><TD ALIGN=CENTER>2</TD><TD ALIGN=CENTER>10</TD><TD ALIGN=RIGHT> 6.0</TD></TR>
+
+<TR><TD>Large Pulse Laser</TD><TD> </TD><TD ALIGN=CENTER>LA</TD><TD ALIGN=CENTER>2</TD><TD ALIGN=CENTER>10</TD><TD ALIGN=RIGHT> 6.0</TD></TR>
+
+<TR><TD>ER Medium Laser</TD><TD> </TD><TD ALIGN=CENTER>H</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>5</TD><TD ALIGN=RIGHT> 1.0</TD></TR>
+
+<TR><TD>@LRM-20 (12)</TD><TD> </TD><TD ALIGN=CENTER>LT</TD><TD ALIGN=CENTER>2</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 2.0</TD></TR>
+
+<TR><TD>@LRM-20 (12)</TD><TD> </TD><TD ALIGN=CENTER>RT</TD><TD ALIGN=CENTER>2</TD><TD ALIGN=CENTER>0</TD><TD ALIGN=RIGHT> 2.0</TD></TR>
+
+<TR><TD>Medium Pulse Laser</TD><TD> </TD><TD ALIGN=CENTER>CTR</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>4</TD><TD ALIGN=RIGHT> 2.0</TD></TR>
+
+<TR><TD>Medium Pulse Laser</TD><TD> </TD><TD ALIGN=CENTER>CTR</TD><TD ALIGN=CENTER>1</TD><TD ALIGN=CENTER>4</TD><TD ALIGN=RIGHT> 2.0</TD></TR>
+
+<!-- ACTUATORS RA RH LA LH -->
+
+<!-- HS RT1 RL1 LL1 LT1 -->
+
+<!-- ES RT1 LT1 RA3 LA2 -->
+
+<!-- FF RA1 RA1 RA1 LA1 LA1 LA1 LA1 -->
+
+<!-- H 0005 0004 0001 0097 0004 0005 -->
+
+<!-- CT 0006 0006 0006 0007 0007 0007 0007 0006 0006 0006 009A 009A -->
+
+<!-- RT 0006 0006 0161 0161 0161 0161 03B9 03B9 02EF 02EF 028A 02F2 -->
+
+<!-- LT 0006 0006 0161 0161 0161 0161 03B9 03B9 02EF 02EF 028A 02F2 -->
+
+<!-- RA 0008 0009 000A 000B 009B 009B 02F3 02F2 02F2 02F2 02F3 02F3 -->
+
+<!-- LA 0008 0009 000A 000B 009B 009B 02F3 02F2 02F2 02F3 02F3 02F3 -->
+
+<!-- RL 000C 000D 000E 000F 02EF 02EF -->
+
+<!-- LL 000C 000D 000E 000F 02EF 02EF -->
+
+</TABLE><BR>
+
+</BODY>
+
+</HTML>
+
+

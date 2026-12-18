@@ -1,0 +1,280 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/gru1b.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_gru1b_zip_20261218.zip
+TITLE: gru1b.zip
+
+ZIP archive with 1 entries:
+  gru1b.txt (6054 bytes)
+
+--- Preview: gru1b.txt ---
+
+
+GRU-1B GRUESOME
+
+
+
+Tech Base:  3050
+
+
+
+Mass:  100 Tons
+
+Chassis: Techicron Type Gb
+
+Power Plant: 300 Pitban XL
+
+Cruising Speed: 32.0 kph
+
+Maximum Speed: 50.3 kph
+
+Jump Jets: Rawlings 50
+
+ Jump Capacity: 60m
+
+Armour: Durallex Special Heavy
+
+Armament:
+
+ 3 Zeus Slingshot Gauss Rifles
+
+ 1 Hellion-b V Medium Laser
+
+ 1 Magna 400P Medium Pulse Laser
+
+ 1 Starflash I Small Laser
+
+
+
+Manufacturer: Irian BattleMechs Unlimited
+
+Communications System: Irian Technologies HMR-35s
+
+Targeting and Tracking System: Corean Calcmaster
+
+
+
+MECH DATA
+
+
+
+Type:  GRU-1B Gruesome                                       Tons
+
+Tonnage:                                                      100
+
+Internal Structure:                                            10
+
+Engine:                   300 Vlar XL                         9.5
+
+ Walking MPs:  3
+
+ Running MPs:  5
+
+ Jumping MPs:  2                                                4
+
+Total Heat Sinks:  10 [20]                                      0
+
+Gyro:                                                           3
+
+Cockpit:                                                        3
+
+Armor Factor:               304                                19
+
+
+
+                         Int. Stru.       Armor Value
+
+             Head:           3                 9
+
+     Center Torso:          31                47
+
+Rear Center Torso:                            14
+
+      Rt/Lt Torso:          21                32
+
+ Rear Rt/Lt Torso:                            10
+
+        Rt/Lt Arm:          17                34
+
+        Rt/Lt Leg:          21                41
+
+
+
+Weapons and Ammo
+
+
+
+Type             Loc  Heat  Dam  Min   S     M     L     Crit   Tons
+
+Gauss Rifle       LT     1   15    2  1-7   8-15 16-22      7     15
+
+Ammo (Gauss) 8    LT                                        1      1
+
+Gauss Rifle       RT     1   15    2  1-7   8-15 16-22      7     15
+
+Gauss Rifle       RA     1   15    2  1-7   8-15 16-22      7     15
+
+Ammo (Gauss) 16   RT                                        2      2
+
+Medium Laser      LA     3    5       1-3   4-6   7-9       1      1
+
+Med Pulse Laser    H     4    6       1-2   3-4   5-6       1      2
+
+Small Laser       CT(R)  1    3        1     2     3        1     .5
+
+Jump Jet          LL                                        1      2
+
+Jump Jet          RL                                        1      2
+
+
+
+                             CRITICAL HIT TABLE
+
+
+
+   LEFT ARM                   HEAD                  RIGHT ARM
+
+
+
+   1 Shoulder                 1 Life Support        1 Shoulder
+
+   2 Upper Arm Actuator       2 Sensors             2 Upper Arm Act
+
+1  3 Lower Arm Actuator       3 Cockpit          1  3 Lower Arm Act
+
+   4 Hand Actuator            4 Med Pulse Laser     4 Gauss Rifle
+
+   5                          5 Sensors             5   "     "
+
+   6                          6 Life Support        6   "     "
+
+
+
+   1                                                1 Gauss Rifle
+
+   2 Medium Laser                                   2   "     "
+
+2  3                                             2  3   "     "
+
+   4                                                4   "     "
+
+   5                                                5
+
+   6                                                6
+
+
+
+   LEFT TORSO                 CENTER TORSO          RIGHT TORSO
+
+
+
+   1 Gauss Rifle              1 Engine              1 Gauss Rifle
+
+   2   "     "                2 Engine              2   "     "
+
+1  3   "     "             1  3 Engine           1  3   "     "
+
+   4   "     "                4 Gyro                4   "     "
+
+   5   "     "                5 Gyro                5   "     "
+
+   6   "     "                6 Gyro                6   "     "
+
+
+
+   1 Gauss Rifle              1 Gyro                1 Gauss Rifle
+
+   2 Ammo (Gauss) 8           2 Engine              2 Ammo (Gauss) 8
+
+2  3                       2  3 Engine           2  3 Ammo (Gauss) 8
+
+   4 XL ENG                   4 Engine              4 XL ENG
+
+   5  "  "                    5 Sm Laser(R)         5  "  "
+
+   6  "  "                    6                     6  "  "
+
+
+
+   LEFT LEG                                         RIGHT LEG
+
+
+
+   1 Hip                                            1 Hip
+
+   2 Upper Leg Actuator                             2 Upper Leg Act
+
+   3 Lower Leg Actuator                             3 Lower Leg Act
+
+   4 Foot Actuator                                  4 Foot Actuator
+
+   5 Jump Jet                                       5 Jump Jet
+
+   6                                                6
+
+
+
+                                     TOTAL HEAT SINKS
+
+ENGINE HITS  OOO                        OOOOOOOOOO
+
+GYRO HITS    OO
+
+SENSOR HITS  OO
+
+
+
+Designed by Irian BattleMechs Unlimited to replace the Awesome the
+
+GRU-1B Gruesome shows much promise in its role of Assault/Fire
+
+Support.  Mounting 3 of the awesome Zeus Slingshot Gauss Rifles as
+
+its main weapons this mech can deliver a volley of fire that will
+
+destroy or cripple most light and medium mechs and will do serious
+
+damage to heavy and assualt weight mechs.  The GRU-1B only carries 3
+
+tons of ammo for its Gauss Rifles so the pilot should stay close to
+
+a supply base.  The GRU-1B has 1 Hellion-b V Medium Laser, 1 Magna
+
+400P Medium Pulse Laser, and a Starflash I Small Laser firing in the
+
+rear arc as secondary weapons.  The jump jets on the GRU-1B give it
+
+some added mobility especially in rough terrain.
+
+
+
+Currently only 5 of these mechs exist and are undergoing extensive
+
+testing before being authorized for production.  Unconfirmed reports
+
+place 2 of the 5 mechs in the Capellean Confederation and that the
+
+Rasalhague Kungsarme has shown an interst in this mech.
+
+
+
+Variants:
+
+
+
+(Unconfirmed)
+
+
+
+Drop LT Gauss Rifle for LBX-10 and 2 Tons Ammo, upgrade LA Med Laser
+
+to Med Pulse Laser and add another Med Pulse Laser to LA.
+
+
+
+Mike Jacobs
+
+bluetiger@gargamel.ptw.com
+
+
+
+

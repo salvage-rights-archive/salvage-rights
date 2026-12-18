@@ -1,0 +1,2180 @@
+SOURCE: https://www.sarna.net/files/download/media/magazines/the_tech_factory_issure_11.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_media_magazines_the_tech_factory_issure_11_pdf_20261218.pdf
+TITLE: the_tech_factory_issure_11.pdf
+
+$4.25                     ISSUE #11
+
+       The Tecc' Factoty
+
+            \
+
+       A Gaming Journal
+
+
+                                                                                                                                          i
+
+        The Tech :factory
+
+        TABLE OF CONTENTS
+
+Page    Article
+1:      Table of Contents, Publishing Information.
+2-3:    Babylon 5 Wars.
+4-5:    Legions of Steel - Planetstorm.
+6-9:    BattleTech CCG.
+10-11:  Uncle Alv~n: C3 Computers.
+13:     'Mech Descriptions.
+14:     'Mech Descriptions.
+15:     'Mech Descriptions.
+17:     Artwork by Mike Nelson
+18-26:  'Mech Sheets.
+28-29:  Batt1eTech Scenario- WarGames.
+30-31:  The Computer Comer -
+        Master Of Orion II: Battle Antares.
+32:     Editors Notes, Submission Guidelines.
+
+                         Tech Factory Staff: Gregg Dieckhaus: Editor, Kent Logsdon, Jay Clendenny, Allen Phelps
+                                                            Special Assistance: Dick Herbert
+                                                                Cover Art - Steven Sanders
+                                                                         Interior Art-
+
+                  p6: Gladiator- Doug Chaffee, p7: Hatchetman - Charles Gillespie, p8 Support Tactics - Pat Morrissey
+                                      p8 Support Assembly- Tom Kyffin, p9 Support Politics - Janet Aulisio
+                                                       pll-12 Vulture OmniMechs- Mike Nelson
+                                                                  p 17 Gator- Mike Nelson
+
+                                   'Mech Displays: Kent Logsdon. Drawn on a Mac Ilcx, using Canvas 3.01.
+
+The Tech Factory is published three times a year and can be ordered by mail or found in better game stores throughout the country.
+Subscription rates: A one year subscription (3 issues) is $12.00. (U.S. Funds). Please state which issue number you would like
+your subscription to start with. Subscriptions are only available to an address in the U.S. or Canada. Due to circumstances beyond
+our control, we are unable to take subscriptions to addresses in the State of Missouri.
+All subscription payments should be sent to: The Tech Factory, Care of Gregg Dieckhaus, I223 Dunloe, St.Louis, MO. 63021.
+Please make checks payable to Gregg Dieckhaus, we cannot accept checks made to Tech Factory
+The Tech Factory, Issue #II: Published January, 1997. All material published in The Tech Factory becomes the exclusive property
+of the publisher, and may not be republished without permission.
+We welcome submissions of material and artwork. Items used will be paid for by our standard rates.
+BATTLETECH is a registered trademark owned by FASA and is used without their permission.
+STAR FLEET BATTLES material is owned by Amarillo Design Bureau and is used with their permission.
+Babylon 5 material is owned by Agents of Gaming and is used with their permision
+LEGIONS OF STEEL is a registered trademark owned by Global Games and is used with their permission.
+DISCLAIMER: All Battletech material in the Tech Factory has been written exclusively by Tech Factory Staff or has been
+submitted by our readers. No 'Mech, article, or rule discussed in this magazine is official. Any questions about material in the Tech
+Factory should be sent to us and not FASA.
+
+        The Tech Factory Issue #11 Page 1                                                                                              I
+
+
+ BABYLON 5 WARS OVERVIEW                                    Once a ship or fighter has achieved a certain speed, it
+                                                            continues moving at that speed in the same direction
+     BABYLON 5 WARS is the game of starship combat          until it uses thrust to make a change. This allows a ship
+in the Babylon 5 universe. It is scheduled for release in   to get up to battle speeds and then spend its power
+March 1997 and is being created by Agents of Gaming         arming weapons and making special maneuvers, like
+under license from Warner Bros. It's important to note      turns and rolls. The emphasis used in the design was
+the distinction between Babylon 5 Wars and the              towards both realism (with the added goal of simplicity)
+Babylon Project game. The former is a tabletop board        and faithfulness to the show. Thus, it's possible to pivot
+game of tactical ship and fighter combat, while the         a fighter to fire at a target off to the side or behind, all
+latter is a role-playing game (and is being produced by     while continuing to move in the original direction.
+an entirely different company).                             However, capital ships will find such maneuvers
+                                                            impossible or very costly.
+     Babylon 5 Wars, or B5W for short, is played using
+either counters or miniatures. Full-color counters will          There are very few shields in Babylon 5 Wars, so
+be provided with the initial boxed set of the game, plus    ships and fighters normally depend on armor to protect
+a few fighter miniatures, although an extensive line of     them. Armor values are shown in numbers within
+minis for ships, bases and other units is planned for       circles (see the Omega Destroyer sheet for numerous
+1997 and beyond.                                            examples). As damage comes in to a system, the armor
+                                                            value is subtracted from the damage total. There are
+     B5W is designed to allow play on several levels. In    several ways in which this is done, depending on the
+the basic level, each fighter and ship is represented by a  type of weapon (raking, sustained, and piercing are
+counter or miniature, and controlled separately. Ship       three examples). It's also possible to make a called shot
+recordkeeping is handled using a "ship control sheet," a    on a system, targeting an engine or weapon specifically.
+sample of which is provided with this article (see next     The penalty to this is shown in a rectangular box next to
+page). Fighter records are kept on similar sheets, each     the structure block to which the targeted system is
+of which covers six fighters, although they are far less    attached.
+complex to manage. A sample fighter diagram appears
+below, showing the simple damage track and                       Ships in the game have a reactor which provides
+"automatic" critical hits which are scored when specific    power. Most ships have enough power to operate all
+spots on the track are destroyed.                           weapons and systems without difficulty, and with a few
+
+D Centauri Medium Fighter                                   points left over. (Power requirements for systems and
+r---------.:..:....:...:.:.~:.:.=.:::::..:..~::.;:.:::;::;__ _ _ _ _ _ _ _.. weapons are shown in diamond icons on
+
+Counter           Critical Hit Chart                        the ship control sheet.) Excess power
+                                                            can be spent for thrust, and in fact the
+
+                                                            more spent on thrust, the greater the
+
+Particle Beam                                               ship's movement options during a
+
+Lateral Thruster                                            combat turn. Thus, it falls to a player to
+Engine                                                      decide (based on the situation) whether
+                                                            to arm everything and limit maneuvers
+
+         Forward Thruster                                   or take a few weapons offline and
+
+         Particle Beam                                      increase thrust options. However, turns
+
+         Aft Thruster                                       are short and games usually last many
+                     Cockpit                                turns, so a poor decision won't normally
+                                                            cost one the game.
+
+               Sensors                                      The four main races described in
+
+               Computer                                     the first boxed set are the four closest to
+                                                            each other in technology: Earth Force,
+
+               Structure                                    the Narn Regime, the Centauri
+                                                            Republic, and the Minbari Federation.
+
+                                                            Technologies and weapons used by
+
+In addition to the basic level, the rules provide for       these races is described in detail within
+
+"flight level" fighter combat in which fighter flights (six the basic rulebook. There are also Raider and Civilian
+
+fighters) are reduced to a single counter or miniature, units provided for threat and target opportunities
+
+greatly speeding larger battles. This allows players to respectively. Agents of Gaming plans to release rules fo;
+
+concentrate on fights between ship fleets, while still additional races in the next few products after the boxed
+
+maintaining the importance of fighters as seen in the set, such as the Vorlons, Shadows, Streib, Dilgar, Vree,
+
+show. Of course, it's also possible to play scenarios with  Pak'ma'ra, Markab, Drazi, Gaim, and the rest of the
+fighters only (such as a single Starfury versus a           League ofNon-Aligned Worlds.
+
+squadron of Raiders, as seen in one memorably episode)      Details and updates can be found at the Agents of
+
+or with ships against ships only.                           Gaming web page: http://members.gnn.com/agent1/
+
+Movement in the game uses an inertial system.               aog.htm. Questions about B5W can be directed to AOG
+                                                            at this email address: agentl@gnn.com.
+
+
+ BABYLON 5 WARS                                   Earth Alliance Omega De!i'troger
+
+THE fiAME OF 5TAR5HIP COMBAT IN                   Classification: Capital Ship         Turn Cost: I x Speed                 Defense:
+        THE BABYLON 5 UNIVERSE                    Crew: 2'50 [16 officers)             Turn Dela!d: I x Speed
+                                                  Point Value: 1350                    Pivot Cost: 6 Thrust                 Fwd/Aft 40 ::
+    BABYLON 5 15 "' & 10 1997 WAR'\ER BROS.       _jump Oela!d: 2'0 Rounds             Roll Cost: 4 Thrust                  Strb/Port 55 ��.
+                                                  _jump Cost: 68 Power
+                                                                                                                              ........ �.�.�.�. ���������::�
+
+                                                                                                                                                         Velocity
+
+                                                                                                                                                                  R11d t,trlrr f::I1LI
+
+                                                                                                               (oEFEW0)
+
+   0                 Port ~T' I _.-�              ~                v-,U1?Ur.           @c&c~            I_:,LLnJ ~ T11rust
+
+  Power                                           llJ                @Hangar           liJ@t~eur:..tor
+
+~r , -.rru��J - 10n                                @Sensors ~
+Used 92
+UeaL ttVdtetJ                                                   ~
+
+ Hangar                                           m..........
+                                                    @Jun~~
+F�ghters. 24
+5huttles, 2                                                        @ PrimarlJ I NIA I
+C:Lmmt.
+                                                                         Structure
+
+                                                  1""7\HVld Ldser r-;"\HviJ Laser                                                         Hit Locations
+                                                  \;;!/ Cannon \;!,/ Cannon
+                                                                                                                                         Forward Hit:s
+                     Weapons Specs                                                                      <> Interceptor                   01-10: Retru ll�rtJ!::.l
+                                                                                                                                         11-20, Heavy LiJ5er
+                     Heavy Laser Cannon           Heavy Pulse Cannon        5td Particle Beam           Intercept Oarnage, 15
+                                                                                                        Intercept Cha.-.::e. :U%+EW      ~1-:30: Pulse lant�u� 1
+                     Modes. R 5         4-        Damage, 15 d5 tunes ~     Oanoage, ldiO+o  /I'                                         31-40, lnterre(Jtur
+                     Damage. 4dl0+10                                        Range PenaltLI� ':>% "VV"   0 Recharge Tin 1e: 1H"lase       4H:JU, f-orward ~tntf t
+                     Range Penalty. 2%  ~         Ra11yePenalty, 3% 'V                                                                   91-00, PRIMARY hit
+                                                                                                        OFrEN51VIo MODE,
+                     FirE' Control, 15%110%/-20%  Fire Control, ?0%115%/U%  Fire Control, 10%/IU%/15%   Oamaqe, I!JI0+5                  �ide Hi't.!i
+                                                                                                        rwe [OIItrul: I J%1ll%.fl.}l )%  01-?[1 PcJrt)l,th Htn '""I
+                     Recharge TliTlE!� 4 Ftlases  Recharge Tln,e: 3 Phases  Reclldf!Je Tune: 2 Phases   Range pPmlty: IU%                ~1-50, Particle l:::lean 1
+                                                                                                                                         51-90� Port/Stb 5Lrucl
+                                                                                                                                         91-00, PRIMARYI-ul
+                                                                                                                                         Aft Hlt!i
+                                                                                                                                         01-20: Main Thru~tff
+                                                                                                                                         21-30, Heavy Laser
+                                                                                                                                         31-40, Interceptor
+                                                                                                                                         41-90, Aft 5truct
+                                                                                                                                         91-100, PRIMARY Ilit
+                                                                                                                                         PRIMARY Hit!!i
+
+                                                                                                                                         Ul-bU, l-'nl112trY Stm t
+                                                                                                                                         61-68: Jun1p Engu 1e
+
+                                                                                                                                         69-76: SE!IISl:lf'c.
+
+                                                                                                                                         //-tJb: HdiUJdi
+                                                                                                                                         87-LJh R[ �rlt t llf
+                                                                                                                                         97-00 , [ &I
+
+
+Legions ofStee[- P[anetstorm
+
+By Gregg Dieckhaus                                                      After each section describing the figures, there is a
+                                                                   segment for weaponry. Each weapon is given its description,
+      Planetstorm is the latest offering from Global Games in      background, weapon chart, and any special rules for that
+their Legions of Steel universe. Planetstorm takes the game        particular weapon. Next, each race has its unit organization
+outside of the dungeon like corridors ofthe original boxed         described, and finally a painting scheme is given for that
+set, and brings the battles above ground onto open terrain,        race's units.
+and your tabletop.
+                                                                        Global Games has recognized that a large attraction to
+      The Planetstorm Rulebook is 192 pages long and is            table top gaming is the creation of terrain and painting of
+divided into three major sections. The first section deals with    your particular miniature army. They have captured the need
+the different "races", their historical background, units, unit    for players to experiment with paint schemes and add their
+structures, and weaponry. Much more detail is given to each        own personal flare to the units. I believe for this reason,
+race's background than has previously been published. The          Global Games came up with the idea of different machine
+races included in the rulebook are the Machines (The Legions       overlords, and have borrowed heavily from the idea of
+of Steel) , The United Nations of Earth, the Black Empire,         individualized units - with each unit having unique "nose art"
+Fantasia, and the lnfranites. This section of the book alone       that draws upon the paint schemes and concepts from world
+covers 142 of the 192 pages.                                       war II aircraft. Included in this article are pictures of several
+                                                                   templates that are included in the rulebook. While we in
+      In each "races" section are rules for every figure for that  Tech Factory are limited to gray scale, they should give you a
+race. This section is very nicely done, as it includes a boxed     good idea as to the depth of the color contrast each units paint
+out section that contains a picture for the figure, general        schemes are given.
+background, a standard weapon armament, and the vital unit
+statistics like Movement, General Modifier, Kills, Hero                  In addition to the many pages given to the paint schemes
+ Points, Leadership, Command, and UPV for the figure. This         for each unit, Global Games has provided an eight page
+makes it very easy on the beginning player as he can easily        Painting Guide that teaches general concepts of miniature
+ look up any miniature he has, and find its statistics.            painting. This guide is excellent! It takes you through many
+                                                                   techniques and skill that apply to miniature painting: not just
+                                                                   Planetstorm minis. The skills covered by this guide include:
+                                                                   prepping and priming, base coating, shading, black lining,
+                                                                   washes, drybrushing, and finishing. While reading this
+                                                                   section I learned a lot, and any tabletop gamer - whether they
+                                                                   play Planetstorm, Battletech or other game system, should get
+                                                                   a hold of this section and read it.
+
+                                                                         I'm sure some of you are saying- sure the minis look
+                                                                   cool, and now I know how to paint them, but the important
+                                                                   thing is the game system. For those of you familiar with the
+                                                                   Legions of Steel boxed set, the game system is essentially the
+                                                                   same - with a few enhancements. Below is a short summary
+                                                                   of the essential rules areas covered.
+
+                                                                         Troop Organization: Units Cohesion and Unit
+                                                                   Perimeters are the major concepts coming out of this rules
+                                                                   section. A unit perimeter is an imaginary line surrounding the
+                                                                   unit, and is drawn by 'connecting' the dots of the outermost
+                                                                   figures. Units must maintain cohesion, and may not
+                                                                    intermix. This makes movement of large groups difficult.
+
+                                                                         Movement: figures move at a walk, or run. In addition to
+                                                                    the two basic forms of movement, two new forms have been
+                                                                    added. These are sprinting (which allows figures to move
+                                                                    three times there basic movement) and jumping (which allows
+                                                                    a figure to move over terrain). Normally figures will move
+                                                                    together as a unit. This is called Mass Action Movement.
+                                                                    When moving in this manner, all figures of a unit must select
+                                                                    the same movement option.
+
+The Tech Factory � Issue #11 Page 4                                                                                                   I
+
+
+Legio11s of Stee{- P{anetstorm
+
+     Combat: Once again. the six sided die is used to                           The Tech Factory is now On-line!
+determine the success of attack rolls. Based on a units
+weaponry and other modifiers, a desired target number is                               Check out the Tech Factory Home Page at
+reached. A new concept introduced into this game is the                            http://webusers.anet-stl.com/-gdieck/tfhome.html
+"upgraded" die roll. This allows a unit to successfully hit
+even ifthe target attack number is a 7 or 8. On a roll of a 6,               The web page contains an overview of all the Tech Factory
+the attacker is allowed to roll again, on a 1-3 the result                  issues, as well as sample articles, scenarios, and 'Mechs from
+remains a six, on a 4-5 the result becomes a seven, or a roll of
+a 6, the result becomes an 8. Another difference, is that the                                              each issue.
+rules explicitly state that when rolling Attack Dice, a natural
+roll of I automatically misses and does not score a kill.                       In addition to information on each issue, the web page
+                                                                               contains links to sites dealing with games, and products
+     In addition to the normal direct fire weaponry,
+Planetstorm introduces Indirect Fire. Weapons designated as                                    covered by The Tech Factory.
+IF capable may target areas without having a direct line of
+fire to them. One difference, is the kill number represents the                   Coming Soon -New Unpublished 'Mech Variants.
+chance to hit the target spot or figure. If the target spot is hit
+successfully, then the weapon (typically a grenade) goes off                     Send E-Mail and Comments to Tech Factory Staff at
+normally. If the target spot is missed, then the weapon can                                          gdieck@anet -stl.com
+deviate. Deviation range is based upon the target number and
+can be up to 16 inches of deviation.                                        equals the modified kill number, the figure being attacked is
+                                                                            pinned instead of killed. Pinned figures have many penalties
+      Other new concepts added to combat are pinning, and a                 added to them- including if the figure is moving it must
+ target speed modifier. When the die roll for the attack roll               immediately stop moving. If a unit chooses to move without
+                                                                            spending time next tum to remove the pinned counter the unit
+                                                          The Tech Factory  becomes 'exposed' and is easier to kill.
+
+                                                                                 Command and control: Leadership and Command points
+                                                                            once again define the flow of the game. Once again,
+                                                                            leadership can be used to enhance a specific figures
+                                                                            performance. Command points, on the other hand, are limited
+                                                                            to use on a units initiative.
+
+                                                                                  Vehicles: Vehicles operate different than a typical
+                                                                            Planetstorm unit. Special vehicles called Colossi represent
+                                                                            the ultimate outdoor battle machines. Vehicles have separate
+                                                                            movement rules, as well as a hit location chart. When a kill is
+                                                                            scored against a vehicle, in addition to the kill, a roll is made
+                                                                            on the hit location chart. This will yield results of weapons
+                                                                            systems being destroyed, or pluses added to fire actions, or
+                                                                            loss of movement points. This is important because colossi
+                                                                            have many kills and many weapons. The UNE superfortress
+                                                                            for example has 5 kills, and l 0 weapon systems!
+
+                                                                                  Terrain: As in all tabletop games, terrain has an integral
+                                                                            part in the game play. Different types of terrain have
+                                                                            movement and fire penalties. Light forest for example has an
+                                                                            additional walk cost of I, and a run cost of 1. It has line of
+                                                                            fire modifier of+ I for every two inches fired through. Point
+                                                                            terrain (like trees, or man made short walls} provide defense
+                                                                            as well, usually providing a modifier of+ I. These modifiers
+                                                                            can add up fast, and make quite a huge difference in game
+                                                                            play. Remember that the system is d6 based and a I shift
+                                                                            represents 16% change in the kill number.
+
+                                                                            Issue #11 Page 5                                                   I
+
+
+Review - 13att{etecli Co{{ectab{e Card (jame
+
+BATTLETECH: The Collectable Card Game                               of the frequency of each card, there are 1 rare, 2 vital, 3
+                                                                    uncommon, and 9 common cards per booster and a like mix
+                                                                    in starter decks with a higher ratio of vital cards.
+
+                                                                        The format of this game is to cause the your opponent to
+                                                                    be run out of cards to draw - e.g. the card stack is out of
+                                                                    cards to draw. You construct a deck, (following the rules of
+                                                                    construction) and find an opponent to play. Rules, and a die
+                                                                    come with each starter deck, so you will need to get at least
+                                                                    one starter deck. A couple of booster packs are also
+                                                                    recommended to give you a good mix of cards to build your
+                                                                    first deck with. (Of course, the more cards, the better, but
+                                                                    more on that later).
+
+    As many ofyou may have noticed, there is a new                          This game is set in the BattleTech 3050-3052 time line.
+BattleTech product out; but this one is not manufactured by              (Although we do not know, we can speculate that later
+FASA. You will find this latest release in the Card Collecting           expansions may add later 'Mechs like the Clan second line
+Game (CCG) section ofyour favorite game store. Before you                variants). Include in the game are 'Mechs, personalities,
+skip this particular section, this may be the perfect avenue to          places, and events/missions that BattleTech fans will
+find some new blood for your gaming group. There may be                  recognize. Both the Clan and Innersphere are represented.
+many players who have never heard of BattleTech or never                 When playing, you can play a specific Clan or Innersphere
+tried it, but have tried the card game and like it enough to             House. To this end, there are several 'Mechs and other cards
+become interested in playing the board game to see what it is            available only to certain Clans and/or houses. As well as the
+like. You will most likely spend some time answering                     newer Clan/House specific 'Mechs, the game contains some
+questions about the BattleTech universe; both on what goes               older lnnersphere 'Mechs. However, the recently withdrawn
+on in the BattleTech universe and what some of the items do              'Mechs like the Innersphere Marauder and WarHammer are
+or mean. And who knows, once you give the game a try, you                not represented in the game.
+may become addicted to it as well.
+                                                                    � Issue # 11 � Page 6
+    For those of you that are familiar with CCG's, you can
+skip this paragraph and the next; for those of you who are
+not: read on. CCG's stormed on the market a couple of years
+ago with a little game called "Magic: The Gathering". If you
+have not been in the stone age, you have heard of the game
+and the impact it has had on the gaming world. Magic
+ushered in a ton of new card games; all anxious to ride
+Magic's tailcoats to success. Some have had success (but not
+as successful as Magic), but many have failed. FASA went to
+the top ofthe CCG market and collaborated with Wizard's of
+the Coast (maker of Magic) to produce this game.
+
+    A CCG uses cards the size of poker cards, but that is
+where the similarity ends. A regular poker deck has the same
+52 cards in every pack. In a CCG, the card base is much
+larger (over 200 cards in this set). There can also be
+expansions that add more cards. You can buy starter decks
+(60 cards) or booster packs ( 15 cards). Each card has a
+frequency of appearance assigned to it. In this game, there are
+rares, uncommons, commons, and vital. To give you an idea
+
+                                                 �The Tech Factory
+
+
+Review - 13att[etecfz Co[[ectab[e Card (ja111e
+
+   Each card has artwork depicting the situation, unit or                   retrofitted weapons. Pilots are also included in this category.
+resource. The artwork itself is very good, and it is all                    Many pilots are not named, for example the Veteran
+original. In fact, the artwork is one reason for the success of             Mechwarrior, while others are named and are unique e.g.
+CCG's, as many players attempt to collect the whole set just                Victor Steiner Davion. Pilots usually enhance their 'Mechs'
+for the artwork, but more on that later. Also on each card is               abilities, (combat) but can also work for your unit. Unique
+text to describe what each card does. Moreover, many cards                  individuals can have a big affect on play and also help
+have quotes or sayings on them that add to the humor ofthe                  people not really familiar with the BattleTech universe attach
+game. (My favorite is on Saturation Bombing; "If brute force                names and faces to sides.
+doesn't solve your problem, you're not using enough").
+                                                                               An extremely important sub-category of cards are the
+    'Mechs are rated on construction cost, armor/structure,                 subterfuge cards. As anyone who follows BattleTech history
+attack value, and speed. Notes on the card show if the 'Mech                knows, while house Liao may be one of the weakest of the
+has a any special abilities (AP for anti-personnel, ECM for                 houses, they can accomplish much with trickery. If you wish
+electronics, NARC for missile enhancement, missile value,                   to play the Innersphere against the Clan; these cards must be
+and long range attack). There are also notes ifthe 'Mech has                closely examined as the Innersphere has a much better
+an overheat value and/or an alpha strike value. 'Mechs are                  selection. An examplesof subterfuge cards to consider
+rated as slow, medium, or fast. (Slow is a walk of 4 or slower,             include Ambush or Inside Job. (More on these later). There
+medium is 5-6, fast is 7 and up, and has has a large impact on              are also the commanders of the Great Houses represented.
+the game.                                                                   They are unique (only one card of that name may be in play
+                                                                            at any single time) and most are of the rare category. A
+    Another big category of cards are Command Cards. There                  majority of the current historical personalities are included
+ are several sub-categories of command cards. One category                  for both the Clan and lnnersphere. A couple Mercenaries are
+represents battalion and regimental assets (artillery,                      included, as well. Morgan Kell is an example of a Mercenary
+ airstrikes), another is enhancements (usually added to                     card that is particularly nasty.
+ 'Mechs) that can include extra armor, better targeting, or
+                                                                                The last category of Command cards are the resource type.
+                                                          The Tech Factory  These cards are rated as Vital. These cards are what you use
+                                                                            to build your units with and they come in 5 basic categories;
+                                                                            Assembly, Logistics, Munitions, Politics, and Tactics. There
+                                                                            are a couple specialized resources; (NAIS and Sun Zhang
+                                                                            MechWarrior Academy to mention some) these have some
+                                                                            other effects in the game. Anyone familiar with Magic - The
+                                                                            Gathering can easily think of these cards as 'land'.
+
+                                                                               The last type of card available is the Mission card. As the
+                                                                            name implies, you can use these when your units are attacking
+                                                                            and defending. The use of these cards can help you a lot; if
+                                                                            you know how and when to use them. Use of mission cards is
+                                                                            limited, and is based on a 'Mech forces initiative and the
+                                                                            number of tactics resources in play.
+
+                                                                               Now comes one of the funnest parts of the game; that of
+                                                                            deck construction. In order to do well, your deck will have to
+                                                                            work well as a deck. To that end, you must have an idea of
+                                                                            what you want your deck to accomplish when you put it
+                                                                            together. Usually this entails setting up card combinations.
+                                                                            (When two cards are combined with each other, the strength
+                                                                            of them together has a great affect on play). An example of a
+                                                                            simple card combination is having missile resources available
+                                                                            when you include several 'Mechs that use LRM's as an
+                                                                            armament.
+
+                                                                                Each deck constructed must be 60 cards, this leaves the
+                                                                            players with many decisions to make. The easy stuff is to
+                                                                            have at least 20 resource cards (a couple more would not
+                                                                            hurt, especially ifyou play clan.) In addition to resources, you
+                                                                             will want approximately 15-20 'Mechs. That leaves 20 cards
+                                                                             or so for other items like Mission and Command cards. The
+                                                                             20 cards that you select for resources should be a good mix of
+
+                                                                            Issue #II Page 7                                                  I
+
+
+Review - Batt[etecli Co[[ectah[e Card (]ante
+
+resources. Careful consideration must be given to the                Dragon; good assaults include Crockett, Banshee-5, and
+resources you choose to add to your deck. This is because            Awesome. The last part of the deck is mission and command
+most 'Mechs have two construction costs. A 'Mech can be              cards.
+constructed cheaper if all the proper resources are in play.
+For example, the Hatchetman pictured can be constructed for
+a cost of2- if the player has an assembly resource in play. If
+you do not have the correct resources, 'Mechs may be
+constructed for a more expensive rate. In our example of the
+Hatchetman, if an assembly resource is not in play, then an
+addition cost of 1 is required to construct the 'Mech. Also
+remember that Command subterfuge cards can be very
+powerful, but they become very expensive if you don't have a
+politics resource in play. When building your deck, the only
+resource card you may want to avoid would be a munitions
+resource. This resource is only required if you have 'Mechs
+that use LRMs.
+
+  You will want a good mix of 'Mechs, but one overall                       Before completing this section, I have to introduce you to
+priority mu~t be given to speed. Unless guarding a specific             the concept of card management and gaining a card
+place (usually your stockpile/draw pile), a 'Mech can only              advantage over your opponent. This aspect of the game will
+block another 'Mech if it is the same speed or slower. One of           have to be better mastered by the Innersphere commander to
+the early favorite decks are Clan decks that use a lot of               help offset the Clan 'Mech superiority advantage. Since the
+Dragonfly or Fenris 'Mechs. They are all fast and have decent           objective of the game is to run the other person out of cards
+attack values. To these, you want some really good medium               and the only way to do that is to get some type of damage
+speed 'Mechs. (The Ryoken and especially the expensive, but             against the stockpile, your priority must be to try and choose
+good Mad Cats are good examples). Last, but not least, a                cards that will help you gain card advantages. If you have to
+couple assault 'Mechs should round out your                             use three cards to get rid of one opponent card, you have
+mix. (A Masakari for example). One assault 'Mech attacking              placed yourself at a card disadvantage. If you use one card to
+could cause your opponent to sacrifice smaller 'Mechs to stop           get rid of several opponent cards, you have gained a card
+you from doing damage to the stockpile. Good Innersphere                advantage. If you gain enough card advantages over your
+'Mech examples might be a Cicada (Marik version),                       opponent you will win the game.
+Woltbound, and Jenner; medium speed examples are Grand
+                                                                             The best way to get rid of opponent cards is to attack the
+                                                  The TechFi:Jctory     stockpile with a 'Mech every tum. You are not using cards
+                                                                        and the opponent is losing cards every tum. However, the
+                                                                        opponent usually has 'Mechs to block and many people will
+                                                                        assign 'Mechs (usually a slow big one) to guard the stockpile.
+                                                                        There are other, indirect, ways to attack the stockpile, these
+                                                                        are aircraft, artillery, and LRM's. Saturation Bombing is very
+                                                                        ugly, especially as a late game card. Another popular deck is
+                                                                        the Clan LRM deck. Several Clan 'Mechs have a good LRM
+                                                                         ratings and combined with the munitions resource card, this
+                                                                         can be brutal. Even if you block the 'Mech attacking your
+                                                                         stockpile, the 'Mech can still shoot at your stockpile with
+                                                                         LRM's while fighting your blockers. Another way to attack
+                                                                         the stockpile is to set up some way, by use of mission or
+
+                                                                     Issue #11 Page 8
+
+
+'Review - Batt[etecfi Co[[ectah[e Card (jame
+
+subterfuge cards, to remove the blockers or make one of your           Now that we have given you some card tips, there are a
+'Mechs unblockable.                                                few more pointers. These involve card resources. Because
+                                                                   there are so many cards and multiple copies of some cards are
+    This is where several of the subterfuge cards come into        desirable, it is hard to buy a bunch of cards and get exactly
+play. The card "Inside Job" is a card that you should have         what you want. This is where other players come in. If you
+several of in your deck. It allows a single attacking 'Mech to     have someone that likes to play a particular house and you
+be unblockable for a tum. Send a big assault over with this        have a card specific to that house, then you can do some
+and pound away. Pilots are a good help here as are some            trading with that person.
+enhancements; anything to pump up the attack value your
+unblocked 'Mech is good. When the 'Mech is unblockable, it             There are also collectors who just want to collect an entire
+is a good time to overheat for extra damage. I have seen a         set, and are willing to trade good play cards for that rare card
+Clan 'Mech attack a stockpile for over 20 damage (cards) in        that they may be missing. It should be noted that the in
+one attack. The subterfuge card "Holographic Decoy" is more        general, rare cards are better play cards, although this is not
+expensive, but can tap defending 'Mechs at the right time.         always true as some of the best play cards are commons. The
+This is important because Tapped 'Mechs can't defend. A            unique personalities which often add so much to the game are
+player may build up enough resources on the Holographic            all rare cards . As of this time, for deck construction, there are
+Decoy to tap all of an opponents 'Mechs, an allow your             no rules except two; a deck may contain no more than 60
+entire force to attack the stockpile.                              cards and you can only have one of each unique card in play
+                                                                   at a time. All ofthe named leaders are unique, so you are not
+    Other cards that can help you are mission cards. These         going to want a bunch of them in your deck.
+don't count against your deployment limit and are usually
+free as they don't cost any resources to bring them into play.         If it sounds like there is a lot to the game; there is. The
+What your initiative is will tell you how many mission cards       rules will help you. A basic set of rules is included and is 2
+you can play and more important; who goes first when               pages. (Smaller than regular paper). The advance rules has
+allocating missions and who assigns damage first. The              excellent examples of play and pictures too.
+Tactics resource generates initiative, and any 'Mech that
+jumps can generate extra for their side - at the cost of some of       We would be remiss in our duties if we did not point out at
+the 'Mechs attack ability. Mechwarrior Pilot cards will often      least a couple flaws. The first is inconsistent ratings for
+give you extra initiative. As with the game, if you get            structure on a couple omni 'Mechs. (Koshi). The second is
+initiative in the battles, it can and will make a big difference.  some of the combat ratings and missile ratings for 'Mechs do
+Good mission cards include; Feint (which allows you to take        not seem right. Not an oversight I am sure, but none of the
+or give no damage), Move to Partial Cover, Lured into Bog,         original 'Mechs are included in the game. A shame to miss
+ Rapid Cool-down, Heavy Fog, and Studied Move.                     the Locust, the 55 toners, Archer, War Hammer, Marauder,
+                                                                   and Battlemaster. The Innersphere could use them.
+
+                                                                       The game as released is a duel game, only allowing play
+                                                                   against one other person. Below is a short set ofmultiplayer
+                                                                   rules that allow you to play with a group of friends.
+
+                                                                      To play a multiplayer game, everyone sits in a circle, with
+                                                                   play advancing to the left. The first person to play still only
+                                                                   gets one draw and one deployment on the first tum. Players
+                                                                   may only attack the opponent to the left, and have their units
+                                                                   defend from the opponent on the right. Artillery (Arrow-IV,
+                                                                   Long Tom) can attack targets to either side. (The left or the
+                                                                   right) Aircraft may attack anywhere. The last person left
+                                                                   wins!! (Note these games can take awhile and there is a
+                                                                   difference for deck construction for singles and multiplayer,
+                                                                   but we will let you figure that out).
+
+The .Tech Factory Issue # 11 Page 9
+
+
+The Tech :factory - 'Unc{e ..Jt{vins' 13ody Shoy
+
+By Jay Clendenny                                                   So what does all this have to do with 'Mech design and a
+                                                                   tactical game? A good Omni Mech is very difficult to design.
+           This issue, we look at the implications of Omni         It must be very versatile to accept different weapon to
+'Mech's in design, construction, and campaigns.                    accomplish. Basic mission profiles (with some variations) are
+                                                                   long range support (LRM's, PPC's), Assault (heavy
+           Until recently, Omni 's have been the sole property     firepower), and Recon (electronics and mobility).pods to
+of the Clan's and has been exposed as one ofthe big reasons        adapt itself to the variety of missions it may be asked
+of the early Clan success. While not largely evident on a
+tactical scale, (the 'Mechs alrea~y are in the version for that
+scenario), if we back up and look at it on a strategic scale, the
+implications of only 12 'Mech frames to supply parts for and
+the ability to 'customize' each 'Mech to fit the expected
+tactical situation for a given battle is huge and one of the
+biggest reasons that Omni 'Mechs should exist.
+
+           Imagine a 'Mech that can be "customized" for a
+mission parameter or to meet certain environmental
+requirements. After finishing this mission, a follow on
+mission has a different set of requirements. Techs can switch
+out different modules to meet these requirements. Techs can
+also repair battle damage quickly by switching out damaged
+modules and putting in new ones.
+
+VULTURE-A                                                                                   VULTURE-B
+
+                                                                              Some additional factors might be terrain (city for
+                                                                   short range weapons, open spaces for long range weapons),
+                                                                   climate (cooler weapons for hot places, a hotter weapons
+                                                                   suite for cold climates), and the resupply situation (if it is
+                                                                   poor, you can load up on energy weapons). Also important is
+                                                                   what the rest of the lance has. You can configure for the can
+                                                                   opener (PPC, AC20, Gauss) and sandpaper (LBX, SRM)
+                                                                   approach for your lance.
+
+                                                                              As you can see, there are many variables. An Omni
+                                                                   'Mech is not going to be the best at any one thing; specialized
+                                                                   'Mechs are generally going to be better. By definition, an
+                                                                   Omni is a jack of all trades, able to do well in many different
+                                                                   roles. The more mission profiles that an Omni can do, the
+                                                                   better it is, because it is more flexible.
+
+           The Tech Factory Issue #II Page 10 �
+
+
+                                                                                                                                                            -
+
+The Tech factory - 'Ultc{e Jl{vins' 'Body Sfioy
+
+           To start an Omni 'Mech, you must construct the base      heat sinks are in the base unit. Try to pick weapons suites for
+frame. The frame can't be at the extremes of speed (too fast-       the different roles you see the 'Mech serving in. An LRM
+not enough weapons, too slow - not suited for many                  version is good along with a heavy energy weapon version.
+missions). Average speed or better for the weight size is           Depending on the size of the unit, you will want to do
+recommended. A bit faster speed has the added advantage of          recon/electronic versions, heavy (AC-20/Gauss) assault
+                                                                    versions. You will have to consider where to put your
+                                                                    firepower on each version and make all of them compatible
+                                                                    with each other. I like large or long range weapons in the
+                                                                    arms and short range stuff in the torso (the better to punch
+                                                                    you}. Ammo should be in the arms. Always try to find
+                                                                    something to put in the two open center torso slots to help
+                                                                    with center torso crits. Remember, the more stuff in your
+                                                                    torso means a better chance to avoid an engine crit. One or
+                                                                    two that can jump are always handy.
+
+                                                                               For the Innersphere, now that C3 is more available;
+                                                                    you may consider putting C3 slaves in most versions; maybe
+                                                                    making a C3 master available as a larger variant. The Clan
+                                                                    should also make one or two versions with the targeting
+                                                                    computer. It is too good to pass up.
+
+                                                                               When you are done, you should be able to perform
+                                                                    just about any type of mission with the correct variant. Good
+                                                                    luck and keep them guessing as to which version showed up.
+
+                        VULTURE-C
+
+sticking more heat sinks in the engine, freeing needed crit
+slots. Using an XL engine is just about going to be automatic,
+so max weight (and flexibility) can be saved for the pods.
+Max or near max (a Tech Factory standard) armor is a must.
+Difficult decisions must be made when it comes to Endo and
+Ferro. You are always better off with Endo and should
+probably include it in almost any Innersphere Omni design.
+Adding Ferro is a different story as it does not save much
+weight and combined with Endo, brings your available crit
+slots down to a very few, making it hard to fit pods. Clan
+Omni design is different here as Endo is about automatic and
+only on the largest designs, would you have any hesitation
+about Ferro.
+
+           When you get done with the base unit; (both Clan         VULTURE-D
+and Innersphere will be close in weight available; it will be in
+space available and reduced weapons weight that the Clan
+will get a distinct advantage), it is time to start designing your
+pods. Look at your space and weight available and how many
+
+The Tech Factory Issue #II Page 11                                                                                                                             I
+
+
+20-648 DMQ..lK Daimyo  20-652 KRAKEN
+
+                                                       Je/IJI1 - ---
+
+20�668 DRT-35 Dart     20�797 WR�DG-02FC
+                               'Wa'rdog
+
+                                                                                                                      20-676 PIRANHA
+
+     Rat Partna is pleased to sHowcase the work oth.ob~rt� Kyde. Robert, a long-time devotee of the
+   Silttlet~c ~riepce, bas ftil'fen his hoJiu.4P*~hf! neJii level by coming on-board at Partha to create
+
+��� � \he �ftierldg ili8Chines �ofdestruction ~~� 9~ iuto battle. His hobbies include designing
+
+              .-edllb~4<:ulJpting,-tRechs and jumping mec~ p and down, .iat-~ on infantry units.
+                                                                      ,,r,.�
+
+                                                                                                                                                                                                      CORPORATION
+
+
+          Tfie Tecfi :factory - New Batt[emecfzs
+
+Type: Inner Sphere - 3058            Tons     Type: Inner Sphere 3058           Tons        Type: Inner Sphere 3058            Tons
+Name: Aurora~ Primary                         Name: Aurora- A                               Name: Aurora � B
+
+Tonnage:  35 Tons                    35       Tonnage:       35 Tons            35          Tonnage:       35 Tons             35
+
+Internal Structure: Endo Steel 1.75           Internal Structure: Endo Steel 1.75           Internal Structure: Endo Steel L75
+
+Engine:   250XL                      6.25     Engine:   250XL                   6.25        Engine:        250 XL              6.25
+
+Walking MP's:              7                  Walking MP's:            7                    Walking MP's:            7
+
+. Running MP's:            11                 Running MP's:            II                   Running MP's:            11
+
+Jumping MP's:              0                  Jumping MP's:            0                    Jumping MP's:            7
+
+Total Heat Sinks:          10 [20]            Total Heat Sinks:        10 [20]              Total Heat Sinks:        tO [20]"
+
+Cockpit:                             3        Cockpit:                          3           Cockpit:                           3
+
+Gyro:                                3        Gyro:                             3           Gyro: �                            3
+
+Armor Factor: 112 7                           Armor Factor: 112 7                           Armor Factor: 112 .. 7
+
+                 Internal  Annor                             Internal  Annor                             I~          Armor
+                                                                                                        -~           V.t..
+                 Sttuclllrc Value �.                         Structure Value
+                                                                                                        :3 �         9
+Head:            3         9                  Head:          3         9                    Head:
+
+Center Torso: II           16/5               Centet; Torso: II        1615                 Ceri.ter Torso: 11       16/5
+
+Rt./Lt. Torso: 8           11/5               Rt./Lt. Torso: 8         11/5                 Rt./Lt. Torso: ~         l J/5
+
+Rt./Lt. Arm: 6             11                 Rt./Lt. Arm: 6           II                   .. RtJLt. Arm: 6         11
+
+Rt./Lt. Leg: 8             14                 Rt./Lt. Leg: 8           14                   Rt,ILt. Leg: 8           t4 �
+
+Weapons and Ammo:                             Weapons and Ammo:                             Weapons and Ammo:
+
+Type             Loc       Critical           Type           Loc Critical                   Type        .Loc Critical
+                                                                                            T,S.M.
+T.S.M.           LT/RT     6         0        T.S.M.         LT/RT 6            0                          LTIRT 6             0
+
+ERPPC            RT        3         7        Large Laser LT           2        5           Hatchet     . RA � 3               3"
+
+Medium Laser LT            1         1        Large Laser RT 2                  5           Medium User LA .. �{               l
+
+Medium Laser LT            1         1        Medium Laser LT          I        I           Medium Laser LT          1�        l
+
+Medium Laser LT            1         . l      Medium Laser CT          I        I           Medium Laser LT          1         l
+
+Medium Laser � LT �        1 .t               Medium Laser CT          I        I           Medium Laser RT l �                L
+
+Medium Laser CT.           J         l        Medium Laser H           I        I           Medium Laser RT          i         l
+
+Medium Laser CT            1         1                                                      Small Laser LT           1         0.5
+
+Medium Laser H             1         I                                                      Small Laser CT           l         0.5 .
+
+          ...                                                                               Smatl Laser RT 1                   0.5
+
+             r :� :                                                                         Medium Laser H           1         l
+
+DESCRIPTION:                                  DESCRIPTION: (continued)                      Jul)lp Jet     CT . .. 1           0.5
+
+The Aurora series ofOmni-Mech's is an                 Accordingly, only endo steel was      Jump Jets ' � LT         3         LS
+                                              used for weight savings. Some other
+attempt to provide a much better platform     unorthodox designs were also                  Jump Jets          RT    3         1.5
+                                              incorporated; that of triple-strength
+for Omni design than what was previously      myomers being the prime example, but the
+                                              model also has the capacity for a C3
+available in the Inner Sphere. Considering    computer slave unit to be incorporated into
+                                              the head of the 'Mech (replacing the
+the OmniMechs that were available in the      Medium laser)                                 DESCRIPTION: (continued)
+
+light class, some purchasers may not                  The primary version of the Aurora is  cooler, and the 'Mech's high speed was
+                                              equally adept at the range game or up         considered fast enough to make t~Pfot the
+consider this to be a bold statement. The     close in your face combat - where with all
+                                              the extra weapons, triple strength is a       shorterrange) Triple strength is also
+Aurora took some steps in basic               factor.
+                                                                                            viable for this 'mecb to use..
+fundamental 'Mech construction to help               The "A" version exchanges long
+                                              range for a heavier medium range punch,       The ''B'' version prOVides Sotne suffiqse
+facilitate its good design. Double heatsinks  using some older technology. (The older
+                                              technology was chosen because it operates     for a 'mech that most peopt~ knOw does
+are a must in any advanced design. A
+                                                                                            Ttot nofDU!.lly jump. In this version,jump
+peculiarity ofthe Aurora is its engine-
+                                                                                            jets are fidded along With a hatchet, This
+which was intentionally enlarged beyond                                                     design: is intendec;l for city�work or bth~r
+
+normal specifications for the 35 ton 'Mech                                                  built up are:as. lttakes a skilled pilotto get
+
+frame to create additional room for an��                                                    the 'Mech hot enough to effectively use
+
+extra heatsink. This becomes important,                                                     the triple strength. but when erformed
+
+as critical slot management is crucial to                                                   properly, the hatchet becomes very deadly.
+
+any good OmniMech design.                  ,
+
+                                              �� The tech Factory Issue #II Page 13                                                         I
+
+
+             Tlie Tech :facto-ry - :New Batt{emeclis
+
+   Type: CLAN                                                                             Type: CLAN                                   Type: CLAN
+                                                                                          Name: Barracuda - A                          Name: Barracuda- B
+   Name: Barracuda Primary                                      Tons                                                         Tons                                            Tons
+                                          ..
+
+   Tonnage:    35 Tons                                          35                        Tonnage:       35 Tons             35        Tonnage:    35 Tons                   35
+
+   Internal Structure: Endo Steel 1.75                                                    Internal Structure: Endo Steel 1.75          Internal Structure: Endo Steel 1.75
+
+   Engine:     . 24SXL                                          6                         Engine:        245XL               6         Engine:     245XL                     6
+
+   Walking MP's:                                 7-                                       Walking MP's:            7                   Walking MP's:             7
+
+   Running MP's:                                 ll                                       Running MP's:            II                  Running MP's:             11
+
+   Jumping MP's:                                 0                                        Jumping MP's:            7                   Jumping MP's:             0
+
+   Total Heat Sinks:   �.                        11 [22]                                  Total Heat Sinks:        10 [20]             Total Heat Sinks: .       12 [24]
+                                                          �3 ,.
+   Cockpit:                                                                               Cockpit:                           3         Cockpit:                              3
+                                                       a
+   Gyro:                                                                                  Gyro:                              3         Gyro:                                 3
+                                                 6,0. l'otrc> Fibrous
+   Armor Factor~ liS                                                                      Armor Factor: 115        6.0 Ferro Fibrous   Armor Factor: 115         6. 0 Form Fibrous
+
+               l"lornal                          AQDOr                                                   Internal  Armor                              Internal   Annor
+                                                 V~iuc
+               Stn~tture                                                                                 Structure Value                              Structure Value
+
+     Bead: �-=�� �' 3                            �9                                       Head:          3         9                   Head:          3          9
+     Center Torso: ll
+     Rt./Lt. Torso- 8                             1115                                    Center Torso: 11         17/5                Center Torso: 11          17/5
+     RtJLt. Ann: 6
+     �~tJL~. Leg: 8                               11/5                                    Rt./Lt. Torso: 8         11/5                Rt./Lt. Torso: 8          1l/5
+                                                  ll
+         .�. �: " .,.                                                                     Rt./Lt. Arm: 6           II                  Rt./Lt. Ann: 6            11
+   Weapons and Ammo:                              15
+                                                                                          Rt./Lt. Leg: 8           15                  Rt./Lt. Leg: 8            15
+   Type .., . Loc                                           -.
+
+   Large Pulse Lsr RT                                                                ., Weapons and Ammo:
+
+   Large Pulse Lsr LT                            Critical                                . Type          Loc       Critical            Weapons and Ammo:
+   ER Small Laser H
+   ER Small Laser LT                             2              6                         Med. Pulse Lsr LT        I         2         Type           Loc        Critical
+
+   ER Slliall Laser LT                           2              6                         Med. Pulse Lsr LT        1         2         ERPPC          CT         2           6
+
+   ER $mall Laser RT                             1              0.5                       Med. Pulse Lsr RT        1         2         Streak SRM-4 LT           1           2
+
+             :..::;:; '� "=t��:                  .1 . 0.5                                 Med. Pulse Lsr RT        1         2         Streak SRM-4 LT           1           2�
+         ' .:..:: ,,
+                                                 1              0.5                       Streak SRM-4 CT          1         2         Streak SRM-4 RT           I           2
+
+                                                 1 ., OS .                                AmmoSRM-4 H              1         1         AmmoSR.M. -4 H            1           I
+
+                                                         '.                               Jump Jets      LT        3         1.5
+
+                                                     '                          :::  ... Jump Jets       RT        3         1.5                         ......
+
+          :.- -;~ '�'                                           .�: .. ...~:::            Jump Jet       CT        1         0.5
+
+                                                                                     ,.�
+
+                                             ,.                                           DESCRIPTION: (continued) DESCRIPTION: (continued)
+
+   DESCRIPTION:
+
+                                                     .,
+
+   Th~ Clan invasion ofthe Inner Sphere                                                   'Mechwarrior must keep an eye on the heat    'Mech can take advantage of a poor �
+                                                                                          gauge.
+   exposed the weaknesses ofthe first series .                                                                                         maneuver on the part of an enemy target.
+                                                                                                    The primary version has two large
+   of Clan Light Omni 'Mechs. Specifically                                                pulse lasers as its' primary armament and             The Barracuda "B" version
+                                                                                          boasts a battery of 4 ER small lasers for
+   the existing Clan Light Otnnfs either had                                              close range work. The Barracudas high        specializes in long range sniping...General
+                                                                                          speed should keep the range to the liking
+   too much speed and not enough weapons,                                                 'Mech pilot.                                 battlefield tactics for a 'Mechwarror
+
+   were too slow, or had pO(w annor. A rrew                                                         The "A" version exchanges ranged   fighting in an honorable dual would be to
+                                                                                          weapons for jump jets to improve it's
+   design was made in an attempt to remtidy                                               mobility. An array of 4 medium pulse         engage the enemy at long range, using
+                                                                                          lasers generate the majority of the
+   some of these problems. Max:iintun amwr                                                firepower with a Streak SRM-4 and an ER      speed and maneuverability to keep the
+                                                                                          small laser rounding out the weaponry.
+   was selected for the structure anda high                                               The increased mobility of this design        range open. Only when an opponent is
+   speed was selected, butenough rooin w~s                                                makes it so this
+                                                                                                                                       softened up enough, can the 'Mech dose
+
+   left for several effective weapons                                                .,                                                and unload a heavy volley of SRM's to
+
+   packages. Both Endo St�l and Ferro .                                                                                                finish the target off. While there is only l
+
+   Fibrous annor were used to maximize                                                                                                 ton of ammunition for the SRM, the streak
+
+   we~ght savings. Even with all these. .                                                                                              fire control will ensure that they wiH_all be
+
+   changes and updates, the Barracuda still �                                                                                          effective.                       � �
+   ran on the hot side~' and its'
+
+I                                                                                         � The TechFactory � � Issue #II Page 14
+
+
+           The Tech :factory - :New Batt{emechs
+
+Type:3058                           Tons    Type: 3058                         Tons      type:3058                                      Tons
+Name: CYCLONE Primary                       Name: CYCLONE-A                              Name: CYCLONE�B
+
+Tonnage:       75 Tons              75      Tonnage:  75 Tons                  75        Tonnage:         75 Tons                       75
+                                                                               3.75
+Internal Structure: Endo Steel      3~75    Internal Structure: Endo Steel     19.25     Internal Structure: Endo Steel                 3.75
+                                                                                                                                        19.25
+Engine:        375XL                19.25   Engine:        375 XL              3         Engine:          375XL
+                                                                               4                                                        3
+Walking MP's:             5             �-  Walking MP's:            5                   Walking MP's:               �5                 4
+
+Running MP's:             8         3       Running MP's:            8                     Running MP's:             8
+                                    4                                                      Jumping MP's: ..
+Jumping MP's:             5                 Jumping MP's:            0                                               Q
+                                                                                         Total Heat Sinks:
+Total Heat Sinks:         16 [32]           Total Heat Sinks:        15 (30]                                         15 [30]
+
+Cockpit:                                    Cockpit:                                     Cockpit:
+
+Gyro:                                       Gyro:                                        Gyro:
+
+Armor Factor:  224        14                Armor Factor: 224 14                         Armor Factor: � 224         14 -'
+
+               Internal   Armor                            Internal  Annor                                Internal   Amicir
+               Sttucture  Value
+                                                           Structure Voluc                                St~tUI:e   Value �
+
+Head:          3          9                 Head:          3         9                   Head:            3          9
+
+Center Torso: 23          37/8              Center Torso: 23         37/8                Center Torso: 23            3'7/8
+
+Rt./Lt. Torso: 16         2517              Rt./Lt. :rorso: 16       2517                :Rt./U. torso: 16 _. 2517
+
+Rt./Lt. Arm: 12           22                Rt./Lt. Arm: 12          22                  Rt.!Lt. Arm: . 12 . 22
+
+, Rt./Lt. Leg: 16 . 31                      Rt./Lt. Leg: 16          31                  'Rt�lLF j._eg:   �16 ~ii~f-.:. \~l-  .
+
+                                                                                                            . . :.::.            :.��t
+
+Weapons and Ammo:                           Weapons and Ammo:                            Weapons and Ammo:
+
+Type           Loc        Critical          Type           Loc       Critical            Type             Loc        Critical
+
+ERPPC          RA         3         6       Gauss Rifle LT           7         15        LRM 15           LT         3                  7
+
+ERPPC          LA         3         6       Gauss Ammo RL            I         1         LRM 15           RT.'       3                  1
+
+Medium Laser LT           1         1       Gauss Ammo LL            1         1         ER LMge Laser CT            2                  .5
+
+Medium Laser LT           1         1       Medium Laser RT          1         I         Medium Laser LT             l                  1
+
+Medium Laser RT           1         1       Medium Laser RT          1         1         Medium Laser RT             1                  l
+
+Medium Laser RT           1         1       Medium Laser RT          1         1         Medium Laser H              l                  1
+
+Medium Laser CT           1         1       Medium Laser RT          1         1         AmmoLRM-15 LL               �� 1
+
+Medium Laser HT           1         1       Medium Laser RT          1         1         Ammo LRM-15 LL              l                  1
+
+Jump Jets      LL         2         2       Medium Laser RT          I         1         Ammo LRM-15 RL              1                  I
+
+Jump Jets          RL     2         2       Medium Laser CT          1         1         Ammo LRM-15 RL              1                  1
+
+Jump Jet       CT         1         t       Medium Laser CT          1         1
+
+                                            Medium Laser H           I         1
+
+DESCRIPTION:                                DESCRIPTION: (continued)                     DESCRIPTION: (continued)
+
+      After the initial run of new heavy    inclusion of endo steel meant less room for  lasers round out the short range weapons.
+Omni-Mechs, some redesign and               larger weapons systems, but created
+rethinking of strategy was required.� Lack  weight availabity for other items, and is         . The "A" version f~tttre& a heavy
+of mobility, armor and a less than full     generally considered to be a must on any
+integration of new construction techniques  modem 'Mech design.                          hitting gauss rifle and a battery of nine
+
+was cited as problems for failures of past      As in the Aurora, care was taken to      medium lasers. This version is used when
+                                            make the Clyclone computer friendly. In
+designs.                                    an attempt to take advantage ofthe newest    fighting is expected to be in tight quarters.
+           The Cyclone attempts to address  and most fierce weapon system in the inner
+                                            sphere, special modular designed control     A sub-option allows fot tbe replacement of
+some of these problems. The 'Mech carries   circuitry easily allow replacing the
+near maximum annor for its' seventy five    medium laser in the head with a C3           five .righttorso medium lasers with.a C3
+ton frame, and provides as much mobility    Computer Slave unit.
+as can be expected in its' weight class.                                                 maSter.cotriputer... �. ..                            �k�
+Any further speed increases would               The primary version has two ER PPCs
+signficantly decrease the weapons weight    for ranged combat and jump jets for                 Tht? "B" ve~ion is designed for fire
+capacity, and make the design less �        increased maneuverability. Six medium
+effective than most medium 'Mechs. The                                                   suppof( nom. t&nge. With two LRM~--15's
+
+                                                                                         and a ER large laser, this unit can dish out
+
+                                                                                         the~age in support of al~t;e.Three
+
+                                                                                         medium lasers round out the dose~ in
+
+                                                                                         weapons, shoi.dd an enediy close the range
+
+                                                                                         to the ..'Mech.
+
+                                            The Tech Factory- Issue #II Page 15                                                                     I
+
+
+\~ds                          Wlzard!i of the [oa!it� [u!itomer
+ ~' 1- 1 H l ( 1> '\"" 1 �
+                              60-card !itarter deck!i: $8.95
+      ~                       15-card boo!iter pack!i: $2.95
+   � � � ~ � � � � ��������
+                             BaHieTech, MechWarrior, and 'Mach are registered trademarks of FASA Corporation. The laHieTech universe is owned by FASA Corporation and used under license.
+                                               WIZARDS OF THE CoAST is a registered trademark of Wizards of the Coost, Inc. lllus. by Dermot Power. �1996 Wizards of the Coast, Inc.
+
+
+Tfze Tecfz :factory
+
+                                                  GTR-42 GATOR
+
+Editors Note: The Gator pictured above represents the GTR-42 GATOR- A 'Mech Published in The Tech Factory #6
+
+The Tech F~ctory Issue #11 Page 17                                                                            I
+
+
+'lhe 'lech :factory #11 - 'Batt{e~Mech Sheet
+
+                           11  5                                                          TYPE: CLAN 3058
+                                                        5 Armor Pis: 116 NAME: BARRACUDA Primary
+
+                                                                            BPV:6S TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 7
+                                                                                                      RUNNING: ll
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               LARGE PULSE LASER RT
+
+                                                                                               LARGE PULSE LASER LT
+
+                                                                                               ER SMALL LASER      RT
+
+                                                                                               ER SMALL LASER      LT
+
+                                                                                               ER SMALL LASER      LT
+
+                                                                                               ER SMALL LASER      H
+
+                                                                                               AMMO:
+
+                                  GUNNERY:              PILOTING:
+
+HITS TAKEN: (Consciousness Number): lst (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFfARM                                                 RIGHfARM                           OOOOOOOOOOooUBLE
+                                                           I. Shoulder                         0
+    I. Shoulder            CRITICAL HIT TABLE              2. Upper Arm Ac1uator                                   11(22)
+    2. Upper Arm Ac1uator                               1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                 HEAD               4. Hand Actuator                           HEAT SCALE
+    4. Hand Actuator                   I. Life Support     5. Reroll
+   5. Reroll                           2. Sensms           6. Rero/l
+   6. Reroll                           3. Cockpit
+                                       4. ERSmall          I. Reroll
+    I. Reroll                          5. SensoiS          2. Endo Steel
+   2. EndoSteel                        6. Life Support   23. Endo Steel
+2 3. EndoSteel                                             4. Endo Steel
+   4. Ferro-Fibrous                                        5. Ferro-Fibrous
+    5. Ferro-Fibrous                                       6. Ferro-Fibrous
+    6. Ferro-Fibrous
+
+    LEFfTORSO                   CENTER TORSO               RIGHfTORSO
+   I. XLEngine                  1. Engine                  I. XLEngine
+   2. XLEngine                  2. Engine                  2. XL Engine
+1 3. Large Pulse Laser       1 3. Engine                   3. Large Pulse Laser
+   4. Large Pulse Laser         4. Gyro                 14. Large Pulse Laser
+   5. ER Small Laser            5. Gyro                    5. ER Small Laser
+   6. ER Small Laser            6. Gyro                    6. Heat Sink
+
+   1. Reroll                    1. Gyro                    1. Heat Sink
+   2. Reroll                    2. Engine                  2. Reroll
+2 3. Reroll                  23. Engine                 23. Reroll
+   4. Reroll                    4. Engine                  4. Rero/l
+   5. Reroll                    5. Heat Sink               5. Reroll
+   6. Reroll                    6. Heat Sink               6. Reroll
+
+    LEFfLEG                Engine Hits 000                 RIGHfLEG
+    I. Hip                 Gyro Hits 0 0                   I. Hip
+    2. Upper Leg Actuator  Sensors Hits 00                 2. Upper Leg Actuator
+    3. Lower Leg Actuator                                  3. Lower Leg Actuator
+    4. Foot Actuator                                       4. Foot Actuator
+   5. Endo Steel                                           5. Endo Steel
+   6. Ferro-Fibrous                                        6. Ferro-Fibrous
+
+
+The Tech :factory #11 - Batt{e:.Mech Sfze~t
+
+                                                                                               TYPE: CLAN 3058
+                                                               Armor Pts: 116 NAME: BARRACUDA A
+                                                            5
+
+                                                                          BPV:?3 TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 7
+                                                                                                      RUNNING: 11
+
+                                                                                                       JUMPING: 7
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               MEDIUM PULSE LASER RT
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER LT
+
+                                                                                               MEDIUM PULSE LASER LT
+
+                                                                                               ER SMALL LASER      LT
+
+                                                                                               SRM 4 STREAK        CT
+
+                                                                                               AMMO:
+
+                                                                                               SRM 4 Streak (25)   H
+
+                           GUNNERY:                            PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                   RIGIIT ARM                     OOOOOOOOOOooUBLE
+                                                               1. Shoulder
+    1. Shoulder                         HEAD                   2. Upper Arm Actuator                                            10(20)
+    2. Upper Arm Actuator              1. Life Support
+                                       2. Sensms            1 3. Lower Arm Actuator                 HEAT SCALE
+1 3. Lower Arm Actuator                3. Cockpit                                              �:: ::::m~~lll!!::::::::;::::::;:::::m::::HiJ::]::r:;::t;:mm
+                                       4. Ammo SRM4 Streak     4. Hand Actuator                29
+    4. Hand Actuator                  5. Sensms                5. Reroll                       :m~: :::~Bmm;~mnB:mtis!ii:;:
+    5. Reroll                          6. Life Support         6. Reroll
+    6. Reroll                                                                                  27
+                                        CENTER TORSO           l. Reroll
+    1. Reroll                          1. Engine               2. EndoSteel                    a.r . : .ii&J:I::~:!Im::::::::::~;;:;::II::
+    2. EndoSteel                        2. Engine           23. EndoSteel
+2 3. EndoSteel                                                 4. EndoSteel                    25 -5 Movement Points
+    4. Ferro-Fibrous             1 3. Engine                   5. Ferro-Fibrous
+    5. Ferro-Fibrous                4.- Gyro                   6. Fe"o-Fibrous                 st ::wt-.:m-.::t::::::mw::;:m:;;::r::m:r
+    6. Ferro-Fibrous
+                                        5. Gyro                 RIGIIT TORSO                   23 AIIDDo Explosion, avoid on 6+
+    LEFT TORSO                          6. Gyro                 1. XLEngine
+    l. XLEngine                                                 2. XL Engine                   mt ::-.JEluu::;:;;::M:::::::::::::::::::t
+    2. XL Engine                       1. Gyro                  3. Medium Pulse Laser
+                                        2. Engine                                               I
+1 3. Medium Pulse Laser              23. Engine             14. Medium Pulse Laser
+                                       4. Engine                                               .IU 1~!MIII\ilii!m:::::::;:::ffi!!lii!llli!!!i::l:\!\::
+    4. Medium Pulse Laser               5. SRM4Streak           5. Heat Sink
+    5. ER Small Laser                   6. Jump Jet             6. Heat Sink                   1:~r ;:iiiiiiliii~:::ii:;iim::!!:
+    6. Jump Jet
+                              Engine Hits 000                   1. Jump Jet                     7 +3 Modifier to Fire
+    1. Jump Jet               Gyro Hits 0 0                     2. Jump Jet
+    2. Jump Jet                Sensors Hits 00               23. Jump Jet                      --~~t mr::m:::::;:::::::mmm~::r.:~;;:;;::~mm::;;::::::;::::rn:r~t
+ 2 3. Reroll                                                   4. Reroll
+    4. Reroll                                                  5. Reroll                        5 -3 M>vernent Points
+    5. Reroll                                                   6. Reroll
+    6. Reroll                                                                                  �111 Iiiliil.llllti!Ji.i!:M:@HMMf.
+                                                                RIGIITLEG
+     LEFT LEG                                                   1. Hip                         13 +2 Modifier to Fire
+    1. Hip                                                      2. Upper Leg Actuator
+    2. Upper Leg Actuator                                       3. Lower Leg Actuator
+    3. Lower Leg Actuator                                       4. Foot Actuator
+    4. Foot Actuator                                            5. Endo Steel
+    5. Endo Steel                                               6. Ferro-Fibrous
+    6. Ferro-Fibrous
+
+
+Tlie Tecli :factory #11 - 'Batt{e:Mecli Sheet
+
+                                                                                               TYPE: CLAN 3058
+                               5                             5  AnnorPts: 116 NAME: BARRACUDA B
+                           11
+
+                                                                           BPV:?2 TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 7
+                                                                                                      RUNNING: 11
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ERPPC               CT
+
+                                                                                               SRM4STREAK          RT
+
+                                                                                               SRM4STREAK          LT
+
+                                                                                               SRM4STREAK          LT
+
+                                                                                               AMMO:
+
+                                                                                               SRM 4 Streak (25)   H
+
+ARRIORDATA NAME:                  GUNNERY:                      PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFfARM                                                      RIGHfARM                      OOOOOOOOOODOUBI.E
+                                                                1. Shoulder                    00
+    1. Shoulder            CRITICAL HIT TABLE                   2. Upper Arm Actuator                              12(24)
+    2. Upper Arm Actuator                                    1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                 HEAD                    4. Hand Actuator                      HEAT SCALE
+    4. Hand Actuator                   1. Life Support          5. ReroU
+   5. ReroU                            2. Sensoll!              6. ReroU
+   6. ReroU                            3. Cockpit
+                                       4. Ammo SRM 4 Streak     1. ReroU
+    1. ReroU                           5. Sensoll!              2. Endo Steel
+   2. Endo Steel                       6. Life Support       23. Endo Steel
+2 3. Endo Steel                                                 4. Endo Steel
+   4. Ferro-Fibrous                     CENTER TORSO            5. Ferro-Fibrous
+    5. Ferro-Fibrous                   1. Engine                6. Ferro-Fibrous
+    6. Ferro-Fibrous                   2. Engine
+                                    1 3. Engine                  RIGHfTORSO
+    LEFfTORSO                          4. Gyro                   1. XLEngine
+    1. XLEngine                        5. Gyro                  2. XL Engine
+    2. XLEngine                        6. Gyro                  3. SRM4Streak
+1 3. SRM4Streak                                              14. Heat Sink
+    4. SRM 4 Streak                    1. Gyro                  5. Heat Sink
+    5. ReroU                            2. Engine               6. ReroU
+    6. ReroU                        23. Engine
+                                       4. Engine                 1. ReroU
+    1. Reroll                          5. ERPPC                 2. ReroU
+    2. ReroU                           6. ERPPC              23. ReroU
+2 3. ReroU                                                      4. ReroU
+    4. ReroU                  Engine Hits 000                   5. ReroU
+    5. ReroU                  Gyro Hits 00                      6. ReroU
+    6. ReroU                  Sensors Hits 00
+                                                                 RIGHfLEG
+     LEFT LEG                                                    l. Hip
+    1. Hip                                                       2. Upper Leg Actuator
+    2. Upper Leg Actuator                                       3. Lower Leg Actuator
+    3. Lower Leg Actuator                                       4. Foot Actuator
+    4. Foot Actuator                                            5. Endo Steel
+    5. EndoSteel                                                6. Ferro-Fibrous
+    6. Ferro-Fibrous
+
+
+                                   .                                  --
+
+Tfze Tech :factory #11 - 13att{e.1vlecfz Sheet
+
+                                5                                     Armor Pis: 112                             TYPE: INNER SPHERE 3058
+
+                            11                                     5  BPV:                                       NAME: AURORA ARA-Primary
+
+                                                                                                                 68 TONNAGE: 35 TONS
+
+                                                                                                                 MOVEMENT POINTS:
+                                                                                                                        WALKING: 7
+
+                                                                                                                         RUNNING: 11
+
+                                                                                                                        JUMPING: 0
+
+                                                                                                                 WEAPONS INVENTORY:
+
+                                                                                                                 Type:                Location:
+
+                                                                                                                 ERPPC                    RT
+
+                                                                                                                 MEDIUM LASER             RT
+
+                                                                                                                 MEDIUM LASER             CT
+
+                                                                                                                 MEDIUM LASER             CT
+
+                                                                                                                 MEDIUMLASER              LT
+
+                                                                                                                 MEDIUM LASER             LT
+
+                                                                                                                 MEDIUM LASER             LT
+
+                                                                                                                 MEDIUM LASER/C3 Slave H
+
+                                                                                                                 AMMO:
+
+                                                                                                      PILOTING:    TOTAL HEAT SINKS
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)
+                                                                                                                 OOOOOOOOOODOUBIE
+    LEFT ARM                CRITICAL HIT TABLE                         RIGIIT ARM
+                                                                      1. Shoulder                                                                        10(20)
+    1. Shoulder                          HEAD                         2. Upper Arm Aclllator
+    2. Upper Arm Aclllator               1. Life Support           1 3. Lower Arm Actuator                            HEAT SCALE
+1 3. Lower Arm Actuator                  2. Sensors                   4. Hand Actuator
+    4. Hand Actuator                     3. Cockpit                   5. ReroU
+    5. ReroU                             4. Medium Laser/C3 Slave     6. ReroU
+    6. ReroU                            5. Sensors
+                                        6. Life Support               1. ReroU
+    I. ReroU                                                          2. Endo Steel
+    2. Endo Steel                                                   23. EndoSteel
+2 3. EndoSteel                                                        4. EndoSteel
+    4. EndoSteel                                                      5. Endo Steel
+    5. Endo Steel                                                     6. Endo Steel
+    6. Endo Steel
+                                   CENTER TORSO                        RIGIIT TORSO
+    LEFT TORSO                     1. Engine                          I. XLEngine
+    I. XLEngine
+    2. XL Engine                   2. Engine                          2. XLEngine
+1 3. XL Engine                     3. Engine                          3. XLEngine
+    4. Medium Laser             1 4. Gyro                          14. ERPPC
+    5. Medium Laser
+    6. Medium Laser                5. Gyro                            5. ERPPC
+                                   6. Gyro                            6. ERPPC
+    1. ReroD
+    2. ReroD                      1. Gyro                             I. Medium Laser
+2 3. ReroU                        2. Engine                           2. ReroO
+    4. 3x Strength Myomer      23. Engine                          23. ReroB
+    5. 3x Strength Myomer         4. Engine                           4. 3x Srrength Myomer
+    6. 3x Strength Myomer        5. Medium Laser                      5. 3x Strength Myomer
+                                 6. Medium Laser                      6. 3x Strength Myomer
+     LEFT LEG
+    1. Hip                  Engine Hits 000                           RIGIITLEG
+    2. UpperLeg Actuator    Gyro Hits 00                              1. Hip
+    3. Lower Leg Actuator   Sensors Hits 00                           2. UpperLeg Actuator
+    4. Foot Actuator
+    5. Endo Steel                                                     3. Lower Leg Actuator
+    6. EndoSteel �                                                    4. Foot Actuator
+                                                                      5. Endo Steel
+                                                                      6. Endo Steel
+
+
+The Tecfz :factory #11 - 13att(e:Mecfz Sheet
+
+                                                                                                             TYPE: INNER SPHERE 3058
+                                                 5                                    Armor Pts: II2 NAME: AURORA ARA-A
+                                             II                                    5
+
+                                                                                                BPV: 62 TONNAGE: 35 TONS
+
+                                                                                                             MOVEMENT POINTS:
+                                                                                                                   WALKING: 7
+                                                                                                                     RUNNING: 11
+
+                                                                                                                     JUMPING: 0
+
+                                                                                                             WEAPONS INVENTORY:
+
+                                                                                                             Type:                Location:
+
+                                                                                                             LARGE LASER              RT
+
+                                                                                                             LARGE LASER              LT
+
+                                                                                                             MEDIUM LASER             LT
+
+                                                                                                             MEDIUM LASER             CT
+
+                                                                                                             MEDIUM LASER             cr
+
+                                                                                                             MEDIUM LASER /C3 Slave H
+
+    I4                                                                                                       AMMO:
+FASA Coni>at value: 2,289                                                                                       TOTAL HEAT SINKS
+
+                                                    GUNNERY:                          PIWTING:               QQQQQQQQQQDOUBLE
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)                                                    I0(20)
+
+    LEFT ARM                                 CRITICAL HIT TABLE                        RIGHT ARM                 HEAT SCALE
+                                                                                      1. Shoulder
+    1. Shoulder                                           HEAD                        2. Upper Arm Ac1uator                                            ,.
+    2. Upper Arm Aclllator                                1. Life Support
+                                                          2. Sensms                1 3. Lower Arm Ac1uator
+1 4. Hand Actuator ., 3. Lower Arm Actuator               3. Cockpit
+                                                         4. Medium Laser/C3 Slave     4. Hand Actuator
+   5. ReroO                                              5. Sensms                    5. ReroO
+    6. ReroO                                              6. Life Support             6. Reroll
+
+    1. ReroO                                                                          1. ReroO
+    2. Endo Steel                                                                     2. Endo Steel
+                                                                                    23. Endo Steel
+2 3. EndoSteel                                                                        4. Endo Steel
+                                                                                      5. Endo Steel
+    4. EndoSteel                                                                      6. Endo Steel
+   5. Endo Steel
+    6. EndoSteel                                    CENTER TORSO                      RIGHT TORSO
+                                                    1. Engine                         1. XLEngine
+    LEFT TORSO
+    1. XLEngine                                     2. Engine                         2. XLEngine
+    2. XLEngine                                                                       3. XLEngine
+                                                 1 3. Engine
+1 3. XLEngine                                                                      1 4. Large Laser
+                                                    4. Gyro
+    4. Large Laser                                                                    5. Large Laser
+    5. Large Laser                                  5. Gyro                           6. Reroll
+    6. Medium Laser
+                                                    6. Gyro
+    1. ReroO
+    2. ReroO                                       1. Gyro                            1. � Reroll
+                                                  2. Engine                           2. Rero/l
+2 3. ReroO                                     2 3. Engine                         23. Reroll
+                                                  4. Engine                           4. 3x Strength Myomer
+    4. 3x Strength Myomer                         5. Medium Laser                    5. 3x Strength Myomer
+    5. 3x Strength Myomer                         6. Medium Laser                     6. 3x Strength Myomer
+    6. 3x Strength Myomer
+                                             Engine Hits 00 O                         RIGHT LEG
+     LEFT LEG                                GyroHits 00                              1. Hip
+    1. Hip                                   Sensors Hits 00                          2. Upper Leg Actuator
+    2. Upper Leg Actuator                                                             3. Lower Leg Actuator
+    3. Lower Leg Actuator                                                             4. Foot Actuator
+    4. Foot Actuator                                                                  5. EndoStee/
+    5. Endo Steel                                                                     6. Endo Steel
+    6. Endo Steel
+
+
+Tfie Tecfi :factory #11 - Batt{eMecfi Sfieet
+
+                                                                                               TYPE: INNER SPHERE 3058
+                                                                 5  Annor Pts: 112 NAME: AURORA ARA-B
+
+                                                                               BPV:60 TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POJNTS:
+                                                                                                       WALKING: 7
+                                                                                                       RUNNING: 11
+
+                                                                                                        JUMPING: 7
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                Location:
+
+                                                                                               HATCHET                  RA
+
+                                                                                               MEDIUM LASER             LA
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             LT
+
+                                                                                               MEDIUM LASER             LT
+
+                                                                                               MEDIUM LASER /C3 Slave H
+
+                                                                                               SMALL LASER              RT
+
+                                                                                               SMALL LASER              LT
+
+                                                                                               SMALL LASER              cr
+
+FASA Combat value: 2,497                                                                       AMMO:
+
+                           GUNNERY:                                 PILOTING:                     TOTAL HFAT SINKS
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  OOOOOOOOOOooUBIE
+
+    LEFfARM                CRITICAL HIT TABLE                        RIGHT ARM                                                      10(20)
+                                                                    1. Shoulder
+    1. Shoulder                         HEAD                        2. Upper Arm Actuator           HEAT SCALE
+    2. Upper Arm Actuator              1. Life Support
+                                        2. Sensms                1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                3. Cockpit
+                                       4. Medium Laser/C3 Slave     4. Hand Actuator
+    4. Hand Actuator                   5. Sensms                    5. Hatchet
+    5. Medium Laser                     6. Life Support             6. Hatchet
+    6. ReroO
+                                                                    1. Hatchet
+    1. ReroO                                                        2. Endo Steel
+    2. Endo Steel                                                23. Endo Steel
+                                                                    4. Endo Steel
+2 3. EndoSteel
+                                                                    5. Endo Steel
+    4. Endo Steel
+   5. EndoSteel                                                     6. Endo Steel
+    6. EndoSteel
+                              CENTER TORSO                           RIGHT TORSO
+    LEFfTORSO                 1. Engine                             1. XLEngine
+    1. XLEngine
+    2. XLEngine               2. Engine                             2. XLEngine
+                                                                    3. XLEngine
+1 3. XL Engine             1 3. Engine
+                                                                 1 4. Medium Laser
+    4. Medium Laser           4. Gyro
+                                                                    5. Medium Laser
+   5. Medium Laser           5. Gyro                                6. Small Laser
+
+    6. Small Laser            6. Gyro
+
+    1. Jump Jet                 1. Gyro                             1. Jump Jet
+    2. Jump Jet                 2. Engine                           2. Jump Jet
+ 2 3. JumpJet                 2 3. Engine                        2 3. Jump Jet
+    4. 3x Strength Myomer       4. Engine                          4. 3x Strength Myomer
+    5. 3x Strength Myomer       5. Small Laser                     5. 3xStrength Myomer
+    6. 3x Strength Myomer      � 6. Jump Jet                       6. 3x Strength Myomer
+
+     LEFfLEG               Engine Hits 00 O                         RIGHT LEG
+    1. Hip                 GyroHits 00
+    2. Upper Leg Actuator  Sensors Hits 00                         1. Hip
+    3. Lower Leg Actuator
+    4. Foot Actuator                                                2. UpperLeg Actuator
+    5. Endo Steel                                                   3. Lower Leg Actuator
+    6. Endo Steel                                                   4. Foot Actuator
+                                                                    5. Endo Steel
+                                                                    6. Endo Steel
+
+
+Tfze Tecfz :factory #11 - Batt[e:Jvlecfz Sfzeet
+
+                                                                   Anna- Pts: 224 TYPE: INNER SPHERE 3058
+                                                                                      NAME: CYCLONE CYC-Primacy
+
+                                                                        BPV: 122 TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POJNTS:
+                                                                                                      WALKING: 5
+                                                                                                       RUNNING: 8
+                                                                                                       JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ERPPC               RA
+
+                                                                                               ERPPC               LA
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        CT
+
+                                                                                               MEDIUM LASER /C3 Slave H
+
+                            GUNNERY:                               PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                           RIGHT ARM               OOOOOOOOOOOOUBI.E
+                                                                      1. Shoulder              00000
+    1. Shoulder             CRITICAL HIT TABLE                        2. Upper Arm Acb.Jator                       16 (32)
+    2. Upper Arm Acb.Jator
+                                         HEAD                      1 3. Lower Arm Actuator            HEAT SCALE
+1 3. Lower Arm Actuator                 1. Life Support
+                                        2. SensoJS                    4. Hand Actuator
+    4. Hand Actuator                    3. Cockpit                    5. ERPPC
+    5. ERPPC                            4. Medium Laser /C3 Slave     6. ERPPC
+    6. ERPPC                            5. SensoJS
+                                        6. Life Support               1. ERPPC
+    l. ERPPC                                                          2. EndoSteel
+    2. Endo Steel                        CENTER TORSO               23. Endo Steel
+2 3. EndoSteel                          1. Engine                     4. EndoSteel
+    4. EndoSteel                         2. Engine                    5. Endo Steel
+    5. EndoSteel                                                      6. EndoSteel
+    6. EndoStee/                  1 3. Engine
+                                                                       RIGHT TORSO
+    LEFT TORSO                          4. Gyro                        1. XLEngine
+    1. XLEngine                         5. Gyro                        2. XLEngine
+    2. XLEngine                          6. Gyro                      3. XLEngine
+
+1 3. XLEngine                           1. Gyro                    1 4. HeatSink
+                                         2. Engine
+    4. Medium Laser                   23. Engine                       5. Heat Sink
+    5. Medium Laser                      4. Engine                     6. Heat Sink
+    6. Medium Laser                      5. Medium Laser
+                                         6. Jump Jet                   1. Medium Laser
+    1. Reroll                                                          2. Reroll
+    2. Reroll                  Engine Hits 000                      23. Reroll
+ 2 3. Rero/l                    Gyro Hits 0 0                          4. Reroll
+    4. Reroll                   Sensors Hits 0 0                       5. Endo Steel
+    5. EndoSteel                                                      6. Endo Steel
+    6. Endo Steel
+                                                                       RIGHT LEG
+     LEFT LEG                                                          1. Hip
+    l. Hip                                                             2. Upper Leg Actuator
+    2. Upper Leg Actuator                                             3. Lower Leg Actuator
+    3. Lower Leg Actuator                                              4. Foot Actuator
+    4. Foot Actuator                                                   5. Jump Jet
+    5. Jump Jet                                                       6. Jump Jet
+    6. Jump Jet
+
+
+The Tech :factory #11 - 'Batt{e:Mech Sheet
+
+                                                                  Anna Pts: 224                TYPE: INNER SPHERE 3058
+                                                                       BPV: 126                NAME: CYCLONE CYC- A
+                                                                                               TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 5
+                                                                                                       RUNNING: 8
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                    Location:
+
+                                                                                               GAUSS RIFLE              LT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER             CT
+
+                                                                                               MEDIUM LASER             CT
+
+                                                                                               MEDIUM LASER /C3 Slave H
+
+                                                                                               AMMO:
+
+                                                                                               Gauss Rifle (8)          LL
+
+                                                                                               Gauss Rifle (8)          RL
+
+ARRIOR DATA NAME:._ _ _ _ _ _ __ GUNNERY:                         PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFfARM                                                           RIGIIT ARM               000000000QOOUBLE
+    l. Shoulder                                                      l. Shoulder               00000
+    2. Upper Arm Acwator   CRITICAL HIT TABLE                        2. Upper Arm Acluator                         15 (30)
+
+1 3. Lower Arm Actuator                 HEAD                      1 3. Lower Arm Actuator             HEAT SCALE
+                                       l. Life Support
+    4. Hand Actuator                   2. SensoiS                    4. Hand Actuator                                       ;�.
+   5. ReroU                            3. Cockpit                    5. Rero/1
+    6. ReroU                           4. Medium Laser /C3 Slave     6. Rero/1
+                                      5. SensoiS
+    l. ReroU                           6. Life Support                l. Rero/1
+    2. EndoSteel                                                     2. Endo Steel
+2 3. EndoSteel                          CENTER TORSO               23. Endo Steel
+    4. Endo Steel                       l. Engine                    4. Endo Steel
+   5. EndoSteel                         2. Engine                    5. Endo Steel
+    6. EndoSteel                                                     6. EndoSteel
+                                 1 3. Engine
+    LEFfTORSO                                                         RIGIIT TORSO
+    l. XLEngine                         4. Gyro                      1. XLEngine
+    2. XLEngine                        5. Gyro                        2. XLEngine
+                                        6. Gyro                      3. XLEngine
+1 3. XL Engine
+                                       1. Gyro                    1 4. Medium Laser
+    4. Gauss Rifle                      2. Engine
+    5. Gauss Rifle                   23. Engine                      5. Medium Laser
+    6. Gauss Rifle                      4. Engine                    6. Medium Laser
+                                      5. Medium Laser
+    1. Gauss Rifle                      6. Medium Laser               l. Medium Laser
+    2. Gauss Rifle                                                    2. Medium Laser
+2 3. Gauss Rifle              Engine Hits 00 O                    23. Medium Laser
+    4. Gauss Rifle             GyroHits 00                            4. Rero/1
+    5. EndoSteel               Sensors Hits 0 0                      5. EndoSteel
+    6. Endo Steel                                                     6. Endo Steel
+
+     LEFfLEG                                                          RIGIITLEG
+    1. Hip                                                            1. Hip
+    2. Upper Leg Actuator                                             2. Upper Leg Actuator
+    3. Lower Leg Actuator                                             3. Lower Leg Actuator
+    4. Foot Actuator                                                  4. Foot Actuator
+    5. Ammo Gauss Rifle                                              5. Ammo Gauss Rifle
+    6. ReroU                                                          6. ReroU
+
+
+Tfze Tech :factory #11 - 'Batt{e:Mecfz Sheet
+
+                                                                  Anna- Pts: 224               TYPE: INNER SPHERE 3058
+
+                                                                        BPV: 114               NAME:CYCLONECYC-B
+                                                                                               TONNAGE: 75 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 5
+
+                                                                                                      RUNNING: 8
+
+                                                                                                      JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               LRM15                    LT
+
+                                                                                               LRM15                    RT
+
+                                                                                               ER LARGE LASER           CT
+
+                                                                                               MEDIUM LASER             LT
+
+                                                                                               MEDIUM LASER             RT
+
+                                                                                               MEDIUM LASER /C3 Slave H
+
+                                                                                               AMMO:
+
+                                                                                               LRM 15 (16)              RL
+
+                                                                                               LRM 15(16)               LL
+
+                           GUNNERY:                               PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HFAT SINKS
+
+    LEFfARM                                                           RIGHT ARM                0000000000DOUBLE
+                                                                     1. Shoulder               00000
+    1. Shoulder            CRITICAL HIT TABLE                        2. Upper Arm Actuator                        15 (30)
+    2. Upper Arm Ac1uator                                         1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                 HEAD                         4. Hand Actuator                 HEAT SCALE
+    4. Hand Actuator                   I. Life Support               5. ReroO
+    5. ReroO                           2. Sensms                     6. ReroO                                               .:�
+    6. ReroO                           3. Cockpit
+                                       4. Medium Laser /C3 Slave     1. Reroll
+    1. ReroO                           5. Sensms                     2. EndoSteel
+    2. Endo Steel                      6. Life Support             23. Endo Steel
+2 3. EndoSteel                                                       4. Endo Steel
+    4. EndoSteel                        CENTER TORSO                 5. Endo Steel
+    5. Endo Steel                      1. Engine                     6. Endo Steel
+    6. EndoSteel                       2. Engine
+                                    1 3. Engine                       RIGHT TORSO
+    LEFfTORSO                          4. Gyro                       1. XLEngine
+    1. XLEngine                        5. Gyro                        2. XLEngine
+    2. XLEngine                        6. Gyro                       3. XLEngine
+1 3. XL Engine                                                    14. LRM 15
+    4. LRM 15                           I. Gyro                      5. LRM15
+    5. LRM 15                           2. Engine                    6. LRM15
+    6. LRM15
+                                  2 3. Engine 4. Engine               1. Medium Laser
+    1. Medium Laser                                                   2. Reroll
+    2. ReroO                           5. ER Large Laser           23. Rero/1
+ 2 3. ReroO                             6. ER Large Laser             4. ReroO
+    4. ReroO                                                         5. Endo Steel
+    5. EndoSteel               Engine Hits 00 0                       6. Endo Steel
+    6. EndoSteel               GyroHits 00
+                               Sensors Hits 0 0                       RIGHT LEG
+     LEFT LEG                                                         1. Hip
+     I. Hip                                                           2. Upper Leg Actuator
+    2. Upper Leg Actuator                                             3. Lower Leg Actuator
+    3. Lower Leg Actuator                                             4. Foot Actuator
+    4. Foot Actuator                                                  5. AmrnoLRM 15
+    5. Ammo LRM 15                                                    6. AmrnoLRM 15
+    6. Ammo LRM 15
+
+
+SOLARIS VI
+
+... with GEO-HEX�, the revolutionary,               At
+
+patented, tabletop terrain simulation                  Your
+
+system. Unlike a series of boring                       fingertips � � �
+
+rectangles or one off hills that limit your                     t
+
+possibilities, the GEO-HEX� system is           . . 2126 NORTH lfWIS PORTLAND, OR 97227
+
+comprised of seven shapes engineered to              tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+
+simulate any portion of the earth's surface                                                    BRTTLETECH STRUCTURES
+
+you wish to duplicate. Whether you play                                                                       Made under license from FASA, this new line will
+                                                                                                              have buildings and structures based on the Bat-
+historical, fantasy role-play, or Sci-Fi this                                                                 tletech universe. Our first offering, the Somerset
+                                                                                                              University Mech Facility is shown above on our
+system is designed for you. If you                                                                            City Blox Set 02, Downtown Blocks. Our current
+                                                                                                              release, The Comstar FTL Message Center, a five
+campaign, GEO-HEX� is the key to                                                                              building set, will be complete by Christmas '95!
+                                                                                                              Future planned releases include a farm and a spce-
+simulating those battlefield maps you've                                                                      port. Check your local hobby store!!
+
+studied for hours. If you just like to
+
+game, the GEO-HEX� system will
+
+provide beautiful, challenging terrain for
+
+you to explore. Turn your entire tabletop
+
+into a single hillside; run streams or
+
+waterfalls downhill to a river below; fight
+
+a battle on the beaches of some far away
+
+ancient sea; assault an enemy in
+
+mountainous terrain... All this and much
+
+more can be done with the unique shapes
+
+in the GEO-HEX� system. All our
+
+systems come finished and ready to use in
+
+your choice of green or desert flocking in
+
+two formats: Gamescape� our award
+
+winning original terrain;                  and
+
+Batt/escape�, a revolution in gameboard
+
+design with a 1 W' hex grid printed on the
+
+surface, a 1991 GAMA Origins award
+
+winner pictured here. Available at your
+
+local store, or contact us for a catalog.
+
+
+         Eatt{eTecli Scenario - Wargaines --~ - ;
+
+                                      War Games
+
+     Wanting to combat test their new Omni-Mech designs the Kell Hounds and the Wolf Clan set up a joint exercise to test the
+different variants against each other. In an effort to teach the two forces 'MechWarriors to fight together, they inter mixed the
+Wolf Clan pilots and 'Mechs with the Kell Hound pilots and 'Mechs. The objective of the scenario was simple: capture and hold
+the level six hill in the middle of the map. Combining Clan technology with lnnerSphere training equipment they were able to
+achieve a very realistic simulation of combat, without nearly as much risk as a normal Clan training mission. Unfortunately there is
+no way to simulate physical attacks, thus they are not allowed.
+
+SETUP:
+
+                                                                                                                           @Light Woods
+
+                                                                              tt Heavy Woods
+
+                                                                                                                           (/) Lv Change
+
+                                                                                                                                                                  ~Rough
+
+                                                                                                  N
+
+                            4-
+
+Red Team:
+     The Red Team consists of a Clan star and a Inner Sphere lance.
+
+                                 Red Star:
+                                 Captain Scot Feinstien (Gunnery 2, Piloting 3) Phoenix Hawk PHX-3S
+                                  Lynda (Gunnery 3, Piloting 4) Barracuda B
+                                  Marc (Gunnery 3, Piloting 4) Barracuda A
+                                  Jon Karere (Gunnery 3, Piloting 4) Aurora ARA-A
+                                  Erik (Gunnery 3, Piloting 3) HellHound
+                                 Red Lance:
+                                  Star Commander Marc (Gunnery 2, Piloting 3) Line Backer C
+                                  Mike Brandon (Gunnery 3, Piloting 4) Cyclone CYC-Primary
+                                  Dianna Esten (Gunnery 3, Piloting 4) Cyclone CYC-B
+                                  Guy (Gunnery 3, Piloting 4) Ryoken C
+
+The Tech Factory Issue #ll Page)8                                                                    I
+
+
+'Batt[eTecli Sce11ario - Wargantes
+
+DEPLOYMENT:
+     The Red Star starts within 2 hexes ofthe east side and within 10 hexes ofthe South side. The Red Lance starts within 2 hexes
+
+ofthe east side and within 10 hexes ofthe North side.
+
+Blue Team:
+     The Blue Team consists of a Clan star and an Inner Sphere lance.
+
+Blue Star:
+Star Commander Brian (Gunnery 2, Piloting 3) Fenris Primary
+Diana (Gunnery 3, Piloting 4) Barracuda Primary
+Dan Tomoe (Gunnery 3, Piloting 4) Aurora ARA-Primary
+Sven Sorenson (Gunnery 3, Piloting 4) Arurora ARA-B
+Ashin (Gunnery 3, Piloting 4) Hellhound
+Blue Lance:
+Lieutenant Rich Sharpe (Gunnery 2, Piloting 3) Cyclone CYC-A
+Michelle (Gunnery 3, Piloting 4) Ryoken A
+Rick Wellen (Gunnery 3, Piloting 4) Cyclone CYC-B
+Michi (Gunnery 3, Piloting 3) Thor Primary
+
+DEPLOYMENT:
+     The Blue Star starts within 2 hexes ofthe west side and within 10 hexes ofthe South side. The Blue Lance starts within 2
+
+hexes ofthe west side and within 10 hexes ofthe North side.
+
+VICTORY CONDITIONS:
+     The level six hill in the middle of the map is the objective. One side wins when the other is destroyed of retreats, or at the end
+
+of 15 turns the side with least amount of damage wins. A retreated 'Mech counts as 112 of a destroyed 'Mech, no matter what the
+damage to it is.
+
+SPECIAL RULES:
+      I) As this a combat training mision with all damage being simulated by computers, neither side may conduct physical combat.
+     2) To practice unit cohesion and combat manuevering, the members of each lance and star must stay within 15 hexes of each
+
+other until a member of that lance/star is fired upon. Once a unit has been fired upon, the lance is free ofthis restriction.
+     3) A 'Mech that is crippled (i.e. missing half or more of it weapons, has internal leg or torso damage) may retreat. Any 'Mech
+
+retreating off the edge of the map may not re-enter.
+     4) The Clan forces are not under dueling engagement restrictions during this battle.
+
+VARIATIONS:
+     1) Allow physicals attacks to take place.
+     2) Put all the lnnerSphere and Clan 'Mechs on a team into their respective lances I stars.
+
+                   Get Your Back Issues of
+
+                   TheTech Factory
+                   :,.::: N:owt
+                                                                                                 .�:::
+
+                   �:...::��. �:�'�'�''
+
+      �.� ::
+
+              ,.,  Send $5.50 for each issueto:
+      (this covers the costofthe niaga~ne plus shipping an(J handU~g) ��
+
+�.;;               �. �c~nie(khau~                                                                                             .�. �:
+
+                   �.� .. 1213~~~~-� .�
+
+                   St. Louis, MO. 63021
+
+
+The Comyttter Corner- :Jvlaster Of Orio.n II --�
+
+by Allen Phelps                                                                 When starting MOO II for the first time, players will
+                                                                     notice that it has been given a substantial facelift from its
+           This holiday season was made more joyous to many          previous incarnation. A very slick intro sequence gives the
+of the members of the Tech Factory staff by the release ofthe        gamer a good indication of the pleasures that await. Graphics
+sequel to a perennial favorite of ours. Microprose's release         and sound throughout the game are up to modern standards
+of"Master Of Orion II- Battle of Antares" gave us all a              and greatly enhance the feel of the game. At the same time,
+chance to once again whet our appetites with the joys of             old hands will feel a comforting familiarity with the interface.
+galactic conquest.                                                   The initial star screen is substantially the same, but many
+                                                                     improvements have been made in the overall interface.
+            Microprose had a tough act to follow with the
+release of this sequel. The original Master of Orion was                        But upgraded graphics and an improved interface
+perhaps the best of the galactic conquest games. It was the          are just the beginning of the changes which have been made.
+cause of many late nights, with garners struggling to achieve        Right from the start, the player is offered a wider range of
+just one more tech advance, conquer one more planet,                 options than were previously available. In addition to picking
+conclude a final treaty. Initial playtesting shows however,          the size ofthe galaxy, the initial technological level ofyour
+that MOO II is just as capable as its illustrious predecessor at     empire can be chosen. A pre-space flight level may be
+ inducing sleep deprivation.                                         chosen for those who wish to start at the very beginning.
+                                                                     Conversely, you may chose to already be a highly advanced
+            At its heart, MOO II is the same basic game as the       race to get right into the thick of it as soon as possible. New
+original. The player takes the role of leader of a space faring      races have been added, along with the ability to create a
+civilization bent on dominating the galaxy. It is necessary to       custom race of your own devising. This allow you to select
+ balance the tasks of building your economy, establishing new        the racial advantages (and disadvantages) to a configuration
+ colonies, and building fleets for defense (or attack depending      which best suits your style of play (or personality).
+ on your temperament). Other races join in the fray,
+ competing for the limited resources. A political system                        The race for technology has received its own
+ allows you to create alliances to foil your common enemies          overhaul. New technologies have been added to give you an
+ (although trusting some of the races to uphold their part of the    edge over your foes. Advances are still divided into different
+ bargain can be somewhat foolhardy). Ultimately, your                categories of study, such as physics, chemistry, and
+ empire must find the lost planet Orion, defeat its formidable       biological. However, several advances are now grouped into
+ guardian, and use the ancient technology found to establish         fields of study which are researched sequentially. Only one
+ your supremacy over the stars.                                      of the advances in this field may be achieved by your race.
+                                                                     Others must be traded for, or stolen from, other races in the
+                                                    The TechFactory  game. This forces you to chose carefully what will best fit
+                                                                     your needs. The exception to this is races which have the
+                                                                     creative trait. They get ALL of the advances from every field
+                                                                     they research. Clearly a desirable characteristic to possess!
+
+                                                                                Personalities have been added to the game as well.
+                                                                     They are divided into two groups. The more significant are
+                                                                     the system administrators which can give significant bonuses
+                                                                     to all of the colonies within a star system. Still worthwhile
+
+                                                                     Issue #ll Page)O �                                                I
+
+
+The Co111pLLteJ~" CoJ~"11er - 2Vlaster Of Orio11 II
+
+though, are the navy personnel. They can give offensive and       starship capable of holding a vast array of weaponry).
+defensive bonuses to the ship they are on and provide useful
+abilities such as assassinating enemy spies. The personalities    Graphics and sounds are superb in the tactical display.
+help add flavor to the game while not growing to dominate it,
+as is the case in some games.                                     Watching two great fleets clash, firing beams, launching
+
+                                                                  waves offighters, volleys ofmissles and plasmas, and
+
+                                                                  employing a variety of offensive and defensive devices is one
+
+                                                                  of the great pleasures of MOO II.
+
+                                                                  In addition to the recovery of the Orion system and
+
+                                                                  the defeat of the opposing races, MOO II introduces another
+
+                                                                  requirement for victory. The Antareans, ancient foes of the
+
+                                                                  Orions must be met and overcome. They manifest themselves
+
+                                                                  throughout the game by sending squadrons of ships to raid
+
+                                                                  random colonies. Eventually you will gain the technology to
+
+                                                                  build a dimensional portal through which you can attack their
+
+                                                                  homeworld, repaying them for their unprovoked acts of
+
+                                                                  violence. Be sure to take along a substantial fleet however.
+
+                                                                  The Antarean fleet, though few in number, can be very deadly
+
+                                                                  if you are not sufficiently prepared.                          '
+
+           Ship building and tactical combat shows perhaps one
+of the greatest improvements over the original. One option
+now is to skip the tactical phase completely, allowing the
+computer to determine the results'statistically. Doing so
+though, would deny you seeing an aspect of MOO II where it
+clearly outstrips the earlier game.
+
+            A larger tactical map allows for all of the ships to             The initial release of MOO II was plagued with a
+be deployed individually, rather than the stacks ofthe            few problems. The game would hang upon occasion
+original. Each ship has its own facing in addition to its         (particularly in the tatical combat portion). I would strongly
+position. They also have four distinct shield arcs. Fire which    recommend downloading the patch from Microprose. It
+drops one shield will leave the others intact (unless             appears to fix most of the problems. A warning to owners of
+enveloping weapons are deployed). More agile ships can use        older video cards (which could mean as recent as early last
+maneuver to stay on the same shield or to deny the enemy the      year in my case). When MOO II loads the directX video
+ability to do the same. This becomes somewhat less                components onto Windows 95, it may overwrite your existing
+important as the number of ships grows and entire fleets          video driver. If this occurs, it is best to run the game from the
+unload massive volleys at each other. New ship classes are        MS-DOS mode.
+introduced, including the mighty Doom Star (a planetoid size
+                                                                             The complaints are minor though compared with the
+                                                                  overall excellent job done on this sequel. All of the changes
+                                                                  have been beneficial, introducing new flavor and subtlety to
+                                                                  the game while staying true to all of the things that made the
+                                                                  original such a compelling challenge. With Microprose
+                                                                  continuing to come out with releases of this caliber, it is a
+                                                                  wonder I ever get any sleep.
+
+                                                                                                        I
+
+
+Tfze Tecfz :factory: Stthmission {jttidefi11es
+
+l)Please type or print leg.ibly all m-aterial sen' t i'n,
+
+2) Allsubmissions become the property Qf �'the� 'l'�ch F~~~ny; lfyouwouJdlike ~r com~nts about your submission.�send along a
+
+selfaddressed stamp envelope. �                                        �
+
+l)~ri"'t yc.~r ~~~~.aJI~ll;~4r~s~ o.n ~y~r~ p~g~ oft,b~sgiJ~Pjs~!on�.(th~ ~~~If��~ a..g99d�.~dea.Jor ar~~rk).
+
+4) Keep a copy of your sub~ission. This way. we tnaycall for a replacementifnec~ssary.
+.  -.-.         .  --    ---    ._... -- .. .. � -- ..-.-- - ---..---  ---- - .� -----�� -.  -.�.� .. -.- - ---  --.----  - --  -.
+
+s..l. .�. �..s.u.��.b.tn�t.'.tted...�.. 'M<.e....���..ch.s s.hould..�..n..���.���.o �.����.t o.n.l.Y.��.����������l���.i.st..��..th�e.�.. s..�.�..t��..�a.�..�.t.i.s.tic...�.��s��. ��o�f����th���.��e��.�.��.'.M��������ec..��.����.h..���������� b.��.��.�u..�.�.�.�.t s...h�.���.�o...�.�..�.".�..��...�.t.���.a.�.����������a�����l�s�������o����Jn�c�l�u�d.���.�e b.�.. ac.�.kgi\.ound.�.>an..�.d.�.. c.o.m.ments..� �about th.e
+
+'Mechs ~ntendJ;!d mjssiom .All :MecM ltl~t b(l ~l~g~J' MJdf0Utnvrnlesintlle Battltrtech Compendium. � �...� .... � .� �
+
+6) Articles should be a minbnum ofone pag� J)ftext,l:ntt 11otJnpre th~ t~t~e. ��.�.
+
+7)Normalcompensation is ~rie .fr�issJii. A,skAlyin,.[acticaLadvice; and }'.lew Tecbnol()g� <~re not. con~idered 'articles' fot
+
+purposes of compens~tio11. Multiple S.\lbltlissiQ1l~ pp,l>lisb~dinthe s.atl1e ltl~S~Uie will o11lY re~uit hr one free issue. W~ will pay
+$40.00 for a piece ofartwe use as our cover, C)f $tfl.f)Qfor a piece C)f artwe gse on the inside ofthe magazine.
+
+                                          -�                           ..                    .�...-
+
+8J.F'ailure.to (}Otnplyvvi~]ltb.e~. s\ll)11Uss~o11 s11id~li~s�m~y re~ndt jl)�.itiJ~diate rej~cti6n offi}aterial.
+
+Edjtors Notes:
+
+   Although by time you read this it may be over, as I write this column, it's that time of year again- the time of year when we
+
+all stop and think and are thankful for our friends and family. In the four years that we have been publishing Tech Factory (Gosh
+
+have we 'really been doing this that long?) I have had an opportunity to meet and speak with many of you in person, and others via e-
+
+mail and snail mail, and everyone has been a pleasure to talk with. And in a real sense, I have come to think of you, the readers of
+
+Tech Factory as friends. So friends, Jet me offer you wishes for a happy and safe holiday season.
+
+   The new year often brings change, as we look at ourselves and make resolutions on how we can better ourselves. The
+
+same is true for The Tech Factory. This issue is the beginning of many changes we hope to bring about in the next year. As you
+
+may have noticed, the biggest change with Tech Factory is the addition of our coverage of the BattleTech Collectable Card Game.
+
+This issue we present a review/overview of the game, as well as a simple set ofmultiplayer rules. We hope to continue our coverage
+
+of the Battletech CCG in the future, and are planning on providing articles for team play, as well as card combinations I strategy, and
+
+deck building concepts.
+
+   Also, this issue marks the beginning of our coverage for another new game system- Babylon 5. Bruce Graw and I are old
+
+friends from our days as Star Fleet Battles staff officers, and when I heard about his new contract to publish the Babylon 5 Space
+
+Combat game, I prevailed upon Bruce to give Tech Factory a piece of the action. This issue, Bruce has provided us with a short
+
+introduction to the game system, as well as there plans for the game.
+
+   When we became The Tech Factory (issue #4) we stated that we would cover three core gaming systems. These systems
+
+were BattleTech, Star Fleet Battles, and Legions of Steel. But our coverage of all these new game systems leave us with a problem
+
+-pages. We will still continue to cover these game systems, but in the future, we may not always have something for every game
+
+system in every issue. Before everyone panics, let me state that Battletech is the core game system we cover. We truly are a                                                                                                                                                                                                                                                                                                              4
+
+BattleTech magazine and we will not move away from those roots. Every issue will continue to have new 'Mechs, Scenarios, Uncle
+
+Alvin, etc. One idea we have is that we may occasionally reduce the number of new 'Mechs (to six) to create more room as needed.
+
+   While personally I would like to see our coverage of Star Fleet Battles grow, we have reached some snags in our ability to
+
+provide you material. My agreement for Tech Factory material was with Steve Cole, and we were not allowed to 'create' ships,
+
+rules, or scenarios as we do with other game systems. With Steve's retirement from SFB, and now his 'unretirement'- new
+
+development of Star Fleet Battles material has hit a temporary holding pattern. With little official new development going on - we
+
+have nothing new to bring you.
+
+   Hopefully starting with next issue you will see a change in our 'Mech Sheets. We are currently negotiating with FMS and
+
+FASA for rights to use FMS's 'Mech construction and printing program. If we are successful, the Tech Factory sheets will look
+
+exactly like official FASA 'Mech sheets.
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                       I
+
+
+                      The Tech Factory
+                             Issue #11
+
+IN THIS ISSUE:
+
+BATTLETECH:
+
+   Nine new BattleMechs. Featuring both Clan and
+       InnerSphere Omni-Mechs.
+
+                  ..
+                                                                         \.
+
+   Omni-Mech Construction- Uncle Alvin tackles issues
+       regarding Omni-Mech Design.
+
+   Scenarios-
+       War Games: Wanting to combat test their new
+       Omni-Mech designs, the Kell Hounds and the Wolf
+       Clan set up a joint exercise.
+
+BABYLON 5 WARS:
+
+   A Sneak Preview of the new starship combat game
+   based upon Babylon 5!
+
+BATTLETECH COLLECTABLE CARD GAME:
+
+   The Tech Factory starts its' coverage of the new card
+   game by Wizards of the Coast.
+
+LEGIONS OF STEEL:
+
+    PlanetStorm - An overview of the tabletop version of
+   Global Games' popular Legions of Steel game.
+
+COMPUTER CORNER:
+
+    Master of Orion II - Battle of Antares.

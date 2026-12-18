@@ -1,0 +1,108 @@
+SOURCE: https://www.sarna.net/files/download/data/mech_data/mech_design_table.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_data_mech_data_mech_design_table_zip_20261218.zip
+TITLE: mech_design_table.zip
+
+ZIP archive with 1 entries:
+  mech_design_table.txt (39357 bytes)
+
+--- Preview: mech_design_table.txt ---
+The columns should be self-explainatory.  A '*' next to a number means one of:
+o Endo-steel
+o MASC
+o Ferro-Fibrous
+o Double Heat Sinks
+
+This table has errors.  I transcribed these from the mechedit program and the
+2750, 3025, and 3050 books, and not the individual Mech record books.  If the
+mechedit program or the readouts do not match the status sheets, then the
+below information is incorrect.
+
+The speed chart shows what tonnage mech to use to get the biggest payload
+for a particular speed.  If you want to make a 5/8/0 Endo-steel mech, then
+a 60 tonner will be able to carry the greatest amount of armor and weapons.
+
+Enjoy,
+Carl Hommel
+carlton@apollo.hp.com
+
+
+
+
+NAME                  Tons  Pow    W/R/J   Arm   H  Cen  Side Arm Leg HS  Weapons
+Clan Dasher            20*  200X 10*/15/0   38*  5  5/2   4/2   3  4  20* ML+ ML+ SRM-6 SRM-4
+Clan Dasher-A          20*  200X 10*/15/0   38*  5  5/2   4/2   3  4  20* STK-4 Beagle TAG ams
+Clan Dasher-B          20*  200X 10*/15/0   38*  5  5/2   4/2   3  4  20* MPL MPL MG ECM ap
+Clan Dasher-C          20*  200X 10*/15/0   38*  5  5/2   4/2   3  4  20* LRM-5 LRM-5 ams
+Clan Dasher-D          20*  200X 10*/15/0   38*  5  5/2   4/2   3  4  20* target ML+ ML+ ML+ ML+ ML+ Fl
+Clan Koshi             25*  175X 7/11/5     67*  9  10/6  7/5   4  5  20* MG LRM-10 STK-4 Beagle
+Clan Koshi-A           25*  175X 7/11/5     67*  9  10/6  7/5   4  5  20* Fl MG Beagle TAG ams ams ap ap
+Clan Koshi-B           25*  175X 7/11/6     67*  9  10/6  7/5   4  5  20* ML+ ML+ SL+ SRM-6 SRM-6 Beagle
+Clan Koshi-C           25*  175X 7/11/6     67*  9  10/6  7/5   4  5  20* LL+ ML+ ECM Beagle ams
+Clan Koshi-D           25*  175X 7/11/6     67*  9  10/6  7/5   4  5  20* ML+ SL+ Ult/2 Beagle
+Clan Uller             30*  180X 6/9/0      76*  8  9/5   8/4   7  8  20* LL+ SPL LB/5 STK-4
+Clan Uller-A           30*  180X 6/9/0      76*  8  9/5   8/4   7  8  20* ML+ ML+ GR
+Clan Uller-B           30*  180X 6/9/0      76*  8  9/5   8/4   7  8  20* ML+ SL+ Ult/10 SRM-6
+Clan Uller-C           30*  180X 6/9/0      76*  8  9/5   8/4   7  8  20* LL+ SPL MG MG ECM Beagle TAG ams ams ams ap ap
+Clan Uller-D           30*  180X 6/9/0      76*  8  9/5   8/4   7  8  20* LRM-15 LRM-15 LRM-5 Narc
+Clan Puma              35*  210X 6/9/0      115* 9  16/6  12/4  12 14 22* target PPC+ PPC+ Fl
+Clan Puma-A            35*  210X 6/9/0      115* 9  16/6  12/4  12 14 20* SPL SPL Fl LRM-20 LRM-20
+Clan Puma-B            35*  210X 6/9/0      115* 9  16/6  12/4  12 14 20* LPL ML+ ML+ Fl LB/5
+Clan Puma-C            35*  210X 6/9/0      115* 9  16/6  12/4  12 14 20* MPL Fl LRM-15 LRM-15 Narc
+Clan Puma-D            35*  210X 6/9/0      115* 9  16/6  12/4  12 14 20* LL+ Fl Ult/5 STK-2 STK-2
+
+NAME                  Tons  Pow    W/R/J   Arm   H  Cen  Side Arm Leg HS  Weapons
+Clan Dragonfly         40*  320X 8/12/7     134* 9  16/7  13/7  12 19 20* MPL MPL MG SRM-4 ams
+Clan Dragonfly-A       40*  320X 8/12/8     134* 9  16/7  13/7  12 19 20* ML+ ML+ ML+ ML+ ML+ SRM-6 art
+Clan Dragonfly-B       40*  320X 8/12/8     134* 9  16/7  13/7  12 19 20* PPC+ SPL SPL Fl
+Clan Dragonfly-C       40*  320X 8/12/8     134* 9  16/7  13/7  12 19 20* ML+ ML+ Fl Fl Fl MG MG MG MG MG
+Clan Dragonfly-D       40*  320X 8/12/8     134* 9  16/7  13/7  12 19 20* ML+ ML+ SL+ LRM-5 STK-6
+Clan Fenris            45*  360X 8/12/0     144* 9  19/8  14/7  14 19 24* PPC+ SL+ STK-2 Beagle
+Clan Fenris-A          45*  360X 8/12/0     144* 9  19/8  14/7  14 19 24* ML+ ML+ LB/2 ams
+Clan Fenris-B          45*  360X 8/12/0     144* 9  19/8  14/7  14 19 24* LL+ SPL SRM-6 SRM-4
+Clan Fenris-C          45*  360X 8/12/0     144* 9  19/8  14/7  14 19 24* SL+ LRM-5 LRM-5 LRM-5 art art art
+Clan Fenris-D          45*  360X 8/12/0     144* 9  19/8  14/7  14 19 24* MPL MPL MPL MPL ams
+Clan Black Hawk        50   250X 5/8/5      156  9  23/8  15/7  16 20 36* ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+ ML+
+Clan Black Hawk-A      50   250X 5/8/5      156  9  23/8  15/7  16 20 28* PPC+ PPC+ MPL ams
+Clan Black Hawk-B      50   250X 5/8/5      156  9  23/8  15/7  16 20 28* LPL SL+ Ult/5 MG MG
+Clan Black Hawk-C      50   250X 5/8/5      156  9  23/8  15/7  16 20 28* SPL GR SRM-4
+Clan Black Hawk-D      50   250X 5/8/5      156  9  23/8  15/7  16 20 28* LB/5 LRM-20
+Clan Ryoken            55*  330X 6/9/0      185* 9  25/11 17/9  18 26 42* LL+ LL+ ML+ ML+ ML+
+Clan Ryoken-A          55*  330X 6/9/0      185* 9  25/11 17/9  18 26 20* MPL MPL MPL MPL LRM-20 STK-6 STK-6
+Clan Ryoken-B          55*  330X 6/9/0      185* 9  25/11 17/9  18 26 26* ML+ ML+ ML+ ML+ ML+ ML+ Ult/20
+Clan Ryoken-C          55*  330X 6/9/0      185* 9  25/11 17/9  18 26 20* LPL MPL MPL LB/10
+Clan Ryoken-D          55*  330X 6/9/0      185* 9  25/11 17/9  18 26 20* LRM-20 LRM-20 SRM-2 SRM-2 Narc
+
+NAME                  Tons  Pow    W/R/J   Arm   H  Cen  Side Arm Leg HS  Weapons
+Clan Vulture           60   300X 5/8/0      163* 9  23/7  16/7  16 23 24* LPL LPL MPL MPL LRM-20 LRM-20
+Clan Vulture-A         60   300X 5/8/0      163* 9  23/7  16/7  16 23 24* PPC+ LB/5 SRM-6 SRM-6 SRM-6 SRM-6 SRM-6 SRM-6
+Clan Vulture-B         60   300X 5/8/0      163* 9  23/7  16/7  16 23 24* LL+ LL+ MPL MPL MPL LRM-20 STK-6 STK-6 art
+Clan Vulture-C         60   300X 5/8/0      163* 9  23/7  16/7  16 23 24* GR GR
+Clan Loki              65   325X 5/8/0      128  9  17/8  14/7  11 15 26* target PPC+ PPC+ ML+ ML+ ML+ MG STK-6 ECM Beagle
+Clan Loki-A            65   325X 5/8/0      128  9  17/8  14/7  11 15 26* LL+ LL+ ML+ Ult/5 MG MG MG LRM-20 Narc Beagle
+Clan Loki-B            65   325X 5/8/0      128  9  17/8  14/7  11 15 26* SL+ GR LB/5 SRM-6 SRM-6 art art
+Clan Thor              70   350X 5/8/5      182* 9  27/8  22/7  17 23 28* PPC+ LB/10 LRM-15
+Clan Thor-A            70   350X 5/8/5      182* 9  27/8  22/7  17 23 28* LPL GR SRM-6
+Clan Thor-B            70   350X 5/8/5      182* 9  27/8  22/7  17 23 28* LRM-20 LRM-20 SRM-4 SRM-4 Narc ams
+Clan Thor-C            70   350X 5/8/5      182* 9  27/8  22/7  17 23 28* LL+ SL+ Ult/20 STK-6
+Clan Thor-D            70   350X 5/8/5      182* 9  27/8  22/7  17 23 40* target LL+ LL+ ML+ ML+ MG ams
+Clan Mad Cat           75*  375X 5/8/0      230* 9  36/9  25/7  24 32 34* LL+ LL+ ML+ ML+ MPL SL+ MG MG LRM-20 LRM-20
+Clan Mad Cat-A         75*  375X 5/8/0      230* 9  36/9  25/7  24 32 42* PPC+ PPC+ MPL MPL MPL STK-6
+Clan Mad Cat-B         75*  375X 5/8/0      230* 9  36/9  25/7  24 32 30* LPL SPL SL+ GR LRM-10 SRM-4 art art
+Clan Mad Cat-C         75*  375X 5/8/0      230* 9  36/9  25/7  24 32 30* LL+ LL+ SL+ Ult/5 LRM-15 LRM-15 ams
+Clan Mad Cat-D         75*  375X 5/8/0      230* 9  36/9  25/7  24 32 30* PPC+ PPC+ STK-6 STK-6 STK-6 STK-6
+
+NAME                  Tons  Pow    W/R/J   Arm   H  Cen  Side Arm Leg HS  Weapons
+Clan Man O'War         80   400X 5/8/0      211* 9  30/10 24/10 23 24 32* SL+ LB/5 LB/5 SRM-6 SRM-6
+Clan Man O'War-A       80   400X 5/8/0      211* 9  30/10 24/10 23 24 32* PPC+ PPC+ LPL ML+ MPL SL+
+Clan Man O'War-B       80   400X 5/8/0      211* 9  30/10 24/10 23 24 32* GR LRM-10 SRM-4 art art
+Clan Man O'War-C       80   400X 5/8/0      211* 9  30/10 24/10 23 24 32* ML+ ML+ ML+ ML+ ML+ ML+ Ult/20 ap ap ap
+Clan Masakari          85   340X 4/6/0      257* 9  42/10 26/10 28 34 40* target PPC+ PPC+ PPC+ PPC+ LRM-10
+Clan Masakari-A        85   340X 4/6/0      257* 9  42/10 26/10 28 34 40* target LL+ LL+ LB/10 LRM-15 STK-6
+Clan Masakari-B        85   340X 4/6/0      257* 9  42/10 26/10 28 34 40* target ML+ ML+ ML+ GR SRM-6 SRM-6 Narc
+Clan Masakari-C        85   340X 4/6/0      257* 9  42/10 26/10 28 34 44* target PPC+ PPC+ LPL LPL Fl
+Clan Gladiator         95   380X 4*/6/4     259* 9  37/9  20/10 32 40 38* LL+ LL+ GR MG
+Clan Gladiator-A       95   380X 4*/6/4     259* 9  37/9  20/10 32 40 38* LPL LPL LPL ML+ ML+ ML+ ML+ MG
+Clan Gladiator-B       95   380X 4*/6/4     259* 9  37/9  20/10 32 40 38* PPC+ SL+ Ult/20 ams
+Clan Gladiator-D       95   380X 4*/6/4     259* 9  37/9  20/10 32 40 38* LPL MPL MPL MPL SPL SPL SPL SPL SPL SRM-6 SRM-6
+Clan Daishi            1

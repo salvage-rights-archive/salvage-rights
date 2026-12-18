@@ -1,0 +1,33 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_lld_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_lld_v1_zip_20261218.zip
+TITLE: pa_s_lld_v1.zip
+
+ZIP archive with 2 entries:
+  LLD.dpk (169339 bytes)
+  LLD.txt (750 bytes)
+
+--- Preview: LLD.txt ---
+Last Line of Defense
+by Erik Mambu
+ErikMambu@aol.com
+Solo Mission
+
+Mission Objectives: Defend City Hall (primary), Defend Surrounding Buildings (secondary), 
+Destroy all Attacking Forces (primary)
+
+Mission Settings: Small Artillery: 2
+		  Large Artillery: 0
+		  Sensor Probes: 0
+		  Camera Drones: 0
+		  Time Limit: 25 minutes
+		  Resource Points: 225000
+		  Drop Limit: 275 tons
+		  Tech. Base: IS
+		  Planet: Port Arthur
+		  Difficulty: Regular
+
+Author's Notes: I tried to make this challenging without being impossible.
+I spent a lot of time on the story too(mission description). I'd really 
+like people to comment on it. If I get positive feedback, I may use it as  
+a base for a campaign (maybe, if I have enough time). :)

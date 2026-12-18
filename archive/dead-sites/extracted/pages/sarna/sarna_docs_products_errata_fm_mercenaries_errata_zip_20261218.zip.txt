@@ -1,0 +1,21 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/errata/fm_mercenaries_errata.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_errata_fm_mercenaries_errata_zip_20261218.zip
+TITLE: fm_mercenaries_errata.zip
+
+ZIP archive with 1 entries:
+  fm_mercenaries_errata.txt (536 bytes)
+
+--- Preview: fm_mercenaries_errata.txt ---
+Field Manual Mercenary 
+ 
+ERRATA 1.0
+
+Compiled Errata for the First printing as of 10/1/00
+
+Unit Paperwork (p. 135)
+In the last sentence of the second paragraph, cut the entire sentence, "A sample form for the First Battalion of the unit Storm's Metal Thunder is provided on page 162."
+
+The Recruiting Roll (p. 140)
+Change the first sentence in the first paragraph-"To recruit a new member, the recruiting character rolls 2D6."-to, "To recruit a new member, the recruiting character rolls 2D6 against a Target Number of 8." 
+

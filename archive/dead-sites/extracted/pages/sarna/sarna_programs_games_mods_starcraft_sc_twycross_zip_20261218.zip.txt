@@ -1,0 +1,121 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mods/starcraft/sc_twycross.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mods_starcraft_sc_twycross_zip_20261218.zip
+TITLE: sc_twycross.zip
+
+ZIP archive with 2 entries:
+  readme.txt (5033 bytes)
+  (2)Twycross.scx (178662 bytes)
+
+--- Preview: readme.txt ---
+
+Second Battle of Twycross
+The Great Gash
+7 December 3057
+
+----------------------------------------
+History
+
+
+-----------------------------------------
+The opposing forces....
+
+
+*Wolf Clan Forces*
+
+13th Wolf Guards Cluster (The Wolf Spiders)
+Star Colonel Khan Natasha Kerensky
+
+Widow Command Star #
+(5 BattleMechs, 5 Goliaths total)
+This star inclues a "Goliath" hero unit named Natasha Kerensky.
+
+Trinary Alpha (Star Captain Samis) #
+(5 BattleMechs each, 15 Goliaths total)
+
+Trinary Bravo #
+(5 BattleMechs each, 15 Goliaths total)
+
+Trinary Charlie (Star Captain Nigel Wallace) #
+(5 BattleMechs each, 15 Goliaths total)
+
+Trinary Delta (Star Captain Olin Dubczeck) #
+(5 Elemental Points each, 75 total elementals, 50 marines, 20 firebats) 
+This Trinary is one star short (I ran out of assignable units because of StarCraft's 200 "unit" limit)
+
+
+*Clan Jade Falcon Forces*
+
+Jade Falcon Guards
+Star Colonel Ravill Pryde
+
+Command Star #
+(5 BattleMechs, 5 Goliaths)
+
+Trinary Alpha #
+(5 BattleMechs each, 15 Goliaths)
+
+Trinary Bravo #
+(5 BattleMechs each, 15 Goliaths)
+
+Trinary Charlie #
+(5 BattleMechs each, 15 Goliaths)
+
+Trinary Delta #
+GGD Nova (5 BattleMechs, 5 Elemental Points, 5 Goliaths, 15 marines, 10 firebats)
+
+GGD Strider 1 (5 Elemental Points)
+(5 Elemental Points, 15 marines, 10 firebats)
+
+GGD Strider 2 (5 Elemental Points)
+5 Elemental Points, 10 marines)
+(This Star is 3 points below strength because of StarCraft's unit limit)
+
+
+==
+Trinary Echo (Star Captain Evlan)
+Just couldn't fit this Trinary in at all.....
+==
+
+
+*Hero Units*
+For obvious reasons I changed the name of the Hero Goliath Unit in the game to "Natasha/Joanna" and deployed one to each side in the Command Star.  I couldn't figure a way of having two seperate Goliath Hero units, one called Natasha kerensky and the other Joanna, so I gave it the hybrid name as a compromise.  If you know how this cnan be fixed, please let me know. 
+
+
+---------------------------------------
+Auxiliary units.
+I have included for each force a number of auxiliary forces simply for the purpose of livening things up a bit.  First, each side gets 4 SCVs (3 at the unit HQ and one with the Fighters).  These are for repair purposes only.  Which is a moot point since there are no resources to mine on the map.  Second, there are the fighters (10 wraiths to each side).  In effect, the AeroTech fighters form a Binary to reinforce each cluster and could be considered the dropship's escort.  Thrid, there are 2 dropships.  Also, each side has a very minimal base defended by two bunkers, two missle turrets and two siege tanks.  The siege tanks cannot move (by design) as you would have to change thier mode, and since technically they have no mode because that has not been built in the tech tree, you can't change them.  These are supposed to represent fixed emplacments, unit artillery, etc.
+
+
+--------------------------------------
+My purpose:
+Simply, I got a little tired of waiting on the good folks at Microsoft et. al. to release the Mission Editor for MechCommander.  Also, myself and a couple of my co-workers have been playing with BroodWar as of late and consequently I have StarCraft on the mind....  so, we get BattleCraft!, or um, StarTech!  Oh whatever.
+
+-------------------------------------
+Installation & Requirements
+Well, pretty much you copy the file (2)Twycross.scx to your StarCraft "maps" folder, which probably is:
+
+C:\Program Files\Starcraft\maps
+
+You will have to have a copy of the StarCraft Expansion Pack, Brood War to play this scenario.  I'm sorry but I used one of the tile sets from it to create the terrain.  
+
+*********** Also, when playing the map, to get it to play as it was intended to be
+*IMPORTANT* played, you need to set the game type to "USE MAP SETTINGS".  This is one
+*********** of the first maps I've designed and I probably screwed some things up
+so this is the way i've been able to get it to work like I wanted it to.  What this 
+means is that it is intended as a two player "only" scenario with each side playing 
+terrans.
+
+Finally, a note.  It is possible to have your SCV's build things, and therefore you can move up the tech tree, but I've tried to limit this in many ways because it goes against both my purpose and the idea of begind battletech (which as a general rule stands in stark opposition to the kind of "abstracted warefare" that starcraft represents).  The whole thing I was going for here was to make something as close to Twycross as I could.  play it in that spirit.....  
+
+------------------------------------
+Stuff at the End
+Enjoy it.  This is just meant for fun.  I'm not trying to make a point, impress anyone, or embarrass anyone.  If I was, I can guarantee you I would've spent more time on this.  Let me know what you think of it...   email:  mishima@steelcommand.com
+
+
+Adrian Craig "Mishima" Smith
+http://dropship.steelcommand.com
+mishima@steelcommand.com
+
+v 1.0
+Initial release: 7/29/99

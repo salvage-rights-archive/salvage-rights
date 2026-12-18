@@ -1,0 +1,370 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/previews/field_manual_mercenaries_revised/fm_mercs_rev_recordsheets_4-8.pdf
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_previews_field_manual_mercenaries_revised_fm_mercs_13c58e_20261218.pdf
+TITLE: fm_mercs_rev_recordsheets_4-8.pdf
+
+FORM SR 3070
+(MERCENARY FORCE ROSTER)
+
+MERCENARY COMMAND (OR SUBCOMMAND) NAME:
+
+COMBAT ASSETS
+
+List all combat assets and applicable ratings, maintenance costs and support staff here. Use additional forms for larger forces.
+
+                               Rank, Name      Unit Exp. Skill Tech                                         Maintenance                Tech/Mechanic
+                          (Warrior/Unit Cmdr)
+Unit Designation                               Type Rating TNs Rating Cost/Man-Hours/Type (Man-Hours)
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+                                                                                      /                     /            /                     ()
+
+Mercenary Statistics:                   Dragoons Points                            Additional Information:
+                                      =
+Completed Missions:                   =                                            Total Force Support Costs (C-bills):
+                                      =
+Tech Support Generated:            %  =                                            Total Tech Support Required/Provided:                    /
+                                      =
+Med. Support Generated:            %  =                                            Total Med. Support Required/Provided:                    /
+                                      =
+Admin. Support Generated:          %  =                                            Total Admin. Support Required/Provided:                  /
+                                      =
+Transport Capacity:                %  =                                            DropShips (note auxiliaries with an asterisk [*]):
+                                      =
+JumpShip Capable? [ Y ] / [ N ]       =
+                                      =
+Commander Rating:
+
+Force Experience (Avg.):                                                           JumpShips(note auxiliaries with an asterisk [*]):
+
+Level 2/Clan Tech Level:           %
+
+Missions Failed:
+
+Contracts Breached:                                                                Commander's Leadership/Tactics/Negotiation/Scrounge Skills:
+
+Command is in debt? [ Y ] / [ N ]                                                  +     / +                       / +                 / +
+
+MRBC registered? [ Y ] / [ N ]                                                     Mercenary Command Hiring Hall:
+
+TOTAL MERCENARY RATING:                                                            Mercenary Command Base World:
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.
+
+
+FORM SR 3070A (EQUIPMENT AND
+              SALVAGE INVENTORY)
+
+MERCENARY COMMAND/SUBCOMMAND:                                                                                     DATE:
+
+Weaponry/Equipment       Quantity    Weaponry/Equipment                             Quantity                  Weaponry/Equipment      Quantity
+ER Large Laser          [IS] [Clan]  Micro Pulse Laser                             [IS] [Clan]                Improved C3 Computer   [IS] [Clan]
+ER Medium Laser                      Flamer                                                                   ECM Suite (Guardian)
+ER Small Laser                       Heavy Large Laser                                                        TAG
+ER Micro Laser                       Heavy Medium Laser                                                       Light TAG
+ER PPC                               Heavy Small Laser
+Large Laser                          Anti-Personnel Pod
+Medium Laser                         Artemis IV FCS
+Small Laser                          Active Probe (Beagle)
+PPC                                  Light Active Probe
+Large Pulse Laser                    CASE
+Medium Pulse Laser                   C3 Computer (Master)
+Small Pulse Laser                    C3 Slave
+
+Weaponry or Equipment    Quantity       Ammo                                       Weaponry or Equipment                 Quantity       Ammo
+Anti-Missile System     [IS] [Clan]  (shots/type)                                  Streak SRM 4                        [IS] [Clan]   (shots/type)
+Autocannon/2                                                                       Streak SRM 6
+Autocannon/5                                                                       Arrow IV System                 Quantity/Tonnage      Notes
+Autocannon/10                                                                      Sniper Artillery Piece              [IS] [Clan]
+Autocannon/20                                                                      Thumper Artillery Piece
+Flamer (Vehicle)                                                                   Long Tom Artillery Piece
+Heavy Gauss Rifle
+Gauss Rifle                                                                        Components
+Light Gauss Rifle                                                                  Cockpit
+LB 2-X Autocannon                                                                  Life Support System
+LB 5-X Autocannon                                                                  Sensors
+LB 10-X Autocannon                                                                 Upper Arm ('Mech only)
+LB 20-X Autocannon                                                                 Lower Arm ('Mech only)
+Light Machine Gun                                                                  Hand ('Mech only)
+Machine Gun                                                                        Upper Leg ('Mech only)
+Heavy Machine Gun                                                                  Lower Leg ('Mech only)
+Rotary Autocannon/2                                                                Foot ('Mech only)
+Rotary Autocannon/5                                                                Jump Jets
+Ultra Autocannon/2                                                                 Heat Sink (Single)
+Ultra Autocannon/5                                                                 Heat Sink (Double)
+Ultra Autocannon/10
+Ultra Autocannon/20                                                                Components                      Total Points      Notes
+Improved Narc Launcher
+Narc Missile Beacon                                                                Standard Armor (points)
+ATM 3
+ATM 6                                                                              F.F. Armor (IS, points)
+ATM 9
+ATM 12                                                                             F.F. Armor (Clan, points)
+LRM 5
+LRM 10                                                                             Stealth Armor (IS, points)
+LRM 15
+LRM 20                                                                             Standard Int. Struct. (points)
+MRM 10
+MRM 20                                                                             Endo Steel Int. Struct. (IS)
+MRM 30
+MRM 40                                                                             Endo Steel Int. Struct. (Clan)
+Rocket Launcher 10
+Rocket Launcher 15                                                                                                 Number and
+Rocket Launcher 20
+SRM 2                                                                              Other Weapons/Equipment Tech Base                 Notes
+SRM 4
+SRM 6                                                                              (Including Engines, Gyros, Targeting Computers, Hatchets, Swords,
+Streak SRM 2
+                                                                                   MASC,Vechicle Lift/Drive and Control Equipment, and so on)
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.
+
+
+   FORM SR 3070B (MERCENARY
+PERSONNEL AND SALARY SHEET)
+
+MERCENARY COMMAND/SUBCOMMAND:                                                                  DATE:
+
+List all staff, including warriors, support members and vessel crews for DropShips and JumpShips owned by the mercenary com-
+mand, and compute salaries based on the rules found in Force Creation (Field Manual: Mercenaries, Revised, p. 137). Use additional
+sheets as needed, or combine infantry squads/vehicle crews to save space (adjusting salaries accordingly).
+
+      COMBAT PERSONNEL                                                                   NON-COMBAT PERSONNEL
+
+Name  Role              Salary                                                     Name  Role  Salary          Man-Hours
+
+TOTAL FORCE SALARY (Base Monthly Contract):
+
+BASE OVERHEAD (Total Force Salary x 0.05):
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.
+
+
+MERCENARY CONTRACT WORKSHEET
+
+GENERAL INFORMATION
+
+Contract Date:                                                                                Hiring Hall, World:
+                                                                                              Employer:
+Mercenary Command Name:                                                                    ) Employer Negotiator (TN):
+
+Mercenary Negotiator (TN):                                                         (+                                                                   (+  )
+
+Freelance Negotiator Fee:                     C-bills
+
+Mercenary Rating (Value):          (          )                                                                                           Base BP:
+
+Negotiator Skill TN Modifier: [(Mercenary)       - (Employer)                              ] (x 10% BP)                           BP Modifier:
+
+Galatea or Outreach (MRBC) Hiring Hall                                                     Other Hiring Hall (-5% BP)             BP Modifier:
+
+Mercenary Command not in debt (War Chest > 0 C-bills)                                      Command in debt (-10% BP)              BP Modifier:
+
+Two-player negotiation (gamemastered)                                                      One-player negotiation (-10% BP) BP Modifier:
+
+                                                                                                                            Final BP Pool:
+
+CONTRACT NEGOTIATION
+
+                               Starting                Mercenary                           Employer        Final                              BP Cost/
+                                                                                            Counter      Position                               Value
+                               Position                Negotiation
+
+Contract Type:                                                                         --  --                           --                    --
+(non-negotiable)
+
+Base Contract Length:
+
+Mercenary seizes agenda (-               BP)     Mercenary: -5 BP per month increased/decreased, max +/- 3 months
+                                                       +10 BP to delete emergency escape clause.
+Employer seizes agenda (+             BP)
+                                                 Employer: +10 BP per month increased/decreased, max +/- 3 months
+      Contract extensions (3 standard)           -10 BP per extension clause deleted (if mercenary seeks shorter term), max -3.
+                                                 -10 BP per extension clause added (if mercenary seeks longer term), max +3.
+
+Base Pay Multiplier:
+
+Veteran (or better) Mercenary Human Resources Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-               BP)     Mercenary: -5 BP per +0.1 multiplier, +2 BP per -0.1 multiplier (max +/- 1.0)
+
+Employer seizes agenda (+             BP)        Employer: -5 BP per +0.2 multiplier, +4 BP per -0.1 multiplier (max +/- 1.0)
+
+Command Rights:
+
+Veteran (or better) Mercenary Command Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-               BP)
+
+                  Employer Offers                                                          Mercenary Counter (BP)
+
+                  Independent                                                                            Liaison (+5)
+
+                      Liaison                                                              Independent (-20)
+
+                      House                                                                Independent (-30), Liaison (-10), Integrated (+5)
+
+                      Integrated                                                           Independent (-40), Liaison (-20), House (-10)
+
+Employer seizes agenda (+             BP) Employer: -10 BP to decrease level (one-level drop, House/Liaison Command only)
+
+                                                 +8 BP to increase level (one-level increase, Independent/House Command only)
+
+Overhead Compensation:                 BP)       Mercenary: -5 BP per level from none, to half, to full
+       Mercenary seizes agenda (-     BP)        +2 BP per level from full, to half, to none
+                                                 Employer: -2 BP per level from none, to half, to full
+       Employer seizes agenda (+
+
+Salvage Rights:
+
+Veteran (or better) Mercenary Logistical Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-               BP)     Mercenary: Add/subtract BP as indicated below for changing salvage rights type.
+
+                                                 -5 BP to increase Exchange/Shared by 5%, +3 to decrease by 5%
+
+Employer Offers                    Mercenary Counter (BP)                                                Employer Take-Back (BP)
+
+Full                   Exchange (+30), Shared (+34), None (+53)                            Exchange (+23), Shared (+26), None (+40)
+
+Shared                      Exchange (-5), Full (-45), None (+19)                                        None (+14)
+
+Exchange                    Shared (+4), Full (-40), None (+23)                                          Shared (+3), None (+17)
+
+None                       Exchange (-30), Shared (-25), Full (-70)                                                     --
+
+Employer seizes agenda (+             BP) Employer: Add/subtract half Mercenary Counter BPs for changing salvage type.
+
+                                                 -3 BP to increase Exchange/Shared by 5%, +2 BP to decrease by 5%
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.
+
+
+MERCENARY CONTRACT WORKSHEET
+                             CONTINUED
+
+                   Starting                  Mercenary                             Employer    Final                    BP Cost/
+                   Position                  Negotiation                            Counter  Position                     Value
+
+Support Rights:
+
+Veteran (or better) Mercenary Administrator (any type not employed elsewhere, +5 BP for this item only)
+
+Mercenary seizes agenda (-        BP) Mercenary: Add/subtract BP as indicated below for changing support rights type.
+
+                                             -5 BP to increase Straight/Battle Loss by 5%, -3 BP to increase Both by 5% (per type)
+
+                                             +3 BP to decrease Straight/Battle Loss by 5%, +3 BP to decrease Both by 5% (per type)
+
+Employer Offers             Mercenary Counter (BP)                                           Employer Take-Back (BP)
+
+Both               Battle Loss (+19), Straight (+26), None (+34)                   Battle Loss (+14), Straight (+20), None (+26)
+
+Battle Loss        Both (-25), Straight (+8), None (+15)                                     Straight (+6), None (+11)
+
+Straight           Both (-35), Battle Loss (-10), None (+8)                                  None (+6)
+
+None               Both (-45), Battle Loss (-20), Straight (-10)                                 --
+
+Employer seizes agenda (+         BP) Employer: Add/subtract half Mercenary Counter BPs for changing support type.
+
+                                             -3 BP to increase Straight/Battle Loss by 5%, -2 BP to increase Both by 5% (per type)
+
+                                             +2 BP to decrease Straight/Battle Loss by 5%, +1 BP to decrease Both by 5% (per type)
+
+Transport Rights:
+
+Veteran (or better) Mercenary Transport Administrator (+5 BP, this item only)
+
+Mercenary seizes agenda (-        BP)        Mercenary: Add/subtract BP as indicated below for changing transport type.
+
+                                             -3 BP to increase Partial by 5%, +2 BP to decrease by 5%
+
+Employer Offers             Mercenary Counter (BP)                                 Employer Take-Back (BP)
+
+Full                        Partial (+23), None (+38)                              Partial (+17), None (+29)
+
+Partial                           Full (-30), None (+15)                                     None (+11)
+
+None                              Full (-50), Partial (-20)                                  --
+
+Employer seizes agenda (+         BP)        Employer: Add/subtract half Mercenary Counter BPs for changing transport type.
+
+                                             -2 BP to increase Partial by 5%, +1 BP to decrease by 5%
+
+Renegotiations:
+       Renegotiations. (Note that renegotiating any point doubles the BP costs, but not the value of any concessions.)
+       No renegotiations. Contract terms accepted as currently negotiated.
+
+FINAL CONTRACT TERMS:
+
+Contract Payment (Base Monthly Salary x Base Pay Multiplier x Contract Length)               =                                    C-bills
+                                                                                                                                  C-bills
+Contract Support Payment (Monthly Support Cost x Straight Support % x Contract Length)       =                                    C-bills
+                                                                                                                                  C-bills
+Contract Transport Payment ([Owned Vessel Costs, FM: M(R) p. 170] x Transport %)             =
+
+                                                                                   Total payment due from employer:
+
+MRBC Handling Fee (Contracts negotiated through Outreach or Galatea only)                    =                                    C-bills
+                                                                                                                                  C-bills
+Contract Overhead (Contract Monthly Payment x 0.05, x 0.025 if half-paid, or x 0 if fully paid) =                                 C-bills
+
+                                                                                   Total Pre-Mission Costs:                       C-bills
+
+Sign-on Bonus (Total Payment Due x [BP/2]%)                                                  =                                    C-bills
+
+Final Total Contract Payment Due                                                                                                  C-bills
+
+(Total Payment Due - Total Pre-Mission Costs + Sign-on Bonus)                                =                                    C-bills
+
+Advance: Up to 25% of Final Total Contract Payment (MRBC-handled contracts only)             =
+
+Estimated Transport Fees (Sum of owned and chartered transports, plus jumps and "hazard pay")=
+
+�2004 WizKids, Inc. All rights reserved. Permission to photocpy for personal use.

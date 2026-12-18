@@ -1,0 +1,78 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/mad_cat_hydra.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_mad_cat_hydra_zip_20261218.zip
+TITLE: mad_cat_hydra.zip
+
+ZIP archive with 1 entries:
+  mad_cat_hydra.txt (2354 bytes)
+
+--- Preview: mad_cat_hydra.txt ---
+                          BattleMech Technical Readout
+
+Mad Cat Hydra
+
+Mass: 75 tons
+Chassis: Endo Steel
+Power Plant: 375 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 5
+Tech Factory #13
+(1/2 ton over; ignores 1/4 ton round-up rule)
+Clan name: Timber Wolf
+Kell Hounds / Wolf-in-Exile variant.
+(chassis-standard 15 heat sinks reduced to 10)
+
+Type: Mad Cat Hydra
+Technology Base: Clan Custom
+Tonnage: 75
+
+Equipment                                                Mass
+Internal Structure: ES                                    4.0
+Engine:               375 XL                             19.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            10 [20]                            0
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         230  FF                            12.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            23               36
+   Center Torso (Rear):                       9
+   R/L Torso:               16               25
+   R/L Torso (Rear):                          7
+   R/L Arm:                 12               24
+   R/L Leg:                 16               32
+
+  BV : 1938   Cost : 19538750
+Weapons and Ammo          Location   Critical   Heat     Mass
+LB 10-X AC                    RA         5        2      10.0
+LB 10-X AC                    LA         5        2      10.0
+@LB 10-X AC (20)              RA         2        0       2.0
+@LB 10-X AC (20)              LA         2        0       2.0
+Streak SRM-4                  CT         1        3       2.0
+Streak SRM-4                  LT         1        3       2.0
+Streak SRM-4                  RT         1        3       2.0
+@Streak SRM-4 (25)            LT         1        0       1.0
+ER Medium Laser               LT         1        5       1.0
+ER Medium Laser               RT         1        5       1.0
+*** ACTUATORS RA RH LA LH 
+*** ES CT1 RT1 LT1 RL2 LL2 
+*** FF H1 RT2 LT2 RA1 LA1 
+ 
+*** END
+
+

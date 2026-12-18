@@ -1,0 +1,10 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_4/maps/mw4_map_scrub.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_4_maps_mw4_map_scrub_zip_20261218.zip
+TITLE: mw4_map_scrub.zip
+
+ZIP archive with 4 entries:
+  scrub.tga (37676 bytes)
+  scrub.mw4 (1454677 bytes)
+  scrub.nfo (1332 bytes)
+  scrub.dep (11849 bytes)

@@ -1,0 +1,51 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/pa_s_briar_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_pa_s_briar_v1_zip_20261218.zip
+TITLE: pa_s_briar_v1.zip
+
+ZIP archive with 2 entries:
+  briar.dpk (218383 bytes)
+  briar.txt (1918 bytes)
+
+--- Preview: briar.txt ---
+Author: Precentor Treehawk
+Email address: blkjack@sprynet.com
+Date: 092899
+Zipfile Name: PA_S_Briar.zip
+Mission title: ***The Briar Patch***
+Mission description: Destroy Inner Sphere's Logistics on Antiquita VII and capture key   Command Personnel. Our acquiring possession of this Mech Facility will greatly hamper the ISDF's influence in this quadrant.
+Planet: Port Arthur
+Solo or Multi-player mission: Solo Mission - Veteran to Elite Player
+Primary Mission objective: 
+Target Area One:
+Destroy the Inner Sphere's primary repair facilities North of the river. 
+Target Two:
+Capture and hold Key Military Structures at the ISDF's base.
+Target Three:
+Capture and hold Buildings inside the ISDF's base which contain Inner 
+Sphere Upper Command Personnel.
+Destroy All Enemies:
+This area must be completely purged of the Freebirth's presence, before we can convert it to Clan use. As such, do not call for recovery until every single Freebirth Surat has been hunted down and eliminated.
+Mission settings:
+		FIRE SUPPORT:
+		ARTILLERY:      1 Small    0 Large
+		SENSOR PROBE:   2
+		CAMERA DRONE:   1
+
+****CLASSIFIED****
+	Logistics:
+		Starting RP:   920000
+		Number of Units: 12 max
+		Weight Allowance: 750 tons
+		Technology Base: Clan
+	Design Notes:
+16 Hours construction time
+21 minutes average play-time
+45 units total appear in scenario
+Contains Solo and Multi-player caches
+Contains Enemy Unit Reinforcements
+Contains Mines, Turrets, Patrols and Allied Support
+Author comments:
+Very rough scenario, involves taking and holding against reinforced units, a large field of movement and awesome terrain detail. Split landing zones for more tactics. The Enemy Unit AI is cultured to appear much more reactionary to the player's actions, a delayed assault on the base can cause the mission to be failed if reinforcing units arrive before the players own forces are there to defend it.
+
+

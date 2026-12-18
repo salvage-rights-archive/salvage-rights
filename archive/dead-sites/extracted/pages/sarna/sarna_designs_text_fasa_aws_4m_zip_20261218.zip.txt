@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/aws-4m.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_aws_4m_zip_20261218.zip
+TITLE: aws-4m.zip
+
+ZIP archive with 1 entries:
+  aws-4m.txt (1633 bytes)
+
+--- Preview: aws-4m.txt ---
+_____AWS-4M__________________________________AWSOME_______________________
+
+
+
+TONNAGE:						80
+
+INTERNAL STRUCTURE:					 8
+
+ENGINE:				325 XL			11.25
+
+	WALKING MP:	4(5)
+	RUNNING MP:	6(8)
+	JUMPING MP:	0
+
+HEAT SINKS:			20(40)			10.0
+
+GYRO:							 4.0
+
+COCKPIT:						 3.0
+
+ARMOR FACTOR:		 	247			15.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		 9
+	CENTER TORSO		25		40/10
+	Rt/Lt TORSO		17		24/10
+	Rt/Lt ARM		13		26
+	Rt/Lt LEG		17		34
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+PPC				RA		3		 7.0
+ER PPC				RT		3		 7.0
+ER PPC				LT		3		 7.0
+Medium Pulse Laser		CT		1		 2.0
+Medium Pulse Laser		CT		1		 2.0
+Small Laser			RT		1		 0.5
+Small Laser			RT		1		 0.5
+Small Laser			LT		1 		 0.5
+Small Laser			LT		1		 0.5
+Small Pulse Laser		 H		1		 1.0
+TS Myomer			RT		1		 0.0
+TS Myomer			LT		1		 0.0
+TS Myomer			RL		2		 0.0
+TS Myomer			LL		2		 0.0
+
+
+	The major problem of the AWSOME mech has always been it heat.  In 
+the 3025 version it was controllable by fireing in a 3-2 or 3-3-2 
+pattern.  Unfortunatly the high heat of the ER PPC and the space required 
+for freezers makes it impossible to effectively use 3 ER PPCs so the 
+solution is simple replace one of the ER PPC with the older cooler model 
+and to compensate for the minimum range install MUCH better in-close 
+weapons there-by solving this mechs secondary long-standing problem; no 
+in-close fighting ability.  The TS Myomer is a bonus because since this 
+mech invariably gets heated up anyways, what the hell.  Heat it up and 
+profit.  Welcome to the wonderful world of a TOTALLY AWSOME 86.4 kph.
+
+Adam Kroger
+Kroger@knuth.mtsu.edu 
+

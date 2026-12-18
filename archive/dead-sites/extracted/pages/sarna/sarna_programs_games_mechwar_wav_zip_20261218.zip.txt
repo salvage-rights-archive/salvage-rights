@@ -1,0 +1,18 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar/wav.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar_wav_zip_20261218.zip
+TITLE: wav.zip
+
+ZIP archive with 12 entries:
+  Cannon1.wav (54766 bytes)
+  Cannon2.wav (27650 bytes)
+  Rifle2.wav (20072 bytes)
+  Rifle1.wav (24436 bytes)
+  Machgun4.wav (19948 bytes)
+  Machgun3.wav (58878 bytes)
+  Machgun2.wav (44478 bytes)
+  Machgun1.wav (33118 bytes)
+  Kill3.wav (36120 bytes)
+  Cannon4.wav (33282 bytes)
+  Cannon3.wav (33128 bytes)
+  Sir1.wav (11832 bytes)

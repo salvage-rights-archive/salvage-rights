@@ -1,0 +1,16 @@
+SOURCE: https://www.sarna.net/files/download/designs/btech_2.2/fasa/btechmks.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_btech_2_2_fasa_btechmks_zip_20261218.zip
+TITLE: btechmks.zip
+
+ZIP archive with 4 entries:
+  CLAN3055.MEC (10841 bytes)
+  IS2750.MEC (5860 bytes)
+  CLAN3050.MEC (21682 bytes)
+  btechmks.txt (164 bytes)
+
+--- Preview: btechmks.txt ---
+btechmks.zip is a set of files to be used for BTECH 2.2.  It includes
+the Inner Sphere and Clan Mechs from 3055, and and updated clan3050.mec
+data file.  Enjoy!
+

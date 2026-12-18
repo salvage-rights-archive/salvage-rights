@@ -1,0 +1,39 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/cl-masc.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_cl_masc_zip_20261218.zip
+TITLE: cl-masc.zip
+
+ZIP archive with 1 entries:
+  cl-masc.txt (4811 bytes)
+
+--- Preview: cl-masc.txt ---
+ORIG  NAME                    IS NAME                 TON M E S A H BV    CV    MNA C-BILLS   ENG W/R/J     AF  H  CT     SIDE   A  L  HS WEAPONS
+OM50  Fire Moth-A             Dasher-A                20  O X E F D 550   1313  103 4357300   200 10/15/0   38  5  5/2    4/2    3  4  10 SSRM4(25) ams(24) beagle tag masc
+OM50  Fire Moth-B             Dasher-B                20  O X E F D 840   1334  104 4096600   200 10/15/0   38  5  5/2    4/2    3  4  10 2xMPL MG(100) ecm apod masc
+OM50  Fire Moth-C             Dasher-C                20  O X E F D 636   1276  105 4057300   200 10/15/0   38  5  5/2    4/2    3  4  10 2xLRM5(48) ams(48) masc
+OM50  Fire Moth-D             Dasher-D                20  O X E F D 1446  1363  106 4171300   200 10/15/0   38  5  5/2    4/2    3  4  10 5xML+ FL tarcomp masc
+OM60  Fire Moth-H             Dasher-H                20  O X E F D 495   0     0   3971801   200 10/15/0   38  5  5/2    4/2    3  4  11 9xHSL tarcomp masc
+OM50  Fire Moth-Primary       Dasher-Primary          20  O X E F D 982   1311  107 4189300   200 10/15/0   38  5  5/2    4/2    3  4  10 2xML+ SRM6(15) SRM4(25) masc
+2L60  Snow Fox                Snow Fox                20  Q     F   627   921   0   1820440   160 8/12/0    77  9  9/3    8/2    8  8  10 ML+ 2xSL+ masc
+2L60  Snow Fox 2              Snow Fox 2              20  Q     F   501   0     0   1877440   160 8/12/0    48  9  7/2    4/0    5  6  10 LRM10(12) masc
+FMCC  Hellion-A               Hellion-A               30  O X E F D 1348  0     0   6459375   210 7/11/0    105 9  15/5   10/4   10 14 10 3xLRM10(36) ML+ masc
+FMCC  Hellion-B               Hellion-B               30  O X E F D 1030  0     0   6894875   210 7/11/0    105 9  15/5   10/4   10 14 13 HLL 4xHML HSL masc
+FMCC  Hellion-Primary         Hellion-Primary         30  O X E F D 1439  0     0   6600425   210 7/11/0    105 9  15/5   10/4   10 14 10 4xML+ LRM10(12) 3xSSRM2(50) masc
+BLTH  Shadow Cat-A            Shadow Cat-A            45  O X E F D 1972  3486  415 11882363  270 6/9/6     134 8  20/6   18/4   10 18 13 2xLL+ SSRM6(30) beagle masc
+BLTH  Shadow Cat-B            Shadow Cat-B            45  O X E F D 2123  3366  416 12688613  270 6/9/6     134 8  20/6   18/4   10 18 10 2xLRM15(32) 2xML+ artemis beagle ecm masc
+BLTH  Shadow Cat-Primary      Shadow Cat-Primary      45  O X E F D 2057  3050  414 11662385  270 6/9/6     134 8  20/6   18/4   10 18 10 GR(16) 2xML+ beagle masc
+2L60  Stalking Spider         Stalking Spider         50  Q     F D 1884  0     0   5781500   250 5/8/5     154 9  21/6   15/4   20 20 11 PPC+ 2xSRM4(25) 2xMPL masc
+OM58  Black Lanner-A          Black Lanner-A          55  O X E F D 1801  3457  0   18060050  385 7/11/0    154 9  26/7   16/5   13 22 10 PPC+ 2xMPL beagle ecm tag masc
+OM58  Black Lanner-B          Black Lanner-B          55  O X E F D 1636  3397  0   17438029  385 7/11/0    154 9  26/7   16/5   13 22 10 2xLRM20(18) masc
+OM58  Black Lanner-C          Black Lanner-C          55  O X E F D 1900  3741  0   17639654  385 7/11/0    154 9  26/7   16/5   13 22 13 6xML+ SSRM6(15) masc
+OM58  Black Lanner-D          Black Lanner-D          55  O X E F D 1390  3385  0   17469654  385 7/11/0    154 9  26/7   16/5   13 22 10 2xMPL 2xSL+ 2xSRM6(30) 4xMG(100) FL beagle masc
+OM58  Black Lanner-Primary    Black Lanner-Primary    55  O X E F D 1657  3501  0   17876029  385 7/11/0    154 9  26/7   16/5   13 22 10 LL+ 2xML+ LRM10(12) SRM6(15) ecm masc
+FMCC  Hellfire                Hellfire                60        F D 1495  0     0   6824960   240 4/6/0     173 9  24/10  20/7   19 19 17 HLL 2xHML 2xHSL 2xML+ 3xLRM10(36) masc
+INVC  Thresher                Thresher                60    X E   D 2043  4498  0   13051760  300 5/8/5     152 9  22/7   17/5   14 21 13 UAC10(20) 2xSRM6(30) 2xMPL ML+ masc
+OM50  Executioner-A           Gladiator-A             95  O X   F D 2761  8003  774 37137416  380 4/6/4     259 9  37/9   20/10  32 40 19 3xLPL 4xML+ 2xMG(200) masc
+OM50  Executioner-B           Gladiator-B             95  O X   F D 2811  7923  775 37290978  380 4/6/4     259 9  37/9   20/10  32 40 19 UAC20(15) PPC+ 2xSL+ ams(24) masc
+OM50  Executioner-C           Gladiator-C             95  O X   F D 2531  7402  776 37298291  380 4/6/4     259 9  37/9   20/10  32 40 16 UAC20(15) LRM20(18) SL+ tarcomp masc
+OM50  Executioner-D           Gladiator-D             95  O X   F D 2384  7944  777 36671853  380 4/6/4     259 9  37/9   20/10  32 40 19 LPL 3xMPL 5xSPL SRM6(45) SRM6 FL masc
+OM60  Executioner-H           Gladiator-H             95  O X   F D 2500  0     0   36318791  380 4/6/4     259 9  37/9   20/10  32 40 16 UAC20(20) HLL 2xML+ FL masc
+OM50  Executioner-Primary     Gladiator-Primary       95  O X   F D 2586  7943  773 36696228  380 4/6/4     259 9  37/9   20/10  32 40 19 GR(16) 2xLL+ MG(200) masc
+

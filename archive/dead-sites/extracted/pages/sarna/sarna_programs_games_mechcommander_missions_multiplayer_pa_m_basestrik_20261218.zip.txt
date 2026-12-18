@@ -1,0 +1,30 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/multiplayer/pa_m_basestrike_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_multiplayer_pa_m_basestrik_20261218.zip
+TITLE: pa_m_basestrike_v1.zip
+
+ZIP archive with 2 entries:
+  base strike.txt (647 bytes)
+  BaseStrk.dpk (175069 bytes)
+
+--- Preview: base strike.txt ---
+Author: Vereth
+
+Email: Avalon@onramp.net
+
+Mission: Base Strike 
+
+Description: Team 1 has 30 minutes to capture the enemy base.
+                   Team 2 has to hold off the attackers for 30 minutes
+
+
+
+Planet: Port Arther
+Mission Type: Multiplyer
+Primary Objective Team1: Capture 4 turret controlls 1 sensor controll 1 hyper pluse generator 
+                                         1 Head Quarters Building (not invincible)
+Primary Objective Team2: Deffend 4 turret controlls 1 sensor controll 1 hyper pluse generator
+                                         1 Head QUarters Building (not invincible)
+
+Rp: 300000
+Drop Limit: 990

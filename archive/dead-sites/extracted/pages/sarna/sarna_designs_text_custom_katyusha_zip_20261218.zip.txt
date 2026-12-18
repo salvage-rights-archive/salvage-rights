@@ -1,0 +1,72 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/katyusha.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_katyusha_zip_20261218.zip
+TITLE: katyusha.zip
+
+ZIP archive with 1 entries:
+  katyusha.txt (2154 bytes)
+
+--- Preview: katyusha.txt ---
+                          BattleMech Technical Readout
+
+Katyusha
+
+Mass: 60 tons
+Chassis: Endo Steel
+Power Plant: Vlar 300 XL
+Cruising Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+Tech Factory #13
+
+Type: Katyusha
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 60
+
+Equipment                                                Mass
+Internal Structure: ES                                    3.0
+Engine:               300 XL                              9.5
+   Walking MP:          5
+   Running MP:          8 
+   Jumping MP:          0
+Heat Sinks:            11 [22]                            1
+Gyro:                                                     3
+Cockpit:                                                  3
+Armor Factor:         200                                12.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            20               31
+   Center Torso (Rear):                       8
+   R/L Torso:               14               21
+   R/L Torso (Rear):                          7
+   R/L Arm:                 10               20
+   R/L Leg:                 14               28
+
+  BV : 1183   Cost : 11908560
+Weapons and Ammo          Location   Critical   Heat     Mass
+C3 Slave                       H         1        0       1.0
+Small Laser                   CT         1        1       0.5
+Medium Laser                  CT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+Medium Laser                  RT         1        3       1.0
+MRM-30                        RT         5       10      10.0
+MRM-30                        LT         5       10      10.0
+@MRM-30 (24)                  LT         3        0       3.0
+CASE                          LT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+*** ES LA1 LA1 LA1 LA1 LA1 LA1 LA1 RA1 RA1 RA1 RA1 RA1 RA1 RA1 
+ 
+*** END
+
+

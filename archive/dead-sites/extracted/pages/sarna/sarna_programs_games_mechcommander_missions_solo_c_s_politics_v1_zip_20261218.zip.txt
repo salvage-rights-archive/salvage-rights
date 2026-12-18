@@ -1,0 +1,38 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechcommander/missions/solo/c_s_politics_v1.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechcommander_missions_solo_c_s_politics_v1_zip_20261218.zip
+TITLE: c_s_politics_v1.zip
+
+ZIP archive with 2 entries:
+  Politics.dpk (209726 bytes)
+  Politics.txt (966 bytes)
+
+--- Preview: Politics.txt ---
+Author: Bravo6
+
+E-mail: edpearce@msn.com
+
+Title: C_S_Politics_v1
+
+Mission Description: Destroy or capture objectives without 
+collateral damage to non-combatants or their facilitis..
+
+Planet: Cermak 
+
+Primary objective: Destroy Air Base Command Center and 
+Targeting Array. Capture Research Centers.
+
+Mission settings: Small artillery: 3
+		  Large artillery: 0
+                  Sensor probes: 2
+                  Camera drones: 0
+                  Time Limit: none
+                  Resource points: 300000
+                  Drop limit: 250
+                  Tech. Base: Inner Sphere
+
+Author coments: The mission takes place far to the rear of enemy sector.
+Morale is low among non-combatants and Intel determines that they would 
+come over to our side if we were to make a gesture of protecting their 
+lives and property while conducting our mission. It is a political 
+neccessity to prevent any chance of damage to our potential allies.

@@ -1,0 +1,71 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/grd-1n_guardian.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_grd_1n_guardian_zip_20261218.zip
+TITLE: grd-1n_guardian.zip
+
+ZIP archive with 1 entries:
+  grd-1n_guardian.txt (2078 bytes)
+
+--- Preview: grd-1n_guardian.txt ---
+                          BattleMech Technical Readout
+
+GRD-1N Guardian
+
+Mass: 15 tons
+Chassis: Standard
+Power Plant: Leenex 60
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: None
+   Jump Capacity: 0 meters
+Armor: Standard
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 1
+BattleTechnology #13
+
+Type: GRD-1N Guardian
+Technology Base: Inner Sphere Level 2 Custom
+Tonnage: 15
+
+Equipment                                                Mass
+Internal Structure:                                       1.5
+Engine:                60                                 1.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          0
+Heat Sinks:            10                                 0
+Gyro:                                                     1
+Cockpit:                                                  3
+Armor Factor:          48                                 3.0
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                4
+   Center Torso:             5                6
+   Center Torso (Rear):                       4
+   R/L Torso:                4                6
+   R/L Torso (Rear):                          2
+   R/L Arm:                  2                4
+   R/L Leg:                  3                5
+
+  BV : 151   Cost : 863535
+Weapons and Ammo          Location   Critical   Heat     Mass
+Machine Gun                   LA         1        0       0.5
+Machine Gun                   LT         1        0       0.5
+Machine Gun                   CT         1        0       0.5
+Machine Gun                   RT         1        0       0.5
+Machine Gun                   RA         1        0       0.5
+@Machine Gun (200)            RT         1        0       1.0
+@Machine Gun (200)            RT         1        0       1.0
+@Machine Gun (100)            RT         1        0       0.5
+*** ACTUATORS RA RH LA LH 
+*** HS LL1 RL1 LT1 CT1 RT1 LL1 H1 RL1 
+ 
+*** END
+
+

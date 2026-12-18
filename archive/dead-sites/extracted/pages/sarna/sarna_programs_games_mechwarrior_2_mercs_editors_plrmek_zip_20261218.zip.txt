@@ -1,0 +1,32 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwarrior_2_mercs/editors/plrmek.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwarrior_2_mercs_editors_plrmek_zip_20261218.zip
+TITLE: plrmek.zip
+
+ZIP archive with 2 entries:
+  PLRMEK.EXE (80441 bytes)
+  PLRMEK.TXT (643 bytes)
+
+--- Preview: PLRMEK.TXT ---
+PLR Fixer Shell v1.0
+
+Tired of getting 0 mech errors on Mercnet?
+What is this shell for?
+This shell will copy or erase *plr.mek file in your MEK
+directory AFTER each game you play on Mercnet/Kali/Kahn.
+It will even ask you if you want to save them or not!
+
+Here is now to install the Shell.
+
+     If you have the NAIS 1.9 shell do this:
+
+         Rename MW2REAL.EXE to MW2PLR.EXE
+         Rename PLRMEK.EXE to MW2REAL.EXE
+
+     If you do not have the NAIS 1.9 shell do this:
+
+         Rename MW2.EXE to MW2PLR.EXE
+         Rename PLRMEK.EXE to MW2.EXE
+
+Thats it!  Now you can save or erase *plr.mek files after each game!
+

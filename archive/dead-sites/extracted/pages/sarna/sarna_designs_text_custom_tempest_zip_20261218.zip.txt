@@ -1,0 +1,86 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/custom/tempest.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_custom_tempest_zip_20261218.zip
+TITLE: tempest.zip
+
+ZIP archive with 1 entries:
+  tempest.txt (2895 bytes)
+
+--- Preview: tempest.txt ---
+                          BattleMech Technical Readout
+
+Tempest
+
+Mass: 95 tons
+Chassis: Endo Steel
+Power Plant: 380 XL
+Cruising Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets: 4
+   Jump Capacity: 120 meters
+Armor: Ferro-Fibrous
+Armament: 1
+   Unknown
+Manufacturer(s): 1
+   Unknown
+Communications System: Unknown
+Targeting & Tracking System: Unknown
+
+Overview: 4
+Future Wars #27
+Targeting Computer is split 3RT/3LT.
+1/2 ton underweight, 6 points of armor unused.
+Not, of course, the Inner Sphere 65-ton Tempest.
+
+Type: Tempest
+Technology Base: Clan Custom
+Tonnage: 95
+
+Equipment                                                Mass
+Internal Structure: ES                                    5.0
+Engine:               380 XL                             20.5
+   Walking MP:          4
+   Running MP:          6 
+   Jumping MP:          4
+Heat Sinks:            15 [30]                            5
+Gyro:                                                     4
+Cockpit:                                                  3
+Armor Factor:         298  FF                            15.5
+                        Internal           Armor
+                        Structure          Value
+   Head:                     3                9
+   Center Torso:            30               44
+   Center Torso (Rear):                      15
+   R/L Torso:               20               30
+   R/L Torso (Rear):                         10
+   R/L Arm:                 16               32
+   R/L Leg:                 20               40
+
+  BV : 2972   Cost : 26162404
+Weapons and Ammo          Location   Critical   Heat     Mass
+ER Large Laser                RA         1       12       4.0
+Large Pulse Laser             RA         2       10       6.0
+ER Small Laser                 H         1        2       0.5
+ER Small Laser                LT         1        2       0.5
+ER PPC                        LA         2       15       6.0
+ER Small Laser                LT         1        2       0.5
+ER Small Laser                LT         1        2       0.5
+ER Small Laser                RT         1        2       0.5
+ER Small Laser                RT         1        2       0.5
+Medium Pulse Laser            LT         1        4       2.0
+Jump Jet(s)                   CT         1        0       2.0
+Jump Jet(s)                   CT         1        0       2.0
+Jump Jet(s)                   RT         1        0       2.0
+Medium Pulse Laser            LT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+Medium Pulse Laser            RT         1        4       2.0
+ER Small Laser                RT         1        2       0.5
+Jump Jet(s)                   LT         1        0       2.0
+Targeting Computer         RT/LT       3/3        0   3.0/3.0
+*** ACTUATORS RA RH LA LH 
+*** ES LA1 LA1 LA1 LA1 LA1 LL1 LL1 
+*** FF RA1 RA1 RA1 RA1 RA1 RL1 RL1 
+ 
+*** END
+
+

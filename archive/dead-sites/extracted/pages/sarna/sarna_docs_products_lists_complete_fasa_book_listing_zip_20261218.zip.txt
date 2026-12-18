@@ -1,0 +1,186 @@
+SOURCE: https://www.sarna.net/files/download/docs/products/lists/complete_fasa_book_listing.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_docs_products_lists_complete_fasa_book_listing_zip_20261218.zip
+TITLE: complete_fasa_book_listing.zip
+
+ZIP archive with 1 entries:
+  complete_fasa_book_listing.txt (15649 bytes)
+
+--- Preview: complete_fasa_book_listing.txt ---
+05 May 1998
+
+Here is another list of BattleTech Items/books From FASA & other places.
+I've Tried to make a complete listing. I would appreciate any help in completing 
+this task, especially on Btech novels. Abbreviations are listed with meanings.
+My sources are the old FASA mail in sheets which go back to '90 and one
+catalog which is WINTER 87/88 cool,Hun! Some names have been changed over the 
+years so I have put them in as well, especially those of you who are like me
+a big fan and collector. Also, there are some non FASA stuff at the end of the 
+main listing. The items in Bold Italics are items I am searching for and if you
+know how I might get a line on them please e-mail me.
+
+							Thought you'd all like to have a copy. 
+
+									Enjoy!!!
+									B. Cole
+								Email:bcole@rnet.net						
+BXST = Box Set - Goodies			o/p   = Out of Print
+SB   = Source Book - Information		i/p   = In Print Still
+SC   = Scenario - Battles			?     = No way of knowing or unknown. 
+M    = Mechwarrior - Characters in Action	  No Source material to research from.
+MN   = Manual - Rules
+B    = BattleTech - Mechs in Action
+BS   = Battle Space - Space Naval Vessels in Action
+A    = AreoTech - well, Flying Aircraft in Action- now defunked. :[
+MS   = Map Set - Maps
+RS   = Record Sheets - Record data (in this case damage)
+POST = Poster - Pretty thangs you stick to walls 
+MINI = Minitures
+CARDS= Cards - recognizing mechs friend/foe
+TECH = Technical Readouts
+COM  = Comic 
+PATCH= Patch
+NOVEL= Novels
+
+FASA LISTINGS
+
+STK #			Title/Item					Functional		Status
+
+1600 - 1603	Has nothing to do with BattleTech
+1604		BattleDroids					   			  o/p
+1604		BattleTech2nd edition				   BXST/B		  o/p
+1604		BattleTech3rd edition				   BXST/B		  o/p
+1604		BattleTech4th edition w/plastic mechs	   BXST/B		  i/p
+1605		The Black Widow 					   SB/S/BC		  o/p
+1606		The Fox's Teeth					   SB/S/BC		  o/p
+1607		Mechwarrior 1st edition				   MN/SB/M		  o/p
+1608		CityTech 1st edition				   BXST/B		  o/p
+1608a		CityTech 2st edition				   BXST/B		  i/p
+1609		Aerotech						   BXST/A		  o/p
+1610		Battletech Map Set 1 Cardboard		   MS			  o/p
+1610		Battletech Map Set 1 Hvy paper		   MS			  i/p
+1611		BattleForce						   BXST/M/B		  o/p
+1612		Succession Wars					   BXST		  o/p
+1613		Galtor Campaign					   SB/SC		  o/p
+1614		Cranston Snord's Irregulars			   SB/SC		  o/p
+1615		BattleTech Technical BluePrints 		   POST		  o/p
+1616		The Mercenary's Handbook			   MN/SB		  o/p
+1617		The Gray Death Legion				   SB/SC		  o/p 
+1618		Battletech Map Set 2 Cardboard		   MS			  o/p
+1618		Battletech Map Set 2 Hvy paper		   MS			  o/p
+1618		Revised Battletech Map Set 2 Hvy paper	   MS			  i/p
+1619		Dropships & Jumpships				   SB/BS/A		  o/p
+1620		House Kurita: The Draconis Combine		   SB			  o/p
+1621		House Steiner: The Lyran Commonwealth	   SB			  o/p
+1622		House Marik: The Free Worlds League		   SB			  o/p
+1623		House Davion: The Federated Suns		   SB			  o/p
+1624		House Liao: The Capellan Confederation	   SB			  o/p
+1625		BattleTech Reinforcements 
+		55 Hvy cardstock/Record Sheets		   RS			  o/p
+1625a		BattleTech Reinforcements I: 3025		   RS			  i/p
+1626		The Rules of Warfare				   MN/SB		  o/p
+1627		Sorenson's Sabres					   SB/SC		  o/p
+1628		never been assigned	
+1629		The Periphery					   SB			  o/p
+1630		The Star League					   SB			  o/p
+1631		Wolf Dragoons Sourcebook			   SB			  o/p
+1632		Camo Specs						   SB			  o/p
+1633		PlasTech Mechs (16 figures)			   MINI		  o/p
+1634		The War Book Part I -does it exist?		   SB			  o/p
+1634		NAIS The Fourth Succession War Vol. 1	   SB			  o/p	
+1635		The War Book Part II -does it exist?	   SB			  o/p
+1635		NAIS The Fourth Succession War Vol. 2	   SB			  o/p
+1636		BattleTech Reinforcements II			   RS			  i/p
+1637		BattleTroops					   BXST/M/B		  o/p
+1638		BattleTech Map Set 3				   MS			  i/p
+1639		BattleTech 20 Year Update			   SB			  o/p
+1640		The BattleTech Compendium			   MN/SB		  o/p
+1641		Mechwarrior 1st edition				   MN/SB/M		  o/p
+1642		Wolf Clan Sourcebook				   SB			  i/p
+1643		Rhonda's Irregulars				   SB/SC		  o/p		   
+1644		Jade Falcon Sourcebook				   SB			  i/p
+1645		Invading Clans					   SB			  i/p
+1646		Living Legends					   SB			  i/p
+1647		Record Sheets Vol. 1 Light Mechs		   RS			  o/p
+1648		Record Sheets Vol. 2 Medium Mechs		   RS			  o/p
+1649		Record Sheets Vol. 3 Heavy Mechs		   RS			  o/p
+1650		Record Sheets Vol. 4 Assault Mechs		   RS			  o/p
+1651		Rolling Thunder					   SB/M		  o/p
+1652		The Kell Hounds					   SB/SC		  o/p
+1653		The Battle for Tywcross				   SC			  o/p
+1654		4th Succession War Scenario Pack vol. I	   SC			  o/p
+1655		Comstar Sourcebook				   SB			  o/p	
+1656		Unbound						   M/SC/SB		  o/p
+1657		More Tales of the Black Widow			   SC/SB		  o/p
+1658		never been assigned
+1659		Solaris: The Reaches				   SB			  o/p
+1660		Solaris VII						   BXST/SB/M/B	  i/p
+1661		BattleTech Omni Mech BluePrints		   POST		  o/p
+1662		BattleTech Medium Omni Mech BluePrints	   POST		  i/p		
+1663		Battletech Map Set 4 Hvy paper		   MS			  i/p
+1664		Clantroops						   SB/M/MS		  i/p
+1665		Objective Raids					   SB/B		  i/p
+1666		Bloodright						   SC			  o/p
+1667		BattleTech Vehicle Record Sheets vol. 5	   RS			  o/p			
+1668		BattleTech Record Sheets vol. 6 3055 mechs   RS			  o/p
+1669		McCarron's Armored Cavalry			   SC/SB		  o/p
+1670		Mercenary's Handbook: 3055			   MN/SB		  o/p 
+1671		Mechwarrior Companion				   MN/SB		  i/p
+1672		Null Set						   SB/SC		  o/p
+1673		BT Intelligence Operations Manual		   SB			  i/p
+1674		BattleMechs 14 Minis 				   MINI		  o/p
+1675		BattleMech Recognition Cards			   CARDS		  o/p
+1676		Royalty and Rogues				   M/SC		  i/p
+1677		Day of Heroes					   B/M/SC		  i/p
+1678		Luthien						   B/M/SC		  i/p
+1679		Hot Spots 2 Volumes set				   MN/SB/MS		  i/p
+1680		BattleSpace						   BXST/MN/SB/BS/A  i/p
+1681		Explorer Corps					   SB			  i/p
+1682		never been assigned
+1683		Battletech Map Set 5 Hvy paper		   MS			  i/p
+1684		Fall of Terra					   SB/SC		  i/p
+1685		Tukayyd						   SB/SC/M		  i/p
+1686		Black Thorns					   SB/SC		  i/p
+1687		1st Somerset Strikers				   SB/SC		  i/p		
+1688		Chaos March						   SB/SC		  i/p
+1689		The Falcon and the Wolf				   SB/SC		  i/p
+1690		The BattleTech Compendium /Hardcover	   MN/SB		  o/p
+1691		The BattleTech Compendium /Softcover	   MN/SB		  i/p		
+1692		The Periphery					   SB/SC		  i/p
+1693		The Battle of Coventry				   SB/SC		  i/p
+1694		BattleTech Record Sheets: 3055 & 3058	   RS			  i/p
+1695		BattleTech Record Sheets: 3025 & 3026	   RS			  i/p
+1696		BattleTech Record Sheets: 3050		   RS			  i/p
+1697		First Strike!					   SB/SC		  i/p
+1698		Field Manual: Draconis Combine		   MN/SB		  i/p
+1699		Field Manual: Free Worlds League		   MN/SB		  i/p
+1700		Maxium Tech						   MN/SB		  i/p
+1701		Field Manual: Mercenaries			   MN/SB		  i/p
+1702		Northwind Highlanders				   SB/SC		  i/p
+1703		BattleForce 2					   BXST		  i/p
+1704		The Dragon Roars					   SB/SC		  i/p
+1705		BattlePack: Fourth Succession Wars		   SB/SC		  i/p
+1706		Field Manual: Crusader Clans- not out yet	   MN/SB		  i/p
+
+5101		Way of the Clans	(Vol. 1)			   NOVEL
+5117		Bloodname		(Vol. 2)			   NOVEL
+5129		Falcon Guard      (Vol. 3)			   NOVEL
+5194		Mercenary's Star					   NOVEL
+5217		The Price Of Glory				   NOVEL
+5219		Natural Selection					   NOVEL
+5221		Decision At Thurnder Rift			   NOVEL
+5224		Wolf Pack						   NOVEL
+5309		Ideal War						   NOVEL
+5312		Main Event						   NOVEL
+5315		Blood Of Heroes					   NOVEL
+5335		Assumption Of Risk				   NOVEL
+5337		Far Country						   NOVEL
+5366		D.R.T.						   NOVEL
+5379		Bred For War					   NOVEL
+5381		Highlander Gambit					   NOVEL
+5382		Tactics Of Duty					   NOVEL
+5383		Lethal Heritage	(Vol. 1)			   NOVEL
+5384		Blood Legacy	(Vol. 2)			   NOVEL
+5385		Lost Destiny	(Vol. 3)			   NOVEL
+5387		Malicious Intent					   NOVEL
+5429		C

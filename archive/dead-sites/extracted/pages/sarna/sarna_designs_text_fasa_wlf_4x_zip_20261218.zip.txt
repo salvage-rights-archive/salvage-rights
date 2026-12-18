@@ -1,0 +1,75 @@
+SOURCE: https://www.sarna.net/files/download/designs/text/fasa/wlf-4x.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_designs_text_fasa_wlf_4x_zip_20261218.zip
+TITLE: wlf-4x.zip
+
+ZIP archive with 1 entries:
+  wlf-4x.txt (1924 bytes)
+
+--- Preview: wlf-4x.txt ---
+________WLF-4X__________________________WOLFHOUND_______________________
+
+
+
+TONNAGE:							35
+
+INTERNAL STRUCTURE:		endo steel			 1.75
+
+ENGINE:				245 XL				 6
+
+	WALKING MP:	 7 (8)
+	RUNNING MP:	11(12)
+	JUMPING MP:	 7 (8)
+
+HEAT SINKS:			10(20)				 0.0
+
+GYRO:								 3.0
+
+COCKPIT:							 3.0
+
+ARMOR FACTOR:			120 				 7.5
+
+	LOCATION_______________INT_____________ARMOR___
+
+	HEAD			 3		  9
+	CENTER TORSO		11		16/6
+	Rt/Lt TORSO		 8		11/5
+	Rt/Lt ARM		 6		 12
+	Rt/Lt LEG		 8		 16
+
+WEAPONS_and_AMMO______________LOCATION________CRIT______________TONS__
+
+ER Large Laser			RA		2		 5.0	
+Medium Laser			RT		1		 1.0
+Medium Laser			LT		1		 1.0
+Medium Laser			 H		1		 1.0
+Medium Laser 			CT(R)		1		 1.0
+Small Laser			LA		1		 0.5
+Small Laser			LA		1		 0.5
+Jump Jet			RT		1		 0.5
+Jump Jet			LT		1		 0.5
+Jump Jets			CT		2		 1.0
+Jump Jets			RL		2		 1.0
+Jump Jets			LL		2		 1.0
+TS Myomer			RA		3		 0.0
+TS Myomer			LA		3		 0.0
+
+
+	This is a completely experimental model.  hell I don't even know
+if it is legal.  I created it as an afterthought when I discovered that I
+had 6 spare critical hit slots and I have always hated having unmatched
+weapons ;).  The basic premise is this: the rule for jump jets is that you
+can jump a distance equal to your walk.  Well, with TS Myomer your walk
+increases therfore your jump maximum should increase as well. The mech is
+therefore 7/11/7 with a spare useless jump jet (except course if one gets
+damaged {hell, you cary a spare tire in your car don't you?}) unless it is +9
+heat, then the TS Myomer takes effect and its movement increases to 8/12/8
+because of the extra jump jet installed.  Well it makes sense to me and the
+people I play with.  If you and your group do not agree with my logic,  or if
+there is an official ruling on this, please feel free to inform me, or
+disregard this mech entirely.  I would especially like to know if FASA has
+made this illegal.
+
+Adam Kroger
+kroger@knuth.mtsu.edu
+

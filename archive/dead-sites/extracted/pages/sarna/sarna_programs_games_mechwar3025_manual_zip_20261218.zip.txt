@@ -1,0 +1,248 @@
+SOURCE: https://www.sarna.net/files/download/programs/games/mechwar3025/manual.zip
+LIVE FETCH: 20261218030112 UTC
+FILE: pages/sarna/sarna_programs_games_mechwar3025_manual_zip_20261218.zip
+TITLE: manual.zip
+
+ZIP archive with 1 entries:
+  manual.txt (19971 bytes)
+
+--- Preview: manual.txt ---
+------------------------------------------------------------------------------
+MechWar ver.040 Alpha Manual
+March 20th 2001
+contact juton@webave.com
+------------------------------------------------------------------------------
+Sections :
+1.1   What is BattleTech?
+1.2   Credits
+1.3   About
+
+2.0   Phases
+2.1   Initiative Phase
+2.2   Movement Phase
+2.2.1 Movement Options
+2.3   Reaction Phase
+2.4   Weapon Phase
+2.5   Physical Phase
+2.6   Heat Phase
+2.7   End Phase
+
+3.0   General Rules
+3.1   Movement
+3.1.1 Stacking
+3.2   Trees and LOS
+3.3   Falling and going prone
+3.4   Damage
+3.5   Critical Hits
+3.6   Pilot Damage
+3.7   Heat
+3.7.1 Fire
+
+3.8   Universal Keys
+
+4.0   AI
+
+5.0   Editing
+5.0.1 Note
+5.1   Mission.dat
+5.1.1 Options.dat
+5.2   MechFiles (.MEC)
+5.3   MapFiles  (.MAP)
+5.4   *MaskFiles(.MSK)
+5.5   Sprites   (Sprite1.pcx)
+5.6   Pilot Files
+5.7   Mech Sprites
+5.7.1 Fire Mask
+ What new.
+------------------------------------------------------------------------------
+
+1.1 What is BattleTech?
+
+BattleTech is a turn based war game set in the 31st century, where
+the primary combatants are 40-foot tall BattleMechs. BattleMechs are
+vaguely humanoid shaped walking tanks armed with a mixture of missiles,
+autocannons and lasers.
+
+The RPG (Role Playing Game) set in the BattleTech universe is called
+Mechwarrior and is its third Version.
+
+Battletech has also spawned several (official) video games :
+Crescent Hawks Inception
+Crescent Hawks Revenge
+Mechwarrior
+Mechwarrior II, Ghost Bears Legacy, Mercenaries
+Mechwarrior III, Pirates Moon
+Mechwarrior IV, Black Knight
+MechCommander
+MechCommander II
+
+it has also given insperation to a number of fan made games
+MechWar 1.12 / MechWar 1.2 (Klaus Breuer)
+BattleTech Mercenaries     (Jason Ozubko)
+Neveron                  http://www3.neveron.com
+Titans of Steel          http://www.titansofsteel.de
+
+and In development
+MechWar 2                http://www.redshift.com/~harlidobib/Mechwar
+MechWar 3D               http://www.mechwar3d.virtualave.com/
+BattleTech Total Control http://bttotalcontrol.sourceforge.net/
+MegaMek                  http://megamek.sourceforge.net/
+Warfare (German)         http://www.mechforce.de/computer/warfare/warfare.html
+
+and of course MechWar 3025
+
+If you want to find out more about BattleTech you can check out
+classicbattletech.com, sarna.net or rec.games.mecha.
+
+1.2 Credits
+
+So far all the programming, webdesign, and graphics where done by :
+Gregg Henry (juton@webave.com)
+
+Battletech, 'mech and mechwarrior where registered trade marks
+of FASA corporation. These trade marks are now owned
+by WizKids LLC.
+
+The game is developed with :
+Borland's Turbo C++ v4.5 : Once Commercial, now free software package
+DJGPP   : Dos port of GCC, Available from delorie.com
+RHIDE   : C++ IDE, Available from delorie.com
+ALLEGRO : Freeware graphics library, available from allegro.net
+
+Special thanks goes out to :
+Klaus Breuer         : The programmer of MechWar 1.12
+Howling Moon Studios : Creators of the .MEP files
+
+Also thanks goes out to some 'testers' :
+Ben Sisson
+Marc Jones
+Brad Misterek
+Joseph Tyx
+garfy@gmx.net
+Brian Schulz
+
+1.3 About
+
+This program is an attempt to recreate BattleTech on the
+PC, and will include full Level 1 and Level 2 rules.
+Level 3 will be partially implemented, due to some
+of the overarching complexities that a full Level 3
+rule set would demand.
+
+This game is currently FREEWARE, you are free to copy, use
+and distribute to any private individual. This game is not
+to be sold.
+
+Once the basic program has been completed, the code will also be
+released free to the public under a public liscence to be
+decided latter.
+
+The Alpha phase will continue for a few more months untill
+the framework for all the desired features has been added.
+
+The Beta phase should start around July 2002, it will
+mainly concern improving playability/appeareance/functionality.
+The game will resemble the final version near the end of
+development.
+
+Once I add the larger features (Enhanced AI and multiplayer) the 
+code will be open sourced so that the Battle-tech community can 
+take it and run with it. At this point only some bug fixes shoul be needed.
+
+------------------------------------------------------------------------------
+
+Gameplay
+
+------------------------------------------------------------------------------
+
+2.0  Each turn in BattleTech is divided into seven phases :
+
+2.1 Initiative Phase
+
+  All mechs roll an Initiative Roll, the mech with the highest Roll
+  wins Initiative and moves after the other units have commited themselves.  
+
+2.2 Movement Phase
+
+  In which the mechs maneuver. Mechs usually have 3 options :
+
+  Stand : The mech does not move, making it an easy target,
+          but also allowing it to fire more accurately.
+
+  Walk : The mech moves slowly, helping it evade some attacks
+         but costing it some accuracy.
+
+  Run  : The mech moves at top speed, making it tougher to hit
+         but less accurate.
+
+  Also some lighter mechs can take to the air and :
+
+  Jump : Jumping only costs 1MP per hex, turning also costs nothing.
+
+    Once movement type has been chosen mechs can :
+
+2.2.1 Movement Options
+  Advance    (Up Arrow) : Advance into the next hex
+  Turn Left  (Left)     : Turn 60 degrees counter clock wise
+  Turn Right (Right)    : Turn 60 degrees clock wise
+  Reverse    (Down)     : Steps backward, only available to walking mechs.
+
+  Quad Mechs can also sidestep into hexes to either side.
+
+  Left clicking on the board will make the mech walk as
+  close as possible to that point.
+
+  Right clicking will turn the mech towards that orientation.
+
+2.3 Reaction Phase
+
+  In the reaction Phase a mech can :
+
+  Torso Twist : Allowing it to fire at enemies in a different arc.
+
+  Eject : Make the pilot bail out, saving the pilot but immobilizing the
+          mech.
+
+  Get a Club, Pick up Item : If a battle mech is in a light or heavy wood
+                             it can uproot a tree to use as a club in the
+                             physical phase. It can also pick up a fallen
+                             mech limb, or a special flag or item. Needs
+                             both hands to do this.
+
+2.4 Weapon Phase
+
+  Fire : Select a target and fire some or all of its weapons. The ToHit
+         number is shown beside the Weapon Name. BattleMechs can engage
+         multiple targets in a turn but can only fire each weapon once.
+
+       * Damage to the head may knock a Pilot unconscious
+
+  Aimed Shot : Depending on the option settings in OPTIONS.DAT you 
+               can make a:
+               Called Shot : adds +4 to the ToHit 
+                             High/Low to use a Puch Kick Tables
+                             Left/Right to use Left/Right Hit Table
+               Aimed Shot  : Requires target to be Immobile or
+                             Attacker to have a Targeting Computer
+                             Adds +4 (for unit without TC) or +3 tohit
+                             Allows targeting of specific sessions.
+
+  Weapon Config : Allows you to change the finer setting of a weapon.
+                  Rate Of Fire : Some weapons can fire multiple rounds
+                                 in a turn.
+                  Select Ammo  : Change the ammo used with a weapon
+                                 (not working yet)
+
+2.5 Physical Phase
+
+  If a mech ends its turn next to another mech, it my engage in hand-to-hand
+  combat. Its options are to:
+
+  Punch : If one arm has not fired any of its weapons it can make an attack
+          to the upper body of a BattleMechs. Its strength is proportional to
+          its weight.
+
+  Double Punch : If neither of the arms has fired any weapons, a mech may
+                 throw two punches in one turn.
+
+  Club : If a mech is equipped w
