@@ -1,0 +1,15 @@
+# English translation (machine translation)
+Source file: pages/btkurgan/btkurgan_units_clan_3067_20220401_20261218.zip
+Title: Список сил Кланов на 3067 год (Clan force tables)
+Source URL: http://btkurgan.narod.ru/Download/Units_Clan_3067.zip
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (283 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://btkurgan.narod.ru/Download/Units_Clan_3067.zip
+WAYBACK CAPTURE: 20220401134846
+FILE: pages/btkurgan/btkurgan_units_clan_3067_20220401_20261218.zip
+TITLE: List of Clan forces for 3067 (Clan force tables)
+ZIP archive with 1 entries:
+  Units_Clan_3067.xls (754176 bytes)

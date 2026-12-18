@@ -1,0 +1,15 @@
+# English translation (machine translation)
+Source file: pages/btkurgan/btkurgan_table_3067_20220401_20261218.zip
+Title: Таблицы накидок на 3067 год (Field Manual Updates tables)
+Source URL: http://btkurgan.narod.ru/Download/Table_3067.zip
+Source language: Russian (ru)
+Method: Google Translate public endpoint (gtx), machine translation.
+Coverage: full extracted text (276 characters)
+Translation date: 2026-12-18
+---
+SOURCE: http://btkurgan.narod.ru/Download/Table_3067.zip
+WAYBACK CAPTURE: 20220401135032
+FILE: pages/btkurgan/btkurgan_table_3067_20220401_20261218.zip
+TITLE: Field Manual Updates tables
+ZIP archive with 1 entries:
+  Table_3067.xls (481792 bytes)
