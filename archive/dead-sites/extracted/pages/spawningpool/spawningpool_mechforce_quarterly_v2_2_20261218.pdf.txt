@@ -1,0 +1,1938 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/Battletech%20Magazines/Mechforce%20Quarterly/Mechforce%20Quarterly%20V2%20%232.pdf
+LIVE FETCH: 20261218005719 UTC
+FILE: pages/spawningpool/spawningpool_mechforce_quarterly_v2_2_20261218.pdf
+TITLE: MechForce Quarterly Vol 2 No 2
+
+The ilaw's
+
+TAKfN~ AT~fP TO THE COLONY WO~LD MYOPS
+
+by Mike Nelson                                                           right, sports fans! You heard it here. Clan Wolverine is alive and
+                                                                         well in the Myopsian Tales .
+      Hello everyone! I'm glad to be back for the third installment
+of The Widow's Web . In this issue, we are going to tour the lost              The third section is the MUSCATech R&D Labs. This area
+and forlorn world of Myops. What is Myops? It's a desert world           holds alternate rules, weapons, and some experimental 'Mech
+located on the Kurita and Periphery Border in what is now Clan           designs. Several alternate rules that appear in this section have
+Jade Wolf Territory. It was settled by a colony ship from Terra          seen print as articles in Mecha Press.
+around 2990. The ship was launched 800 years earlier.
+Subsequent to the launch, unforseen circumstances arose, and                 The fourth and final section of the Colony World pages
+the trip took a little longer than everyone expected .
+                                                                         details the Myopsian Free Rangers. I consider this section to be
+      Let's take a look at the first section , which is the MIRS         the icing on an already tasty cake. The graphics are stunning in
+Historical Archives . Within the archives you 'll find an incredible     their complexity and breathtaking in their beauty.
+amount of information. Of particular interest are the short sto-
+ries that chronicle the history of the Myopsian people. While not              There are star maps, maps of Myops itself, and the jewel in
+yet on the same level as the works of Stackpole or some of the           the crown-a full-color map of the Inner Sphere that is awe-
+other published BattleTech authors , these stories are enter-            some. At this point, it might sound as if I'm going a little over-
+taining , enjoyable, and provide additional insight into the world       board in my praise. I'm not.
+of Myops. They give the reader a good sense of the Myopsian
+exper ience .                                                                  Colony World Myops is the collaborative creation of Prabal
+                                                                         "Probe" Nandy and Julian Fong. Like a good songwriting team ,
+      A chronology that is included lends an element of continu-         they have combined their talents and produced a gold album .
+ity to the pages and story line. It begins in the year 2040 A.D.         Prabal is responsible for the overall structure and text of the
+and continues to present day. It lists important dates from both         pages , while Julian handles the HTML formatting, graphic
+Myops and the Inner Sphere.                                              design and site maintenance. They have spent innumerable
+                                                                         hours working on these pages, and it shows.
+      The Home Base of the Myopsian Mecha Corps is next on
+the ,~ist. It contains the MMC Pilots' Registry and lists all the              I wish I could go on , but space is limited. I want to thank
+custom 'Mechs used by the MMC. The majority of the 'Mechs                everyone for the e-mail comments. I apologize for any inconve-
+listed here weigh 40 tons or less. Several of the 'Mech designs          nience caused by my change of e-mail address. I would appre-
+have extensive statistics provided , along with graphics.                ciate any comments you might have on this or future columns .
+                                                                         Contact me at seasys@popd.ix.netcom.com . See you next
+      The tendency toward light and ultra-light designs should           time .
+tell you something about the tactics used by the Myopsian
+Mecha Corps. Does the world "swarm" mean anything? It would              Colony World Myops:
+if you fought against these guys.                                        http://sunset.bph.jhu.edu/Myops.home.html
+
+      One of these small 'Mechs is the MPC Horsefly. At 20 tons ,        MNA Member Pages
+the Horsefly packs the bite of its nasty namesake. It carries five       Trav's BattleTech Page:
+medium lasers and moves at an incredible speed . I must admit             http ://www.uncg.edu / - jgtravis/ btech.html
+that I was skeptical about this design . However, I am here to tell      Slayer's BattleTech Page: http://pages.prodigy.com/MI/slay-
+you it works. I don't think anything could withstand a swarm of
+these things.                                                              er/btech .html
+                                                                         BattleTech Players Database:
+      On the other side of the proverbial coin is the monster of         http://www.yallara .cs.rmit.edu.au/-s9407307/btech/index.html
+the Myopsian Mecha Corps, the 100-ton MAC Nebula
+Deathstalker. It holds the distinction of being the only 100-ton
+'Mech ever to be constructed in the hangars of the Myopsian
+Mecha Corps.
+
+      In Tales of Myops, the Deathstalker holds a position of
+honor. During the second "Myopsian Exodus," the Deathstalker
+faced the leader of Clan Wolverine and defeated him . That's
+
+                                                                      2
+
+
+MECHFCRCE GUARTERLV
+
+The Widow's Web by Mike Nelson - 2                                                FAN ART:
+Take a trip to the 'Mech-filled Colony World of Myops.
+                                                                                     Art by: Justin Spooner
+Death From Above by Jean Rabe - 4
+Get creative-a contest is coming your way!                                       Precentor Tau I Jean Rabe , Editor
+                                                                    Precentor Chi I Stacy Rieckermann, Design & Layout
+Thundering Questions by Frank Crull - 4
+Here's how one gamemaster handles Thunders.                                               Primus Bryan Nystul
+                                                                                   Precentor Martial Randall Bills
+Building the Perfect Beast by Mark Brand - 5
+Here's some tips on tailoring 'Mech miniatures.                                       Cover Art: Les Dorscheid
+                                                                  Inside Art: Mike Nielsen, Jeff Laubenstein & Jim Nelson
+The Gauntlet by Mike and Ian Nelson - 7
+This solo system pits you against drones to help hone your
+skills .
+
+Gaming at Conventions by R. Bills with Dan Grendel! - 8
+Learn how to create scenarios suitable for convention play.
+
+Revenant by Randall Bills with Dan GrendelI - 10
+Try this sample scenario designed with conventions in mind.
+
+BattleFront Byline by B.B. Kittey- 12
+Politics, policies and rumors abound.
+
+The Game Guild BattleTech League by Don Perrin - 15
+A hobby shop owner tells us how he developed a circus, a sta-
+ble, and a league.
+
+Black Hills Days by Chris Hussey -17
+Corruption runs thick in Solaris City.
+
+Upcoming Conventionsffhe BattleTech Museum- 20
+
+Taking a Closer Look by Patrick Dillon - 21
+An optional weather and spotting system makes Intelligence
+on the field more challenging .
+
+MechForce Chapter News by D. Noven & R. Shewring- 24
+The BlackSheep and Chaos Warriors offer chapter reports.
+
+Chapter Challenge by the BC Legion - 25
+Put on your thinking caps-here's some more trivia.
+
+Constructing DropShips by David Andrade - 26
+The globe is but one component. Don't forget the frog eyes.
+
+BattleTalk by Primus Bryan Nystul - 29
+Bryan talks about next year's products.
+
+BCN-3R Buccaneer and TYM-1A Toyama can be found in the
+BattleTech scenano pack- The Fall of Terra
+
+MechForce�. BattleTech�. MechWarrior� and Mech� are Registered Trademarks of FASA Corporation. �Copyright 1996. All Rights Reserved .
+                                        1996.Publ ished by FASA Corpora tion. 1100 W. Cermak Road � Suite B305.Chicago. 1160608
+
+                                 America Online (E. Mail}- FASAMNA (MechForce) in the Online Gaming area (Keyword ~Gaming~) .
+                                  Via InterNet use <AOL Account Name>@AOL.COM. but please . no list or server subscriptions. Thanks!
+
+                                                                                            http.//www. FASA.com
+
+                                                               3
+
+
+             v~~~y                                                          must defeat the defending 'Mechs, break into the complex-a
+                                                                            feat consuming-1 0 combat rounds, and steal plans for the
+            ---DVE                                                          weapons being designed there.
+
+Unveiling an Objective Contest                                                    See, that's all there is to it. Of course, the more clever and
+                                                                            interesting the objectives you come up with, the better chance
+      It's time for a contest-and all MechForce members are eli-            you have to win. And I'm confident you can come up with some-
+gible. The challenge is to create stimulating objectives for                thing far better than my off-the-cuff example.
+attacking and defending forces in a 'Mech scenario. We don't
+want you to detail the 'Mechs on either side-we want to leave                     We'll print the best objectives in a future issue of
+creating the forces up to whoever will play the scenarios. We               MechForce Quarterly, and we'll award prizes-nifty BattleTech
+don't want you to worry about terrain or weather or any other               products-to the winners.
+features. We simply want you to come up with interesting mis-
+sions, or objectives, for both sides.                                             Rules: MechForce members can submit up to three objec-
+                                                                            tives-any more than that will disqualify you. Each objective
+      For example, let's say the defending force is supposed to             cannot exceed 250 words. Contest entries must be typed, with
+protect a newly-constructed office complex and has been                     the submitter's name and address appearing somewhere on
+ordered to keep any enemy forces from marring the pristine                  the page.
+building. If they can prevent the complex from suffering any
+damage-they're successful. Meanwhile, an attacking force                          Deadline: October 20, 1996.
+                                                                                  Send your entries to: Objective Contest, P.O. Box 779,
+                                                                            New Munster, WI 53152.
+
+                                                                            Take Care-and Good Luck,
+
+                                                                            Jean
+
+by Frank Crull                                                                    If, upon entering a mined hex, you fail to avoid the mines
+                                                                            and your 'Mech suffers 20 points damage, it will have to make a
+      A number of questions have come up about Thunders-                    Piloting Skill Roll to see if it stays upright. The roll is done
+LAMs that activate a minefield and inflict 20 points of damage to           immediately after the damage is applied . If the 'Mech fails its
+the legs of a 'Mech traversing the hex. These devastating LRMs              Piloting Skill Roll, it does not have to roll again after falling to
+are detailed in the BattleTech Compendium : The Rules of                    avoid further damage from the mines (it has effectively
+Warfare, page 121. However, I've crossed paths with many                    destroyed all the mines around it) .
+garners who have posed specific questions about Thunders.
+Here's how I use them in my games:                                                 If your 'Mech is standing higher than the surrounding ter-
+                                                                            rain when firing Thunders-such as on a Level 4, with heavy
+       If you fire Thunders and they end up in a previously-mined           woods at Level 0-the woods are not a factor for line-of-sight.
+hex due to scattering, a unit involved will still only roll once upon
+entering the hex-regardless of its type of movement. While the                    Use your Gunnery skill with Thunders, as with any other
+hex is more heavily mined than before, keep in mind the size of             weapons . Normal 'Mech movement is also taken into account.
+a BattleTech hex. Also, some mines are detonated when the                   You do not apply a modifier for shooting at the ground-
+additional Thunders come swarming into the hex. This explains               Thunders are still missiles. They are just special missiles laying
+the rule which states that the number of Thunders is never more             a minefield.
+than a factor of 20 in a hex. Conversely, if you try to clear a
+"tightly" packed Thunder hex with an LRM-20 or off-board                           The Narc and Artemis IV FCS are deemed to be incom-
+artillery fire, it will still take only one shot to achieve that clear-     patible with Thunders.
+ance. This means that the hex has sufficient avenues of escape
+or entry for the 'Mech. There still may be a few mines in the hex,
+but these are not enough to damage a BattleMech .
+
+                                                                         4
+
+
+      One of the BattleTech universe's most intriguing aspects                 Double heat sinks are a must unless you're strapped for
+is the ability to create BattleMech designs from scratch. Here           cash. You should always plan your heat sink spread after
+are some tips for building your own 'Mechs.                              you've decided what types of weapons you will use. For exam-
+                                                                         ple, if your weapons are going to be mostly missile launchers,
+      1) The best 'Mech is the one that works the best for               you may not need as many heat sinks. Or if your 'Mech is going
+you . Many designs are available for combat. Some perform                to have a pair of ER PPCs for its main armament, you will need
+better under different conditions, and some you just plain like          to get rid of at least 30 heat points per turn .
+better. Occasionally, you may find it in your best interests to
+alter existing models to fit your standards. For example, if you               Armor and jump jets can be touchy issues. I follow the
+enjoy the effect of anti-missile systems, you might want to pull         practice of always armoring my 'Mechs as heavily as the chas-
+off that not-so-useful machine gun and replace it with an anti-          sis will allow. Armor doesn't cost that much as far as tonnage is
+missile system. However, it all depends on the type of duty that         concerned . Also, unless you 're a Clanner, stay away from ferro-
+you expect the 'Mech to perform. A riot-control 'Mech may need           fibrous or those new armor types. If you simply must try out
+that extra machine gun, while a front-line 'Mech may never               what I call a "novelty" armor, go for glazed armor-it works
+even get the chance to fire it. When creating or altering a              rather well.
+'Mech, always consider its role.
+                                                                               I recommend putting jump jets on heavy and as,sault
+      2) Choose ~the right equipment. When selecting a plat-             'Mechs and leaving them off of lighter ones to allow more space
+form , be careful not to sacrifice quality for space and weight. Is      for weaponry. The heavier 'Mechs will enjoy the added mobility,
+that extra ton or two really worth 14 critical slots for endo steel?     and light 'Mechs can surmount most obstacles on foot without
+It all depends on the amount of weaponry you want to mount.              the need for jump jets.
+The same goes for engines. For example, the newer Atlas mod-
+els have XL engines. This frees up some tonnage to improve                     3) Plan your weapons spread around a single
+the weapon spread, but also makes the 'Mech easier to kill. I            principle. 'Mechs like the Shadow Hawk are wonderfully
+stand by the theory that the Inner Sphere will be beaten by the          diverse, but they lack the ballistic specialization needed to swift-
+Clans in the long run if the Inner Sphere can't catch up to the          ly take down another 'Mech. This type of 'Mech relies on coordi-
+Clans technologically. One example of this is the XL engine              nation of several weapon types to get its job done. Tactically, it
+tech . Clan 'Mechs with XL tech can survive the loss of one              is easier to control a 'Mech that uses only one or two types of
+torso section, Inner Sphere models cannot. It's as simple as             weaponry. And some types of weapons complement each other
+that.                                                                    well.
+
+      Another word of advice; never mount XL engines on a                      If you enjoy the simplicity of energy weapons, the current
+'Mech that weighs less than 40 tons. Clanner weapons can take            choice for best performance in the Inner Sphere are large and
+you out in one shot without much difficulty. Light 'Mechs are            medium pulse lasers. Their accuracy more than makes up for
+vulnerable enough as it is.                                              their lack of effective range. They are also easy to fire while
+                                                                         moving . I tend to stay away from extended-range energy
+      Electronic equipment is entirely up to the user. I have            weapons. The heat output is, in my opinion, unacceptable. Stick
+almost no use for probes, ECM suites, or TAG. I stick to anti-           with either regular PPCs or large pulse lasers. Standard medi-
+missile systems or targeting computers {when I can get my                um lasers are also a good choice if you're short on available
+hands on them). I usually also include either MASC or triple-            tonnage or you're looking for a backup weapon for a missile-
+strength myomer. Usually you can install these with little cost in       heavy 'Mech.
+space or weight.
+                                                                               Missile weapons can be the answer for 'Mechs that are
+                                                                         short on heat sinks or are looking for a distinct range advan-
+                                                                         tage. While they are on average less accurate than ballistic or
+
+                                                                      5
+
+
+MECHFORCE Quarterly
+
+energy weapons, missiles can be good for a 'Mech that will            disadvantaged by limited striking distance, excess heat buildup
+mainly play a support role, or that is laden with short-range         or poor hitting power. Also, invest in CASE whenever possible.
+weapons and is looking to increase its striking power.
+                                                                            4) Take care where you place things on your 'Mech .
+      Autocannons are a bit of a puzzle to me. The only type that     For example, it isn't wise to place ammo in an area that con-
+I approve of is the big AC\20s. These monsters are perfect for        tains vital components for your 'Mech's survival. I recommend
+'Mechs large enough to handle them . The other models, though         ammo slots be allotted in the arms or legs. Try to keep non-
+they produce little heat, weigh more than they're worth . An          volatile components, such as energy weapons or heat sinks,
+exception is LB 10-X ACs. These are particularly useful against       close to the Mech's engine and gyro. These aren't likely to
+Elementals. Also, they increase the probability of a head hit.        cause your 'Mech unnecessary trouble if they are hit. It's also a
+This can be helpful when duking it out with assault 'Mechs.           good idea to place a smaller, backup weapon in the leg of your
+                                                                      'Mech to allow you to keep fighting if the 'Mech loses its arms.
+      I stand by a theory that any 'Mech that weighs more than        Make sure you dump ammo that is not being used. Your
+60 tons and that will be used in close-quarter fighting with the      MechWarrior's life is worth more than the cost of refilling a mis-
+Clans should be equipped with at least one Gauss rifle. Gauss         sile bin.
+rifles can equal Clan tech in terms of damage. Pulse lasers will
+negate the Clans' advantage of weapon accuracy.                             5) Above all, don't try to force a 'Mech to perform a
+                                                                      duty that it wasn't built for. Realistically, a fighting withdrawal
+      Among the more worthless weapons (this is only my opin-         makes more sense than, say, an Archer trying to rush an
+ion) are small lasers, machine guns and AC\2s. The first two          Axman. Going for broke in a blaze of glory may get you past a
+are too weak and have too short a range to be any real threat,        bunch of greenies, but veteran pilots eat hotshots like that for
+and AC\2s have good range but are unrealistically heavy. Their        breakfast.
+damage potential is much too slight to be of any ' Mech-to-
+'Mech use.                                                                  Once you've created a 'Mech, practice with it. Don't be dis-
+                                                                      couraged if your design gets smoked a lot at first. Give yourself
+      You may have to experiment to find which combinations fit       some time to get used to it and don't hesitate to modify the
+your fighting style . If you enjoy physical combat, it might be       design to meet any unforseen conditions.
+wise to invest in a hatchet or mace . Whatever you choose,
+make sure that your 'Mech's weapon spread is not seriously
+
+                                                                   8
+
+
+r-----------------------------------------------,
+
+    THE GAUNTLET
+
+                                     FQR liHE"BATTLETECEH GAME
+
+      Most BattleTech scenarios are intended for two or more           9K Venom with four medium pulse lasers. Each laser has a
+players. Well, "two or more players" is great if your roommate         Combat Value of 32, for a total of 128. Therefore, the weapons
+enjoys BattleTech or if you have a friend nearby to game with.         on each drone cannot be worth more than 64 points.
+Maybe, if you're lucky, you belong to a gaming group or know
+people who play at a local hobby shop. But what happens if you         DRONE MODIFIERS
+can only play once a month because opponents aren't readily
+accessible?                                                                  Use standard modifiers for the drones the first couple of
+                                                                       times you run the Gauntlet. The best way to do this is to calcu-
+      We were on a BBS where one of the past winners of the            late their modifiers using the same Movement, Piloting, and
+BattleTech Open at the GEN CON Game Fair was asked what                Gunnery as your 'Mech and pilot. Calculate the modifiers for
+he did to prepare for the tournaments. He replied that he played       drones 1 and 2 as if they had walked their full movement; for
+every day he could . He studied all of the hex maps and read           drones 3 and 4 as if they had run their full movement; and
+and reread the rules.                                                  drones 5 and 6 as if they had jumped their full range. Add all
+                                                                       other applicable modifiers.
+      But how do you practice if you've read all the books,
+looked at all the maps, and don't have a regular gaming part-          Drones  Weapons   Movement  Gunnery
+ner? The answer is the Gauntlet. It is a set of basic rules               #1    2 MPLs     Walk-8       4
+designed to allow solo BattleTech play. You fight against a               #2     2 Mls     Walk-8       4
+force of drones that are randomly located.                                #3   1 LRM 10    Run-12       4
+                                                                          #4     1 AC/5    Run-12       4
+EQUIPMENT                                                                 #5    10 MGs     Jump-8       4
+                                                                          #6   1 SRM 6     Jump-8       4
+      You will need half a dozen six-sided dice of the same color;
+two 20-sided dice of different colors ; Map Set #3, Rolling Hills      GAME PLAY
+#2 ; SDR-9K Venom with FASA Record Sheet; assorted dice;
+and pencils.                                                                 The attacker moves onto the board after the drones have
+                                                                       been placed . His objective is to score a single hit on each drone
+SETUP                                                                  within eight rounds. The attacker then stalks and destroys the
+                                                                       drones with a second hit as quickly as possible. All rules in the
+      The Rolling Hills #2 map should be placed so that you can        BattleTech Compendium: The Rules of Warfare are in effect.
+read the hex numbers. The top is considered north .
+                                                                       VARIATIONS
+DEPLOYMENT
+                                                                             1: Drones are rerolled and placed on a new hex each
+      The attacker enters from the south edge of the map after         round.
+the drones have been deployed.
+                                                                             2: At the start of each round , 1D6 is rolled for each drone.
+      Each of the six defending drones is placed by rolling 2D20.      The result is used as a direction indicator. Use the Scatter
+Assign one color D20 to columns and the other to rows. Both            Diagram from the BattleTech Compendium, The Rules of
+dice are rolled together, with 16 through 20 on the column die         Warfare, page 79. The drone is moved that number of hexes in
+and 18 through 20 on the row die being rerolled. The resulting         the indicated direction, based on the assigned Movement rate.
+numbers show where to place the drones. The drones are rep-            If a drone's movement takes it to the edge of the board , treat it
+resented by the same-color D6s, with each drone having its             like a bounce.
+own number. When you are finished, you should have six dice
+with numbers one through six showing. The drones are left in                 3: When one drone is destroyed, another replaces it. The
+place for the remainder of the game. The drones automatically          new drone cannot fire or be fired upon until the next turn .
+face toward the attacking " mech at the beginning of each
+round. Drones can torso-twist, as allowed in the BattleTech                 4: The Level of Difficulty can be adjusted by increasing or
+rules.                                                                 decreasing a drone's weapons, Gunnery skill , Movement rates,
+                                                                       and the number of hits required to destroy it.
+DRONE WEAPONS
+                                                                             5: Drones can be assigned an armor value and must
+      The weapons cannot be greater than one-half the Combat           receive the corresponding damage to be destroyed.
+Value of the attacking 'Mechs weapons. The drones can have
+up to 10 weapons . For example, the attacking "mech is a SDR-
+
+                                                                    7
+
+
+by Randall Bills with Dan Grendel!                                       up with your final scenario , of course . But choosing a type will
+                                                                         simplify things from the outset.
+      A scenario is a stage used for the enactment of events-
+past, present, or future. Some scenarios are rooted in historical              Next, identify the objectives you want involved in your sce-
+facts, probable futures, or in your imagination . And some sce-          nario. For example, perhaps the participants need to capture an
+narios can be built using all those techniques. You-the sce-             ammo dump, hold Hill 0607, or simply fight the oncoming
+nario designer and game judge-will decide what elements to               forces . Deciding early on the actions you want to see will go a
+use in your battles.                                                     long way toward making everything run smoothly .
+                                                                         Discovering-after you choose a company of Atlases as the
+      Will the players still be talking animatedly about your game       attackers-that their objective is to race across four map
+months after the convention? Or will they walk away from your            boards in 10 rounds can be an eye-opener.
+table shaking their heads in disgust at the wasted time? Your
+efforts will determine the outcome.                                            The time involved and the forces you decide on will depend
+                                                                         on the objectives. Whether one side or both sides have goals is
+      Keep in mind that a scenario is a stage , and that all parts       up to you. Keep in mind that if you give both sides multiple
+of the action are of equal importance.                                   objectives, the game becomes more complex to run .
+                                                                         Convention scenarios can be difficult enough without added
+      In our experience with creating scenarios and running them         complexities.
+at conventions, we've found there are six basic steps to writing
+a balanced and fun event.                                                      Finally, consider the element of time. How long will your
+                                                                         game run? That information usually will come from the director
+      � Decide on the type of scenario                                   of gaming at your convention . Knowing the time slot you have is
+      � Create a storyline                                               essential , too. Designing a company-on-company battle across
+      � Select your forces                                               eight map boards when you only have two hours is not very
+      � Choose the maps                                                  wise . Once you know the time slot, you can start thinking of the
+      � Obtain prizes                                                    actual size of the conflict.
+      � ORGANIZE!
+                                                                         Storyline
+Type of Scenario                                                               Many gamemasters hardly spend time on the story behind
+      In the BattleTech universe, there exist infinite possibilities
+                                                                         the scenario. They consider it inferior to the actual mechanics
+for crafting scenarios. Depending on how well you like to plan,          of the game . Others spend an inordinate number of hours
+that you could spend days just thinking about the type of sce-           developing a complex plot, to the exclusion of the game itself.
+nario you would like to run . The first step in choosing a scenario      We believe that balancing the fighting forces involved is just as
+is to cut it down to size. Literally, what type of scenario do you       necessary as bringing in a good storyline to explain the reason
+wish to run-BattleTech, CityTech, AeroTech, BattleSpace,                 for the battle about to take place. Further, we believe in exploit-
+BattleTroops, ClanTroops, Solaris VII? See what we mean?                 ing FASA to the fullest. Why give yourself a throbbing
+First, confine your thoughts to the actual game format. A simple         headache to create a good storyline when FASA has already
+decision to play Level 2 rules , as found in the BattleTech
+Compendium: The Rules of Warfare instantly slices away two-
+thirds of the universe. There is still a lot to digest before coming
+
+                                                                      8
+
+
+Gaming at Conventions
+
+brought it to you? How many tens of thousands of words have              tion is confusing enough . Suddenly finding you need to restruc-
+been published about the BattleTech universe? Use that mate-             ture your entire scenario because of the number of players can
+rial! Grab a 4th Succession War military atlas or House book             drive you away from running a convention game again. Building
+and start reading. Creative thinking is wonderful, but when you          flexibility into the forces can alleviate that problem .
+already have your hands full choosing and balancing forces,
+you do not need the added problem of inventing a good story-             Choose the Maps
+line out of whole cloth .                                                      The storyline and type of scenario you have designed
+
+      Another reason for culling your ideas from published mate-         invariably decree the type and quantity of maps you need.
+rial is that a great many BattleTech players know the game               Remember also that maps are not set in stone. If you decide
+universe. When you give the players a scenario that occurs on            you suddenly want your scenario to last longer, don't worry.
+the planet Verthandi in the year 3050, a lot of them will know           You do not need to start from scratch again with your forces.
+exactly what occurred there . And handing them the chance to             Making participants play the game on four heavy forests from
+change history- albeit temporarily-by giving the losing side in          Map Set #4 will slow any game down. The reverse is also true.
+the story a chance to win can add a whole new dimension to
+the game . A caution here: when you use the storyline in this            Don't be afraid to flip a map over to that pristine white tundra if
+manner, you need to make sure that your facts are correct. The
+players who know the universe will be upset and could lose               you suddenly feel cruel. It is your game, and the players signed
+faith in you if you incorporate the wrong details. After all, if you     up of their own free will.
+do not spend the time to get your information right, how can
+they trust you to put together a solid scenario?                         Obtaining Prizes
+                                                                               Most players would never admit that they play BattleTech
+Select the Forces
+      At this point you should have an excellent idea of the type        games at conventions just to receive prizes. That would reek of
+                                                                         mercenary behavior, and you know how Clan and House units
+and size of the game you will be running . Without those two             feel about that. However, prizes add an extra-special something
+elements, choosing your forces will be useless. However, a               to that sense of accomplishment. Receiving recognition for
+convention can throw a wrinkle into your plans. Unless the con-          being the only MechWarrior in a Hellbringer to take down an
+vention sells tickets for your event, you might not have any idea        unsullied Dire Wolf will impress your game upon that particular
+how many people will show up.                                            player for a very long time . However, adding a little recognition
+                                                                         for a game well played through bestowing prizes will be the final
+      If you design a scenario that absolutely requires 24 play-         crown jewel on a perfect scenario.
+ers, you could be sadly disappointed . Only the largest conven-
+tions are able to produce that many BattleTech players at a                    FASA goes out of its way to support conventions . Contact
+time. The opposite, however, is also true . If you require only          Stacy Rieckermann and see what type of prize support is avail-
+four players and seven show up, you are going to have some               able. Also ask if the convention provides gift certificates, rib-
+upset people if you turn them away-especially if yours is the            bons or trophies .
+only BattleTech session offered at that time.
+                                                                         Organization
+      To deal with both of those situations, we have evolved a                 Once you have all the parts-type of scenario, storyline,
+system we call stair-stepping: a way to allow for 4 people and
+for 24.                                                                  forces and maps-organize them . Think of contingencies in
+                                                                         case something goes wrong. If you are a member of a
+      When we start to design and choose forces for a particular         MechForce chapter, ask your fellow chapter members to read
+scenario, we almost always choose a company-on -company                  through your event. Discuss it with them. You can create a
+struggle. When you begin putting them to paper, balance it               masterpiece of a scenario, but if the pieces do not fit smoothly,
+each step of the way-in other words, a lance at a time . The             the puzzle's picture will never be seen.
+attacking side's Lance A is balanced against the defending
+side's Lance A. The attacking side's Lance B is balanced                       Remember, the stage is set for each player to walk away
+against the defending side's Lance B, and so on. The reason              from your game saying "Wow!" Organization can help guaran-
+for this type of balancing is maximum flexibility.                       tee that they will.
+
+      If you have designed a game for 24 'Mechs, and 24 players                Consider the scenario that follows on the next page. It has
+sign up to play, great. Have fun. However, if only four players          a historical flavor, and it was designed with all these steps in
+show up, each player would be required to control six 'Mechs.            mind .
+For most players, one is enough. If you have balanced the sce-
+nario, or stepped your forces , you simply leave off four lances.
+This way you will not have to suddenly restructure the forces to
+ensure that one side will not annihilate the other. If eight to 12
+players sign up, step it up to two lances a side. See how flexible
+and easy this system is to use? Running a game at a conven-
+
+                                                                      9
+
+
+LVRAN AND KURITAN FDRCES CLASH
+
+by Randall N. Bills with Dan Grendel!                                    cerns. To have prescience added to his already larger-than-life
+                                                                         description would be intolerable.
+Massingham Valley, Marfik
+Kessel Prefecture, Dieron M.D.                                                 Besides, Theodore pondered as he shrugged his shoulders
+29 August 3028                                                           to readjust the dead weight of his neurohelmet, Jetneke will
+                                                                         take that as more of a reprimand than any I could give him. He
+The Lyran Side                                                           is a true samurai, unlike many I could mention. A brief grimace
+      Light flooded the valley as the sun burst above the horizon.       rose to his lips, but he pushed it aside . Show no one your
+                                                                         thoughts and you will always win the advantage of surprise
+The stark, dawn-white glare of Marfik's class K star flashed for         against them-he had learned that axiom only recently, but he
+a moment off the retreating BattleMechs of the 11th Legion of            would take it to his grave.
+Vega, before being swallowed with them by the forest gloom.
+Flickering lights filled the sky as LRMs raced toward the                      "Chu-i Otake and Johnson, report. Are the Steiners
+advancing units. Violent detonations and chaotic flashes                 advancing without their conventional forces?" Only those inti-
+danced across the prairie floor as the missiles rent the earth . It      mately connected with the Heir-Designate of the Draconis
+was all a gesture-the LRMs had been launched from well over              Combine would have noticed that his voice held a note of
+a kilometer away, a brief show of resistance followed by disap-          expectation .
+pearance.
+                                                                               "Hai, Sho-sa," Otake answered in a voice perfectly inflect-
+      So this is the vaunted Pillar of Iron. The thought flashed         ed to address a superior officer. "They have left their entire con-
+across Hauptmann-Kommandant Kathleen Heany's mind as                     ventional force behind. This must be a ruse , Sho-sa. No one
+she slowly brought her 'Mech to a halt. Laughter threatened to           leaves half their forces behind when they could bring it all to
+bubble out of her thin lips as she shook her head in disbelief. All      bear on us at once ."
+these years of fear. ...
+                                                                               "I concur with Chu-i Otake," Johnson's voice crackled
+      She trembled for a moment as she sought to regain control          across the comlink. "Not even the LCAF is that incompetent."
+of her mutinous laughter. Clenching her teeth, she opened a
+comlink to the rest of the unit.                                               The heavy sarcasm lacing Chu-i Johnson's comment
+                                                                         brought a fleeting glint to Theodore's eyes. "It is not incompe-
+      "All units, this is Heany," she said brusquely. "It seems the      tence that mars the 4th's performance." He paused for a
+vaunted Iron Pillar is completely rusted through . A slight push         moment to check the secondary screen by his left knee. The
+and it will tumble to the ground. This will show those Davion            Steiner forces, from the last received reports , should make an
+scum that the Steiner way is still the best." The last was added         appearance soon . "Their mistake this time comes from simple
+with more than a touch of scorn. "Before darkness comes we               prejudice. As soon as I learned who the attacking forces were, I
+will show the Dracs and Feds why assault 'Mechs were chris-              grazed through the ISF file on the Rangers. They believe
+tened the kings of the battlefield ."                                    'Mechs are the answer to everything. In most cases this hap-
+                                                                         pens to be true." He paused while his eyes scanned the topog-
+      The intense silence that greeted her comments was deaf-            raphy displayed before him . Any time now . . . "We will simply
+ening-and pleasing. A cold smile spread across her face. She             make it quite clear, even to a unit as thick as the 4th, that this is
+expected no less from her men, no arguments. "All units, gener-          not always the case."
+al advance. Let's take 'em , 4th Skye Rangers!"
+                                                                         Sitika County, North Galfree, Marfik
+      She clenched her teeth to open up a second comlink. "This          Kessel Prefecture, Dieron M.D.
+is Alpha Flight to Nest. I repeat, Alpha Flight to Nest. Theodore        27 September 3028
+Kurita will be ours before the sun goes down." The cold smile
+turned dangerous.                                                              The date was August 3028. Unknown to most of the Inner
+                                                                         Sphere, the 4th Succession War had begun. Operation
+The Kurita Side                                                          Gotterdammerung, the code name for the Steiner offensive in
+      "Sumimasen, Sho-sa Kurita-sarna, but it seems that you             the war, fell like a hammer blow across the entire Steiner/Kurita
+                                                                         border. The belittled and scorned LCAF had come of age and
+were correct in your estimation of the 4th Skye Rangers' first           was paying back years of abuse from House Kurita with a
+actions ." The wonder in Chu-i Jetneke's voice even managed              vengeance. At the time , it was hard to tell who was more
+to make it through the computer's synthesized reproduction.              shocked at their unbelievable successes-the DCMS or the
+                                                                         LCAF.
+      A tight smile edged across Theodore's face .
+      "Do not invest a simple deduction with a mystical aura,                  Of all the worlds targeted in the first wave , none held such
+Jetneke." Theodore's voice was soft , without a hint of emotion.         strategic importance as Marfik-not for its industrial base or
+He was not displeased with Chu-i Jetneke, but there were
+enough rumors about him as it was to give birth to a few con-
+
+                                                                     10
+
+
+REVENA.NT
+
+location , but for its occupant. Normal LIC channels had con-            Attacker
+firmed that Theodore Kurita, Heir-Designate to the Dragon                      The attacker consists of one company of the 4th Skye
+Throne, was stationed on the world with the 11th Legion of
+Vega . To capture the heir would be a prize indeed!                      Rangers .
+
+      Unfortunately for House Steiner, the attacking forces were               4th Skye Rangers
+made up of the 4th Skye Rangers . Their loyalties were attached                ZEU-6S Zeus
+to only two things-Skye and their BattleMechs. With the usual                  WHM-6R Warhammer
+old-time Steiner prejudice against conventional forces , the                   TDR-5S Thunderbolt
+Rangers' first advances left the conventionals in the rear.                    CRD-3R Crusader
+Theodore , much to the 4th's frustration , used that weakness to
+its fullest, harassing them for weeks.                                         GRF-1 N Griffin
+                                                                               TBT-5N Trebuchet
+      Unfortunately for Theodore, enough assault 'Mechs can                    HCT-3F Hatchetman
+make up for incompetence. Hounded and pursued, the                             PXH-1 Phoenix Hawk
+Combine forces were finally cornered. Their only hope lay in the
+Arctic Fox, a Lyran Union class DropShip. If they could hold on                AS7-D Atlas
+long enough to acquire the DropShip, then the heir could be                    STK-3F Stalker
+shunted off-planet to fight another day. To the 11th Legion of                 GOL-1 H Goliath
+Vega, there was no higher priority. The heir must survive!                     VTR-9A Victor
+
+SET-UP                                                                   Deployment
+                                                                               The attacker moves onto the eastern edge of either Desert
+      Lay out four BattleTech maps. Use Rolling Hills maps #1
+and #2 from Map Set #3 and two Desert Hills maps from Map                Hills map during the first turn .
+Set #2. Position both Rolling Hills maps end to end on the left,
+with Map 1 farthest from your position. The 01 XX row of both            VICTORY CONDITIONS
+maps should be to your left. Lay out both Desert Hills maps end
+to end with their 01 XX row edge meeting that of the Rolling Hills             The 11th Legion of Vega will win a Decisive victory if, after
+maps. North is in the direction of the map numbers.                      12 rounds, Theodore Kurita is able to withdraw off the west
+                                                                         edge of either Rolling Hills map. There is no Partial victory for
+Defender                                                                 the Kurita forces .
+      The defender consists of one reinforced company from the
+                                                                               The 4th Skye Rangers win a Decisive victory if they cap-
+11th Legion of Vega.                                                     ture Theodore before the 12 rounds are up. They win a Partial
+                                                                         victory if they kill Theodore .
+      11th Legion of Vega
+      MAD-3R Marauder                                                    SPECIAL RULES
+      CPLT-K2 Catapult
+      OR1-K Orion                                                              The names of the MechWarriors involved in the battle have
+      DRG-1 G Grand Dragon                                               not been included. In addition , to further conceal each
+                                                                         MechWarrior, all Piloting and Gunnery skills are 5/4, respective-
+      SHD-2H Shadow Hawk                                                 ly. However, Theodore is in one of the 'Mechs. To capture
+      PXH-1 K Phoenix Hawk                                               Theodore Kurita, the attacking player must learn which 'Mech
+      WTH-1 Whitworth                                                    Theodore is in, and then disable it so it can no longer move. If
+      PNT-9R Panther                                                     Theodore's 'Mech has been shut down or immobilized , the
+                                                                         attacker must position one of his 'Mechs next to it for one
+      BLR-1 D Battlemaster                                               round. For example, in Round 2 the defender announces that
+      BLR-1 G Battlemaster                                               one of his units has become immobile . At the beginning of
+      LGB-70 Longbow                                                     Round 3, during the Movement Phase, the attacker must move
+      AWS-80 Awesome                                                     a 'Mech to an adjacent hex. At the end of Round 3, if the attack-
+                                                                         er's 'Mech is still op~rational, the defending MechWarrior is
+      Vedette Medium Tank                                                considered captured and his identity revealed .
+      Pike Support Vehicle
+      Schreck PPC Carrier
+      Bulldog Medium Tank
+
+Deployment
+      The defender will position all of his forces within six hexes
+
+of the eastern edge of either Rolling Hills map.
+
+                                                                     11
+
+
+Welcome, my friends, to the show that never ends ...                     lem standing in the way of his reclaiming the March worlds . It
+      -Lyrics from an old Terran rock-and-roll song                      seems that the now-liberated folks in the former Sarna March
+                                                                         have gone and gotten it into their heads that they can govern
+      As I sit here in my favorite hangout, drinking my favorite         themselves better than the House Lords. You might ask your-
+Loxley dark lager, I watch the world pass me by and wonder               self if this is a bad thing. Surely the people of the Chaos March
+when this show of ours is going to end. With less than 10 years          could do a better job of running their own lives than their former
+remaining in the Clan truce, we-the ordinary people of the               House Lords. On this point I must take a wait-and-see attitude.
+Inner Sphere-look to our supposed wise and learned leaders
+for guidance and help in defeating our common enemy, the                       What this latest war has done to this region of the Inner
+Clans .                                                                  Sphere is to create an endless mire of ever-changing alliances,
+                                                                         rulers, and mutual defense pacts as old realms and great-great-
+      But do we get this help? Do we see our leaders working             great grandchildren of long-dead rulers try to reclaim the power
+with one another as they once did? No. What we have gotten in            and prestige their ancestors once had. This has caused great
+return for our faith and trust in our leaders are a number of            hardships on some of these worlds, while promoting economic
+things-none of which will help us defeat the Clans.                      growth on others. Unfortunately, the planets that have pro-
+                                                                         gressed are few and far between. Most of these worlds suffer
+      What we've gotten is a grieving father and his lap dog wag-        from some hardship. Let's take the Sirian Holds as a prime
+ing a war on innocent people.                                            example .
+
+      We got to see the breakup of the mighty Federated                        The Sirian Holds is made up of the planets Sirius and
+Commonwealth.                                                            Procyon-formerly of the Federated Commonwealth. Like hun-
+                                                                         dreds of other-s in the March, these two planets welcomed the
+      We were also privileged to see a prince claim that he was          chance to become independent. After a few months, as has
+not like his father-and yet he has turned out to be just like his        happened on so many other worlds in the March , they soon
+father. Lucky us.                                                        realized that freedom comes with a heavy price. However,
+                                                                         instead of trying to better themselves , they turned control of
+      Finally, the grscious House Lords have given us something          their lives over to a religious zealot named Alisendar Gyrn.
+else to remember their dirty little war by. I am, of course, speak-
+ing of the Chaos March-a region of space that separates the                    My sources inform me that Gyrn is a former ComStar
+Lyran Alliance and the old Federated-Commonwealth.                       acolyte who thinks he's Jerome Blake reincarnated. This Gyrn
+                                                                         person attracted a substantial following on Sirius and Procyon .
+      This so-called Chaos March came about through the hol-             When the Marik-Liao war came and went, Gyrn and his follow-
+low victory achieved by Thomas Marik and Sun-Tzu Liao                    ers took over the HPG stations on these planets and declared
+against the Federated Commonwealth . I say hollow victory                themselves rulers of the Sirian Holds.
+because both Thomas and Sun-Tzu have left this region in tur-
+moil. And if that wasn't bad enough, Prince Victor has neither                 From what little information I have gotten since, it seems
+the troops nor the JumpShips to retake the worlds he lost and            Gyrn has declared the Sirian Holds an anti-technology state .
+reestablish order.
+
+      Besides not having any JumpShips (he can thank his sister
+for that) or troops to send to the March, there's only one prob-
+
+                                                                     12
+
+
+Several JumpShips that went into the area have been threat-              have declared the planet Northwind an independent world after
+ened with destruction if they did not leave pronto. Of course,           having fought not only a civil war among themselves, but a bat-
+Gyrn must know that destroying a JumpShip is a clear violation           tle against Prince Victor's Third Royal Guards. I've been told
+of civilized society's rules and would bring the wrath of the Inner      that the Highlanders took this action because the Federated
+Sphere down on his head . Gyrn also has declared that all peo-           Commonwealth broke its contract with the Highlanders with
+ple of higher learning-technicians, intellectuals, and the like-         respect to their mission on Glengarry. Seems the Highlanders
+will be sent to reeducation camps . Unfortunately, there's one           helped the Gray Death Legion put down a planet-wide rebellion,
+major problem with this : we haven't seen any of these camps.            and then the Fedrats refused to pay up and repair the
+Rumors keep floating back suggesting that these people will              Highlander 'Mechs. Word is Colonel McCloud had to import
+never be seen again by their friends and loved ones. I can only          repair parts from the Free Worlds League. Rumor is also that
+hope this is not true . The history of the Inner Sphere and              the Fedrats stiffed the Highlanders when the bill for the import-
+mankind alike is awash in blood from tyrants like Gyrn who feel          ed spare parts came due.
+the need to reeducate people who do not believe in the same
+thing the tinpot rulers do.                                                    Another point of contention with the Highlanders was the
+                                                                         fact that Prince Victor reneged on his vow to follow through with
+      Gyrn reminds me of the Terran leaders of the old Soviet            his father's promise to deed the planet Northwind to the
+Union. Every man and woman was supposedly equal and                      Highlanders when they jumped ship on House Liao back in
+would share in the wealth of the country. But according to histo-        3028.
+ry, that's not what happened . One can only hope that saner
+heads will prevail in the Sirian Holds.                                        Since the Highlanders have declared themselves and the
+                                                                         planet Northwind independent, the Free Worlds League, House
+      Amid all this doom and gloom, there is a ray of hope.              Liao , and-so I'm told-the Lyran Alliance have all granted
+Thomas Marik, before the war, sent one of his mercenary                  them diplomatic recognition . No word yet on what Prince Victor
+units-the 590th Royal BattleMech Division-to garrison                    and the Federated Commonwealth are going to do about
+Procyon. This unit is led by a lass named Lynn Cameron.                  Northwind. There's also an interesting side note to this story
+According to the word around the Hiring Hall on Outreach, she            involving the Gray Death Legion. Seems they have their own
+is related to the Camerons of the old Star League. But no one            problems with Prince Victor. After putting down the rebellion on
+has been able to prove this. Also , according to my information,         Glengarry, the Legion was ordered to send one of its battalions
+the 590th is supposed to be a pretty hot 'Mech unit. Supposedly          to the planet Caledonia to help put down another movement by
+its mission was to find and repair the old 'Mech production plant        certain groups to break free from the FedCom and become
+on Procyon.                                                              independent. Well, according to my sources in and around
+                                                                         Glengarry, Caledonia is the home of Major Davis McCall, the
+      One can hope that the fanatics have not gotten to the              Legion's XO.
+590th and taken out their leaders, as happened with the other
+two mercenary units on the planet. I hope this Lynn Cameron                    Anyway, the story goes that McCall and Alex Grayson, son
+can either talk to or outright get rid of Gyrn. The last thing the       of the Gray Death's leader Colonel Grayson, were sent ahead
+Inner Sphere needs is another petty dictator.                            on a sort of recon mission to check things out on Caledonia.
+                                                                         Major McCall's mother sent him an HPG message asking for
+      Don't let this gloom about one small corner of the March           his help . Now the story gets a little hazy from here, as my
+get you down. There were, at last count, 18 stable planets and           sources on Caledonia seemed to have dried up. But fr<;>m what
+two stable alliances in the March. The Northwind Highlanders             I've been able to piece together, Major Davis and Alex Grayson
+
+                                                                     13
+
+
+MECHFORC� Quarterly
+
+got to Caledonia and talked to the Davis family and the plane-          Inner Sphere since the end of the First Succession War. He
+tary governor. After that, all hell seemed to break loose. When         also told me that the Free Worlds League vids had about as
+the Legion's battalion arrived on planet, they ended up fighting        many "lost 'Mech" designs as the Alliance vids. They can start a
+for the rebels .                                                        'Mech buff thinking. Rumors have been running rampant lately
+                                                                        that several of the new 'Mech producers have gotten hold of
+      And if that wasn't bad enough , the Legion fought and             copies of the Gray Death memory core and are producing these
+stomped the better part of two battalions from the Davion               old designs. The rumor is supported by the fact that almost
+Heavy Guards . Reports also say that Colonel Grayson was                every major and minor 'Mech manufacturer in the Inner Sphere
+badly wounded and that Major McCall is now temporarily in               has an office on Solaris VII.
+charge of the Legion until Colonel Grayson gets back on his
+feet. But the trouble for the Legion may only just be starting.               From what I've been told, these offices are staffed by techs
+Close sources on Glengarry reveal that a large fleet of                 and engineers who scour the fight arenas looking for new
+Dropships have started a high-speed burn for the planet and             weapons and 'Mechs . Added to the mix is the fact that two
+that their mission is to place the Gray Death Legion personnel          'Mech manufacturers, Blue Shot Weapons and Norse-Storm
+under arrest for breach of contract-and strip Colonel Grayson           BattleMechs, have recently opened up production plants on
+of his title.                                                           Solaris. This can only mean that we are about to see a resur-
+                                                                        gence in lost 'Mech designs . I hope ou r friendly technoid
+      This could become a major flashpoint if Katherine decides         addicts at the FASA Corporation (a ComStar front company)
+she doesn't like her brother sending uninvited troops into her          will enlighten us with yet another of their brilliant Technical
+realm. My advice to Prince Victor: "Let it go." According to a          Readouts that will give us the latest news on these "lost 'Mech"
+copy of a report filed by the new military governor on                  designs.
+Caledonia, Prince Victor's man in charge and his military aide
+were both just as bad as the aforementioned tyrant of Procyon .               On yet another subject, the mercenary hiring frenzy contin-
+It seems to me that a fever of delusional godhood has again             ues at a feverish pace. The Mercenary Review and Bonding
+reared its ugly head and swept through the Inner Sphere at a            Commission recently announced that the Lyran Alliance had
+time when we need it least. These petty people do more harm             come to contract terms with two units. The Ghosts of the Black
+than good.                                                              Watch and the Black Heart Roses , both battalion-sized 'Mech
+                                                                        outfits, have inked long-term contracts with Archon Katherine's
+      My two cents to Prince Victor on the Gray Death subject:          realm, and at last report were heading for their new duty sta-
+"Drop it. Don't get your sister mad at you . You might just start       tions . House Liao has recently signed two mere 'Mech units of
+another civil war-only this time it won 't be just you and your         company size . No names or details of the contracts were
+sister fighting, it will be the whole Inner Sphere. " In the end        released.
+everyone will lose. Another piece of advice I'm going to offer up
+is fo r Prince Victor, Sun-Tzu and Thomas Marik. Since they                   The Draconis Combine is still hiring meres at a steady
+were the ones who created the Chaos March , they shouldn't be           pace. Word is that most of the contracts are loaded with lots of
+so surprised if people in that region of space want to have a           incentives and have a continuous rol lover clause in them.
+strong and free hand in ruling themselves . Instead of trying to        Mission assignments, as per Kurita-style, are kept a secret until
+bring the people back into the fold , work with them and help           you sign on the dotted line. But it seems a lot of mercenary
+them become independent. In the long run it will work out bet-          units are willing to blindly work for Theodore and his new-look
+ter. Having these people as allies must be preferable to having         military.
+them as enemies.
+                                                                              The Chaos March worlds are hiring anyone they can get
+      Well , enough ranting and raving about our intrepid and           their hands on. The leaders of these independent worlds are
+somewhat misguided leaders. Let's turn our attention to another         trying to bolster their meager militaries. From what I've been
+subject near and dear to our hearts. I am speaking of                   told by my sources on Outreach, these governments are offer-
+BattleMechs. If you haven't seen the promo holovid or read the          ing high pay. And the ones that aren't offering good money are
+promotional pamphlet from Skobel MechWorks of Terra, head               offering full salvage rights . I only hope the units that take these
+on down to your local 'Mech repair facility and check out this          contracts don 't abuse them .
+baby. Skobel was the builder of the first 'Mech , the Mackie, way
+back in 2439. To commemorate the BattleMech 's 620th birth-
+day, the techs at Skobel have put together a nifty 20-minute
+holovid showing the making of the Mackie. From what I've
+seen, it's a knockout. The guys even got hold of some old and
+very rare footage of the Mackie's first combat trial. On a similar
+note, the new recurring holovids for the Lyran Alliance and the
+Free Worlds League have set a score of local techs' tongues
+wagging .
+
+      It seems these recruiting vids show a score of new 'Mechs.
+I watched one for the Alliance military the other day with a
+buddy of mine. A tech, he was in seventh heaven. He pointed
+out at least four 'Mech designs that were used by the Star
+League. And he said they haven't been seen or used in the
+
+                                                                    14
+
+
+by Don Perrin
+
+      A BattleTech League . It's a great idea!                             pays 500 points. It is not uncommon to find a Phoenix Hawk
+      But how does one work?                                               PXH-1 with one improved Gunnery skill and two improved
+      We valiant 'Mech pilots at the Game Guild in Lake Geneva,            Piloting skills versus two Jenner JR7-Ds with no modifications.
+Wisconsin have been fighting it out in league competition for
+several months. Let me tell you how we do it-then consider                       Second and subsequent challenges range from 5,000 tacti-
+starting a league of your own.                                             cal points and up. The players decide on what point values they
+      It began with an announcement in our store's newsletter:             wish to use before the 'Mechs are chosen. If the players can't
+      "Due to the overwhelming demand, we are going to start a             agree , 5,000 points are used .
+BattleTech league at the Game Guild. Players will be invited to
+form teams for competition in the Battle Circus of Oberon IV. As           The Oberon Light Infantry
+players build up points in victories, they might be asked to join                Once a pilot wins nine victories, he or she is asked to join
+Princess Patricia 's Oberon Light Infantry, the lead unit in King
+Hendrik Ill's mercenary fighting forces."                                  Princess Patricia's Oberon Light Infantry as a recruit. This part
+      The southern continent of Oberon IV is a barren place ,              of the league is being developed as you read this. Princess
+made up mostly of desert and mountain ous terrain. King                    Patricia has a Light Infantry Regiment , famed for its aggressive
+Hendrik Ill uses the continent for a training ground for his mer-          nature, in King Hendrik Ill's forces. Hendrik uses them whenev-
+cenary forces. The small local population views the battles as a           er the fighting on a world has come to a standstill and his forces
+form of entertainment, referring to the simulated fights as a cir-         are not winning-a very unprofitable position for a mercenary.
+cus .                                                                      Princess Patricia 's regiment is used , mainly without added
+                                                                           expense to the client , to break the stalemate-coming in to
+The One-Ring Circus                                                        push through and carry the day.
+      The league has stuck with the 3025 timeline for ease of
+                                                                                 The new recruits have proven their worth as MechWarriors,
+play for newer players. A "circus" of miniatures was started by            but they still know very little about combined-arms operations
+donations of 'Mech models to the central "stable ." Any 'Mech              within a fighting force. Battle lances have been formed from
+placed in the stable became available for use in the league. If            among those league players already asked to join the regiment.
+two players want the same 'Mech during a match, then the                   Simulated fights are used to teach the players how to fight as a
+player with the lowest accumulated kills total is allowed to               team . When not enough players are available , one side is given
+choose first.                                                              tanks and grav vehicles . Their fighting styles are vastly different
+                                                                           from standard 'Mech combat, giving everyone a hearty chal -
+      To make the battles even , the Game Guild purchased vari-            lenge.
+ous GeoHex terrain features with the hexes painted on them ,
+along with a large mat, also with hexes. The terrain can be                      No one has yet been called in to aid in a stalemated com-
+used by all league members. Also , when one side selects what              bat-however, it will happen soon. Unknown to the league play-
+terrain to fight on, the opposing side is allowed to choose where          ers, war has broken out between the Farmers' Coalition and the
+their 'Mechs get to enter the fie ld. Sometimes games are                  government on Vincennes' Planet. King Hendrik Ill, known as a
+played without terrain.                                                    bandit king, has taken on a contract with the Farmers' Coalition ,
+                                                                           mainly to ensure a cheap food source for his kingdom in the
+      Players regularly chal len ge each other for fights in the cir-      future . Fighting against the government force has been slow,
+cus . As long as a pl ayer does not challenge another player               and in fact has gone against the Coalition backed by the merce-
+more often than other potential foes , the challenge cannot be             naries. The government of Vincennes' Planet has hired their
+denied. A player must have challenged all othe r league mem-               own band of mercenaries , the 21st Centauri Lancers . These
+bers before he or she ca n challenge anoth er pl ayer twice .              lancers are well known as a heavy 'Mech unit, and they will be
+However, exceptions are made if some league members are                    a good challenge for the Light Infantry players.
+unavailable (as co-owner of the Game Guild, I am one of the
+busy, guilty parties) .                                                          It will be up to the Game Guild staff to create interesting
+                                                                           and exciting battles for the BattleTech League . One plan is to
+      The initial challenge between two sides allows players               have Princess Patricia's forces surprised by a technologically
+3,200 tactical points ' worth of ' Mechs , as described in the             superior force using Clan weaponry . If the league members'
+BattleTech Tactical Handbook. Those 'Mechs must be in the                  'Mechs can survive-and take some of the wreckage back for
+stable , of course. For each pilot above average , the player pays         analysis-the process of upgrading from 3025 to later technolo-
+250 points. For each Gunnery skill above average , the player              gies will begin.
+
+                                                                       15
+
+
+MECHFORCE Quarterly
+
+          Players will be allowed to upgrade their 'Mechs with newer
+    technology as it is captured . Eventually, the goal is to take the
+    players to 3058 technology , to keep in pace with the newer
+    materials in FASA's BattleTech world.
+
+          The league takes a break in late summer. However, it will
+    be back in full swing in the fall. All are welcome to come and
+    take on some of Princess Patricia's Oberon Light Infantry if they
+    find themselves in the Lake Geneva, Wisconsin area. The sta-
+    ble has lots of 'Mechs waiting for the chance to do battle, and
+    the pilots are all grinning at the prospect of new meat for their
+    victory counts. The Game Guild is found at 752 W. Main Street,
+    Lake Geneva, Wl53147 . Phone number: (414) 249-0779.
+
+          The following list names the 'Mechs in the BattleTech
+    League's stable, including their quantity, tonnage, and the tacti-
+    cal point cost for selecting them .
+
+    BattleMech         #Available  Tons  Tactical Point .Cost
+                                     20             752
+    Locust LCT-1 V     1             20             936
+                                     20             929
+    Stinger STG-3R     2             25            1,098
+                                     30            1,447
+    WaspWSP-1A         1             30            1,436
+                                     35            1,540
+    Commando COM-20 3                35            1,776
+                                     40            1,856
+    Javelin JVN-1 ON   1             45            2,270
+                                     45            2,375
+    Valkyrie VLK-QA    1             45            2,375
+                                     50            2,353
+    Jenner JR7-0       3             50            2,334
+                                     50            2,170
+    Panther PNT-9R     1             55            2,721
+                                     60            2,979
+    Assassin ASN-21    1             60            2,395
+                                     65            3,162
+    Hatchetman HCT-3F 1              65            2,913
+                                     70            3,123
+    Phoenix Hawk PHX-1 2             70            3,486
+                                     75            3,556
+    Vindicator VNO-lR  1             80            3,885
+                                     85            4,368
+    Enforcer ENF-4R    1            100            5,371
+
+    Hunchback HBK-4G 2
+
+    TrebuchetTBT -5N   1
+
+    Griffin GRF-1 N    1
+
+    Ostsol OTL-40      1
+
+    Rifleman RFL-3N    2
+
+    Catapult CPLT-C 1  2
+
+    Crusader CR0-3R    1
+
+    Archer ARC-2R      3
+
+    Warhammer WHR-6R 1
+
+    Marauder MA0-3R    1
+
+    Victor VTR-98      1
+
+    Battlemaster BLR-1 G 1
+
+    Atlas AS7-0        2
+
+18
+
+
+by Chris Hussey
+
+      This was not good. Here I was, stuck behind some dump-                   When I finally stopped running, I had no idea where I was
+ster in a rat-hole section of Solaris City. I had nearly fifteen         or what time it was. I figured that I wasn't too far from the bar,
+Triad gang members looking for me, and less than ten rounds              so the Swordsmen were still kicking around.
+for my Python. Plus, it was raining so hard I was soaked to the
+bone. Oh, that's right, I forgot to mention that I was possibly                The pain in my shoulder was getting worse, which meant I
+holding information that could put away a bad Cathay cop .               needed to get somewhere quick. I didn't want my last resting
+Then again, I might've been holding zilch.                               place to be in the John Doe section of friggin' Solaris City. I
+                                                                         thought of my kid, and my ex, Kelley-reasons to live. A hum-
+      Like a genius, I had listened to the lead I was given by a         ming neon sign cut through the blackness and I headed for it,
+known criminal. Who knew what I really had in this laptop com-           bursting through the door beneath it.
+puter in my hand? To top it off, I had forgotten to pick up my
+kid , as it was my turn this weekend. My ex-wife had wanted me                 The girl behind the desk was surprised. I'd only seen eyes
+to take him because she had an important meeting in                      that big in Kurita animation. I must've looked like the bloodiest
+Montenegro. Did I mention that things were not good?                     drowned rat she'd ever seen. I heard a noise behind me .
+                                                                         Without thinking, I whirled in the direction, my Python leading. I
+      I had to get out of here, and soon. I'd just recently escaped      stopped right in front of a large Capellan. He froze.
+from the upper floor of a bar which was a hangout of the
+Hundred Swordsmen Triad gang. I suspected that a Cathcop                       "I need a telecom and a bed, now!" I said.
+named Jimson may have been doing some dirty dealings with                      The girl behind the counter hesitated.
+the gang, and I hoped I had the proof. I'm a cop from the                      "Do it!" I persisted.
+International Zone here in SoiCit. And , yes , generally we                    The next thing I heard was a voice saying, "Right this way."
+Interpol guys stay out of things like this . But I poked my nose in      I hit the bed, then hit the telecom. I dialed the only number I
+because I hate bad cops.                                                 could think of. After nearly a dozen rings, she answered.
+                                                                               "Mary," I started. Mary's a cop, too.
+      My mind flashed back to all the Immortal Warrior holovids                She looked drowsy, then her eyes cleared and she saw
+I'd watched in the past, and I remembered a particular scene             me. "Oh my-Than! What the hell happened? Where are you?"
+where the hero was in a similar situation. Except when the bad                 "Mar, I've been shot. I need some help."
+guys came around to the dumpster where he was hiding, Mr.                      "Where are you?"
+Warrior was gone. I wished I had such magic.                                   "I don't know. Cathay. Some dive."
+                                                                               'That could be anywhere, Than ."
+      So I opted for the direct approach . After a quick peek,                 I was getting lightheaded, but I managed to push off from
+which told me nothing of where the Swordsmen might be                    the bed and shuffle to the door. I knew the Capellan and the girl
+because it was so dark out, I jumped from behind the dumpster            were there eavesdropping, so I opened it. Again, the girl was
+and coaxed two rounds out of the Python. I heard some swear-             surprised.
+ing, but didn't wait around to digest the words. I ran hard.                   "Where am I?"
+                                                                               She didn't hesitate this time . "Ming's Arms ."
+      They opened up on me. I zig-zagged all over the alley,                   I didn't feel like moving. "Did you hear that, Mar?"
+which seemed only six centimeters wide . I heard all kinds of                  "Yes. I'm on my way."
+whizzes, then felt something hit my left shoulder. Suddenly,                   I slowly closed the door. It was then I noticed that the lap-
+there was pavement in my face. I'd been shot once before.                top had taken a round . Things were not good.
+Without getting into the details, I'll just say the experience was
+one I'd prefer not to remember. And now I was experiencing                     "What were you doing out there?"
+deja vu. I scrambled to my feet, gritting my teeth the whole way.              The words cut through my fog . I liked the fog. It was com-
+                                                                         fortable .
+      I had my Python in my right hand and the laptop in the left,             "C'mon, Than . Wake up!"
+which was quickly going numb. Blood loss is a wonderful thing .                "Kelley?"
+I ran, not looking back. I heard a few more whizzes and shouts,
+but it was pretty hard to hear much of anything else, thanks to
+the great acoustics in the alley.
+
+                                                                     17
+
+
+MECHFORCE Quarterly
+
+      "No. It's Mary. You're going to be okay. You've lost a fair           sure that Sergeant Jimson of the Cathay PD is involved-or is
+amount of blood, but you're gonna pull through . You're in                  the only one involved. The stuff we've got here doesn't label
+Am ida Hospital. It was closest. We're still in Cathay."                    anyone in particular, but there's some strong indications that
+                                                                            the Cathay PD is connected."
+      The laptop. "The computer. Do you have it?"
+      She nodded. "What's so important about it?"                                 "You mean the whole department?"
+      "Let's get out of here, and we'll talkin the car." Mary did                 "It's possible."
+her best to help me to her car. It wasn 't that bad, really-31st                  It hit us both at the same time. I started to put my clothes
+century painkillers are pretty good. We started toward her                  on. Still damp. Great. By the time I finished the one-arm dress
+place. She wouldn't let me anywhere near my digs. That's the                trick, Mar was holstering her Python. She tossed me an extra
+nice thing about Mar, she cares almost too much.                            clip, then she shoved her own laptop and the other's hard drive
+      I told her the whole thing. About Jimson, the Swordsmen,              in her backpack.
+and the possible connection. Hopefully the proof was in the                       I listened at the door-just in case someone had followed
+hard drive of the shot-up laptop, and hopefully Mar could crack             us here and was waiting . I didn't check the window.
+it. When we got to her place, I slumped on the couch and                          Solaris City is not the safest place. Gangs care very little
+reached over to turn on the comm. I dialed Kelley's number,                 when and where they hit people. The crash through the glass
+knowing I'd probably end up talking to the sitter.                          made us both jump, but we recovered quickly. At least Mary
+      "Than? What are you doing calling at this hour?"                      did. I was still having problems figuring out how to become the
+      "Kelley?" I couldn't believe she was there. "I thought you            one-armed supercop.
+had a meeting in Montenegro?"                                                     The first guy never got off a shot. Mar plugged him in the
+      "I did. You forgot to pick up Will. Again . I couldn't get some~      leg, and he went down. But there were plenty more where he
+one to watch him, so I had to cancel-and lose a big account.                came from, and I thought I heard a crash from the bathroom
+Thanks, Than. Thanks a hell of a lot."                                      window. It was time to leave. A round from one of Mary's new
+      "I'm sorry, Kelley ..."                                               houseguests punched a hole through the door just as I was
+      "Don't even bother." She paused. "Where are you? That's               opening it. I answered back with my Python, but didn't check to
+not your place." She paused again. "You're with her, aren't                 see if I hit a.nything.
+you?"                                                                             I yelled to Mary as I stepped out into the hallway. Distance
+      "Kelley! Wait! You don't know what happened tonight."                 was the main thing on my mind. We needed to get as far away
+      "I don't even want to hear it, Thanadros! " The screen went           from these guys as possible. I figured they were Swordsmen,
+blank.                                                                      but wasn't sure. I couldn't see any gang signs on them.
+      Mary came over and tugged off my jacket. "You need some                     We raced toward the stairs, our friends right behind us-
+sleep-here on the couch. I've got some more painkillers and                 and more racing up the steps to block our way. Being stupid, I
+wound binders Of'! the table."                                              charged the ones on the stairs, firing away with the Python. It
+      "Mar, I killed someone tonight." I'd killed before. Yeah, I'm         appeared to work. I think .a couple went down and the rest
+a cop, but as far as I'm concerned, killing is not a part of my job.        backed off. The next thing I knew , Mary and I were at ground
+      Mary leaned me back on the couch . She was too close. Or              level and hoofing it for her car. We got in and were outta there
+was she?                                                                    in a heartbeat. The Swordsmen (I figured it had to be them)
+      "It's going to be okay, Than. Just sleep."                            shot up Mary's car as she sped away. We were now driving a
+      "Mar, 1-"                                                             slice of Swiss cheese with a shattered back window . But we
+      The warm feel of a kiss is probably the best tension reliev-          were still gone-and alive.
+er in the universe. But Mary was right. I needed to sleep. I was                  It was only after we'd cleared a few blocks that I finally took
+out before I could push her away.                                           a look at her. I've seen white knuckles around a steering wheel
+                                                                            before, but well ... you know what I mean.
+       When I got up the next morning, Mar was already worki ng                   "You okay?"
+   on the computer. The pain in my shoulder was so strong , it                    She didn't respond . It hit me that Mary had been a desk
+almost put me back out again. I pumped myself full of the killers           pusher all her career. This was not her thing.
+                                                                                  "Mary? You with the rest of us?"
+                             and went over to her.                                She slowed the hovercar and started paying attention to
+      "How you feeling?" Her voice was musical.                             the stop signs and lights. After a few more blocks, she looked at
+      "Like I've been shot."                                                me .
+      "You're probably going to feel worse. I tal ked to the Chief,               "Hey, it's okay, " I offered. "We made it. Your ca r's not so
+told him what happened . Needless to say, he wasn't the happi -             good, but you're okay. "
+est man in the galaxy."
+      That didn 't surprise me. I was actually supposed to be                     We had to get to a telecom and call for assistance. Mary
+working on a robbery case in my own sector, not some possible               parked the car, and we walked to a local diner. Mary was pretty
+gang-cop connection in Cathay.                                              quiet, numb. Can't say I blame her. Her apartment was toast,
+      "Great. Maybe I should have let the Swordsmen finish me               her car too. She didn't have much left-and all this because of
+off."                                                                       me. Still , if I hadn't called her, I'd be dead. I know how Mary
+      "It seems the Swordsmen are a rather busy gang," she                  feels about me, and to be honest, I sometimes feel the same.
+said . "Looks like they're trying to hit the big time. And I'm not
+
+                                                                        18
+
+
+Blaclc Hills Days
+
+Right after Kelley divorced me, Mary was there . But I was hung           lesson in organization if I ever got out of this alive. There were
+up on Kelley. Still am.                                                   boxes and crates in every wrong place. You'd have to be a
+                                                                          gymnast to navigate through them . I kicked open the door to
+      I knew we had a couple of things going for us. First, what          the alley, then doubled back inside the kitchen and hid behind a
+we had was pretty important.                                              large stack of crates.
+
+      What was going against us was the Swordsmen-who                           The Swordsmen burst into the room , firing. I heard them
+couldn't be too far behind. If we didn't get where we could hide          moving toward the back door. Good. They were taking the bait.
+soon , well ... . The second strike against us was that we were           Then my shoulder gave out, and Mary slid off and banged into
+in the Black Hills sector. While the Blackness is geographically          the crates .
+next to the Inter Zone, we were still quite far away, and I didn't
+know how long it would take for someone to rescue us.                           I edged my head out, raised my Python and fired. Click. I
+                                                                          didn't know my luck could get this bad. With what energy I had
+      On the plus side, the Swordsmen are from Cathay and are             left, I kicked the crates over and knocked one of the
+not welcome in the Blackness. It's unfamiliar territory for them.         Swordsmen down in the process. Then I charged the exit,
+                                                                          where the rest were standing. At some point I must've grabbed
+      Mary and I turned into a small greasy spoon and I sat her           Mary, because the pain in my shoulder returned. I clocked one
+down at a table.                                                          of the gangers in the face and kicked another in the knee . Two
+                                                                          more opened up as I lumbered out into the alley behind the
+      "Look, I need you right now. C'mon, snap out of it.                 restaurant.
+Whatever it is that we've got here is pretty damn important. We
+have to be on our toes for a while. The Swordsmen are proba-                    I knew I wasn 't going to get far. I could feel my shoulder
+bly still looking for us."                                                wound reopening, and the painkillers were wearing off. Then I
+                                                                          felt blood running down my back-Mary's or mine. I made it to
+      "I've lost everything," she whispered .                             the mouth of the alley and kept running . After about a half a
+      "Not everything. You're still alive. I'm here. And we're in a       block my legs gave out and I collapsed to the sidewalk. I man-
+smelly restaurant."                                                       aged to switch clips in the Python. Not easy with one good arm.
+      "I shot somebody ," she said. "I never shot anyone before."         I could hear them coming.
+      Couldn't say much to that. ''I'm going to call HQ. Just sit
+tight, I'll be right back."                                                     The Swordsmen came out of the alley and stopped dead in
+      I went over to the telecom and dialed home. Why I call that         their tracks . Coming down the street toward them were friends
+place home, I don't know. I started doing it after Kelley and I           of mine. Even though lntercops don't have much power outside
+split. I was patched through to the Chief. Lucky for me, he was           our Zone , the sight of three of our squad cars still carries a
+in.                                                                       presence . The Swordsmen zipped back into the alley and, I
+      "Than!" He looked shocked.                                          assume, escaped.
+      "Mary and I are in a cafe in the Blackness. We need
+      The Chief still looked pretty shocked. "You and Mary are                  Just before I blacked out, I remembered that Mary's back-
+dead . Your deaths were reported about an hour ago by the                 pack was still at the cafe.
+Black Hills PD. We were going to send out a unit to investigate,
+but the BHPD told us the area was already cleared."                             I walked into Mary's room in the hospital. She was sleep-
+      Black Hills PD? What did they have to do with this?                 ing, which was just as well. She'd taken at least four rounds in
+      "Look, Chief," I finally said. "We've got something very big        the back, three of which the doctors were able to remove. I laid
+going on here. I've no idea what it really is, but it's big. You've       the flowers on the table.
+got to send a car to pick us up. And soon ."
+      I noticed some motion outside the cafe, but couldn 't make                "Mar, I don't know where to start," I whispered. "But all I
+it out. I tried to get a better look, but the Chief called me back.       can say right now is thanks . When you get out of here, you can
+      "It's on the way, Than . Just stay there ."                         live with me until we find you a new place. Look, I'll be back
+      The Chief killed the com, and I turned toward the table .           tomorrow ."
+Three figures entered the cafe and instantly spotted Mary and
+me. Mary didn't see them, though , because her back was to                      "I'd like that."
+them . I tried to shout for her to move, but my mouth was slower                "Have you been awake this whole time?''
+than their auto pistols.                                                        "Than , I'm sorry about the computer." She slowly opened
+      By the time I cracked off a shot from my Python, they had           her eyes.
+opened up on Mary's table. I moved forward and squeezed off                     "Hey, it's not your fault. " I checked my chrono . "Look, Mar,
+another round, dropping the tallest of the three. I fired again as I      I've got to go."
+rushed to Mary, and my shot pushed one of our attackers out                     There was one of those awkward pauses as we looked at
+through the door in a spray of blood and glass. The remaining             each other.
+goon ducked outside.                                                            "I love you, Than ."
+      I yanked Mary out of the booth and slung her over my bad                  "I love you, too," I answered. I saw Kelley in the back of my
+shoulder, then raced toward the back of the restaurant. I felt the        mind. What did that mean?
+impact of several rounds in the wall next to me as we ducked
+into the kitchen . Swordsmen reinforcements had arrived.                        I pulled my car out of the parking garage and hit the road. I
+      I stumbled through the kitchen, trying to reach the exit at         had to hoof it over to Silesia. It was 1400 hours and I had to
+the other end. Whoever the owner was , I vowed to give him a              pick up Will at 1430. If traffic was good, I figured I might make it
+                                                                          in time. If my luck was holding , traffic would be lousy.
+
+                                                                      19
+
+
+       NOVACON '96             Western Challenge '96                 IONS
+      Oct. 11-13, 1996              Oct. 18-20, 1996
+                                                                              Summer Revel
+           Bloodright       North Regional ~ Bloodright                       June 6-8, 1997
+            Contact:            For more info, contact:                    Midwest Regional
+           MSCNova              Western Challenge '96                        Guests include:
+Memorial Student Center          423 Montreal AveS.                  Stacy Rieckermann, Randall
+         Texas A & M                                                  Bills, Jean Rabe and many
+            Box J-1          Saskatoon, Saskatchewan
+College Station, TX 77844                S7M 3L2                                     more
+   mscnova @tamu.edu                      Canada                             Convention site
+                                                                             Hotel Wisconsin
+             ESSEN              jar126@ mail.usask.ca                    downtown Milwaukee
+        October 17-20        306-384-3875 Rob Forsyth                    For more info, contact:
+   visit with FASA artist
+      Jeff Laubenstein                                                          Bruce Rabe
+ for more information call                                                    Summer Revel
+      (0201) 7244-2 24
+                                                                                PO Box 779
+           Germany                                                     New Munster, WI 53152
+
+      BattleTech, the game we all know and love, celebrates 12       Exhibit 1: Languages and Distribution
+years of fun and excitement this year. As we look back over
+those years, we realize that it has been BattleTech's fans that            Our first stop on our tour is the Language Exhibit. I have a
+have allowed the game to expand and grow beyond anything             special interest in this particular exhibit, because it shows how
+we could have hoped. During that time, many licensees have           much BattleTech has grown over the years.
+produced various paraphernalia for BattleTech that is no
+longer available. Beginning with this issue and continuing in              As of this date, English versions of BattleTech are distrib-
+subsequent issues, I will take you on a tour of The BattleTech       uted in these countries: United States, Canada , the United
+Museum. I will show you-in each issue-an exhibit of para-            Kingdom , Australia, New Zealand, all of Europe, Singapore,
+phernalia that is no longer available, and that you may not be       Hong Kong, Japan, the Philippines and Israel. In addition,
+aware existed. Some exhibits offer knowledge about                   BattleTech has been translated into French, German, Italian,
+BattleTech that you might not know. Others will display prod-        Spanish, Hebrew, Czech, Japanese, Portuguese, Norwegian,
+uct that BattleTech collectors may not have seen, but now            Swedish, Finnish, Chinese and Polish. Finally, BattleTech
+know to look for. Whatever the case, I hope your trip through        novels are also distributed worldwide in English and have been
+these halls leaves you with a better appreciation of a great         translated into Russian . Impressive, no?
+game: BattleTech!
+                                                                           Next issue, the next stop on the tour ...
+
+                                                                 20
+
+
+by Patrick Dillon
+
+     Tak1ng aCloser Look
+
+      A crucial element of warfare is information-gathering . Not                                              10
+all units have access to Scout Drone Carriers and other units to                                               2
+provide up-to-date information. In many cases, the recon lance                                                 2
+is the only source of data. But with a little extra time and effort,
+intelligence-gathering can be put in the hands of the players                   To visually spot an opposing or defending unit, the recon
+with the following unofficial, optional system.                           element must have a valid line-of-sight (LOS), have the unit in a
+                                                                          forward firing arc, and be within the range specified by the table
+      Recon scenarios are best played on four or more map-                above . Note that infantry has a 360-degree firing arc. The
+sheets. The defending player's units remain hidden until they             opposing unit also has a chance to visually identify the recon
+are detected by the recon element-or until they reveal them-              unit.
+selves by opening fire . The defender must play his forces as if
+they do not know the whereabouts of the attacker's recon                        If LOS exists but visual sighting is not possible because of
+units-until, of course, they are spotted by blind luck or through         weather, the sensor arrays of the recon unit and the defending
+errors on the attacker's part.                                            unit are checked. Both sides must announce if they have any-
+                                                                          thing that might alter the outcome of a sensor check, such as
+      The basic BattleTech game does not change. Each side                Beagle active probes, standard Clan probes, etc.
+rolls for initiative and then plots its moves accordingly. The
+defender moves in secret, noting the positions of his 'Mechs on                 Next, each side rolls 206 and consults the sensor spotting
+paper. After both sides have moved, the defender and attacker             chart, making any necessary modifications. If the modified roll
+check for any valid line-of-sight targets. Visual sighting range is       meets the target number, the unit is spotted. The sensor spot-
+hampered by time and weather. Below is a random weather-                  ting chart and modifiers appear below.
+generator that can be customized to fit individual planets.
+
+Random Weather Table
+
+206  Result
+
+2    Blizzard, hurricane
+
+3    Hail, freezing rain, high winds
+
+4    High winds                                                           Sensor Spotting Table
+                                                                          LOS Required, Non-hidden Units Only
+5    Fog
+
+6    Calm, light winds
+
+7    Calm, light winds                                                    'Meehl             Short RangeMedium Rangelong Range
+
+8    Calm, partly cloudy                                                  Vehicle            6+      8+            10+
+
+9    Light rain                                                           Beagle             1-13    14-24         25-36
+
+10   Heavy rain                                                           Bloodhound         1-16    17-32         33-48
+
+11   Thunderstorm, heavy snow, dust storm                                 Clan Active Probe  1-15    16-30         31-45
+
+12   Tornado                                                              Scout Vehicle      1-11    12-22         23-33
+
+                                                                          Standard AeroFighter 1-12  13-23         24-34
+
+      The weather and time combine to affect visual spotting dif-         Standard VSTOUVTOL 1-11    12-22         23-33
+ferently for 'Mechs, vehicles, fighters and infantry. The following
+table is modified from the double-blind game rules.
+
+                                                                      21
+
+
+                                     MECH/FORCE Quarterly
+
+'MechNehicle Short Range     Medium Range  Long Range                    with something , the scout must make a skill check to correctly
+                                    9-16       17-24                     identify what the sensor detected . The following is a general
+Standard 'Mech  1-8                 7-12       13-18                     guide to use if the personnel monitoring the sensors are not
+                                   21 -40      41 -60                    seasoned MechWarriors.
+Standard Vehicle 1-6
+
+WatchDog        1-20
+
+No LOS Required, Detection of Ground Units Only                                1. Determine the skill of the scout. Roll 1D8 and con-
+                                                                         sult the table below.
+'Mech Seismic Sensor    1-2       3-4      5-6
+
+Vehicle Seismic Sensor            2        3
+
+                                                                         108  Skill
+
+Modifiers to Sensor Checks                                               1    6
+
+Target Scanned               Die Modifier                                2    6
+
+'Mechs, Vehicles , Fighters  0                                           3    5
+
+Infantry                     + 1                                         4    5
+
+Power Infantry               +3                                          5    5
+
+Guardian ECM                 -3                                          6    4
+
+Angel                        -5                                          7    4
+
+WatchDog                     -6                                          8    4
+
+Standard Clan Active         -4
+
+Buildings                    +3                                                2. Determine the modifier of the object that the remote
+                                                                         sensors detected.
+Weapons Emplacement          0
+
+      For example, a Beagle scout tank attempts to reconnoiter           'Mechs, vehicles, fighters : +2
+an enemy lance. After several rounds of no contact, the lance            Infantry: +1
+announces an LOS is valid at a range of 20. However, since it            Power infantry: +2
+is raining hard, neither the lance nor the scouting Beagle can           Guardian ECM: -3*
+see each other. Sensor checks are required , and reveal that             Angel : -5*
+both units are in each others' forward firing arcs. The defender         Watchdog : -6*
+announces that he has no modifiers, and the Beagle notes that            Standard Clan active probe (Beagle) : -4*
+it carries a probe. Both sides roll. The defender gets a 6, which
+means he has failed to see the player controlling the Beagle             � Disregard the 'Mech. vehicle. fighter. or infantry modifier th at wo uld normally apply.
+because only his short-range sensors were operational. The
+Beagle's player rolls an 8, which is good enough to spot the                   3. Rolling the target number or above means that the
+defending lance-an Atlas-at medium range. The Beagle will                scout has correctly identified the object detected by the
+likely slip away and notify its own lance mates before the Atlas         remote sensor.
+can crush it. If the Atlas had spotted the Beagle, it could have
+opened fire.                                                                   For example, a remote radar sensor placed on a Level 4
+                                                                         hill reports a contact to the monitoring station . The object
+      Once a unit is spotted , it remains spotted until contact has      detected is a lance of light 'Mechs. The scout rolls a Skill Check
+been broken for two consecutive rounds . However, once a unit            of 4 against his Skill of 6. The roll is modified by +2 for 'Mechs,
+moves out of sensor range for two consecutive rounds, the con-           meaning the scout correctly identifies the lance as light 'Mechs.
+tact is broken.                                                          If the lance had Guardian ECM or another ECM suite activated ,
+                                                                         the roll would have suffered a -3 penalty, meaning the scout
+                                                                         could not correctly identify what the sensor picked up.
+
+Scouting Equipment                                                             4. The probed unit now rolls 2D6. If the result is 5 or bet-
+      A plethora of scouting equipment is available, from hand-          ter, the unit discovers that it has been spotted. Another 2D6 roll
+                                                                         of 8 or better reveals the location of the remote sensor. Hi
+held infantry radios to Ostscouts that can probe deep into               Scout Carriers and drones modify this roll by -6.
+enemy territory.
+
+Remote Sensors                                                                 5. Remote sensors can only identify lance/Star/pla-
+      Reporting range: 50 kilometers                                     toon-sized elements and larger. This does not allow for the
+      Detecting range: 10 kilometers (334 hexes) , 360 degrees           identification of specific 'Mechs, but can allow a weight-class
+      Types : motion, heat, radar, profiles, movement, electro-          determination. Refer to the table on p. 25.
+
+magnetic
+      Remote sensors can detect practically everything from wild
+
+dogs to crazed infantrymen . However, it is up to the monitoring
+scout to determine the nature of the signal. One monitoring sta-
+tion can handle up to 15 sensors. If the sensor makes contact
+
+                                                                     22
+
+
+                                    Takmg aCloser Look
+
+Weight of Lance  Die Roll Modifier                                        channel communications package , with th ree Napfind and three
+Light                       -3                                            Pathfind drones.
+Medium                      -2
+Heavy                      +2                                             Napfind Drone: Sensor radius is 10 kilometers (334 hexes) .
+Assault                    +3                                             Treat sensors as Bloodhound package with detection rolls
+Infantry                   +1                                             made at a -5 penalty.
+Power Infantry             +2
+                                                                          Pathfind Drone: Sensor radius is 20 kilometers (668 hexes).
+Scout Vehicles                                                            Treat sensors as Bloodhound package with detection rolls
+      Faster, cheaper, and easier to infiltrate than BattleMechs,         made at a -5 penalty .
+
+scouting vehicles make excellent platforms from which to spy              Gabriel: Sensor and communication range is 10 kil ometers
+upon the enemy. Below is an overview of these units. The sen-             (334 hexes).
+sor ranges listed are for monitoring troop movements of
+lance/platoon/Star-sized units and larger. Where a vehicle or             Beagle Scout Tank: Carries Beagle probe.
+'Mech carries a more powerful sensor, like a Bloodhound, the
+Bloodhound probe's range would be used in place of the stan-              Rotunda: 1a-kilometer (334 hexes) sensor range. Can monitor
+dard scouting vehicle range.                                              enemy communications successfully on a roll of 8+.
+
+Packrat: Jams all communications in a 5-kilometer range (150              Nightshade: Carries Guardian ECM .
+hexes) . This gives a -4 initiative modifier for opposing units, and
+no reinforcements or aerospace coordination is allowed.                   Cyrano: Carries Beagle probe.
+Communication range of 20 kilometers (668 hexes) . Enters rub-
+ble hexes at cruise speed.                                                      BattleMechs also are excellent scouts. Remember that a
+                                                                          BattleMech carrying a more powerful probe uses the probe's
+Pegasus Scout Tank: 30-kilometer (1,000 hexes) scanning                   sensor range , not the standard 'Mech sensor range .
+range .
+                                                                          Ostscout
+Skulker Scout Tank: 30-kilometer (1 ,000 hexes) communica-
+tion range . Remote sensor monitoring station .                                The Ostscout is a valuable recon platform . It has a report-
+
+Swift Wind Scout Car: Enters rubble hexes at 5 MP/turn , 1GO-             ing range of more than 100 kilometers (3,334 hexes). When it
+kilometer (3 ,334 hexes) communication range .                            map-scans, it records a topographical map, as well as environ-
+Communications with DropShips and JumpShips possible. Can                 mental, hydrological and manmade features in an eight-hex
+attempt to listen to enemy frequencies with a success rate of             radius . Any abnormalities are brought to the pilot's attention.
+7+ .
+                                                                               The Ostscout is vulnerable when it is map-scanning, as it
+Darter: Enters rubble hexes at 7 MP/turn, 1GO-kilometer (3,334
+hexes) communications range . Communications with                         cannot at the same time detect enemy units. When not map-
+DropShips and JumpShips possible. Can attempt to listen to                scanning, its sensors function with the following effectiveness :
+enemy frequencies with a success rate of 6+.
+                                                                                Short Range (3+): 1-25
+Centipede: Enters rubble hexes at 9 MP/turn, 1GO-kilometer                      Medium Range (5+): 26-50
+(3 ,334 hexes) communications range. Communications with                        Long Range (7+) : 51-75
+DropShips and JumpShips possible, as well as linking two
+space-going crafts' communication systems.                                     Some of the Ostscout 'Mechs no longer have this great
+                                                                          sensor array. A roll of a 1 or a 2 on 1D6 indicates that the
+
+                                                                          'Mech has lost its original sensor system. Though the map-
+                                                                          scanning ability is retained , the sensor is treated as a Beagle
+                                                                          probe for purposes of range only.
+
+Boomerang: Sends live video feed , infrared capable, to units
+up to 20 kilometers (668 hexes) away. Serves as an artillery
+spotter as well, and has two separate cameras.
+
+Ferret VTOL: Deploys and monitors up to 15 remote sensors.
+
+Hi Scout Carrier: 50-kilometer (2 ,000 hexes) detection range.
+Detection rolls are made at a -6 penalty. The carrier has a 500-
+
+                                                                      23
+
+
+J a � e#'f,_.e~--cE �
+
+/llriiS~. .,-~~
+
+*CHAPTER NEWS*
+
+ Words from the BlackSheep and the Chaos Warriors
+
+                                          by Dave Noven and Robert Shewring
+
+The BlackSheep Rise                                                      The Chaos Warriors
+      The BlackSheep started in June of 1992. At that time we                  Our chapter started in May of 1995 after I finished at the
+
+called ourselves the Bloody Badgers. Our membership consist-             University at Brock in St. Catherine's, Ontario. While I (Robert
+ed of four MechWarriors. But in 1993, the club meeting base              Shewring) was in St. Catherine's, a comic book store offered a
+moved to Edgerton, Wisconsin, and we more than doubled our               BattleTech 3-D tournament every other week. At first, only a
+ranks. Here, we fought battles with the Stone Rhinos and The             few people showed up. But after a month, we had well more
+Horsemen, and we won glory for our chapter.                              than a dozen. Unfortunately, when school ended and a few of
+                                                                         us left, it fell apart. I had played BattleTech before, but never
+      By the end of 1995, we were 20 members strong, and our             on a 3-D map. I enjoyed it so much that I wanted to start a
+meeting place was getting small. In May, we had our first mini-          chapter in Oshawa.
+convention. We called it Krypto Kon. We worked with a local
+game store in Janesville, and we had 120 people show up. The                   At first there were no takers-not even after advertising in
+con was a success. At the beginning of this year, our member-            the only two comic stores in Oshawa. But eventually I started to
+ship numbered 40. We'd merged with another chapter, which                get phone calls, and slowly people came to play. We now have
+was called The Warriors. And we just had our second mini-con,            10 members, with a couple of others showing up once in a
+this time drawing 250 attendees.                                         while. Our members' ages range from 15 to 35, but average
+                                                                         around 18.
+      The biggest problem for our chapter is getting funds. We
+have made field trips to the BattleTech Center in Chicago, and                 I have a double-door garage with a converted room above
+we helped some of our members make it to the GEN CON                     it with a pool table we put a board across and play on. When I
+Game Fair in Milwaukee. By the end of the year, our chapter is           was younger, it used to be my model train room. But I have
+always out of C-bills.                                                   converted it mostly to BattleTech now. We meet regularly once
+                                                                         a week on Sundays, from about 10 a.m. to 6 p.m.-or whenev-
+      We try to keep our meetings fun by playing BattleTech,             er we want to stop.
+MechWarrior, and other games. All of our members are out-
+standing. Some of these standouts include James Degenhardt,                    One of our members has a side business and sells
+our resident artist; Len Martin, the "Game Master"; and Jim              BattleTech miniatures to other members at a discounted price.
+Walstad, our vice president.                                             As a result, our miniature collections are growing . Another
+                                                                         member has helped in making movable terrain so if it appears a
+      Our chapter is looking for a challenge . Any club in the mid-      battle will move off the playing field, we can move the scenery
+dle to south Wisconsin area that would like to do battle for             and keep fighting.
+honor and glory should write to us: the 422nd BlackSheep
+Garners, c/o President David Vanden Noven, PO Box 156,                         We hope to find other members and any events that will be
+Evansville, WI 53536-0156.                                               held in our area. Going to the States is out of everyone's bud-
+                                                                         gets and times. We also want to challenge other chapters in our
+                                                                         area and possibly take a trip to Toronto to the CN Tower, where
+                                                                         there is a computer 3-D simulator for BattleTech.
+
+                                                                               Contact the Chaos Warriors, c/o Robert Shewring at Box
+                                                                         31, RR #5, Oshawa, Ontario, Canada, L1H 8L7.
+
+                                                                     24
+
+
+by the BC Legion                                                         Any Questions?
+                                                                               The BC Legion wants your trivia questions! If we use one
+      With scant months having passed since our first hyper-
+pulse transmission, the culmination of our current effort is on its      of your questions in the ComStar Archives , we will give you
+way. We would like to thank Primus Sharilar Mori, who-in her             credit on the page.
+graciousness-has allowed us infinite access to the ComStar
+history vaults. With the willing aid of her stoic adepts, we have              Send your trivia to: ComStar Archives, care of the BC
+gathered another batch of questions to stimulate your minds.             Legion at 5008 S. Birch St., Tempe, AZ 85282. As you can see
+Our continuing hope, beyond the desire to please everyone                on the list of answers below, we have included the book and
+with the fruits of our labors, is that the window of knowledge           page number of the source most applicable to the question.
+that has been opened will illuminate us all in its light.                This lets you verify that we know what we' re talking about.
+                                                                         When you send us your questions, include the sourcebook and
+Layman Level                                                             page number, along with your answer.
+
+1. What is the area surrounding the Inner Sphere called?                 Answers
+2. What House has an eagle as its emblem?
+3. Name the current Archon Prince of the Federated                                                    (6L 85Bd '>Jpew asnoH) IPUno:::> puBwwo:::>
+                                                                         PUB UO!lBU!PJOO:) IBJlU8:) 8n5B8l SPIJOM 88J::J 8LU � ~
+   Commonwealth .
+4. How many 'Mechs are in a Clan Star?                                                                    pJ01lSJ!::J aLn ot JOt:>aJ!a aoua6matul
+5. What is the title of the leader of the Capellan Confederation?
+6. On which planet is the NAIS located?                                                         (99 85Bd 'suet:; 6ufpe;w/) op3 "9
+7. What does the term "freebirth" mean?                                                 (99 85Bd 'JeJswo:;) l45!1 punoqlno �p
+8. What is the monetary unit of ComStar commonly called?                        (8v8 86Bd 'AUJJSE!Q JS07) J8U!8lS >t::l!J8p8J::J "�
+                                                                                (8C:: 86Bd '>Jooqa:JJnOS uet:J JfOM) Am::>J81i'J "l
+Scandai-Vid Watcher                                                                     (6 ~ 85Bd 'JeJSWO:J) BWBAO.i pBJUO:) . ~
+
+1. Who was the first Khan of the Jade Wolf Clan?                                                             aAneJado aoua6!natul
+2. Name the poem used by the Clans to record history.
+3. Who killed Richard Cameron?                                                  ( ~ 8 ~ 85Bd 'UOJJ!P3 puo:JaS 'lOfJJeM r.paw) IIA S!JBIOS .L
+4. How many pillars make up the Draconis Combine?                                                   ( ~ 9 85Bd 'JeJswo:;) IB!lJBII'J JOlU8::>8Jd �g
+5. Name Thomas Marik's son who died of leukemia.
+6. What rank grants command of the Com Guards?                                                       (8 85Bd 'Lf:JJew soeL.f:J) >t!JBII'J Bn4sor �9
+7. What planet is known as the "Game World?"                                                                   (9 ~ ~ 85Bd 'eJ!Jn){ asnoH) 81\!.::l �p
+
+Intelligence Operative                                                                             (C::8 85Bd 'an6ea7 1e1s) S!JBW"if UBJ8lS "�
+                                                                                (9 85Bd '>Jooqa:JJnos uet:J JfOM) 8::>UBJqW8W8l:::l 84.1 "l
+1. Name the first Primus of ComStar.
+2. What BattleMech was the basis for the OmniMech?                                (C::v 85Bd 'JfOM BL.fJ pue uo:Jte::J BL.fJ) pJBM J!W!PBIA � ~
+3. What is Anastasius Focht's real name?                                                                                    Ja40lBM P!A-IBPUB:>S
+4. Name the ComStar JumpShip that found the Clans .
+5. What city was razed by Clan Smoke Jaguar from orbit?                  jfOM)        (~ v~ 85Bd 'UO!J!P3 puo:JaS 'lOfJJeM L.f:JE!W) ll!q-:) "8
+
+Intelligence Director to the First Lord                                                                             (9G ~ 85Bd '>JOOqa:JJnOS uet:J
+1. Who are the "seven sons of Solon?"                                           SUB8W iBJnlBU Aq UJOq puB p8A!8::lUO::> IBnp!A!PU! U"if "L
+
+                                                                                                      ( ~ 9 ~ 85Bd 'UOft\eQ asnOH) UOIBI\\I M8N "9
+                                                                                                             (LG 85Bd 'oen asnoH) JOII8::>UB48 �9
+
+                                                                                                      (C:: ~ 85Bd '>iooqa:JJnos uet:J JfOM) 81\!.::l �p
+                                                                                     (LH 85Bd 'UO!J:JE!fBS teJnJeN) UO!I\BQ-J8U!8lS JOP!A "�
+
+                                                                                                            (J8AO::> '>JfJew asnoH) >t!JBII'J 8snoH "l
+                                                                                                      (9 85Bd 'AiaL.fdfJad BL.fl_) N84d!J8d 84.1 � ~
+
+                                                                                                                                          1aAa1 uew~e1
+
+                                                                     25
+
+
+It Talces
+
+      What do you do when you want                                                                          diameter. With the plastic lens lightly
+a scale model, but there's none on the                                                                    sanded and painted, this became the
+market? In my case, I wanted a                                                                          main thruster at the bottom of the ship.
+DropShip, and after some brainstorming I                                                              Using the hole on the bottom of the globe,
+decided to make one. I quickly settled on a                                                         used a drill to enlarge the hole for the
+sphere shape. Actually, my eyes had settled on                                                thruster. I also drilled the area for one of the
+our Earth globe, and I figured that was pretty close                                    cargo doors. A skill saw with a fine-toothed blade
+to the right size.                                                               was pressed into service to finish the cuts.
+                                                                               I found six electrical wiring insulators about one inch in
+      A quick trip downtown to my wife's favorite craft store net-       diameter with a half-inch hole in the center. They were made of
+ted me two cans of dark gray primer and a pack of frog eyes. I           hard plastic, and I figured I could use them for something.
+was ready to start.                                                      Hmm. Yes! Landing leg pads. Cutting six pieces of small PVC
+                                                                         tubing , I angled the ends of each of them . I placed the wiring
+      At home, after removing the globe's stand, I used a small,         insulators on newspaper, inserted the PVC into their ends,
+flat screwdriver to strip the thin outer covering off the globe.         angle down. This left them off-center about 10 or 15 degrees. I
+They glue this covering, which has all the continents and                mixed and poured five-minute epoxy between the insulators
+oceans printed on it, to a cardboard sphere. But once a corner           and tubes, filling the gaps. The entire weight of the ship would
+of the covering has been lifted, it comes off easily. Left with a        be resting on the legs, so I wanted them strong.
+fuzzy ball of cardboard , I sanded it with two-twenty grit sandpa-             Once the epoxy was set, the other ends of the PVC tubes
+per to remove the rough edges . I then placed it back in its             were also cut at angles so that when mated to the ship , the
+stand, and soaked it with primer. The object was to saturate the         landing pads would set flat on the table . Next, I glued three
+cardboard-hopefully stopping the fuzz effect that you get from           quarter-inch long, quarter-twenty bolts-threads pointing out-
+working with cardboard.                                                  into the ends of the PVC. I kept with the same angle as the cut.
+                                                                         After some work with a drill and a wrench, the legs were bolted
+      Leaving it to dry, I dug through my collection of BattleTech       in place.
+Technical Readouts. In the 3057 manual, I found the Fortress                   I used SuperGiue as filler where the legs contacted the
+Class DropShip. As our chapter here in Topeka is Clan-orient-            ship. Then I glued small rectangular pieces of plastic to the
+ed, the sh ip would be converted to Clan standards-which will            landing legs to depict the hatches that seal when the ship would
+help me explain the difference in appearance between my                  be in flight.
+model and the picture in the manual.                                           Now for the seams, which define the armor plating that pro-
+                                                                         tects the ship. Checking the picture in the manual as a basic
+      With the globe dry and sanded (with a finer grade of               guide, I drew the armor the way I wanted it to appear. With a
+paper), I was delighted to discover that the cardboard sphere            small hacksaw blade, I cut a third of the way into the cardboard ,
+was divided into precise segments-saving me the time of mak-             following my lines carefully. I did this also to the cargo doors,
+ing measurements. I drew six cargo doors, spacing them equal-
+ly around the bottom half.
+
+      Casting about the garage, I found an old six-volt flashlight.
+The entire lens assembly came off and was about six inches in
+
+                                                                     28
+
+
+Constructing Dropsltips
+
+landing pad hatches, and any other areas I wanted to define.               the floor. Next, I drew out a curve on the plastic and cut it so the
+      Then I took a hobby wood-burning iron with the V-shaped
+                                                                           side would fit against the inside of the ship. I drew and cut
+end attached, and I followed my cuts. This accomplished two
+things-it burned away the cardboard fuzz and turned the                    another curve on the opposite side. It looked like a flat quarter-
+straight cuts into more realistic seams.
+                                                                           moon, with the ends cut square. Two side-wall pieces were cut
+      Now for the frog eyes. They're plastic, dome-shaped, and
+three-quarters                                                             four inches tall, and these also had to be curved to fit against
+of an inch
+across. They                                                               the inner wall of the ship. I used SuperGiue to attach these to
+have pins for
+fastenings com-                                                                                                 the floor piece.
+ing out of their
+flat undersides.                                                                                                                   I cut a
+PPC turrets
+they will be!                                                                                                   thinner piece of
+
+      A search                                                                                                  plastic to serve
+through my
+spare modeling                                                                                                  as the back
+parts box turned
+up a group of                                                                                                   wall. Once it
+laser rifles. Off
+with their bar-                                                                                                 was all glued
+rels! I drilled two
+small holes into                                                                                                together and
+each turret, and
+affixed the bar-                                                                                                dried, I followed
+rels with a little
+glue. My ship                                                                                                   along              the
+was armed! But
+wait, I wanted                                                                                                  seams with
+more . Another
+dive into the                                                                                                   m o r e
+parts box yield-
+ed four minia-                                                                                                  SuperGiue to
+ture binoculars and eight armored shoulder pads. A little filing
+here and there, some glue, and with the small end of the binoc-                                                 strengthen the
+ulars pointing �out from between the pads, I had more turrets.
+Each was fitted with dual large pulse lasers. I felt that any more                                              entire assem-
+armaments showing might take away from the look I wanted for
+the ship, so I stopped there.                                                                                   bly. Next, I
+
+      Remember the cargo door I cut? With some flat modeling                                                    glued three
+plastic, I cut a piece to fit it, then used five-minute epoxy to glue
+it to the inside of the door. This made the ramp. With the ship                                                 small metal "L"
+sitting on a table, I glued the bottom of the cargo door to the
+opening it was cut from, with what used to be the top of the                                                    brackets to the
+door now touching the table. Two different sizes of small plastic
+tubing, cut to length, made the hydraulic-looking ramps. Now                                                    cargo hold-
+she was ready to off-load her 'Mechs.
+                                                                                                                one each to the
+      Here came the hard part. For the open cargo door, I want-
+ed a neat-looking interior view. This meant that a separate                                                     outside edge of
+removable cargo hold had to be built. Also, when finished it
+would have to fit through the largest opening-the thruster hole                                                 the side walls,
+at the bottom.
+                                                                                                                about halfway
+      One of your local hobby stores should have an assortment
+of plastic modeling pieces . They come in all shapes and                                                        up .               The
+sizes-flat sheets, round tubes, and best of all ... "I" beams.
+Using one of the flat, thicker pieces, four inches wide by a foot                                               remaining one
+long, I cut eight inches off one end. This piece would become
+                                                                                                                was affixed to
+
+                                                                                                                the bottom
+
+                                                                           edge of the floor, again centered .
+
+                                                                           While checking the fit , I marked where the holes in the
+
+                                                                           brackets were and lined them up to the inside wall of the ship. I
+
+                                                                           used ;a .small drill to make the holes, which were then counter-
+
+                                                                           sunk with a larger drill from the outside. I placed machine
+
+                                                                           screws in each hole, threads pointing inward. Their heads were
+
+                                                                           sunk below the level of the cardboard hull. With a couple of
+
+                                                                           drops of glue, I locked them in place. After it dried, I used some
+
+                                                                           five-minute epoxy to cover the holes above the screw heads to
+
+                                                                           make it flush with the hull.
+
+                                                                           Wanting to liven up the cargo hold , I took the plastic "I"
+
+                                                                           beams. I cut sections to reach from floor to ceiling. Larger "I"
+
+                                                                           beams were placed in boiling water until they were soft. Then I
+
+                                                                           bent them to follow the curvature inside the ship. Once bent, I
+
+                                                                           ran them under cold water so they'd retain their new form. I
+
+                                                                           glued them all in place and decided that the hold was ready to
+
+                                                                           paint. First came a spray coat of white primer, the end walls
+
+                                                                           receiving a coat of black. I wanted to create the feeling of dis-
+
+                                                                           tance when viewed from outside the open cargo door. The
+
+                                                                           beams were painted blue-gray, and the back wall was brushed
+
+                                                                           with a dark cream color to help lighten the inside. I put some
+
+                                                                           arrows on the floor, pointing the way to the bay door.
+
+                                                                           Then I selected three 'Mech miniatures to grace the hold. A
+
+                                                                           Timber Wotf (Mad Cat, to you freebirth Inner Spheroids) would
+
+                                                                       27
+
+
+MECHFORCE Quarterly
+
+stand in the open doorway, along with a single Elemental                 hang down . A double-A battery pack, holding four batteries,
+(Toad). A Kit Fox (VIler) would be behind them, moving toward            some wires, and a very small toggle switch, and I was ready. I
+the door. I cut the miniatures' feet from their bases using small        drilled a hole through the thruster (up high, so it wouldn't be
+files and an x-acto knife. Be careful doing this-stitches hurt           seen) , and I mounted the switch there. One wire from the bat-
+worse than the cuts. I drilled small holes into the bottoms of the       tery pack was attached to one side of the switch. From the
+feet. Pins glued into the holes provided a solid way to attach the       other side ran a wire to the light socket. Another wire from the
+miniatures to the corresponding holes I drilled in the cargo hold        light socket to the wire on the battery pack completed the cir-
+floor.                                                                   cuit. The battery pack was glued to the inside top of the
+                                                                         thruster. Hint: leave the wires extra long, this will make it easier
+      With the miniatures assembled and primed white, they               to apply the roof and change the batteries when they wear out.
+were ready to paint. I used the primer as my base coat. Then I
+settled on a striped camouflage scheme for the two 'Mechs,                     I took the cargo hold and carefully placed it inside the ship ,
+using light gray, blue and black. The Elemental received a light         making sure the screws lined up through the holes I made in
+brown. I glued them in place and sprayed the entire assembly             the L brackets. I put a flat washer over each screw, on the top
+with several light coats of clear paint, then set it aside to dry.       of the brackets, with nuts following behind. Tightened down ,
+                                                                         these secured the cargo hold in place.
+      Meanwhile, the DropShip had received several light coats
+of dark gray primer. Between each coat I sanded lightly with                   The roof followed, held in place with blue tack, which is a
+six-hundred grit paper. Once happy with the smoothness of the            reusable sticky clay-like substance used to hold posters to
+primer, I used a #1 /0 paint brush and painted black all the cuts I      walls. A gentle push on the thruster, and it popped into place.
+made on the outside of the ship. This really defined the armor           Done!
+sections, doorways, and the landing pad hatchways.
+                                                                               You don't have to use the same materials I did. Consider
+      I painted the turrets' barrels gunmetal gray and put a drop        my experience a guide. Just use your imagination, and think
+of red paint on their tips . Then I put black and yellow warning         about how some pieces of PVC, plastic, or model kit parts
+stripes along the sides of the landing ramp leading to the               might fit the look that you want.
+ground. I chose a large section of armor, and-after many,
+many practiced tries on paper-painted the Jade Falcon                          I have to tell you that during "The GateKeepers" Second
+insignia. I believe that Turkina guided my hand, for my friends          Annual Painting Contest, held here in Topeka, KS , they award-
+told me the insignia looks good .                                        ed my DropShip First Place in Best Overall, Second Place in
+                                                                         Diorama, and Third Place in Most Unique.
+      I decided on a name for the ship, and "The Falcon's Eyrie"
+was soon gracing the opposite side in green paint. Ship num-                   What's next on my agenda? Well, a friend mentioned
+bers 251 in red finished my painting spree. Again, I used many           something about a JumpShip. Hmm. Wait a minute! That card-
+light coats of clear to finish her.                                      board box my son's electric guitar came in might be perfect.
+
+      Using what my wife assures me is called plastic canvas-a
+sheet of plastic with a multitude of square holes molded into it-
+1 cut out a roof for the cargo hold . Then I glued a small
+Christmas light socket in the center of it so that the bulb would
+
+                                                                     28
+
+
+With Your Host, Primus Bryan Nystul                                      MAXIMUM 'TECH!
+
+     This issue , I thought you might like a sneak preview of                 The biggest thing to happen to BattleTech since the first
+some of the BattleTech products planned for 1997, as well as             Technical Readout is coming in 1997! The book's working title
+an opportunity to help with the creation of a major new rule-            is "BattleTech Advanced Rulebook." It will contain a wealth of
+book. Read on!                                                           new optional rules for players who want more out of
+                                                                         BattleTech: more realism, more weapons , more detail and-
+BATTLETECH: 1997                                                         most importantly-more fun!
+
+     Note: This is a partial and preliminary list. Titles and con-             Here are some of the things I already plan on including:
+tents are subject to change.                                             detailed rules for salvage , repair, and customizing BattleMechs;
+                                                                         expanded conventional vehicle rules that add more realism as
+The Battle of Coventry                                                   well as rules for drones, minesweepers, bridgelayers , trailers,
+     Originally planned for release in 1996, this scenario pack          and more; one-on-one BattleTech rules expanding the game in
+                                                                         a similar fashion to Solaris VII; new weapons and equipment,
+recreates the epic struggle between the Jade Falcons and                 combining the best of the Tactical Handbook and Field
+some of the toughest mercenary units in the Inner Sphere.                Manuals with all-new material ; rules for double-blind
+                                                                         BattleTech games; revised and expanded artillery rules for
+BattleTech Map Set 5                                                     more detail and realism ; veteran MechWarrior abilities that
+     At long last, a set of new mapsheets showcasing some                allow you to increase more than just your Gunnery Skill; and
+                                                                         much, much more!
+unusual terrain arrangements sure to spice up any BattleTech
+game.                                                                          So how can you help? It's simple: Tell me what you want to
+                                                                         see!
+BattleTech Field Manual: Free Worlds League
+     The second of the Field Manual line of military guidebooks,               In the course of BattleTech play, most people come up
+                                                                         with home rules to cover spec ial situations that the
+this book will give a long-awaited look at the military of the fac-      Compendium doesn't cover. Sometimes, there is a part of the
+tious Free Worlds League, including the chivalrous Knights of            BattleTech universe that doesn't seem to be sufficiently repre-
+the Inner Sphere.                                                        sented in the game. Whatever the case, I need to know what
+                                                                         you want added to this book. Please do not send me fully writ-
+BattleTech Advanced Rulebook                                             ten rules , however! Send only brief letters describing what you
+     This is it! Crank your BattleTech games up to the max with          want to see included in the Advanced Rulebook.
+
+this one. See Maximum 'Tech for more information on this                      An example of this might be: "Dear FASA, I always thought
+book and how you can help make it happen .                               tanks got the bad end of the stick in BattleTech. Please include
+                                                                         more detailed rules for them in the Advanced Rulebook."
+BattleTech Field Manual: Mercenaries of the Inner Sphere
+     Mercenaries have been a perennial favorite in BattleTech.                You can be a little more descriptive , but please don't
+                                                                         include complete rules for your suggestions. It would be virtual-
+Now they get the deluxe treatment. We describe the most                  ly impossible to sort through all the rules, giving the proper peo-
+famous mercenary units of the Inner Sphere, and also include             ple credit for each one.
+complete, concise and playable rules for building and managing
+your own mere unit.                                                           Mail your suggestions to FASA (address on page 3 of this
+                                                                         book), to the attention of BattleTech Advanced Rules. You
+BattleForce, Second Edition                                              can also email your suggestions to <fasainfo@aol.com>.
+     This all-new game will allow you to play large-scale                Include as the subject of the email "Advanced Rulebook
+                                                                         Suggestions." Try to get your suggestions in before the end of
+engagements easily, from company-on-company raids to all-out             October, 1996, for the best chance at being heard. I hope to
+planetary assaults! Variable difficulty levels allow players to add      hear from you soon!
+complexity if they want it. There will be rules for supply lines,
+weather, orbital bombardment and more. Fully integrated with
+BattleTech and BattleSpace for an ultimate campaign system!
+
+                                                                     29
+
+
+                                                                       �                                  Mech Data
+
+                                                                                         Type: TYM�1A Toyama
+
+8AITJ.�M�CH RECORD SH��1'                                                                Tonnage: 75                 Technology Base:
+
+                                                                                         Movement Points                     Inner Sphere
+
+                                                                                                Walking: 4                            3058
+
+                                                                                                Running: 6
+
+Armor Diagram                       Left Torso                                                  Jumping: 0
+
+                                       Rear                                                               VVeaponslnventory
+
+                                                                   00                    #Type              Lac HI D Mn               SM L
+                                                         00 00                                                                        7 14 19
+                                                         00 00                           2 ER LargeLaser    RA 12 8 0                 3 6 9
+                                                         00 0                                                                         6 12 18
+                                                         00                              3 Medium Laser     LT          3 5 0
+
+                                                          0                              1 LB 10-X AC       LA          2 10 0
+
+                                                                                         1 LRM 20           RT          6 1 6 7 14 21
+
+                                                                                         1 Guardian ECM Suite RT        0 0 0                          6
+
+             00             00                                                           Ammo Type          Rounds
+             00             00                                                           LB 10-X AC              20
+                                                                                         LRM 20                  12
+              0                  0
+
+                Left                                                                     Total Double Heat Sinks: 14 [28]
+                Leg
+                                                                                         000000000
+        Left Arm                                                                         00000
+
+     1. Shoulder                                                                                            Auto Eject
+     2. Upper Arm Actuator
+                            Right                                                        D Operational                  D Disabled
+1_3 ~� LB 10-XAC
+                            Leg                                                                           Warrior Data
+     4. LB 10-XAC
+     5. LB 10-XAC                    Critical Hit Table          Right Arm               Name:
+     6. LB 10-X AC
+                                                              1. Shoulder                Gunnery Skill:              Piloting Skill:
+    I1.LB 10-X AC                                             2. Upper Arm Actuator
+                                        Head                                             Conscious# 3 I 5 I 7 Hits Taken I 1 2 3 11~ I 11 I 5 D~ad I
+   l� LB 10-X AC                                         1 _3 ~. Heat Sink 4. Heat Sink
+                                 1. Life Support                                                          Heat Scale
+ _ 3. Ammo (LB 10-X) 10          2. Sensors                   5. Heat Sink
+46                               3. Cockpit
+                                  4. Rolf .Again            16. Heat Sink
+     4. Ammo (LB 10-X) 10        5. Sensors
+     5. Endo Steel               6. Life Support             11. Heat Sink
+     6. Endo Steel
+                                  Center Torso             l� Heat Sink
+        Left Torso
+                                 1. X~ E~gine             _ [3. ER Large Laser
+     1. XL Engine                2. XL Engine
+     2. XL Engine            _ 3. XL Engine              46
+ _ 3. XL Engine             13
+13                               4. Gyro                    l1, ER Large Laser
+     4. Medium Laser             5. Gyro                    15. ER Large Laser
+     5. Medium laser             6. Gyro
+     6. Medium Laser                                        l1 ER Large Laser
+                                 1. Gyro                        Right Torso
+      1. Ei"Jdo Steel            2. XL Engine
+     2 Endo Steel            ._ 3. XL Engine                  1. XL Engine
+4-6 3. Endo Steel           46
+     4. Endo Steel               4. XL Engine                 2. XL Engine
+     5. Endo Steel                                        _ 3. XL Engine
+     6. Endo Siee!               5. Ef1do Steei          13
+
+         Left Leg                6. Endo Steel            rLRM 20
+                                                               . LRM 20
+     1. Hip                 Engine Hits    000
+     2. Upper Leg Actuator  Gyro Hits      00             l . LRM 20
+     3. Lower Leg Actuator  Sensor Hits    00
+     4. Foot Actuator       Life Support                     I1.LRM 20
+     5. Endo Steel                         0
+     6. Endo Steel                                         l� LRM 20
+                            Combat Value        4,929
+                                     Cost  16,330,125     _ [3. Guardian ECM Suite
+
+                                                         46
+
+                                                            l1 Guardian ECM Suite
+
+                                                              5. Ammo (LRM 20) 6
+                                                              6. Ammo (LRM 20) 6
+
+                                                                 Right Leg
+
+                                                              1. Hip
+                                                              2. Upper Leg Actuator
+                                                              3. Lower Leg Actuator
+                                                              4. Foot Actuator
+
+                                                              5. Endo Steei
+                                                              6. Endo Steel
+
+                                    BATTLETECH is aregistered Trademark of FASA Corporation. Copyright1996. Permission to photocopy for personal use.
+
+
+                                                                                                                                 �                    Mech Data
+
+       BAITJ.EMECH RECORD SHEET                                                                                                     Type: BCN�3R Buccaneer
+
+Armor Diagram                                                                                                                       Tonnage: 55                Technology Base:
+                                                                                                                                     Movement Points                 Inner Sphere
+                                                                                                                                        Walking: 6
+                                                                                                                                                                         3058
+                                                                                                                                       Running: 9
+
+                                                                                                                                           Jumping: 0
+
+                                                                                                                                                      Weapons Inventory
+
+                                                                                                                                    #Type              Loc Ht D Mn          SM L
+                                                                                                                                                                            7 14 19
+                                                                                                                                    1 ER Large Laser   RA 12 8 0            3 6 9
+                                                                                                                                                                            3 6 9
+                                                                                                                                    1 Medium Laser     H            3 5 0
+                                                                                                                                                                            3 6 9
+                                                                                                                                    2 Medium Laser     CT           3 5 0   24 6
+
+                                                                                                                                    1 Medium Laser     RT           3 5 0   3 6 9
+                                                                                                                                                                            1
+                                                                                                                                    1 Medium Pulse Laser LT         4 6 0
+
+                                                                                                                                    1 SRM 6            LT           4 2 0
+
+                                                                                                                                    1 Hatchet          LA           0 11 0
+
+                                                                                                                                    Ammo Type          Rounds
+                                                                                                                                    SRM 6                  15
+
+                                                                                                                                    Total Double Heat Sinks: 10 [20]
+
+                                                                                                                                    0000000000
+
+                Left        Right                                                                                                    D Operational     Auto Eject   D Disabled
+                Leg                                                                                                                                   Warrior Data
+                            Leg                                                                                                     Name:
+        Left Arm                                                 Right Arm                                                          Gunnery Skill:              Piloting Skill:
+                                     Critical Hit Table
+     1. Shoulder                                              1. Shoulder                                                            Hits Taken I     I 5 I 7 2 3 1 1~ I 11 I 5 D~adl
+     2. Upper Arm Actuator              Head                  2. Upper Arm Actuator
+ _ 3. Lower Arm Actuator                                  _ 3. Lower Arm Actuator                                                   Conscious# 3      Heat Scale
+13                               1. Life Support         13
+     4. Hand Actuator            2. Sensors
+                                 3. Cockpit                 14. ER Large Laser
+   15. Hatchet                   4. Medium Laser
+                                 5. Sensors                li ER Large Laser
+   16. Hatchet                   6. Life Support
+                                                              6. Ferro-Fibrous
+   11. Hatchet                    Center Torso
+                                                              1. Roll ,~gain
+   ll Hatchet                    1. XL Engine                 2 Ro!/Aga/n
+                                 2. XL Engine
+ _ 3. Roii Again             _ 3. XL Engine                     '? Rfl fj 1j [l :Jfn
+46                          13
+                                 4. Gyro                 4�6 '' � "'' r_,c ,u
+     4. Rail Again               5. Gyro                      4. Roll Again
+     5. Roil Again               6. Gyro                      S F?o!! Aaain
+     6. Roli Again                                            6. Roll A_qairi
+                                 1. Gyro
+       Left Torso                2. XL Engine                   Right Torso
+                             _ 3. XL Engine
+     1. XL Engine           46                                1. XL Engine
+     2. XL Engine                4. XL Engine                 2. XL Engine
+ _ 3. XL Engine                  5. Medium Laser          _ 3. XL Engine
+13                               6. Medium Laser         13
+     4. Medium Pulse Laser                                    4. Medium Laser
+                            Engine Hits   000                 5. Ferro-Fibrous
+    [5. SRM 6               Gyro Hits     00                  6. Ferro -Fibrous
+    lQ, SRM 6               Sensor Hits   00
+                            Life Support  0                   1. Ferro-F!hrous
+     1. Artemis IV FCS                                        2. Ferro��Fibrous
+     2. Ammo (SRM 6) 15     Combat Value  3,285          4�6 �Jr f.e:r-r(l_{:jh Yf'> 'l5
+ _ 3. Ferro-Fibrous
+46                          Cost 11,622,520                                1 '...<IV I .1..1/ <./ t.i
+     4. Ferro-Fibrous
+     5. Ferro��.fibfous                                       4_Roll Aga./n
+     6'. Fe;ro-Fibrous                                        5. Roll Again
+                                                              6'. Rot/Again
+         Left Leg
+                                                                 Right Leg
+     1. Hip
+     2. Upper Leg Actuator                                    1 Hip
+     3. Lower Leg Actuator                                    2. Upper Leg Actuator
+     4. Foot Actuator                                         3. Lower Leg Actuator
+     5. Fe!!o-Fibrou.s                                        4. Foot Actuator
+     6. Ferro-Fibrous                                         5. Ferro-Fibrous
+                                                              6. Ferro-Fibrous
+
+                            BAITLETECH is a registered Trademark of FASA Corporation. Copyright 1996. Permission to photocopy for personal use.
+
+
+BATTLETECH�. MINIATURES FADM                          GENCON�'96
+                    A LPARTHA
+                                                                         OPEN
+                          ~ Piranha                              William Ransdale
+                             Grendel
+                                                                   Rich Cencarik
+                                     rNot;,ember                     Reid Wilson
+
+     ORIGINS '96                                                      TOY TECH
+                                                                    Mike Chiocca
+     BATTLETECH OPEN WINNERS
+             Michael Martin                                          Kyle Lewis
+            John Daugherty                                        Mike Chapman
+              David Quast
+                                                             MECHFORCE CHALLENGE
+                                                                   Chris Trossen
+
+                                                                    BLOOD RIGHT
+                                                                  Theodore Penn
+
+                                                                    GUNSLINGER
+                                                                  Charles Borner
+
+                                                                    GRAND MELEE
+                                                                 Randall Baldwin
+
+C:OFI.POFIATION     -Mc�E-..C.--H-F---O=R-�cC::-E- �      Bulk Rate
+                                                        U.S. Postage
+ 1100 W. Cermak
+ 8305                                                        PAID
+ Chicago, IL 60608                                       Chicago, IL
+                                                      Permit No. 5999
+
+                                                  32

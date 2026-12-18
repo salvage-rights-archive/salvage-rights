@@ -1,0 +1,1820 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/Battletech%20Magazines/Commando%20Quarterly/commando-quarterly-vol-1-issue-101-summer-3067.pdf
+LIVE FETCH: 20261218005719 UTC
+FILE: pages/spawningpool/spawningpool_commando_quarterly_vol1_issue101_summer_3067_20261218.pdf
+TITLE: Commando Quarterly Vol 1 Issue 101 (Summer 3067)
+
+Issue 1 - Summer 3067 ? Page - 0 -
+
+
+                                    Editor's Corner:
+
+                                               By Jason Weiser
+
+                                                            Hello all and welcome to the first issue
+                                                  of the Commando Quarterly. We're doing this
+                                                  as a webzine by the members of the
+                                                  Commando Program for the BattleTech
+                                                  community at large. Many of the folks who
+                                                  we've published here are writing for the first
+                                                  time for the community and as such, deserve
+                                                  your support and good cheer. Heck, this is my
+                                                  first time editing so I am learning through the
+OJT School myself.
+         I want to say a few things about my background to CBT I started as a doe eyed
+kid on a steady diet of Robotech and Harold Coyle's book; Team Yankee. I had also
+discovered that I liked a plucky bunch of folks known as Hammer's Slammers. This
+was in 1985, and at the tender age of ten, my friend bought a copy of BattleTech. I
+was hooked.
+         Tanks have a funny family history with us; my grandfather regaled me of many
+tales about his drive across France with Patton's Third Army. He pulled no punches in
+his stories, and he is every bit the hard nosed Cavalry Sergeant now as he was fifty
+years ago (And yes, he's seen EVERY John Ford/Wayne Western there is).
+         And that's what captivates me about `Mechs. They are the cavalry of the 31st
+Century. That's probably why I am a die hard Davion. I'd take a little too well to spurs
+on my boots and whistling the tune to "Gary Owen"
+         But that comes to the next point of my editorial: A love of History. It's
+something I have noticed in just about every BattleTech fan. We're a well-read bunch;
+I dare say the most well read in the gaming hobby. It's not unusual for us to be able to
+speak of Napoleon and Xerses in the same breath and be able with some measure of
+alacrity to relate it to some aspect of the 31st Century.
+         That's why I love this game. Despite our complaints with FASA, their plot
+twists had some sort of historical and highbrow base. So much so that half the fun
+was guessing just what the roots of the LATEST plot twist was in an attempt to outwit
+the writers.
+         But it's not just that: Look at Monte Diablo, did you notice any similarity to an
+engagement in history? Nope? Wrong! It was based on the US assaults on
+"Hamburger Hill" in 1970 in Vietnam. And yes, we won, but it was a meat grinder
+(Makes you glad the NVA didn't have `Mechs). And that's the final part of my missive.
+If you're stuck for a scenario, research. Between BattleTech's copious amount of fluff
+material and the real-world material out there (not to mention the works of Drake,
+Ringo, Weber, et al.) ideas are a plenty. There's a universe at war out there...make
+your mark on it.
+
+          And remember. GAUSS RIFLES SMART! (Apologies to John Ringo)
+
+                                     Issue 67-01 - Summer 3067 - Page - 1 -
+
+
+                                 Departments:
+
+                                              Editor's Corner:................................................. 1
+                                              Departments: ................................................... 2
+                                              Worldbook: ...................................................... 3
+                                              Tactical Analysis: .............................................. 9
+                                              An Uncivil Civil War:.........................................11
+                                              News From The Front:.......................................13
+                                              Simulator Tech: Terrain ....................................17
+                                              Simulator Tech: Scenario ..................................20
+
+Commando Quarterly, published by the FanPro Commandos, an affiliate of Combat
+Correspondence, principal office, 2923 Hemlock Street, 87323 Solaris City, Solaris VII,
+Freedom Theater, Lyran Alliance. Subscriptions: 1 Year (4 issues) 5 Kroner, Outside the
+Lyran Alliance: 12 Kroner. For subscriptions, customer service, and electronic delivery,
+log on to ComNet and navigate to http://www.commandohq.com
+
+                                Issue 67-01 - Summer 3067 - Page - 2 -
+
+
+                                                          Worldbook:
+
+                                                                By Joel Steverson
+
+                                                                  Worldbook is the standard stellar
+                                                         cartography and planetary information database
+                                                         in the Inner Sphere. Abbreviated selections are
+                                                         presented for the interest of our readers.
+                                                         Additional information, including sales, and
+                                                         volume licensing, is available at ComStar &
+                                                         Word Of Blake installations.
+
+System Common Name: Pandora
+
+System Catalog:                             TYC1 -3- 9513 -1107
+
+Stellar Data:                     Tamas                          Planetography:                        6645.62
+                                  K5 III                         Radius (km):                          69,337,896.34
+Star:                             0.72 Sol                       Circumference (km):                   554,703,170.70
+Type:                             0.25 Sol                       Total Surface Area (km2):             388,292,219.50
+Mass:                             0.83 Sol                       Land Surface Area (km2):              18,178,650
+lLuminosity:                                                     Inhabited Surface Area (km2):
+Radius:                           3                              Surface Topography:                   37
+                                  0                                                                    22%
+System Data:                      0                                           Topographic Range (km):  8%
+                                                                                                       13%
+Planetary System:                                                             Ocean/Sea/Lake:          9%
+Bodies:                                                                       River/Basin              16%
+Planetoids:                                                                   Steppe/Plains/Lowlands   9%
+Asteroid Belts:                                                               Valley/Rift:             5%
+                                                                                                       11%
+Planetary Data:                                                               Rising Ground:           7%
+                                                                              Low Hills:               17%
+Planet:                TYC1 -3- 9513 -1107 -2                                 High Hills:
+                                                                              Low Mtns (> 2000 m):
+
+                                                                              High Mtns (< 2000 m):
+                                                                 Arable Land:
+
+Common Name:                      Pandora
+
+Position In System:               2
+
+Mean Orbital Radius:              0.54 AU
+
+Orbital Inclination:              2.31%
+
+Orbital Eccentricity:             0.0367
+
+         Perihelion:              0.5439 AU
+
+         Aphelion:                0.5466 AU
+
+Period:                           122.71 Std. Days
+Mass (1024kg):                    7.349 (1.23 Terra)
+
+Equatorial Diameter:              13,291.23 km
+
+Mean Density (kg/m3):             (1.04 Terra)
+
+                              2   6783.45 (1.23 Terra)
+
+Mean  Surface  Gravity  (m/s  ):  11.07 (1.13 G)
+
+Escape Velocity (km/s):           23.98 (2.14 Terra)
+
+Rotational Period:                20.83 Hours
+
+Axial Inclination:                2.82�
+
+Atmosphere:                       Marginal Terran Type
+
+Composition:                      80.14% Nitrogen (N2)
+
+                                  18.26% Oxygen (O2)
+
+                                  1.6% Other
+
+Hydrographics:                    30% of the surface
+
+                                  covered by liquid H2O
+
+Mean Temperature (�C):            13.5
+
+Temperature Range (�C):           -9 to -3 Polar
+                                  5 to 17 Equatorial
+
+                                     Issue 67-01 - Summer 3067 - Page - 3 -
+
+
+Satellite Data:                                                  Imports:                             Agricultural products
+                                                                                                      Pharmaceuticals
+Satellite:             TYC1 -3- 9513 -1107 -2 A                  Principal Sources (< 10%):           Water
+                                                                                                      Graceland (46%)
+Common Name:                      Epimetheus                                  Mean Tariff:            Cumbres (12%)
+Mean Orbital Radius:              372,924.13 km                               Percent Tariff Exempt:  16.7%
+                                                                 Exports:                             47%
+Orbital Inclination:              3.87�                                                               Military equipment
+                                  0.042                          Principal Markets (< 10%):           Alloys
+Orbital Eccentricity:             372,849.53 km                                                       Electronics
+                                  380,755.52 km                  Growth In Export Amount:             Manufactured goods
+           Perihelion:            32.44 Standard Days            Growth In Market Share:              Wood products
+                                                                                                      Crofton (22%)
+Aphelion:                         0.102                          Government:                          Emirs IV (10%)
+                                  1823.17 km                                                          St. Ives (17%)
+Period:                           3729.27                        Allegiance:                          Kathil (19%)
+                                                                 Government Type:                     Midway (10%)
+Mass (1024kg):                    2.03 (0.20 G)                  Principal Official:                  -5% (3064)
+                                  3.84                           Planetary Capital:                   -3% (3064)
+Equatorial Diameter:              82.65 Hours
+Mean Density (kg/m3):             15.56�                         Health:                              Lyran Alliance
+                                  Trace Gasses                                                        Aristocracy
+Mean  Surface  Gravity  (m/s  2                                  Life Expectancy At Birth:            Duke Hans Wilmstaed
+                                  0% of the surface              Birth Rate:                          Needgate
+                              ):  covered by liquid H2O          Mortality Rate:
+                                                                 Population Growth Rate:              78.6 Years
+Escape Velocity (km/s):           -108 to 141                                                         1.5%
+                                                                 Military Data:                       1.9%
+Rotational Period:                                                                                    -0.4%
+                                                                 Defense Spending:
+Axial Inclination:                                               Military Manpower Potential:         15% GDP
+                                                                 AeroSpace Forces:                    171,417,739 (12%)
+Atmosphere:
+                                                                              Orbital:                1 Bastion Space
+Hydrographics:                                                                Deep Space:             2 Olympus Class
+                                                                              Warships:               0
+Temperature Range (�C):                                                       Jumpships:              4
+                                                                              Dropships:              20
+Satellite:             TYC1 -3- 9513 -1107 -2 B                               Aerospace Fighters:     36
+                                                                 Ground Forces:                       2nd Donegal Guards
+Common Name:                      Hephaestos                                  `Mech Forces:           1 Regiment (63% Upg.)
+                                  481,297.21 km                               Armor Forces:           3 Regiments
+Mean Orbital Radius:              25.93�                                      Infantry Forces:        1 Brigade
+                                  0.012                          Training Facilities:                 Pandora College Of
+Orbital Inclination:                                                                                  Military Sciences
+                                  476,562.16 km                               Subjects:               Infantry, Battle Armor,
+Orbital Eccentricity:             487,072.56 km                                                       Armor, `Mechs,
+                                  122.71 Std. Days                                                    Aerospace Fighter
+           Perihelion:            0.0239
+                                                                                                      1,428,481,116
+Aphelion:                         869.87 km                                                           78.58
+                                  2754.09                                                             62.31%
+Period:                           0.872 (0.11 G)                                                      European (73.82%)
+Mass (1024kg):                                                                                        Others (26.18%)
+                                  1.94                                                                Christianity (38%)
+Equatorial Diameter:              20.83 Hours                                                         Judaism (34%)
+Mean Density (kg/m3):             8.21�                                                               Buddhism (12%)
+                              2   Trace Gasses                                                        One Star Faith (6%)
+Mean  Surface  Gravity  (m/s      0% of the surface                                                   Others (10%)
+                              ):
+                                  covered by liquid H2O                                               Zenith, Nadir
+Escape Velocity (km/s):                                                                               2.06 AU
+                                  -110 to 135                                                         98.4 Hours
+Rotational Period:                                                                                    20 (5 Military)
+
+Axial Inclination:                                                                                    1 Military
+                                                                                                      2
+Atmosphere:
+                                                                                                      15
+Hydrographics:                                                                                        97
+                                                                                                      539
+Temperature Range (�C):
+
+ComStar Data:
+
+ComStar Facility Class:           A
+ComStar Representative:           Frederick Hamilton
+Com Guard Units On Site:          Classified
+
+Economy:                          Lumber, ores                   People:
+                                  Military equipment,
+Natural Resources:                alloys, electronics            Population:
+Manufactured Goods:               Industrial (23%)               Population Density (km2):
+                                  Mining (21%)                   Urbanization:
+Labor Force:                      Service (16%)                  Ethnic Groups:
+                                  Forestry (10%)
+Education:                        Education (8%)                 Religion:
+                                  Agriculture (6%)
+Literacy Rate:                    Others (16%)                   Transportation:
+Primary School Enrollment:
+Secondary School:                 98.53%                         Recharging Station:
+Tertiary School:                  99.38%                         Distance To Jump Point:
+Sci/Tech Graduates:               97.21%                         Travel Time:
+                                  53.21%                         Chief Ports:
+Finance:                          27%                            Off Planet Facilities:
+
+Currency:                         Panmark (1.53 Cb)                           Orbital:
+Per Capita Income:                             10,677 Cb                      Deep Space:
+Gross Domestic Product:                        1.52 Trillion Cb  Merchant Fleet:
+                                                                              Jumpships:
+                                                                              Dropships:
+                                                                              Shuttles:
+
+                                  Issue 67-01 - Summer 3067 - Page - 4 -
+
+
+Climate:
+
+The only
+
+habitable planet
+
+orbiting        an
+
+unremarkable
+
+orange star near
+
+the Lyran / Jade
+
+Falcon border,
+
+Pandora presents
+
+unique challenges
+
+to native and
+
+visitor alike.
+
+          Average
+
+temperatures
+
+rarely exceed fifteen degrees, and seasonal       homes in these forests. Most are mammalian
+                                                  herbivores, though quite a few carnivorous
+weather varies little due to Pandora's lack of    species, like the Pandoran Tree Shrike, pose a
+                                                  threat to humans. Visitors are advised to
+significant orbital inclination. The constant     remain within the boundaries of established
+                                                  settlements and thoroughfares.
+climate allows for year-round growth and the
+                                                  Sociology:
+byproduct easily feeds Pandora's population.               Italian and German ethnicities
+
+Storms rise from the equatorial ocean             predominate with small percentages of people
+                                                  representing most other ethnic groups.
+to bring moisture to the northern and             Amongst the common citizens, bound together
+                                                  by their unforgiving planet, there is little
+southern hemispheres, but since the failure       persecution or racism. Most cultural animosity
+                                                  is directed towards the ruling nobility, who, for
+of Pandora's last weather control satellite in    the last few decades, are said to have ruined a
+the late 29th century the frequency and           once flourishing economy while lining their
+                                                  coffers. The average noble, from planetary
+severity of these storms varies greatly. The      holdings alone, sees twenty times the mean
+                                                  annual income.
+waning summer months are generally the
+                                                           During the Clan invasion, riots and
+worst, when hailstones seven centimeters in       protests against the planetary government
+                                                  were commonplace. Stiffer penalties have
+diameter are not uncommon.                        deterred most protestors, though public outcry
+                                                  often leads the planetary news. Recently
+Ecology:                                          pressed into service as the de facto police
+         Rich mineral deposits are pervasive.     force, the planetary militia can be seen
+                                                  trudging the streets of every major city. The
+Boron, Beryllium, Gallium, Selenium and           efficacy of these additional peace keeping
+others are easily strip-mined and transported     officers is questionable, though aside from
+                                                  seditious protests, the crime rate on Pandora is
+to the planet's manufacturing centers. The        remarkably low.
+high concentration of minerals, both in the
+soil and rain, left fields of terrestrial plants           Political boundaries are generally
+                                                  drawn by the various mountain ranges ringing
+fallow until the original Star League era when    Pandora, though in practice, each city only
+scientists adapted many plants to Pandora's       actively maintains a fraction of their territory.
+climate. However the adapted plants, along        Of the twenty major cities on Pandora,
+
+with all of the edible indigenous plants, have
+a peculiar metallic taste that most off-world
+visitors find displeasing, and even short-term
+
+visitors require regular medicinal
+supplements to avoid heavy metal poisoning.
+
+         The Pandoran Weedtree, so named
+
+for its aberrant growth rate, is prized for its
+unique burgundy-hued grain. Similar in
+outward appearance to the Norfolk Island
+
+pine, it virtually infests much of the planet in
+jungle-like forests. Nearly ninety percent of
+Pandora's native animal species make their
+
+                    Issue 67-01 - Summer 3067 - Page - 5 -
+
+
+eighteen are governed by elected officials,    constant, if cool, temperature makes it ideal
+
+who along with the appointed governors         for military exercises. The Pandora College Of
+meet on a monthly basis to discuss planetary   Military Sciences, located sixty kilometers
+affairs. Their recommendations are passed      northwest of Needgate, makes extensive use of
+
+to the aristocracy who make the final          its surroundings for training purposes.
+decisions.                                     Multiple practice ranges, each several hundred
+                                               square kilometers in area, provide cadets with
+Topography:
+                                               invaluable experience.
+
+        Pandora is divided into two principal
+
+landmasses separated by an equatorial          History:
+
+ocean.       The northern hemisphere,          In the early 24th century, a survey ship
+
+unimaginatively called Northland, is home to   from the expanding Tamar Pact entered the
+
+the majority of Pandora's settlements, while   Tamas system. Formed in 2235 the Tamar
+
+most of the strip-mining takes place in the    Pact encompassed nearly a dozen star
+
+southern hemisphere. Though the officially     systems, most settled for their habitability. In
+
+called Southland, the southern hemisphere is   need of fertile planets to expand their
+
+commonly known as Scab. If not for             agricultural business, they would have never
+
+Pandora's rampant plant growth Scab would      investigated the Tamas system had it not lain
+
+resemble other heavily mined worlds.           on their course to favorable G5 system.
+
+        Less than twenty percent of Pandora    Lengthy recharge times, required by the
+
+is arable land, the rest dominated by          primitive Jumpships of that era, allowed
+
+mountains and forests. Two principal           sufficient time to shuttle to the system's only
+
+mountain ranges, the Nordlich Steinfaust       water-bearing planet. Under the Terran
+
+and Griesgramig Gebirg, cover nearly one       Alliance Planetfall Registration Act (the so-
+
+quarter of the northern hemisphere. Thrill-    called Neil Armstrong Law) the first person
+
+seeking climbers from neighboring systems      setting foot on a new planet christened it.
+
+pay premium prices for their chance at         Survey leader Dieter Van Klaugg chose
+
+Pandora's famous peaks, many of which rise     Pandora. Historians today still debate his
+
+above six kilometers.                          reasoning.
+
+        It is unusual that Pandora's single    Unrest created by the collapse of the
+
+ocean is not interrupted by landmasses.        Terran Alliance in 2314 spurred a new wave
+
+Geologists theorize that during Pandora's      of military development. The Padmic mining
+
+formative evolutionary period the poles        company established the first colony on
+
+shifted and the tectonic stress began moving   Pandora that year. Under contract to deliver
+
+landmass away from the new equator             raw materials for arms and armament
+
+towards the poles. The lifeless ocean, while   manufacture, Padmic used the easiest and
+
+vast in terms of square kilometers, is not     cheapest methods.  Conditions were
+
+remarkably deep.                               deplorable and countless miners lost their
+
+        Pandora's wide variety of terrain and  lives. By the onset of the Age Of War Pandora
+
+                                                                  was an important
+
+                                                                  ore processing
+
+                                                                  plant for the
+
+                                                                  fledgling Lyran
+
+                                                                  Commonwealth.
+
+                                                                  Technological
+
+                                                                  advances in water
+
+                                                                  purification
+
+                                                                  eliminated water
+
+                                                                  import, save for
+
+                                                                  as a delicacy,
+
+                                                                  though Padmic
+
+                       Issue 67-01 - Summer 3067 - Page - 6 -
+
+
+would pay to import foodstuffs for another      into Pandora radically expanding and
+
+fifty years.                                    improving the Pandora College of Military
+         Following the Steiner Civil War        Sciences to include courses for Aerospace &
+                                                VTOL training.
+Robert Steiner enacted a series of economic
+                                                         The Clan invasion both devastated and
+reform policies and new industry flocked to     invigorated Pandora, as military spending
+resource-rich Pandora. During the glory days    surged and consumer spending plummeted.
+of the Star League Pandora experienced its
+                                                The Tukayyid truce did little to stabilize the
+most profound economic boon. Weather            tumultuous economy. The military build up
+control satellites tamed the planet's harsh     continued, but a successful raid by the Jade
+storms, reengineered terrestrial plants
+                                                Falcons in 3052 spurred several companies
+flourished, and new manufacturing               such as Quickscell, a manufacturer of combat
+techniques changed the role of the planet       vehicles, to abandoned Pandora. The planet's
+from supplier to producer. BattleMech,
+                                                ruling nobility, mindful of the events at the
+armored vehicle, and other factories            onset of the Succession Wars, instituted
+burgeoned. By the fall of the Star League in    radical laws to prevent further abandonment,
+the late 28th century, two centuries of growth
+                                                however those very laws hampered economic
+swelled Pandora's population to nearly three    revival.
+billion.
+                                                Present Day:
+         Pandora's position near the Lyran /             The secession of the Lyran
+
+Kurita border cost it nearly all the gains won  Commonwealth and creation of the Lyran
+during the Star League era. Only the overly
+aggressive nature of the First and Second       Alliance in 3057, along with the ensuing
+                                                FedCom civil war bedraggled Pandora's
+Succession Wars saved Pandora from              economy. Money that could have propped up
+devastation. At the onset of the First
+Succession War, Pandora's prosperous            its failing military industry went instead to fight
+                                                the war.
+economy came from its consumer products,
+and not from the BattleMech factories for                Red Devil Industries, Pandora's last
+which it was later known. The massive war
+                                                remaining military manufacturing company,
+fleets of the Draconis Combine bypassed         recently closed its unreliable BattleMech
+systems like Pandora for more prominent         production lines and now operates only three
+targets, but as the unbridled hostilities
+                                                vehicle lines. Red Devil is negotiating with
+consumed the Inner Sphere, many                 Scarborough for the advanced targeting and
+companies abandoned their facilities on
+Pandora. By the close of the Third              tracking systems currently used in their
+                                                Pegasus Light Scout Tanks, in hopes of
+Succession War Pandora boasted one of the       updating the Red Devil line. Even if successful
+few surviving BattleMech factories and, even
+more scarce, a Dropship training facility, but  it is uncertain if Red Devil has sufficient
+                                                reserves to remain solvent without its
+its economy was floundering. Credit             BattleMech lines. Without significant trade-
+problems hampered Pandora. Off world
+companies demanded strict pre-pay terms,        friendly policy changes Pandora's military
+                                                economy is likely to collapse within ten years.
+and many refused to do business with what
+they considered a risky border planet.                   Despite becoming a theater capital,
+
+         The secession of Rasalhague from the   Pandora's future is uncertain. Only the
+                                                presence of the 2nd Donegal Guards RCT keeps
+Draconis Combine, and announced union of        Pandora from falling into Jade Falcon hands.
+the Lyran Commonwealth and the Federated
+Suns provided a much-needed respite.            Six decades of economic turmoil have taken
+                                                their toll on Pandora's citizens, and fueled
+Pandora's situation could not have become       avarice amongst its ruling nobles. Enrollment
+more favorable. The Rasalhague buffer zone
+encouraged many erstwhile business              at the PCMS is at an all time high, but the loss
+                                                of its Dropship training program in 3061 has
+partners to reestablish ties. The Lyran         reinforced the nobles' abandonment fears.
+Commonwealth poured millions of C-bills
+
+Issue 67-01 - Summer 3067 - Page - 7 -
+
+
+Tactical Analysis:
+
+Light `Mechs on the Modern Battlefield (3060+)
+
+       By Ron Barter
+
+         Have Light `Mechs ended their usefulness on
+the modern battlefield?
+
+         With the development of more powerful
+weapon systems and the constant threat of the clans,
+have this particular class of BattleMech finally gone
+
+the way of the Dinosaur?
+
+Let's examine the light `Mech in depth:          were developed that even today still hold true:
+                                                 Speed, Protection, and Firepower.
+    1. Reduced weapons payload - Light
+         `Mechs cannot carry large weapon                 Lets face it, light `Mechs are fast, with
+         systems or a sufficient number of       light fusion engines or even extra light engines
+         smaller weapons that allow it to        they become even faster or they can use the
+         engage opponent `Mechs on the           extra weight to devote to armor and more
+         battlefield without sacrificing speed   weapon systems.
+         and/or armor to do so. The Hollander
+         is an example of this, carrying a           The lack of armor protection as some
+         Gauss Rifle reduced armor and no        would say is a fallacy, Light `Mechs have
+         secondary weapons.                      armor protection just not as much as heavier
+                                                 weight classes. The Light `Mech relies on its
+    2. Minimal Armor Protection - The            speed and maneuverability to evade enemy
+         weight of a Light `Mech does not        fire. In the Second World War on Ancient
+         permit it to carry a large amount of    Terra, the Country state of the United Kingdom
+         armor, even with specialty armor        had an armored Vehicle (called a Matilda)
+         types, the maximum that a light         that for its short time had a level of armor
+         `Mech can carry is a little over 7.50   protection that could not be defeated by
+         tons.                                   enemy weapon system, however this same
+                                                 vehicle was incredibly slow and lacked a
+    3. Lack of a defined role on the             weapon capable of taking advantage of its
+         Battlefield - With the advent of Light  vaunted superior armor protection. A modern
+         and extra light engines the speed       Light `Mech with a skillful pilot and excellent
+         advantage once held by this class of    maneuverability can evade hostile fire, the
+         `Mech has largely been reduced, it is   armor providing protection from splash
+         now possible to see Heavy `Mechs        damage, and the infamous lucky shots that are
+         moving across the battlefield at        common on any Battlefield.
+         speeds in excess of 80 kph!!!!
+                                                          As for a defined role on the Battlefield,
+         Using the above arguments one could     this analyst sees 5 useful roles:
+say it is time to retire this class from `Mech
+production facilities and move on to better          1. Scout
+designs and weight classes. Such a decision          2. Harasser
+would be a grave error. In the Twentieth             3. Electronic Warfare
+Century Armored Combat was borne, during             4. Urban Defense
+this time 3 components of armor warfare              5. Planetary Defense
+
+Issue 67-01 - Summer 3067 - Page - 8 -
+
+
+       On the modern battlefield, return fire on them. Harasser's can deliver
+
+intelligence as to what your opponent is missile fire or designate for Arrow IV missile
+
+doing is worth more than any amount of gold strikes. While the missile fire would be light,
+
+bullion or germanium deposit. Fast light the cumulative damage both to materiel and
+
+`Mechs can provide this to you, and with the more importantly enemy morale is devastating.
+
+development of advanced sensor probes it is               With the release of the Gray Death
+
+possible to reveal units waiting in ambush or Memory Core and the Clan Invasion, new
+
+powered down for other reasons. Command electronic systems were developed, these
+
+and Control systems like Comstar's or the Electronic Countermeasures Systems,
+
+Draconis Combine's even allow the scout advanced sensor suites, Target Acquisition
+
+`Mech to not only reveal what is out there gear, and similar devices have revolutionized
+
+                          but to allow its lance modern warfare, however, they are expensive
+
+                          mates to deal with and once lost on the field of battlefield, they
+
+                          the threat while at deprive the unit using them of their usefulness.
+
+                          long range.            A light `Mech can be equipped with these
+
+                                       Harasser systems, leaving its heavier brothers to engage
+
+                          `Mechs can deliver the enemy.
+
+                          fire onto the enemy,            While the Urban `Mech perhaps is the
+
+                          and if done correctly most perfect example of this, the fact remains
+
+                          the enemy cannot that in an urban fight a nimble `Mech that can
+
+                                                 leap tall buildings in a single leap, deliver fire
+
+                                                 and leap out again. Larger `Mechs lack the
+
+                                                 maneuverability in an urban sprawl, and their
+
+Urban'Mech- This                                          size actually is a hindrance to
+design has been                                                 them as they are easier to
+ridiculed by many,
+but lets take a                                                 see, towering over buildings.
+                                                                   Finally, there is planetary
+
+closer look at it, it is                                                defense, a single MAL-3R
+
+as its name states a                                                    Mauler can cost 20 000
+
+URBAN `Mech, its                                                        000 c-bills, for that price a
+
+speed is sufficient                                                     Planetary militia could afford
+
+for moving in the                                                       an entire Lance of Panther-
+
+close confines of a       Firestarter - This
+
+urban area, it can        venerable design                              12K's. Yes, the single
+
+clear          most       received a much-       Raven- This design     Mauler has more firepower
+
+buildings, and it can     needed refit in        has seen many          than a single Panther, but a
+
+deliver        heavy      3050, the flamers      evolutions in its      Lance  of  Panthers
+
+firepower in the          were always useful     design; versions       maneuvering around the
+
+form of a class 10        for creating smoke     can be found
+
+autocannon. With a        screens on the         equipped with TAG,     Mauler can overwhelm the
+
+small    standard         battlefield, the 3050  ECM,     Beagle        assault `Mech. Again with
+                                                                        reference to the 20th Century
+engine, this `Mech is     variant added a        Probe, and a Narc
+
+very     affordable,      Beagle       Probe     beacon launcher.       Second World War on Terra,
+
+working in pairs it       system       for       The most current       the Country state of Germany
+
+can easily defeat         increased scouting.    variant increases its
+
+invading `Mechs           This design was        scouting capability    fielded a Tank called the
+
+using its small size,     further modified into  with the addition of   Tiger, it was superior in
+
+maneuverability,          an        omni'Mech    Stealth  Armor,        armor protection and
+
+and knowledge of          design that allows a   which combined         firepower to its rival the
+
+its surroundings to       Unit commander to      with the Raven's       American Country state
+
+ambush invading           configure this now     speed makes it
+
+`Mechs, damage            versatile `Mech into   harder to hit at       Sherman Tank, however the
+
+them and evade to         whatever role they     medium and Long        cost and production of a
+
+repeat again.             require.               ranges.                Tiger compared to the
+
+                          Issue 67-01 - Summer 3067 - Page - 9 -
+
+
+Sherman meant that Tigers
+
+were outnumbered on the
+
+battlefield by a factor of
+
+10:1!!!
+
+Now, all of what I have just
+
+said means nothing unless it
+
+is applied to current `Mech
+
+designs that are available for
+
+use, some of these designs Talon - similar to
+
+actually embody two or more       the Wolfhound in     Wolfhound-     an     Hammer - This
+                                  design it has no                           `Mech acts as a
+of the purposes as suggested      requirements for     exceptional scout     harasser and fire
+in this analysis.                 ammunition                                 support `Mech, twin
+There are of course               but with a higher    and harassment        Long-range Missile
+                                                                             racks allow it to
+numerous other designs but speed , at the              `Mech, with no need   harass enemy units,
+                                                                             it has moderate
+these few mentioned here          expense of a higher  for ammunition it     speed, with a
+serve to clarify the role of the  cost for its bigger                        standard engine to
+                                  engine.              can            scout  reduce cost and
+light `Mech on the modern                                                    increase
+                                                       indefinitely,  or     survivability.
+
+battlefield.                                           harass enemy units
+
+Lets face it a militia has a limited budget, a         behind their own
+
+few large assault `Mechs may look                      lines.
+
+impressive on a parade field, but if the
+
+enemy has just landed a battalion will it be invaded the Lyran
+
+enough? On the other hand a company of planet Coventry.
+
+Light `Mechs can harass the enemy until While most of the defending forces were
+
+help arrives or other forces can be mobilized. quickly overwhelmed, one unit not only
+
+This point has already been seen and also fought an effective campaign against the
+
+reveals my last point, Dealing with the Clans. Falcon occupation, when relief forces arrived
+
+In March on 3058, Clan Jade Falcon they proved instrumental in forcing the Jade
+
+                                                Falcons to accept Hegira and withdraw from
+                                                                                    nd              st
+          Wanted                                the    Planet.  This  unit,  the        Company,
+                                                                                  2               1
+       The LIC has offered a 50,000             Battalion of the 10th Skye Rangers, The
+Cb reward for information leading
+to the capture, or DNA-confirmed                Titans, was an almost light `Mech unit (the
+corpse, of the fugitive Reginald
+Starling; last known to be on the               unit had 2 extra `Mechs a Centurion and a
+planet Upano.
+                                                Penetrator).
+       This seditious terrorist is
+wanted for numerous crimes                             So does the light `Mech have a future? I
+
+                                                would say emphatically yes, as long as they
+
+                                                are used in roles that are suited to their
+
+                                                unique capabilities and that a commander
+
+                                                never forgets that.
+
+against the Lyran Alliance, and                                       Martial Olympiad
+should be considered armed and
+extremely dangerous.                                                  First Round Trivids
+
+       If you have information on                                     Now Available From
+his whereabouts, do not approach
+him, or attempt to apprehend him                                                MechFlix
+yourself, but contact your local
+                                                                       Quality Entertainment!
+
+authorities immediately.
+
+              Issue 67-01 - Summer 3067 - Page - 10 -
+
+
+                                           An Uncivil Civil War:
+
+                                                  By Jason Weiser
+
+                                           January 12th, 3065
+
+                                           Dear Mom,
+
+                                               It looks as if I am returning to New Avalon, just
+
+                                           not the way we'd both thought. What's worse, it looks
+
+                                           like me and Dana might be on opposite sides on this
+
+                                           one. The thought of me having to fire on my own
+
+                                           family, well, it brings feelings of fear and ache that I've
+
+never felt, even during those horrible nights on Luzerne during Bulldog.
+
+       Why in the name of the Unfinished Book didn't Dana get out when it all hit the fan?
+
+She knew what was coming, Mom, and she knows that eventually, we'll hit New Avalon, and
+
+finish this. Aw God, Mom, the very idea of me firing my Nightstar's gauss rifles on her
+
+Warhammer is, well, it's enough to make me weak, and to make me wonder just what keeps
+
+me in uniform. Perhaps I should have gotten out four years ago and gotten that consulting job
+
+with Herbie Atcheson. It was good money, Mom. But, I thought of you, and the family honor,
+
+and how there's always been one of us in service to House Davion for the last 300 years.
+
+Now, now, there are two, and the unthinkable is going to happen, we're going to have to kill
+
+each other.
+
+       And for what? I used to believe in the rightness of Victor's cause, and I still agree Kat's
+
+got to go. But, all the same, the cost has been unbelievable. Some of the old hands here say
+
+they haven't seen this kind of naked brutality on a battlefield since stories from their fathers
+
+about  the    rd  Succession  War.  Makes  me  wish  Grandpa  were  here  now.  He'd  know  what  to
+
+            3
+
+do.
+
+       Aw Malf it! It's getting routine to fight in cities, and to see ships bombard planets. On
+
+Kathil, from what I hear, District City is being called "Districtograd", by our side. I dunno
+
+what the other side is calling it. And that's just the lighter side. The Loyalists are getting
+
+desperate, Mom, you can tell. Some of them come in and surrender; only they are wearing
+
+explosives, or drawing you into an ambush. It's been real rough on our Combat Team's
+
+infantry...we've taken 150% casualties among the infantry regiments. And when they do take
+
+prisoners, these days, which is rare, well, if you're lucky, you only earn a bullet in the head.
+
+We overran a POW camp on [censored] last week. Poor devils looked like scarecrows. The
+
+Lyrans had been giving them one serving of watered-down pumpkin soup a day, and then
+
+expecting them to work 18-hour days doing on-planet civil engineering projects. And here's
+
+the worst part, the Loyalist camp commander? He was from Defiance! He was a Davion, and
+
+he was doing this to other Davions! What the hell is this war doing to us? Will we even be
+
+able to call ourselves human when it's over?
+
+       I won't even talk about the mass graves, just in case you happen to be eating.
+
+       What happened Mom? Did we all suddenly go mad? Was Victor right to try and avoid
+
+this? Was Katherine right to try and take the throne of the First Prince in his absence? I just
+
+don't know any more. And frankly, when it's all over, I am leaving the saddle. I have seen too
+
+much, too many friends die at the hands of others they called friend, or brother, or sister, or
+
+mother, or father. Will we heal when it's over? Or, is this a symptom of things to come?
+
+       I'd ask how you and the quillar crop are doing, but I figure that things in general on
+
+New Avalon are pretty tough for you right now anyhow. I hear life is pretty rough for the
+
+                  Issue 67-01 - Summer 3067 - Page - 11 -
+
+
+civilians on both sides. If they really do care who wins anymore. I heard from a friend with
+the Light Guards on New Syrtis that folks were so ticked off after what one fight had done to
+what was left of their town (it had been fought over twice previously) that the locals were
+dragging downed `Mechjocks out of their cockpits and bashing their heads in with rebar
+clubs. It didn't matter whether the pilot was Loyalist, or Rebel. The mob wanted their city
+back from all of us.
+
+         Used to be kids would hear the footfalls of our `Mechs and run alongside as close as
+they dared and ask us to throw them ration candy from our cockpits. Now, when we near a
+town, the kids, and everybody else runs and hides. We asked one indig on Mallory's World
+why that was so. His answer "`Mechs come, war follows." Considering the state of events, I'd
+say that was a pretty accurate call.
+
+         In the "It would have been good news once" column, I am now the assault lance
+leader for Charlie Company. Why? Simple, because our old lance leader, while answering a
+midnight call of nature, tripped one of the infantry trip-flares around our staging area's
+perimeter. An infantry LMG cut him in half before anybody realized the mistake. So, by a
+sorry, tragic hand of fate, they give me a job, that even before this, I didn't want. If there's
+one thing that's worse than facing your own prospect of a violent end to your life, it ordering
+somebody else to do something that will highly likely to get them killed. Why? The dead don't
+shoulder the guilt.
+
+         Sorry if I am really out of good news, it's just, I wish I had some. Tell the kids I love
+them, Mom, and I will be home soon. I hope.
+
+                  Love always, your son.
+                     Alex.
+
+This letter was found on the remains of Leftenant Alex Forsythe. His remains were found in
+his Nightstar after it was caught in a strafing run by a flight of Lyran Esiensturms on
+[censored]. The AFFS military censor on 20th January, 3065, released it to the press and
+general public after clearance.
+
+                                    Issue 67-01 - Summer 3067 - Page - 12 -
+
+
+                                   News From The Front:
+
+                                   Recounting battles from around the Inner Sphere
+
+                                          By Joel Steverson
+
+                                   PCMS Training Range, Willow Hills
+                                   Pandora, Pandora Theater
+                                   Lyran Alliance
+                                   May 23rd, 3064
+
+                                                mettle of true warriors. Fight with honor.
+
+Star Captain Jael glowered at the               Fight with pride. Fight as Jade Falcons."
+
+approaching `Mech forces as if his hatred               Pleased with his speech, Jael switched
+
+alone could strike down his unworthy            to his command frequency.                    "Star
+
+opponents. Born to a disgraced bloodline in     Commanders Nesha and Sizzo, you will strike
+
+the fall of 3045 he was too young to fight on   at the eastern flank of our enemy with Talon
+
+Tukayyid, and unable to fight in the Refusal    and Battle Stars. I will stab at the heart of the
+
+War. Despite outstripping his sibkin with an    freebirths. You will decimate their forces, then
+
+impressive Trial Of Position he'd been          rendezvous with my star and we will turn their
+
+assigned, far from the front lines, to the      inevitable retreat into a rout, quiaff?"
+
+Gyrfalcon Eyrie Cluster, a collection of                "Aff, Star Captain," Nesha replied.
+
+novitiates whose very presence he found                 The muscular olive-skinned woman
+
+intolerable. Denied an Omni'Mech, the           pleased Jael. She was among the few of his
+ultimate war machine of the 31st century,
+                                                warriors that were worthy of his attention. He
+
+Jael found his captured Hellfire even less      would celebrate their victory today by coupling
+
+palatable than the Mechwarriors under his       with her tonight. He would enjoy that battle
+
+command. Perhaps if he were lucky many          nearly as much as the forthcoming victory
+
+would not survive their blooding.  The   nd     against the 2nd Donegal.
+
+                                        2
+
+Donegal was an elite regiment by the                    "Star Captain, you will face four to one
+
+freebirth standards of the Inner Sphere. A      odds. That is suicide, quiaff?" The querulous
+
+feral grin spreading across his face, Jael      Star Commander Sizzo intruded on his
+
+keyed his trinary's frequency.                  thoughts.
+
+"Six months ago you earned the                          "Neg. The freebirths will not expect so
+
+status of a warrior. Today you will prove       bold a maneuver, and it will pit two full stars
+
+your worthiness of that title. We are the new   of our `Mechs against their forces. You and
+
+blood, though our path is not that of previous  Nesha will crush them before the rest of their
+
+generations. Where they were victorious, we     unit can do any significant damage to my
+
+shall be triumphant. Where they defeated        star."
+
+their foes, we will annihilate them. These              "I stand corrected Star Captain."
+
+stravag freebirths we face today are not true           "Rightly so," Jael quipped. "Oh, one
+
+warriors, merely craven pretenders to the       last thing, do not question me again. You will
+
+name. They are not worthy of our respect.       follow your orders or you will find yourself in a
+
+It is only to end their insufferable existence  circle of equals."
+
+that we deign to sully our weapons. Today,              "Understood Star Captain."
+
+there is no honor to be won, only a duty to             Jael reopened the trinary's main battle
+
+do, and so you will show these freebirths the   frequency.
+
+Issue 67-01 - Summer 3067 - Page - 13 -
+
+
+        "Alpha Trinary. Weapons live.                     Heavy return fire vaporized armor on
+                                                 Mechwarrior Richard's Bane; Talon Star's
+Engage!"                                         heaviest `Mech. The massive assault `Mech
+                                                 weathered the damage well, and Richard, a
+        Twenty-five `Mechs surged forward as     credit to his genetic heritage, kept his `Mech
+                                                 upright. Quad ultra ten-class autocannon spat
+one, their precise formation breaking into       an answering hail of shells that ravenously tore
+                                                 into the right arm of a Falconer, severing the
+individual five `Mech stars as their respective  limb at the elbow, before stitching their way
+                                                 across its torso.
+Star Commanders executed Jael's orders.
+                                                          Jael turned his attention to the twelve
+The humanoid war machines closed range           `Mechs forming the center of the PCMS
+                                                 formation. The freebirths were predictable,
+with distance-devouring strides as they          already they had begun to shift forces from
+                                                 their western flank to reinforce the east. Jael's
+maneuvered to engage the Inner Sphere            charge would sow confusion among their ranks
+
+troops. Reaching the outer limits of their                                                     as the two
+                                                                                               groups tried
+effective range, Talon Star, swung to the                                                      to decide
+
+right merging formations with Battle Star and                                                          which
+                                                                                                      should
+closing on the easternmost enemy company.                                                      engage his
+                                                                                               star. By
+        Their opponents, well-schooled in the                                                  the time it
+
+folly of engaging the Clans at range darted                                                              was
+                                                                                               decided his
+amongst the rolling hills providing few clear
+                                                                                                       forces
+shots. Laser                                                                                   would have
+                                                                                                annihilated
+light backlit                                                                                  one third of
+                                                                                               their unit.
+the sky, but
+                                                          Suspecting that the heaviest `Mech in
+the first long                                   their unit would be their command `Mech.
+                                                 Jael settled his sites upon an ungainly looking
+range shots                                      70-ton Barghest slightly behind the PCMS
+                                                 front line. It's low profile made for a
+didn't strike                                    challenging target, but Jael homed in with
+                                                 practiced ease. A missile lock sounded and he
+until     the                                    thumbed his trigger. Thirty LRM's introduced
+                                                 themselves to the Barghest. Nearly twenty
+combatants                                       shattered armor on the quadruped `Mech.
+                                                 Punching a button near his throttle control,
+closed        to                                 Jael activated a wide-band broadcast.
+
+within 500                                                "I Star Captain Jael, commander of
+                                                 Alpha Trinary, Gyrfalcon Eyrie Cluster, Iota
+meters. Laser                                    Galaxy of the mighty Jade Falcons, and only
+                                                 true warrior upon the field this day, hereby
+fire      raced
+
+across the
+
+battlefield,
+
+followed by
+
+the contrails
+
+of eighty some
+
+long-range
+
+missiles. The staccato roar of autocannon
+
+fire added to the battle symphony as ten clan
+
+`Mechs fired into the tightly spaced Bravo
+
+Company of the Pandora College of Military
+
+Sciences training battalion.
+
+        The results were devastating. Armor
+
+fell like molten rain from the savaged chassis
+
+of PCMS `Mechs. A Bushwacker staggered
+
+and fell as well-placed twin Gauss Rifle shots
+
+from a Glass Spider devoured its torso armor.
+
+An older Caesar wobbled under the azure
+
+lightning of multiple PPC strikes, yet
+
+somehow kept its footing. `Mechs along the
+
+entire Bravo Company line suffered
+
+staggering amounts of damage.
+
+                  Issue 67-01 - Summer 3067 - Page - 14 -
+
+
+challenge the freebirth commander of the 2nd    Spitting venom with every breath, Jael
+
+Donegal Guards to Zellbrigen. Face the          centered his crosshairs on the War Dog and
+
+wrath of my Hellfire if you have the            squeezed his primary trigger. A trio of heavy
+
+courage."                                       lasers, recently developed by the Star Adder
+
+     "Boy have you got your facts wrong         scientist caste, and incorporated into the
+
+beak brain," began a reply that infuriated      Hellfire as proof of concept, formed the core of
+
+Jael more with each word. "First off, we're     its weaponry. Thumbing his secondary trigger
+
+the PCMS training battalion, and secondly,      he added the scarlet fire of two extended range
+
+we're not accepting any challenges. We          medium lasers to the volley. Blistering heat
+
+kicked your sorry butts off Pandora ten years   assaulted Jael as the weapon discharge
+
+ago, and we'll do the same today. Light him     overwhelmed his Hellfire's heat sinks. The
+
+up boys!"                                       deadly caress of emerald light washed over the
+
+     What! His cheeks burning fire, Jael's      War Dog evaporating nearly two tons of armor.
+
+beastly roar echoed loudly in his cockpit, and  One ER medium laser, exploiting the War
+
+across the open channel. Deceived! Star         Dog's savaged right torso, found a chink in the
+
+Colonel Peter Helmer knew he was sending        ragged armor and ignited the War Dog's anti-
+
+my trinary to face                                                         missile system
+
+the        freebirth                                                          ammunition.
+
+whelps. For that                                                           The resultant
+
+I will see him                                                                   explosion
+
+dead. He has                                                               sprayed pieces
+
+stolen my honor,                                                           of the War Dog
+
+and made me to                                                             a     hundred
+
+fight children.                                                            meters into the
+
+     As the                                                                air.
+
+staccato roar of                                                                 His
+
+autocannon fire                                                            eyes burning
+
+erupted          Jael                                                      from sweat,
+
+engaged          his                                                       Jael swung his
+
+Hellfire's MASC                                                            mighty war
+
+system.          The                                                       machine to the
+
+     myomer                                                                left narrowly
+
+acceleration                                                               avoiding the
+
+     circuitry                                                             majority of fire
+
+temporarily boosted his speed putting the       from the War Dog's lancemates. One ER large
+
+Hellfire just slightly ahead of his attackers'  laser from the Barghest ruined armor on his
+
+aim. A lethal torrent of fire surged into the   right arm while small munitions from its
+
+hill just meters behind his feet, spraying      deadly LB-20X class autocannon pot-marked
+
+geysers of dirt against his heels. Jael         the Hellfire.  Two score of missiles
+
+charged towards the closest target, a 75-ton    corkscrewed harmlessly past as the overeager
+
+War Dog. The squat `Mech held its ground        pilot of an enemy Longbow fired before
+
+and loosed its impressive array of weaponry.    obtaining a missile lock.
+
+A nickel-ferrous Gauss slug screamed by, the    Fighting his heat-idled targeting
+
+hypersonic round passing within meters of       system, while continually cursing his `Mech,
+
+Jael's cockpit. Crimson fire spat from the      Jael zeroed in on the Barghest, and ordered his
+
+War Dog's medium pulse lasers, liquefying       star forward. Like hyenas they savaged the
+
+armor on the Hellfire's left leg and arm, as    disorganized PCMS forces. Thunderous fire
+
+errant mega joules from its large pulse laser   belched from twin ultra AC/20's on
+
+vaporized scrub brush.                          Mechwarrior Danielle's Hunchback IIC
+
+                                                annihilating the chest of an enemy Rakshasa.
+
+                        Issue 67-01 - Summer 3067 - Page - 15 -
+
+
+The profane freebirth attempt to duplicate a    shotgun-like storm of bullets, from the
+
+Timber Wolf vanished in brilliant flash as its  Barghest, clattered against the Hellfire's armor,
+fusion reactor exploded. Radiant courses of
+energy from a Jade Falcon Hellhound             blasting away its protection. An amber light
+
+stabbed into a PCMS Night Hawk,                 denoted the loss of a heat sink. Jael hardly
+evaporating armor on its legs.
+                                                noticed. One more fusillade of laser fire
+         Shocked by the savagery of the Jade
+                                                finished the Barghest.
+Falcon assault, the PCMS offered mostly
+ineffectual return fire. The laterigrade               Alpha Trinary's Battle and Talon stars,
+`Mechs split; half held their ground with the
+                                                facing nearly even numbers, annihilated their
+besieged command company. Five Jade
+Falcon `Mechs drove into their midst, as one    opponents with deadly efficiency; only one
+quarter their number tried to withdraw. A
+                                                `Mech escaped the enfilade. Their opponents
+nimble Blitzkrieg was the next casualty as
+cobalt bolts ruined its left leg. Two more      crushed, Battle and Talon stars reunited with
+enemy `Mechs fell as the command star
+                                                Jael's star. The rejoined trinary had lost only
+successfully split the PCMS defenders.
+         Ardent light from Jael's heavy large   four `Mechs, one of those a freak shot
+
+laser stripped armor from the left foreleg of   decapitating the Hunchback IIC and killing
+
+the damaged Barghest, while he bracketed it     Mechwarrior Danielle instantly. The surviving
+with LRM fire. With lethal precision he
+picked apart the floundering `Mech. A           PCMS forces, barely a company and a half still
+
+                                                functional, outnumbered Alpha Trinary two to
+
+                                                one. They fought courageously, purchasing
+
+                                                time for their compatriots escape with their
+
+                                                lives. For Jael the outcome was inevitable.
+
+                                                He     was           a     Jade              Falcon.
+
+*  *  *  *  *                              *        *         *      *  *        *           *
+
+In early 3064 Jade Falcon Mechwarriors from the Gyrfalcon Eyrie Cluster, capitalizing
+
+on the chaos of the FedCom Civil War, and coinciding with a massive Jade Falcon incursion
+
+into Lyran Alliance space, assaulted the 2nd Donegal Guards and PCMS Training Battalion on
+
+Pandora. The raid, designed to blood their newest batch of Mechwarriors, did not target any
+
+military facilities on Pandora. Instead the Falcons split the cluster into trinaries and grounded
+
+at three different locations, engaging two separate battalion size units of the 2nd Donegal and
+
+mistakenly engaging the Pandora College of Military Science Training Battalion.
+
+Trained against simulated clan units using traditional clan tactics, the PCMS training
+
+battalion was grossly unprepared for the unorthodox approach used by Alpha Trinary.
+
+Expecting to close range on their terms, they reacted slowly to the Jade Falcon charge, and,
+
+once split, collapsed. Cadets Detleff Klein, and Will Sarenburg both posthumously received
+
+the Alliance Star for organizing the controlled withdraw that saved the lives of half the unit.
+
+Post-battle analysis led to significant refinements in the PCMS anti-clan training doctrine.
+                                                                                         nd
+Though only the PCMS training  battalion            suffered  heavy  casualties  (the        Donegal
+                                                                                       2
+
+casualties were only twelve percent) the Jade Falcons deemed the raid a staggering success,
+
+erasing the stigma of previous failure on Pandora.
+
+Star Captain Jael established himself as a brilliant tactician and adept Mechwarrior,
+
+killing three `Mechs, and disabling two, including Star Colonel Peter Helmer's Warhawk,
+
+during a Trial of Grievance at their LZ. His accomplishments earned him a position in
+
+Gyrfalcon Eyrie Cluster's command binary.
+
+         Issue 67-01 - Summer 3067 - Page - 16 -
+
+
+Simulator Tech: Terrain
+
+One man's trash is another man's Urban Combat Zone
+
+       By Robin "Havoc" Brush
+               (Commando #014)
+
+         Need a city for urban warfare? One that looks
+
+cool, doesn't cost much, and is easy to make? If so,
+look no further than your own trash can! That's right,
+
+everyday household garbage is some of the best urban
+terrain building materials you will ever find.
+
+         You see, whenever you buy any          anymore, it looked like small buildings and a
+consumable products, part of the price you
+are paying is for the packaging of those        small industrial plant. After that fateful day,
+                                                trash never looked the same.
+products. From the outer cardboard box to
+the vacuum-formed plastic or Styrofoam
+inner protection, packaging materials are
+
+specifically designed to protect whatever
+product came inside. It's those interestingly
+shaped pieces of Styrofoam or formed plastic
+
+that are a relative gold mine for Battletech
+urban terrain builders.
+
+         My first encounter with this idea was
+
+when my wife came home from our last
+child's baby shower. One of the things she
+received was sort of a baby's utility kit;
+
+complete with snot suckers, measuring
+spoons, thermometers etc. Each thing had
+its own place in a vacuum-formed piece of
+
+blue plastic...
+
+and when the items were removed and the                  Once you find an interesting piece of
+plastic was inadvertently turned upside
+down...well suddenly it didn't look like trash  packaging such as this Fritos chip and dip
+                                                combo tray, spray-paint it primer gray...
+
+Issue 67-01 - Summer 3067 - Page - 17 -
+
+
+then hand paint windows and doors with flat            � 1/2-Gallon Milk Cartons for
+black when the primer is dry. Then, you can                 Skyscrapers
+add flocking for the finishing touches.
+                                                       � Plastic produce containers
+                                                            (strawberries) for medium
+
+                                                            buildings
+
+                                                       � The cut-off bottoms of plastic 20
+                                                            oz. Pepsi bottles for outposts
+
+                                                       � Pill bottles for towers or fuel
+                                                            storage tan
+
+                                                       � Fritos chip & dip containers for
+                                                            governmental buildings
+
+                                                       � Taco shell containers for scientific
+                                                            research facilities
+
+                                                       � Snow Globes for domed, futuristic
+                                                            buildings
+
+                                                       � Keebler wafer cone containers for
+                                                            Quonset type hangers
+
+                                                       The list goes on, but I'm sure you've got the
+                                                   general idea. You can also use various sized
+                                                   boxes for both functional buildings and
+                                                   destroyed buildings as well. When constructing
+                                                   destroyed buildings, I like to use irregularly
+                                                   shaped cardboard wedges glued into a corner
+                                                   to depict the various floors in the collapsed
+                                                   building, and pieces of Styrofoam and balsa
+                                                   wood as rubble.
+
+         If you're in a hurry, you can just use a           Speaking of balsa wood, very cool
+                                                   bridges can be made with it by cutting out the
+big, black felt marker. But if done in a hurry,
+the windows and doors are not always               trusses with an x-acto knife and gluing them to
+perfect (as you can see in the photos), but
+
+they still produce a very usable piece of
+urban terrain.
+
+         When several of these pieces are put
+
+together, a very impressive urban
+environment can be created. You can also
+use pieces of black or gray felt, cut into
+
+strips and painted for paved roadways, and
+when they are added to your "garbage can"
+
+city, your Battletech urban combat takes on
+a whole new dimension.
+
+         The following are some examples of
+
+things I've used to create buildings:
+
+Issue 67-01 - Summer 3067 - Page - 18 -
+
+
+a flat piece. They
+
+are a lot cheaper
+than buying N-
+scale train bridges
+
+and look just as
+good.
+
+So there you have
+
+it in a nutshell.
+
+The next time you
+
+are       throwing
+
+away something,
+
+look at it closely.
+
+Is it truly trash
+
+you see, or is it
+
+possibly      an
+
+integral part of
+
+your          next
+
+scenario's urban
+
+battlefield?
+
+                     Issue 67-01 - Summer 3067 - Page - 19 -
+
+
+                                          Simulator Tech: Scenario
+
+                                          Blooding On Pandora
+
+                                                 By Joel Steverson
+
+                                          Classic BattleTech is a combat simulation game
+                                          enjoyed throughout the Inner Sphere by Mechwarriors
+                                          and civilians alike. For the enjoyment of our readers,
+                                          we present the following historical scenario.
+
+Background:                                          see combat during the Jade Falcon raid. They
+                                                     had no way of knowing that poor interpretation
+The FedCom Civil War has spread                      of intelligence data would lead Star Colonel
+                                                     Peter Helmer to believe they were elements of
+throughout the erstwhile proud nations like a        the elite 2nd Donegal Guard's Dragoon
+                                                     Battalion.
+virulent plague. Hundreds of once orderly
+                                                              As the shrill blast of sirens echoed
+worlds face unparalleled chaos as                    throughout their barracks, dozens of anxious
+                                                     MechWarriors raced to the briefing room.
+demonstrations, riots, and, in more than a
+                                                                            "I'll give it to you straight. We've
+few instances, outright rebellion threaten
+                                                                picked up a Trinary of Clanners closing fast
+Archon-Princess Katrina Steiner's rule.                         on our position.
+
+The newest generation of Jade Falcon                                       Why they've chose to come
+
+MechWarriors, born in the dishonorable                          knocking on our door is beyond me, but if I
+                                                                know you're ready to step up and answer
+shadow of the truce of Tukayyid, and                            that knock.
+
+suffering the ignominy of the trial of refusal                             We know from their batchall that
+                                                                they're part of the Gyrfalcon Eyrie Cluster.
+won by the resurrected Star League, ache to                     They're green for Clanners, but don't
+
+prove their worth.                                              underestimate them.
+                                                                           We'll make our stand at Willow
+Using the opportunity provided by the
+                                                                Hills, the terrain there is the best we can
+chaos of civil war, the Jade Falcons embark
+                                                                hope to find here, and after last week's
+on a bold mission to blood their newest                         drills I'm sure you're all familiar with it.
+
+MechWarriors. Their target: Pandora.                                       Until now, you've only fought
+                             nd
+Defended  by  the   elite        Donegal  RCT,  the             Clanners in the simulators. Today you'll put
+                           2                                    that experience to the ultimate test. Stick
+                                                                with your lancemates, remember your
+Lyran Alliance theater capital is a prime
+                                                                training, and we'll hit these Clanners so
+target for the battle hungry Jade Falcons.                      hard they'll wish they never crawled out of
+                                                                their iron wombs.
+This two-part scenario details the final battle
+                                                                           Assembly on the parade grounds in
+for the Alpha Trinary of Gyrfalcon Eyrie                        twenty minutes."
+
+Cluster's Iota Galaxy.
+
+Situation:
+PCMS Training Range, Willow Hills
+
+Pandora, Pandora Theater
+Lyran Alliance
+0912 May 23rd, 3064
+
+         The Pandora College of Military             - From PCMS Kommandant Cyrus
+Sciences Training Battalion, deployed at a           Hubbard's pre-mission briefing.
+
+remote training facility known as the Willow
+Range Proving Grounds, did not expect to
+
+                           Issue 67-01 - Summer 3067 - Page - 20 -
+
+
+Clan Honor:                                       Scenario One
+         The Jade Falcons adhere to Clan
+                                                  Game Setup:
+honor level 2 in both scenarios.                           Lay out the
+         Clan MechWarriors must strictly
+                                                  BattleTech maps
+adhere to Zellbrigen. No Jade Falcon `Mechs       as shown.
+may fire upon the same target. Once a Jade
+Falcon `Mech fires upon a particular target,               You will
+no other Jade Falcon `Mech may fire upon
+that target. The Jade Falcons must adhere         need the Rolling
+to Zellbrigen so long as the PCMS forces do       Hills #1 map from
+likewise, however should the PCMS forces          BattleTech Map
+violate the dueling rules, the battle becomes
+a free-for-all and Zellbrigen no longer           Set 3, and the
+applies.                                          Woodland map
+                                                  from BattleTech
+         Physical attacks are allowed only in
+response to physical attacks initiated by         Map Set 6.
+PCMS units, and only against the unit
+initiating the physical attack.                   Deployment:
+
+         For more on Clan honor see First                The PCMS
+Strike! pages 40-42.
+                                                  elements deploy
+Jade Falcons:
+         Apply a -4 penalty to the Jade Falcon    first  anywhere
+
+initiative roll on the first turn of scenario 1   within the first five
+only. Reduce this penalty by 1 on each
+subsequent turn. After the fifth turn in          hex rows of the
+scenario 1, and in every turn of scenario 2,
+the Jade Falcons suffer no initiative penalty.    northern edge of
+
+PCMS:                                             the    Woodland
+         Apply a -1 initiative penalty in every
+                                                  map.
+round of every scenario for the PCMS forces.
+                                                  The PCMS infantry may begin play hidden on
+Nonfunctional:
+         For purposes of this scenario, a         the field, riding in the Maxim Hover
+
+`Mech is considered nonfunctional when it         Transports, or on foot. The Demolisher II and
+loses a leg, suffers two gyro hits, or is unable
+to inflict 5 or more points of damage with        Alacorn Mark VI tanks may begin play hidden.
+weapon attacks.
+                                                  All hidden units must be placed within the
+         Vehicles are considered nonfunctional
+when they are rendered immobile, are              deployment area.
+unable to inflict 5 or more points of damage
+with weapon attacks, or have lost their crew.            Talon and Battle Stars enter anywhere
+Infantry and Battle Armor units are never
+considered nonfunctional.                         along the southern edge of the Rolling Hills #1
+
+                                                  map during turn 1.
+
+                                                  Attacker:
+                                                           Alpha Trinary Talon and Striker Stars.
+
+                                                  Talon Star
+
+                                                  Star Commander Sizzo (Piloting: 4, Gunnery: 3)
+                                                  Gallowglass WD (BV 2530)
+
+                                                  MechWarrior Jennifer (Piloting: 5, Gunnery 4)
+                                                  Glass Spider (BV 1636)
+
+                                                  MechWarrior Tristen (Piloting: 5, Gunnery: 4)
+                                                  Guillotine IIC (BV 2187)
+
+                                                  MechWarrior Arnold (Piloting: 5, Gunnery 4)
+                                                  Glass Spider (BV 1636)
+
+                                  MechWarrior Richard (Piloting: 4, Gunnery 3)
+                                  Bane (Ultra AC/10 Variant - BV 2631)
+
+Issue 67-01 - Summer 3067 - Page - 21 -
+
+
+Striker Star                                               The Jade Falcon forces may not exit the
+                                                  field until all of the PCMS units have exited the
+Star Cmdr Nesha (Piloting: 5, Gunnery: 4)         field, been destroyed, or rendered
+Incubus (BV 1422)                                 nonfunctional. If during the end phase of the
+                                                  preceding round these conditions have been
+MechWarrior Sinclair (Piloting: 4, Gunnery: 3)    met, the Jade Falcon forces may begin exiting
+Great Wyrm (BV 1424)                              the field during the current round. Hidden
+                                                  units, even if later revealed, do not count
+MechWarrior Vincent (Piloting: 5, Gunnery: 4)     towards this restriction.
+Wyvern IIC (BV 1426)
+                                                           When a unit exits the field, count down
+MechWarrior Allison (Piloting: 6, Gunnery: 5)     (full hexes only) from the northern edge of the
+Horned Owl (BV 1198)                              Woodland map to the last hex they occupied
+                                                  on the western edge before exiting the field.
+MechWarrior Zhong (Piloting: 5, Gunnery: 4)       Record this hex-row number, along with the
+Jenner IIC (BV 1024)                              round in which the unit exited the field. These
+                                                  numbers will be used in scenario 2.
+Defender:
+         The defender consists of various         Victory Conditions:
+
+elements from the PCMS Training Battalion.
+
+Mech Forces                                                The scenario ends when all the units
+                                                  from both sides have exited the field, been
+Recruit Detleff Klein (Piloting: 4, Gunnery: 3)
+BTZ-3F Blitzkrieg (BV 1365)                       destroyed, or rendered nonfunctional.
+
+Recruit Will Sarenburg (Piloting: 6, Gunnery: 5)  Victory points are awarded as follows:
+STY-3C Starslayer (BV 1100)
+
+Vehicle Forces                                    � Per enemy unit destroyed (+ its BV in
+                                                      victory points)
+Veteran Crew (Piloting: 4, Gunnery: 3)
+Demolisher II Heavy Tank (BV 1299)                � Per friendly unit lost (- its BV in victory
+                                                      points)
+Veteran Crew (Piloting: 4, Gunnery: 3)
+Alacorn Mark VI Heavy Tank (BV 1715)              � Each round beyond 7 that no Jade
+                                                      Falcon `Mechs exit the field. +1000
+Regular Crew (Piloting: 5, Gunnery: 4)                PCMS victory points
+Fulcrum Heavy Hover Tank (BV 819)
+                                                  � +1000 Jade Falcon victory points for
+Regular Crew (Piloting: 5, Gunnery: 4)                each `Mech exiting the field before
+Pegasus Lt Hvr Tank (3058 Upgrade - BV 515)           round 7.
+
+Regular Crew (Piloting: 5, Gunnery: 4)
+Maxim Hvy Hvr Tank (3058 Upgrade - BV 548)
+
+Green Crew (Piloting: 6, Gunnery: 5)
+Maxim Hvy Hvr Tank (3058 Upgrade - BV 466 )
+
+Infantry Forces
+
+Regular Platoon (Gunnery: 4)
+SRM Foot Infantry (BV 60)
+
+Regular Platoon (Gunnery: 4)
+SRM Foot Infantry (BV 60)
+
+Exiting The Field:
+         All forces must exit the field through
+
+the west edge of the Woodland map.
+
+                                    Issue 67-01 - Summer 3067 - Page - 22 -
+
+
+Scenario Two                                   MechWarrior Winston (Piloting: 6, Gunnery 5)
+                                               Vapor Eagle (AC/10 Variant) (BV 1714)
+Game Setup:
+       Lay out                                 MechWarrior Kurt (Piloting: 5, Gunnery 4)
+                                               Spirit (BV 1377)
+the BattleTech
+maps as shown.                                 Defender:
+
+You will need                                             The defender consists of various elements
+the Rolling Hills                              from the PCMS Training Battalion.
+#2 map from
+BattleTech Map                                 Mech Forces
+Set 3, and the
+Woodland map                                   Kmdt Cyrus Hubbard (Piloting: 3, Gunnery: 2)
+from BattleTech                                BGS-1T Barghest (BV 1964)
+Map Set 6.
+                                               Sergeant Kevin Murphy (Piloting: 4, Gunnery: 3)
+Deployment:                                    MDG-1A Rakshasa (BV 1765)
+      The PCMS
+                                               Recruit David Wellshire (Piloting: 5, Gunnery: 4)
+elements deploy                                WR-DG-02FC War Dog (BV 1553)
+first anywhere
+within the first                               Recruit Peter Simms (Piloting: 6, Gunnery: 5)
+five hex rows of                               LGB-7V Longbow (BV 1161)
+the northern
+edge of the                                    Recruit Rachael Evans (Piloting: 6, Gunnery: 5)
+Rolling Hills #2 map.                          NTK-2Q Night Hawk (BV 734)
+
+         The PCMS infantry may begin play      Vehicle Forces
+hidden on the field, riding in the Maxim
+Hover Transports, or on foot. The PCMS         Regular Crew (Piloting: 5, Gunnery: 4)
+Battle Armor & and any of the tanks may        Maxim Hvy Hvr Tank (3058 Upgrade - BV 548)
+begin play hidden on the field. All hidden
+units must be placed within the deployment     Green Crew (Piloting: 6, Gunnery: 5)
+area.                                          Fulcrum Heavy Hover Tank (BV 819)
+
+         Command Star enters anywhere          Infantry Forces
+along the southern edge of the Woodland
+map during turn 1.                             Regular Battle Armor Platoon (Gunnery: 4)
+                                               Fenrir Med Pulse Laser Battle Armor (BV 222)
+Attacker:
+         The attacker consists of Alpha        Regular Battle Armor Platoon (Gunnery: 4)
+                                               Fenrir Med Pulse Laser Battle Armor (BV 222)
+Trinary's Command Star.
+                                               Regular Platoon (Gunnery: 4)
+Talon Star                                     SRM Foot Infantry (BV 60)
+
+Star Captain Jael (Piloting: 3, Gunnery: 2)    Reinforcements:
+Hellfire (BV 2243)                                      PCMS and Jade Falcon forces that
+
+MechWarrior Danielle (Piloting: 4, Gunnery 3)  survived scenario 1, and exited the field, will
+Hunchback IIC (BV 1905)                        be available as reinforcements for scenario 2.
+
+MechWarrior Rebecca (Piloting: 4, Gunnery: 3)           Add 2 to the round in which they exited
+Conjurer (BV 2143)                             the field in scenario 1. The result is the round
+                                               in which that unit enters scenario 2.
+
+                                                        To determine reinforcement units' point
+                                               of entry for scenario 2, refer to the hex-row
+                                               number recorded during scenario 1. Count
+                                               down (on the eastern side) from the northern
+                                               edge of the Rolling Hills #2 map to that hex
+
+Issue 67-01 - Summer 3067 - Page - 23 -
+
+
+row. The unit must enter the field at that        exit the field     once it meets any of the following
+hex, unless prohibited by terrain or stacking,    conditions:
+in which case the unit must enter the closest                          Three Pilot Hits
+hex to the prohibited hex. In the event of a                      �    Two Engine Hits
+tie for closest hex, the controlling player may                   �    One Gyro Hit
+choose.                                                           �    Unable to do 5 or more points of
+                                                                       damage with weapon attacks.
+         Beginning on round 5 the PCMS                            �
+reinforcements enter the field anywhere
+within the seven hexes on the northwest                    A unit required to leave the field must
+edge of the Rolling Hills #2 map.                 reduce its distance from the edge (from which
+                                                  they may exit) each round, unless prohibited
+         These reinforcements enter in the
+following order:                                  from doing so by terrain or stacking limits in
+                                                  which case it must detour around the
+Round 5                                           obstruction using the quickest possible
+Sgt. Kirsten DeCamp (Piloting: 4, Gunnery: 3)
+CES-3R Caesar (BV 1775)                           method.
+                                                           A unit required to leave the field may
+Regular Crew (Piloting: 5, Gunnery: 4)
+Fulcrum Heavy Hover Tank (BV 819)                 not intentionally produce heat, and is allowed
+
+Green Battle Armor Platoon (Gunnery: 5)           physical attacks only in response to physical
+Fenrir Med Pulse Laser Battle Armor (BV 200)      attacks initiated by enemy units, and only
+                                                  against the unit initiating the physical attack.
+Round 6
+Recruit Samuel Davies (Piloting: 6, Gunnery: 5)   Victory Conditions:
+FLC-8R Falconer (BV 1603)                                  The scenario ends when all the units
+
+                                                  from both sides have exited the field, been
+                                                  destroyed, or rendered nonfunctional.
+
+Green Crew (Piloting: 6, Gunnery: 5)              Victory points are awarded as follows:
+Pegasus Lt Hvr Tank (3058 Upgrade - BV 438)
+
+Green Crew (Piloting: 6, Gunnery: 5)              � Per enemy unit destroyed (+ its BV in
+
+Pegasus Lt Hvr Tank (3058 Upgrade - BV 438)       victory points)
+
+                                                  � Per friendly unit lost (- its BV in victory
+
+Round 7                                           points)
+
+Veteran Crew (Piloting: 4, Gunnery: 3)            � Per enemy unit forced to exit the field (+ �
+
+Alacorn Mark VI Heavy Tank (BV 1715)              its BV in victory points)
+
+                                                  � Per friendly unit forced to exit the field (- �
+
+Recruit Demeter Andrus (Piloting: 6, Gunnery: 5)  its BV in victory points)
+
+AXM-1N Axman (BV 990)
+
+Recruit Wolf Gruber (Piloting: 5, Gunnery: 4)     Aftermath:
+LNX-9Q Lynx (BV 1525)
+                                                           Although the Jade Falcon raid failed to
+Veteran Battle Armor Platoon (Gunnery: 3)         inflict any significant damage upon Pandora,
+Fenrir Med Pulse Laser Battle Armor (BV 266)      they considered the raid a success as their
+
+Exiting The Field:                                new MechWarriors gained invaluable
+         PCMS forces may exit the field from      battlefield experience.
+
+the northern edge of the Rolling Hills #2                  PCMS has stepped up its anti-clan
+map.
+                                                  tactical training program, and in simulations,
+         Jade Falcon forces may exit the field    the PCMS Training Battalion has shown 37%
+from the southern edge of the Woodland            improvement.
+
+map.
+         Unless a `Mech unit is missing a leg,
+
+or a vehicle unit has been reduced to a
+
+cruise speed of 1 or less, it must attempt to
+
+                       Issue 67-01 - Summer 3067 - Page - 24 -

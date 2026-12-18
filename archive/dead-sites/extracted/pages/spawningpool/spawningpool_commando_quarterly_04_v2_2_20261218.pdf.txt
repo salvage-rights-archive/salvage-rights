@@ -1,0 +1,2354 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/Commando%20Quarterly/Commando%20Quarterly%20%234%20V2-2.pdf
+LIVE FETCH: 20261218005719 UTC
+FILE: pages/spawningpool/spawningpool_commando_quarterly_04_v2_2_20261218.pdf
+TITLE: Commando Quarterly #4 Vol 2 No 2
+
+Volume 2
+     Issue 2
+
+Summer 3068
+
+
+WizKids, LLC has sole ownership of the names,
+logo, artwork, marks, photographs, sounds, audio,
+video and/or any proprietary material used in
+connection with the game Classic BattleTech.
+WizKids, LLC has granted permission to the
+Commando Quarterly to use such names, logos,
+artwork, marks and/or any proprietary materials for
+promotional and informational purposes, but does not
+endorse, and is not affiliated with the Commando
+Quarterly in any official capacity whatsoever.
+
+
+                        Editor's Corner:
+
+                                          Mea Culpa
+
+                                   By Jason Weiser
+
+                                  Hi all,
+                                    First off I know that this issue of the CQ is buku late. For that I
+
+                                 apologize and beg your forgiveness. It's been a nutty several months for
+me, and things have been a roller coaster. So much so, that well, Mother Nature reminded me
+quite rudely that man isn't an indestructible machine.
+
+    I hope you find this issue to your liking, and worth the wait. It was an honor to put it together
+and I'll be stepping away from the Quarterly for a bit. This doesn't mean the end of the Quarterly,
+or my lack of presence from these pages. You'll be seeing me, and I will reassume the reigns
+when I feel up to it.
+
+                                        Issue 68-02 - Summer 3068 - Page - 1 -
+
+
+                       Letters To The Editor
+
+                                Every month we get thousands of e-mails from subscribers
+                       and readers alike. We've decided it's time to start printing them.
+                       Please send your comments to cqletters@cq.solarisvii.la.comnet
+
+         Dear CQ:                                CQ Staff:
+         I'm writing to thank you for your
+excellent article on small arms combat (issue    Worldbook Volume MMMLXIV
+65-04). I'd have written sooner, though stuck    Edition 141723865-A119
+behind clan lines for two years, I was doing
+well to survive. Your article on tactics and     Has been superceded by Edition 141723865-
+creative use of limited resources saved my       A120. Numerous errors have been corrected in
+life! I owe you guys big time!                   A120. We encourage you to renew your
+                                                 subscription so that you receive the most up to
+         [name withheld by request]              date information.
+
+         Glad we could be of service - Ed.       With respect to your question, at the time
+                                                 information was submitted for A119 the
+         CQ Guys:                                nobility of Pandora had just issued a
+         You rock! My subscription fee is        proclamation indicating their sorrow at the
+included with my e-mail. I've finally found a    closure of the lines.
+combat mag that tells it like it is. Your Monte
+Diablo coverage blew me away.                    That proclamation drew attention from some
+                                                 off-world venture capitalists who provided
+         Lance Corporal Johnson                  sufficient financing to keep the lines open until
+         1st Davion Guards                       they were overrun by Jade Falcon incursions.
+
+                                                 Adept Benjamin Horocco
+                                                 Worldbook Publishing Staff
+
+Welcome aboard. Look for more                    Well there you have it. Straight from
+
+spectacular coverage of major events, only the source. - Ed.
+
+here in the CQ. - Ed.
+
+                                                 When are we going to see more
+
+Your Worldbook article on Pandora                coverage on new MechWarrior gear? (Like
+
+(issue 67-01) incorrectly states that the        issue 62-02) You gentlemen did a superb job
+
+Pandoran Nobles closed down `Mech                covering the latest gear. I was particularly
+
+production lines. The Clans actually took over impressed by your in-depth article on the DJ3
+
+those lines and are using them to churn out Targeting System.
+
+`Mechs. What gives?
+
+                                                 Tai-Sho Hiroki Sun
+
+Captain Vincent Walters                          1st Sword Of Light
+
+SLDF IX Division
+
+                                                 You're reading it now. - Ed.
+
+Worldbook is compiled from a number
+
+of sources and is constantly undergoing
+
+revisions and updates. Each issue's
+
+Worldbook entry is based upon the latest
+
+available update.
+
+We spoke with ComStar regarding
+
+this discrepancy and received the following:
+
+                       Issue 68-02 - Summer 3068 - Page - 2 -
+
+
+                        Departments:
+
+                           Editor In Chief: Jason Weiser
+                           Layout/Art Editor: Joel Steverson
+                           Assistant Editor: Jon Wooldridge
+                           Content Editor: Scott Taylor
+
+                                              Authors
+                 Ron "ThreethreeAlphasixseven" Barter (Commando #16)
+
+                         Buster "Banshee" McCall (Commando #74)
+                          Nathaniel "Sledge" Olsen (Commando #51)
+
+                             Martin "Scum" Plut (Commando #31)
+                         Joel "Septicemia" Steverson (Commando #9)
+                      Jason "Panzerfaust150" Weiser (Commando #55)
+
+                                       Special Artistic Contributions:
+                                        Louis G. Myers Jr. (page16)
+                                       Andrew Hall (pages 18, 19, 31)
+
+Editor's Corner:..................................................................................................................................1
+Letters To The Editor .........................................................................................................................2
+Departments: ......................................................................................................................................3
+WorldBook:........................................................................................................................................4
+Tactical Analysis: B.A. ......................................................................................................................8
+There Were Two ..............................................................................................................................11
+Crafty commando: DropShip ..........................................................................................................14
+News From The Front ......................................................................................................................16
+Simulator Tech: Small Tech ...........................................................................................................20
+Simulator Tech: Small Tech ...........................................................................................................24
+Simulator Tech: Small Tech ...........................................................................................................28
+The Banshee's Lair ..........................................................................................................................30
+
+                                      Volume 2 - Issue #2
+
+  Commando Quarterly, published by the FanPro Commandos, an affiliate of Combat
+  Correspondence, principal office, 2923 Hemlock Street, 87323 Solaris City, Solaris VII,
+  Freedom Theater, Lyran Alliance. Subscriptions: 1 Year (4 issues) 5 Kroner, Outside the
+  Lyran Alliance: 12 Kroner. For subscriptions, customer service, and electronic delivery,
+  log on to ComNet and navigate to http://www.commandohq.com
+
+                                        Issue 68-02 - Summer 3068 - Page - 3 -
+
+
+                                 WorldBook:
+
+                                    By Joel Steverson
+
+                                    Worldbook is the standard stellar cartography and planetary
+
+                                 information database in the Inner Sphere. Abbreviated selections are
+
+                                 presented for the interest of our readers. Additional information,
+
+                                 including sales, and volume licensing, is available at ComStar & Word
+
+Ronel                            Of Blake installations
+
+System Catalog:                                          Escape Velocity (km/s):                 10.64 (0.95 Terra)
+
+Stellar Data:             KJIP-7-9923-1645               Rotational Period:                      26.87 Hours
+                                                         Axial Inclination:                      14.27�
+Star:
+Type:                                                    Atmosphere:                             Class 6 (Negligible
+Mass:
+Luminosity:                                                                                      Terran Type)
+Radius:
+                                                         Composition:                            74.98% Nitrogen (N2),
+System Data:
+                                 Azul                    Hydrographics:                          14.12.% Oxygen (O2),
+                                 F2 IV                                                           10.90% Other
+                                 1.52 Sol                Mean Temperature (�C):                  14% of the surface
+                                 4.14 Sol                Temperature Range (�C):                 covered by liquid H2O
+                                 1.46 Sol                                                        32.88
+
+                                                                                                 10.44 to 15.96 Polar
+
+                                                                                                 28.47 to 55.32
+
+                                                                                                 Equatorial
+
+Planetary System:                                        Planetography:
+
+         Bodies:                 5                       Radius (km):                            5995.32
+                                                         Circumference (km):                     75,301.22
+         Planetoids:             0                       Total Surface Area (km2):               393,223,530.13
+                                                         Land Surface Area (km2):                338,172,236.92
+         Asteroid Belts:         2                       Inhabited Surface Area (km2):           6,746,432.87
+                                                         Surface Topography:
+Planetary Data:                                                                                  27
+                                                                      Topographic Range (km):    5%
+Planet:                   KJIP-7-9923-1645-3                          Ocean/Sea/Lake:            9%
+                                                                      River/Basin                31%
+Common Name:                     Ronel                                Steppe/Plains/Lowlands     12%
+                                                                      Valley/Rift:               13%
+Position In System:              3                                    Rising Ground:             5%
+                                                                      Low Hills:                 8%
+Mean Orbital Radius:             2.04 AU                              High Hills:                6%
+                                                                      Low Mountains (> 2000 m):  11%
+Orbital Inclination:             8.29%                                High Mountains(< 2000 m):  7%
+                                                         Arable Land:
+Orbital Eccentricity:            0.398
+
+         Perihelion:             1.8410 AU
+
+         Aphelion:               2.2390 AU
+
+Period:                          1064.23 Standard Days
+Mass (1024kg):                   5.7909 (0.97 Terra)
+
+Equatorial Diameter (km):        11,990.64 (0.94 Terra)
+Mean Planetary Density (kg/m3):  5,073.80 (0.92 Terra)
+Mean Surface Gravity (m/s2):     9.60 (0.98 G)
+
+                                 Issue 68-02 - Summer 3068 - Page - 4 -
+
+
+Satellite Data:                        Apollo (Moon)             `Mech Forces:              2 Companies (Militia)
+                                       Scythe (Rings)            Armor Forces:              2 Battalions (Militia)
+                                                                 Infantry Forces:           6 Regiments (Militia)
+
+                                                                 Training Facilities:       None
+
+                                                                 Courses Taught:            N/A
+
+ComStar Data:                                                    People:
+
+ComStar Facility Class:                B
+
+ComStar Representative:                Precentor Phillip Forres  Population:                798,434,287
+Com Guard Units On Site:               Classified                Population Density (km2):  118.34
+
+                                                                 Urbanization:              93.41%
+
+Economy:                               Minerals                  Ethnic Groups:             European (42.76%)
+                                       Petroleum                 Religion:                  African (26.43%)
+Natural Resources:                     Petroleum products                                   Others (30.81%)
+Processed/Manufactured Goods:          Consumer products                                    Judeo-Christian
+                                       Metal alloys                                         (50.24%)
+Labor Force:                           Mining equipment                                     One Star Faith
+                                       Argiculture (7%)                                     (15.76%)
+                                       Service (38%)                                        Unfinished Book
+                                       Industrial (45%)                                     (14.88%)
+                                       Education (2%)                                       Buddhism (8.05%)
+                                                                                            Others (11.07%)
+
+                                       Others (8%)               Transportation:
+
+Education:                             68.86%                    Recharging Station:        Nadir
+                                       54.67%                    Distance To Jump Point:    13.17 AU
+Literacy Rate:                         8.29%                     Travel Time:               19 Standard Days
+Primary School Enrollment:             2.04%                     Chief Ports:               5 (1 Military)
+Secondary School Enrollment:           0.38%                     Off Planet Facilities:
+Tertiary School Enrollment:                                                                 1 (space station)
+Science/Technical Graduates:                                                  Orbital:      1 (Recharging Station)
+                                                                              Deep Space:
+
+Finance:                                                         Merchant Fleet:
+
+                                                                 JumpShips:                 3
+
+Currency:                              Corscrit (0.83 Cb)        DropShips:                 14
+
+Per Capita Income:                     23,633.75 Cb              Shuttles:                  58
+
+Gross Domestic Product:                18.87 Trillion Cb
+
+Military Industries:                   None                      Climate:
+Imports:                               Agricultural products              The desert world of Ronel was
+                                       Heavy equipment
+
+           Principal Sources (< 10%):  Mallory's World (42%)     identified for terraforming early in the age of
+           Mean Tariff:                Rio (13%)                 expansion. Its mineral-rich soil made it an
+                                       19.54%
+
+           Percent Tariff Exempt:      17%                       ideal candidate for colonization, though other
+           Exports:                    Mineral products          more desirable systems would eventually get
+                                       Various Raw Materials
+
+           Principal Markets (< 10%):  Petroleum products        that attention.
+                                       Addicks (24%)                      Weather on Ronel remains constant:
+                                       Ozawa (18%)
+
+           Growth In Export Amount:    Schedar (17%)             dry and hot, with average daily temperatures
+                                       Galatia III (13%)         in the low thirties. The minimal amounts of
+                                       0.26%
+
+           Growth In Market Share:     -5.67%                    water prove insufficient to form precipitation,
+
+Government:                            Federated Suns            though cirrus clouds abound.
+                                                                          Strong winds, often gusting upwards of
+Allegiance:
+
+Government Type:                       Elected Monarchy          100 kph, batter the planet with sandstorms,
+Principal Official:                    Baron Samson Dunn         making travel by conventional aircraft virtually
+
+Health:                                                          impossible, and travel in hovercraft extremely
+
+Life Expectancy At Birth:              59.4 Years                dangerous.
+Birth Rate:                            7.8%
+
+Mortality Rate:                        12.5%
+
+Population Growth Rate:                -4.7%                     Ecology:
+
+Military Data:                         0.1 % GDP                          Ronel's tenuous ecosystem was
+                                                                 shattered during the First Succession War
+Defense Spending:
+
+Military Manpower Potential:           105,927,613 (4.3%)        when Chancellor Liao authorized the use of
+AeroSpace Forces:                      0                         chemical weapons. Nearly three hundred
+
+             Orbital:
+
+           Deep Space:                 1 Olympus Station         years later, the remnants of chemical waste
+           Warships:                   0                         remain.
+           JumpShips:                  2
+
+             DropShips:                8                                  Of the many species of plant that
+             Aerospace Fighters:       12 (Militia)              thrived in the harsh desert, only a handful
+Ground Forces:
+
+                                       Issue 68-02 - Summer 3068 - Page - 5 -
+
+
+survived the chemical disaster, those that did impassible, making intercity transit extremely
+
+remain highly acidic and inedible. The Liao difficult.
+
+attack devastated species of genetically         The northern continent of Oxo and
+
+engineered camels and other animals southern continent of Xox are virtual mirror
+
+introduced by miners, destroying any chance images of each other, separated only by
+
+of further development.                          several small seas clustered about the equator.
+
+         Aside from a few species of cactus-like These mineral saturated waters are unfit for
+
+flora, Ronel is a dead world. Its mineral-rich consumption, requiring desalination, and other
+
+seas are too concentrated to support life. significant treatments to remove the Liao
+
+Fossilized remains suggest that several million chemicals.
+
+years ago various species of aquatic vegetation
+
+thrived on Ronel.                                History:
+
+                                                 Ronel was never formally colonized
+
+Sociology:                                       during the days of the Terran Hegemony.
+
+         Ronel is the proverbial black sheep in Numerous mining companies effectively
+
+the Federated Commonwealth family. Perhaps stranded thousands of employees on planet by
+
+no other planet suffers from such excess of employing company store strategies.
+
+avarice and corruption.                          Employees were enticed on-world by
+
+         Primarily Ronel is a mining facility; promises of pay at nearly twice the going rate
+
+jointly "owned" by eight corporations. It is a for mining work. Essential consumer goods
+
+major provider of raw materials used in the were only available through the mining
+
+manufacture of military-grade armor in the companies, who naturally charged several
+
+Federated Commonwealth.                          times the going rates. Employees were
+
+         Many other planets provide similar "loaned" money to buy necessities, which they
+
+resources, and as on those planets, people in had to repay by putting in more hours in the
+positions of power are wont to abuse their mines. By the mid 25th century, Ronel had a
+
+station. It is, however, in its secondary source reputation as one of the worst company store
+
+of income that the vast majority of corruption planets in the Hegemony.
+
+exists.                                          The local government was of little
+
+         Run by the corporate-owned planetary assistance to the embattled workers. Rare
+
+government, Ronel's prison system provides a even in the days of the Hegemony, Ronel's
+
+population of over two million inmates solely government consists of elected officials, rather
+
+to operate the mines.                            than appointed personages, although that is
+
+         A system of zero-tolerance policies has where the illusion of democracy ends.
+
+made most crimes on Ronel punishable by 90- Elections occur every five years on Ronel,
+
+day minimum sentences to the mines. Even though they are always fixed. Through skillful
+
+minor traffic infractions carry the possibility of manipulation of the local ordinances only
+
+mining sentences, though with the appropriate preferred shareholders in the mining
+
+bribes, these sentences are usually avoided.     companies are allowed to vote on elections,
+
+                                                 thus ensuring their candidate an easy victory.
+
+Topography:                                      With the coming of the Star League
+
+         Ronel's core has been cooling steadily little changed on Ronel. The mines continued
+
+for several hundred million years. Once          to churn out raw materials, as more and more
+
+boasting a highly active volcanic system, the workers found themselves in a catch 22. The
+
+planet is, vis-�-vis galactic time, is fast on its reunification war was especially profitable for
+
+way to becoming a cold rock.                     Ronel, as the Star League Defense Force had
+
+         A withering testament to ancient        considerable demands for raw materials.
+
+geologic activity, a small number of mountain    Ronel was fast on its way to becoming
+
+ranges dot the two principal landmasses.         a mining-czar's paradise, until the onset of The
+
+Polished by years of relentless sandstorms,      First Succession War. The Capellan
+
+most mountain ranges are completely              Confederation, frustrated at being unable to
+
+                         Issue 68-02 - Summer 3068 - Page - 6 -
+
+
+wrest control of the valuable world away from                 Corruption runs rampant as the mining
+the Hegemony remnants, and weary from                conglomeration exerts near-total control over
+engagements with the Draconis Combine,               the population. A sizable quasi-police force
+resorted to chemical warfare. In a single            drawn from the planetary militia keeps
+stroke, ninety-five percent of the population        constant watch on the population. Although
+died. Those that survived made their way off         the PSF (Planetary Security Force) is equipped
+world using any method available.                    with out-dated surplus weaponry and `Mechs,
+                                                     they are still adequately outfitted to deal with
+         Nearly three hundred years would pass       any civil unrest.
+before Ronel saw human civilization. In the
+closing days of the Third Succession War,            Notable Settlements:
+scientists from the resource-strapped House
+Liao determined that the remaining traces of         Lenor:
+chemical agents, while certain to have
+detrimental long term effects, posed no                      The planetary capital is currently
+immediate threat to human life.
+                                                     undergoing massive construction work, on a
+         In a move designed to quickly double
+production of armor and other refined metals,        new atmosphere dome. Estimates place
+the Confederation established its largest
+penitentiary facility on Ronel. Then Chancellor      completion sometime in the early 3070's. The
+Maximallian Liao emptied the Confederation
+prisons of the dregs and put them to work            new dome will allow the wealthy elite of Ronel
+reopening the mines. The promise for inmates
+was parole after ten years in the mines. For         to live without dependency upon filter masks.
+many lifers the deal was too good to pass up.
+                                                             The project, funded inadvertently by
+         When virulent strains of Crohn's
+Disease started appearing in miners, the             the Federated Commonwealth, is a black mark
+Confederation officially wrote it off as
+coincidence, though the truth of the matter          on what was intended as an urban renewal
+was well known in the inner circle.
+                                                     project.  Taking funds intended for
+         At the onset of the Fourth Succession
+War, when mercenary forces from the                  gentrification the conglomerate-controlled
+Federated Suns liberated Ronel, Hanse Davion
+commissioned research that by 3030 directly          government instead condemned the outlying
+linked trace remains of chemical agents to the
+outbreak of the disease.                             suburbs and, with healthy contributions from
+
+         Sweeping reforms quickly passed, as         the mining companies themselves, began
+the mining conglomeration approved funds for
+medical supplies. As a result, all of the            construction of the dome.
+planet's population receives daily medical
+supplements to stave off its effects.                        The near constant state of war in the
+
+         Even with the use of filter masks long      Inner Sphere, and the ensuing demand for raw
+term exposure to Ronel's atmosphere is still
+thought to cause severe health problems.             materials, has persuaded off-world officials to
+
+Present Day:                                         feign ignorance and indifference.
+         Ronel is still a prison planet, though all
+                                                     Pit City:
+Capellan prisoners had their sentences                        Pit City is the largest mining complex
+commuted when the Federated Suns liberated
+Ronel. With no place to go, many remain              on Ronel. Mineshafts covering hundreds of
+working in the mines.                                kilometers radiate like misshapen wheel
+                                                     spokes. Just over two million people make
+                                                     their homes in Pit City; the majority of them
+                                                     paroled, or work release convicts.
+
+                                                              Although half of the PSF forces are
+                                                     permanently stationed in Pit City, an organized
+                                                     criminal element runs rampant. It is rumored
+                                                     that the PSF forces are on the payroll for
+                                                     multiple different criminal groups.
+
+                                                     Classic BattleTech Simulator Notes
+                                                         � None
+
+Issue 68-02 - Summer 3068 - Page - 7 -
+
+
+                        Tactical Analysis: B.A.
+
+                                          Battle Armored Infantry
+
+                                   By Ron Barter
+
+                                          Infantry have been around since man first started fighting
+                                 wars, often referred on the modern battlefield as P.B.I.'s ( Poor
+                                 Bloody Infantry ), a Infantry trooper cannot carry any significant
+weapons that can harm a BattleMech alone, in groups they can inflict some damage,
+comparable to a mosquito biting your arm, but the fact remains they are slow, and cannot carry
+enough protection to withstand a `Mechs retaliatory response. But they are cheap, and easy to
+train. The concept of P.B.I.'s dramatically changed in 3049 with the Introduction of the Clan
+Elemental Trooper. Here was a 1-ton armored suit worn by a single soldier, armed with 2 `Mech
+Class Weapon systems, and enough armor to withstand a direct hit from a Standard PPC!!!
+
+         When first encountered by Inner Sphere  myomer musculature system and a self-
+units, most MechWarriors and other soldiers      contained environmental suit, each trooper in a
+thought they were some form of alien lifeform,   battle armor suit has speed equal to some
+operating in groups of 5, they showed no fear    assault `Mechs, weapons equal to the lightest
+in attacking `Mechs, and even proved capable     of BattleMech classes, and if fitted with Jump
+of taking down a `Mech. These were no            jets additional maneuverability. Furthermore,
+mosquito's, but a new viable threat to a         the clans designed their Omni `Mech designs
+BattleMech, and once again returning the role    to allow the carriage of a entire point (5
+of a Infantryman to a respectable role on the    Troopers) into battle decreasing there
+modern Battlefield.                              deployment time. A single Trooper may irritate
+                                                 a MechWarrior not as a mosquito but more
+         On Terra, in the 20th Century, an       like a Wasp or Bee, a group of 4 or 5 of these
+author by the name of Heinlein wrote of          soldiers and a MechWarrior has no choice but
+advanced Infantry troopers wearing               to regard this as a highly credible threat. Like
+exoskeleton armored suits, that fought the       normal infantry, they are scattered on the
+future wars of his novels, he called them        ground and slightly harder to hit than a `Mech
+"Starship Troopers", the Battle Armored          or vehicle, but unlike infantry it takes more
+Trooper is the embodiment of this concept.       than a machine gun to kill a single trooper, in
+Using `Mech grade armor and weapons, with a
+
+Clan Elemental                                 Slyph                                        Achileus:
+The first battle suit seen in action, 1 `Mech  A clan Cloud Cobra design, it features       Free Worlds League contribution, a
+class Primary Weapon (Usually a Small          extended flight capabilities a micro -pulse  scout/infiltration design with advanced
+Laser, but Machine Guns and Flamers            laser and a Bomb rack. An excellent          sensor baffling technology that can
+have also been seen), 1 Detachable Short       portable Close Air Support unit, that has    deceive Beagle and Clan Active Probes, it
+Range Missile (SRM) Launcher with 4            excellent scouting capabilities.             mounts 60% of the armor protection of a
+missiles, a Secondary Anti-personnel                                                        Elemental, has full jump capability of 90
+weapon, and a powerful tri-claw hand for                                                    metres, and mounts a single `Mech grade
+ripping holes in armor.                                                                     weapon and a anti-personnel weapon, but
+                                                                                            no SRM launcher. Instead of a claw hand
+                                                                                            on the left, there are 2 fully functional
+                                                                                            manipulation hands allowing this suit to
+                                                                                            manipulate and carry items.
+
+Issue 68-02 - Summer 3068 - Page - 8 -
+
+
+                                  Fa Shith             Infiltrator MK II                             Kage
+                                  This Capellan        More commonly referred to as the Puma, it     A DCMS infiltration design, and rumored
+                                  design is unique     is a definite improvement over its            to be a favorite among DEST personnel. A
+                                  in that in features  predecessor the Mk I ( aka. The Waddle ),     Partial Wing system increases the jump
+                                  a new role for a     unlike the Mk I , the Puma is fully jump      profile to 120 metres, and sensor baffling
+                                  Battle Armored       capable, better armor ( 60% of a              technology that works at medium and long
+                                  trooper, the role    Elementals Protection ), and yet retains      ranges. Mounting a single `Mech class
+                                  of a Sapper.         the sensor Baffling technology of the Mk I .  weapon with 50% of a Elementals Armor
+                                  Equipped with        No SRM Launcher is carried, 1 Anti-           protection. The team leader may carry a
+                                  Jump Jets, has       personnel weapon and a Gauss rifle with       TAG Spotting laser in place of a weapon.
+                                  70% of a             the same range profile as a Medium Laser      This suit features 2 fully functional Hands,
+                                  Elementals           is carried.                                   and it is reported that many Kage troopers
+                                  armor protection,                                                  often carry a Vibro-Katanna as a more
+                                  and can mount a                                                    silent weapon that is more suited for
+                              single `Mech class                                                     infiltration and intimidation.
+weapon or a light Designation TAG unit, a
+Anti-personnel weapon is also carried. The
+Fa Shith can also deploy a scatterable
+minefield capable of damaging a `Mech or
+vehicle, and can also function as a
+minesweeper. The Fa Shith also mounts
+magnetic grapplers so that it can not only
+ride on omni `Mechs but any type of `Mech
+or vehicle.
+
+fact a Locust would be hard pressed to destroy Infiltrator and the Sloth, both lacking the
+
+3 armored suits in a single engagement.                        armor protection of a Elemental suit, could not
+
+After the initial introductory shock of jump, and lacked the SRM Launcher. But they
+
+these new warriors, the Inner Sphere Militaries were excellent conceptual designs for future
+
+responded in an almost hysterical way. New suit designs. The Infiltrator introduced sensor-
+
+classes of BattleMech were developed to baffling technology that made the suit harder
+
+counter this threat, from the Federated to detect, the sloth was a quadruped design
+
+Commonwealth's Battlehawk and Fireball that featured 2 small lasers and a magnetic
+
+designs, to the Capellan Confederations' Snake mine launcher as weapons. The first successful
+
+class BattleMech. But more importantly, they applications of Inner Sphere Battle Armor, was
+
+began to develop their own versions of this not by a Great House, but by a Mercenary unit:
+
+incredible piece of technology. The initial The Gray Death Legion.
+
+designs were not very satisfactory, the                        Using knowledge from the famous Gray
+
+                                                               Death Memory Core and some recovered
+
+                                                               Lostech Star League Nighthawk Battle Suits,
+
+                                                               the Legion created 2 classes of Suit, the faster
+
+                                                               Scout and the Standard suit.
+
+                                                               As time and experienced against the
+
+                                                               Clans increased, and Elemental suits fell intact
+
+                                                               into Inner Sphere Hands, more capable suits
+
+                                                               began to appear in service. For the most part
+
+                                                               they are still not as capable as Clan Battle
+
+                                                               Armor in either armor protective capabilities or
+
+                                                               weapons load out. But the Clans only really
+
+                                                               developed the Battle Armor Suit for Infantry
+
+Kanazuchi                                                      support for their `Mech forces; the Inner
+Also a DCMS design, this suit is more like a small Clan        Sphere has devised a new role for which the
+Proto'Mech than an actual Battle Armor suit. Mounting a        Battle Armor trooper is uniquely suited for:
+tremendous amount of protection, it is capable of              Infiltration.
+withstanding a direct hit from a Clan ER PPC and it can also
+inflict a tremendous amount of damage in the form of a                  Fitted with advanced sensor baffling
+Medium Laser, 2 Single Shot SRM-2 Launchers, and 2 Anti-       technologies, and/or winglets for extended
+personnel Weapons. While very fearsome, this suit's mobility   flight capacity, some of the Inner Sphere suits
+is the same as standard foot infantry reducing its usefulness  are very hard to detect making them suitable
+to defensive positions or urban combat only.
+
+Issue 68-02 - Summer 3068 - Page - 9 -
+
+
+for scouting, infiltration, and target          than the Elemental, indicating that the race for
+designation. Roles that probably go against     the ultimate Armored Infantrymen is far from
+Clan Honor stigmas, fortunately the militaries  over, in fact its just beginning. The "StarShip
+of the Inner Sphere do not suffer that fatal    Trooper" is here today, whether they will
+character flaw.                                 eventually replace all other forms of infantry is
+                                                doubtful, but they have carved a nice little
+         And although battle armor has `Mech    niche in the annals of history and in the tactics
+grade armor, they are not invulnerable to       of warfare to come.
+unarmored infantry either; the joints of the
+suits have very thin armor, making them             Fenrir (Below)
+susceptible to magnetic shaped charges or           Similar to the Kanazuchi in design philosophy, the Fenrir is
+crew served weapons. A Sniper with a heavy          not a true battle armor suit but a very small weapons
+Zeus rifle, and pardon the pun but " Nerves of      platform. The trooper does not wear the suit but operates the
+Steel" can also aim for the faceplate of the        unit from a small cockpit. Unable to jump, the Fenrir is
+suit.                                               capable of speeds up to 40 Kph. Having only 50% of an
+                                                    Elementals armor protection, the design is unique in that it
+         The clans have also begun to create        features a weapons turret that is a omni configurable design;
+new suits of Battle Armor, more specialized         Current configurations include a Single `Mech Class Medium
+                                                    Pulse Laser, or 3 Small lasers, or 2 Small Pulse Lasers, or 3
+                                                    Machine Guns, a more fearsome configuration mounts a
+                                                    SRM-4 Launcher with a grand total of 16 missiles
+
+Issue 68-02 - Summer 3068 - Page - 10 -
+
+
+                           There Were Two
+
+                                          By Jason Weiser
+
+11 October, 3029
+Nopah
+Capellan March
+Federated Suns
+An LZ 4 km north of Arlingham Township
+
+       Force Commander Liu Quien-Hoa              loyalist, and new to the Recon. He was eager
+
+checked his wrist-mounted altimeter for what      as hell, a little too eager, which didn't mix well
+
+seemed like the thousandth time.                  with his post of being the unit demo specialist,
+
+       < Ah good, the drop goes flawlessly. >     but he was replacing a man lost on Liao, and
+
+Liu suppressed a smile, the life of a drop recon  the Mask "advisor" back at Company raved
+
+trooper was a fleeting                                              about his political
+
+one, and a bad day                                                  reliablilty.
+
+could occur quite                                                                 Farmingham
+
+quickly. One small                                                  was the exact
+
+factor was all it took in                                           opposite; he was an
+
+this business. In that,                                             experienced RTO and
+
+Liu liked his job, there                                            had managed to get
+
+was          something                                              them out of more than
+
+seductive about the                                                 one problem over the
+
+dance on the razor's                                                years. He was also
+
+edge.                                                               carrying the unit radio
+
+       He thumbed his                                               and the SOI, security
+
+mike twice and the                                                  back at base being so
+
+drop recon team, 10                                                 fanatical     about
+
+men strong, began to                                                Operation "Riposite"
+
+make some distance                                                  that the SOI's for this
+
+from each other. They                                               drop were committed
+
+had clustered up, but                                               to memory ONLY to
+
+in order to avoid a                                                 the RTO. Liu had
+
+jump accident due to                                                known what a
+
+the shrouds tangling,                                               disaster      that
+
+they put some distance                                              portended, but he
+
+between each other before pulling their           couldn't argue with the Mask "advisor" As for
+
+ripcords.                                         looks, his bookish, almost emaciated nature,
+
+       Liu yanked his ripcord and the shock       coupled with shockingly blond hair and large
+
+sent him racing upwards tens of feet into the     blue eyes demonstrated the Russian heritage
+
+air. He counted chutes < Oh drek, two chutes      he had brought from Menke. He had had a
+
+are missing..don't let it be Farmingham or        hard time in the Drop Recon, mainly because
+
+Renoylds. >                                       he would remain a Lance Corporal, due to an
+
+       Reynolds was a tall, lanky man from        anti-Maximillian group his parents had
+
+Grand Base, he was a fanatical Capellan           belonged to. He too had almost been
+
+                           Issue 68-02 - Summer 3068 - Page - 11 -
+
+
+consigned to Brazen Heart, but Liu, in a rare  "Ralwins here, I am with Mai, she's
+
+fit of bucking the system, managed to preserve dead boss, bounced off the damn rocks and hit
+
+this fine operator. It had gotten Liu in trouble a tree head first. Her neck is broken. As for the
+
+for protecting the "Roundeye".                 radio gear, it's totaled." Rawlins was the
+
+      Then there was the ever-present spotter for Milford, and where Milford was Ice,
+
+possibility of a Mask operative on the team. Rawlins was fire. He was an eager fellow, all
+
+They loved to assume command at the worst of 19 and looking forward to each drop. As for
+
+possible moments, having more political Mai, Mai Xiang-Lou was the image of a
+
+reliability than good sense going for them. All Chinese porcelain doll, and the darling of the
+
+in all, it was already shaping up to be a drekky team. She was the backup RTO, and if she
+
+day.                                           was down too, and her radio smashed, then
+
+      Liu saw the ground begin to rush up to the team was out of communication.
+
+greet him. Liu was always a bit of a type to   < Drekking Mask and their secrets,
+
+anticipate the landing, and as such, looked at we're the ones hanging in the breeze, not
+
+the ground. It was for this reason; Liu always their precious Death Commando fanatics! >
+
+hit the ground hard.                           Liu fumed.
+
+      THUMPF! Liu hit the ground like a        "Ramirez here, I found Farmingham
+
+sack of potatoes, his textbook PLF being and Renoylds, what's left. Their chutes
+
+undone by the shock of his landing. What tangled. I am ok boss." Ramirez was the other
+
+made matters worse was that unbeknownst to team sniper, and as such carried the other
+
+anyone on the team, they had overshot the Minolta, he was a quiet sort who went about
+
+original DZ by about 2 km, and had landed in his job with no real baggage, seeing his targets
+
+a rock garden. Liu was one of the luckier ones, as something more to be serviced.
+
+he only sprained his ankle.                    Liu heard nothing from Jenkins, the other
+
+      Liu cursed, and after fashioning a splint spotter, or his assistant team leader, Fong. It
+
+out of his e-tool handle, thumbed his tac radio. was worrisome, as the team had already lost 5
+
+      "Yellow Group, check in"                 of its ten members, and near as he could tell,
+
+      "Chou here" Chou was the heavy had not come down near the proposed LZ.
+
+weapons man, and was the gunner for the What was worse, as the small thumps in the
+
+Team's type 13 LMG, which was about the distance demonstrated, there were plenty of
+
+only thing they had, minus a few V-LAWs that `Mechs about, none of them Liao.
+
+could come near to threatening a `Mech.        "Lead to Group, rendezvous at Point
+
+      "Milford here" Milford was the team Kilo, activate the GOTH plan, we'll be needing
+
+sniper, and hopefully, her Minolta 9000 had it., Lead Out."
+
+survived the drop. She was a short, red-       Liu cursed, so far, his DR team had led
+
+headed woman who was a mass of muscle a charmed life, they didn't lose people, not to
+
+and rather resembled a fireplug. She was from jump accidents! And the DropShip captain
+
+Second Try, a world in the path of the Davion who had been driving the Gazelle had worked
+
+advance, and she took a relish in shooting with them before. What in the nine hells was
+
+Davion officers.                               going on?
+
+      "Jurgens here" Jurgens was one of the
+
+team scouts, and a registered hunter from                  Several Hours Later:
+
+Styk. A large, hulking man with a shock of
+
+black hair and cold, grey eyes, he moved with  Liu made his way to the edge of the
+
+a measure of stealth that belied his size.     clearing that signified Point Kilo. It had been a
+
+      "Toombkins here, boss, I broke my painful two and a half hour march, made
+
+frakin' arm". Toombkins was one of the other worse by the need to stay tactical and stay off
+
+scouts, and he was the team joker, although, the trails and roads, which was hell on his
+
+from the gritted teeth evident in his response, ankle. He paused and settled into a half-
+
+one didn't have to realize he wasn't in a crouch; kneeling was just too much to ask of
+
+humorous mood at the moment.                   his ankle. He reached into his LBE and slid
+
+                      Issue 68-02 - Summer 3068 - Page - 12 -
+
+
+down his Passive IR goggles. Liu then gave a the CCAF, instead, I am with MI-6 on
+
+two second flash of an IR strobe.                  detached duty. I think we all know what that
+
+          After what seemed like an eternity, duty entails?"
+
+several strobes answered him back. Several         "Killing my men, Fedrat?" Liu spat
+
+shapes emerged cautiously from the woodline.       " Sadly, yes" Toombkins sighed, but his
+
+They moved in pairs and threes, covering each SMG never wavered from Liu's chest.. "But
+
+other's movement as they went. Liu shuffled that's war, isn't it? I was working just as hard
+
+out to meet them.                                  for my side Liu, and I am sorry, but your little
+
+          They were all here, the ones who had counter attack can't succeed, not that it will."
+
+checked in, and as battered, and exhausted as      Liu felt a wave of rage < Damn Mask
+
+they were, they still were a sight for sore eyes. kills us, but doesn't even recognize a Davion
+
+Toombkins was still holding his arm and spy among us! >
+
+gritting his teeth...the fracture really had to    "How?" Liu gasped.
+
+hurt., but, it could wait with a splint until the  "Hmm," Toombkins smiled his empty
+
+rest of-                                           smile again "Well, the virus in the Gazelle's
+
+          It all happened fast, too fast. nav computer, and the sabotage of several
+
+Toombkins hand lept from cradling his broken parafoils was easy too, but being lucky enough
+
+arm to his weapon, the team, expecting the to take out you Mask man, Reyonlds, that was
+
+reaction to be to an outside threat, acted as a coup, not to mention the but of
+
+per the battle drill. It was their last mistake, as happenstance with Mai and that tree..but
+
+Toombkins riddled them all, saving Liu for last that's all you need to know. It's time I
+
+with a round to his knee and knocking him off contacted my people, and had them come get
+
+of his feet.                                       us. Perhaps you will be nice enough to tell us
+
+          Liu was in agony < What the hell was what we want to know about Capellan plans
+
+Toombkins playing at? >                            for Nopah without narco techniques? Those
+
+          Toombkins smiled, but this was not the are so messy."
+
+kind, caring smile Liu had known, it was the       Liu exhaled roughly with a painful sigh
+
+smile of an empty predator who was toying < The Capellan Confederation, especially in
+
+with his prey.                                     the Tikinov Commonality, has an old saying,
+
+          "Good evening, Force Commander Liu, there are always two. I should have
+
+I might as well introduce myself, I really am remembered that. >
+
+Leftenant Reginald Toombkins, but I am not of
+
+                         Issue 68-02 - Summer 3068 - Page - 13 -
+
+
+                        Crafty commando: DropShip
+
+                                          How to make a carrying case for under $10.
+
+                                   By: Martin Plut
+
+                                          As a FanPro Commando, though it was time to have a proper
+                                 carrying case, having to run demo Classic BattleTech events at three
+                                 different conventions this spring. Previously, I had a decent mini
+carrying case for up to 30 minis but I also had to carry a backpack or a box for all the other
+stationary, record sheets, books etc. I wanted a big carrying box that could transport all my
+Classic BattleTech materials that I have to travel with.
+
+The materials required are simple and as follows:
+1) Cheap generic plastic toolbox. The one sourced
+
+        was a 21" wide plastic toolbox purchased for
+        $7.88 (on special) at a local hardware store (or
+        Walmart special).
+2) Foam pipe Insulation (1.5" OD x 0.75 ID) slit
+        along one side. Very inexpensive foam protectors
+        for your minis. Costs $0.59 for a 6 ft. (6ft good
+        for 24 minis)
+3) Avery sticker paper - 3 sheets, 8.5" x 11".
+        $0.12 each = $0.36. The sticker paper is to
+        make your own stickers but any gaming stickers
+        can be used although not necessary.
+        Total cost = 7.88+0.59+0.36=8.83***
+
+             ***Taxes not included. Note that these values are in Canadian
+             dollars and would actually be $5.88 USD.
+
+Preparation instructions:
+1) Cut the tubular foam into lengths that are slightly
+
+       longer than the spaces they are to fit into. This is
+       so that they fit snug into position and never shift around.
+2) Install your minis as shown by wrapping the foam around the mini. Keep fragile limbs in
+       the open section. This works best when minis have proper hex bases. Not suitable for
+       fragile or oversized minis. To protect vehicles without bases, foam with a smaller inner
+       diameter is suggested.
+3) Several lengths placed snug side by side will provide a safe storage area. DO NOT LEAVE
+       MINIS LOOSE IN CASE WITH OR WITHOUT FOAM PROTECTION WHILE TRAVELLING.
+
+                                       Issue 68-02 - Summer 3068 - Page - 14 -
+
+
+4) Fill the inner upper tray with some of the
+       important protected minis as well as required
+       stationary & dice that are needed in the games
+       planned. These should al be items that you
+       would require on a regular basis for a game. The
+       tray could be easily removed form the case for
+       easy access during the game while the box is
+       locked and hidden from view. Hate to see
+       people "stumble" upon your case, giving all units
+       inside a good shock test.
+
+                                                      5) Fill the lower area with any of the following:
+                                                              Additional minis, rule books, maps, record
+                                                              sheets, terrain, measuring tapes & sticks and
+                                                              any other desired objects required to run a good
+                                                              game of BattleTech. If miniatures are stored in
+                                                              the lower area, ensure that they are on the
+                                                              bottom. Also with storing miniatures, ensure
+                                                              that the entire level is packed with foam to avoid
+                                                              protectors from sliding inside the box.
+
+                                                      6) Personalize your case by decorating the outer
+                                                              case with paint, artwork, decals, stickers etc.
+                                                              Don't forget to put your name somewhere.
+
+                                                      7) Now fill the case with all the materials required
+                                                              to play a good game of BattleTech and go show
+                                                              off your case.
+
+                                                      The case depicted in this document was designed to
+                                                      carry 35 minis, and all game supplies to be used at
+                                                      the following 2003 spring gaming conventions:
+                                                      Foundation, Orion and The Great Canadian Baycon
+
+                                                      Other options and for your Carrying case:
+                                               Lock it up. Having a pad lock of some sort would be a good
+                                               idea if you are running a game in an unfamiliar area and
+                                               your case is out of site. If security is a major concern, then
+                                               perhaps go with a metal case (of which will be considerably
+                                               more expensive).
+
+                                               Troop Transport. Convert your carrying case into a troop
+                                               transport case. The entire lower area could be filled with
+                                               foam-protected miniatures. Ensure that each layer is
+                                               perpendicular to the previous (criss-crosses) to avoid
+                                               undesirable settling of the contents. Also ensure that proper
+foam lengths are used so that foam protectors are snug in both directions. This specific case
+would have 3 layers of minis for a total estimated capacity of (27 x 3 + 12 in tray) = 93 minis.
+Note that additional foam lengths will be required.
+
+CAUTION: The case will be very heavy and great care must be addressed when lifting and
+handling this version of a carrying case.
+
+                                       Issue 68-02 - Summer 3068 - Page - 15 -
+
+
+News From The Front
+
+Recounting battles from around the Inner Sphere
+
+       By Joel Steverson
+
+Lenor                                              Hegemony. That was before other more
+Ronel
+Federated Commonwealth                             valuable and hospitable worlds were
+May 4th, 3066
+                                                   discovered. Then came the chemical
+         "There's an old Terran saying,
+`MechWarriors never die, they just go to hades     devastation during the First Succession war.
+to regroup.' Whoever said that never met my
+customers. They're too stubborn to die, and        Only in the last hundred years has the dead
+too washed up to do anything else. They're
+desperate or crazy, every last one of them."       world become habitable. Amos was one of the
+
+         "I just want him." The unkempt            unlucky few ill fortuned enough to intentionally
+stranger slid a hundred ComStar note onto the
+bar along side the photograph.                     find his way on planet. He'd survived thirty
+
+         The bartender, looking much like how      years in the poisonous atmosphere and lived
+he'd just described his clientele, eyed the bill.
+It was a good offer, far better than the           through gang wars by not getting involved.
+bartender had expected. That gave him pause.
+Anyone with a hundred reasons to find one of       Then again, he did need the money.
+his regulars had a score to settle, and Amos
+Shaw hadn't survived twenty years on Ronel         "Turns out it's none of my business,"
+by getting mixed up in reciprocities.
+                                                   Amos inadvertently vocalized his thoughts,
+         Ronel once had a decent chance at
+becoming a worthwhile planet in the Terran         "but you're obviously much in need of finding
+
+                                                   him," he added while palming the bill. "I hear
+
+                                                   the Golden Shamrock is the sort of place you
+
+                                                   might rent a room, an' I'm sure folks there can
+
+                                                   point you to Sidney."
+
+                                                   The stranger nodded and left Amos to
+
+                                                                          enjoy his newfound
+
+                                                                          wealth.           Outside
+
+                                                                          the ramshackle bar,
+
+                                                                          Sergeant          Frances
+
+                                                                          DeFleur donned his filter
+
+                                                                          mask and started up the
+
+                                                                          empty street towards the
+
+                                                                          Golden Shamrock. High
+
+                                                                          levels of noxious
+
+                                                                          chemicals, coupled with
+
+                                                                          the low level of oxygen
+
+                                                                          forced most off-world
+
+                                                                          visitors, and a growing
+
+                                                                          number of locals, to rely
+
+                                                                          on filter masks.
+
+                                                                          The few people
+
+                                                                          Frances encountered on
+
+                                                                          the kilometer walk were
+
+Issue 68-02 - Summer 3068 - Page - 16 -
+
+
+either vagrants, or armed. Law enforcement,       "It'd have to be a lot of money."
+
+tenuous twenty years ago, was virtually           "It'll suffice."
+
+nonexistent in the sprawl. Around the affluent    "Will it buy my way off this rock?"
+
+downtown sector, a new dome was under             "Yours and your company of friends."
+
+construction, and would soon encompass New        The company of friends was a
+
+Lenor City, while the outlying low-income prearranged code meaning Frances's and
+
+sprawl of Lenor City was soon to be Sidney's fellow MechWarriors, presently held
+
+abandoned by everyone save for its residents. in The Pit, a high security penal mine.
+
+The Golden Shamrock, a withered Arrested on trumped up charges while
+
+piece of postmodern construction, should have applying for a garrison mission, Crystal's
+
+been condemned years ago, but like most of Cavaliers had lost their `Mechs and most of
+
+the sprawl it persevered. Entering the office, their personnel. Only Frances and Sidney had
+
+Frances removed his filter mask, immediately escaped. Frances taking word of their
+
+wishing he hadn't as the fetid stench assailed situation off world in hopes of bringing back
+
+his senses. The manager, engrossed in a help, while Sidney remained behind in an
+
+replay of last year's Solaris Championships, attempt to infiltrate one of Ronel's mafia
+
+seemed not to notice Frances. z                 organizations to seek help there. Jailbreaks on
+
+"Whasha want?" He slurred at last.              Ronel were unheard of, however, with the
+
+"Sidney." Frances replied.                      proper bribes freedom was for sale. Problem
+
+"Five-oh-three."                                was with the entire unit's assets seized,
+
+Frances glanced at the wall, looking for neither Frances, nor Sidney, had sufficient
+
+a map of the motel, not finding one, nor funds for those bribes. That left them
+
+expecting help from the manager, he headed dependent upon an untried plan.
+
+back outside. A short walk round the grounds      Sidney had infiltrated the Zhuang
+
+led him to unit five. Similar to the other units family syndicate, though had yet to establish a
+
+the squat, weathered, green building held a solid reputation as a dependable lackey, and
+
+handful of studio apartments.                   was under constant surveillance. It had taken
+
+Rounding the corner towards unit them several days to arrange for a face-to-face
+
+three, Frances abruptly came face to face with meeting without attracting the attention of
+
+Sidney, and a needler pistol.                   Sidney's handlers. It would, however, give
+
+"You won't need that." Frances them the opportunity to discuss their plans for
+
+nodded towards the pistol.                      freeing the rest of their unit.
+
+"It keeps me safe."                               "Good to know." Sidney replied.
+
+"Even from your friends?"                         "So what are you planning to do with
+
+"Especially from my friends. Let's go." me?"
+
+Sidney motioned for Frances to lead the way.      "It depends. How much money are we
+
+"Where are we going?"                           talking about?"
+
+"Bite your tongue."                               "Enough to bribe the right people."
+
+Half a hundred paces later, Frances               "And they would be?"
+
+preceded Sidney into his ramshackle studio        "Oh, you know, a guard here, another
+
+apartment. As the door closed, he turned there."
+
+cautiously. Sidney's reply of "bite your          "How do you know they'll accept
+
+tongue", indicated that they were under payment?"
+
+surveillance and would have to be cautious.       "Trust me," Frances grinned, "they'll
+
+Following Sidney's lead, Frances took a seat have no other choice."
+
+on the sofa bed.                                  "How do we proceed?"
+
+"I don't like being found." Sidney                "Well for starters you can stop pointing
+
+barked, keeping to character.                   that Needler at me."
+
+"What if I have a proposition for you?"           "Not going to happen." Which meant
+
+"Why would I be interested?"                    they might still be observed.
+
+"Because it involves money, naturally."           "Fine then. I'll tell you the plan."
+
+                     Issue 68-02 - Summer 3068 - Page - 17 -
+
+
+         Frances outlined a plan in which they
+would bribe - meaning eliminate - several
+security guards around a banking complex.
+The banking complex, being a euphemism for
+The Pit, let Sidney know that everything was
+ready on Frances's end of the operation. Once
+the guards were neutralized, they would move
+in, claim their "stolen goods" and get out on
+the next shuttle. Problem was, it would take
+several well-placed bribes to ensure they made
+it to the shuttle and off world. Sidney had
+been making connections within the Zhuang
+family finding out when the right people would
+be on duty and had everything lined up for the
+jailbreak. They ended their meeting with a
+mock scuffle in which Frances disarmed
+Sidney and escaped into the street.
+
+            *  *            *  *  *
+
+Later that night, Frances, geared up
+
+with his Blazer and Sternschnat heavy pistol
+
+stood watch while Sidney made for the food
+
+service delivery warehouse for The Pit. A few
+
+hundred c-bills worth of bribes later, the
+
+guards left their posts for a coffee break, giving
+
+Frances and Sidney plenty of time to                "I thought you had this worked out!"
+
+appropriate food service uniforms and enter         "Someone must have sold us out to a
+
+the prison. Further manipulation of the higher bidder."
+
+schedules ensured their comrades would be on        "You were supposed to have taken care
+
+downtime in the exercise yard adjacent to the of that." Frances yelled as he put two shots
+
+cafeteria. The plan was to deliver foodstuffs to into one of the security guards. The man
+
+the cafeteria, make contact and get out would probably have broken ribs but would
+
+quickly. It was as sound of a plan as they otherwise survive.
+
+could put together given their limited              "That's one," Frances yelled.
+
+resources.                                          "Not the time to keep score!" Sidney
+
+Pushing a cart filled with canned tucked down tighter as drywall shrapnel
+
+beans, instant potatoes, and other sundry showered down covering him in white flakes.
+
+food, they entered the back room of the             "It's always the time to keep score,"
+
+cafeteria and met with an unexpected surprise Frances insisted popping off several more
+
+- a waiting security team. The five men, all shots at the advancing security guards,
+
+wearing ablative flak vests and holding winging one.
+
+powerful Royerex SMG's immediately reacted          The security guards, apparently not so
+
+to their entrance. The staccato bark of small well trained as they were armed, kept to
+
+arms fire echoed through the cafeteria, as the relatively open positions, relying on bursts from
+
+security team opened fire.                          their SMG's to keep Frances and Sidney
+
+Sending the cart careening towards the pinned down as they advanced on their
+
+team, Sidney and Frances dove for the position. Bullets ricocheted off walls tearing
+
+marginal cover provided by the outside of through glass and bathed the hallway in a
+
+doorjamb. Drawing his Sternschnat Frances lethal spray of shrapnel. Fortunately for
+
+looked over at his companion.                       Frances and Sidney, the load-bearing wall next
+
+                            Issue 68-02 - Summer 3068 - Page - 18 -
+
+
+to which they took cover appeared to be made                "Okay, okay! Just don't shoot!"
+of structural steel, as it did a good job of       Frances pleaded, "I'm coming out."
+providing impromptu cover.
+                                                            Stepping across the hall, Frances
+         "We have to get out of here."             interposed himself between Sidney and the
+         "Not so fast."                            guards.
+         "What are you crazy?"
+         "We have a job to do!"                             "Down on the ground, face first, now!"
+         "Yeah? How is getting killed going to     One of the guards demanded.
+help us with that?" Sidney demanded
+between return shots.                                       "Okay, but you've got to help my friend,
+         "We're not leaving them!"                 he's shot bad."
+         "You think I want to?"
+         "No more than you want to get shot."               "Get down on the ground now!"
+         "Remember the fight on New Sytris?"                "I'm getting, I'm getting." Frances
+         "Yeah."                                   stalled.
+         "I'm out."                                         He stepped forward, further obscuring
+         "Here," Frances said tossing a            the guard's view, then suddenly dropped. As
+magazine across the hallway.                       Frances hit the ground, Sidney brought up the
+         The Sternschnat was one of the most       Blazer he'd been surreptitiously handed, and
+powerful pistols on the market, but was            poured megajoules of energy into the
+notorious for it's small magazine. Many had        distracted guard. The other guard's hesitated
+been to accept a larger eight-round magazine;      for a fraction too long, torn between returning
+Sidney's hadn't. As he homed the magazine,         fire on Sidney or shooting Frances.
+Sidney stuck out just little too far from his               Frances used the distraction to his
+meager cover. A hungry burst from the guards'      advantage, careening sidelong into one of the
+Royerex stitched across the wall.                  guards, while another shot from the Blazer
+         Sidney cried out, clutching his leg, and  silenced the other.
+rolling into the middle of the hallway where he             Frances and the guard tumbled across
+writhed about like a fish out of water.            the floor, hitting a wall. They struggled to their
+         Frances swore.                            knees, Frances striking first, with a well-placed
+         Taking aim at the exposed guard, he       fist that sent the guard reeling. Following up,
+emptied his Sternschnat. The guard withered        Frances dove atop his opponent driving the
+under the fire, going down from multiple hits      guard's face into the ferrocrete floor, earning a
+to the chest.                                      rewarding crunch for his efforts.
+         "That's two! How's the leg?"                       Leaving the wounded and unconscious
+         Sidney continued wailing, playing his     guard, he returned to Sidney.
+part perfectly. Frances only hoped the guards               "Nice acting! You ready?"
+were buying Sidney's act. Tossing down his                  "No," Sidney replied holding up
+Sternschnat he called out to the guards.           bloodied hands. "He actually got me. I don't
+         "We surrender!"                           think I'm going anywhere." Sidney managed
+         One of the three remaining guards         between cringes of pain as he fumbled with a
+replied, "Hands up, and out where we can see       medikit. "I'll hold out here. Go get our
+you."                                              lancemates."
+                                                            Frances scooped up two of the Royerex
+                                                   submachine guns and, with a determined look
+                                                   at Sidney, set off into the prison.
+
+Issue 68-02 - Summer 3068 - Page - 19 -
+
+
+                       Simulator Tech: Small Tech
+
+                                      MechWarrior Gear
+
+                                   By Nathaniel Olsen
+
+                                          Welcome to the Gear section. Every world in the Inner Sphere
+                                 has its own toys and gadgets and its our job to play with them. Each
+                                 month the Gear offices will profile different companies and their line of
+gadgets. This month we have information on two companies with their eyes on the little
+picture. [Editors Note: These companies are primarily mail-order. The prices quoted below do
+not include shipping costs.]
+
+NanoChamber Technologies.                         prototype airbase. No evidence has been
+                                                  found to substantiate these rumours) At the
+Nano machines were first theorized in             end of 3059 NanoChamber Technologies
+                                                  announced plans to build their own orbital
+the 20th century, but it took several centuries   facility more specialized for their
+                                                  manufacturing needs. The new space station
+for them to be successfully manufactured.         was completed in 3061 just prior to outbreak
+                                                  of the FedCom Civil War. With the continuing
+Even at the height of the Star League, the        riots NCT submitted a proposal to Lyran
+                                                  Alliance high command. Their idea was to
+technology was insufficient for full fledge nano  incorporate NanoChambers into several
+                                                  different non-lethal weapons. The proposal
+machines to be mass produced. However             was summarily rejected, but NCT still went
+                                                  ahead and produced limited numbers of their
+while the rest of the inner sphere was engulfed   non-lethals. We present three of their
+                                                  products herein.
+in the Succession Wars a cadre of scientists
+                                                  Light-as-Air Glider aka NanoGlide
+formed a research organization dedicated to
+                                                           This device to the back in a small
+new technological advances. Some impressive       backpack. Pulling two cords releases the
+                                                  actual glider which then expands to a total
+innovations led them to some new                  wingspan of over 12 meter. The wings are 6
+                                                  meters across and an entire meter thick.
+technologies previously unachieved. The idea      These dimensions would be completely
+
+behind their innovation dated back to the
+
+origins of nano-tubes. They were able to
+
+create microscopic airtight bubbles that were
+
+incredibly flexible without losing any strength.
+
+The bubbles, dubbed NanoChambers, had no
+
+air within them and so were in fact lighter than
+
+air. A new corporation was created to try and
+
+market this technology.    These
+
+'NanoChamber's could only however be created
+
+in space. Until the 3050's it was simply not-
+
+practical to begin large scale manufacturing of
+
+the NanoChambers. Then in 3052 NCT
+
+negotiated a lease for some space on Defiance
+
+Industries orbital facilities at Furillo. Within
+
+two years the factory was putting out its first
+
+design, a collapsible light-as-air glider. The
+
+next year emergency life rafts were also
+
+coming out of the factory. The market for each
+
+of these items was small, but more than
+
+sufficient to continue production. Until 3059
+
+there was no growth in the production level
+
+despite the increasing popularity of the NCT
+
+product line. (Rumor has it that NCT spent
+
+these six years producing a giant version of
+
+their glider intended as the basis for a
+
+Issue 68-02 - Summer 3068 - Page - 20 -
+
+
+disastrous were it a normal glider. The Emergency Life Rafts
+
+NanoGlide has something to make up for this
+
+that no other glider has. The NanoGlide is
+
+more than just light as air it is lighter than air
+
+to the point that it floats upward
+
+spontaneously. Every NanoGlide is made
+
+customized to the size of the person that will
+
+use it. The glider provides sufficient lift for a
+
+gentle acceleration upward. Using this
+
+acceleration as well as the updrafts, the glider
+
+pilot can quickly reach amazing heights. Four
+
+control wires allow the glider to be directed.               The NanoChamber Technologies life
+
+All control wires have handles for full control, raft is an amazing step in crash safety devices.
+
+as well as simple locking `Mechanisms to Using the same compressible NanoChambers,
+
+allow steady flight without continuous exertion. the life raft is able to be compressed into a
+
+The two in front control the pitch of the package approximately 15 centimeters on a
+
+NanoGlide while one on each side controls side and 5 centimeters thick. Upon opening
+
+wing distortion and compression. The this raft expands into a boat 2 meters across
+
+NanoChambers of the glider are oriented in and 4 meters long capable of carrying 4-8
+
+such a way as to allow very easy compression passengers and includes sidewalls as well as a
+
+in one direction for each 'wing'. A pilot mount for a small motor. Due to the
+
+compresses one wing so that the other wing peculiarity of the NanoChambers this boat
+
+rises faster and banks the glider. While much cannot be sunk by mere puncturing. Each life
+
+different from standard gliders the principles of raft is made up of approximately one hundred
+
+control are otherwise the same. The billion chambers. NCT notes that their life raft
+
+NanoGlide is also much safer to fly as long as is capable of losing over 50% of its structure
+
+the pilot is careful to not rise to high. The and still float with ease. While we didn't test
+
+NanoGlide we were furnished has provided so this ourselves we do firmly believe them.
+
+popular that three people in our office have Massing in at only 1.25 kg this raft is almost
+
+already committed to purchasing one. We as light as air. (NCT includes a 1 kg ballast
+
+highly recommend this item for those that can weight to help the raft settle faster. For a
+
+afford it.                                           nominal increase in price this ballast can be
+
+Price:      100 C-Bill per kg of person it will      replaced with a small trolling motor) While
+Ratings:    be carrying.                             this raft is sold as a life raft we expect it will
+            E/D/B (Legality refers to some           not be long before it breaks into the
+            planets which require a pilot            whitewater rafting scene.
+
+            have a license for gliders.
+
+            Otherwise A legality.)                   Price:   500 C-Bills + 200 C-Bills for
+
+Weight:     50 g per kg of person it will be                  motor kit.
+
+            carrying + 250 g for the case and Ratings:        E/C/A
+
+            packing gear.                            Weight:  1.25 kg + 1 kg ballast or motor +
+
+Notes:      NanoGlides may be purchased                       100 g for the package and
+
+            for a mass that includes gear.                    packing gear.
+
+                                                     Notes:   The motor kit contains a 900 g
+
+         Using the Free Fall skill, this glider can           motor with 5 high-capacity Micro
+be used like a parachute but altitude is                      Power Packs. It can bring a raft
+completely under the control of the pilot.                    up to 20 kph and uses 10 power
+                                                              per hour.
+         The NanoGlide takes half an hour to
+
+fully compress back into its backpack carrying                The Emergency Life Raft takes 5
+case. This compression requires the packing          minutes to compress back into its package.
+gear included in the case.                           This compression requires the packing gear
+
+                                                     included in the package.
+
+            Issue 68-02 - Summer 3068 - Page - 21 -
+
+
+Instant Barricade                              mention we found of EspioCorp is from 3019,
+
+        One of the most effective riot control as an ad for listening devices. For the next
+
+tools NCT supplies is their instant barricade. half century we found regular advertisements
+
+Because weight was not such a concern, NCT for various devices.          All of these
+
+was able to cut corners on this device in order advertisements pointed to different ComStar
+
+to keep the price affordable. A 1 meter long accounts for payments to be sent. Now that
+
+box only 10 centimeters thick and deep, is the company is legitimate we had a chance to
+
+placed on the ground. The operator then flip through a special sneak peak of their
+
+pushes the release button. In seconds a 1.8 catalog. Here are a few items we found very
+
+meters high and 3 meters long wall appears. interesting.
+
+The top of the wall is only 10 centimeters
+
+thick, but the base is 1 meter thick. This wall Non-Electronic Listening Device aka NeldBug
+
+is sturdy and soft; Capable of stopping a mob  In the past when someone wanted to
+
+instantly. NCT sells these barricades in crates be sure no one was listening all they had to do
+
+of 25. Each crate also includes special was sweep for electronics. Now that is simply
+
+packing equipment. Using this equipment the not good enough. The NeldBug was inspired
+
+barricades can be collapsed and packed in by the first audio recordings of the 19th
+
+under 2 minutes. The wall will absorb all century. The device is patterned after the
+
+melee attack and most slugs. A continous 'phonograph' designs, but much smaller. The
+
+laser fire can burn through the barrier but only bug is a cylinder 8 millimeters long and 5
+
+creates a tiny gap. To combat this every millimeters in diameter. It's only detriment is
+
+barricade has a reflective sheet inside their box that it cannot transmit. In order to analyze the
+
+which is used to back the barricade and stop recording (of up to 240 hours) the NeldBug
+
+75% more of the laser fire.                    must be picked up and returned to the lab.
+
+Price:     5000 C-Bills per crate.             EspioCorp suggests that the bug can be hidden
+Ratings:   E/D/A                               within floral arrangements, (some large stems
+AV:        7/8/6/6                             can even accommodate the bug within) tubes
+Weight:    10 kg per barricade including       of pens or pencils, and a variety of other
+           box. Packing equipment is 25        locations.
+           kg.
+
+Notes:     This item provides full coverage
+
+           as armour if braced by the          Price:     525 C-Bills
+           person behind it. It also           Ratings:   C/D/A
+           completely blocks line of sight.    Weight:    5 g
+           Instant barricades cannot be        Notes:     For an additional 75 C-Bills the
+           repaired or patched.                           reader can be purchased. It
+
+                                                          weighs 750 g.
+
+EspioCorp
+
+        Up until recently the only ads for IFF Emergency Beacon
+
+EspioCorp could be found in a few discreet     This device is sure to become a
+
+mailing lists. This nearly secret mail order commonplace item on the battlefields of
+
+company sells and distributes a WIDE variety tomorrow. When a soldier is lost or trapped,
+
+of gadgets. In prior years EspioCorp has had the emergency beacon is the device that
+
+only debatable legallity. In 3067 at the end of sounds out the SOS signal. Unfortunately in
+
+the FedCom civil war EspioCorp was finally combat situations you don't always want to
+
+able to gain legitimate business licenses in enemy to know where you are and that you are
+
+both the Federated Suns and the Lyran trapped. The IFF Emergency Beacon has the
+
+Alliance. The product line seems to have solution to that problem. Before battle the
+
+coincidentally been cleared of the most beacon is set to listen on a specific set of radio
+
+explicitly dangerous items. While most frequencies. A soldier can then either choose
+
+companies have an easily researched to activate it or in some cases have it plugged
+
+background, EspioCorp has successfully kept into medical instruments as well as vehicle
+
+its history in a cloak of mystery. The earliest diagnostics. If plugged in the beacon will
+
+                   Issue 68-02 - Summer 3068 - Page - 22 -
+
+
+automatically activate whenever the soldier is     computer or noteputer. Two distinct types of
+                                                   these capsules are available: communicators
+incapacitated or the vehicle is disabled. In       and medicators.
+
+case of error there is a password encoded kill              After the set activation time the
+                                                   communicator transmits a short message of up
+switch which resets the beacon. While active       to 30 seconds, on repeat every given number
+                                                   of minutes with a maximum total broadcast
+the beacon listens for signals on its assigned     time of 2 hours. The message and send
+                                                   pattern are all programmed before usage by
+frequencies. If a signal matches the friendly      the same computer that sets the timer. The
+                                                   message is stored digitally and may instead be
+IFF list then the beacon transmits a focused       up to 4 pages of text taking the same amount
+                                                   of time to broadcast.
+signal in the exact direction of the received
+                                                            The medicator capsule can be filled
+signal. By this means, only your friends will      with 0.25 milliliters of any fluid. Whe the
+                                                   time elapses, the medication will automatically
+know where you are. The IFF Emergency              be ejected from the pill. Optionally the
+                                                   medication can be partially ejected and the
+Beacon also has optional broadband activation      timer reset for a second ejection. We pass
+                                                   along EspioCorps strong caution here,
+in case of medical emergency where the input       "Medication should only be used under the
+                                                   direction of a doctor. Treat these capsules
+indicates that the soldier will not survive very   with the same respect and consideration that
+                                                   you would for the medication you place
+long. As an additional option the beacon can       within." With this capsule someone can take
+                                                   medication for injuries they have not yet
+be manually operated as a military                 received. Painkillers seem to be the favorite
+                                                   item for these capsules, but EspioCorp also
+communicator. Included with the IFF                suggests they be used in situations where
+                                                   infections are likely as they can assure a
+Emergency beacon is an attachment to hook          precise continuing dosage level of antibiotics
+                                                   etc.
+up a satellite transmitter. This attachment
+                                                            EspioCorp also offers a plain shell
+(sold separately) allows the beacon to send it's   which simply serves as a container. This
+                                                   container can hold an cylinder no larger than
+signal to a given series of coordinates in         half a centimeter in diameter and 1 centimeter
+                                                   long. This capsule can only be opened after
+geosynchronous orbit, or a calculated set of       removal.
+
+coordinates based on preprogrammed flight                   Any of the capsules can be sterilized
+                                                   and reused for the year in which they are
+paths. We believe that for all soldiers this will  operated.
+
+soon become a must have item.
+
+Price:    250 C-Bills + 400 C-Bills for the
+
+          attachable satellite transmitter.
+
+Ratings:  D/D/A
+
+Weight:   400 g + 2 kg for the attachable
+
+          satellite transmitter.
+
+Range:    10 km + 2,500 km to satellite with
+
+          attachment.
+
+Notes:    The IFF Emergency Beacon
+
+          comes with a Micro Power Pack.
+
+          Power use 1/day while listening.
+
+          1/hr if transmitting. Attachable
+
+          satellite transmitter uses and
+
+          additional 2/day while listening
+
+          and 2/hr if transmitting.
+
+Timed Internal Capsules                            Price:    75     C-Bills   for     the
+         One of the most interesting devices
+                                                   Ratings:  communicators, 50 C-Bills for
+EspioCorp offers is there line of internal         Weight:
+capsules. These capsules can be swallowed or       Range:    the medicators, and 5 C-Bills for
+surgically inserted. (swallowing will of course
+mean that the capsule will come out of the                   the containers.
+body as the body performs its natural
+functions) While within the body the capsules                C/D/D
+will activate after a set time period, from 1
+hour to 1 year. Unlike regular pills these do                2 g for communicators and 0.5 g
+not dissolve. Instead a tiny clock is set which
+is accurate to within 5 seconds in its 1 year                + contents for medicators and
+lifespan. This clock is programmed by any
+                                                             containers.
+
+                                                             1 km for communicators.
+
+                       Issue 68-02 - Summer 3068 - Page - 23 -
+
+
+                       Simulator Tech: Small Tech
+
+                                      MechWarrior Gear #2 - MechWarrior Survival Pack
+
+                                   By Ron Barter
+
+                                          Martin Baker Industries offers the finest in retrofits to ejection
+                                 seats, this survival kit has been designed to keep a MechWarrior alive
+                                 after catastrophic `Mech malfunction. Based on our patented
+ESCAPAC kit for aerospace fighters. This unit has been configured to suit the needs and
+requirements of a MechWarrior who may be trapped behind enemy lines and increase the
+chances of survival and eventual rescue.
+Martin Baker ESCAPAC-1M/-1MA
+Universal Ejection Seat Survival Pack
+Cost = 75 000 c-bills
+
+                                       Issue 68-02 - Summer 3068 - Page - 24 -
+
+
+         As most MechWarriors wear a bare          Buoyant, armored storage module
+minimum of clothing in a `Mech, this pack
+provides the means for a warrior to sustain                 Made of a tough thermal-plastic
+there own life on environments as extreme as       polymer, it has a AV of 2 and is protected
+Twycross or Tharkad.                               primarily against shrapnel and rough landings.
+
+         The survival pack is offered in 2                  Self-inflating Life Raft with lanyard
+versions, the 1M and 1MA. The 1MA offers a         attachment to the module
+built in Chemically generated Oxygen
+(CHEMOX) supply to those MechWarriors that                           If the raft is immersed in water
+have a life support system .                       for more than 25 seconds, carbon dioxide
+                                                   cartridges are chemically fired, inflating the
+         The seat pack design is unique in that ,  raft in 10 seconds. The raft is the size of 1
+unless the seat lock `Mechanism is unlatched,      average sized person, it features an attached
+the pack will not detach from the seat, even if    protective shelter top that is olive green on 1
+the MechWarrior forgets to un do the leg           side and blaze orange on the other side, for
+straps of the seat. The Leg straps of our          concealment or distress marking. The raft
+retrofitted seat feature break away sections       comes equipped with a sea anchor ( for
+that easily re-attach. The seat lock               slowing raft speed ) a patch kit consisting of
+`Mechanism can only be unlocked by the             16 adhesive patches, and a disassembled
+activation of the seat ejection system, the        mylar-nylon composite paddle. The
+triggering of the emergency `Mech Egress           MechWarrior can save the raft if it does not
+control, or by 1 of our trained technicians for    deploy for later use as a shelter or water body
+servicing. By utililizing this design, it allows   crossing. The raft also features 2 manual
+the MechWarrior to retain the seat pack when       inflation nipples and a collapsible rubberized
+needed, even if the MechWarrior forgets to         bailing cup.
+remove the pack from its module.
+                                                   CHEMOX unit ( optional )
+         The survival pack is contained inside                       For MechWarriors fitted with a
+the seat pack in a armored and buoyant
+module, attached to the module is a self-          life support system such as the MechWarrior
+inflating life raft in case of a water landing.    combat suit, this chemically generated unit
+                                                   provides the user with up to 20 minutes of
+         Once away from the `Mech, the             medical )non-flammable) oxygen. The oxygen
+MechWarrior can pop open the module remove         has been scented with a musk like scent, this
+the survival kit in its ready to use field pack ,  is designed to remind a user that they are on a
+don the survival clothes and footwear attached     self-contained oxygen source. The unit has a
+to the pack, and begin escape and evasion          on/off control switch allowing it to be saved for
+procedures.                                        future use, and a built in half face mask.
+
+         Martin Baker offers complete training     Clothing Package Contents:
+and Escape/Evasion courses as needed with                   1 Pair universal sized insulated socks
+every bulk purchase. For more information
+contact us via comstar account
+
+         MB-001-ESCPAC.
+
+Kit Specifications:
+
+Weight:  Overall ( Complete Seat Unit ) -
+
+         25 Kg
+
+         Survival Pack - 15.00 Kg
+
+         Life raft Unit - 1.00 Kg
+
+         Clothing Package - 3.0 Kg
+
+         CHEMOX Unit - 750 grams
+
+Components and Description:
+
+                     Issue 68-02 - Summer 3068 - Page - 25 -
+
+
+         1 Pair Universal sized work type boots    � Knife, flat screwdriver blade , file,
+         ( featuring our patented telescopic sole      scissors, wire cutter/pliers, philips
+         allowing foot sizes of 4 to 12 to be          screwdriver, awl, saw blade, and
+         accommodated in this boot )
+         1 Universal sized utility jump suit       � 3 standard power cells
+         1 pair insulated work gloves              � 10 power points per cell
+         Universal sized woven undergarment        � 1-L collapsible water bladder
+pants and top (designed to regulate body heat)     � 2 DSA-76 Solar Stills
+                                                   � Inflatable, Floats, pouring water into
+Survival Field Pack Contents:
+    � Auto-Pistol with 3 reloads                       the other chamber, the still collects
+         For hunting local fauna and self              solar energy, causing the contaminated
+         defense (2*2D6)                               water to evaporate and condense in the
+    � 1-L container of Rehydration Fluid               inner chamber, can also desalinate salt
+         For replenishing lost fluids common           water.
+         after a `Mech battle                      � Med Kit ( -2 to TN to several injuries or
+    � 1 Multi-tool pocket knife                        -2 to 1 Major Trauma )
+
+                                                            o 1 Stim- patch
+                                                            o 2 Medi-patches
+
+Issue 68-02 - Summer 3068 - Page - 26 -
+
+
+� Palm sized Water filtration pump filters              o SDU-21 Signal Strobe beacon
+    down to .2 micron level telescopic                  o 5 Mark 8 Ground Marker Flares
+    hand pump can filter 50 ml/minute                   o 3 Mk 26 3-Star Aerial Pen
+
+� Vial of 20 Water Sterilizer/purification                   Flares
+    tablets                                             o 2 Mk 6 Micro Smoke Grenades
+         o 1 tablet will sterilize and purify
+              1-litre of water in 2 minutes (                ( Red )
+              cold water in 4 )                         o 1 SDU-1V Signaling Mirror
+                                               � Thermal Survival Suit
+� Fishing Kit                                           o This suit features integral boot
+         o basic hooks, lures, sinkers and
+              30 metres of 5 Kg test line                    socks and gloves, with a hood
+                                                             and lower face mask.
+� Purse/Gill net                                             Sandwiched between the layers
+         o can be used to net fish or trap                   of insulation, body temperature
+              small game animals                             regulating materials are a series
+                                                             of micro tubules, through which
+� Palm sized kinetic recharger unit (                        water flows thru, a belt micro
+    holds 1 power cell ) hand squeezed                       pump circulates the water
+    generator restores 1 power point every                   drawing off excess body heat,
+    5 minutes                                                cooling the user. Turning the
+                                                             pump off, allows the water to
+� Vial of 20 Multi-vitamin pills                             retain body heat and keep the
+� Mixed Package of Hard Candy and                            user warm. The pump uses 1
+                                                             standard power cell ( 3
+    Chewing Gum ( 20 of each )                               points/hour of use )
+� 9 Emergency Ration Bars                      � Monocular
+                                                        o 8 X 25mm
+         o 3 bars a day provides 2100          � 3 X 300ml potable drinking water
+              calories of nourishment              pouches
+                                               � 4 Comstar issued 50 C-Bill
+� 5 Chocolate Bars                                 denomination gold coins for
+� Insulated Rain Tarp ( 2 metres square )          Bartering/Bribing
+� Electronic Compass with Inertial tracker     � Several Packages of tissue paper
+                                               � Fire Starting Kit with:
+         o Adapts to any magnetic field,                o 20 Water proof Strike anywhere
+              tracker remembers locations,                   matches + a Butane powered
+              plots vectors and has a                        Lighter
+              altimeter built in to it.                 o 20 Magnesium Heat Capsules
+
+� AN/SDA Communicator with Locator                                a Magnesium/Chemical
+    Beacon                                                            mixture in a active
+                                                                      phosphorus coating,
+� Standard military communicator with a                               striking a capsule with a
+    coded distress transponder/locator                                hard object will ignite
+    beacon                                                            the capsule for 1D6 + 1
+                                                                      Minutes , the flame is
+� Signaling Kit with                                                  quite hot, and will
+                                                                      combust the most damp
+                                                                      organic material devised.
+
+Issue 68-02 - Summer 3068 - Page - 27 -
+
+
+                       Simulator Tech: Small Tech
+
+                                      MechWarrior Gear #2 - Guns, Guns, Guns
+
+                                   By Jason Weiser
+
+                                      Hello discerning gun owner, we know you're looking for the latest
+                                 in personal defense technology from around the Inner Sphere. Well,
+                                 look no further, here at GGG, we review all the new guns to be had,
+and tell you which ones are "bang for your buck". Featured in this selection are:
+
+1. The Combine's Kyogo Arms of Philidelphia's Type 1 Assault Rifle
+2. Another Combine Design, Sakada Arms of New Samarkland's Type-13 Special Duty
+
+    Pistol
+3. The Lyran, Schlager Arms of Cameron's "Battle Buddy" PDW
+
+    So read on, and see which ones are worth trusting your life to, or pray you don't run up
+against.
+
+7.5mm Kyogo Arms Type-1 Assault Rifle              much to the chagrin of Kurita Infantry).
+                                                   Coupled with the fact that Battle Armour was
+         The Type-1 became the standard rifle      some ways off from general issue. In 3053,
+of the DCMS in 3055, the 1 in type 1 referring     the DCMS approached Kyogo with the RFP.
+to the first year of Theodore Kurita's reign. The
+weapon was designed to replace the older                    Kyogo immediately approached the
+Type-38 rifle, which had it's design roots date    problem from two angles; one was the fact
+back to the 4th Succession War, and had not        that to gain the required capability to really
+done so well in combat with the clans. What        hurt an elemental in the aforementioned
+was needed in the new rifle was not just           places, they were going to have to use a full-
+something that incorporated all the new            sized, rather than the traditional intermediate
+technology available to military technology        round. Also, they hit on the idea of permanent
+since the Type-38 had been designed, but           attachment of a grenade launcher, to fire anti-
+something that had more "oomph" vs.                armour rounds to give the individual soldier a
+Elementals. The Type-38, with it's                 bit of anti-elemental capability.
+underpowered 8mm Cartridge that could not
+even penetrate the weak joints and view slits               Kyogo designed the weapon in a record
+on the Elementals (Something that the              18 months, and in field trials, the weapon was
+Federated Long Rifle and Zeus COULD do,            met with rave reviews from the Ryuken-Ni on
+                                                   Wolcott. All in all, it was found to be a rugged,
+                                                   reliable weapon, though, a bit heavy. But, the
+                                                   one worry the designers had, the recoil, did
+                                                   not materialize due to the weight of the
+                                                   weapon. After 6 months of field trials, the
+                                                   weapon was formally adopted into the DCMS,
+                                                   and has served dependably ever since.
+
+                                                   Kyogo Arms Type-1   RIF
+                                                   Skill:              C/A/D
+                                                   Equipment Ratings:  5-4D6
+                                                   AP - Damage:        B
+                                                   Type:               58/115/230/460
+                                                   S/M/L/E:            35
+                                                   Shots:
+
+Issue 68-02 - Summer 3068 - Page - 28 -
+
+
+Cost/Reload:    210/4                             Skill:        PIS
+Wgt (with GL):  5Kg                               Rating:       D/C/E
+Affil:          DC                                AP-Damage:    4-4D6
+Notes:          Burst (10/3), Jam on a            Shots:        18
+                fumble                            Type:         B
+                                                  S/M/L/E:      25/50/75/100
+-Integral Pump  Action Grenade Launcher           Cost/Reload:  170/2
+Skill:                SUP                         Weight:       1.35kg
+Ratings:              C/A/E                       Affil:        DC
+AP-Damage:            ** (See notes)              Notes:        Integral Laser Sight,
+Shots:                3                                         Reflex Sight and 1
+Type:                 * (See notes)                             underbarrel mounted
+S/M/L/E:              20/60/110/175                             accessory rail
+Wgt:                  Included
+Notes:                S. Action to reload
+                      between shots, after 3
+                      shots, another S. Action    10mm Schlager Arms "Battle Buddy"
+                      must be performed to        Personal Defense Weapon
+                      reload the magazine.
+
+10mm Sakada Arms Type-13                                   Schlager Arms is a new concern in the
+Special Tasks Pistol                              small arms industry, their "Battle Buddy" is
+                                                  their first design, and it has met with rave
+         Specifically designed as a duty sidearm  reviews with MechWarriors, Tank Crews and
+for the ISF and DEST. The Type-13 is a handy      Aerojocks for it's handy size, and firepower.
+little weapon with Sakada's "universal            Firing the 10mm Lyran Government Round, it
+receiver" technology, by where the weapon can     has a real authority, though it's bursts are hard
+fire any sort of 10mm ammunition found in         to control, prompting many customers to
+the Inner Sphere. This is very handy for the      specify a burst limiter with their weapon.
+ISF and DEST and it has added to the
+weapon's popularity.                                       The Battle Buddy is a small, handy and
+                                                  ergonomic design that can be fired by either
+         Little is known about the weapon         hand with little modification (Takes a Simple
+beyond captured examples in the hands of LIC      Action to modify). In short, it heralds a retun
+and MIIO, and most of their observations of       to the Personal Defense Weapon or (SuSMG)
+the weapon have still been shrouded in much       trend of the early 21st century.
+secrecy, especially when it comes to figuring
+out how the "universal receiver" technology       Skill:        SMG
+works.                                            Rating:       C/D/D
+                                                  AP-Damage:    3-3D6
+                                                  Shots:        35
+                                                  Type:         B
+                                                  S/M/L/E:      5/15/30/60
+                                                  Cost/Reload:  75/2
+                                                  Weight:       2.5kg
+                                                  Affil:        Any
+                                                  Notes:        Burst: (10/2), jam on a
+                                                                fumble
+
+                Issue 68-02 - Summer 3068 - Page - 29 -
+
+
+The Banshee's Lair
+
+       By Buster G. McCall
+
+                                 Background:      overtaking their prey, Jerico decided to join
+Brunei, Fort Loudon                               two other members of his sibko and hunt in a
+Tamar March, Lyran Alliance                       pack with their ancient, yet wise training
+12 May 3063                                       instructor, Shoku. Following Shoku's lead,
+                                                  they prowled the swamp until they found signs
+         Colonel Jerico Kihsak felt the sweat     they were inside the territory of Huntress'
+pool among his eyebrows even as he lowered        greatest predator. Then, they each selected a
+the towel from his forehead. Insidious heat!      position to hide, and wait, for the jaguar. They
+This jungle is hotter and more humid than the     waited, with no sign of the venerable Jaguar,
+Dhuan Swamp after the summer solstice.            for over 11 hours.
+Stepping off the meter-high foot of his Grand
+Titan onto the soft debris coated ground, Jerico           Jerico carefully bit the mouthpiece and
+knelt on one knee to examine a fresh track.       tried to coax any remaining moister from his
+The already fading imprint resembled the          long-dry waterpack. The stench of the putrid
+clawed paw of some giant wolf. Jerico could       water nearly covering his hidden position
+sense the power radiating from the Fenrir's       reminded Jerico of one of the books he had
+track as he traced the rim with his fingers.      read...against Shoku's orders. Shoku believed
+Yet, this track also showed signs of weakness.    non-military readings were a waste of time.
+The Fenrir passed through here no more than       Water water everywhere, but not a drop to
+15 minutes ago, moving fast...with a limp.        drink. If I did not know Shoku was laying in
+Run to your bandit hive. Reveal your secrets.     wait with us in this stinking filth, I would
+Others have failed to find your lair, but they    easily believe he wanted us to rot in this
+were not hunters. I hunted more dangerous         waste. Maybe Kofu was wise to place his
+and elusive beasts before I was even granted      blind on the path above the water. Jerico, his
+the title MechWarrior.                            patience nearly gone, seriously considered
+                                                  leaving his sibkin hiding in the mud like
+Situation:                                        sleeping pigs when he noticed the fine hairs
+15 August 2050                                    on the back of his neck were standing on end.
+Huntress Planetary System, Kerensky Cluster,      A giant paw, easily 22 centimeters wide,
+Clan Space                                        appeared from the shadows on Jerico's right.
+Dhuan Swamp                                       A full-grown smoke jaguar, its obsidian fur
+                                                  faintly illuminated by the light of a full moon,
+         The 14 remaining members of Jerico's     was silently easing forward, less than a meter
+sibko were 36 hours into the Hunt through the     from Jerico's face. Resisting the urge to
+sweltry Dhuan Swamp. Each aspiring warrior,       tighten the grip on his combat knife, Jerico
+armed with only a combat knife, dreamed of        focused on the techniques Shoku had taught
+finding and killing their clan's namesake, a      him to control his heart rate and breathing.
+smoke jaguar. Surviving the Hunt was one of       Jerico looked directly into the smoke jaguar's
+the several rights of passage a Smoke Jaguar      dark penetrating eyes, yet he did not feel
+sibkid must pass to become a warrior. Few         afraid. The jaguar's attention was focused
+ever saw, much less killed one of the mighty      elsewhere. To the cat, Jerico was invisible.
+cats. While most sibkin chose to chase after
+the elusive smoke jaguar in hopes of                       Striking with the speed of a serpent,
+                                                  the smoke jaguar enveloped Kofu like a
+
+Issue 68-02 - Summer 3068 - Page - 30 -
+
+
+vengeful wraith, easily snapping his neck with
+
+viselike jaws. The massive cat tossed its kill in Brunei, Fort Loudon
+
+the air with ease. The scene resembled a cat Tamar March, Lyran Alliance
+
+playing with a dead mouse. Then, rising from 12 May 3063
+
+the murky waters like an avenging angel, Tula,
+
+the sibko's last remaining elemental, screamed  A bead of sweat ran down Jerico's nose
+
+a ferocious battle cry as she lunged at the and dropped into the center of a decaying
+
+victorious cat. Easily dodging Tula's strike, the blood-red leaf, partly crushed underneath one
+
+Jaguar retaliated with a lightening fast swipe of the Fenrir's claws. As the perspiration
+
+leaving four deep cuts across Tula's chest and disappeared into the dying leaf, Jerico sensed
+
+neck. The devastating attack would have the presence of something, someone watching
+
+easily killed a normal human. But standing from the jungle. Immediately he gathered his
+
+nearly 2.5 meters tall, Tula was not normal. legs beneath his body and catapulted himself
+
+Knocked to the ground by the cat's mighty backward through the air. Two pulses of
+
+blow, Tula rolled into a crouch ready for the emerald light stabbed into the ground where
+
+Jaguar's next strike. Losing sight of the fast- Jerico knelt just a split second earlier. The
+
+moving cat in the swamps shadows, Tula only laser superheated the moisture previously
+
+sensed the Jaguar's attack from behind. locked within the jungle debris unleashing an
+
+Trying to roll left while bringing her combat explosive shower of dirt and decaying leaves as
+
+knife up to fend off the jaguar's razor sharp the deadly pulses tracked just behind their
+
+claws, Tula could not react in time. The giant prey. Rotating his body with the grace of an
+
+cat's vicious blow snapped Tula's head back, Olympic gymnast, Jerico landed on his feet
+
+nearly breaking her neck. Tula fell and went to ground between the feet of his
+
+unconscious into the dark swamp, her face Grand Titan.
+
+bleeding from fresh wounds. Circling back to
+
+complete the kill, the Smoke Jaguar froze,      Jerico, the hunter, was now the
+
+sensing yet another presence.                   hunted.
+
+Jerico calmly stood less than five
+
+meters away from his clan's namesake, well      For a moment, Jerico felt powless
+
+within the deadly cat's striking distance. outside his `Mech against battle armor, but he
+
+Brandishing his combat knife to allow the quickly regained his composure. Drawing his
+
+moonlight to flicker off the blade, Jerico pulse laser pistol, a trusty weapon he had
+
+proclaimed an unspoken challenge to the carried since his time in the sibko, Jerico
+
+mighty feline. Sensing no threat, the jaguar gained control of his breathing and listened
+
+attacked. The cat's speed and size ensured intently. Battle armor is as noisy as it is
+
+Jerico could not evade, but evasion was not formidable against unarmored infantry. But
+
+part of Jerico's plan. Revealing a pulse laser then again, why would a trooper safely
+
+pistol in his left hand, Jerico leveled and fired protected by roughly half a ton of armor need
+
+the weapon. Ruby beams stitched a scarlet to be quiet?
+
+trail from the smoke jaguar's chest up to its   The still silence of the Jungle lasted
+
+jaw. The lifeless cat's momentum carried its less than 20 seconds before the whir-click of a
+
+corpse crashing into Jerico. Both hunter and damaged actuator announced that the Fenrir
+
+prey fell together into the murky swamp.        was on the move. Jerico crept slowly, keeping
+
+                                                his Grand Titan's left leg between himself and
+
+                                                the Fenrir. The Fenrir stopped near the front
+
+                                                of the Grand Titan where Jerico had been
+
+                                                inspecting the battle armor's tracks and
+
+                                                scanned the jungle floor for a body. Before the
+
+                                                pilot concluded the quarry was still alive,
+
+                                                Jerico announced his presence with an
+
+                                                unaimed shot fired between his `Mech's legs.
+
+Issue 68-02 - Summer 3068 - Page - 31 -
+
+
+As soon as he squeezed of the round, the prey     thrive in each of Huntress' varied ecosystems,
+again became the hunter, circling around the
+left leg hoping to catch the Fenrir in the flank  but the largest and most cunning breed lives
+or rear. As expected, the battle armor pilot
+lunged forward firing both support pulse lasers   within the Dhuan Swamp. Smoke jaguars
+at the inside of the Grand Titan's left heel
+before picking up movement to its right. As       found in the Dhuan Swamp are larger,
+the Fenrir pilot began rotating the twin lasers
+towards the brash warrior, Jerico took careful    smarter, and quicker than their Terran cousin,
+aim into the cockpit capsule through a gap in
+the battle armor's already battered hide.         the Siberian tiger. Solitary hunters, smoke
+Jerico unleashed a full burst from his pulse
+laser pistol, slicing through the remaining       jaguars prowl their territory at night in search
+armor and piercing the cockpit. The Fenrir
+froze in place, signifying its pilot's            of prey. The smoke jaguars of the Dhuan
+incapacitation.
+                                                  Swamp prefer to hunt the native reptiles,
+         Jerico rushed to the lifeless battle
+armor in hopes that the pilot still lived and     closely resembling large Terran crocodiles, but
+could reveal his secrets. But inspection of the
+body quickly confirmed yet another bandit had     will not hesitate to attack any unwary human
+died without revealing the location of
+Siouxsie's rebel hideout. Climbing back into      traveling the swamps at night. The following
+the Grand Titan's command chair, Colonel
+Kihsak radioed his command to break off           statistics are for smoke jaguars found in
+pursuit. As he turned back toward base camp,
+Jerico took care to crush and pivot on the        Huntress' swamp regions. Arctic smoke
+Fenrir's carcass. He then reached under his
+cooling vest and pulled out a long white claw     jaguars are about the same size, and gray. All
+attached to his identification tags. The
+Exorcists' usually stoic commander allowed        other smoke jaguar breeds are slightly smaller.
+himself a slow, lingering grin. I am never
+powless!                                          Homeworld: Huntress, Kerensky
+
+Smoke Jaguar                                               Cluster, Clan Space
+(Panthera onca pullus)
+                                                  Environment: Swampy
+         Smoke jaguars are genetically
+enhanced Terran jaguars brought to the            Type:    Non-native, genetically
+Pentagon Worlds by Aleksandr Kerensky's
+followers. Clan Smoke Jaguar scientists                    altered
+employed the same methods used to create
+the human giants capable of piloting elemental    Body Shape: Four-legged
+battle armor to produce a giant feline predator.
+Geneticists were also able to create jaguars      Coloring: Jet black
+with solid black coats instead of the dark
+brown, black spotted coats found in some          Length:  310 cm
+Terran jaguars. Genetically tailored breeds
+                                                  Height:  120 cm
+
+                                                  Weight:  330 kg
+
+                                                  STR BOD DEX RFL INT WIL EDG
+
+                                                  20 18 2 8 6 7 2
+
+                                                  Traits:  Night Vision (2)
+
+                                                  Skills:  Hearing +2, Smell +3,
+
+                                                           AniMelee +6,
+
+                                                           Perception +5,
+
+                                                           Stealth +6, Tracking +2
+
+                                                  Size:    Large (+1)
+
+                                                  Armor:   Fur [1/0/0/0]
+
+                                                  Attack:  2�5D6 (claw/bite)
+
+                                                  Movement: Ground 9/25/80
+
+                                                           Water 4/8
+
+                                                           Sprint 5
+
+                                                                    Jump 15
+
+Issue 68-02 - Summer 3068 - Page - 32 -
+
+
+Mail Order Ammo                         The Commando Quarterly Marketplace    Salvaged Svantovit Transports
+Don't pay retail ever again!
+                                            Join us on Northwind for two      Moderate battle damage. Sold to
+In stock now ATM ER ammo taken              weeks of feasting, fighting       the highest bidder, along with
+from Jade Falcon stockpile!                 (wargames), and festivities.      additional Clan Tech salvage.
+
+We have every type of ammo you          Reserve your tickets now!             Auction to take place on Galatea.
+need to outfit your entire regiment!                                          Terran Standard Calendar Date:
+                                        gathering@nwhl.northwind.cm.comnet    October 7th, 3068.
+ammoguy@ammoinc.sommerset.la.comnet
+                                        Mercenary Alliance    high-risk       Interested parties contact:
+Battle Armor Clearance!                 Tired of low-paying,
+                                        missions?                             clansalvage@csi.galatea.la.comnet
+Longinus Battle Armor 20% off
+retail!                                 Join the Mercenary Alliance, and      Interstellar Correspondence
+                                                                              Courses
+                                        put the bargaining power of over
+                                                                              Tired of holding a dead-end
+                                        two        hundred    registered      position in your lance?
+
+                                        independent mercenary units           Earn the war college degree of
+                                                                              your choice from the privacy of
+                                        behind your next contract             your own home. Improve your
+                                                                              chance for promotion!
+                                        negotiation.
+                                                                              Choose from courses in:
+                                        One year memberships begin as
+                                        low as 100,000 Cb.                    Aerospace Combat
+                                                                              Battlefield Tactics
+                                        mercs@ma.galatea.la.comnet            Objective Raids
+                                                                              Special Operations
+                                        Mail Order Ammo                       Tactical Assaults
+                                        Don't pay retail ever again!          Withdrawing Under Fire
+
+                                        In stock now ATM ER ammo taken        Or get your specialized degree in
+                                        from Jade Falcon stockpile!           Mercenary Command!
+
+battlearmor@armsdeal.atreus.fwl.comnet  We have every type of ammo you        For free (no obligation) information
+                                        need to outfit your entire regiment!  contact:
+Experienced  Security  Tech
+Needed!                                 ammoguy@ammoinc.sommerset.la.comnet   icc@icc.bordon.fwl.comnet
+
+                                        Upgraded Maxim Transport              Advertise!
+                                                                              Advertise in Trading Shots. Fee
+The Tau Ceti Rangers are in need                                              based upon circulation and
+of experienced security techs. Pay                                            duration of ad.
+commiserate with experience.
+                                                                              ads@cq.solarisvii.la.comnet
+Forward your resume to:                 Low miles! All battle damage
+                                        expertly repaired. Best offer.
+hr@tcr.tauceti.la.comnet
+                                        812232anon@MRBC.outreach.la.comnet
+Imported Clan Tech
+Straight to you from behind enemy       Riot Duty
+lines. We have a limited stock of       Experienced mercenary company
+Mad Cat II's available to the           (C-Rated or better) needed for riot
+highest bidder. These awesome           duty.
+assault `Mechs are top notch Clan
+Tech.
+
+Forward your anonymous bid to:          Previous experience with civil
+                                        unrest is a must. Experience with
+madcat2@clanrunner.sommerset.la.comnet  guerilla warfare a plus.
+
+Northwind Highlanders Annual            Transport           reimbursement
+Gathering Of The Clans
+
+All MechWarriors of Scotts descent      negotiable. Hazardous duty pay
+are invited to the annual Gathering
+Of The Clans.                           also negotiable.
+
+                                        Send resume and references to
+
+                                        86776anon@MRBC.outreach.la.comnet
+
+
+The Official Classic BattleTech Fanzine

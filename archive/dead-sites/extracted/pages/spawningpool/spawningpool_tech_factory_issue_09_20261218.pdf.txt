@@ -1,0 +1,2214 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/Battletech%20Magazines/Mech-Tech%20Factory/The%20Tech%20Factory%20%20Issue%20%23%209.pdf
+LIVE FETCH: 20261218010151 UTC
+FILE: pages/spawningpool/spawningpool_tech_factory_issue_09_20261218.pdf
+TITLE: The Tech Factory Issue 9
+
+ISSUE #9
+
+a /iaming !Journal
+
+
+        The Tech :factory                                                               _
+
+Page          TABLE OF CONTENTS
+1:
+2-5:    Article
+6:      Table of Contents, Publishing Information.
+7-8:    Starfrre.
+        Legions ofSteel - New Units.
+9:      Legions of Steel - Review: Junction Point.
+        Legions of Steel Scenario - Acquire.
+10:     Uncle Alvin - Solaris Battles.
+12-13:  BattleTech -Playing The Percentages.
+14:     'Mech Descriptions.
+16:     'Mech Descriptions.
+17:     Artwork, J<?seph Byrd.
+18:     'Mech Descriptions.
+19-26:  'Mech Sheets.
+27-29:  BattleTech Campaign Scenario- Surprise,
+        Surprise.
+30-31:  The Computer Comer - MechWarrior 2.
+32:     Editors Notes, Submission Guidelines.
+
+Tech Factory Staff: Gregg Dieckhaus: Editor, Kent Logsdon, Jay Clendenny, Allen Phelps
+
+        Special Assistance: Dick Herbert            �
+
+        Cover Art- James Scott
+
+        Interior Art: Joseph Byrd
+
+'Mech Displays: Kent Logsdon. Drawn on a Mac Hex, using Canvas 3.01.
+
+The Tech Factory is published three times a year and can be ordered by mail or found in better game stores throughout the country.
+Subscription rates: A one year subscription (3 issues) is $12.00. (U.S. Funds). Please state which issue number you would like
+your subscription to start with. Subscriptions are only available to an address in the U.S. or Canada. Due to circumstances
+beyond our control, we are unable to take subscriptions to addresses in the State of Missouri.
+All subscription payments should be sent to: The Tech Factory, Care of Gregg Dieckhaus, 1223 Dunloe, St.Louis, MO. 63021.
+Please make checks payable to Gregg Dieckhaus, we cannot accept checks made to Tech Factory
+The Tech Factory, Issue #9: Published December, 1995. All material published in The Tech Factory (except Starfire and Star
+Fleet Battles) becomes the exclusive property of the publisher, and may not be republished without permission.
+We welcome submissions of material and artwork. Items used will be paid for by our standard rates.
+BATTLETECH is a registered trademark owned by FASA and is used without their permission.
+AU Starfire material is owned by Task Force Games and is used with their permission.
+LEGIONS OF STEEL is a registered trademark owned by Global Games and is used with their permission.
+DISCLAIMER: All Battletech material in the Tech Factory has been written exclusively by Tech Factory Staff or has been
+submitted by our readers. No 'Mech, article, or rule discussed in this magazine is official. Any questions about material in the
+Tech Factory should be sent to us and not FASA or Global Games.
+
+
+StaYfire: Tfie .JtracfinidOmnivOracity �.
+
+The following material was written by David Weber and is              the Grand Alliance as "Bugs" (a Terran term whose
+copyright 1995 Task Force Games                                       pronunciation proved serendipitously reproducible by Ophiuchi,
+                                                                      Orions, and Gorm, alike), they were not in the least insectoid.
+  Some historians have been struck by the fact that Humanity          Physiologically, Arachnids might best be thought of as gigantic,
+reacted with instant, universal hatred and loathing the moment        radially symmetrical, hairy starfish, although they had an
+they first set eyes upon the Arachnids. The reaction is all the       undeniably "spidery" look. The central pod which contained an
+more pronounced given that the Orions, Ophiuchi, Gorm,                Arachnid's vital organs was approximately the size of a
+Tangri, Thebans, or even Rigelians had not provoked that              Human's torso and supported by six long, multi-segmented and
+reaction. Yet the Bugs did ... and closer acquaintance only           very powerful legs which rose to pronounced knees above the
+made it worse.                                                        pod and then reached back down to it. Two additional limbs had
+                                                                      developed as arms, and each ended in four long, flexible fingers,
+  Their physical appearance (see below) was horrific enough,          all of which were mutually opposable, thus conferring a degree
+resonating as it did with some of Mankind's darkest phobias, but      of manual dexterity no Human could match. The arrangement
+Humans might have been able to handle the way they looked if          of the limbs and pod undoubtedly accounted for the Office of
+not for the way they acted ... and if they had not epitomized the     Naval Intelligence's initial use of the term "Arachnid" to
+soulless alien menace with whom communication and                     describe the newly encountered race, since Humans instantly
+compromise alike were utterly impossible. And in fairness to          thought of them as "spiders," whatever their actual evolutionary
+Human phobias, every one of their allies appears to have reacted      history might have been.
+to the Bugs in precisely the same way. More even than in,the
+case of the Rigelian Protectorate, the only possible objective for       An Arachnid's eight eyes were carried on short, thick,
+either side in the Fourth Interstellar War was the complete           periscopic stalks, one projecting approximately twelve
+extermination of the other.                                           centimeters above each of its eight limbs. Under normal
+                                                                      circumstances, this gave a "Bug" 360x vision, but it seems
+   Fortunately for the rest of the galaxy, it was the Grand           probable that it came at the expense of some stereoscopic ability
+Alliance which succeeded in exterminating the "Arachnid               to estimate distances, since, unlike other species, Arachnids'
+Omnivoracity" (the term coined by xenologist Ephraim                  eyes were not fixed relative to one another. On the other hand, a
+Matsuhito) rather than the reverse, yet the devastation wreaked       Bug could bring as many as four of its eyes to bear upon a single
+upon one-time Arachnid worlds makes the historian's task              object at need, which may well have compensated.
+difficult in the extreme. What follows is an attempt, based on
+the fragmentary information and artifacts available, to describe         Perhaps the most terrifying and disgusting physical aspect of
+the Archnids. For reasons which will become clear, it can be no       an Arachnid (in Human eyes, at least) was the mouth--a gaping
+more than a body of hypotheses, but it reflects the mainstream        opening on the bottom of the body pod equipped with lamprey-
+view of who and what the "Bugs" truly were.                           like teeth and surrounded by a nest of short grasping tentacles to
+                                                                      hold the Bug's (preferably living) food for ingestion. The tiny
+   No one knows what the Arachnids actually called their              handful of individuals, Human or otherwise, who witnessed
+imperium or, for that matter, what they called themselves, for        Arachnids actually feeding and survived to tell the tale react
+no means of communication with them was ever established.             with universal horror to their memories.
+While enormous amounts of electronically stored records of
+some sort were captured from them, no one has yet found a way            In addition to their other peculiarities, Arachnid reproduction
+to generate intelligible output from them, which appears to lend      was unlike that of any other known sentient species. Like
+some support to the notion that the Arachnids were, in fact, the      Rigelians, the Bugs were egg-layers, functionally similar to
+first true telepathic race ever encountered. While the Gorm were      Terran oviparous mammals, but they are generally referred to as
+telempathic, their sense of minisorchi served only to                 having been tri-sexual (not bi-sexual), although this is, in fact,
+communicate emotions, not concepts or information and                 something of a misnomer. Actually, there were only two sexes
+operated on its own "wavelength," which was not detectable by         among Bugs, but one of them was a functional hermaphrodite,
+any other known race. The theory of Arachnid telepathy posits         equally capable oflaying or fertilizing eggs, while the other was
+that the Bugs were solely telepathic, with no other means of           the neuter worker/warrior class.
+communication, and that the xenologists have, in fact, generated
+intelligible output from the records but, as non-telepaths, can no       So far as can be determined, the sex of any Arachnid was
+more recognize it than a blind man could read a page of print.         decided for it at birth and, as with Terran bees or Orion seghaar,
+                                                                       depended upon what the infant was fed. A certain number of
+   Be that as it may, the fact remains that virtually nothing so far   infants were placed on a diet which allowed them to mature as
+deduced about Arachnid society can be positively confirmed.            reproductive hermaphrodites; the vast majority were restricted
+That leaves the field open to the widest of speculations, and          to a diet which inhibited sexual differentiation and resulted in
+generations ofxenologists have speculated widely, indeed.              their becoming neuters. Exactly how the decision as to who was
+Certain things can be said with a fair degree of certainty. First,     to become what was reached is unknown, though some evidence
+although the Arachnids were almost universally referred to by          (see Arachnid Reproductive Decisions, Ephraim Matsuhito,
+
+
+Starfire: Tfie .JtracfinidOmnivoracity
+
+Oxford University Press, Old Terra) suggests that it was based      that since reproduction was impossible for them, the neuters had
+primarily on three factors: (1) the number of reproducers           no intellectual or emotional stake in the future. Certainly this
+currently needed to maintain some preselected population            would explain the unflinching acceptance with which so many
+density; (2) the current requirement for expendable                 of them embarked on deliberately suicidal attacks, but the
+workers/warriors; (3) the genetic heritage (i.e., racial value) of  concept was so alien that it produced an ineffable sense of
+the individuals in question. There is also strong evidence that     horror in those who saw it happening. In very many ways, it
+Arachnid society routinely bred many more offspring than were       was as if the Alliance's warriors truly were fighting a race of
+needed, then selected the most promising of them for maturity       machines, and the brutal butchery it provoked would be
+and terminated the remainder in infancy. This deliberate over       impossible to exaggerate.
+breeding, which "wasted" food on infants who were doomed to
+be terminated, would seem to have conflicted with the normal          Dreadful and incomprehensible as the Alliance's members
+Arachnid emphasis on rational use of resources, but there is        found the apparent Arachnid concept of self-expendability, what
+some evidence, though more speculative in nature, that the          produced the greatest horror among them was the fact that the
+practice was intended to provide a cushion against unanticipated    Bugs were carnivores capable of digesting a very wide variety of
+manpower needs, and at least a portion of the wasted sustenance     meat sources ... including Humans, Orions, Gorm, and
+was recouped after termination (see below).                         Ophiuchi. Not only was any communication with them
+                                                                    impossible, but they clearly considered all other species
+   Precisely how all this impacted on Arachnid social               primarily as food sources. Bug warriors did not surrender-ever-
+organization is difficult to say, since nothing is knoWn of their   -and once the Alliance discovered what happened to Arachnid
+political structure (assuming they had one) or their                prisoners, neither did they. The war against the Arachnid
+philosophical concepts. Empirical evidence suggests that            Omnivoracity was one in which quarter was neither given nor
+the reproducers were protected from all risk with fanatic           expected, and no battle of the Fourth Interstellar War ever
+determination, but whether or not that means those reproducers      ended until every single starship, fighter, gunboat, and
+constituted some form of aristocracy is unknown. Indeed, some       individual warrior on one side was dead.
+xenologists have gone so far as to suggest that the reproducers
+were, in fact, virtual slaves, held in thrall by the remainder of      While it is impossible to determine exactly how decisions
+the race to insure its continuation. What is known is that the      were reached among Arachnids, certain functional aspects of
+Arachnids embraced a species-wide "communism"                       their social and military organization can be readily perceived.
+unimaginable to any other known intelligent race. Arachnid          Unlike most other star-traveling species, the Arachnids do not
+industry was totally centralized and, apparently, operated to       appear to have been interested in exploration for its own sake.
+provide a subsistence level of survival for all members of the      Humans, on average, are comfortable with higher population
+race. (There are some indications the reproducers' lifestyles       densities than most races, but not even Old Terra's Japanese
+were somewhat more "affiuent" than those of the neuters, but        could have endured the density Arachnids appear to have found
+this must be considered speculative at this time.) The Arachnids    comfortable. The population of Home Hive-2-A-1, for example,
+appear to have demanded that their "citizens" be maintained in      which had a total land area somewhat smaller than Old Terra's,
+sufficient health to insure the smooth, efficient functioning of    has been estimated at well over thirty billion, a figure which
+ their society; beyond that, all industrial potential was directed  would have produced pathological violence and social anarchy
+ into the construction and maintenance of the military              in virtually any other race. Only a species which accepted bare
+ infrastructure to protect that society from outside threats. In    survival as a "comfortable" level of subsistence could have
+ many respects, Arachnids may be thought of as having been          endured such crowding, and the figures become even more
+ organized on a permanent "wartime" basis, with all individual       appalling when one considers that this was a race of carnivores.
+ needs subordinated to the survival and expansion of the race as     It is quite obvious from physical evidence that the Arachnids
+ a whole. One of the things which Alliance military personnel        didn't simply eat other races; they ate one another, as well.
+ found most frightening about Arachnids was that the neuter          Precisely how members of the race were chosen to become food
+ warriors they encountered appeared to have absolutely no sense      sources for their fellows is unknown, but certainly all infants
+ of self-preservation. Rigelian and Theban fanatics had been bad     terminated once they had been determined to exceed the
+ enough, but at least both of those races had regarded suicide       required numbers went into the Bug food chain. It seems likely
+ attacks as a last resort. An Arachnid admiral, on the other hand,   that the Arachnids regarded this as a perfectly reasonable way to
+ apparently viewed his personnel precisely as a Terran or Orion      recoup at least a portion of the food "wasted" on unnecessary
+ might have viewed any other war machine--i.e., as totally (and      mouths.
+ reasonably) expendable in routine military operations. Perhaps
+ even worse, from the perspective of those who faced them in            Probably because of the population levels they found
+ combat, the neuter warriors appear to have accepted their           acceptable, however, the Bugs apparently felt much less
+ expendability with absolutely no rebellion. It has been suggested   pressure than most other starfaring races to locate additional
+                                                                     habitable worlds. Arachnid exploration appears to have been
+                                                                     undertaken only once all available planetary real estate had been
+
+
+- Starfire: The 5\raclinicf oninivoracity
+
+well filled with Bugs, but they devoted special attention to          but this does not mean Bugs were incapable of impressive
+particularly suitable stars, such as the five the Alliance            innovation. Their inability to operate strikefighters, for instance,
+classified as "Home Hive" systems. Without exception, the             placed them at a severe tactical disadvantage against the
+Home Hives possessed multiple habitable worlds and asteroid           Alliance, and their response to it--the gunboat--was both swift
+belts, and they served {in practice, if not by design) as the         and, given their racial limitations, highly effective. Indeed, the
+central nodes which tied the entire Omnivoracity together. The        Bugs appear to have originated the concept, carried out the
+sheer, concentrated industrial and military power of a Home           research and development, and placed the system in service in
+Hive system was terrifying to contemplate, and the Alliance's         less time than the Alliance took to duplicate it even after seeing
+military casualties in the horrific fighting required to break into   it in action. There is no doubt that the Arachnid tendency to
+one of them were staggering. In general, the Bugs do not seem         react rather than innovate was a pronounced advantage for the
+to have felt any particular concern over unexplored warp points.      Alliance, but it was never safe to rely upon it. The introduction
+While it appears to have been their policy to survey at least         of the monitor, for example, took the Alliance completely by
+three or four transits out from any Home Hive system to provide       surprise, yet in hindsight it was clearly no more than a logical
+a security zone, they do not appear, as other star-travelers did, to  extension of longstanding trends in Arachnid tactics and ship
+have felt a need to push outward. By Human or Orion standards,        design.
+Arachnid exploration and expansion moved with glacial
+slowness, but that may well have reflected thedifference between         It is difficult to characterize Arachnid military operations in a
+Arachnid and non-Arachnid concepts ofmilitary security.               non-Arachnid frame of reference. Strategically, the Bugs'
+Whereas c:tn Orion or Human strategist always wanted to know          decision to stand entirely on the defensive after the first year or
+what was on the far side of any warp point on the theory that it      so of the war certainly appears questionable to a Human or
+was better to now the worst immediately rather than risk being        Orion military analyst. In Alliance eyes, the renunciation of the
+surprised by unknown threats, the Arachnids apparently                offensive was tantamount to accepting eventual defeat, but the
+concentrated on building up an effectively impregnable military       Bugs don't seem to have seen it in the same light. Of course, the
+position before risking contact with any unknown threat. Thus         Arachnids had never before encountered a multi-system polity
+while the Federation and Khanate tended to be long, gangling,         {with the exception of the Crucians, whom they had driven
+widespread polities marked by huge numbers of sparsely-settled        entirely out ofexplored Arachnid space through a closed WP
+frontier worlds, the Ornnivoracity was compact, heavily               they could not locate) and may not have realized the true size
+populated, and extremely well fortified.                              and power of their opponents. On the other hand, they may have
+                                                                      understood precisely how powerful the opposition was and
+   An additional feature of the Ornnivoracity which caused the        simply decided that since they couldn't conquer such an
+Alliance to make several serious miscalculations early in the         immense sphere the only logical policy was to defend
+war was that the Arachnids had no developed interstellar              themselves in an effort to wear their enemies down. Without the
+communication network. Human and Orion space tended to be             ability to decipher their records, it is impossible to know the
+marked by an infrastructure ofnavigation buoys,                       reasoning behind their strategic stance, and the debate over
+communications relays, etc., but the Bugs were perfectly content      precisely what they thought they were doing will undoubtedly
+to rely upon courier drones and never emplaced communication          continue for many years.
+relay stations at warp points. As a result, there was no way to
+tell that the Arachnids claimed or had explored a star system            One undeniable advantage of the Arachnid strategy, however,
+unless one actually observed their planetary populations or           was that it compelled the enemy to come to them. Having once
+starships in it. There is enormous debate, even today, over            discovered how the Bugs regarded other species, the Alliance
+whether this represented a deliberate security decision on the         could never settle for anything short of their total defeat.
+part of the Arachnids or was simply the result of a lack of           Whether or not the Bugs realized this is impossible to say, but it
+ interest in exploration generally and of star systems without         didn't really matter. In practical terms, the Alliance was
+ habitable worlds in particular. Perhaps the most telling evidence     committed to an offensive war from the moment it stopped the
+ that it was a deliberate policy lies in the Arachnid practice {long   initial Bug incursions, and the Arachnid stance compelled the
+ unsuspected by the Alliance) ofpicketing every single system          Alliance to carry the war to them. Rather than dissipate
+ with permanently cloaked starships whose sole function was            resources on exploration in a frantic search for new ways to get
+ apparently to keep watch on the warp points and alert the             at the enemy and skirt known defenses, the Bugs {with the
+ nearest populated system to any incursion.                            notable exceptions of the Proxima Centauris and Kliean Raids)
+                                                                       let their opponents do the exploring. Once a point of contact
+   Technologically, the Arachnids appear to have been rather           was found, after all, it would lead in both directions and,
+ more like the Gorm than like Humans. They do not appear to            assuming a successful initial defense, Arachnid fleets could as
+ have pursued research for its own sake. From the evidence, an         readily use it to get at their enemies as their enemies could use it
+ Arachnid researcher was interested only in solutions to specific,     to get at them. And one must not forget those cloaked picket
+ known problems. If no problem existed, no research was done,          ships; on more than one occasion, Alliance survey forces sailed
+
+
+Starfire: Tlie Jtrqclinicf Omnivoracity
+
+into bloody ambushes because they had no idea they were             War One. They were entirely prepared to sacrifice their own
+already in space the Arachnids had explored and controlled. (In     personnel to wear down an opponent, and they appear to have
+addition, the inability to communicate with the Bugs or to          regarded the "spoiling attack" as a major defensive tool. Once
+decipher their records meant that, unlike any previous war,         the Alliance went on the offensive, the Bugs knew their enemies
+there was no astrogation data for the Alliance to capture. Since    would be assembling attack forces on the far side of any
+their intelligence services could make no sense of the data they    strategically important warp point, and they adopted the policy
+did capture, it was impossible even for ONI's accomplished          oflaunching frequent attacks oftheir own to prune back those
+astrographers to map Arachnid systems or gain even the vaguest      forces and preempt Alliance attacks. In a sense, it appears to
+notion of the Omnivoracity's true extent.)                          have been a simple extension of their basic tactical doctrine:
+                                                                    they knew the enemy was there and would have to fight to retain
+  Tactically, the Bugs were very different from anyone else the     control of the warp point, which meant he would be forced to
+Alliance's navies had ever fought. Arachnid military operations     accept battle if they attacked him. One major problem for
+were marked by enormous concentrations offrrepower and a            Alliance analysts was that they were never able to identify any
+deliberate pace no Human or Orion admiral would have                individual Arachnid commander (assuming there were such
+tolerated. Arachnid warships were much slower, tactically, than     individual commanders) and get a "feel" for his tactics. In part,
+their opposition because of the Bug practice of relying on          this resulted from the inability to communicate, which, in turn,
+commercial rather than military engines. Alliance admirals          meant that it was impossible to tap Arachnid communications
+were initially slow to grasp the advantage in strategic mobility    or analyze captured orders, but it went further than that.
+this conferred upon the Omnivoracity's ships, but even after they   Arachnid battlegroup command ships often could be identified,
+had done so, they felt no great temptation to build matching,       but no Alliance admiral ever succeeded in identifying an
+slow units. They preferred to utilize their tactical speed          Arachnid flagship. Indeed, some analysts argued that there were
+advantages to dictate the range at which engagements were           no Bug flagships; certainly the disorganization which often
+fought, and most of them regarded the Arachnid failure to           afflicted Alliance formations when flagships were destroyed in
+respond with equally fleet warships as a critical Bug failure. In   action was never observed in any Arachnid task force or fleet.
+fact, however, this would appear to reflect a fundamental
+difference in their strategic and tactical concepts.                   At the same time, the Bugs' telepathy (which, provable or not,
+                                                                    Alliance strategists and tacticians accepted as a given from 2362
+   Whereas a Terran or Orion admiral embraced Old Terra's           on) clearly had its drawbacks. It was, apparently, the reason
+Napoleonic dictum to "Ask me for anything but time," an             Arachnids could not operate fighters, since they seem to have
+Arachnid commander was apparently quite prepared to spend           required a certain "mental density" to function efficiently. No
+years preparing an operation in order to undertake it in such       Arachnid vessel smaller than a cruiser, warship or freighter,
+strength as to be unstoppable. Arachnid operations showed a         was ever observed (except for the Gunboat), and the Bugs
+distinct tendency to identify an objective the enemy simply had     appear to have had a peculiar sensitivity to really major
+to defend and then to drive straight towards it in overwhelming     casualties. While their combat efficiency was never noticeably
+force. Since their opponents could not concede the objective        degraded by losses in combat, the Alliance observed at Home
+without a fight, they were compelled to come within range of        Hive-1, and again at Home Hive-3, that massive loss of
+the Arachnid fleet, however slow it might be. There were, of         Arachnid life anywhere in a star system seemed to produce a
+course, drawbacks to this approach, particularly given the           state of shock or confusion in that system's defenders. At Home
+Alliance's monopoly on strikefighters, but the Arachnid              Hive-1, the frrst major planetary bombardment strike got in
+development of the gunboat markedly reduced that Alliance            without interception, courtesy of the "ElDorado" warp point,
+advantage, and the sheer ferocity of a Bug warp point assault        and the performance of the defending fleet was noticeably
+was horrifying. Given their willingness to sacrifice personnel,      disjointed thereafter. Some analysts have argued that this was
+ the Arachnids were quite prepared to launch enormous forces of      because the planetary strike had taken out some central
+ cruiser-sized vessels on simultaneous transits even into warp       command facility, but the degradation in Arachnid performance
+ points they knew were protected by heavy minefields, energy         extended to the tactical, as well as the strategic level, and one is
+ buoys, and OWPs, accepting both losses in transit and enormous      tempted to accept the Matsuhito hypothesis. Matsuhito argues
+ minefield kills in order to swamp the defenders. The                that if the Bugs were, in fact, telepathic, they may have sensed
+ introduction of the warp-capable gunboat can only have made         the sudden shock of the attack. It is estimated, after all, that the
+ this tactic more attractive to them, and classic Alliance WP        bombardment killed in excess of twenty billion Arachnids in a
+ defense doctrine had to be radically revised. Moreover, it          space of less than thirty minutes, and a telepathic race may have
+ should be noted that the Arachnid decision to adopt a defensive     suffered a sort of psychic shock or trauma as a consequence.
+ strategic stance did not preclude local offensive operations. In
+ many respects, the Bugs appear to have adopted a classic               Ultimately, the Arachnids presented xenology with its greatest
+ concept of attrition--one more effective and far more costly than   puzzle. They were the only species which no one else was ever
+ anything Humanity had ever seen, even during its own World          Continued on page 32
+
+
+�          � � Tlie Tecli :factory �                                                               .
+
+By Gregg Dieckhaus                                                    to an E.M.P. weapon. The M-E4 Thunder Cannon has a
+                                                                      rate of fire one and is capable of automatic fire. It can only
+           This is the next in our continuing series of articles      target one figure at a time, but may use spread fire to affect
+in which we present new units for Legions of Steel. We got            two units in a single fire action.
+alot of positive feedback from Legions of Steel players about
+the new units that we presented for LOS in issue #7 of The            THUNDER CANNON WEAPON CHART
+Tech Factory, so we are going to attempt to make this a
+somewhat permanent feature. Once again, Global Games has              Range 4  8  12  16  20       24
+been kind enough to review the units, new weapons, and
+have provided us with an "official" UPV. Hopefully, you               EMP      0  +1  +2  +3       +4
+will be able to use these units in your pick up games and             Mod- -1
+                                                                      ifier
+they will provide as much enjoyment for you as they do for
+
+us.
+
+                              Top Secret
+             U.N.E. Intellegence Report #420111
+
+                      Operation Plantetstorm
+                      Machine Construction
+
+During Operation Planetstorm, U.N.E. operatives discovered
+the following files with designs and specifications detailing
+several new machine variants. All U.N.E. commanders
+should instruct their troops on these possible variants and
+plan accordingly.
+
+Gl-E Nightmare with Thunder Cannon: (60 UPV)                                                       Top Secret
+                                                                                   U.N.E. lntellegence Report #420112
+           The G1-E Nightmare is a specialty unit of Machine
+origin. Based on a standard Nightmare frame, the Deadbolt                                  Operation Plantetstorm
+Launcher has been replaced by the ElectroMagnetic Pulse                                        New U.N.E. Units
+weaponry of the M-E4 Thunder Cannon. This unit is
+usually employed in Aquisition Hordes, where the objective            The following new Commandos are being deployed in
+is to capture enemy units for use in the Machine mind                 several U.N.E. sections. U.N.E. commanders and their
+vaults.                                                               troops should be aware of the new units. Squadron
+                                                                      Commanders should quickly learn to integrate them into
+Unit Gen Kills Walk Hero Lead Com- EW UPV                             their squads and plan their tactics accordingly.
+
+   Mod        Point Point mand                                        Reece Grenade Commando (46 UPV)
+
+Gl-E 0  1  4  -  -  -           0                                 60             U.N.E. reasearchers, intent on satisfying front line
+                                                                      commanders requests for quick units able to deploy multiple
+Unit Summary (Full Combat Loads)                                      grenades developled a variant of the PathFinder P.B.A.
+G 1 - E Nightmare:                                                    Armor that was able to hook on a reduced size Auto-GL.
+                                                                      The AutoGL is literally built into the PathFinder Armor, and
+           Thunder Cannon                                             is controled with power assisted prosthetics, thus making it
+           1 Nachmacher Grenade                                       possible for a man sized unit to wield the cumbersome Auto-
+          OEW                                                         GL. (Continued on Page 8)
+
+M-E4 Thunder Cannon:
+           The M-E4 Thunder Cannon is a smaller, less
+
+powerful variant of the M-E2 Thunder Lance. Operating
+under the same principles, the the M-E4, using an electrical
+discharger, can literally throw lightning bolts. These bolts
+can short out and fuse electrical circuits with a similar effect
+
+
+Legions of Stee{ Preview: ]u,nctio�n_ Point
+
+           In this issue of The Tech Factory, we are pleased to       Mark IIA1 Assault Fiend: Walk 6, 2 kills, Heavy
+give you a sneak preview of the newest addition to the                Deadbolt Launcher, Power Mace, and 1 point of
+Legions Of Steel universe - Junction Point, Campaign Pack             Leadership
+I. LOS- Junction Point cpntains rules and information on
+dozens of new units and weapons. It also includes a series of         G3B Predator: Walk 4, 1 kill, -1 general modifier,
+scenarios or "mini-campaign" in which the outcome of each             Thumper and Deadbold Launcher.
+scenario plays a vital role in available units and the outcome
+of the next scenario. This product also includes new rules            Mark III Al: Assault Fiend: Walk 4, 2 kills, -2 general
+and errata for existing figures.                                      modifier. E-Whip, Ice Rifle, and Blitzer Catapult. It
+                                                                      also has two fire actions.
+           Junction Point contains rules for over two dozen
+new figures for Legions of Steel. Below is a short summary       U.N.E.
+of some of them. Because of limited space, our discussion
+will be limited to new Machine Units and UNE. However ,               Powered Infantry Trooper: An outdoor counterpart to
+there is a multitude of new units for the Black Empire,               the underground commando: Walk 4, RZ-2 Ram Laser,
+Infranites, and Fantasions as well. (Editors Note: Our                and TOW-7 Missile Laucher.
+advanced copy ofJunction Point did not contain a complete
+updated weaons charts for all the new weapons. Therefore,             Powered Infantry Grenadier: A companion to the
+we can not give the specs for these new weapons.)                     Powered Infantry Trooper. Walk 4, RZ-2 Ram Laser,
+                                                                      B3 Grenade Launcher loaded with Plasma Grenades.
+Machines
+      G 1A Nightmare: Walk 4, 1 kill, M2 ScatterGun,                  Behomoth ASP R.X.S.: An outdoor version of the
+      Nachmachergrenade                                               Behomoth design: Walk 4, 2 kills,- 1 general modifier,
+                                                                      2 Auto RAM lasers (which can link), 2 TOW-7 Missile
+      G3A Predator: Walk 4, 1 kill, -1 general modifier,              Launchers, a Calliope Rocket Launcher, and an Auto
+      MH5- Protoplasmic Lacerator, two Spaz Rocket Packs.             GL.
+
+                                                                      Reece Trooper with Jump Pack: Walk 5,-1 general
+                                                                      modifier, RZ-2 Ram Laser and two Fade to Grey
+                                                                      Grenades (effectively Nachmacher Grenades). Also has
+                                                                      the capacity to make powered leaps over obsticals.
+
+                                                                            Legions of Steel- Junction Point contains errata for
+                                                                 old weapons and figures. Most of these changes were made
+                                                                 to increase play balance or give extra "oomph" to existing
+                                                                 figures. For example, consider the following change to the
+                                                                 Hellfire Cannon. The Hellfire Cannon is able to fire a
+                                                                 Hellfire Bolt, which allows the Hellfire Cannon to fire in a
+                                                                 concentrated bolt instead of its higher rate of fire. In
+                                                                 exchange for the lower rate of fire, the Hellfire cannon fired
+                                                                 in this mode has an improved "to kill" number.
+                                                                 The UPV' s of several units have changed as well. (Editors
+                                                                 Note: our advanced copy ofJunction Point did not contain a
+                                                                 revised UPV chart, so we are unable to tell you which units
+                                                                 changed)
+
+                                                                            Perhaps the most intriguing, and worthwhile piece
+                                                                 of the supplement, is the Junction Point Mini Campaign.
+                                                                 This campaign consists of seven linked scenarios - in which
+                                                                  the outcome of each determines forces availabe for use in the
+                                                                  next. Along with the actual scenarios comes a slue of rules
+                                                                  that can be used in multi scenario campain settings.
+
+
+Legions of Stee{'Preview: ]unction 'Point
+
+                                                                  its' fate is still inconclusive, or is ready for redeployment.
+
+                                                                  Global Games has basically take the position that units
+
+                                                                  "killed" in scenarios are mostly wounds and power armor
+
+                                                                  that has been made disfunctional. A true "kill" is a rather
+
+                                                                  rare and uncommon event.
+
+                                                                       Two kill units follow a different procedure for the
+
+                                                                  repair pool. The two kill unit repair chart allows for the fact
+
+                                                                  that a unit recieving a single kill can effectively become a         ~
+
+                                                                  permanent one kill figure.
+
+                                                                       Another area explored by Junction Point, is
+
+                                                                  experience points for figures. Figures participating in
+
+                                                                  battles can gain experience points for their outcome of their
+
+                                                                  actions. Whenever a unit accumulates experience equal to
+
+                                                                  the base UPV of the unit, an experience check is made. This
+
+                                                                  is essentially a roll on an exerience result table. Each Alien
+
+                                                                  power has their own expierience result table, and results
+
+                                                                  vary from no change, to +1 hero point, to conversion of
+
+                                                                  leadership to command points, to a command upgrade.
+
+Campaign Background - The Abduction                                          Junction Point looks like a worthy supplement and
+           The Junction Point campaign is set up by a short       a valuable expansion to the Legions of Steel Universe.
+                                                                  While not a necessary product, most Legions of Steel
+piece offiction. In the story, we find out that the machin~s      connoisseurs will find hours of fun and enjoyment in this
+have been able to capture a Black Empire transport carrymg        latest addition to the Legions of Steel Universe. All that
+over 400 psi - corp trainees. Lady Meline, a Sarraith             said, I would be bereft of my duty as reviewer if I did not
+Drakkar, and distant relative to the thane leads a mission to     mention what Junction Point is not. Junction Point calls
+recapture the freighter. This mission not only fails, but ends    itself a campaign pack, yet it is realistically a single mini-
+in disaster as Lady Meline is captured by Machine forces.         campaign. It does not address the need for a "real" Legions
+The Black Empire is sending another Talon to try to rescue        of Steel campaign system. A real system would include
+her. Meanwhile the League of Aliens governing council             rules for generation of different machine complexes,
+intercepts a message describing the battle, and in an attempt     machine production and repair rates in these complexes, and
+to learn more about the Black Empire Psi-Corp, decides to         how units interact between grids in a large machine
+send its' own expedition to Junction Point. This mission's        complex. Junction Point scratches the surface, and gives us
+objective is to snatch the Psi-Corp prisoners away from the       rules that can be adopted to a full scale campaign of this sort
+machines - ahead of the Black Empire.                             - yet leaves us yearning for a more in depth, detailed full
+                                                                  scale campaign system. Hopefully Global Games will
+            The special rules for this multi scenario campaign    address this need in the future.
+include the following topics: Orginization of Forces, Active
+Pool, Repair Pool, Casualties, Two Kill Figures, Point            Reece Grenade Commando:
+Averaging, Reinforcements, and Figures gaining rank.                         PathFinder P.B.A.
+While these rules are specific to the Junction Point mini                    Auto-GL with Plasma Grenades.
+campaign, they can be adopted for use in your own multi                      2 Forcewall Grenades
+scenario games.                                                              1 EW
+
+            Orginization of forces: The players total campaign    Unit Gen Kills Walk Hero Lead Com- EW UPV
+force is divided into two groups or pools of figures. These            Mod                    Point Point mand
+are the Acive pool and the Repair Pool. The Active Pool
+consists of all figures that are available to participate in the  RC-  +1   1  5              -  -          -              1       46
+next scenario, the repair pool consists of those figures that
+were eliminated in previous scenarios, but whose ultimate         GL
+fate has not yet been determined. Casualties recieved during
+the course of a normal scenario as of a result of a "kill" are
+placed in the repair pool. At the end of the scenario, a die is
+rolled for each figure in the repair pool. This die roll can
+determine whether the figure has utimitely been destroyed,
+
+
+Legions C~f- Stee( Scena.rio - ..Acquire
+
+Commando                                                                                 Machine
+Background:                                                                              Background:
+
+"It was unbelievable. We                                                                 :C1 sensors sweeping
+had fought our way through                                                               quadrant 10, sector 212.
+many sectors. Many of our
+buddies didn't make it this                                                              :Enemy forces detected
+far. But suddenly the battle
+felt different. Each time we                                                             :Deploy Internal Security
+headed laterally to a new                                                                horde to eliminate
+sector, we encountered stiff                                                             intruders.
+resistance; however every
+time we pressed forward,                                                                 :Interrupt procedure
+things went easy. Almost                                                                 initiated
+too easy. It's like they are
+trying to corral us or                                                                   :Higher priority algorithm
+something.                                                                               implemented
+I wonder what the demons
+are up to now"                                                                           :Seek replacements for
+                                                                                         organism information
+                                                                                         processors
+
+                                                                                         :Deploy Acquisition Horde,
+                                                                                         attempt to capture invaders.
+
+Forces and Setup:
+
+Commando:
+One Commando Section enters on tum 1 at the designated Commando entry points. (Marked with a "C")
+
+Machine:                                                                                 (Marked with an "M'')
+One Machine Acquisition Horde enters on on tum 1 at the designated Machine entry pants.
+
+           A Machine Acquistion Horde consists of the following units:
+           1 Mark II Assault Fiend
+           2 G1-E Nightmares
+           4 G 1 Nightmares
+           8 X1 Runaways
+
+Objective:
+
+The Commandos are attempting to sweep the area and eliminate all machine units.
+The Machines are attempting to capture Commando units. Victory is, in part, determined by how many Commando units the
+Machines are able to "jack" and disengage with. Players accumulate points equal to the UPV of an enemy unit if they destroy it.
+The Machines receive double a units UPV if they are able to "jack" a unit, and disengate with it. To succesfully disengage a unit,
+the Machines must exit the unit through a Machine entry point. The player that accumulates the most UPV points wins.
+
+
+V:N(:L'E JUYI:N'S BO'D}j SJ-(Qp_ -
+
+By Jay Clendenny                                                weapons, due to the heat situation and SRM's are a decent
+                                                                choice as well. The Gauss is probably the only heavy
+           The topic of discussion this time is the Solaris     puncher available that you can do other things with as well,
+system and what effect it has on 'Mech construction and         because of the very low heat and the delay time.
+tactics. Since Mech Warrior 2 works much the same way as
+Solaris does, many of these hints will be applicable and we                Several considerations must be taken into
+will discuss some of the differences between Mech Warrior 2     consideration when designing your 'Mech. An extra
+and Solaris. It is true that Solaris is out of print now, but   complication is the firing circuits. You must either fire your
+many groups play it off and on as a change of pace to their     weapons individually, or as a preset group. How you group
+regular games.                                                  your weapons goes a long way to either managing your heat
+                                                                or causing you to be under heat penalties much of the game.
+           The biggest difference with Solaris over regular     As you add weapons, try to determine which weapons will
+Battle Tech is the time scale and map scale are 4 times         go under what group. Look at your heat capacity as well.
+smaller. Weapons delay and increased heat are the order of
+the day. Overall, a game of Solaris is slower than a regular               No discussion of Solaris would be complete without
+game, because of this increased scale and that four turns of    looking at physical attacks and the increased chance of their
+Solaris are needed to equal one turn of regular Battle TecJ;t.  use. MW2 does not have physical attacks included in the
+'Mechs that are 'killer' in the regular world, can be at a      game, although both 'Mech's take damage from collision. A
+disadvantage in Solaris and Solaris 'Mechs are generally not    couple items that can be seen together are the inclusion of
+well thought of in the regular world.                           triple strength and a physical weapon. (Axes are the most
+                                                                common, but Solaris and level III rules include more play-
+           Some things never change: near max armor and         toys for warriors interested in this fair).
+good mobility are a must in both game systems. Heat sink
+balance might be off a bit on a regular 'Mech in the Solaris               With reduced weapons fire because of heat
+world; you might need an extra heat sink to shoot what you      restrictions, physicals become a good way to inflict heavy
+want and walk/run without heating to dangerous levels.          damage with no heat build up. Good things happen when
+                                                                any physical attack hits as you get a shot at the head or force
+            Many things have changed in the weapon area,        a piloting roll for a kick to the leg. There are several 'Mech
+especially with large energy weapons (especially ER's) that     designs to that take advantage of this. They have the
+work so well regularly, are a heavy liability in the Solaris    disadvantage of displaying brute strength in this area: when
+arena because of their heat generation and the fact that their  you have an ax, or see an ax, you know what they are going
+extra range usually does not matter. LRM's also have            to try for. There are more opportunities to be more subtle.
+problems, because of their minimum range requirement and
+the usual smallness of the Solaris arena. At the opposite                   Physical weapons weight a lot and do have some
+end; machine guns that are almost never used on regular          restrictions. You can't make two punches, (increasing your
+ 'Mechs, are down right deadly en-mass, because they             chance for a head hit) while lugging an ax around. Triple
+generate no heat and can fire every turn. 'Mechs with 7-10       strength has an advantage in only occupying space and not
+machine guns are not uncommon Solaris opponents, but in          weight. If you have room, you should include it, even if you
+ the regular world, they are not very good.                      don't intend to use it. It should also be noted that you may
+                                                                 try to include hand actuators on your design to avoid
+            Gauss and auto cannons fall mid-range in             punching penalties.
+ usefulness and are probably stronger in the Solaris arena
+ than normal. They still weigh and have longer delay times,                 Solaris also includes a modified form of aiming
+ but the heat is manageable. Mech Warrior 2 takes one of it's    where a specific half of a 'Mech can be targeted at a
+ major departures here as auto cannons guzzle ammo at crazy      modifier. Depending on your house rules, this can be open to
+ rates. While normal ammo loads are sufficient in the Solaris    some nasty problems. If your friends like to play it, we
+ World, huge amounts of ammo must be carried in Mech             recommend a 'snoozer' special with a couple LBX and
+ Warrior 2. Mech Warrior also features the chance to engage      shooting cluster high. A couple noggin shots and your
+ in longer range battles than the normal Solaris fare.           opponent will be out cold. If you are playing a can opener-
+ Medium lasers are a good weapon of choice and at least a        sandpaper type 'Mech, after you have the hole open
+ couple should be included on any design you have. Small         someplace, you may wish to shoot for that specific area with
+ lasers are a good alternative for machine guns for those of     the small stuff.
+ you who don't like lots of ammo. Streaks are excellent
+
+
+SOLARIS VI
+
+... with GEO-HEX�, the revolutionary,               At
+
+patented, tabletop terrain simulation                  Your
+
+system. Unlike a series of boring                      fingertips � � �
+
+rectangles or one off hills that limit your     . . 2126 NORTH LPIIIS PORTLAND, OR 97227
+
+possibilities, the GEO-HEX� system is                tel: 503 288 4805 fax: 503 288 8992 e-mail: GfOHfX@aol.com
+
+comprised of seven shapes engineered to                                                       BATTLETECH STRUCTURES
+
+simulate any portion of the earth's surface                                                                   Made under license from FASA, this new line will
+                                                                                                              have buildings and structures based on the Bat-
+you wish to duplicate. Whether you play                                                                       tletech universe. Our first offering, the Somerset
+                                                                                                              University Mech Facility is shown above on our
+historical, fantasy role-play, or Sci-Fi this                                                                 City Blox Set 02, Downtown Blocks. Our current
+                                                                                                              release, The Comstar FTL Message Center, a five
+system is designed for you. If you                                                                            building set, will be complete by Christmas '95!
+                                                                                                              Future planned releases include a farm and a spce-
+campaign, GEO-HEX� is the key to                                                                              port. Check your local hobby store!!
+
+simulating those battlefield maps you've
+
+studied for hours. If you just like to
+
+game, the GEO-HEX� system will
+
+provide beautiful, challenging terrain for
+
+you to explore. Tum your entire tabletop
+
+into a single hillside; run streams or
+
+waterfalls downhill to a river below; fight
+
+a battle on the beaches of some far away
+
+ancient sea; assault an enemy in
+
+mountainous terrain... All this and much
+
+more can be done with the unique shapes
+
+in the GEO-HEX� system. All our
+
+systems come finished and ready to use in
+
+your choice of green or desert flocking in
+
+two formats: Gamescape� our award
+
+winning original terrain;                  and
+
+Batt/escape�, a revolution in gameboard
+
+design with a I W' hex grid printed on the
+
+surface, a 1991 GAMA Origins award
+
+winner pictured here. Available at your
+
+local store, or contact us for a catalog.
+
+
+               13attfetech -.'P[aying tlie Percentages .�.
+
+By Mike Nelson                                                   the eleven possible modifiers (2D6) are shown. Next to that,
+
+When playing BattleTech, some players run smack                  is the Percentage of Possibility column. This column shows
+
+out in front of the bad guys and start shooting. While this a    you in percentage, the chance you have of rolling the
+
+glorious way for a Clan Warrior to die, it accomplishes very     modifiers with 2D6. Columns one, two and three are not
+
+little towards victory. What it will do is destroy your chances  essential to the process but are used to graphically
+
+of winning very quickly. Left to pure luck, you are at the       demonstrate the percentage difference between modifiers. In
+
+mercy of your opponent. Some might argue that luck is a          Column 1, consecutive modifiers and their corresponding
+
+major component ofBattleTech and other dice based games.         percentages are compared. In Column 2, modifiers two
+
+You can believe this if you want, but most players who           positions apart are compared. And finally, in Column 3 we
+
+win consistently do so by engineering their own luck on the      will compare modifiers' that are three numbers apart.
+
+battlefield.                                                     When information is displayed in this manner, an
+
+There are several forms of the heroic suicide                    interesting pattern emerges. The percentages mirror each         "
+
+mentioned above. Some players feed their 'Mechs out              other as they work towards a peak in the center of each
+
+piecemeal, cycling each of them through the enemy gauntlet.      column, kind of a mathematical pyramid.
+
+This accomplishes nothing more than getting your army cut        A quick note is needed here. All of the percentages
+
+to shreds one piece at a time. Others keep their main            were figured using a factor of2.77%. All of the percentages
+
+force just out of reach of the enemy, just over that hill, or ,  were then rounded off to the nearest whole number for use in
+
+around that next bend, where they will be available at a         the tables. You can obtain exact results if you want to
+
+moments notice. The problem is that the waited for               refigure everything.
+
+movement never arrives.                                          Let's use the example in Uncle Alvin's article as a
+
+A third type of player, wanting to strike fear into              kick off point for the rest of the article. The numbers that
+
+the enemy, sends his (or her) whole force into the jaws of       were compared were seven and eight. Using Table 2, f'md
+
+death at one time. This is reminiscent of the Charge of The      seven and eight in the Modifier Column. Trace the arrows
+
+Light Brigade in the Crimean War. Their fateful charge was       into the Percentage of Possibility Column. You can see that
+
+immortalized by Longfellow. "Stormed at by shot and shell,       seven has a 58% possibility and eight has a 42% possibility.
+
+Boldly they rode and fell, into the jaws of dea..." Well, you    Follow the arrows into Column 1 where they meet. The
+
+get the idea.                                                    difference between the two is 16%. In gaming terms it goes
+
+Unless you have a superior force, none of these                  something like this. With you having a 58% chance of
+
+attacks are going to accomplish anything solid. If you get       rolling a seven and your opponent having a 42% chance
+
+lucky, (there's that word again) your enemy will break and       of rolling an eight, you have a 16% better chance of hitting
+
+run. What usually happens though are a couple of really bad      your opponent! Better yet, if you really want to be optimistic,
+
+things. First, your opponent gets several nice, easy to hit      your opponent has 16% less chance of hitting you!
+
+targets. Adding insult to injury, more than one enemy 'Mech      From this point the percentage spread decreases
+
+will usually take advantage of your gift. More likely than       whether you move up or down Column 1. The percentage
+
+not, a whole bunch of enemy 'Mechs will want to take             spread in Column 1 between six and seven, and eight and
+
+advantage of your gift.                                          nine is 14%. Which again equates into a 14% better chance
+
+Second, your enemy gets the chance to move and                   of you hitting your opponent and a 14% better chance of
+
+shoot from cover, running his modifiers up. At the same          your opponent missing you. Now let's compare the
+
+time, your modifiers will probably remain small or               difference between six and eight now using Table 3. We
+
+nonexistent. By themselves modifiers might not win the           have already established the Percentage of Possibility for
+
+game, but by knowing how to use them, the odds can be            eight at 42%. Move back up the Modifier Column
+
+stacked in your favor.                                           and f'md six. Following the arrows over, we can see that the
+
+In Uncle Alvin's Body Shop, Tech Factory #6, the                 percentage for six is 72%. Tracking both arrows on into
+
+subject of modifiers and percentages was touched on briefly.     Column 2, the difference 30%. As before, let's put this in
+
+Uncle Alvin stated that "The general rule of thumb is to         game terms. With you rolling a six and your opponent
+
+move your opponent to above seven (modifier) while keeping       rolling an eight, you have a 30% better chance of hitting
+
+your numbers at seven or less. The change between a seven        your opponent than he does of hitting you!
+
+and eight is a 16% greater chance of a miss." It is these        Finally, in Table 4 we'll compare the percentage
+
+"percentages" that can make the difference between winning       spread between six and nine. The six still comes in at 72%
+
+and losing.                                                      (I promise, it didn't change.) Now find nine on the Modifier
+
+The accompanying tables show the Percentage of                   Column and move over again. The chance of rolling a nine
+
+Difference between modifiers. The tables are divided into        is 28%. One last time, follow the arrows over to Column
+
+five columns for ease of reference. In the Modifier column,
+
+
+'Batt{etecli - P{aying the Percentages
+
+3. There is a 44% difference between the two. This is a      is going on. This is a quick and dirty synopsis of the
+number you can definitely take to the bank! This time, you   potential that percentages hold. It is imperative that
+put it into game terms in your head. See what I mean.        you know how to maneuver strategically and tactically
+                                                             around the battlefield. By paying attention and playing the
+           The mathematical pyramid will continue even       percentages you can enhance that ability even more! With a
+further. All that is required is a paper and pencil          little extra effort, you can give yourself an advantage that
+in addition to a little effort. Although shots that have a   some might call unfair. Just remember, all is fair in love and
+percentage spread of four numbers are rare, it will still    war! Go get them!
+happen regularly enough that it is worth while to know what
+
+Table 1.0- Percentage of Possibility(% of Poss.)             Table 2.0 - Column 1
+
+Modifier �;. ofPoss.   Colwnn I    Colwnn2        Colwnn 3   Modifier �;. ofPoss. Column 1       Colwnn2     Colwnn3
+                        2/3- 3%
+   2 too�;.             3/4. 6%     214- 9"/o      215-17%   2   100%                             2/4- 9%     215-17%
+                        415- 8%     3/5- 14%       3/6-25%                                        3/5- 14%    3/6-25%
+                        5/6- ll%                   4n -33%                         2/3- 3%      . 4/6-20%     4n-33%
+                        6n-14%     4/6-20% '       5/8-42%                                        5n-25%      518-42%
+3    97"/�              718-16%                    619-44%   3   97%                              618-30%     6/9-44%
+                        8/9- 14%    5n-25%        7110-42%                                        719. 30%   7110-42%
+                       9/10 -ll%    6/8-30%       8/11-33%                         3/4. 6"1.     8/10-25%    8/ll-33%
+                      10/ll- 8%     719-30%       9/12-25%                                       9/11-20%    9/12-25%
+4    91"/�            ll/12- 5%    8/10-25%                  4   91%                            10/12- 15%
+                                   9/11-20%
+                                  10/12- 15%                                       4/5- 8-;.
+
+5    83"1�                                                   5   83%
+
+                                                                                   5/6 -u�;.
+
+6    n�;.                                                    6   72%
+
+                                                                                   6n -14"1�
+
+7    58"1�                                                   7-s&%~
+
+                                                                       ........ 718 -16%
+
+8    42"/�                                                   &-42%
+
+                                                                                   8/9-14%
+
+9    28"1�                                                   9   28%
+
+                                                                                   9/10 -11�1.
+
+10   17"/.                                                   10  17%
+
+                                                                                   10/11- 8"/a
+
+11   a-;.                                                    II  6%
+
+                                                                                   11/12- 5%
+
+12   3%                                                      12  3%
+
+Table 3.0- Column 2                                          Table 4.0 - Column 3
+
+Modifier %ofPoss. Colwnn I Column2                Colwnn 3   Modifier �;. ofPoss.  Colwnn I     Colwnn2      Column3
+
+2    100%                                          2/5-17%   2   100%
+                                                   3/6-25%
+                      213- 3%                      4n-33%                          2/3- 3%
+                                                   5/8-42%
+3    97%                          214- 9%          6/9 -44%  3   97%                            . 214. 9"/o
+                                                  7/10-42%
+                      3/4- 6%                     8/ll-33%                         3/4- 6%                   2/5 -17�!.
+                                                  9/12-25%
+4    91%                          3/5-14%                    4   91%                            3/5. 14%
+
+                      4/5- 8%                                                      415- 8%                   3/6 -25�;.
+
+5    83%                          4/6-20%                    5   83%                            4/6-20%
+
+                      516 -ll%                                                     516 -ll%                  4n -33e,!.
+
+6-72%~5n-25e;.                                               ,_,,.~
+
+                                                                                   6- 0                      518-42%
+
+7    58% ~"-30%                                              7   58%                            0o
+
+                                                                 42%~ 7/8- 16%                               1)19. 44%
+
+& -  42%                          7/9-30%                    �
+
+                      819-14%                                                                0               7110-42%
+
+9    28%                          8/10-25e,t.                ' - 2&%                            8/10-25%
+
+                      9/10 -ll%                                                    9/10 -ll%                 8/11-33�!.
+
+10   17%                          9/11-20e,l.                10  17%                            9/11-20%
+
+                      10/11 - 8%                                                   10/ll - 8%                9/12-25%
+
+11   8%                           10/12-15%                  ll  8%                             10/12- 15%
+
+                      11112- 5%                                                    ll/12- 5%
+
+12   3%                                                      12  3%
+
+
+Tfie Tecfi :factory - :New 'Batt[emecfis � �
+
+Type:3055                         Tons
+Name: PCA-2 Predator
+
+'. Tonnage:  65 Tons              65
+
+Internal Structure: Endo Steel 3.25
+
+             325XL                11.75
+
+                        5
+
+                        8
+
+                        5
+
+                        12 [24] 2
+
+                                  3           ..
+
+                                  4
+
+             208        13.0
+
+             Internal   Armor
+             Strucrure  Value
+
+Head:        3          9
+
+Center Torso: 21        31110
+
+Rt./Lt. Torso: 15       22/8
+
+Rt./Lt. Arm: 10         20
+
+Rt./Lt. Leg: 15         29
+
+     and Ammo:          Critical
+             Loc
+             LA         6         11.0
+             CT
+             LT         1         2.0
+             RT
+             RT         1         2.0
+
+Pulse Lsr H             1         2.0
+  LB-10 LA
+  LB-10 LA              1         2.0
+             CT
+             RT         1         2.0
+             LT
+             RL         1         1.0
+             LL
+                        1         1.0
+
+                        1         1.0
+
+                        1         1.0
+
+                        1         1.0
+
+                        1         1.0
+
+                        1         1.0
+
+         The PCA-2 Predator replaces the
+        Rifle with a LB-1 OX autocannon,
+and an additional Medium Pulse Laser.
+         Predator 'Mechs were designed to
+
+,, operate in Lances code named "Predator
+           A Predator Horde consists of
+       PCA-1 Predators, and a single PCA-
+  Predator. The PCA-1 Predators'
+
+
+                                                          20-723
+
+   Bushwacker ~
+
+20-639
+KGA-28 Kanga
+
+                                                                  Marauder lie
+
+20-638
+
+FOR MORE INFORMATION, VISIT YOUR LOCAL RETAILER. ORDER A PHOTO CATALOG BY CALLING TOLL FREE IN THE USA OR CANADA,
+                                       MONDAY THRU FRIDAY, 8:30 TO S:OO EST, 1(800) 543-0172 OR SENDING $4.00 TO:
+
+                                                          RAL PARTHA ENTERPRISES, INC.
+
+                                                            5938 CARTHAGE COURT CINCINNATI, OH 45112-tt97
+                                                                  PHONE: (513) 631-7335 FAX: (513) 631-0018
+
+
+The Tech :fa.ctory - New Batt{emeclis �
+
+                              Tons
+
+Tonnage:  55 Tons             55
+
+Internal Structure: Endo-Steel 2.75
+
+Engine:   275 XL              7.75
+
+Walking MP's:       5
+
+Running MP's:       8
+
+Jumping MP's:       0
+
+Heat Sinks:         16 [32] 6
+
+                              3
+                              3
+
+                    9.5 (Ferro Fibrous)
+
+                    Armor
+          ' 182
+
+          Internal
+
+          Structure Value
+
+Head:     3         9
+
+Center Torso: 18    27/8
+
+Rt./Lt. Tor:;o: 13  20/6
+
+Rt./Lt. Arm: 9      18
+
+Rt./Lt. Leg: 13     25
+
+                    Critical
+
+                    6         12.0
+
+                    1         2.0
+
+                    l         2.0
+
+                    l         2.0
+
+                    1         1.0
+
+Medium Lsr RT       1         1.0
+    (Gauss) LA
+    (SRM4) RA       2         2.0
+
+                    1         1.0
+
+                The Tight End was designed by
+      Tech Factory staff as a 'Mech that could
+:w:v::::p�.6 .., in a Solaris or a MechWarrior II
+
+           irOJilffi.c!nt. The over-abundance of heat �
+              allows the 'Mech to rapidly
+
+      dis:sip1ate the quick heat build up that is
+      characteristic of these two environments.
+      This 'Mech is intended to provide an
+       alternative to the machine gun heavy
+       environment that currently rules the
+
+     Solaris games. All weapons on the Tight Ef4!i8n1l�M
+
+       End have extremely short recycle times:
+             combined with its excellent heat
+
+       dis:sip1ati1Dn, make it an excellent choice
+
+
+� �                     The Tech :factory
+
+�----.------4r(.1"." -
+
+            ..
+
+        ,..,�
+
+  ,...,..-�- " ...-~
+
+ ~��
+
+
+Tlie Tecli :factory - New Eatt{eJVleclis �
+
+� Movement Type: Tracked
+
+arne: TGA-14 Tonga                    Tons
+
+Tonnage:            35 Tons           35
+
+Internal Structure:                   3.5
+
+Power Plant: 175 Fusion               10.5
+
+Cruising Speed: 5
+
+Flank Speed: 8
+
+                                      1.75
+
+                    , 107 (Ferro Fibrous)0.0
+                                      1.10
+                                      6.0
+
+                    Internal   Armor
+
+                    Structure Value
+
+                    4          27
+
+                    4          20
+
+                    4          20
+
+                    4          20
+
+eapons and Ammo:
+
+�Type                  Loc
+
+Large Pulse Laser Turret              7.0
+
+SRM-4                  Turret         2.0
+
+                       Turret         2.0
+
+                       Body           1.0
+
+                       N:
+
+       The Tonga Heavy Duty Tank
+
+attempts to combine the best of both
+
+proven and new technology in an
+
+endeavor to furnish a unit capable of
+
+thriving in various terrains.
+
+       The main drawback of the Tonga
+
+is its' weaponry range. With its' main
+
+weaponry having a maximum range of
+
+100 meters and its' backup systems
+
+. : having a maximum range of90 meters,
+
+the Tonga was suseptable to long range
+
+missile fire. While there is no reasonable
+
+explanation, other than bad luck, the
+
+�~""'~'''~''''''�''''''''Tonga quickly earned a reputation in the
+
+'""'""'"'.,..,...,",.,.,,.field as a vehicle that was susceptable to
+
+quick and violent deaths. It has been                                 '
+
+theorized that there was a design flaw in
+
+the armor that allowed weaponry to
+
+penetrate the treads and hit the Tonga's
+
+.. ammunition. Engineers have never been
+
+ets��'Wl~:i:"� < .����� able to prove this or find out any reason
+
+.:�: for the units            lack of fortitude.
+
+
+The Tech :factory #9 - 'Ba.t~[e.Jvlech- Sheet
+
+                                                              Armor Pts: 208                   TYPE: INNER-SPHERE 3055
+                                                                    CPV: 105                   NAME: PCA-1 PREDATOR
+
+                                                                                               TONNAGE: 65 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+
+                                                                                                       RUNNING: 8
+
+                                                                                                      JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               GAUSS RIFLE         LA
+
+                                                                                               MEDIUM PULSE LASER LT
+
+                                                                                               MEDIUM PULSE LASER CT
+
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER H
+
+                                                                                               AMMO:
+
+                                                                                               GAUSS RIFLE (8)     LA
+
+                                                                                               GAUSS RIFLE (8)     LA
+
+                           GUNNERY:                           PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                     RIGIIT ARM                   0000000000DOVBLE
+                                                                 1. Shoulder
+    1. Shoulder                        HEAD                      2. Upper Arm Actuator                                                10(20)
+    2. Upper Arm Actuator               1. Life Support
+                                       2. Sensors             1 3. Lower Arm Actuator                 HEAT SCALE
+1 3. Lower Arm Actuator                3. Cockpit
+                                       4. Medium Pulse Laser     4. Hand Actuator
+    4. Gauss Rifle                     5. Sensors                5. Reroll
+    5. Gauss Rifle                     6. Life Support           6. Rero/1
+    6. Gauss Rifle
+                                        CENTER TORSO             1. EndoSteel
+    1. Gauss Rifle                     1. Engine                 2. EndoSteel
+    2. Gauss Rifle                     2. Engine               23. EndoSteel
+2 3. Gauss Rifle                                                 4. EndoSteel
+    4. Gauss Rifle               1 3. Engine                     5. EndoSteel
+    5. Ammo (Gauss Rifle)                                        6. EndoStee/
+    6. Ammo (Gauss Rifle)              4. Gyro
+                                      5. Gyro                     RIGHT TORSO
+    LEFT TORSO                          6. Gyro                   1. XLEngine
+    1. XLEngine                                                   2. XL Engine
+    2. XL Engine                       1. Gyro                   3. XL Engine
+                                        2. Engine
+1 3. XL Engine                      23. Engine                14. Medium Pulse Laser
+                                       4. Engine
+    4. Medium Pulse Laser             5. Medium Pulse Laser      5. Jump Jet
+    5. Jump Jet                         6. Jump Jet              6. Reroll
+    6. Rero/1
+                              Engine Hits 00 0                    1. Reroll
+    1. Rero/1                                                    2. Reroll
+    2. Reroll                 Gyro Hits 00                    23. Reroll
+2 3. Reroll                                                      4. EndoSteel
+    4. EndoSteel               Sensors Hits 00                   5. EndoSteel
+    5. EndoSteel                                                 6. EndoStee/
+    6. EndoSteel
+                                                                  RIGIITLEG
+     LEFT LEG                                                    1. Hip
+    1. Hip                                                        2. Upper Leg Actuator
+    2. Upper Leg Actuator                                        3. Lower Leg Actuator
+    3. Lower Leg Actuator                                        4. Foot Actuator
+    4. Foot Actuator                                             5. Jump Jet
+    5. Jump Jet                                                  6. EndoSteel
+    6. EndoSteel
+
+
+The Tech :factory #9 - 13att[eJvlech Sheet
+
+                                                     Armor Pts: 208                            TYPE: INNER-SPHERE 3055
+                                                            CPV: 107                           NAME: PCA-2 PREDATOR
+
+                                                                                               TONNAGE: 65 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+
+                                                                                                       RUNNING: 8
+
+                                                                                                      JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               LB 10-XAC           LA
+
+                                                                                               MEDIUM PULSE LASER LT
+
+                                                                                               MEDIUM PULSE LASER CT
+
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER H
+
+                                                                                               AMMO:
+
+                                                                                               LB 10-X AC (10)     LA
+
+                                                                                               LB 10-X AC (10)     LA
+
+                                           GUNNERY:  PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+LEFT ARM                                                 RIGHT ARM                             000000000000UBLE
+1. Shoulder                                             1. Shoulder                            00
+                          CRITICAL HIT TABLE            2. Upper Arm Actuator                                      12(24)
+                                                     1 3. Lower Arm Actuator
+2. Upper Arm Actuator                                   4. Hand Actuator                              HEAT SCALE
+                                                        5. Reroll
+1 3. Lower Arm Actuator   HEAD                          6. Rerol/
+    4. LB 10-XAC          1. Life Support
+    5. LB 10-XAC                                        1. EndoSteel
+    6. LB 10-XAC          2. Sensors                    2. EndoSteel
+                          3. Cockpit                 23. Endo Steel
+                                                        4. EndoSteel
+    1. LB 10-XAC          4. Medium Pulse Laser         5. EndoSteel
+   2. LB 10-XAC           5. Sensors                    6. EndoSteel
+2 3. LB 10-XAC            6. Life Support
+                                                         RIGHT TORSO
+4. Ammo (LB 10-X AC)                                     1. XLEngine
+                                                         2. XL Engine
+5. Ammo (LB 10-X AC)                                    3. XL Engine
+                                                     14. Medium Pulse Laser
+6. Reroll                                                5. Medium Pulse Laser
+                                                         6. Jump Jet
+    LEFT TORSO               CENTER TORSO
+    l. XL Engine             1. Engine                  1. Reroll
+                                                        2. Reroll
+   2. XL Engine              2. Engine               23. Reroll
+1 3. XL Engine            1 3. Engine                   4. EndoSteel
+                                                        5. EndoSteel
+   4. Medium Pulse Laser     4. Gyro                    6. EndoSteel
+
+   5. Jump Jet               5. Gyro                     RIGHT LEG
+   6. Reroll                 6. Gyro                     1. Hip
+                                                        2. Upper Leg Actuator
+   l. Reroll                 1. Gyro                     3. Lower Leg Actuator
+                                                        4. Foot Actuator
+   2. Reroll                 2. Engine                  5. Jump Jet
+2 3. Rerol/               23. Engine                    6. EndoSteel
+
+   4. EndoSteel             4. Engine
+
+   5. EndoSteel             5. Medium Pulse Laser
+   6. EndoSteel             6. Jump Jet
+
+LEFT LEG                  Engine Hits 000
+1. Hip                    Gyro Hits 00
+2. Upper Leg Actuator     Sensors Hits 00
+
+3. Lower Leg Actuator
+4. Foot Actuator
+5. JumpJet
+
+6. Endo Steel
+
+
+Tlie Tecli �Jac{ory #9 - Ea~t[e:Mech �slieet
+
+                                                       Armor Pts: 184                          TYPE: INNER SPHERE 3055
+                                                             BPV:92                            NAME�. CRK-9B CRICKET
+
+                                                                                               TONNAGE: 55 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+                                                                                                     RUNNING: 8
+
+                                                                                                      JUMPING: 5
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               ERPPC               LT
+
+                                                                                               SRM2STREAK          RT
+
+                                                                                               SRM2STREAK          RT
+
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER RT
+
+                                                                                               MEDIUM PULSE LASER cr
+
+                                                                                               AMMO:
+
+                                                                                               SRM2 STREAK (50)    RT
+
+                                            GUNNERY:   PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+                                                                                               000000000000UBLE
+                                                                                               0000
+                           CRITICAL HIT TABLE                                                                      14{28)
+
+    LEFT FRONT LEG.        HEAD                            RIGHT FRONT LEG
+                           1. Life Support                1. Hip
+    1. Hip                                                2. Upper Leg Actuator
+    2. Upper Leg Actuator  2. Sensors
+                           3. Cockpit                  1 3. Lower Leg Actuator
+1 3. Lower Leg Actuator
+                           4. Rero/l                      4. Foot Actuator
+   4. Foot Actuator        5. Sensors                     5. Jump Jet
+   5. Jump Jet             6. Life Support
+   6. Rero/1                                              6. Reroll
+
+    LEFT TORSO                   CENTER TORSO              RIGHT TORSO
+    l. ER PPC                   1. Engine                 1. SRM2 Streak:
+                                2. Engine                 2. SRM2Streak
+   2. ERPPC                  1 3. Engine                  3. Ammo (SRM2 Streak)
+                                4. Gyro                14. Case
+1 3. ERPPC                      5. Gyro                   5. Medium Pulse Laser
+                                6. Gyro                   6. Medium Pulse Laser
+   4. Heat Sink
+   5. Heat Sink                 1. Gyro                   1. XL Engine
+   6. Heat Sink                 2. Engine                 2. XL Engine
+                             23. Engine                23. XL Engine
+   1. XL Engine                 4. Engine                 4. Heat Sink
+   2. XL Engine                 5. Medium Pulse Laser     5. Heat Sink
+2 3. XL Engine                  6. Jump Jet               6. Heat Sink
+   4. Heat Sink
+   5. Heat Sink            Engine Hits 00 0               RIGHT FRONT LEG
+   6. Heat Sink            Gyro Hits 00                   1. Hip
+                           Sensors Hits 00                2. Upper Leg Actuator
+    LEFT REAR LEG                                         3. Lower Leg Actuator
+   1. Hip                                                 4. Foot Actuator
+   2. Upper Leg Actuator                                  5. Jump Jet
+   3. Lower Leg Actuator                                  6. Rerol/
+   4. Foot Actuator
+   5. Jump Jet
+   6. Reroll
+
+
+Tlie Tech :factory #9 - 'Batt{e:Jvlecli Sheet
+
+                                                                                               TYPE: INNER SPHERE 3055
+                                                           Armor Pts: 116 NAME: PM5 PLAYMAKER
+                                                        5
+
+                                                           BPV:SO TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                      WALKING: 8
+
+                                                                                                      RUNNING: 12
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ERPPC               RA
+
+                                                                                               STREAKSRM2          LT
+
+                                                                                               STREAKSRM2          LT
+
+                                                                                               STREAKSRM2          CT
+
+                                                                                               AMMO:
+
+                                                                                               STREAK SRM2 (50)    LT
+
+                           GUNNERY:                        PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE               RIGHT ARM                          OOOOOOOOOOoousLE
+                                                           1. Shoulder
+    1. Shoulder                         HEAD               2. Upper Arm Actuator                                                   10(20)
+    2. Upper Arm Actuator              1. Life Support
+                                       2. Sensors       1 3. Lower Arm Actuator                    HEAT SCALE
+1 3. Lower Arm Actuator               3. Cockpit
+                                       4. Reroll           4. ERPPC
+    4. Hand Actuator                  5. Sensors           5. ERPPC
+    5. Ferro-Fibrous                   6. Life Support     6. ERPPC
+    6. Ferro-Fibrous
+                                                           1. Endo Steel
+    1. Ferro-Fibrous                                       2. EndoSteel
+    2. Ferro-Fibrous                                    23. EndoSteel
+2 3. Ferro-Fibrous                                         4. Endo Steel
+    4. Ferro-Fibrous                                       5. EndoSteel
+    5. Ferro-Fibrous                                       6. EndoSteel
+    6. Ferro-Fibrous
+                                                            RIGHT TORSO
+    LEFT TORSO                CENTER TORSO                  1. XLEngine
+   1. XLEngine                1. Engine                    2. XLEngine
+                                                           3. XLEngine
+   2. XL Engine               2. Engine
+                                                        1 4. Endo Steel
+1 3. XL Engine             1 3. Engine
+                                                           5. EndoSteel
+   4. StreakSRM2              4. Gyro                      6. EndoSteel
+   5. StreakSRM2
+   6. Ammo (Streak SRM2)      5. Gyro                       1. EndoSteel
+                              6. Gyro                      2. EndoSteel
+                                                        2 3. EndoSteel
+   1. Ferro-Fibrous           1. Gyro                      4. Rerol/
+                                                           5. Reroll
+   2. Ferro-Fibrous          2. Engine                     6. Reroll
+2 3. Ferro-Fibrous         23. Engine
+                                                            RIGHT LEG
+   4. Reroll                 4. Engine                      1. Hip
+                                                           2. Upper Leg Actuator
+   5. Reroll                 5. StreakSRM2                 3. Lower Leg Actuator
+   6. Reroll                 6. Ferro-Fibrous              4. Foot Actuator
+                                                           5. Endo Steel
+LEFT LEG                   Engine Hits 000                  6. Ferro-Fibrous
+1. Hip                     Gyro Hits 00
+2. Upper Leg Actuator      Sensors Hits 00
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Endo Steel
+6. Ferro-Fibrous
+
+
+        Tlie. 'fecli :factory #9 - 13~tt{e:Mech Sheet
+
+                                                            6 BPV: Ill NAME: TIGIIT END Armor Pts: 182 TYPE: ClAN 3055
+                                                                                              TONNAGE: 55 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+                                                                                                      RUNNING: 8
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:                    Location:
+
+                                                                                               GAUSS RIFLE              LA
+
+                                                                                               STREAKSRM4               LT
+
+                                                                                               STREAKSRM4               LT
+
+                                                                                               STREAKSRM4               RT
+
+                                                                                               ER MEDIUM LASER          RT
+
+                                                                                               ER MEDIUM LASER          H
+
+                                                                                               AMMO:
+
+                                                                                               GAUSS RIFLE (16)         LA
+
+                                                                                               STREAK SRM4 (25)         RA
+
+                            GUNNERY:                        PILOTING:
+
+HITS TAKEN: (Consciousness Number): lst (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                    RIGHT ARM                      0000000000 OOUBLE
+                                                               l. Shoulder                     000000
+    1. Shoulder             CRITICAL HIT TABLE                 2. Upper Arm Actuator                                    16(32)
+    2. Upper Arm Actuator
+                                         HEAD               1 3. Lower Arm Actuator                   HEAT SCALE
+1 3. Lower Arm Actuator                  l. Life Support
+                                        2. Sensors             4. Hand Actuator
+    4. Gauss Rifle                      3. Cockpit             5. Ammo (Streak SRM4)
+    5. Gauss Rifle                      4. ER Medium Laser     6. Reroll
+    6. Gauss Rifle                      5. Sensors
+                                        6. Life Support        l. Reroll
+   1.   Gauss Rifle                                            2. Reroll
+    2.  Gauss Rifle                      CENTER TORSO
+        Gauss Rifle                      l. Engine          23. Rero/1
+2 3.                                    2. Engine
+        Ammo (Gauss Rifle)                                     4. Reroll
+   4.   Ammo (Gauss Rifle)        1 3. Engine                  5. Rero/1
+   5.   EndoSteel                                              6. Ferro-Fibrous
+                                        4. Gyro
+    6.                                  5. Gyro                 RIGHT TORSO
+                                        6. Gyro                l. XLEngine
+    LEFT TORSO
+   1. XLEngine                           1. Gyro               2. XLEngine
+                                        2. Engine              3. ER Medium Laser
+   2. XLEngine
+                                   2 3. Engine              1 4. Streak SRM4
+1 3. Streak SRM4
+                                        4. Engine              5. Reroll
+   4. Streak SRM4                      5. Endo Steel           6. Reroll
+                                        6. Ferro-Fibrous
+   5. Reroll                                                   1. Reroll
+   6. Reroll                   Engine Hits 00 0                2. Reroll
+                               GyroHits 00
+   l. Reroll                    Sensors Hits 00             23. Reroll
+
+   2. Rero/1                                                   4. EndoSteel
+                                                               5. EndoSteel
+2 3. Reroll                                                    6. Ferro-Fibrous
+
+   4. EndoSteel                                                 RIGHT LEG
+                                                               1. Hip
+   5. Ferro-Fibrous                                            2. Upper Leg Actuator
+   6. Ferro-Fibrous
+                                                               3. Lower Leg Actuator
+LEFT LEG                                                       4. Foot Actuator
+                                                               5. Endo Steel
+l. Hip                                                         6. Ferro-Fibrous
+
+2. Upper Leg Actuator
+
+3. Lower Leg Actuator
+4. Foot Actuator
+5. Endo Steel
+6. Ferro-Fibrous
+
+
+The Tech :factory #9 - Eatt[eJVLech Sheet -
+
+                                                              6     Armor Pts: 263             TYPE:INNER SPHERE/CLAN 3058
+                                                                          CPV: 173             NAME: GTR-CLN GATOR
+                                                        RIGIITREAR                             TONNAGE: 85 TONS
+                                                            TORSO
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 4
+                                                                                                      RUNNING: 6
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               GAUSS RIFLE (C)     RA
+
+                                                                                               LRM 15 (C)          RT
+
+                                                                                               LRM 15 (C)          RT
+
+                                                                                               LRM 15 (C)          CT
+
+                                                                                               LRM 15 (C)          LT
+
+                                                                                               LRM 15 (C)          LT
+
+                                                                                               j AMMO:
+
+                                                                                               GAUSS RIFLE (16)    RA
+
+                                                                                               LRM 20(32)          RT
+
+~~!!!!!!!!:~~~~~~~~!!!!!!!!:~!!!!!!!!:~!!!!!!!!:!!!!!!!!:~!!!!!!!!:~!!!!!!!!:~~=~====: LRM 20 (32)                 LT
+
+                                            GUNNERY:                PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                RIGHT ARM                          0000000000 DOUBLE
+                                                           l. Shoulder                         000
+    I. Shoulder            CRITICAL HIT TABLE              2. Upper Arm Actuator                                   13(26)
+    2. Upper Arm Actuator
+                                        HEAD            1 3. Lower Arm Actuator                       HEAT SCALE
+1 3. Lower Arm Actuator                l. Life Support
+                                       2. Sensors          4. Gauss Rifle (C)
+    4. Hand Actuator                   3. Cockpit          5. Gauss Rifle (C)
+    5. EndoStee/                       4. EndoSteel        6. Gauss Rifle
+    6. EndoStee/                       5. Sensors
+                                       6. Life Support     l. Gauss Rifle (C)
+    l. EndoStee/                                           2. Gauss Rifle (C)
+    2. EndoSteel                                         23. Gauss Rifle (C)
+2 3. EndoSteel                                             4. Ammo Gauss Rifle
+    4. EndoSteel                                           5. Ammo Gauss Rifle
+    5. EndoSteel                                           6. EndoSteel
+    6. EndoSteel
+
+    LEFT TORSO                CENTER TORSO                 RIGHT TORSO
+    l. XLEngine               l. Engine                    l. XLEngine
+
+   2. XL Engine               2. Engine                    2. XL Engine
+1 3. XL Engine             1 3. Engine                     3. XL Engine
+                                                        14. LRM 15 (C)
+   4. LRM 15 (C)             4. Gyro
+   5. LRM 15(C)                                            5. LRM 15 (C)
+   6. LRM 15 (C)              5. Gyro                      6. LRM 15 (C)
+                              6. Gyro
+
+   l. LRM 15 (C)              l. Gyro                      I. LRM 15 (C)
+
+   2. AmmoLRM 15             2. Engine                     2. AmmoLRM 15
+2 3. AmmoLRM 15            23. Engine                   2 3. AmmoLRM 15
+
+   4. AmmoLRM 15             4. Engine                    4. AmmoLRM 15
+
+   5. AmmoLRM 15             5. LRM 15 (C)                 5. AmmoLRM 15
+   6. Case                   6. LRM 15 (C)                6. Case
+
+LEFT LEG                   EngineHits 000               RIGHT LEG
+l. Hip                                                  l. Hip
+2. Upper Leg Actuator      Gyro Hits 0 0                2. Upper Leg Actuator
+                           Sensors Hits 00
+3. Lower Leg Actuator                                   3. Lower Leg Actuator
+4. Foot Actuator                                        4. Foot Actuator
+5. Endo Steel                                           5. EndoSteel
+                                                        6. Endo Steel
+6. EndoSteel
+
+
+The Tech :factory #9 - Batt[e:Nlech Sheet
+
+                                                         Armor Pts: 263                        TYPE: INNER SPHERE 3025
+                                                               CPV: 141                        NAME: BLR-TD BATTLEMASTER
+                                                                                               TONNAGE: 85 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 3
+                                                                                                      RUNNING: 5
+
+                                                                                                      JUMPING: 3
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               PPC                 RA
+
+                                                                                               PPC                 RA
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               SRM6                LT
+
+                                                                                               SMALL LASER         LA
+
+                                                                                               SMALL LASER         LA
+
+                                                                                               AMMO:
+
+                                                                                               SRM6(15)            LT
+
+WARRIOR DATA NAME:         GUNNERY:                      PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                RIGHT ARM                         0000000000 SINGLE
+                                                            1. Shoulder
+    I. Shoulder                         HEAD                2. Upper Arm Actuator              gggooooooo 23
+    2. Upper Arm Actuator               I. Life Support
+                                        2. Sensors       1 3. Lower Arm Actuator                   HEAT SCALE
+1 3. Lower Arm Actuator                3. Cockpit
+                                        4. Reroll           4. Hand Actuator
+    4. Hand Actuator                   5. Sensors           5. PPC
+    5. Small Laser                      6. Life Support     6. PPC
+    6. Small Laser
+                                        CENTER TORSO         1. PPC
+    1. Reroll                           1. Engine           2. PPC
+    2. Reroll                           2. Engine
+                                                         23. PPC
+2 3. Reroll                      1 3. Engine
+                                                            4. PPC
+    4. Rero/1                           4. Gyro             5. Heat Sink
+    5. Rero/1                          5. Gyro               6. Heat Sink
+    6. Reroll                           6. Gyro
+                                                             RIGHT TORSO
+    LEFT TORSO                         1. Gyro               1. Medium Laser
+    1. Medium Laser                     2. Engine            2. Medium Laser
+    2. Medium Laser                                         3. Medium Laser
+                                  23. Engine
+1 3. Medium Laser                                        1 4. Heat Sink
+                                        4. Engine
+    4. SRM6                             5. Heat Sink         5. Heat Sink
+    5. SRM6                             6. Jump Jet          6. Heat Sink
+    6. AmmoSRM6
+                               Engine Hits 00 O              1. Reroll
+    1. Heat Sink               GyroHits 00                  2. Reroll
+    2. Heat Sink               Sensors Hits 0 0
+                                                         23. Reroll
+2 3. Heat Sink
+                                                            4. Reroll
+    4. Heat Sink
+    5. Heat Sink                                            5. Reroll
+    6. Reroll                                               6. Rero/1
+
+     LEFT LEG                                                RIGHT LEG
+    1. Hip                                                   1. Hip
+    2. Upper Leg Actuator                                    2. Upper Leg Actuator
+    3. Lower Leg Actuator                                    3. Lower Leg Actuator
+    4. Foot Actuator                                        4. Foot Actuator
+    5. Heat Sink                                             5. Heat Sink
+    6. Jump Jet                                              6. Jump Jet
+
+
+__The Tecfi :factory #9 - 13att[e:Mecli Sheet:
+
+            Vehicle Record Sheet                                       FASA Combat Value: 1164
+
+Unit Type: SBR-9N SABRE                 Driving Skill:
+                                        Gunnery Skill:
+Move. Type:  Cruise        Flank
+HOVER        Speed:        Speed:            Weapons & Ammo
+
+ Tonnage:      9             14
+25TONS
+
+                                                               Turret
+
+Control Tonnage:
+     1.25
+
+Power Amplifer:            Heat Sinks:
+      0                         10
+
+Internal Structure:        Turret:
+    2.5                      .7
+
+Armor Tons: Armor Points:
+
+6FF                  107
+
+Front:            27
+
+Left Side:        20
+
+Right Side: 20
+
+Rear:             20
+
+                                                                       REAR ARMOR
+
+Turret:           20
+
+             Vehicle Record Sheet                                                            FASA Combat Value: 1604
+                                                                       FRONT ARMOR
+Unit Type: TGA-14 TONGA                 Driving Skill:
+                                                                        REAR ARMOR
+Move. Type:  Cruise        Flank        Gunnery Skill:
+TRACKED      Speed:        Speed:
+                                             Weapons & Ammo
+Tonnage: 5                      8
+                                        LARGE PULSE LASER (7)
+I 35TONS                                SRM4 (2)
+Engine Rating: Tonnage: Engine Type:    SRM4 (2)               Turret
+                                                               Turret
+175          10.5 FUSION                                       Turret
+                                                               Body
+Control Tonnage: Lift Equipment:
+
+1.75                       0
+
+Power Amplifer:            Heat Sinks:
+
+         0                 10
+
+Internal Structure:        Turret:      AMMO SRM 4 (1) � 25
+
+3.5                        1.1
+
+Armor Tons: Armor Points:
+
+6.FF                  107
+
+Front:            27
+
+Left Side:        20
+
+Right Side: 20
+
+Rear:             20
+
+Turret:           20
+
+
+�  � �13att{eTecfi  S  c      e  n  a  r  i  o  �
+
+                           '        .
+
+                                    Surprise, Surprise
+
+BACKGROUND:
+
+     During the invasions known as the Chaos March, it was common practice to drop in a heavy company of 'Mechs to secure the
+Space Port. These drops did not always turn out as expected though.
+
+     Things didn't start well for Charlie Company on this particular drop - They had already lost a lance from their reinforced
+company when a lance of enemy aerospace fighters caught them still on board when they destroyed their drop ship. To make
+matters worse, in the confusion of the scrambled drop, they had landed well south of the Space Port - making them closer to their
+secondary targets than the primary. From where they landed, it was 3 hours to either the Power Plant or the Munitions Factory
+(They lay in opposite directions: east and west) and it was more than 6 hours to the Space Port due north.
+
+     Captain Binnar, the leader of Charlie Company, thought he finally got a break when he found out the Davion forces defending
+this world had split their forces. They had deployed a single lance at each the Power Plant & Munitions Factory, and had left only
+1 'Mech defending the Space Port (In preparation for the drop, a suicide Commando Squadron had entered out the spaceport and
+managed to sabotage three 'Mechs, placing them temporarily out of commission- with days to repair.
+
+     Captain Binnar believed that if he tied up the defender's two lances at the secondary targets, he could sneak one lance through
+to capture the spaceport from the single 'Mech guarding. it. And, if he got lucky, if either of the two secondary attacks were
+successful, he might even get a promotion out of it. Losing the secondary battles would not be good, but at least those battles
+would prevent the Davions from being able to get to the Space Port on time to keep it from falling. He could see the General
+stepping off the dropship now to reward him.
+
+     Contrary to the Marik Captain's plans, the Davion forces were able to retreat to an underground maglev transport system. By
+using the maglev trains, they were able to carry their 'Mechs back to the Space Port, and were able to get there an hour ahead of
+the Marik attackers. Once back, they had an hour wait, and put it to good use by partially rearming and repairing some armor
+damage to their 'Mechs.
+
+DESCRIPTION:
+
+The following scenarios simulate the battles fought by Charlie Company. The first two battles will determine the forces available
+for the fmal battle at the spaceport.
+
+SCENARIO #1: Attack on the Munitions Factory
+SETUP:
+MUNITIONS FACTORY POWER PLANT MAP
+
+                                                                                                                                  ~Ammo Factory
+                                                                                                                                  *Light Woods
+                                                                                                                               .Heavy Woods
+                                                                                                                               @Water
+                                                                                                                                      (/) Lv Change
+                                                                                                                                  (/})Rough
+
+                       t N
+
+     Use the Rolling Hills #1 from Map Set 3 and a Standard Map; lay them as shown above. The defender sets up first, west of
+the 08XX hex row on the Rolling Hills Map. The attacker enters on turn l from the east.
+
+
+~att{eTecli Scenario                                       �
+
+SCENARIO #2: Attack on the Power Plant
+SETUP: POWER PLANT MAP
+
+                                        ~Lv 2 Power Plant
+                                        �Light Woods
+                                        � Heavy Woods
+                                        �Water
+                                        (/) Lv Change
+
+                                        ~Rough
+
+                                          N
+
+                                        -t-
+
+     Use the River and Hill from Map Set 2 and a Standard Map; lay them as shown above. The defender sets up first on the
+River and Hill map east of the river. The attackers enter on tum 1 from the west.
+
+SCENARIO #3: Attack on the Space Port
+SETUP: SPACE PORT MAP
+
+                                        SRoad
+                                        @Concrete
+                                        ~ Lv 2 Space Port
+                                        �Light Woods
+                                        � Heavy Woods
+                                        �Water
+                                        (/) Lv Change
+
+                                        ~Rough
+
+     Use the City Ruins from Map Set 2 and a Standard Map; lay them as shown above. The defender sets up first, north of row
+08xx on the City Ruins map. The attacker enters on turn 1 from the south.
+
+LANCE DEPLOYMENT
+
+DEFENDING FORCES:
+           The defender consists of9 'Mechs.
+                                  Captain John Vacely (Gunnery 2, Piloting 3) BNC-5S Banshee
+                                  Lieutenant Max Johnson (Gunnery 3, Piloting 4) SPR-5S Salamander
+                                  Terry Percher (Gunnery 4, Piloting 3) ZEU-9S Zeus
+                                  Sergeant Sam Blants (Gunnery 3, Piloting 4) FLC-8R Falconer
+                                  Tom Zandes (Gunnery 3, Piloting 4) MAD-5D Marauder
+                                  Lieutenant Gary Robins (Gunnery 3, Piloting 4) CRK-9B Cricket
+                                  Sergeant Jenny Minverski (Gunnery 3, Piloting 4) GRF-lDS Griffm
+                                  Larry Minverski (Gunnery 3, Piloting 5) WVR-7D Wolverine
+                                  Tom Minverski (Gunnery 4, Piloting 4) ENF-5D Enforcer
+
+
+�  'Batt{eTecli Scenario � �
+
+DEFENDER DEPLOYMENT:
+The defender assignes four 'Mechs to the Munitions Factory (Battle 1), four 'Mechs to defend the Power Plant (Battle 2), and one
+'Mech as a reserve at the Spaceport (Battle 3). You must assign an Assault 'Mech as the reserve 'Mech,and one Assault and one
+Heavy 'Mech to battles 1 and 2.
+
+ATTACKERING FORCES:
+The attacker consists of Charlie Company of the 2nd Battalion, 3rd Marik Regulars.
+
+                                 Gary Tamp (Gunnery 3, Piloting 2) ALB-3D Albatross
+                                 Sergeant David Hamton (Gunnery 3, Piloting 4) BLR-3M BattleMaster
+                                 Captain Cindy Binnar (Gunnery 2, Piloting 3) AWS-9M Awesome
+                                 John McCormer (Gunnery 3, Piloting 4) PDR-1 Predator
+                                 Lieutenant Lura Mallory (Gunnery 3, Piloting 4) PDR-2 Predator
+                                 Eric Jewell (Gunnery 4, Piloting 4) TDR-7M ThunderBolt
+                                 Michelle Massin (Gunnery 2, Piloting 2) TMP-3M Tempest
+                                 Mike Hoffman (Gunnery 3, Piloting 4) GRF-3M Griffin
+                                 Scott McMorin (Gunnery 3, Piloting 4) SHD-5M ShadowHawk
+                                 Eric Crieds (Gunnery 4, Pil9ting 5) TRl Wraith
+                                 Lieutenant Dan Tomoe (Gunnery 3, Piloting� 4) GRM-PR29 Grim Reaper
+                                 Anshin Tafmun (Gunnery 3, Piloting 5) PHX-3M Phoenix Hawk
+
+A'ITACKER DEPLOYMENT:
+The attacker assigns four 'Mechs to each of the three battles. You must assign one Assault, one Heavy, and one Medium 'Mech to
+each battle.
+
+SPECIAL RULES:
+
+The buildings in all three battles may not be shot at, entered, climbed on, jumped on, or damaged in any way. The missile
+carrying 'Mechs may use Artemis IV, Narc, and Swarm ammunition, but ammuniton deployment must be decided upon before any
+of the 3 battles begin.
+Battles 1 and 2 are fought during the same time frame. The Davion survivors from battles 1 and 2 are brought back to fight at the
+SpacePort (Battle 3). A 'Mech with one or more legs missing or 2 gyro hits may not fight in the final battle. (The Cricket may
+fight with 1 leg missing but not 2).
+
+Repairs: Before the final battle at the SpacePort, each defending 'Mech is able to reload 1/2 of the Ammo they used in battles one
+or two. The Davion player may also replace up to 8 armor points per damaged location, up to a maximum of half the missing
+armor. He also has a pool of24 armor points he can place anywhere he chooses.
+
+Retreat: The defenders do not wish to give up the power plant or the munitions factory too easily. To reflect this, the defenders
+may not retreat until they are crippled. A 'Mech is considered crippled if it has any of the following conditions: 1 gyro hit, 2
+engine hits, missing torso, or no armor in 3 seperate damage locations. To disengage, a 'Mech must be able to run or jump off the
+edge of the map. (i.e. a succesfull piloting roll must be made)
+
+VICTORY CONDITIONS:
+
+If the attacker wins the Space Port battle and one of the other battles he wins. If the attacker wins both battles 1 and 2 but loses
+battle 3, the scenario is a a draw. If the attacker loses both battles 1 and 2, but wins the SpacePort battle, the scenario is a draw.
+Any other result is a Defender Victory.
+
+
+The Comyuter Corner- JvlecliVVarrior 2 -
+
+                                                                         MW2 gives you the choice ofjoining Clan Jade
+                                                              Falcon or Clan Wolf. Both have the same tutorials (only the
+                                                              'Mechs are slightly different) and will take you through the
+                                                              functions of piloting and shooting. Many control options
+                                                              can be used. Mouse, joy stick, keyboard, and several flight
+                                                              simulator joy sticks are supported. The game also contains a
+                                                              fictional story you can read as the game goes along.
+
+                                                                         The game is a simulation that will remind players
+                                                              of a Solaris type system. Each weapons system has a unique
+                                                              delay, and you can remain airborne for extended periods of
+                                                              time by using jump jets. All 'Mech's available to the player
+                                                              are either Clan OmniMechs or Clan refits of older 'Mechs.
+                                                              Some other Innersphere 'Mechs will be found as opponents
+                                                              in some of the scenarios.
+
+                                                                         One major difference that players will notice right
+                                                              away is the difference between some weapons in MW2 and
+                                                              Battletech. ER large lasers, ER PPC's, and the smaller
+                                                              cannons all have much shorter ranges than you would expect
+                                                              to see. The Gauss is the king of the range game, with almost
+                                                              double the range of the n;;,xt weapon. There is no difference
+                                                              between SRM and Streak SRM ranges. Players will also fmd
+                                                              out that auto cannons munch tons of ammo at a very quick
+                                                              pace. A quick hit of the space bar will rip 3-5 shots. To use
+                                                              the AC/20 for any length of time requires 4-5 tons of ammo
+                                                              at least.
+
+           As most of you already know, the long awaited
+Mech Warrior 2 is now out and is the subject of our
+computer comer attention this time around.
+
+           MW2 offers a huge step forward from the original,
+but this bench mark game comes with a heavy penalty: the
+system requirements are very strict. You need at least a
+486/66, 8 meg RAM, SVGA, MS-OOS 6.0, Double-speed
+CD-ROM, and 45 meg of hard drive space. A good, fast
+video card is also needed for optimum game performance.
+486/100 (my system) is good, but you probably need a
+Pentium for the best performance or the system can get slow
+to respond to commands.
+
+                                                              You have many options available for controls. Enhanced
+                                                              imaging, night vision, various camera angles, and a
+                                                              overhead shot highlight views available for your use. You
+                                                              have the standard 3 firing circuits (just like Solaris) to link
+                                                              your weapons into fire groups. Damage displays and radar
+                                                              on a HUD display give you lots of things to look at.
+
+                                                                         You can modify your 'Mech as you see fit before
+                                                              departing on each mission. If you have lance mates, you can
+                                                              assign them 'Mechs of your choice. If you complete your
+                                                              mission, you get to move on. If you fail, you get to do it
+                                                              again and again. If you are not playing the Clan campaign
+
+
+The Com_p1t.ter Corner- :M.ecliWarr�ior ;z --
+
+games, Trials of Grievance are available to you to test out         speed; you are moving straight in a hurry, but must slow
+                                                                    down to improve manuvarability.
+'Mechs on any planet surface against opponents of your
+                                                                               There is a design solution to this problem and it is
+choice in either s     combat.                                      also a non-standard Battle Tech tactic. Most 'Mechs can
+                                                                    jump for the majority of their regular movement. To fix the
+Most 'Mech designs in use for this game revolve around              lack of turning ability, include one or two jump jets on your
+some Tech Factory standards. You need all the armor you             design. You can run at high speed and tap the jump key.
+can get, decent mobility, and plenty of heat sinks. (You            While jumping; you can break off hard turns in any direction
+should check on the mission parameters to figure out if you         you wish. A skilled Jennur pilot can maintain speed and
+can 'fudge' on heat sinks; the ice planet is nice). For custom      change direction on a dime. Designs are not limited to your
+designs, some weapons of choice are several Streak SRM's            personal 'Mech as you may have your mates take one of your
+(after getting lock-on, their missiles will change direction to     designs. Remember though, the AI does not have your skill
+hit the target 'Mech) and a couple ofER mediums. LRM's              in working the 'Mech. Computer Lance mates don't hit very
+are a good choice as they can 'indirect' around terrain to hit      well, so ammo adequite for you, may leave your mate empty.
+their target. The Ultra AC/20 also has it's uses in some            Heavy armor, plenty ofheat sinks, and a couple of big
+scenarios and is just fun to use. Bring plenty of ammo for it       energy weapons seem to work the best. When designing
+and watch the pieces come off your target. Make sure you            'Mechs for your lancemantes. rember the AI does have some
+have a good set ofback-up weapons when you run out of               good tricks with jumpers, so try to work in jump jets as well.
+ammo for the b �                                                    It may help your mate stay alive longer and keep one of the
+
+                                                                             units as well.
+
+                    �                                            y             Your opponent is not exactly hot stuff and you must
+                                                                    usually destroy many enemy units to accomplish your
+A problem with the faster 'Mech designs that is not                 mission. It will be virtually impossible to recreating any of
+                                                                    these battles on the game board, because you would have a
+in the regular game (or any other aspect of Battle Tech) is         hard time to recreating such a success in the game. (Unless
+                                                                    you gave all your enemies 6 gunners and you made yourself
+the loss of steering control at high speed. You simply will         a 0 or a 1).
+
+not make those nice, hard turns that are possible at lower                    I enjoyed playing MW2, but I am not a real
+                                                                    simulator fan. For those people who like simulators, this is a
+speeds. In this respect, think of it as an airplane at high         great game. For those of you that are not a real fan of them,
+                                                                    but a fan of Battle Tech, the game is ok, but I can't wait for
+                                                                    the network/modem play of head to head action when it
+                                                                    becomes available and I can get rid of the computer sissies
+                                                                    and get a chance to kick some real butt.
+
+                                                                    Editors note: Ifyou do get stuck, their are two phrases to
+
+                                                                    remember: CTRL+ALT+SHFT BLORB and
+                                                                    CTRL+ALT+SHFT ICANTHACKIT.
+
+
+        The Tech :factory: Editor's Notes . �
+
+ Starfire: The Arachnid Omnivoracity, continued from page 4
+ able to understand. Incomprehensible as the genocidal impulses of the Rigelians may have been initially, it was still possible to
+ consult their surviving records and determine what had driven them and to construct models to predict and study their behavior.
+ The same was true, on a lesser scale, for the Federation'in its war with the Theban theocracy, but no one could even communicate
+ with the Arachnids. They were--and remain--the great, faceless menace, the very personification of the pre-space Human
+ nightmare of the utterly incomprehensible "alien menace," which undoubtedly accounts for the enduring fiiscination they hold not
+ simply for Human but for Orion, Ophiuchi, and Gorm xenologists, as well. And it also, no doubt, helps expiain the ferocious
+ determination with which the fleets of the Alliance hunted down and destroyed every single Arachnid in existence. The Rigelians
+ had been exterminated because the Alliance of that war had no choice; it seems likely the Arachnids would have been
+ exterminated even if the ISW-4 Alliance had been offered another option. Even the Ophiuchi, who had refused to take part in the
+ bombardments of Rigelian civilian populations, participated unflinchingly in the destruction of the Arachnid race.
+
+      And perhaps that harsh, merciless attitude should come as no surprise, for whatever the truths of Arachnid military policy,
+ social organization, philosophy, communication, and ultimate objectives may have been, their consequences were only too evident
+ to the Grand Alliance and its citizens. The Fourth Interstellar War was the most costly--in civilian, as well as military casualties--
+ that any of the Alliance's members had ever fought.
+
+ Editor's Notes: Well it is coming up on that dreaded crunch time and it looks like we just might make our self imposed deadline
+ for this issue. If we're lucky, you will be reading this in January (meaning we got it out to the distributors early December).
+
+       This issue marks another several firsts for The Tech Factory. The most significant is the addition of some sponsors. Both
+ Ral Partha, and Geo Hex have decided to advertise in our magazine. Both of these companies make quality products that enhance
+ play and enjoyment of Battletech games. I would like to thank them for their support, and ask you, our readers to support them in
+ any way that you can. And if you do talk to them, let them know that you saw their advertising here in The Tech Factory.
+
+      This issue, we have in~luded a neat article on percentages by Mike Nelson. Mike has become a regular contributor to the
+ Tech Factory. In addition to the percentages article, Mike has submitted some sketches of the Vulture OmniMech variants. He
+ also has complimented us by coming up with a technical drawing for the GTR-42 Gator that we published in The Tech Factory:
+ Issue #6. Speaking of older issues of The Tech Factory (that was a very nice segway wasn't it.), make sure that you get all of your
+ back issues! We are starting to run really low on some of the early issues. Back issues are available for $5.50 each (This covers
+ the cost of the magazine plus shipping and handling) to: Gregg Dieckhaus, 1223 Dunloe, St. Louis MO. 63021
+
+       I also got some very nice art from Harold (Somebody) Jr. Harold, I really like your art, but I messed up and threw away your
+. return address. To make matters worse, I can't even read the last name. Anyway the two pieces of art are a Tank in front of a
+
+ crashed 'Mech, and a pair of elementals jumping into battle. I apologize again, but please contact me as soon as you can.
+
+  . � 1have changed E-mail addresses. My new E-mail Address is gdieck@anet-stl.com (News Flash: As ofthis writing, I have
+
+ put up a basic web 'page. It is located at: http://webusers.anet-stl.com/-gdieck/tfhome) ANET is an internet provider in the St.
+  Louis area. They will have local sites in St.Louis, Dallas, and Fort Worth, and soon will have local sites in Chicago. Basic
+  internet services start at $9.95 a month, and they provide unlimited PPP access for $20.00 a month. Anyone interested in this
+ should contact them at 314-653-ANET, or toll free 1-800-776-8894, or check out their home page atWWW.ANET-STL.COM.
+  Until next time ....
+
+
+In This Issue:
+
+BATTLETECH:
+
+   Seven new BattleMechs and two new vehicles.
+
+   Playing The Percentages - An in depth look at how to
+       manipulate hit percentages to your best advantage.
+
+   Scenarios-
+       BattleTech Mini Campaign - SD;rprise, Surprise.
+           Join Charlie Company as they fight during
+           the Chaos March. The results of each battle
+           determines forces available in future battles.
+
+   The Body Shop - Uncle Alvin takes us on a tour of
+       Solaris and gives construction advice for the Solaris
+       arenas.
+
+STAR FIRE:
+
+   An Encyclopedic Galactic report on the Arachnids.
+
+LEGIONS OF STEEL:
+
+    Sneak Preview: Junction Point -We provide our readers
+       with a preview of the new LOS Campaign Pack.
+
+    New Units - Two new units are provided for your LOS
+       enjoyment.
+
+    Scenario- Acquire: Using their new Acquisition Horde,
+       the Legions of Steel attempt to capture a commando
+       raiding force.
+
+COMPUTER CORNER:
+
+    MechWarrior 2- Review and strategy discussion.

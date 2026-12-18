@@ -1,0 +1,2094 @@
+SOURCE: https://files.spawningpool.net/docs/Tabletop%20Gamez/Vault%202.0/tabletop-gaming-magazines/Battletech%20Magazines/Mech-Tech%20Factory/The%20Tech%20Factory%20%20Issue%20%23%208.pdf
+LIVE FETCH: 20261218010151 UTC
+FILE: pages/spawningpool/spawningpool_tech_factory_issue_08_20261218.pdf
+TITLE: The Tech Factory Issue 8
+
+$4.25                        ISSUE#8
+
+              I i "l*'fS" .
+
+       a �aming {Journal \
+
+
+.          Tlie Tecli :factory
+
+   Page          TABLE OF CONTENTS
+   1:
+   2-5:    Article
+   6-9:    Table of Contents, Publishing Information.
+   10-12:  Star Fleet Battles- Frax X-Ships.
+           Legions of Steel - Unit Identification Charts.
+   13:     The Tech Factory BPV System - Calculation
+   14-16:  Sheets.
+   17:     BattleTech Weather Rules.
+   18:     BattleTech -Not 200 Tons Again!
+   19:     Artwork, by Joseph Byrd.
+   20:     'Mech Descriptions.
+   21-28:  'Mech Descriptions.
+   29:     'Mech Descriptions.
+   30:     'Mech Sheets.
+   31:     BattleTech Scenario- Intellegence Raid.
+           BattleTech Scenario- Bolts of Fun.
+   32:     The Computer Comer -
+           XCOM: Terror From The Deep.
+           Editors Notes, Submission Guidelines.
+
+Tech Factory Staff: Gregg Dieckhaus: Editor, Kent Logsdon, Jay Clendenny, Allen Phelps
+                                   Special Assistance: Dick Herbert
+                                          Cover Art - John Krus
+
+                           Interior Art: Awesome (pl7)- Joseph Byrd
+          'Mech Displays: Kent Logsdon. Drawn on a Mac IIcx, using Canvas 3.01.
+
+The Tech Factory is published three times a year and can be ordered by mail or found in better game stores throughout the country.
+
+Subscription rates: A one year subscription (3 issues) is $12.00. (U.S. Funds). Please state which issue number you would like
+
+your subscription to start with. Subscriptions are only available to an address in the U.S. or Canada. Due to circumstances
+
+beyond our control, we are unable to take subscriptions to addresses in the State of Missouri.
+
+All subscription payments should be sent to: The Tech Factory, Care of Gregg Dieckhaus, 1223 Dunloe, St.Louis, MO. 63021.
+
+Please make checks payable to Gregg Dieckhaus, we cannot accept checks made to Tech Factory
+
+The Tech Factory, Issue #8: Published August, 1995. All material published in The Tech Factory becomes the exclusive property
+
+of the publisher, and may not be republished without permission.
+
+We welcome submissions of material and artwork. Items used will be paid for by our standard rates.
+
+BATTLETECH is a registered trademark owned by FASA and is used without their permission.
+
+All StarFire material is owned by Amarillo Design Bureau and is used with their permission.
+
+LEGIONS OF STEEL is a registered trademark owned by Global Games and is used with their permission.
+
+DISCLAIMER: All Battletech material in the Tech Factory has been written exclusively by Tech Factory Staff or has been
+
+submitted by our readers. No 'Mech, article, or rule discussed in this magazine is official. Any questions about material in the
+
+Tech Factory should be sent to us and not FASA or Global Games.                                                              �
+
+All StarFleet Battles material was developed by Amarillo Design Bureau.
+
+Not 200 Tons Again, is published with permision of Australian Realms.
+
+
+      Tlie Tecfi :factory #8 - Star J{eet 'Batt[es
+
+ FRAX X-SHIPS
+
+                                 Copyright@ 1995 Amarillo Design Bureau
+       As the Klingons began experimenting with improved
+ technology, they received reports that their enemies (as well as
+ their allies) were also working on such systems. Realizing that
+ their fleets (which were, after all,. mostly composed of non-X
+ units) might be faced with improved technology in the near future,
+ the Klingon High Command directed the development of several
+ training packages to familiarize active starship commanders with
+ the new technologies and their capabilities. In the press of
+ wartime security, most of the Commanders were simply told that
+ the programs for their training simulations were an upgrade to
+ hone their battle skills. They were not told that the Frax (who
+ were pressed into computer service for this mission) ships in the
+ simulation were based on specifications for the systems that
+ were already being tested for real warships.
+       The most promising Klingon officers, the ones selected for
+ service on the new technology ships, would hone their initial skills
+ flying simulations of improved ships such as the OX and FX
+ against these same Frax ships, as well as flying the Frax X-ships
+ themselves.-steven P Petrick
+
+ (R91.924) FRAX IMPROVED COMMAND CRUISER (CCX): The
+ premier battle simulation intended to serve as the centerpiece of
+ the new Frax battle lines. This ship was used to test both the
+ single ship and the X-squadron theory in the Klingon simulations.
+  The ship was designed with slightly more firepower than the OX,
+  but significantly less power. This may have been a reflection of
+  the an imbedded reflex of the programmers to design a ship
+  intended to operate with consorts.
+
+        DATA: Four spare shuttles, service date Y178, Docking 10,
+  Explosion 25, Command Rating 10, First Generation X-Ship.
+
+  (R91.914) FRAX IMPROVED LIGHT CRUISER (CWX): The
+  CWX was designed as a consort for the CCX. The CWX had less
+� firepower than the comparable Klingon D5X (lacking two GX
+  drone racks) and slightly less power.
+
+        DATA: Four spare shuttles, Service date Y178, Docking 6,
+  Explosion 18, Command Rating 8, First Generation X-Ship.
+
+  (R91.915): FRAX IMPROVED DESTROYER (DWX): The third
+  ship in the Frax X-fleet was this design, intended as an opponent
+  for the FX. Like the other Frax X-ships, it was a significant
+  improvement, but not quite up to the same capabilities as the
+  Klingon X-ships it was expected to oppose in the simulators
+  (although more than able to give a non-X cruiser commander
+  nightmares!). The ship had about the same firepower as the FX,
+  but lacked the FX's power curve.
+
+        DATA: Two spare shuttles, Service date Y178, Docking 4,
+  Explosion 14, Command Rating 7, First Generation X-Ship
+
+       There was an X-Scout version of this ship which replaced
+  the three disrupters with four special sensors. All data is the
+  same as the DWX except: BPV 183/103.
+
+ STAR FLEET BATTLES UPDATE
+
+        Things are really moving in SFB. Following the spring
+  releases (Module M Marines and F&E-2 Marine Assault),
+  Captain's Log #17 (with a new tournament countersheet) proved
+  to be the best issue of all time. But less than a week later, even
+  CL#17 was eclipsed by the most explosive SFB release of all
+  time, Module C4 with NINE new races and 12 new weapons!
+  Even as the galaxy tried to gather its wits from that blockbuster,
+  Module AS appeared with 95 new ships for SFB, including fast
+  cruisers, modular heavy war destroyers, police flagships, mobile
+  carriers, and more new ships. Now on the slipways is Module 04
+  with battle squadron SSDs including the new Scout-Carriers.
+
+
+CREW UNITS                              ADMINISTRATIVE SHUTTLES                                      FRAX X-COMMAND
+                                                                                                              CRUISER
+            * 10 IDEIIT                 HIT POIIITS             IIOTES          SHIP DATA TABLE
+                   20                                                                                                           SHIELD *I
+                   30                                                       TYPE          = CCX
+                                                                                                                        MOVEMENT COST = 1
+                                                                            POINT VALUE = 225
+                                                                                                          EM COST =6 HET COST =5
+                                    40                                      BREAKDOWN = 5-6
+
+                                    40                                      SHIELD COST = 1+1
+                                                                            LIFE SUPPORT = 1
+                                        TWO SHUTTLE BAYS - NO TRANSfERS.
+
+I I I I I I I I I BOARDING PARTIES      TRANSPORTER DOMDS                   SIZE CLASS = 3
+
+                                    ~~~I' PROBES I I I I I I lolololololol  REFERENCE = 91.924
+
+                                                                                3 UIM STANDARD
+
+                                        I I I I 15 1                        FIRST GENERATION X-SHIP
+
+TVPE I OFFENSIVE PHASER TABLE
+
+DIE RANGE                                    6- 9- 16- 26- 51-  HIT & RUN         TURN MODE  SPEED
+                                        5 8 15 25 50 75                           c
+ROLL 0 1 2 3 4                                                  DERFACS                1      2-4
+
+I 98765 54 3 2 I I                                                D                    2      5-9
+2 676554 3 2 1 I 0
+3 75544 4 3 I 0 0 0                                                  UIM          t1J  3     10-14
+4 64444 3 2 0 0 0 0                                                                          15-20
+                                                                 I I I I               4     21-27
+5 5444 3 3 I 0 0 0 0
+6 44 3322 00 0 0 0                                                                     5       28+
+                                                                                  1�-1 6
+
+I!I ; a a a::I DRONE RACKS                                                  TYPE Ill DEFENSE PHASER
+
+M; M M THREE RELOADS; THIRD RELOAD IS ENTIREL V ADDs.                       DIE RAHGE        4- 9-
+
+                                                                            ROLL 0 1 2 3 8 15
+
+ANTI-DRONE TABLE                        FA= LF + RF                         1444 3 1 I
+RAHGE 0 1 2 3                                                               2444 2 10
+ HIT� - 1-2 1-3 1-4 -                   RA = LR + RR
+                                                                            3444 I 00
+                                        FX = L + LF + RF + R                4 4430 00
+                                        RX = L + LR + RR + R                54320 00
+                                                                            6 33 10 00
+
+DISRUPTOR TABLE
+
+RANGE       0 1                         2 3-4 5-8 9-15 16-22 23-30 31-40
+
+HIT (STO)   HA 1-5 1-5 1-4 1-4 1-4 1-3 1-2 1-2
+
+HIT (UIM)   HA 1-5 1-5 1-4 1-4 t-4 1-4 1-2 1-2
+
+HIT(DERFACS) HA 1-5 1-5 1-4 1-4 1-4 1-3 1-3 1-2
+
+HIT(OUERLOAD) 1-6 1-5 1-5 1-4 1-4 HA                            HA          HA    HA
+
+HIT(OL/UIM) 1-6 1-5 1-5 1-5 1-5 HA HA                                       HA    HA
+
+OAMAGE,STD  054 4                       3              3        2           2     1
+
+DAMAGE,OULD 10 10 8 6 6                                0        0           0     0
+
+Copyright � 1995 Amarillo Design Bureau
+
+
+CREW UNITS                           ADMINISTRATIVE SHUTTLES
+
+            * 10 IDENT               HIT POINTS         NOTES              SHIP DATA TABLE          FRAX ADUANI:ED
+                    20                                                                                LIGHT I:RUISER
+                                                                       TYPE          = cwx
+                                                                                                SHIELD "'6 1111 TIT 1111 SHIELD "'2
+                                 30                                    POINT VALUE :: 203
+
+                                 40                                    BREAKDOWN = 5-6
+
+                                     TWO SHUTTLE BAYS � NO TRANSFERS.  SHIELD COST = 1+I
+
+III I I I I II BOARDING PARTIES                                        LIFE SUPPORT= 1
+
+                                 ltol TRANSPORTER BOMBS                SIZE CLASS = 3
+
+                                    I I I I I I I lolololololol        REFERENCE = R91.914
+
+                                     PROBES                                3 UIM STANDARD
+
+                                     I I I I 15 1                      FIRST GENERATION X-SHIP
+
+TYPE I OFFENSIVE PHASER TABLE
+
+DIE RANGE                            6- 9- 16- 26- 51-  THIS SHIP CIIN       TURN MODE  SPEED
+ROLL 0 1 2 J 4 5 8 15 25 50 75                          CONTROL A
+                                                        NUMBER OF            B    I      2-5
+                                                        SEEKING
+1 96765 54 32 1 1                                       WEAPONS EQUAL             2      6-10
+2 676554 3 21 1 0                                                                       11-15
+3 75 544 4 3 10 0 0                                     TO DOUBLE ITS             3     16-21
+4 64444 3 2 0 0 0 0                                     SENSOR RATING.                  22-2B
+5 544433 10 0 0 0                                                                 4
+6 44 33220 00 0 0                                                                          29+
+                                                                                  5
+
+                                                                                  6
+
+I!IDRONE RACKS                                                         TYPE Ill DEFENSE PHASER
+
+   i Mi Mi Mi Mi Mi M:~I L                                             DIE RRHGE        4- 9-
+                                                                       ROLL 0 1 2 J 8 15
+THREE RELOADS; THIRD RELOAD IS ENTIREL V ADDs.
+                                                                       14443 11
+ANTI-DRONE TABLE                     FA= LF + RF                       2 4442 10
+RRHGE 0 I 2 3 4+                                                       344410 0
+ HIT� - 1-2 1-3 1-4 -                RA = LR + RR                      4 4430 0 0
+                                     FX = L + LF + RF + R              5 4 320 0 0
+                                     RX :: L + LR + RR + R             6 33 10 0 0
+
+DISRUPTOR TABLE
+
+RANGE       0 1                      2 J-4 5-8 9-15 16-22 23-30 31-40                HIT & RUN
+                                                                                     DERFACS
+HIT (STD)   HA 1-5 1~5 1-4 1-4 1-4 1-3 1-2 1-2
+                                                                                       D
+HIT (UIM)   HA 1-5 1-5 1-4 1-4 1-4 1-4 1-2 1-2
+                                                                                          UIM
+HIT(DERFACS) HA 1-5 1-5 1-4 1-4 1-4 1-3 1-3 1-2
+                                                                                        I I I
+HIT(OUERLOAD) 1-6 1-5 1-5 1-4 1-4 HA NA                                HA    HA
+
+HIT(OL/UIM) 1-6 1-5 1-5 1-5 1-5 HA HA                                  HA    NA
+
+OAMAGE,STO  054 4 3                                3    2              2     1
+
+OAMAGE,OULO 10 10 6 6 6                            0    0              0     0
+
+WARP ENERGY MOVEMENT COST= 2/3 ENERGY POINT PER HEX                               ~:: HET COST  @ = ERRATIC MANEUVER WARP COST
+
+SPEED 1 2 3 4 ~ � 1 B 9 10 I 1 12 13 14 15 16 17 18 19 20 2 I 22 23 24 25 26 27 26 29 30
+
+Stenderd 1 2 2 3 4 4 5 6 6 7 6 6 9 10 10 11 12 12 13 14 14 15 16 16 17 16 16 I 9 20 20
+
+Freet. % 1)'3 2 2% 3)'3 4 4% 5% 6 6% 7% 6 e% 9Y3 10 10%_11Y3 12 12%_13%_ 14 14% 1s)'3 16 16%17% 16 16% t9% 20
+
+Copyright � 1995 Amarillo Design Bureau
+
+
+rn lTi ll*ll:l AIDDMENINTISTRHIATTPIOVIENTSSHUTTNLOETESS            SHIP DATA TABLE                 FRAX ADUANCED
+                                         III I I                                                    WAR DESTROYER
+                                         II I I I          TYPE                      = DWX
+                                                           POINT VALUE                           ICNTRI
+                                                           BREAKDOWN                 = 113
+                                                           SHIELD COST               = 5-6      SHIELD "'6 IIIITlTIIII
+                                                                                     = 1/2+1/2
+                                                                                                "lil""m"n ....,... n"M�''�"
+BOARDING PARTIES   TRANSPORTER BOMBS                       LIFE SUPPORT= '1/2
+                                                                                                m m 1111111 m B
+I I I I I I I lsi  I I I I I lolololol                     SIZE CLASS                = 4
+                                                           REFERENCE
+                   PROBES                                                            =R91.915
+
+                   I I I I lsi                                         2 UIM STANDARD
+
+                                                           FIRST GENERATION X-SHIP
+
+TYPE I OFFENSIVE PHASER TABLE
+
+DIE RANGE               6- 9- 16- 26- 51-              THIS SHIP CAN   TURN MODE     SPEED
+ROLL 0 I 2 3 4     5 8 15 25 50 75                     CONTROL A
+                                                       NUMBER OF       D      1       2-5
+I 9 B76 5 5 4 3 2 I 1                                  SEEKING                        6-10
+2 B76 55 4 3 2 I I 0                                   WEAPONS EQUAL          2
+3 75544 4 3 10 0 0                                     TO DOUBLE ITS                 11-15
+4 64444 3 2 0 0 0 0                                    SENSOR RATING.  HET 3         16-21
+5 54443 3 I 00 0 0                                                                4
+6 44 332 2 0 00 0 0                                                                  22-28
+                                                                              5
+                                                                                        29+
+                                                                              6
+
+l!l ; ~ ~ ~ ~:~1 DRONE RACKS                                TYPE    I II DEFENSE PHASER
+                                                             DIE
+M; M THREE RELOADS; THIRD RELOAD IS ENTIRELY ADD3.           ROLL      RAHGE         4- 9-
+
+                                                                 I     0 I 2 3 8 15
+                                                                2
+ANTI-DRONE TABLE           FA= LF + RF                          3      4443 11
+RAHGE 0 1 2 3 4+                                                4      444 2 10
+ HIT� - 1-2 1-3 1-4 -      RA = LR + RR                         5      444 1 00
+                           FX = L + LF + RF + R                 6      4430 0 0
+                                                                       4320 0 0
+                           RX = L + LR + RR + R            23-30       33 10 0 0
+
+DISRUPTOR TABLE                                              1-2
+                                                             1-2
+RANGE       0 1 2          3-4 5-8 9-15 16-22                1-3                     HIT & RUN
+                                                              tiA                    DERFACS
+HIT (STD)   HR 1-5 1-5     1-4 1-4 1-4 1-3                    tiA
+                                                                                       D
+HIT (UIM)   HR 1-5 1-5     1-4 1-4 1-4 1-4
+                                                                                          UIM
+HIT(DERFACS) HA 1-5 1-5    1-4 1-4 1-4 1-3
+                                                                                       [[]
+HIT(OUERLOAD) 1-6 1-5 1-5  1-4 1-4 HA                  HA
+
+HIT(OL/UIM) 1-6 1-5 1-5    1-5 1-5 HA                  HA
+
+OAMAGE,STD  054 4 3                                 3  2   2
+
+DAMAGE,OULD 10 10 B B 6                             0  0   0
+
+Copyright � 1995 Amarillo Design Bureau
+
+
+Legions ofStee{- runit Identification Charts
+
+GlA NightMare                 Markl                 MarklAl
+With Scattergun            Assualt Fiend           Assault Fiend
+
+          Cl Succubot      G3 Predator                Mark II
+Command and Control Robot  wllce Rifle             Assault Fiend
+
+G6 Sniperbot               Mark III Assault Fiend  XlRunaway
+
+                                                    C4 Gremlin
+
+
+Legions ofStee[- Vnit Identification Charts
+
+ U.N.E. Trooper with   U.N.E. Trooper with RAM Laser  U.N.E. Heavy Weapon Trooper
+RAM Laser and Tow 7          and Grenade Launcher          with Plasma Projector
+
+          U.N.E.                  U.N.E.              U.N.E. Reece Commandos
+Heavy Assualt Trooper  Assault Support Platform
+
+      U.N.E.           U.N.E. Support Commando with   U.N.E. Support Commando with
+Assault Trooper                 Carl G Mark IV                   Flechette Gun
+
+
+Legions of Stee{- 1.1nit Identification Charts
+
+Fantasian Stormtrooper  Fantasian Rifleman with AK  Fantasain Gunner with RPK
+
+Infranite Warrior       Infranite War Leader        Infranite Assault Warrior
+
+Dark Legion              Dark Legion                   Dark Legion
+Storm Angel             Lancer Takkar               Grenadier Takkar
+
+
+   Legions ofStee[- 'Unit Identification Charts
+
+                                            BLACK EMPIRE SYN RAPTOR
+U.N.E. SUPERFORTRESS
+
+                                               FANTASIAN WAR BEAR
+
+   LEGIONS ARCH FIEND INFRANITE ROCK LOB.STER
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                     -
+
+               'Batt(eTecfi 'BTY Ca{cu[ation Sheets
+
+                   Inner Sphere                                                                                                                                                                                'Mech:
+
+Battle Point Value System                                                                                                                                                                                      Equation: BPV = (fF + AF + HF + MP + WP) * CM
+
+               Calculation Sheet + ToiUlage: TIS"" TF
+                                                                                                                                                                                                               Armor Points:             AP18 fb                                                                                                                                                                               AF
+Abbreviations
+                                                                                                                                                                                                                                                                                                                                                                                                                               +
+
+AF: Annor Factor                                                                  RS: RuMing Speed                                                                                                             Heat Capacity:            (HC.I0)/2 o                                                                                                                                                                           HF
+
+:N.~f:::::::;::\�il1<�~~iJ):ti.V::::::::::::::::::::::;::::::;:::::;::;::::;::::;::;:::::: .~M:;::;::;:@:t::~�::::::::::::::< :::: ::<-::-: ��:���:-:-:-�:�:�:� Movement Points:                                                   MP = RS * SM + JM + MM + TSF
+                                                                                   ~============~~~~~
+
+BPV: Battle Point Value                                                           SM: Size Modifier
+
+                                                                                                                                                                                                               Walk Speed:
+
+DFW: Direc:t Fire Weapons                                                         SRW: Short Range Weapons ( ~ 12) Run Speed:
+
+H�:::::::::;::::::~f:#.:~:::::::::;::::::::;:::;::;:::::;:::;:;::::::::::)::      );;:::::;:::: :}::":M#~!#~fi~::::::: ..;:: ::: .... .....                                                                    Size Modifier+:           RS*SM l                                                                                                                                                                        RSM
+HF: Heat Factor                                                                                                                                                                                                Jump Capacity:            JC/2
+:t�.;:::;:::::::::::~::~:::::::::::;:::::::::::::::::::::;:::::::::;:::::;:;::::  TF: Tonnage Factor                                                                                                           MASC:                     WS/2                                                                                                                                                                           +
+JM: Jump Modifier                                                                                                                                                                                              TSM:                      T/10
+~w~::::):#~:~:W.##~��,{t:::~i~t::                                                 ~):';:::::::::?ti'i"Jii~:~giii}':i:ciiif� . ..... .                                                                                                    Total:                                                                                                                                                                         JM
+
+MM: MASC Modifier                                                                                                                                                                                                                  YIN                                                                                                                                                                                  +
+                                                                                                                                                                                                                                   YIN
+r.;re;::::::::::::::,~:t4~~i::r.9-m&::::::::;:..;::::::::::::::::::::<::::::::::  TSM: Triple Strength Myomers                                                                                                                                                                                                                                                                                                          MM
+
+                                                                                  'o/r.,:::: ::::wciirl'iii r~1nli. ..... '.:- ....�.�.::�.-... :                                                                                                                                                                                                                                                                       +
+
+                                                                                                                                                                                                                                                                                                                                                                                                                        TSF
+
+                                                                                  WPV: Weapon Point Value                                                                                                                                                                                                                                                                                                                      +
+                                                                                  .. ��- -�-- .. '
+                                                                                  ws:~::::::::::w~ni:liii~~ :-:-:�.�.�...                                                                                                                                                                                                                                                                                               MP     MP
+
+Table 1.0- Weapon Point Value                                                                                                                                                                                  Weapon Point Value
+
+BPV Weapon                                                                 Heat   BPV Weapon                              Heat                                                                                 Weapon              Heat  LRW SRW WPV
+
+:::::::):(:::::::::::::r:~:::::::::::::::::::::::.::::::;:::::::::;:::;:::::::::;:::;:;:::::/:J.:it::::: :::::::::.:::(::;:;::::j:;.uJ~t::::::::: ... ..... : ::-::::::::~::..::::                                                               0 0
+                                                                                                                      ~~~~~~~~~~~,
+
+12 ER PPC                                                                  15     7 LRM-10                                4                                                                                                              0 0
+                                                                                                                                                                                                                                         0 0
+:;:::::;::~;:::~;:;::::::t~J:~#.::t;!!~f:\:;:::::::::;:::;:;:;:;:::.:u.::::;:;: ::;:;:::::tlF:;::;::::t.R..M8Jt::;:;:::::...�.��� :::::::;:;}:;.;:::;::
+                                                                                                              ~~~~~~~~~~~,
+
+8 Large Laser                                                              8      13 LRM-20                                    6
+
+::;:;:;:)t;:;:;:;::::::~~J#.~f:::::;:;:;::::::::::::::::::::::::::::t:::;::::::;:::;::::~:::�::::;.;::::~RM�;;t:$W#::::-:<:::;:;: :::::::::::::::~::::::::;:                                                                                     0 0
+
+1.5 Small Laser                                                            1      2 SRM-2                                      2                                                                                                         0 0
+                                                                                                                                                                                                                                         0 0
+;:::::::::~:::::;:::;::;::~:~t~�~::::;::::::::::::::::::::)'~::::::::             ::::::;::::~:::::::::::::::~:~4.::::::: :: �....... ::�:::����::j::?:::                                                                                0 0
+
+5 Medium Pulse Laser                                                       4      7 SRM-6                                      4
+
+::::::;::::i:::;::~:::::::~::~~:::::::::::::::::::::::::::::~:::::;::;            :;::::::::}:::;::::::::::~)Wf.qi::::::::::::_::::::>::::q;:::::::
+
+1 Flamer                                                                   3      3 Nan: Missile Beacon 0                                                                                                                                        0 0
+                                                                                                                                                                                                                                                 0 0
+::::::::::t::::::::::::::Mal:ililii{<l.ill{::::::::::::::::::::::::::::::::::::::::~:::::::::: :::::::#:{:::::::w.:r.o.\V:::iY::~:::::::::�::�:::::io:�::::                                                                                      0 0
+
+2 Anti-Missile System                                                      1      1 TAG
+                                                                                  ~====================~
+:::::::;::~::;:~:::::::::~~::;:;:;:;::;:::::~::::::~::::::::::;:;:::::::::::::::;:;:;::::::::i:::;::;:::;:;::::::::~:::::::/::::C:ili�.4i;II{~�~M(}:; : ::::::.:.:;:::;:::::-:<::::::::
+
+5 AC/5                                                                     1      2 Beagle Active Probe                                                                                                                                  Co o LRW (Total) - - -
+
+:::;::::~~::::::::::::A�ii.~:::::::::::::::::::::::::::::;:::::::::::::::::::;:::.:::::::;::::~:::::::::: ::::::::~<f::::::)::3.)J:~::�.~t/:::�: ..-:: ....                                                                              Co o SRW (Total) - - -
+
+15 AC/20                                                                   7      5 C3 Slave
+                                                                                  ~======~~~~~~~~
+::::::::J:::~:::::::::::;~:~�i~;:::::;:::::::::;:;:;:::::;:;:::::::::::::::::::::::(:;:::;::: ::;:::;:::::~::::::::::;::~~=:~:f<if"eclt:weigllit1~:::::                                                                SRM (LRW =0 Then SRM =TIIO) - - -
+
+                                                                                                                                                                                                                                                                                                                                                                                                                               +
+
+12 LB 10-XAC                                                               2                                                                                                                                                    WP = [(LRW + SRW)- SRM) - - - WP _                                                                                                                                                             WP
+
+                                                                                                                                                                                                                                                                                                                                                                                                                        Total
+
+                                                                                                    Weight Modifier                                                                                                                                   � Class Modifier _                                                                                                                                                       CM
+
+                                                                                  1.0 :::::;:::::8;::0:t.:~i::. ������������ ::::)1;~._6::::::::                                                               "" Use Table 4.0- Tonnage Factor                Total � CM _ __
+
+20:            .4                                                          50:                                                                                                                                 fb Use Table 5.0 - Armor Factor                 Round +1- _ B P V
+                                                                                                                                                                                                               O Use Table 6.0- Heat Modifier
+:::::::::::::~~:::::::::::::::::::::::::::::::::::::::;s,:::::::::::::::;:;:{;:::;:::;s,'-i;:::::::::::::;:::::;::::::::::;�t<:::::::::::::::::::::::::~:${::::::::::::::::::::::::;:::(:t::::::::::::
+                                                                                                                                                                                                               + Use Table 2.0 - Size Modifier
+30:            .6                                                          60:    1.2               90:                   1.8
+                                                                                                                                                                                                               l Use Table 7.0- Running Speed x Size Modifier
+::::::::::::::~~:.:;::::::::::::::::::::::::::::::::::~r:::::::::::::::::  :,:::~::::;:;ii}i::::;::::;::::::::;:::;::::::j;~::::::::::;:::::::::::::::::~:$::::::::::::::::::::::-:::-::::::J:~:::::::;::::::
+                                                                                                                                                                                                               Co Use Table 1.0- Weapon Point Modifier
+40:            .8                                                          70:    1.4               100:                  2.0
+                                                                                                                                                                                                               * Use Table 8.0- Weapon Percentages
+
+                                                                                                                                                                                                               � Use Table 3.0- Class Modifier
+
+                                                                                                                                                                                                               Batte Point Value Calculation Shret 1.0 I Designed by Mike Nebon (Seaweed System�)
+
+
+                r:Batt{eTecli EPY Ca{cu{ation Sheets
+
+              Clan                                                                                                                                                                                      'Mech:
+Battle Point Value System
+                                                                                                                                                                                                        Equation: BPV = (TF + AF + HF + MP + WP) * CM
+
+               Calculation Sheet                                                                                                                                                                        Tonnage:                             TIS 6'"                        TF
+                                                                                                                                                                                                        Armor Points:                       AP/8 fb
+Abbreviations                                                                                                                                                                                           Heat Capacity:                      (HC-I0)/2 0                   +
+                                                                                                                                                                                                        Movement Points:
+AF: Annor Factor                                                                                     RS: Running Speed                                                                                  Walk Speed:         MP = RS * SM + JM + MM             _AF
+:~:::::::::::::::~#~~~:tt)(:::::::;::::::::::::;::::::::::::::::::::::;::::;:::::::::                                                                                                                   Run Speed:
+                                                                                                    @i:\{}:::)~~:::t::�t..t:::::::::�::::;:::::::; ::                                                   Size Modifier+:           RS *SMA                                  +
+BPV: Battle Point Value                                                                                                                                                                                 Jump Capacity:            JC/2                         ___ IIF
+�M{::::::::�:~:�.�~�.:::::::::::::;::::::::::.::::::::::::::::::::::::�:::;::                       ~~~~~~~~~~~~~                                                                                       MASC:                     WS/2
+DFW: Direct Fire Weapom                                                                                                                                                                                                                                  RSM
+~�.{::::::�:�~~~:~#iii�:�::::::::::::::;::::;:::.::::}::;:::�:::;::;:::::::::                        SM: Size Modifier                                                                                                                                   +
+                                                                                                                                                                                                                                                         JM
+                                                                                                    #.~;:::::;:�s~olt~i~::M9dit.~ ��::���:::�::.�::                                                                                                      +
+                                                                                                                                                                                                                                                         MM
+                                                                                                     SRW: Short Range Weapom ( ~ I2)
+                                                                                                                                                                                                                                                                             +
+                                                                                                     r:;:::::: ::::::})M~iiiit~~~~.::: :�: .. ...:::/�:�.:::
+                                                                                                                                                                                                                                                         MP - - - MP
+HF: Heat Factor                                                                                     TCPU: Targeting Computer                         . ...
+iSi:::�:�:::::�::::j~�.#.##�:::::�:::::::::::::::::::;::::�:�:�:::::�;:::::::::
+                                                                                                    tf.~:::::::::::�:�:t~Cf}\i~fi~t:: �:: �:
+
+JM: Jump Modifier                                                                                   WP: Weapon Points                                                                                                       Y /N
+
+                                                                                                                                                                                                                                  Total:
+
+                                                                                                                                                                                                        Weapon Point Value
+
+                                                                                                                                                                                                        Weapon              Heat  LRW SRW WPV
+
+Table 1.0- Weanon Point Value                                                                                                                                                                                                      0 0
+                                                                                                                                                                                                                                   0 0
+BPV Weapon             Heat                                                                         BPV Weapon                                       Heat                                                                          0 0
+                                                                                                                                                                                                                                   0 0
+::::::::��::�:::�:�:::}:)t::f~:::::::::�:�:�::::�::::::::::::::::::::::::::::::::::::::J:~::�:�:::  �::::::::::::.r:�:�:::::�:::t.iu*~��..��:�:�::�}:�::::;::.: . �����������.:��:�:~��:...:                                       0 0
+
+I2 ER Large Laser      I2                                                                           8 LRM-IO                                              4
+
+::::::::::::r.::::/:::::t:~::M~~:t~!~f::::::::::,::�:::::::�~::~::::�:::::                          :::::�::::17::::::::/JJ.~.M~:~~:::�::::::::::::::::::::::: .::.: :�:�::.~::::::::::
+
+3.5 ER Small Laser     2                                                                            I6 LRM-20                                             6
+
+:::�::)~:::.:::.:::)~:~~:::::::::::::::::::::::::)9:}:::                                            ::::::::)(:>;}::::$t{M~~�~�::;:::: .�.����/ ..:�:�2�:�:�:�::
+
+8 Medium Pulse Laser   4                                                                            8 SRM-4 Streak                                        3                                                                       0 0
+                                                                                                                                                                                                                                  0 0
+::::#:::5.:::::�:��:::~~:~:~:�:::::::::::i:::�::::::::::~::::::::::                                 �:�::::::::@}::�::::�stiM~~ait���� .�.�..�.����<�\4�� :                                                                       0 0
+
+1 Flamer               3                                                                            2 SRM-2                                               2
+
+�:::::::::t::::::::::::::M~:~:::::::::::::::::::�::;:::;:;':::::::::::::~;:::;;:::                  ::;::�:;:::~:::::::::::::::$@.~::::::::::::;::::���::;::�:�:�:�:::::::�:�: ::�3:�::�::�
+
+3 Anti-Missile System  I                                                                            7 SRM-6                                               4                                                                   0 0
+                                                                                                                                                                                                                              0 0
+::::::::A�:::::::::::::�~:x.~::::::::::::::::;:::::::::::::;:::;:::::::;::�:::::�(::::::: �::�::;::);:::�:::::::::~~~Y.�t.CiS::::::::::::����� � ::Jo�::�:�
+                                                                                                                                                                                                                          C� o LRW (Total) - - -
+7.S Ultra AC/S         I                                                                            3 Narc Missile~                                                                                                      ~ o SRW (Total) - - -
+
+:::::)~::�::::::::::ti.it#.::X.�?-~il:�:::::::�:�::::::::::::�::::::.::::::::::::::~�:::::::: ::�:�:::~i�::::::::;:::P.;tr.O\Y:t\.i:S.~e~{:� �                                                          SRM (LRW = 0 Then SRM = T/10) - - -
+
+23 Ultra AC/20         7                                                                            2 TAG
+                                                                                                    ~================~~~
+:::::::~::~:::::::�:�::tB.:~~;{~�:::::::::~:::::;:::::::::::::::::�:::�::�::::::::(�::::::: ::::::::.::~�:::::::::::;::qu.i@.iai{~i:\~1:::��:::< ....:::..�.::.:
+
+6 LB S-X AC            I                                                                            2 Beagle Active Probe
+
+:;::::)~:::::��:::);:iHif.:'~{~�.:;:::.:::::::::::::::::::::;::::::::::::::::~:::::::::: :::::::::::~s.:��::::::�::)@.;P.~Iii�H~O#.:.::::::::::::.:.;:;::.:.::::::::�::::                                                         TC=DFWWPV/5 - - -
+
+20 LB 2G-X AC                                                                                                                                                                                                                                                        +
+
+                       6                                                                            � TCPU: � = DFW BPV/5                                                                               WP=[(LRW+SRW)-SRM]+TC - - - WP _                             WP
+
+:::::::::it:�:::::::::::~:Jilii~:::::;:::::::::::::::::::::;::::;::::::::::~:::::t::::.::: :::::::::::~:::::�:�:::::::&tcil���.::Me<:iJ::W.ei~S.::::::                                                                                                   Total _ __
+
+Table 2.0- Size Modifiern.;.._ _..,.._ _...,.. r~~':'""'~~~~.,                                                                                                                                                                                                       *
+  Weight Modifier Weight Modifier Weight Modifier                                                                                                                                                                                          � Class Modifier          CM
+�:�::::::::)~:::�::�::::�:�::::�::::::::::::�::::;;J.�::::;:::::::::::: :::::::�:::::;~}f�:�:::�::::::�:::�:�:�:::::�:�:::;~::::�:�:.:�:�:::::::::::::::::::t~.v�:::::��::�::(� :.:.. ~:~.:.::�:::::::
+                                                                                                                                                                                                        "" Use Table 4.0- Tonnage Factor                 Total *CM
+20:            .4      SO:                                                                          1.0                                        80:     1.6                                              fb Use Table 5.0 - Armor Factor                   Round+/- _BPV
+                                                                                                                                                                                                        0 Use Table 6.0 - Heat Modifier
+::::::::::::~~=:�:�::::::::�:�:::::::::�:::�::::;;f:::�:�:::::::�: ::::::::::):s.:;::::::: ::� �: :::::::t:i::::��<:�:�:� �:��:::�:�ss:��:���.       � 1::.-r.:: .                                      + Use Table 2.0 - Size Modifier
+                                                                                                                                                                                                        A Use Table 7.0- Running Speed x Size Modifier
+30:            .6      60:                                                                          1.2                                        90:   1.8                                                Co Use Table 1.0- Weapon Point Value
+                                                                                                                                                                                                        0 Use Table 8.0- Weapon Percentages
+�::;:::;::::::~~=::::::;�::::::;::�:::::::::::::�:::::;t:::::::::::::::::::::�:::::::::~:s.:;::::::::::::::::::::::::::::�:):~:::::::::::::;:                                                           � Use Table 3.0- Class Modifier
+
+40:            .8      70:                                                                          1.4                                        100:  2.0                                                Batte Point Value Calculation Sheet 1.0 I Dnigned by Mike Nelson (Seaweed Systems)
+
+
+                 'Batt{eTecfi 'BPY Ca{cu{ation Sheets
+
+           BPV Calculation Tables                          a e 4.0 -TonnaJ!:e Factors
+                                                           Weight     TF      Weioht        TF       Weioht      TF
+                                                                                                       75:
+                                                           15:        3       45:           9          80:        15
+                                                                                                       85:        16
+                                                           20:        4       50:           10         90:        17
+                                                                                                       95:        18
+Table 3.0 - Class Modifiers                                25:        5       55:           11        100:        19
+                                                                                                                  20
+'MedaSize        Modifier         'MechSize      Modifier  30:        6       60:           12
+                                  Heavy             1.05                                                     Modifier
+Lildlt               .90          Assault           1.15   35:        7       65:           13                  5.5
+                                                                                                                6.0
+Medium               1.00           AP AF      AP AF       40:        8       70:           14                  6.5
+                                                                                                                7.0
+Table 5.0 - Armor Factor            134 16.75  202 25.25                 Table 6.0 - Heat Modifiers             7.5
+                                    136 17.0   206 25.75                                                        8.0
+AP AF            AP AF              143 17.88  208 26.0    AP AF          Capacity Modifier     Capacity        8.5
+                                    144 18.0   211 26.38                                                        9.0
+8          1.0   67        8.38     152 19.0   215 26.89   269 33.63      1            0             21         9.5
+                                    157 19.63  216 27.0                                                         10.0
+9          1.13  71        8.89     160 20.0   221 27.63   272 34.0       2            0             22         10.5
+                                    161 20.13  224 28.0                                                         11.0
+10         1.25  72        9.0      163 20.38  226 28.25   278 34.75      3            0             23         11.5
+                                    168 21.0   230 28.75                                                        12.0
+16         2.0   77        9.63     170 21.25  232 29.0    280 35.0       4            0             24         12.5
+                                    173 21.62  233 29.13                                                        13.0
+18         2.25  80        10.0     176 22.0   240 30.0    287 35.88      5            0             25         13.5
+                                    179 22.38  242 30.25                                                        14.0
+19         2.38  81        10.13    182 22.75  248 31.0    288 36.0       6            0             26         14.5
+                                    184 23.0   250 31.25                                                         15
+24         3.0   86        10.75    189 23.63  251 31.38   296 37.0       7            0             27
+                                    192 24.0   256 32.0
+27         3.38  88        11.0     197 24.63  260 32.5    298 37.25      8            0             28
+                                    200 25.0   264 33.0
+29         3.63  90        11.25                           304 38.0       9            0             29
+
+32         4.0   96        12.0                            305 38.13      10           0             30
+
+36         4.5   99        12.38                           307 38.38      11           .5            31
+
+38         4.75  104 13.0                                  314 39.25      12           1.0           32
+
+40         5.0   106 13.25                                 317 39.63      13           1.5           33
+
+45         5.63  108 13.5                                  323 40.38      14           2.0           34
+
+48         6.0   112 14.0                                  332 41.5       15           2.5           35
+
+54         6.8   115 14.38                                 336 42.0       16           3.0           36
+
+56         7.0   116 14.7                                  340 42.5       17           3.5           37
+
+58         7.3   120 15.0                                  346 43.25      18           4.0           38
+
+63         7.8   125 15.63                                 355 44.38      19           4.5           39
+
+64         8.0   128 16.0                                  365 45.63      20           5.0           40
+
+
+Batt{etecli: Weather Ru{es
+
+By Gregg Dieckhaus                                              Variations: Players may vary the thickness and effect of the
+                                                                fog by changing the actual range multiplier. (A multiplier
+     The BattleTech Compendium provides rules to simulate       of3 could be used to simulate a very heavy fog, while a
+combat in hostile environments. These rules simulate            multiplier of 1.5 could simulate a thin fog).
+combat in extreme temperatures, low gravity, vacuum,
+swamp, and ice. This got me thinking: most of these             Heavy Rain:
+conditions only occur on planets with extreme climates, but
+what about ways to spice up combat on normal (or to borrow           The density ofwater droplets encountered in a torrential
+a Star Trek Term, Class M) planets? Surely there are many       downpour causes all weapons to be affected as per the fog
+weather related occurrences here on Earth, that could           rules. In addition to fog affects, heavy rain also has a
+provide hazards to a 'Mechwarrior.                              dampening effect on energy weapons. Energy weapons
+                                                                firing in heavy rain have their base damage reduced by one.
+     Below, we provide a set ofoptional rules for               Heavy rain has no effect on Ballistic or Missile Weapons.
+BattleTech. These rules can be used to simulate Fog, Heavy
+Rain, High Winds, Lightning, and Snow. Piloting a                    Example:
+Battlemech under any of these conditions, becomes an even                  Large Laser: A Large Laser is reduced to 7 damage.
+bigger challenge.                                                          PPC: A standard PPC is reduced to 9 damage.
+                                                                           Autocannon 10: An Autocannon 10 still does 10
+FOG                                                                                   points ofdamage.
+
+      Fog is defmed as water vapor that obscures vision. We          Heavy rains can also cause normal ground to turn into a
+can extrapolate that if smoke can have an affect on             slick muddy surface. 'Mechs running on a muddy surface
+BattleMech sensors and obscure its' vision, then fog may        may slip and lose control. To simulate this, use the
+also have such an affect. Before we can give fog rules, we      pavement skidding rules with an additional -1 piloting skill
+must first define some terminology.                             modifier.
+
+     True Range: The real number of hexes between any two       High Winds:
+           units is known as the true range.
+                                                                      High winds can buffet a BattleMech causing piloting
+     Actual Range: The number of hexes used to determine        problems and inaccurate weapons fire. Both Ballistic
+           which range category a weapon fires under.           weapons and Missile weapons are affected by high winds,
+                                                                while energy weapons are not affected by high winds.
+Battlemechs and ground vehicles fighting in fog have their      Ballistic weapons have a+1 penalty added to their to-hit
+actual range doubled, or Actual Range = True Range x 2.         roll. While Missile weapons do not have a to-hit penalty,
+                                                                but rather, the number of missiles that hit are reduced.
+     Example: A Marauder in hex 0405 fires a PPC at a           Missile weapons subtract 3 from their die-roll when
+            WarHammer in hex 0410                               determining the number of missiles that hit the target.
+                                                                Because of their cluster ammunition, the LB - X
+      Normal (No Fog): True Range = 5, Actual Range = 5,        AutoCannons need special attention. LB - X Autocannons
+            Therefore the PPC is at Short range.                firing in cluster mode not only suffer the+1 to-hit penalty,
+                                                                they also suffer the -3 number ofmissiles that hit penalty.
+      Fog: True Range= 5, Actual Range= 10, Therefore the
+            PPC is at Medium Range.                                   Jumping: Jumping a 'Mech in heavy winds requires that
+                                                                 the 'Mechwarrior make a successful piloting roll to avoid a
+Minimum Range: Weapons that have minimum range                   crash landing. A failed piloting skill roll will result in a
+ penalties use the true range to determine their minimum         level two fall into the target hex of the jump.
+ range penalty.
+                                                                      Piloting rolls: All required Piloting skill rolls have an
+      Example: A Mech in hex 0405 fires an LRM at a 'Mech        additional+1 modifier.
+            in hex 0411.
+                                                                 (Continued on page 16)
+      Normal (No Fog): True Range= 6, Actual Range = 6,
+            Therefore the LRM is at Short Range, and has + 1
+            modifier to its' to-hit number.
+
+    Fog: True Range =6, Actual Range = 12, therefore the
+
+            LRM as if at Medium Range, yet the 'Mech still has
+            a +1 minimum range modifier to its' to-hit number.
+
+
+               Not 200 Tons .Again!
+
+By David Low.
+
+ BattleTech is a simple game. The players each choose a            {1.5 x rating}, or some equally agreeable multiple, and go
+few 'Mechs that add up to some tonnage, set up a map or            for it. This trades off maneuverability with firepower (an
+two, and spend the next couple of hours pounding each other        Awesome costs the same as a Spider!), and must be used
+into snail snot. The :first time they do this, it's great. But by  carefully (while a lone Spider may be able to defeat a lone
+the time you've played this sort of encounter a few dozen          Awesome, in a lance-versus-lance confrontation the lights
+times, its attraction starts to wane. So, for all those who        are in trouble). MechForce North America go the other way
+have been playing on two mapboards with 200 tons each for          with their Combat Values, which do not consider speed at
+years, here are a few ideas gleaned from tournaments,              all, being solely concerned with armour and weaponry. If
+conventions, and conversations, to help enliven your               you elect to set forces based on total Combat Values, beware
+sessions. Who knows, you may even want to run your own             of this (and Dasher-D's in particular). Alternatively, you
+tournament!                                                        could allow a total Armor Factor for each side, or total
+                                                                   weapon weight, or.... - use your imagination!
+  When you set up a game, there are three things you have
+to decide upon. Firstly, what forces are going to take part;       So far we have assumed that all MechWarriors are created
+secondly, where (terrain-wise) are they going to meet; and
+fmally, decide upon a goal for each side. I'll deal with each      equal. but as you are no doubt aware, changing the Gunnery
+of these in turn, although when setting up a scenario for
+yourself you should try and consider all three more or less at     and Piloting skill levels can have a significant effect on a
+the same time. This is especially true if you are going to
+organize a tournament, which should have some overall              battle. Although the following systems were designed with
+linking theme.
+                                                                   one-on-one battles in mind, they are easily extended to
+  The basic idea in setting up forces is one I've already
+mentioned - tonnage limits. "Each players gets 200 tons of         multiple units per side. The first idea, used in the
+3025 (or 3050, or Clan) technology" as an example. There
+are a few simple expansions to this: set a minimum and             MechForce Clan Bloodname Tournaments at GenCon and
+maximum number of 'Mechs ("At least three but no more
+than six 'Mechs per side"); force certain selections ("You         Adelaide, simply sets the base Piloting and Gunnery levels
+must include a Wolverine variant"); or eliminate 'Mechs
+("No medium 'Mechs allowed"). You could allow                      depending on the weight class of the 'Mech according to the
+mixtures of technology ("150 tons 3025, plus 150 tons 3050
+each"), and combine that with the earlier ideas. More              following
+drastically, you can have different technology on each side
+("You get 300 tons 3025, I get 150 tons Clan"). For this           table:
+case, however, it is a matter of some dispute as to how to
+balance Clan, 3050, and 3025 technology. Ultimately, it                       CLASS PILOTING GUNNERY REFLEXES
+depends on the terrain and the victory conditions, but a
+group of players will generally arrive at a consensus. Ifyou                  Assault  6  5  4
+can't, check out the Bidding System later in this article.
+                                                                              Heavy    5  4  5
+   One popular idea for balancing different technologies is to
+assign a multiplier for each type. It is usually easiest to deal              Medium   4  3  6
+ in some abstract point system for this - say that 3050
+ technology costs 1 point per ton, 3025 costs 2/3 point per                   Light    3  2  7
+ ton, and Clan costs 1.5 points per ton. Give each side a total
+ number of points to build their lance from. Decide                The REFLEXES score is used as in the MechWarrior 2nd
+ beforehand if you will allow layers to mix technology in          Edition RPG, adding the value to each initiative roll. If you
+ their force, and any other selection restrictions.                want to include differing technologies with this sort of
+                                                                   system, assume the above table for 3050, improve all values
+   What else can we try? How about setting a total Engine          by one for 3025, and downgrade them by one for Clan. Note
+ Rating allowed for each side?! Count XL engines as about          that for more than one 'Mech per side, each 'Mech would
+                                                                   have a separate initiative roll. The system was originally
+                                                                   used with the Solaris VII duelling rules, making initiative
+                                                                   rather important. For normal BattleTech, you may want to
+                                                                   simply total the modifiers for each side, and add to the
+                                                                   initiative roll. An evening's entertainment could be had by
+                                                                   choosing 'Mechs randomly from the variant books, and
+                                                                   using the appropriate MechWarrior skills from the table.
+
+                                                                     A more detailed version of this idea allows players to
+                                                                   generate their 'Mech and MechWarrior together, somewhat
+                                                                   like an RPG character. By setting costs for everything you
+                                                                   think is important, a lance made up of individuals can be
+                                                                   constructed. Ifyou use start with the following costs, they
+                                                                   can be tinkered to your own tastes:
+
+
+:Not 200 Tons :Again!
+
+     - 1 point per ton of'Mech                                     restrictions will apply to the bidded force (especially the
+     - 10 points per level of Piloting improvement                 number of 'Mechs allowed).
+     - l 0 points per level of Gunnery improvement
+     - 5 points per level ofReflexes                                 The bidding system can be good for same-tech battles as
+                                                                   well, usually by virtue of deliberately unbalanced victory
+where the initial Piloting target is 8, the base Gunnery target    conditions (which leads to bidding aimed at re-balancing the
+is 7, and each level of Reflexes confers an initiative bonus of    scenario). For example, the ftxed lance may be of moderate
++I. Set reasonable limits, such as minimum targets of2,            tonnage, but only has to survive for a short time. Players
+and allow about 120 points per 'Mech to get a relatively           would have to bid relatively high to have a chance at victory
+balanced force. Alternatively, you could allow {N x 120}           within the time constraints. The truly masochistic may
+points with N 'Mechs per side, but this could present dangers      enjoy bidding against a lance including, or made up of,
+(such as the "Elite Assault 'Mech plus farmhands" lance).          "non-optimal" 'Mechs such as the Rifleman, Blackjack,
+To balance between different technologies in this case,
+change the cost of 'Mechs (say 1.5 points per ton of 3050,         Scorpion or JagerMech. I apologize to any pilots of the first
+and 2.5 points per ton of Clan). Again, note that individual       three (ifyou pilot a JagerMech, you don't deserve an apology
+initiative rolls are preferred. This sort of setup is perfect for
+a big 'Mech bash, with each player controlling just one            - you deserve a medal for surviving long enough to read this
+'Mech, and either dividing into teams or playing all-on-all.       article).
+
+  How about an economic game? The cost inC-Bills for                 Hopefully, the above suggestions have begun to stimulate
+most 'Mechs can be calculated, or taken straight from
+published sources (such as Peter Stone's miniatures rules in       your creative juices. The next step is to think about the field
+the White Metal book). Each player can be allowed a set            ofbattle, where the main concern is players becoming bored
+budget for purchasing forces. This is especially good for a        with the same map sheets that they have played on for years.
+mini-campaign, where spare parts can be purchased for              Try an old FASA trick- consider all Water hexes as Woods,
+repairs and reloads. Even pilots and techs can be purchased        for example. This can dramatically alter how you play on
+-try a cost of {0.1MCb x (LEVEL)A2} where LEVEL is the             some maps. If you have the original cardboard maps, one
+improvement over base targets of 8. This gives an average          whole quarter can be folded out of sight to produce a non-
+cost of2.5MCb per pilot, which can be figured into the total       playable area (consider the vacant area to be either a chasm
+cash available. Be sure to allow time between battles for          or mountain). The same effect can be visualized on the
+repair and resupply - of course, nothing says that this has to     paper maps by those who, like me, wouldn't dream of cutting
+be ample time....                                                  them. Two of these can be combined to give either aU-
+                                                                   shaped playing area, or a zigzag.
+   Perhaps the best method ofbalancing forces, especially
+with different technologies, is to let the players decide             Instead ofplaying on two regularly aligned maps, play on
+themselves. In the Bidding System, one side of the battle          four. This makes maneuver much more important, giving
+has a fixed composition, and the players bid down the size of      those fast light 'Mechs somewhere to run to, as well as
+the opposition. Tonnage is the easiest thing to use in             emphasizing the difference between Large Lasers and
+bidding, but players will no doubt fmd other statistics to use     LRMs. You could set up the maps in a non-regular way,
+(MFNA combat values come to mind). The lowest bid is               like an I or a T (being careful about the overlap area). One
+then available for the successful player to make up their          idea that has been tried is an open rectangle of maps (three
+force. This is quite suitable for scenarios involving the          by three, with the middle map removed), but this is best with
+Clans. For example, we might set up a scenario like one of         more than just four 'Mechs per side. Finally, you could
+those described later, and decide that the Defender will have       arrange the maps with the Ishiyama Tunnels from Solaris
+a 3025 lance featuring a Marauder, Thunderbolt, Hunchback          VII as the only link between them. When choosing maps,
+and Javelin. We set victory conditions, and possibly terrain.      try different starting conditions: choose one map each, and
+The players then alternate tonnage bids for the attacking
+Clan force. Note that it is essential for the players to know      start on your chosen map, your opponent's map, or on a
+ the victory conditions for both sides when making their bids.
+ Depending on the victory conditions (or blood-alcohol              random map.
+ content of the bidders), some very different battles can
+ ensue. It is again important to decide if any other                  Now that we've decided on some different ways of
+                                                                    selecting forces, and determining where those forces will
+                                                                    fight, we should work out what they are going to do. Trying
+                                                                    to reduce each other to component parts is certainly a simple
+                                                                    solution, but it is possible to do a lot better. Consider an
+                                                                    arbitrary military objective, and think about the things that
+                                                                    you could conceivably do with it. Military analysts will tell
+
+
+Not 200 Tons ..Again!
+
+you that there are just four - you can look at it, damage it,     Retrieval: place a vehicle in the centre of the playing area.
+transport it, or defend it. Most missions, then, will involve    It is activated when one side gets a 'Mech adjacent. From
+at least one of these actions - respectively, Scout/Scan,        that point on, it is controlled by the side with the greatest
+Sanction/Interdiction, Escort/Steal, and Assault/Defence.        tonnage within four hexes. The idea is to get the vehicle off
+Consider these in turn:                                          your side of the board. Nasty idea- give the vehicle
+                                                                 weapons. Real nasty idea - use a 'Mech rather than a
+  SCOUT: spend a set amount of time using your 'Mech's           vehicle.
+sensors to observe the objective;
+                                                                   Recon: each side designates an enemy 'Mech as their
+  INTERDICTION: inflict a certain amount of damage to            target At the end of each turn you get one point per friendly
+the objective (if the objective is the enemy force, this         'Mech within three hexes of your target. The most points
+becomes the standard 'Mech bash scenario);                       after 15 or so turns wins. Nasty idea- you may not shoot at
+                                                                 your target. Real nasty idea- you may either scan your
+  ESCORT: conduct the objective to safety (if the objective      target (and get a point) or shoot (not at your target), but not
+started in the possession of the enemy, this becomes a           both.
+"STEAL" mission);
+                                                                                BATTLETECH WEATHER RULES-
+  ASSAULT: occupy the objective either by a certain time,
+or for a number of turns (the DEFENCE mission involves                                Continu~J rrom pag:~ 13
+preventing your opponent from reaching or occupying the
+objective).                                                      Lightning:
+
+   Maybe one player is trying to accomplish one of these              Battlemechs can act as large lightning rods. When
+missions; the other player's mission might be to prevent this,   BattleMechs are in the midst of a lightning storm, at the end
+or perhaps they have an objective of their own. However, in      of each turn, roll 2d6 for each 'Mech on the board. If the
+most cases it is best to set up an encounter with opposed        result is a 2 (snake eyes) the 'Mech has been subject to a
+objectives- "You must do this, I have to stop you (or do it      lightning strike. (Players may choose to have lightning
+first!)". After deciding on the mission itself, the addition of  strike on either 2 or 12 to simulate a particularly heavy
+time limits can force different tactics.                         lightning storm). 'Mechs struck by lightning take ld6
+                                                                 damage on a random hit location. To determine the location
+  How do you decide who won the battle? If you completed         hit, use the punch chart and roll a d6 to determine front or
+you objectives, you won a strategic victory. Ifyour forces       back (1-3 indicates a hit on the front, while 4-6 indicates the
+were savaged in the process, it would be considered a            back). In addition to the physical damage, 'Mechs struck by
+tactical loss. The reverse, of course, holds for your            lightning suffer from various electrical surges. The 'Mech
+opponent. Like in real life, it is very hard to decide on
+outright winners in most conflicts. If this abstract method      suffers a +1 penalty to fire on the turn following a lightning
+doesn't appeal to you, make up a scale of Victory Points
+which reflect the relative importance of the mission against     strike. Furthermore, the pilot may be injured. Iflife support
+the value of the forces involved. If each side has 200 tons,     for the struck 'Mech is functioning, the 'Mechwarrior must
+worth one point per enemy ton destroyed, and a mission           make a piloting skill roll to avoid taking a pilot hit. Iflife
+worth only 50 points, your commander has obviously               support is non-functional, a pilot hit is automatic.
+ informed you not to lose too much trying to get those trucks
+ across the board! If the mission was worth 150 points,          Thunderstorms:
+ however....
+                                                                       Thunderstorms combine many of the weather elements
+   Finally, here are a few mission ideas. Try them with a        we have just described. A typical thunderstorm will have
+ variety of force and terrain selection methods to gauge their   heavy rains, high winds, and lightning - a recipe for one of
+ effects. Find out what works best for you!                      the nastiest terrain features a 'Mechwarrior can fight in.
+
+  Race: each 'Mech must cross the board and exit the far          Snowstorms:
+ side. For the truly nasty, reach the far side and return.
+                                                                       Use the same rules as heavy rain and high wind, except
+                                                                  piloting skill rolls required by running use the pavement
+                                                                  skidding rules without the additional -1 piloting skill
+                                                                  modifier. Optionally, players may add a heat dissipation
+                                                                  bonus for the extreme cold temperatures.
+
+
+Tfie Tech :factory
+
+
+The Tech :factory - :New :Batt{emechs
+
+                               Tons
+
+                               55
+
+�-+.~-~� Structure:            5.5
+
+          220 Fusion           10
+
+Walking MP's:        4
+
+Running MP's:        6
+
+Jumping MP's:        0
+
+Total Heat Sinks:    19 9
+
+Cockpit:                       3
+
+Gyro:                          3
+
+Armor Factor: 168 10.5
+
+          Internal   Armor
+
+          Strucnuc Value
+
+Head:     3          9
+
+Center Torso: 18 27/8
+
+Rt./Lt. Torso: 13    20/6
+
+Rt./Lt. Ann: 9       16
+
+Rt./Lt. Leg: 13 20
+
+Weapons and Ammo:
+
+Type      Loc        Critical
+
+Large Laser LA       2         5
+
+Large Laser RA       2         5
+
+Med. Laser LA        1         1
+
+Med. Laser RA        1         1
+
+SRM-2     H          1         1
+
+L'"UUULU. SRM-2 RT   1         1
+
+       DESCRIPTION:
+
+        continued ...
+        found on the Marik (MAD-3M) variant of
+        the Marauder. Ann mounted PPCs were
+�jS!n{ldowngra1ded and replaced with the
+      '"'.,.,"'"''prf;,l Sunglow Type 2 Large Lasers.
+
+            both Deceiver variants, the GM
+           h�r'"'"'n AutoCannon 5 was replaced.
+        On the Deceiver- VRl, Mydron Model D
+        AutoCannon 2 proved to be a worthy
+        substitute.
+
+                 The Deceiver- VR2, replaces the
+        AutoCannon with the smaller and lighter
+        � .:>r..ln-~. This allowed the engineers to
+ rst'::}]incJreru;e the Deceiver's heat dissipation
+  }}:fthbilitcy (something of a flaw on the VRl
+         �~~--���� Additional weight was taken up
+
+            a small but important one ton increase
+
+
+Tlie Tecli :factory - New 'Batt{emechs
+
+                                  Tons
+
+Tonnage:  45 Tons                 45
+
+Internal Structure: Endo Steel 2.25
+
+Engine:   270 XL                  7.25
+
+WalkingMP's:            6
+
+Running MP's:           9
+
+Jumping MP's:           6
+
+Heat Sinks:             12 [24] 2
+
+                                  3
+
+                                  3
+
+          153           8 (Ferro Fibrous)
+
+          Jntemal       Annor
+
+          Structure     Value
+
+Head:     3             9
+
+Center Torso: 14        21/7
+
+Rt./Lt. Torso: 11       17/5
+
+Rt./Lt. Arm: 7          14
+
+Rt./Lt.Leg: 11          22
+
+                        Critical
+
+                        2         6
+
+                        2         6
+
+                        3         3
+
+                        1         0.5
+
+ER Small Laser LT       1         0.5
+ER Small Laser LT
+                        1         0.5
+                    LT
+                    CT  2         1
+                    RT
+                        2         1
+
+                        2         1
+
+         The NightHawk is obviously a
+        evolved descendent of the Inner
+Sphere Phoenix Hawk. Upon casual
+examination, one can easily see that they
+both share similar body frames and
+maneutver qualities.
+         The NightHawk gets its'
+........................ from its' Clan targeting
+computer system- which has advanced
+night vision capabilities. When fighting
+at night, or in the dark, the Mechwarrior
+piloting the NightHawk suffers no
+darkness penalties. This allows the
+NightHawk to target as though it has a
+spotlight on any 'Mech it is aiming at,
+without the negative effects of a spotlight.
+
+
+The Tech :factory - New 'Batt{eJvlecfts I
+
+1\llr-.,.�...,..nt Type: Tracked  Tons
+        CMA-54 Chimaera           85
+                    85 Tons       8.5
+                                  9.75
+
+            313 (FettoFibrous)    4.25
+                                  5.0
+            Internal  Armor       2.9
+                                  17.5
+            Struclulo Value
+                                  7
+            9          69         ll
+                                  10
+            9          64         1.0
+                                  3.0
+            9          50         4.0
+
+            9          65
+
+        and Ammo:
+
+Type           Loc
+
+ERPPC          Turret
+
+LB 10-XAC Turret
+
+LRM-20         Turret
+
+Artemis IV     Turret
+
+      LB 10-X Body
+
+      LRM-20 Body
+
+                   When it first appeared in 3056,
+          the Chimaera impressed commanders
+          with its' weaponry and thick ferro fibrous
+          armor.
+
+                . The Chimaera was designed as a
+                range, all pwpose heavy vehicle,
+
+   < pwpose was to supplement assault
+          'Mech forces. Leopard Armor Engineers
+          chose to go with three different weapon
+          systems - each ofwhich have long range
+          capacity, and when combined together
+�m,.,,.,..,.,..,.::�.~rn.,�inP an impressive tandem.
+
+                   Built on a tracked vehicle tank-
+                frame, the Chimaera had the ability to
+
+      "''"''"""."' almost any terrain that 'Mech forces
+                   go. With an LRM-20, ER PPC,
+
+          and LB 10-X Autocannon, the Chimaera
+          can quickly bolster the defense capacity of
+          any force.
+
+
+� Tfie Tech :factory #8 - 13att{e.Jvtecfi Slieet
+
+                                                        6  Armor Pts: 152 TYPE: INNER SPHERE 3025
+                                                                         BPV: 64 NAME: VR-1 DECIEVER
+
+                                                                                               TONNAGE: 55 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 4
+
+                                                                                                       RUNNING: 6
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               LARGE LASER         RA
+
+                                                                                               LARGE LASER         LA
+
+                                                                                               MEDIUM LASER        RA
+
+                                                                                               MEDIUM LASER        LA
+
+                                                                                               AC/2                H
+
+                                                                                               AMMO:
+
+                                                                                               AC/2(45)            RT
+
+ARRIOR DATA NAME:          GUNNERY:                        Pll...OTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                RIGHT ARM                          OOOOOOOOOOSINGLE
+                                                           1. Shoulder                         00000
+    1. Shoulder            CRITICAL HIT TABLE              2. Upper Arm Actuator                                   15
+    2. Upper Arm Actuator
+                                        HEAD            1 3. Lower Arm Actuator                       HEAT SCALE
+1 3. Lower Arm Actuator                1. Life Support
+                                       2. Sensors          4. Large Laser
+   4. Large Laser                                          5. Large Laser
+    5. Large Laser                   3. Cockpit            6. Medium Laser
+    6. Medium Laser
+                                       4. AC/2             1. Reroll
+    1. Reroll                          5. Sensors          2. Reroll
+   2. Reroll                           6. Life Support
+                                                        23. Reroll
+2 3. Reroll                            CENTER TORSO
+                                       1. Engine           4. Reroll
+   4. Reroll                           2. Engine           5. Reroll
+   5. Reroll                                               6. Reroll
+   6. Reroll                      13. Engine
+                                                            RlGHTTORSO
+    LEFT TORSO                         4. Gyro              1. AmmoAC/2
+    1. HeatSink                        5. Gyro             2. HeatSink
+    2. HeatSink                        6. Gyro
+                                                           3. HeatSink
+1 3. Reroll                            I. Gyro
+                                       2. Engine        14. Reroll
+   4. Reroll                                               5. Reroll
+    5. Reroll                      23. Engine              6. Reroll
+    6. Reroll
+                                       4. Engine            1. Reroll
+    1. Reroll                          5. Heat Sink        2. Reroll
+    2. Reroll                          6. Reroll
+                                                        23. Reroll
+2 3. Reroll                    Engine Hits 00 O
+                               Gyro Hits 00                4. Reroll
+    4. Reroll                  Sensors Hits 00             5. Reroll
+    5. Reroll                                              6. Reroll
+    6. Reroll
+                                                            RIGHT LEG
+     LEFT LEG                                               1. Hip
+    1. Hip                                                  2. Upper Leg Actuator
+    2. Upper Leg Actuator
+                                                           3. Lower Leg Actuator
+   3. Lower Leg Actuator
+                                                           4. Foot Actuator
+    4. Foot Actuator                                        5. Heat Sink
+    5. Heat Sink                                           6. Reroll
+    6. Reroll
+
+
+Tfte Tech :factory #8 - ~att{e.Jvlecli Sheet
+
+                                                         6  Annor Pts: !68 TYPE: INNER SPHERE 3025
+
+                                                                       BPV: 70 NAME: VR-2 DECIEVER
+
+                                                                                                TONNAGE: 55 TONS
+
+                                                                                                MOVEMENT POINTS:
+
+                                                                                                      WALKING: 4
+                                                                                                       RUNNING: 6
+
+                                                                                                        JUMPING: 0
+
+                                                                                                WEAPONS INVENTORY:
+
+                                                                                                Type:                      Location:
+
+                                                                                                LARGE LASER                RA
+
+                                                                                                LARGE LASER                LA
+
+                                                                                                MEDIUM LASER               RA
+
+                                                                                                MEDIUM LASER               LA
+
+                                                                                                SRM2                       H
+
+                                                                                                AMMO:
+
+                                                                                                SRM2(50)                   RT
+
+                           GUNNERY:                         PILOTING:
+
+HITS TAKEN : (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)   TOTAL HEAT SINKS
+                                                                                                0000000000SINGLE
+    LEFT ARM               CRITICAL HIT TABLE                RIGHT ARM                          000000000 19
+                                                             1. Shoulder
+    I. Shoulder                        HEAD                 2. Upper Arm Actuator                    HEAT SCALE
+    2. Upper Arm Actuator               I. Life Support
+                                        2. Sensors       1 3. Lower Arm Actuator                                   �� :=:             �� �.:: .:.
+1 3. Lower Arm Actuator               3. Cockpit
+                                        4. SRM2             4. Large Laser                                . :: ,�          r : -=� .
+    4. Large Laser                     5. Sensors           5. Large Laser
+    5. Large Laser                     6. Life Support      6. Medium Laser                                  . .. : .:� :: . ::: : ' ~ .:�
+    6. Medium Laser
+                                        CENTER TORSO        1. Reroll                                                      ;: : .
+    1. Rerol/                           1. Engine           2. Reroll
+   2. Rerol/                            2. Engine        23. Reroll
+2 3. Reroll
+   4. Reroll                     1 3. Engine               4. Reroll
+   5. Reroll
+   6. Rerol/                            4. Gyro             5. Rerol/
+                                                            6. Reroll
+    LEFT TORSO                        5. Gyro
+    1. HeatSink                                              RIGHT TORSO
+    2. Heat Sink                        6. Gyro              1. AmmoSRM2
+                                                             2. Heat Sink
+1 3. Heat Sink                         1. Gyro              3. Heat Sink
+                                        2. Engine
+   4. Rerol/                        23. Engine           14. Heat Sink
+   5. Reroll                          4. Engine
+    6. Rerol/                          5. Heat Sink         5. Reroll
+                                       6. Reroll            6. Reroll
+    1. Reroll
+    2. Reroll                 Engine Hits 0 0O              1. Reroll
+2 3. Reroll                    Gyro Hits 0 0                2. Reroll
+    4. Reroll                  Sensors Hits 0 0          23. Reroll
+    5. Rerol/                                               4. Reroll
+    6. Reroll                                               5. Reroll
+                                                            6. Reroll
+     LEFT LEG
+    1. Hip                                                   RIGHT LEG
+    2. Upper Leg Actuator                                    1. Hip
+    3. Lower Leg Actuator                                    2. Upper Leg Actuator
+    4. Foot Actuator                                         3. Lower Leg Actuator
+    5. Heat Sink                                             4. Foot Actuator
+    6. Heat Sink
+                                                            5. Heat Sink
+                                                            6. Heat Sink
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                        -
+
+The Tech :factory #8 - 'Batt{eMech Sheet
+
+r--------------------------------------------------------,TYPE: INNERSPHERE2750
+
+                                                         5  Armor Pts: 116 NAME: EGL-IE EAGLE
+
+                                                            BPV: 61 TONNAGE: 35 TONS
+
+                                                                                               MOVEMENT POINTS:
+                                                                                                     WALKING: 8
+                                                                                                      RUNNING: 12
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               PPC                 RA
+
+                                                                                               MEDIUM LASER        RT
+
+                                                                                               MEDIUM LASER        cr
+
+                                                                                               MEDIUM LASER        cr
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        H
+
+                                                                                               SMALL LASER         LT
+
+                                                                                               AMMO:
+
+                           GUNNERY:                         PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE                RIGHT ARM                         OOOOOOOOOODOUBLE
+                                                            1. Shoulder
+    l. Shoulder                         HEAD                2. Upper Arm Actuator                                                  10(20)
+    2. Upper Arm Actuator              1. Life Support   1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                2. Sensors           4. PPC                                 HEAT SCALE
+    4. Hand Actuator                   3. Cockpit           5. PPC
+    5. Ferro-Fibrous                   4. Medium Laser      6. PPC
+    6. Ferro-Fibrous                   5. Sensors
+                                       6. Life Support      I. EndoStee/
+    1. Ferro-Fibrous                                        2. EndoStee/
+    2. Ferro-Fibrous                    CENTER TORSO      23. EndoSteel
+2 3. Ferro-Fibrous                     1. Engine            4. EndoSteel
+    4. Ferro-Fibrous                   2. Engine            5. EndoSteel
+    5. Ferro-Fibrous                13. Engine              6. EndoSteel
+    6. Ferro-Fibrous                   4. Gyro
+                                       5. Gyro               RIGHT TORSO
+    LEFT TORSO                         6. Gyro              I. XLEngine
+    1. XL Engine                                            2. XLEngine
+    2. XLEngine                         l.Gyro              3. XLEngine
+                                       2. Engine         1 4. Medium Laser
+i 3. XL Engine                       2 3. Engine            5. EndoSteel
+                                       4. Engine            6. EndoStee/
+    4. Medium Laser                   5. Medium Laser
+    5. Small Laser                      6. Medium Laser      1. EndoSteel
+    6. Ferro-Fibrous                                        2. EndoSteel
+                               Engine Hits 000           23. EndoStee/
+    1. Ferro-Fibrous           Gyro Hits 00                 4. EndoSteel
+    2. Ferro-Fibrous           Sensors Hits 00              5. Rerol/
+ 2 3. Ferro-Fibrous                                          6. Reroll
+    4. Reroll
+    5. Reroll                                                RIGHT LEG
+    6. Reroll                                                1. Hip
+                                                             2. Upper Leg Actuator
+     LEFT LEG                                                3. Lower Leg Actuator
+    1. Hip                                                  4. Foot Actuator
+    2. Upper Leg Actuator                                   5. EndoSteel
+    3. Lower Leg Actuator                                    6. Ferro-Fibrous
+    4. Foot Actuator
+    5. EndoStee/
+    6. Ferro-Fibrous
+
+
+Tfie Tecfi :factory #8 - 'Batt{e:Jvlecfi Sheet
+
+                                                         8  Annor Pts: 2oo TYPE: INNER SPHERE 3055
+                                                                       CPV: 104 NAME: THR-5T THRASHER
+
+                                                                                               TONNAGE: 60 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                    WALKING: 5
+
+                                                                                                       RUNNING: 8
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               LB 10-XAC           LA
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        LT
+
+                                                                                               MEDIUM LASER        CT
+
+                                                                                               MEDIUM LASER        RT
+
+o0 o                                                                                           LARGE PULSE LASER RT
+
+00 000                                                                                         HATCHET             RA
+
+000 00
+00
+
+0
+
+                                                                                               AMMO:
+
+                                                                                               LB 10-X AC (20)     LA
+
+                           GUNNERY:                         PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTALHEATSINKS
+
+    LEFT ARM                                                 RIGHT ARM                         OOOOOOOOQOOOUBLE
+                                                            1. Shoulder                        0                   1122)
+    L Shoulder             CRITICAL HIT TABLE               2. Upper Arm Actuator
+    2. Upper Arm Actuator
+                                        HEAD             1 3. Lower Arm Actuator
+1 3. Lower Arm Actuator                 L Life Support
+                                       2. Sensors           4. Hand Actuator
+   4. Hand Actuator                    3. Cockpit           5. Hatchet
+    5. LB 10-X AC                      4. Endo Steel        6. Hatchet
+    6. LB 10-XAC                       5. Sensors
+                                       6. Life Support       1. Hatchet
+    L LB 10-XAC                                             2. Hatchet
+    2. LB 10-XAC                        CENTER TORSO
+                                        1. Engine        2 3. Endo Steel 4. Endo Steel
+2 3. LB 10-X AC                        2. Engine
+                                                            5. Endo Steel
+    4. LB 10-XAC                  I 3. Engine               6. Endo Steel
+    5. AmmoLB 10-X
+    6. AmmoLB 10-X                     4. Gyro               RIGHT TORSO
+                                       5. Gyro               1. XLEngine
+    LEFT TORSO                         6. Gyro               2. XLEngine
+    L XLEngine                                              3. XLEngine
+    2. XLEngine                         1. Gyro
+                                        2. Engine        I 4. Large Pulse Laser
+1 3. XL Engine
+                                 2 3. Engine                5. Large Pulse Laser
+    4. Medium Laser                                          6. Medium Laser
+    5. Medium Laser                     4. Engine
+    6. Rerol/                           5. Medium Laser      1. Rerol/
+                                       6. Endo Steel         2. Reroll
+    I. Reroll
+    2. Reroll                  Engine Hits 00 O          23. Reroll
+                               GyroHits 00
+2 3. Reroll                    Sensors Hits 00              4. Reroll
+                                                            5. EndoSteel
+    4. Reroll                                                6. EndoSteel
+    5. EndoSteel
+    6. EndoSteel                                             RIGHT LEG
+                                                             l. Hip
+     LEFT LEG                                                2. Upper Leg Actuator
+    L Hip                                                    3. Lower Leg Actuator
+    2. Upper Leg Actuator                                    4. Foot Actuator
+    3. Lower Leg Actuator                                   5. Endo Steel
+    4. Foot Actuator                                         6. Endo Steel
+    5. Endo Steel
+    6. Endo Steel
+
+
+Tfie Tecfi :factory #8 - 'Batt{e:Mech Sheet
+
+                                                        5  Armor Pis: 153 TYPE: CLAN
+                                                           CPV: 90 NAME: NIGHTHAWK
+                                                                                               TONNAGE: 45 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 6
+                                                                                                      RUNNING: 9
+
+                                                                                                      JUMPING: 6
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               LARGE PULSE LASER RA
+
+                                                                                               LARGE PULSE LASER LA
+
+                                                                                               ER SMALL LASER      LT
+
+   o0 o                                                                                        ER SMALL LASER      LT
+
+     00                                                                                        ER SMALL LASER      LT
+
+  o0 o                                                                                         AMMO:
+
+    00
+
+ o0 o
+
+  00
+
+  0
+ 0
+0 22
+
+ARRIORDATA NAME:           GUNNERY:                        PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM                                                RIGHT ARM                          0000000000 DOUBLE
+                                                           1. Shoulder                         00
+    1. Shoulder            CRITICAL HIT TABLE              2. Upper Arm Actuator                                   12(24)
+    2. Upper Arm Actuator
+                                        HEAD            1 3. Lower Arm Actuator                     HEAT SCALE
+1 3. Lower Arm Actuator                1. Life Support
+                                        2. Sensors         4. Hand Actuator                    a&:l ~IBI~ll~~~~g~~~~t~~~ij~~~~ii~~~i1~fu1~~~~ii~~~~\~~~!~i~J~~~l~
+    4. Hand Actuator                  3. Cockpit           5. Large Pulse Laser                29
+   5. Large Pulse Laser                4. Reroll           6. Large Pulse Laser                mtt&!~�m::~~~~l~M:::II:
+    6. Large Pulse Laser              5. Sensors                                               27
+                                       6. Life Support     I. EndoSteel
+    1. EndoSteel                                           2. EndoSteel                        16:: ::~:;tR:WJ.:::~If)i@l'Ij'@I!I:l
+    2. EndoSteel                        CENTER TORSO    23. Ferro Fibrous
+2 3. Fe"o Fibrous                       1. Engine          4. Ferro Fibrous                    25 -5 Movement Points
+    4. Fe"o Fibrous                     2. Engine          5. Reroll
+   5. Reroll                                               6. Reroll                           fjj ::!I~Rt:mE::::::::;::::::~:::;:::::::::::l:::::::::m~
+    6. Reroll                     1 3. Engine
+                                                            RIGHT TORSO                        23 Anuno Explosion, avoid on 6+
+    LEFT TORSO                          4. Gyro            1. XLEngine
+    I. XLEngine                       5. Gyro              2. XLEngine                         !!!:: ::~;&:4#:1\::;:::::::::tm:;;:m@
+    2. XLEngine                        6. Gyro             3. Targeting Computer
+                                                                                                1
+1 3. ER Small Laser                    I. Gyro          1 4. Targeting Computer
+                                        2. Engine                                              .~M ::HitB&IBi!!:!Elli!m:li@Eii!i
+    4. ER Small Laser               2 3. Engine            5. Targeting Computer
+   5. ER Small Laser                    4. Engine          6. Jump Jet                          9 Anuno Explosion, avoid on 4+
+    6. Jump Jet                       5. Jump Jet
+                                       6. Jump Jet          I. Jump Jet                        ]U ::~&llitl~m:tJm:mm;
+    I. Jump Jet                                            2. EndoSteel
+    2. EndoSteel              Engine Hits 000           23. Ferro Fibrous                       7 +3 ModifJertoFire
+2 3. EndoSteel                Gyro Hits 00                 4. Ferro Fibrous
+    4. Ferro Fibrous          Sensors Hits 00              5. Reroll                           �=i~l~l ~llM~lmi~f~~]~fil~t~illt~m~ill~:~i@1li1~l~~~r@ll~~~~�
+    5. Reroll                                              6. Reroll
+    6. Reroll                                                                                   5 -3 Movement Points
+                                                            RIGHT LEG
+     LEFT LEG                                               I. Hip                             lU: ::~!Bi4#'i�ii!lln:~:;:::::;i\!l
+    I. Hip                                                  2. Upper Leg Actuator
+    2. Upper Leg Actuator                                  3. Lower Leg Actuator                3 +2 Modifier to Frre
+    3. Lower Leg Actuator                                  4. Foot Actuator
+    4. Foot Actuator                                       5. Heat Sink                        lt:: :::::::;;m::;;;:~m:mmm::l:::::::l::;::;:;:mt;;::tMii:Il::~::
+    5. Heat Sink                                            6. Heat Sink
+    6. Heat Sink                                                                                1
+
+                                                                                               ilft :::t~ii~Et&J:;::::::m::m::m;:;m:
+
+                                                                                                9
+
+                                                                                               /a:::: mi:l&miut::~�':l.;;;;;:m:l:r:tml:::;i::
+
+                                                                                                7
+
+                                                                                               ~~sr ~:llll~~~~~~l~I~~m1~lf~~i~1~~r~~j~~~I~~Ml~l~~~~ili~~~~rl~~~~~fl
+
+
+Tfie Tecfi :factory #8 - 'Batt[eMecft Sheet
+
+                                                        Annor Pts: 211                         TYPE: CLAN
+                                                                                               NAME: TASK MASTER
+                                                             BPV: ISO
+                                                                                               TONNAGE: 70 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 5
+
+                                                                                                      RUNNING: 8
+
+                                                                                                      JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:              Location:
+
+                                                                                               ERPPC               RA
+
+                                                                                               ERPPC               LA
+
+                                                                                               ERPPC               CT
+
+                                                                                               ER SMALL LASER      LT
+
+                                                                                               AMMO:
+
+                           GUNNERY:                     PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)    TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE               RIGHT ARM                          ����888888~~~~
+                                                           1. Shoulder
+    L Shoulder                          HEAD               2. Upper Arm Actuator                   HEAT SCALE
+    2. Upper Arm Actuator              1. Life Support
+                                       2. Sensors       1 3. Lower Arm Actuator                                                                         : .,
+1 3. Lower Arm Actuator                3. Cockpit
+                                       4. Guardian ECM     4. ERPPC                                                           �: :� �;, i:
+    4. ERPPC                           5. Sensors          5. ERPPC                                                                 . : �: �.. :
+    5. ERPPC                           6. Life Support     6. Heat Sink
+   6. Heat Sink                                                                                                                            �::.
+                                        CENTER TORSO       I. Heat Sink                                                                   . �: ~
+    1. Heat Sink                        1. Engine          2. EndoSteel
+    2. EndoSteel                       2. Engine        23. EndoStee/                                             =: .:�
+2 3. EruioSteel                                            4. EruioStee/
+    4. EruioSteel                1 3. Engine 4. Gyro       5. Ferro-Fibrous
+    5. Ferro-Fibrous                                       6. Ferro-Fibrous
+    6. Fe"o-Fibrous                    5. Gyro
+                                        6. Gyro             RIGHT TORSO
+    LEFT TORSO                                              1. XLEngine
+    1. XLEngine                         1. Gyro             2. XLEngine
+    2. XL Engine                        2. Engine          3. Heat Sink
+                                    23. Engine
+1 3. ER Smalll Laser                   4. Engine        1 4. Heat Sink
+                                       5. ERPPC
+    4. Heat Sink                       6. ERPPC            5. Heat Sink
+    5. Heat Sink                                           6. Heat Sink
+    6. Heat Sink               Engine Hits 00 0
+                               Gyro Hits 00                 1. Heat Sink
+    1. Heat Sink               Sensors Hits 00             2. Heat Sink
+    2. Heat Sink                                        23. EndoStee/
+2 3. Heat Sink                                             4. Ferro-Fibrous
+    4. Ferro-Fibrous                                       5. Ferro-Fibrous
+    5. Rero/1                                              6. Rero/1
+    6. Reroll
+                                                            RIGHT LEG
+     LEFT LEG                                              1. Hip
+    1. Hip                                                  2. Upper Leg Actuator
+    2. Upper Leg Actuator                                  3. Lower Leg Actuator
+    3. Lower Leg Actuator                                  4. Foot Actuator
+    4. Foot Actuator                                       5. Heat Sink
+    5. Heat Sink                                           6. Heat Sink
+    6. Heat Sink
+
+
+Tfie Tecfi :factory #8 - 'Batt{e.Jvlecfi Sheet
+
+                                                        Armor Pts: 208                         TYPE: INNER-SPHERE 3055
+                                                             CPV: 127                          NAME: WHM-TD WARHAMMER
+                                                                                               TONNAGE: 70 TONS
+
+                                                                                               MOVEMENT POINTS:
+
+                                                                                                     WALKING: 4
+                                                                                                      RUNNING: 6
+
+                                                                                                       JUMPING: 0
+
+                                                                                               WEAPONS INVENTORY:
+
+                                                                                               Type:               Location:
+
+                                                                                               ERPPC               RA
+
+                                                                                               ERPPC               LA
+
+                                                                                               SRM-6               RT
+
+                                                                                               MED. PULSE LASER    RT
+
+                                                                                               MED. PULSE LASER    RT
+
+                                                                                               MED. PULSE LASER    LT
+
+                                                                                               MED. PULSE LASER    LT
+
+                                                                                               SMALL LASER         CT
+
+                                                                                               AMS                 CT
+
+  27                                                                                           AMMO:
+FASA Combat value: 5152
+                                                                                               SRM6(15)            RT
+
+                                                                                               AMS (12)            LT
+
+                           GUNNERY:                     PILOTING:
+
+HITS TAKEN: (Consciousness Number): 1st (3), 2nd (5), 3rd (7), 4th (10), 5th (11), 6th (Dead)  TOTAL HEAT SINKS
+
+    LEFT ARM               CRITICAL HIT TABLE               RIGHT ARM                                 HEAT SCALE
+    I. Shoulder                                            I. Shoulder
+    2. Upper Arm Actuator               HEAD               2. Upper Arm Actuator
+                                       I. Life Support
+1 3. Lower Arm Actuator                2. Sensors       1 3. Lower Arm Actuator
+                                       3. Cockpit
+    4. ERPPC                           4. Reroll           4. ERPPC
+    5. ERPPC                           5. Sensors          5. ERPPC
+    6. ERPPC                           6. Life Support     6. ERPPC
+
+    I. Heat Sink                        CENTER TORSO       1. Heat Sink
+    2. Heat Sink                       I. Engine           2. Heat Sink
+                                       2. Engine
+2 3. Heat Sink                                          23. Heat Sink
+                                 1 3. Engine
+    4. Heat Sink                                           4. Heat Sink
+    5. Heat Sink                       4. Gyro             5. Heat Sink
+    6. Heat Sink                       5. Gyro             6. Heat Sink
+                                       6. Gyro
+    LEFT TORSO                                              RIGHT TORSO
+    I. XL Engine                        I. Gyro            I. XLEngine
+    2. XL Engine                       2. Engine           2. XLEngine
+                                                           3. XLEngine
+1 3. XL Engine                    2 3. Engine
+                                                        14. SRM6
+    4. AmmoAMS                         4. Engine
+    5. Medium Pulse Laser              5. Small Laser      5. SRM6
+    6. Medium Pulse Laser              6. AMS              6. Ammo SRM6
+
+    l. Heat Sink              Engine Hits 0 0 0            1. Medium Pulse Laser
+    2. Heat Sink               GyroHits 00                 2. Medium Pulse Laser
+                               Sensors Hits 0 0
+2 3. Heat Sink                                          23. Heat Sink
+
+    4. Heat Sink                                           4. Heat Sink
+    5. Heat Sink                                           5. Heat Sink
+    6. Heat Sink                                           6. Reroll
+
+     LEFT LEG                                               RIGHT LEG
+    I. Hip                                                  1. Hip
+    2. Upper Leg Actuator                                  2. Upper Leg Actuator
+    3. Lower Leg Actuator                                  3. Lower Leg Actuator
+    4. Foot Actuator                                       4. Foot Actuator
+    5. Reroll                                              5. Reroll
+    6. Reroll                                              6. Reroll
+
+
+Tlie Tecli :factory #8 - 'Batt{eMecli Sheet
+
+         Vehicle Record Sheet                                                 FASA Combat Value: 4932
+
+Unit Type: Chimaera CMA-3                 Driving Skill:         FRONT ARMOR
+
+             Cruise      Flank            Gunnery Skill:         0000    0000
+             Speed:      Speed:                                  0000 0  0000
+                                                                 0000 0  0000
+Tonnage:             3      5             Weapons & Ammo         0000 0  0000
+                                                                 0000 0  0000
+85TONS                                                           0000 0  0000
+                                                                 0000    0000
+Engine Rating: Tonnage: Engine Type:                             0000    0000
+
+255 XL            9.75 FUSION
+
+Internal Structure:      Turret:
+    9.0                  2.9
+
+AnnorTons:   Annor Points:                                Rear
+ 17.5 FF         313                                      Body
+                                                          Body
+Front:            69
+
+Left Side:        64
+
+Right Side: 64                                                              0000000000
+                                                                 0000000000
+Rear:             50
+                                                                             0000000000
+Turret:           66                                             0000000000
+
+         Vehicle Record Sheet                                          0000000000
+
+                                                                            FRONT ARMOR
+
+Unit Type: Lighting Bolt LB-1             Driving Skill:
+
+Move. Type:  Cruise      Flank            Gunnery Skill:
+VTOL         Speed:      Speed:
+
+Tonnage:             10     15            Weapons & Ammo
+
+25TONS
+
+Engine Rating: Tonnage: Engine Type:
+
+110 XL       2.63 FUSION ER PPC (7)                       Front
+
+Control Tonnage:         Lift Equipment:
+     1.25                     2.5
+
+Power Amplifer:          Heat Sinks:
+      0                      15
+
+Internal Structure:      Turret:
+    2.5                    0
+
+Annor Tons:  Annor Points:
+  4.0FF          71
+
+Front:            22
+
+Left Side:        17
+
+Right Side: 17
+
+Rear:             13
+
+Rotor:               2
+
+
+    Tfie Tech :factory - 13att[eTecfi Scenario
+
+BACKGROUND: We have heard the Steiner's are working on a new version of the Banshee. We have learned of a remote testing
+ground where they are doing field exercises. A large force would attract too much attention, but it maybe possible to send a small
+scout force. Your mission is to learn as much as you can about this new version. The security of the empire depends on it!
+
+                                                                                                   ~Rough
+
+                                                                                 *Light Woods
+                                                                                 .Heavy Woods
+                                                                                   @Water
+                                                                                 (/) Lv Change
+
+                                                                     N
+
++ ~~~~~~~~~~~~~~~~~~~~
+
+SETUP: Use the Standard Battletech maps and place them end to end as shown in the picture.
+
+DEFENDER:
+          Major Marc Gipson (Gunnery 2, Piloting 3) BNC-3S Banshee
+          Captain Max Holstein (Gunnery 3, Piloting 4) HER-2S Hermes
+           Sergeant Heather Smith (Gunnery 4, Piloting 4) LCT-lS Locust
+
+DEPLOYMENT: The Banshee must start within 3 hexes of 0408 on the West map. The Hermes starts
+           within 0408 hexes of on the East map. The Locust enters from the Olxx hex row of the east map on
+           tum3.
+
+ATTACKER:
+           Captain Somi Toya (Gunnery 3, Pilot 3) ASN-21 Assassin.
+            Lieutenant Hediki Sato (Gunnery 3, Pilot 4) SDR-5K Spider.
+            Sergeant Noriki Sabuta (Gunnery 4, Pilot 4) OTI-7J Ostscout.
+            Corporal Naoshi Ota (Gunnery 4, Pilot 5) JR7-D Jenner.
+
+DEPLOYMENT: All forces enter on turn 1 anywhere along the 15xx hex row of the East map.
+
+SPECIAL RULES:
+
+INFORMATION: The attacker is attempting to gather information on the Banshee and also give it a minor
+      combat test. To gather information; a 'Mech must be at a range of 1, 2, or 3 hexes away from the Banshee. This range is
+      calculated from the closest point the 'Mech in question comes to the Banshee during the tum. If the closest the 'Mech came
+      was 3 hexes, roll on the SRM-2 chart for the amount of information gathered, for 2 hexes, use the SRM-4 chart, and for 1 hex,
+      use the SRM-6 chart. A 'Mech may not gather information if in the middle of a jump. If a 'Mechjumps, it gathers
+      information from either its' starting or its' ending hex. The Ostscout gets a bonus for its' special 'scout' sensors - information
+      ranges for the Ostscout are double that of normal mechs. Die rolls for information points gathered are made just prior to the
+      "fire" phase.
+
+ BANSHEE LIMITATIONS: The Banshee has just been fmished recently and needs some work. (The point of this field test). All
+      weapons fire is adjusted by adding a +1. Physical attacks work normally. A pilot check must be made if the Banshee runs.
+
+ SCENARIO LENGTH: The scenario ends after 10 turns. Any attacking 'Mechs left on the map are considered destroyed by
+      reinforcements. Attackers may disengage to the north or west edges of the map.
+
+ VICTORY CONDITIONS: The attacker must gather 70 points of information on the Banshee. Only one 'Mech need escape after
+      the information points have been gathered for the points to count. Alternatively, the attacker may win if they destroy the
+      Banshee. The defender wins by avoiding the attacker's victory conditions.
+
+ VARIANTS: For play balance, change the number of information points needed, when the Locust arrives,
+       or how many turns the attacker has before the scenario ends.
+
+1,',.',.',.�,. ~:r~:t:
+
+
+The Tech :factory - 'Batt[eTecli Scenario
+
+BACKGROUND:
+
+"Captain Cordson, the latest satellite scan shows the Marik forces moving towards the city ofK'io. Take your lance, intercept,
+
+and attempt to terminate their advance."  �
+
+''This is Cordson to Cavaliers. You heard 'em. We've got to stop the Marik advance towards K'io. We'll have to be careful, it's
+
+looking pretty nasty out here - the sky is almost green. Holt, can we get a weather report."
+
+"Linking to Weather Central", responded Katie Holt, "Radar shows strong Thunderstorms moving into K'io province."
+
+"O.K. folks, let's get moving. Hopefully the storms will slow them down, but be prepared for the worst."
+
+                                                                                                     ~Rough
+
+                                                   t1 Light Woods
+
+                                                         tt Heavy Woods
+
+                                                                                �Water
+                                                                                     (/) Lv Change
+
+                                                                   N
+
+          +
+
+SETUP: Use two maps and place them together as shown in the picture above.
+
+DEFENDER: Cordson's Cavaliers
+           Captain Bryon Cordson (Gunnery 2, Piloting 3) WHM-TD WarHammer
+           Conrad Heidenstien (Gunnery 4, Piloting 3) BLR-3S BattleMaster
+           Katie Holt (Gunnery 4, Piloting 4) ONlM- Orion
+           Fizban Zifnab (Gunnery 3, Piloting 3) GUN-lERD GunSlinger
+
+DEPLOYMENT:
+           Defending 'Mechs enter from the Eastern map edge.
+
+ATTACKER:
+           Major Blaine Carter (Gunnery 2, Piloting 3) GRM-PR29 Grim Reaper
+           Captain Ramirez Castillo (Gunnery 3, Piloting 4) TMP-3M Tempest
+           Rose Ketchlin (Gunnery 3, Piloting 3) GRF-lM Griffm
+           Jacob Bond (Gunnery 4, Piloting 4) PHX-3M Phoenix Hawk
+           Tracy Altoon (Gunnery 4, Piloting 4) THR-5T Thrasher
+           Beverly Marshall (Gunnery 4, Piloting 3) TRl -Wraith
+
+DEPLOYMENT:
+           Attacking 'Mechs enter from the Western map edge.
+
+SPECIAL RULES:
+
+WEATHER:
+This scenario takes place during a Thunderstorm. See Weather rules on page 13 for complete details.
+
+VICTORY CONDITIONS:
+Sieze the Battlefield. The scenario continues until one side has either been destroyed or disengaged.
+
+
+By Allen Phelps  T'lie Comyuter Corner
+
+                                                             incursions. The struggle is about to commence, again.X-
+                                                             Com, Terror From the Deep (TFTD) is the sequel to
+                                                             Microprose's popular computer strategy game X-Com (see
+                                                             Tech Factory #6 for review). This time the alien threat is
+                                                             based in the world's oceans. An ancient colonization ship
+                                                            that lay dormant for 65 million years has been awakened by
+                                                             a signal from the base at Cydonia destroyed at the climax of
+                                                             the first X-Com. Alien craft with the ability to navigate
+                                                             beneath the waves as well as through the air, are the foes you
+                                                             will have to face this time.
+
+                                                                        At its heart, X-Com TFTD is the same basic game
+                                                             as its predecessor but with a whole new set of tactical
+                                                             challenges. Your soldiers must now be able to combat the
+                                                              aliens under the water as well as on land. Although you
+                                                              have access to underwater weapons with the same abilities as
+                                                              their less exotic counterparts, many do not function in the
+                                                              above water environments. This requires you to be careful to
+                                                              appropriately arm your troopers for their current mission
+                                                              (underwater or on land). X-Com TFTD also has many
+                                                              missions which must be fought in two stages, with no ability
+                                                              to call upon new troopers or supplies between missions.
+                                                              These multi-stage missions can be a severe test of the players
+                                                              ability to conserve troops and resources to acheive the final
+                                                              objective.
+
+           It has been 40 years since the alien invasion was
+crushed with the destruction of their Cydonian base on the
+surface of Mars. With the defeat of the aliens, Earth has
+known peace. X-Com. the organization that engineered the
+aliens downfall, has faded to a pale shadow of its former
+strength, its services apparently no longer necessary. But
+the peace is about to be shattered. Aliens are again striking
+out against the inhabitants of the Earth. They are attacking
+shipping, terrorizing communities and establishing bases as
+
+                                                                          X-Com, Terror From the Deep is a solid follow on
+                                                               product to the successful original. If you enjoyed the first
+                                                               installment, you should find yourself spending many more
+                                                               enjoyable hours conquering this release. One note of
+                                                               warning. some early versions did have some problems with
+                                                               bugs (I personally experienced the invisible alien who would
+                                                               keep stepping out of nowhere to kill my troopers again and
+                                                               again). If you encounter these problems, patches can be
+                                                               obtained from Microprose which should resolve them.
+                                                               Nothing will then stand in your way of defeating the alien
+                                                               threat once and for all. Happy Hunting!
+
+preliminaries to their eventual conquest. All is not lost
+however. X-Com is once again gearing up to halt the
+
+                 � �rheTechFactory. Issue�#E . Page 31.                                                                       I
+
+
+  Tfie Tech Jactory: Submission (juideunes
+
+Editors Notes:
+           Hi everyone. Welcome to issue #8 of The Tech Factory. I just got back from Origins, and we have about two weeks to
+
+put all the !mal touches onto the magazine before we send it to the printer. Ifwe do everything right, some of you will be reading
+this at GenCon. Several people wrote and requested that we start covering StarFire. We had planned on bringing you material for
+StarFire this issue, but a few glitches cropped up. So you StarFire fans- hold on! We should be able to bring you some StarFire
+in the near future.
+
+           This issue also marks the first in several articles written by BattleTech fans, and posted to the internet. While surf"mg the
+Net, I discovered "Not 200 Tons Again", by David Low (not the same David Low ofMNA fame). I found the article well written
+and so interesting, that I pursued David, and asked permission for The Tech Factory to print it. The problem was apparently it
+
+was already published in Australian Realms. But, David pursued the issue with Australian Realms, and they being the cool guys
+
+that they are, gave us permission to reprint the article. The BattleTech Weather rules is a good companion article to "Not 200 Tons
+Again.", as it also can be used to "spice up" almost any ordinary scenario.
+
+           We also included BattleTech BPV quick reference charts. These forms help you quickly calculate the Tech Factory BPV
+of any "Mech. These forms were submitted Mike Nelson, and we thank him for all the work he did on the project. See Issues
+number 6 and 7 for complete details on the BPV system.
+
+           Trading card games seem to be the rage across the nation. We, the staff at The Tech Factory have not been immune to
+this infection, and we have been wondering ifwe should try to add a "card comer" or something to that effect to the magazine. If
+you have any thoughts on this, let me know. One fact I can pass along to you all is that BattleTech is def"mitely going to be
+
+making a collectable trading card game. I talked with Sam Lewis at Origins, and he told me the game was being developed by
+
+Wizards of the Coast, and should be out in about 6 months (that would be around January 1996). This GenCon also marks the
+release of a new Technical Readout - 3058. At this time I do not know what is included in the book. I can only speculate with the
+rest of you, but I hope that it includes some new ''weapons" systems in addition to new 'Mech designs.
+
+           Global Games was polite enough to provide us with unit recognition charts that we have included this issue. We felt that
+these charts would be good to include for several reasons. The most important of these is that when we start discussing Legions of
+Steel units, there are those of you out there who are unfamiliar with the game, and can't visualize what we are talking about.
+These recognition charts should help everyone get a better feel for Legions of Steel. Global Games tells us they are going to be
+releasing a new campaign pack at GenCon and I am looking forward to seeing it. Campaigns in LOS, as in all game systems, will
+tend to make the games more interesting, and less of a blood bath because players recognize that, yes - indeed, there will be
+another day to fight.
+
+
+In This Issue:
+
+BATILETECH:
+
+   Seven new BattleMechs, two new vehicles.
+
+   Weather Rules - Add excitement to any battle with
+       these weather rules.
+
+   Scenarios-
+       Storm Front: Marik and Steiner forces clash in the
+           midst of a raging thunderstorm. .
+       Intelligence Raid: The first BansheeS is out on trial
+           runs when it gets attacked by a small scouting
+           force.
+
+   BattleTech BPV system - Quick Calculation Sheets to
+       compute any 'Mechs BPV.
+
+STAR FLEET BATILES:
+
+    Frax X-_Ships - Includes SSDs for three new X-Ships.
+
+LEGIONS OF STEEL:
+
+    Unit Identification Charts - pictures to help you
+       identify many Legions of Steel Units.
+
+COMPUfER CORNER:
+
+    Review: XCOM - Terror From the D_eep.
