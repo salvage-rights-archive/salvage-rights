@@ -7,6 +7,8 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
+import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
+import type { SampsonValue } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_IMPROVED, PLEIADES_PERSONAL_ECM } from "./pleiades-books";
 
 export interface BvCite {
@@ -605,7 +607,17 @@ export const ONE_SHOT_BV: Sourced & { tags: string[]; rows: Record<string, numbe
   },
 };
 
+/** The Sampson rows (data/archaeology-sampson-figures.ts): BV2 is our figure, by the method stated there. Weapons go to WEAPON_BV, the rest to EQUIPMENT_BV. */
+const SAMPSON_WEAPON_IDS = new Set(["mini-grenade-is", "mech-grenade-is", "demolition-charge-is", "small-emp-cannon-is", "medium-emp-cannon-is", "large-emp-cannon-is", "medium-flamer-is", "sampson-heavy-flamer-is", "block-clearer-ultra-heavy-flamer-is", "ultra-ppc-is", "mech-buster-light-is", "mech-buster-heavy-is"]);
+const sampsonRow = (id: string, v: SampsonValue): BvRow => {
+  const options: BvOptions = { ...(v.defensive ? { defensive: true as const } : {}), ...(v.none ? { none: true as const } : {}), ...(id.startsWith("ammo-") ? { ammo: [id] } : {}) };
+  return [id, v.bv, v.ammoBv2, Object.keys(options).length > 0 ? options : undefined];
+};
+const SAMPSON_BV_ROWS = Object.entries(SAMPSON_VALUES).map(([id, v]) => sampsonRow(id, v));
+const SAMPSON_BV_CITE = { cite: { book: SAMPSON_FIGURES_BOOK, page: 1 }, checked: "text" as const };
+
 export const WEAPON_BV: BvGroup[] = [
+  { ...SAMPSON_BV_CITE, rows: SAMPSON_BV_ROWS.filter(([id]) => SAMPSON_WEAPON_IDS.has(id)) },
   {
     // Pleiades Mechworks (r/NormalBattletech): the improved weapons take the standard weapon's BV, as the post says.
     cite: { book: PLEIADES_IMPROVED, page: 1 },
@@ -847,6 +859,7 @@ export const WEAPON_BV: BvGroup[] = [
 ];
 /** "Other Equipment" and the physical and industrial items: BV added in full, never sorted by heat. */
 export const EQUIPMENT_BV: BvGroup[] = [
+  { ...SAMPSON_BV_CITE, rows: SAMPSON_BV_ROWS.filter(([id]) => !SAMPSON_WEAPON_IDS.has(id)) },
   { cite: { book: PLEIADES_PERSONAL_ECM, page: 1 }, checked: "text", rows: [["personal-ecm-suite-is", 20, undefined, { defensive: true }]] },
   { cite: { book: PLEIADES_AMMO_FEED, page: 1 }, checked: "text", rows: [["advanced-ammunition-feed-is", 10]] },
   // Boosted autocannon rounds: the ammunition BV a ton the post's table prints, the entry that values the bin (kind ammunition rows are not added as equipment).

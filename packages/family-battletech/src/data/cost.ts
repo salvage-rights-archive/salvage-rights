@@ -12,6 +12,7 @@
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
 import type { Cite, Checked } from "./chassis";
+import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
 import { PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM, PLEIADES_PILOT_SUIT, PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1 } from "./pleiades-books";
 
 const TM = "TechManual" as const;
@@ -299,6 +300,8 @@ export const EQUIPMENT_COST: PriceGroup[] = [
   { cite: { book: PLEIADES_GRAB_BAG, page: 1 }, checked: "text", prices: { "recon-drone": 10_000 } },
   { cite: { book: PLEIADES_SMOKE_LAUNCHER, page: 1 }, checked: "text", prices: { "assault-smoke-launcher": 10_000 } },
   { cite: { book: PLEIADES_SR1, page: 1 }, checked: "text", prices: { "sr1-heat-sink": 10_000 } },
+  // Sampson Mechanized Industries: the page prints no C-bill price; these are ours, worked from canon prices of like items (data/archaeology-sampson-figures.ts).
+  { cite: { book: SAMPSON_FIGURES_BOOK, page: 1 }, checked: "text", prices: SAMPSON_PRICES },
   {
     // BattleTechnology issue 21 p. 47 (an advertisement): the Arrow IV Miser Missile Artillery System, "ARRM System 450,000 C-bills".
     cite: { book: "BattleTechnology Issue 21", page: 47 },
