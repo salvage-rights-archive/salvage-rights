@@ -7628,3 +7628,4934 @@ Jump Jets                LT
 Jump Jets                CT
 Jump Jet
 
+## collinyukinov.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_collinyukinov_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/collinyukinov.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 3 entries:
+  collinyukinov/Collin Yukinov.pdf (89659 bytes)
+  collinyukinov/Cougar Collin Yukinov.hmp (2901 bytes)
+  collinyukinov/Cougar Collin Yukinov.txt (4899 bytes)
+
+--- Preview: collinyukinov/Cougar Collin Yukinov.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Cougar Collin Yukinov
+Tech:          Mixed Tech  /  3132
+Config:        Biped OmniMech
+Rules:         Level 3, Standard design
+
+Mass:          35 tons
+Chassis:       Prototype Serial  Composite (C)
+Power Plant:   175 JF XL Fusion (C)
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     5 Prototype Improved Series 1 Improved Jump Jets
+Jump Capacity: 150 meters
+Armor Type:    Compound JF Ferro-Fibrous 
+Armament:      
+  2 Magna Firestar ER PPCs (IS)
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  JF Integrated
+Targeting & Tracking System:  Series JFVIII KITT
+
+---------------------------------------------------------------------------
+==Overview:==
+The original Cougar saw its birth by Clan Jade Falcon following the disastr
+Trial of Refusal against Clan Wolf that devastated both of their Toumans
+(military forces). A light mech, it was designed to be slower than normal, 
+pack the punch of a medium design. 
+
+As the Cougar was created off of the stock chassis of another mech- The Pum
+it is relatively easy to customize. As such, when a chassis was selected to
+build a prototype design fielding the most advanced weaponry coming from th
+Jade Falcon Clan's scientist caste, the Cougar was a prime candidate. 
+
+Almost a one of a kind design , this Cougar was in the process of field tes
+on the world of Pandora when it was raided by the Wolf's Dragoons mercenari
+they managed to capture the 'Mech and lift off planet with their prize inta
+
+
+Since that time this Cougar has been wreaking havoc for multiple factions,
+where its current pilot has sold his services.
+
+
+==Notable 'Mechs & MechWarriors:==
+Collin Yukinov is well aware that he is a descendent of a line of mechwarri
+that both in and out of the Wolf's Dragoons has become synonymous with
+superlative leadership capabilities adn preternatural field skills. The fir
+to rise to prominence was Kelly Yukinov, who served as second-in-command to
+Jamie Wolf himself for nearly two decades. His son Joshua Yukinov-named to
+honor Jamie's long-dead brother-earned his own fame as he exttricated the
+surviving members of the Dragoons from the horror of Outreach during the
+darkest days of the Word of Blake Jihad. 
+
+All this has not gone to his head, nor have the Yukinov's ever been accused
+nepotism and Collin has earned his stripes at every step. His dedication to
+the Dragoons and his own mastery of light Battlemech combat assured that wh
+the mercenaries secured the prototype Cougar, it was entrusted to him for
+their own field testing in the hopes of eventually replicating the technolo
+
+
+Because of the deadliness of the design and an insult at the Jade Falcons,
+Collin has named the machine "Raptor".
+
+--------------------------------------------------------
+Type/Model:    Cougar Collin Yukinov
+Mass:          35 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  58 pts Composite (C)          0      2.00
+Engine:        175 XL Fusion                10      3.50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   5
+Heat Sinks:     10 Double (C) [20]           6       .00
+ (Heat Sink Loc: 1 LA, 1 RA, 1 RT)
+Gyro:                                        4      2.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA    R: Sh+UA             12       .00
+Armor Factor:  106 (C)                       7      5.50
+ (Armor Crit Loc: 3 RT, 2 LL, 2 RL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             11         14      
+   Center Torso (Rear):                  6      
+   L/R Side Torso:            8      12/12      
+   L/R Side Torso (Rear):              4/4      
+   L/R Arm:                   6      11/11      
+   L/R Leg:                   8      12/12      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC (IS)            RA     15           3      7.00
+1 ER PPC (IS)            LA     15           3      7.00
+5 Improved Jump Jets:                       10      5.00
+ (Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+--------------------------------------------------------
+TOTALS:                         30          60     35.00
+Crits & Tons Left:                          18       .00
+
+Calculated Factors:
+Total Cost:        6'612'187 C-Bills
+Battle Value:      1'022
+Cost per BV:       6'469.85
+Weapon Value:      490 / 490 (Ratio = .48 / .48)
+Damage Factors:    SRDmg = 13;  MRDmg = 10;  LRDmg = 6
+BattleForce2:      MP: 5J,  Armor/Structure: 3/2
+                   Damage PB/M/L: 2/1/1,  Overheat: 1
+                   Class: ML;  Point Value: 10
+                   Specials: omni
+
+
+
+## Hatchetman3FDC.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_hatchetman3fdc_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/Hatchetman3FDC.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 3 entries:
+  Hatchetman3FDC New Record Sheet.pdf (53526 bytes)
+  Hatchetman3FDC Original Record Sheet.pdf (443296 bytes)
+  Hatchetman HCT-3FDC.hmp (877 bytes)
+
+## daishilonewolf.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_daishilonewolf_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/daishilonewolf.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 3 entries:
+  mfuk_lonewolf.jpg (13434 bytes)
+  Dire Wolf (Daishi) Lone Wolf.hmp (1161 bytes)
+  Dire Wolf (Daishi) Lone Wolf.txt (3321 bytes)
+
+--- Preview: Dire Wolf (Daishi) Lone Wolf.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Dire Wolf (Daishi) Lone Wolf
+Tech:          Clan / 3050
+Config:        Biped OmniMech
+Rules:         Level 2, Standard design
+
+Mass:          100 tons
+Chassis:       Standard
+Power Plant:   300 XL Fusion
+Walking Speed: 32,4 km/h
+Maximum Speed: 54,0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  3 Medium Pulse Lasers
+  1 Gauss Rifle
+  1 LB 20-X AC
+  2 LRM 10s
+  1 SRM 4 (OS)
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+---------------------------------------------------------------------------
+==Overview:==
+Daishi-Konfiguration, die Phelan Kell in seinem Positionstest zum Clankrieger
+führte(siehe Blood of Kerensky-Trilogie).
+
+Quelle: MechForce UK Record Sheet Book #1.
+
+Umsetzung auf HMPro: Dave Hill.
+
+Anmerkungen:
+Design calls for O/S SRM6 ...overweight by .5 ton switched to O/S SRM4 to m
+correct weight .
+
+--------------------------------------------------------
+Type/Model:    Dire Wolf (Daishi) Lone Wolf
+Mass:          100 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  152 pts Standard              0     10,00
+Engine:        300 XL Fusion                10      9,50
+   Walking MP:   3
+   Running MP:   5
+   Jumping MP:   0
+Heat Sinks:     20 Double [40]              16     10,00
+ (Heat Sink Loc: 3 RA, 2 LT, 1 RT, 1 LL, 1 RL)
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:  304 pts Standard              0     19,00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             31         47      
+   Center Torso (Rear):                 14      
+   L/R Side Torso:           21      32/32      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  17      34/34      
+   L/R Leg:                  21      41/41      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 Medium Pulse Lasers    RA     12           3      6,00
+1 Gauss Rifle            LA      1   32     10     16,00
+  (Ammo Locations: 4 LA)
+1 LB 20-X AC             RT      6   15     12     15,00
+  (Ammo Locations: 3 LT)
+1 LRM 10                 RT      4   24      3      4,50
+  (Ammo Locations: 2 LT)
+1 LRM 10                 LT      4           1      2,50
+1 SRM 4 (OS)             HD      3           1      1,50
+--------------------------------------------------------
+TOTALS:                         27          77    100,00
+Crits & Tons Left:                           1       ,00
+
+Calculated Factors:
+Total Cost:        29.000.000 C-Bills
+Battle Value:      2.431
+Cost per BV:       11.929,25
+Weapon Value:      5.236 / 5.236 (Ratio = 2,15 / 2,15)
+Damage Factors:    SRDmg = 65;  MRDmg = 39;  LRDmg = 12
+BattleForce2:      MP: 3,  Armor/Structure: 8/6
+                   Damage PB/M/L: 9/7/3,  Overheat: 0
+                   Class: MA;  Point Value: 24
+                   Specials: omni
+
+
+
+## Raven1X.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_raven1x_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/Raven1X.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  Raven1X.pdf (670870 bytes)
+
+## cygnus.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_cygnus_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/cygnus.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 8 entries:
+  Dossier Domonic Voeller.pdf (219925 bytes)
+  Cygnus Collin Tolek.hmp (3514 bytes)
+  Cygnus Collin Tolek.txt (5496 bytes)
+  Cygnus Domonic Voeller.hmp (3164 bytes)
+  Cygnus Domonic Voeller.txt (5150 bytes)
+  Cygnus.hmp (910 bytes)
+  Cygnus.txt (2920 bytes)
+  Dossier Collin Tolek.pdf (171433 bytes)
+
+--- Preview: Cygnus Collin Tolek.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Cygnus Collin Tolek 
+Tech:          Mixed Tech  /  3075
+Config:        Biped BattleMech
+Rules:         Level 3, Standard design
+
+Mass:          95 tons
+Chassis:       Type BMH-7 Endo Steel (C)
+Power Plant:   380 GM XL Fusion (C)
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    HH34 Standard
+Armament:      
+  2 Mydron Excel Ultra Type 10 Ultra AC/10s (IS)
+  4 Kolibri Omega Series Medium Pulse Lasers(C)
+Manufacturer:  Clan Hell`s Horses
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Clan Hell's Horses initially fielded the fearsome Cygnus in 3075 as a part of
+their ongoing effort to revitalize their armed forces after their massive
+assault on Clan Wolf's Inner Sphere holdings. The new design called for
+simplicity, survivability, and above all, quick lethality. In the wake of the
+Jihad and the Horses' assault on the Clan Wolf, the Horses' and the exiled
+Clan Wolf forces operating on the Lyran front formed an uneasy alliance. Part
+of this alliance included the trade of equipment, including the new Cygnus,
+among which was HH992-19X. The Wolves in Exile shared the fruits of this
+venture with their shattered allies in the Wolf's Dragoons, who continue to
+struggle even today to recover from the horrors of the Jihad. Collin Tolek has
+named this Cygnus "Hell's Angel" in an obvious reference to the 'mech's
+origins.
+
+==Notable 'Mechs & MechWarriors:==
+Name: Collin Tolek
+Faction: Mercenary 
+Regiment: Wolf's Dragoons
+Mech: Cygnus
+DOB: 5/06/3105 
+Hair: Brown 
+Eyes: Black
+
+Recklessness, ill-timed bravery, and ill-conceived battle plans all epitomize
+the spirit of mechwarrior Collin Tolek, proving once more that simply being in
+a mercenary unit known across human-occupied space does not qualify a warrior
+as "elite." Collin is brash, self assured, and uninhibited, both inside the
+cockpit and out, and has a flair for overplaying his hand and overstepping his
+role. Were it not for the fact that he actually manages to get results at
+least half the time, there is little doubt that Collin would have been
+cashiered by the Dragoons long ago.
+
+Too young to remeber the horrors of the Jihad, or the tremendous loss of the
+Blakists' razing of Outreach inflicted on the Wolf's Dragoons, Collin does not
+share the often-brooding, still in mourning attitude held by the Dragoons'
+older warriors. For this reason, many of his superiors sneer at this "young
+pup" and hope that one day he realizes how lucky he is to have gotten as far
+as he has in life.
+
+Collin Tolek fights the same way he approaches everything in his life, and is
+often at the forefront of any attacking force. His arrogance and carelessness
+have seperated him from his support troops on many occasions, and many times
+he has made a battle much more costly than it needed be. Though he has
+received numerous reprimands and even a demotion from captain to lieutenant,
+Collin still seems unable to learn from his mistakes. But despite his many
+flaws, the men in his lance all seem to regard this brash young hotshot as a
+friend and comrade for whom they would gladly give their lives.
+
+
+--------------------------------------------------------
+Type/Model:    Cygnus Collin Tolek 
+Mass:          95 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  145 pts Endo Steel (C)        7      5,00
+ (Endo Steel Loc: 1 HD, 2 LT, 2 RT, 1 LL, 1 RL)
+Engine:        380 XL Fusion                10     20,50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     16 Double (C) [32]           2      6,00
+ (Heat Sink Loc: 1 CT)
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       ,00
+Armor Factor:  293 (C)                       0     18,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             30         45      
+   Center Torso (Rear):                 15      
+   L/R Side Torso:           20      30/30      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  16      32/32      
+   L/R Leg:                  20      40/40      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Ultra AC/10 (IS)       RA      4   40     11     17,00
+  (Ammo Locations: 2 LA, 2 RA)
+1 Ultra AC/10 (IS)       LA      4           7     13,00
+2 Medium Pulse Lasers (C)RT      8           2      4,00
+2 Medium Pulse Lasers (C)LT      8           2      4,00
+--------------------------------------------------------
+TOTALS:                         32          64     95,00
+Crits & Tons Left:                          14       ,00
+
+Calculated Factors:
+Total Cost:        25.374.701 C-Bills
+Battle Value:      2.160
+Cost per BV:       11.747,55
+Weapon Value:      4.649 / 4.649 (Ratio = 2,15 / 2,15)
+Damage Factors:    SRDmg = 52;  MRDmg = 33;  LRDmg = 7
+BattleForce2:      MP: 4,  Armor/Structure: 7/5
+                   Damage PB/M/L: 8/6/3,  Overheat: 0
+                   Class: MA;  Point Value: 22
+
+
+
+--- Preview: Cygnus Domonic Voeller.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Cygnus Domonic Voeller 
+Tech:          Clan / 3075
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          95 tons
+Chassis:       Type BMH-7 Endo Steel
+Power Plant:   380 GM XL Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    HH34 Standard
+Armament:      
+  2 Type MU-X Ultra AC/20s
+  4 Kolibri Omega Series Medium Pulse Lasers
+Manufacturer:  Clan Hell`s Horses
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Clan Hell's Horses' massive Cygnus entered service in 3075 during the
+Clan-wide revitalization that followed their successful invasion of Clan
+Wolf's Inner Sphere holdings. Built for simplicity, survivability, and
+lethality, the Cygnus delivers tremendous firepower for quick, brutal
+victories in any Trial, often flattening the opposition with a powerful
+one-two blast from its rapid-firing assault autocannons.
+
+==Notable 'Mechs & MechWarriors:==
+Name: Domonic Voeller
+Faction: Highlanders
+Regiment: First Kearny
+Mech: Cygnus
+DOB: 6/20/3096
+Hair: Gray
+Eyes: Blue
+
+Though "grizzled" may not yet apply to this veteran of countless battles in
+defense on the Republic, Domonic Voeller certainly qualifies as "seasoned" at
+the very least. Since joining the Highlanders First Kearny at age 19, this man
+has seen combat on more Republic border worlds than he'd care to count, and
+can tell chilling stories of barbarism from any one of them. His favorite
+slogan, "Be grateful you live in the Republic, kid," ends every one of these
+tales - a sentiment he feels from the heart.
+
+When the HPG network crashed, Voeller's greatest fears were realized as the
+horrors of war blossomed across the Republic. Never exactly an idealist, his
+strong love of the Republic and its people's well-being nonetheless left him
+enraged that leaders such as Duchess Tormark and Galaxy Commander Radick would
+so quickly toss aside their own allegiances and bring war to innocents.
+
+Assured that the Highlanders' devotion to Devlin Stone's dream is absolute,
+Voeller automatically treats any who oppose them as an emeny of the Republic,
+and shows little mercy in battle. This fanatical mentality has won him the
+personal friendship of the like-minded Joel Nguye
+
+## mwdaindustrials.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_mwdaindustrials_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/mwdaindustrials.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 15 entries:
+  MiningMech.hmp (767 bytes)
+  Agromech Mk II MOD.hmp (799 bytes)
+  Agromech Mk II.hmp (772 bytes)
+  AgroMech MOD.hmp (748 bytes)
+  AgroMech MOD-B.hmp (795 bytes)
+  AgroMech.hmp (744 bytes)
+  ConstructionMech MOD.hmp (779 bytes)
+  ConstructionMech.hmp (752 bytes)
+  ForestryMech MOD.hmp (752 bytes)
+  ForestryMech V.hmp (748 bytes)
+  ForestryMech.hmp (727 bytes)
+  MiningMech MOD V.hmp (792 bytes)
+  MiningMech MOD.hmp (771 bytes)
+  MiningMech V.hmp (767 bytes)
+  MiningMech MOD.pdf (47365 bytes)
+
+## dmitryvoskavich.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_dmitryvoskavich_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/dmitryvoskavich.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 4 entries:
+  Warhammer IIC Dmitry Voskavich.txt (5267 bytes)
+  Dmitry Voskavich.pdf (268438 bytes)
+  Warhammer IIC Dmitry Voskavich.hmp (2995 bytes)
+  diesellocust.zip (26011 bytes)
+
+--- Preview: Warhammer IIC Dmitry Voskavich.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Warhammer IIC Dmitry Voskavich
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          80 tons
+Chassis:       SFX-80 Endo Steel
+Power Plant:   320 Type 10 Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Forging ZK11 Standard
+Armament:      
+  2 Series 4D-2 Heavy Large Lasers
+  2 MPA-14 Mod. 12a Streak SRM 6s
+  1 Series 7JA ER Medium Laser
+Manufacturer:  Clan Sea Fox
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+WICHTIG: KEIN offizielles Design!
+
+==Capabilities:==
+The Warhammer IIC breathed new life into an ancient, but well-respected heavy
+BattleMech design. Rebuilt from the ground up by the Clans, using more
+advanced technology and higher production standards than existed event at the
+peak of the Star League, the new Warhammer boasted massive armor, incredible
+firepower, and excellent battlefield endurance even during protracted
+engagements. Inner Sphere Warhammer upgrades were hard-pressed to compete with
+the new, improved Clan version when the fearsome assault 'Mech first debuted
+during the invasion.
+
+==Notable 'Mechs & MechWarriors:==
+Faction: House Liao
+Regiment: McCarron's Armored Cavalry
+Mech: Warhammer IIC
+DOB: 3/10/3099
+Hair: None
+Eyes: Black
+
+Dmitry Voskavich harbors a deep, burning hatred for The Republic of the
+Sphere. Remarkably, however, this hatred does not stem so much from the fact
+that The Republic claims his family's ancestral home of Tikonov (where they
+were titled landholders of some stature), but from much more recent events.
+Three years ago, while defending the world of Corey against a
+Republic-sanctioned reprisal strike, his company was ambushed and decimated by
+the Republican mercenaries. Wounded, and with his own 'Mech disarmed and
+virtually crippled, Voskavich could do nothing but watch as the attackers
+dragged away several of his comrades' machines for salvage. Humiliated by
+defeat, and outraged that The Republic would use mercenaries rather than its
+own troops to settle some score with the Confederation, he vowed revenge.
+Voskavich grants and expects no quarter when facing Republican troops, and
+attacks with almost berserker fury.
+Serial number SF1789-48B is a hard-hitting modification on the Warhammer IIC
+models manufactured for sale by the Sea Fox Clan during the Jihad, with heavy
+lasers and standard armor replacing the PPCs and lightweight ferro-fibrous
+plate. McCarron's Armored Cavalry apparently acquired the machine when one of
+its traveling convoys made a rare visit to
+Confederation space. Dmitry Voskavich, its current commander, has nicknamed it
+"Raging Bull."
+
+
+--------------------------------------------------------
+Type/Model:    Warhammer IIC Dmitry Voskavich
+Mass:          80 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  122 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 2 LA, 3 RA, 1 LT, 1 RT)
+Engine:        320 Fusion                    6     22,50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     22 Double [44]              20     12,00
+ (Heat Sink Loc: 1 LA, 1 RA, 3 LT, 3 RT, 1 LL, 1 RL)
+Gyro:                                        4      4,00
+Cockpit, Life Supt.:                         5      3,00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       ,00
+Armor Factor:  247 pts Standard              0     15,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             25         38      
+   Center Torso (Rear):                 12      
+   L/R Side Torso:           17      26/26      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  13      26/26      
+   L/R Leg:                  17      34/34      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Heavy Large Laser      RA     18           3      4,00
+1 Heavy Large Laser      LA     18           3      4,00
+1 Streak SRM 6           RT      4   30      4      5,00
+  (Ammo Locations: 1 LT, 1 RT)
+1 Streak SRM 6           LT      4           2      3,00
+1 ER Medium Laser        HD      5           1      1,00
+1 Targeting Computer     CT                  2      2,00
+--------------------------------------------------------
+TOTALS:                         49          71     80,00
+Crits & Tons Left:                           7       ,00
+
+Calculated Factors:
+Total Cost:        9.035.401 C-Bills
+Battle Value:      1.954
+Cost per BV:       4.624,05
+Weapon Value:      4.031 / 3.610 (Ratio = 2,06 / 1,85)
+Damage Factors:    SRDmg = 49;  MRDmg = 28;  LRDmg = 2
+BattleForce2:      MP: 4,  Armor/Structure: 6/6
+                   Damage PB/M/L: 8/6/-,  Overheat: 0
+                   Class: MA;  Point Value: 20
+
+
+
+## dbmechs.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_dbmechs_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/dbmechs.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 7 entries:
+  3025.zip (120887 bytes)
+  2751.zip (16095 bytes)
+  3050.zip (114845 bytes)
+  3055.zip (55383 bytes)
+  3058.zip (49395 bytes)
+  3060.zip (40139 bytes)
+  clans.zip (107143 bytes)
+
+## miningmechmodb.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_miningmechmodb_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/miningmechmodb.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 1 entries:
+  MiningMechMODB.pdf (164032 bytes)
+
+## mwdamechs2.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_mwdamechs2_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/mwdamechs2.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 6 entries:
+  Hellstar.txt (2659 bytes)
+  Dasher II.hmp (816 bytes)
+  Dasher II.txt (2536 bytes)
+  Gyrfalcon.hmp (900 bytes)
+  Gyrfalcon.txt (2880 bytes)
+  Hellstar.hmp (885 bytes)
+
+--- Preview: Hellstar.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Hellstar 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          95 tons
+Chassis:       Model MA-58 Endo Steel
+Power Plant:   380 XL Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Royal-7 Standard
+Armament:      
+  4 Ripper Series A1 ER PPCs
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Hellstar 
+Mass:          95 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  145 pts Endo Steel            7      5,00
+ (Endo Steel Loc: 1 HD, 3 LA, 3 RA)
+Engine:        380 XL Fusion                10     20,50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     30 Double [60]              30     20,00
+ (Heat Sink Loc: 2 LA, 2 RA, 4 LT, 4 RT, 1 CT, 1 LL, 1 RL)
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       ,00
+Armor Factor:  293 pts Standard              0     18,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             30         45      
+   Center Torso (Rear):                 15      
+   L/R Side Torso:           20      30/30      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  16      32/32      
+   L/R Leg:                  20      40/40      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC                 RA     15           2      6,00
+1 ER PPC                 LA     15           2      6,00
+1 ER PPC                 RT     15           2      6,00
+1 ER PPC                 LT     15           2      6,00
+--------------------------------------------------------
+TOTALS:                         60          78     95,00
+Crits & Tons Left:                           0       ,00
+
+Calculated Factors:
+Total Cost:        25.873.901 C-Bills
+Battle Value:      2.817
+Cost per BV:       9.184,91
+Weapon Value:      6.696 / 6.696 (Ratio = 2,38 / 2,38)
+Damage Factors:    SRDmg = 55;  MRDmg = 43;  LRDmg = 25
+BattleForce2:      MP: 4,  Armor/Structure: 7/5
+                   Damage PB/M/L: 8/6/6,  Overheat: 0
+                   Class: MA;  Point Value: 28
+
+
+
+--- Preview: Dasher II.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Dasher II 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          40 tons
+Chassis:       Endo Steel
+Power Plant:   400 XL Fusion
+Walking Speed: 108,0 km/h
+Maximum Speed: 162,0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  6 ER Micro Lasers
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Dasher II 
+Mass:          40 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  67 pts Endo Steel             7      2,00
+ (Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine:        400 XL Fusion                10     26,50
+   Walking MP:  10
+   Running MP:  15
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:   58 pts Ferro-Fibrous         7      3,00
+ (Armor Crit Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             12          6      
+   Center Torso (Rear):                  2      
+   L/R Side Torso:           10        6/6      
+   L/R Side Torso (Rear):              2/2      
+   L/R Arm:                   6        5/5      
+   L/R Leg:                  10        8/8      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 ER Micro Lasers        RT      3           3       ,75
+3 ER Micro Lasers        LT      3           3       ,75
+--------------------------------------------------------
+TOTALS:                          6          55     40,00
+Crits & Tons Left:                          23       ,00
+
+Calculated Factors:
+Total Cost:        8.633.894 C-Bills
+Battle Value:      421
+Cost per BV:       20.508,06
+Weapon Value:      99 / 99 (Ratio = ,24 / ,24)
+Damage Factors:    SRDmg = 5;  MRDmg = 0;  LRDmg = 0
+BattleForce2:      MP: 10,  Armor/Structure: 1/3
+                   Damage PB/M/L: 2/1/-,  Overheat: 0
+                   Class: MM;  Point Value: 4
+
+
+
+--- Preview: Gyrfalcon.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Gyrfalcon 
+Tech:          Clan / 3114
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          55 tons
+Chassis:       Olivetti Stage Standard
+Power Plant:   275 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 [108,0] km/h
+Jump Jets:     5 Clan Standard Type A1 Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type:    Raydient Advanced Series 4  Standard
+Armament:      
+  2 LB 2-X ACs
+  2 Series 6b ER Large Lasers
+Manufacturer:  Olivetti Weaponry
+  Location:    Sudeten 
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Gyrfalcon 
+Mass:          55 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  91 pts Standard               0      5,50
+Engine:        275 XL Fusion                10      8,00
+   Walking MP:   5
+   Running MP:   8 [10]
+   Jumping MP:   5
+Heat Sinks:     14 Double [28]               6      4,00
+ (Heat Sink Loc: 1 LT, 1 RT, 1 RL)
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+MASC:                                        2      2,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:  112 pts Standard              0      7,00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             18         16      
+   Center Torso (Rear):                  5      
+   L/R Side Torso:           13      11/11      
+   L/R Side Torso (Rear):              4/4      
+   L/R Arm:                   9      11/11      
+   L/R Leg:                  13      15/15      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LB 2-X AC              RA      1   90      5      7,00
+  (Ammo Locations: 1 LA, 1 RA)
+1 ER Large Laser         RA     12           1      4,00
+1 LB 2-X AC              LA      1           3      5,00
+1 ER Large Laser         LA     12           1      4,00
+5 Standard Jump Jets:                        5      2,50
+ (Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+--------------------------------------------------------
+TOTALS:                         26          54     55,00
+Crits & Tons Left:                          24       ,00
+
+Calculated Factors:
+Total Cost:        11.249.641 C-Bills
+Battle Value:      1.754
+Cost per BV:       6.413,71
+Weapon Value:      1.367 / 1.367 (Ratio = ,78 / ,78)
+Damage Factors:    SRDmg = 20;  MRDmg = 18;  LRDmg = 12
+BattleForce2:      MP: 5J,  Armor/Structure: 3/3
+                   Damage PB/M
+
+## mwdamechs.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_mwdamechs_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/mwdamechs.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 3 entries:
+  Black Hawk Jodi Mazzanoble.ZIP (100894 bytes)
+  Black Hawk Lori Kyle.ZIP (103700 bytes)
+  Thor Antonia Chinn.ZIP (97192 bytes)
+
+## pcudaten.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_pcudaten_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/pcudaten.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 41 entries:
+  Daten/ (0 bytes)
+  Daten/Basilisk 2.pcu (129 bytes)
+  Daten/Basilisk.pcu (127 bytes)
+  Daten/Cecerops 2.pcu (129 bytes)
+  Daten/Cecerops.pcu (127 bytes)
+  Daten/Centaur.pcu (126 bytes)
+  Daten/Centaur2.pcu (128 bytes)
+  Daten/Centaur3.pcu (128 bytes)
+  Daten/Chrysaor 2.pcu (129 bytes)
+  Daten/Chrysaor.pcu (127 bytes)
+  Daten/Delphyne 2.pcu (129 bytes)
+  Daten/Delphyne.pcu (127 bytes)
+  Daten/Erinyes 2.pcu (128 bytes)
+  Daten/Erinyes.pcu (126 bytes)
+  Daten/Gorgon.pcu (125 bytes)
+  Daten/Gorgon2.pcu (127 bytes)
+  Daten/Gorgon3.pcu (127 bytes)
+  Daten/Harpy.pcu (125 bytes)
+  Daten/Harpy2.pcu (127 bytes)
+  Daten/Harpy3.pcu (127 bytes)
+  Daten/Hydra.pcu (125 bytes)
+  Daten/Hydra2.pcu (126 bytes)
+  Daten/Hydra3.pcu (126 bytes)
+  Daten/Minotaur.pcu (127 bytes)
+  Daten/Minotaur2.pcu (129 bytes)
+  Daten/Minotaur3.pcu (129 bytes)
+  Daten/Orc 2.pcu (124 bytes)
+  Daten/Orc.pcu (122 bytes)
+  Daten/Procyon 2.pcu (128 bytes)
+  Daten/Procyon.pcu (126 bytes)
+  Daten/Roc.pcu (122 bytes)
+  Daten/Roc2.pcu (124 bytes)
+  Daten/Roc3.pcu (124 bytes)
+  Daten/Satyr.pcu (124 bytes)
+  Daten/Satyr2.pcu (126 bytes)
+  Daten/Satyr3.pcu (126 bytes)
+  Daten/Siren.pcu (124 bytes)
+  Daten/Siren2.pcu (126 bytes)
+  Daten/Siren3.pcu (126 bytes)
+  Daten/Triton 2.pcu (127 bytes)
+  Daten/Triton.pcu (125 bytes)
+
+## riflemanhybrid.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_riflemanhybrid_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/riflemanhybrid.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 3 entries:
+  riflemanhybrid.gif (28568 bytes)
+  Rifleman Hybrid.hmp (1076 bytes)
+  Rifleman Hybrid.txt (3626 bytes)
+
+--- Preview: Rifleman Hybrid.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Rifleman Hybrid
+Tech:          Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules:         Level 1, Custom design
+
+Mass:          60 tons
+Chassis:       Kallon Type 4/Earthwerk Archer/StarCorp 100 Standard
+Power Plant:   240 Pitban Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Kallon Royalstar/Maximilian 100/Leviathan Plus Standard
+Armament:      
+  1 Donal PPC
+  2 Diverse Optics Type 18 Medium Lasers
+  2 Magna Mk II Medium Lasers
+  1 Doombud LRM 20
+Manufacturer:  Samuel SHORTY Sneede  Snords Irregulars
+  Location:    Clinton
+Communications System:  Tek BattleCom
+Targeting & Tracking System:  Tek Tru-Trak
+
+Overview: 25
+Cranston Snord's Irregulars
+
+Designed, Constructed, Maintained, & piloted by Samuel 
+"Shorty" Sneede, Snord's unofficial chief tech.
+
+     "Shorty's mech is a homemade monster.  Most of the 
+parts were scavanged from a Warhammer and  Rifleman.  
+Though the mech looks lopsided, Sneede's excellent 
+technician skills have it in good working order.
+     At first glimpse of Shorty's 'Mech, most Warriors burst 
+into laughter.  It has the right and center torso of a 
+Rifleman, the right arm of a Warhammer, and the left arm 
+and torso from a specially refitted Archer.  Shorty did a lot 
+of painstaking work on the 'Mech, however, and it 
+functions perfectly."
+
+--------------------------------------------------------
+Type/Model:    Rifleman Hybrid
+Mass:          60 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  99 pts Standard               0      6.00
+Engine:        240                  6     11.50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     14 Single                    5      4.00
+ (Heat Sink Loc: 1 HD, 1 RA, 1 CT, 1 LL, 1 RL)
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  143 pts Standard              0      9.00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             20         22      
+   Center Torso (Rear):                  4      
+   L/R Side Torso:           14      22/15      
+   L/R Side Torso (Rear):              6/2      
+   L/R Arm:                  10      20/20      
+   L/R Leg:                  14      12/12      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 PPC                    RA     10           3      7.00
+1 Medium Laser           LA      3           1      1.00
+1 Medium Laser           RT      3           1      1.00
+1 Medium Laser           LT      3           1      1.00
+1 LRM 20                 LT      6   12      7     12.00
+  (Ammo Locations: 2 LT)
+1 Medium Laser           CT(R)   3           1      1.00
+--------------------------------------------------------
+TOTALS:                         28          48     59.50
+Crits & Tons Left:                          30       .50
+
+Calculated Factors:
+Total Cost:        5'126'080 C-Bills
+Battle Value:      947
+Cost per BV:       5'412.97
+Weapon Value:      918 / 918 (Ratio = .97 / .97)
+Damage Factors:    SRDmg = 13;  MRDmg = 14;  LRDmg = 7
+BattleForce2:      MP: 4,  Armor/Structure: 4/5
+                   Damage PB/M/L: 2/2/1,  Overheat: 2
+                   Class: MH;  Point Value: 9
+
+
+
+## projectphoenix.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_projectphoenix_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/projectphoenix.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 92 entries:
+  Heavy/ (0 bytes)
+  Heavy/WHM-8D Warhammer.dbm (3749 bytes)
+  Heavy/CDR-9K Crusader.dbm (3881 bytes)
+  Heavy/MAD-5L Marauder.dbm (3564 bytes)
+  Heavy/OSR-3C Ostroc.dbm (3702 bytes)
+  Heavy/OSR-4L Ostroc.dbm (3538 bytes)
+  Heavy/OTL-5D Ostsol.dbm (3754 bytes)
+  Heavy/OTL-6D Ostsol.dbm (3825 bytes)
+  Heavy/OTL-7M Ostsol.dbm (3689 bytes)
+  Heavy/OTL-8M Ostsol.dbm (3635 bytes)
+  Heavy/TDR-9M Thunderbolt.dbm (3692 bytes)
+  Heavy/ARC-8M Archer.dbm (3829 bytes)
+  Heavy/RFL-8D Rifleman.dbm (3766 bytes)
+  Heavy/RFL-6X Rifleman.dbm (3769 bytes)
+  Heavy/RFL-7M Rifleman.dbm (3897 bytes)
+  Heavy/CDR-7L Crusader.dbm (3968 bytes)
+  Heavy/CDR-8S Crusader.dbm (3633 bytes)
+  Heavy/TDR-9NAIS Thunderbolt.dbm (3908 bytes)
+  Heavy/TDR-7SE Thunderbolt.dbm (3727 bytes)
+  Heavy/TDR-10SE Thunderbolt.dbm (3710 bytes)
+  Heavy/ARC-6S Archer.dbm (4020 bytes)
+  Heavy/ARC-6W Archer.dbm (4034 bytes)
+  Heavy/ARC-7L Archer.dbm (3905 bytes)
+  Heavy/WHM-4L Warhammer.dbm (3762 bytes)
+  Heavy/WHM-9D Warhammer.dbm (3514 bytes)
+  Heavy/WHM-9S Warhammer.dbm (3558 bytes)
+  Heavy/MAD-5R Marauder.dbm (3714 bytes)
+  Heavy/MAD-5T Marauder.dbm (3741 bytes)
+  Heavy/MAD-7D Marauder.dbm (3767 bytes)
+  Heavy/MAD-9M Marauder.dbm (3809 bytes)
+  Heavy/MAD-9S Marauder.dbm (3782 bytes)
+  Medium/ (0 bytes)
+  Medium/SHD-5D Shadow Hawk.dbm (3674 bytes)
+  Medium/SHD-7CS Shadow Hawk.dbm (3711 bytes)
+  Medium/SHD-7M Shadow Hawk.dbm (3643 bytes)
+  Medium/WVR-8C Wolverine.dbm (3649 bytes)
+  Medium/WVR-8D Wolverine.dbm (3660 bytes)
+  Medium/WVR-8K Wolverine.dbm (3514 bytes)
+  Medium/WVR-9D Wolverine.dbm (3722 bytes)
+  Medium/SCP-12C Scorpion.dbm (3325 bytes)
+  Medium/SCP-12S Scorpion.dbm (3124 bytes)
+  Medium/PXH-3PL Phoenix Hawk.dbm (3591 bytes)
+  Medium/PXH-4L Phoenix Hawk.dbm (3667 bytes)
+  Medium/PXH-6D Phoenix Hawk.dbm (3637 bytes)
+  Medium/PXH-7CS Phoenix Hawk.dbm (3703 bytes)
+  Medium/PXH-7S Phoenix Hawk.dbm (3619 bytes)
+  Medium/GRF-5M Griffin.dbm (3498 bytes)
+  Medium/GRF-6CS Griffin.dbm (3714 bytes)
+  Medium/GRF-6S Griffin.dbm (3579 bytes)
+  Assault/ (0 bytes)
+  Assault/BLR-4S Battlemaster.dbm (4136 bytes)
+  Assault/GOL-4S Goliath.dbm (3413 bytes)
+  Assault/LGB-12C Longbow.dbm (4175 bytes)
+  Assault/MAD-4S Marauder II.dbm (3704 bytes)
+  Assault/GOL-2H Goliath.dbm (3512 bytes)
+  Assault/GOL-3S Goliath.dbm (3558 bytes)
+  Assault/GOL-5D Goliath.dbm (3699 bytes)
+  Assault/BLR-5M Battlemaster.dbm (3710 bytes)
+  Assault/BLR-CM Battlemaster.dbm (3707 bytes)
+  Assault/BLR-K3 Battlemaster.dbm (3788 bytes)
+  Assault/MAD-4H Marauder II.dbm (4076 bytes)
+  Assault/MAD-5A Marauder II C.dbm (3631 bytes)
+  Clans/ (0 bytes)
+  Clans/Light/ (0 bytes)
+  Clans/Light/Locust IIC 4.dbm (3555 bytes)
+  Clans/Light/Locust IIC 5.dbm (3419 bytes)
+  Clans/Medium/ (0 bytes)
+  Clans/Medium/Shadow Hawk IIC 3.dbm (3534 bytes)
+  Clans/Medium/Griffin IIC 4.dbm (3581 bytes)
+  Clans/Medium/Griffin IIC 3.dbm (3644 bytes)
+  Clans/Medium/Shadow Hawk IIC 4.dbm (3581 bytes)
+  Clans/Heavy/ (0 bytes)
+  Clans/Heavy/Rifleman IIC 3.dbm (3582 bytes)
+  Clans/Assault/ (0 bytes)
+  Clans/Assault/Warhammer IIC 3.dbm (3659 bytes)
+  Clans/Assault/Marauder IIC 3.dbm (3631 bytes)
+  Clans/Assault/Marauder IIC 2.dbm (3464 bytes)
+  Clans/Assault/Warhammer IIC 4.dbm (3758 bytes)
+  Clans/Assault/Phoenix Hawk IIC 3.dbm (3544 bytes)
+  Clans/Assault/Phoenix Hawk IIC 4.dbm (3831 bytes)
+  Light/ (0 bytes)
+  Light/OTT-9CS Ostscout.dbm (3617 bytes)
+  Light/OTT-9S Ostscout.dbm (3655 bytes)
+  Light/WSP-3L Wasp.dbm (3407 bytes)
+  Light/WSP-3S Wasp.dbm (3466 bytes)
+  Light/VLK-Q1D Valkyrie.dbm (3485 bytes)
+  Light/VLK-QD3 Valkyrie.dbm (3489 bytes)
+  Light/STG-5R Stinger.dbm (3400 bytes)
+  Light/STG-6L Stinger.dbm (3427 bytes)
+  Light/LCT-1V2 Locust.dbm (3401 bytes)
+  Light/LCT-5M Locust.dbm (3480 bytes)
+  Light/LCT-5V Locust.dbm (3379 bytes)
+
+## ryokenii.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_ryokenii_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/ryokenii.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 7 entries:
+  Ryoken II.txt (2857 bytes)
+  Ryoken II 2.hmp (862 bytes)
+  Ryoken II 2.txt (2830 bytes)
+  Ryoken II Tassa.hmp (908 bytes)
+  Ryoken II Tassa.txt (3116 bytes)
+  Ryoken II.gif (17718 bytes)
+  Ryoken II.hmp (862 bytes)
+
+--- Preview: Ryoken II.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ryoken II 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          75 tons
+Chassis:       Endo Steel
+Power Plant:   375 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  2 LRM 15s
+  4 LB 2-X ACs
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Ryoken II 
+Mass:          75 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  114 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 1 HD, 2 CT, 2 LL, 2 RL)
+Engine:        375 XL Fusion                10     19,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  216 pts Standard              0     13,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             23         32      
+   Center Torso (Rear):                 11      
+   L/R Side Torso:           16      22/22      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  12      22/22      
+   L/R Leg:                  16      30/30      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 15                 RT      5   16      4      5,50
+  (Ammo Locations: 1 LT, 1 RT)
+2 LB 2-X ACs             RT      2   90      8     12,00
+  (Ammo Locations: 1 LT, 1 RT)
+1 LRM 15                 LT      5           2      3,50
+2 LB 2-X ACs             LT      2           6     10,00
+--------------------------------------------------------
+TOTALS:                         14          62     75,00
+Crits & Tons Left:                          16       ,00
+
+Calculated Factors:
+Total Cost:        18.840.500 C-Bills
+Battle Value:      1.607
+Cost per BV:       11.724,02
+Weapon Value:      1.835 / 1.835 (Ratio = 1,14 / 1,14)
+Damage Factors:    SRDmg = 23;  MRDmg = 20;  LRDmg = 13
+BattleForce2:      MP: 5,  Armor/Structure: 5/4
+                   Damage PB/M/L: 3/2/2,  Overheat: 0
+                   Class: MH;  Point Value: 16
+                   Specials: if
+
+
+
+--- Preview: Ryoken II 2.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ryoken II 2 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          75 tons
+Chassis:       Endo Steel
+Power Plant:   375 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  2 LRM 15s
+  2 Ultra AC/10s
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Ryoken II 2 
+Mass:          75 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  114 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 1 HD, 2 CT, 2 LL, 2 RL)
+Engine:        375 XL Fusion                10     19,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  184 pts Standard              0     11,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             23         28      
+   Center Torso (Rear):                  9      
+   L/R Side Torso:           16      19/19      
+   L/R Side Torso (Rear):              6/6      
+   L/R Arm:                  12      19/19      
+   L/R Leg:                  16      25/25      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 15                 RT      5   16      4      5,50
+  (Ammo Locations: 1 LT, 1 RT)
+1 Ultra AC/10            RT      3   40      8     14,00
+  (Ammo Locations: 2 LT, 2 RT)
+1 LRM 15                 LT      5           2      3,50
+1 Ultra AC/10            LT      3           4     10,00
+--------------------------------------------------------
+TOTALS:                         22          60     75,00
+Crits & Tons Left:                          18       ,00
+
+Calculated Factors:
+Total Cost:        18.952.500 C-Bills
+Battle Value:      1.842
+Cost per BV:       10.289,09
+Weapon Value:      2.328 / 2.328 (Ratio = 1,26 / 1,26)
+Damage Factors:    SRDmg = 40;  MRDmg = 29;  LRDmg = 14
+BattleForce2:      MP: 5,  Armor/Structure: 5/4
+                   Damage PB/M/L: 6/4/4,  Overheat: 0
+                   Class: MH;  Point Value: 18
+
+
+
+--- Preview: Ryoken II Tassa.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ryoken II Tassa 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          75 tons
+Chassis:       Endo Steel
+Power Plant:   375 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     5 Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  2 Streak SRM 6s
+  2 ER PPCs
+  2 ER Medium Lasers
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Ryoken II Tassa 
+Mass:          75 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  114 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 1 LA, 1 RA, 2 LT, 2 RT, 1 CT)
+Engine:        375 XL Fusion                10     19,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   5
+Heat Sinks:     15 Double [30]               0      5,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  231 pts Ferro-Fibrous         7     12,50
+ (Armor Crit Loc: 1 HD, 2 LA, 2 RA, 1 LT, 1 RT)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             23         34      
+   Center Torso (Rear):                 12      
+   L/R Side Torso:           16      24/24      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  12      24/24      
+   L/R Leg:                  16      32/32      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Streak SRM 6           RT      4   30      4      5,00
+  (Ammo Locations: 1 LT, 1 RT)
+1 ER PPC                 RT     15           2      6,00
+1 ER Medium Laser        RT      5           1      1,00
+1 Streak SRM 6        
+
+## tanakaspanther.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_tanakaspanther_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/tanakaspanther.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 2 entries:
+  Tanakas Panther.txt (3052 bytes)
+  Tanakas Panther.hmp (985 bytes)
+
+--- Preview: Tanakas Panther.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Tanakas Panther 
+Tech:          Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules:         Level 1, Standard design
+
+Mass:          35 tons
+Chassis:       Alshain 56-Carrier Standard
+Power Plant:   140 Hermes Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     4 Lexington Lifters Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Maximillian 42 Standard
+Armament:      
+  1 Diverse Optics Type 30 Large Laser
+  1 Argra 3L Medium Laser
+  1 Telos SRM 4
+Manufacturer:  Alshain Weapons
+  Location:    Alshain
+Communications System:  Sipher CommCon CSU-4
+Targeting & Tracking System:  Cat's Eyes 5
+
+---------------------------------------------------------------------------
+==Overview:==
+Solarisvariante des Panthers
+veroeffentlicht von Fasa in First Strike (Erstschlag) Seite 24
+
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+--------------------------------------------------------
+Type/Model:    Tanakas Panther 
+Mass:          35 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  58 pts Standard               0      3.50
+Engine:        140 Fusion                    6      5.00
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   4
+Heat Sinks:     14 Single                    9      4.00
+ (Heat Sink Loc: 1 RA, 4 LT, 4 RT)
+Gyro:                                        4      2.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  104 pts Standard              0      6.50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             11         14      
+   Center Torso (Rear):                  7      
+   L/R Side Torso:            8      10/10      
+   L/R Side Torso (Rear):              5/5      
+   L/R Arm:                   6      10/10      
+   L/R Leg:                   8      12/12      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Large Laser            RA      8           2      5.00
+1 Medium Laser           RA      3           1      1.00
+1 SRM 4                  CT      3   25      2      3.00
+  (Ammo Locations: 1 LT)
+4 Standard Jump Jets:                        4      2.00
+ (Jump Jet Loc: 2 LL, 2 RL)
+--------------------------------------------------------
+TOTALS:                         14          49     35.00
+Crits & Tons Left:                          29       .00
+
+Calculated Factors:
+Total Cost:        2'407'410 C-Bills
+Battle Value:      658
+Cost per BV:       3'658.68
+Weapon Value:      442 / 442 (Ratio = .67 / .67)
+Damage Factors:    SRDmg = 15;  MRDmg = 6;  LRDmg = 0
+BattleForce2:      MP: 4J,  Armor/Structure: 3/3
+                   Damage PB/M/L: 3/2/-,  Overheat: 0
+                   Class: ML;  Point Value: 7
+
+
+
+## tamaraduke.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_tamaraduke_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/tamaraduke.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 3 entries:
+  Wolfhound Tamara Duke.txt (5040 bytes)
+  Tamara Duke.pdf (136778 bytes)
+  Wolfhound Tamara Duke.hmp (2930 bytes)
+
+--- Preview: Wolfhound Tamara Duke.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Wolfhound Tamara Duke
+Tech:          Inner Sphere / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          35 tons
+Chassis:       Arc-Royal KH/ Endo Steel
+Power Plant:   210 GM Fusion
+Walking Speed: 64,8 km/h
+Maximum Speed: 97,2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Durallex Medium Standard
+Armament:      
+  1 Cyclops XII ER Large Laser
+  3 Martell Medium Lasers
+Manufacturer:  Eire Mechs
+  Location:    Arc-Royal
+Communications System:  O/P COM-22/H47
+Targeting & Tracking System:  Digital Scanlok 347
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+WICHTIG: KEIN offizielles Design!
+
+
+
+
+==Capabilities:==
+A signature light 'Mech of the Lyran state, the Wolfhound debuted during the
+Fourth Succession War as a counter to the Draconis Combine's Panther. It is
+fast, efficient, and rugged for its size, and it is built as a walking laser
+battery for long-distance, long-duration combat. Highly efficient heat sinks
+keep the Wolfhound mobile and effective even during heavy action, all but
+assuring its battlefield superiority.
+
+==Notable 'Mechs & MechWarriors:==
+Name: Tamara Duke
+
+Faction: Stormhammers 
+Regiment: Lyran Rangers
+Mech: Wolfhound 
+DOB: 12/18/3109
+Hair: Red
+Eyes: Black
+
+Tamara Duke is one of the few Lyran Rangers who are fanatically loyal to Jasek
+Kelswa-Steiner - regardless of his politics. To her, the decision to return
+Skye to Lyran authority isn't treason, but rather a natural reaction to the
+ultimate failure of the Republic. This root of Duke's fanatic devotion,
+however, likely has less to do with politics than an intense, almost obsessive
+personal attraction for the Landgrave himself. Indeed, it appears that she'll
+do almost anything to capture Kelswa-Steiner's attention and praise -
+including selling out any of her fellow Rangers who speak ill of him. This
+behavior has all but isolated Duke from her comrades in arms, to the point
+where she operates virtually without support on the battlefield. Rather than
+complain, however, Duke appears to see this as a chance to demonstrate her
+combat skills, and she often "showboats" for the benefit of the Stormhammers
+leader.
+Tamara Duke's Wolfhound actually served with the famous Kell Hounds mercenary
+unit through the Clan invasion of 3050 and every major conflict since. Over an
+uncounted number of missions, the 'Mech was shot apart many times, only to be
+rebuilt on each occasion with a different configuration - a testament to the
+survivability of the design. After the Jihad, many Kell Hounds migrated to the
+Republic, and took their 'Mechs with them, including this model, which Duke
+has nicknamed "Eisenfaust" (Iron Fist) in reference to the Lyran standard.
+
+--------------------------------------------------------
+Type/Model:    Wolfhound Tamara Duke
+Mass:          35 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  58 pts Endo Steel            14      2,00
+ (Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine:        210 Fusion                    6      9,00
+   Walking MP:   6
+   Running MP:   9
+   Jumping MP:   0
+Heat Sinks:     12 Double [24]              12      2,00
+ (Heat Sink Loc: 2 LT, 2 RT)
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA     15       ,00
+Armor Factor:  119 pts Standard              0      7,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             11         16      
+   Center Torso (Rear):                  6      
+   L/R Side Torso:            8      11/11      
+   L/R Side Torso (Rear):              5/5      
+   L/R Arm:                   6      12/12      
+   L/R Leg:                   8      16/16      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Large Laser         RA     12           2      5,00
+1 Medium Laser           RT      3           1      1,00
+1 Medium Laser           LT      3           1      1,00
+1 Medium Laser           CT      3           1      1,00
+--------------------------------------------------------
+TOTALS:                         21          61     34,50
+Crits & Tons Left:                          17       ,50
+
+Calculated Factors:
+Total Cost:        3.160.080 C-Bills
+Battle Value:      920
+Cost per BV:       3.434,87
+Weapon Value:      847 / 847 (Ratio = ,92 / ,92)
+Damage Factors:    SRDmg = 19;  MRDmg = 8;  LRDmg = 2
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+                   Damage PB/M/L: 3/2/1,  Overheat: 0
+                   Class: ML;  Point Value: 9
+
+
+
+## shrike.zip (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_shrike_zip_20261218.zip`
+- Source: https://oldbattletech.de/img/downloads/mechs/shrike.zip
+- Live fetch: 20261218 UTC
+
+ZIP archive with 12 entries:
+  Shrike TRO.jpg (157854 bytes)
+  Malvina Hazen.jpg (14495 bytes)
+  Shrike pic B&W.JPG (34379 bytes)
+  Shrike Shark Hunter Record Sheet.pdf (303683 bytes)
+  Shrike Black Rose Record Sheet.pdf (303769 bytes)
+  Shrike Record Sheet.pdf (303704 bytes)
+  Shrike TRO.pdf (40768 bytes)
+  Shrike Black Rose TRO.pdf (47584 bytes)
+  Shrike Shark Hunter TRO.pdf (38687 bytes)
+  Shrike.hmp (2697 bytes)
+  Shrike  Shark Hunter.hmp (2748 bytes)
+  Shrike Black Rose  SHK-V2-A.hmp (1575 bytes)
+
+## Battletech-Box-Mechdatenblaetter.pdf (Old BattleTech custom design)
+
+- Local file: `pages/oldbattletech/oldbattletech_battletech_box_mechdatenblaetter_pdf_20261218.pdf`
+- Source: https://oldbattletech.de/img/downloads/mechs/Battletech-Box-Mechdatenblaetter.pdf
+- Live fetch: 20261218 UTC
+
+Panzerungsdiagramm
+
+                                                            Kopf
+
+                                              Linker Torso          Rechter Torso
+
+`MechDaten `Mech Datenblatt
+
+Typ: ENF-4R ENFORCER
+
+Bewegungspunkte:    Tonnage: 50
+
+Gehen: 4            Basistrefferwert: 4
+
+Rennen: 6
+
+Bewaffnung                      Trefferwurf-
+                               modifikatoren
+Anz. Typ            Zone Sch  +0 +2 +4
+
+1 Autokanone 10 RA 10         N. M. W.
+                              5 10 15
+1 Schwerer Laser LA 8         5 10 15
+                              1 2 3
+1 Leichter Laser LT 3                         Linker Arm            Rechter Arm
+
+Munition            Sch�sse                   Linkes        Torso-        Rechtes
+                                                Bein        Mitte           Bein
+
+Autokanone 10       10
+
+`Mech trefferzonen
+
+2W6   Trefferzone   2W6       Trefferzone     � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+  2   Torso-Mitte     8       Linker Torso    Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+  3  Rechter Arm      9       Linkes Bein     das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+  4  Rechter Arm     10       Linker Arm       Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+  5  Rechtes Bein    11       Linker Arm
+  6  Rechter Torso   12                            USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+  7   Torso-Mitte                 Kopf
+
+                                              Panzerungsdiagramm
+
+                                                            Kopf
+
+                                              Linker Torso          Rechter Torso
+
+`MechDaten `Mech Datenblatt
+
+Typ: HBK-4G HUNCHBACK
+
+Bewegungspunkte:    Tonnage: 50
+
+Gehen: 4            Basistrefferwert: 4
+
+Rennen: 6
+
+Bewaffnung                      Trefferwurf-
+                               modifikatoren
+Anz. Typ            Zone Sch  +0 +2 +4
+
+1 Autokanone 20 RT 20         N. M. W.
+                              3 6 9
+1 Mittelschw. Laser LA 5      3 6 9
+                              3 6 9
+1 Mittelschw. Laser RA 5      1 2 3           Linker Arm            Rechter Arm
+
+1 Leichter Laser K 3                          Linkes        Torso-        Rechtes
+                                                Bein        Mitte           Bein
+Munition            Sch�sse
+
+Autokanone 20       10
+
+`Mech trefferzonen
+
+2W6   Trefferzone   2W6       Trefferzone     � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+  2   Torso-Mitte     8       Linker Torso    Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+  3  Rechter Arm      9       Linkes Bein     das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+  4  Rechter Arm     10       Linker Arm       Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+  5  Rechtes Bein    11       Linker Arm
+  6  Rechter Torso   12                            USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+  7   Torso-Mitte                 Kopf
+
+
+                                             Panzerungsdiagramm
+
+                                                           Kopf
+
+                                             Linker Torso          Rechter Torso
+
+`MechDaten `Mech Datenblatt
+
+Typ: CDA-3MA CICADA
+
+Bewegungspunkte:    Tonnage: 40
+
+Gehen: 8            Basistrefferwert: 4
+
+Rennen: 12
+
+Bewaffnung                     Trefferwurf-
+                              modifikatoren
+
+                             +0 +2 +4
+
+Anz. Typ            Zone Sch N. M. W.
+
+1 Mittelschw. Laser RA 5 3 6 9
+
+1 Mittelschw. Laser LA 5 3 6 9
+
+1 Kurzlauf-PPK RT 10/8/5 (V) 9 13 15         Linker Arm            Rechter Arm
+
+1 Leicht. Impuls-Laser TM 3 (P, AI) 1 2 3    Linkes        Torso-        Rechtes
+                                              Bein         Mitte           Bein
+Munition            Sch�sse
+  neu
+
+`Mech trefferzonen
+
+2W6   Trefferzone   2W6      Trefferzone     � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+  2   Torso-Mitte     8      Linker Torso    Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+  3  Rechter Arm      9      Linkes Bein     das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+  4  Rechter Arm     10      Linker Arm       Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+  5  Rechtes Bein    11      Linker Arm
+  6  Rechter Torso   12                           USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+  7   Torso-Mitte                Kopf
+
+                                             Panzerungsdiagramm
+
+                                                           Kopf
+
+                                             Linker Torso          Rechter Torso
+
+`MechDaten `Mech Datenblatt
+
+Typ: HER-5SA HERMES II
+
+Bewegungspunkte:    Tonnage: 40
+
+Gehen: 6            Basistrefferwert: 4
+
+Rennen: 9
+
+Bewaffnung                     Trefferwurf-
+                              modifikatoren
+
+                             +0 +2 +4
+
+Anz. Typ            Zone Sch N. M. W.
+
+1 Schw. Impulslaser RA 9 (P) 3 7 10
+
+1 Flammer           LA 2 (AI) 1 2 3
+
+1 Ultra AK/5        RT 5/Sch. 6 13 20        Linker Arm            Rechter Arm
+
+                        R2 (R/C)             Linkes        Torso-        Rechtes
+                                               Bein        Mitte           Bein
+Munition            Sch�sse
+  Ultra AK/5           20
+
+`Mech trefferzonen
+
+2W6   Trefferzone   2W6      Trefferzone     � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+  2   Torso-Mitte     8      Linker Torso    Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+  3  Rechter Arm      9      Linkes Bein     das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+  4  Rechter Arm     10      Linker Arm       Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+  5  Rechtes Bein    11      Linker Arm
+  6  Rechter Torso   12                           USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+  7   Torso-Mitte                Kopf
+
+
+fahrzeugdaten     fahrzeug Datenblatt                 trefferzonen                                               Panzerungsdiagramm
+
+Typ: ROMMEL PANZER                          2W6 Trefferzone  2W6  Trefferzone                                               Front (40)
+                                                               8      Front
+Bewegungspunkte:  Tonnage: 65               2  Heck            9                                                            Turm (40)
+                                                              10  Linke Seite
+Einsatz-BP: 4     Basistrefferwert: 4       3  Front          11      Turm
+                                                              12      Turm
+                                            4  Front                  Heck
+
+H�hst-BP: 6                                 5 Rechte Seite
+
+                                            6  Front
+
+Bewaffnung                    Trefferwurf-  7  Front
+                             modifikatoren
+Anz. Typ          Zone Sch  +0 +2 +4        Ziehe jedes Mal, wenn ein Angriff diese Treffer-
+                                            zone besch�digt (unabh�ngig vom Schadens-
+1 Autokanone 20 T 20        N. M. W.        wert), 1 von den Einsatz-BP ab (berechne die
+                            3 6 9           H�chst-BP neu, indem die Einsatz-BP mit 1,5
+1 Leichter Laser F 3        1 2 3           multipliziert werden - aufgerundet). Alle Modifi-
+                                            katoren sind kumulativ und treten in der Endpha-
+Munition          Sch�sse                   se einer Runde ein. Wenn die Einsatz-BP einer
+                                            Einheit auf 0 sinkt, kann sie sich f�r den Rest
+Autokanone 20     20                        des Spiels nicht bewegen.
+
+                                                                                               Linke Seite (39)                         Rechte Seite (39)
+
+                                                                                                Heck (26)
+
+                                                                  � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+                                                                  Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+                                                                  das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+                                                                   Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+
+                                                                       USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+fahrzeugdaten     fahrzeug Datenblatt                 trefferzonen                                               Panzerungsdiagramm
+
+Typ: SALADIN STURMSCHWEBEPANZER             2W6 Trefferzone  2W6  Trefferzone                                               Front (17)
+                                                               8      Front
+Bewegungspunkte:  Tonnage: 35               2  Heck            9                                                             kein Turm
+                                                              10  Linke Seite
+Einsatz-BP: 8     Basistrefferwert: 4       3  Front          11      Turm
+                                                              12      Turm
+                                            4  Front                  Heck
+
+H�hst-BP: 12                                5 Rechte Seite
+
+                                            6  Front
+
+Bewaffnung                    Trefferwurf-  7  Front
+                             modifikatoren
+Anz. Typ          Zone Sch  +0 +2 +4        Ziehe jedes Mal, wenn ein Angriff diese Treffer-
+                                            zone besch�digt (unabh�ngig vom Schadens-
+1 Autokanone 20 F 20        N. M. W.        wert), 1 von den Einsatz-BP ab (berechne die
+                            3 6 9           H�chst-BP neu, indem die Einsatz-BP mit 1,5
+                                            multipliziert werden - aufgerundet). Alle Modifi-
+Munition          Sch�sse                   katoren sind kumulativ und treten in der Endpha-
+                                            se einer Runde ein. Wenn die Einsatz-BP einer
+Autokanone 20     15                        Einheit auf 0 sinkt, kann sie sich f�r den Rest
+                                            des Spiels nicht bewegen.
+
+                                                                                               Linke Seite (5)   Heck (5)               Rechte Seite (5)
+
+                                                                  � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+                                                                  Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+                                                                  das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+                                                                   Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+
+                                                                       USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+fahrzeugdaten            fahrzeug Datenblatt                    trefferzonen                                               Panzerungsdiagramm
+
+Typ: ROMMEL PANZER (GAUSS VARIANTE)                   2W6 Trefferzone  2W6  Trefferzone                                               Front (42)
+                                                                         8      Front
+Bewegungspunkte:         Tonnage: 65                  2  Heck            9                                                            Turm (40)
+                                                                        10  Linke Seite
+   Einsatz-BP: 4         Basistrefferwert: 4          3  Front          11      Turm
+                                                                        12      Turm
+                                                      4  Front                  Heck
+
+   H�hst-BP: 6                                        5 Rechte Seite
+
+                                                      6  Front
+
+Bewaffnung                             Trefferwurf-   7  Front
+
+                                       modifikatoren  Ziehe jedes Mal, wenn ein Angriff diese Treffer-
+                                                      zone besch�digt (unabh�ngig vom Schadens-
+                                       +0 +2 +4       wert), 1 von den Einsatz-BP ab (berechne die
+                                                      H�chst-BP neu, indem die Einsatz-BP mit 1,5
+Anz. Typ                 Zone  Sch     N.  M.  W.     multipliziert werden - aufgerundet). Alle Modifi-
+                           T    15                    katoren sind kumulativ und treten in der Endpha-
+1  Gaussgesch�tz           T     5     7   15 22      se einer Runde ein. Wenn die Einsatz-BP einer
+                           T   2 (AI)                 Einheit auf 0 sinkt, kann sie sich f�r den Rest
+2  Mittelschwerer Laser    F   2 (AI)  3   6   9      des Spiels nicht bewegen.
+                           H   2 (AI)
+2  Maschinengewehr                     1   2   3
+
+2  Maschinengewehr                     1   2   3
+
+1  Maschinengewehr                     1   2   3
+
+Munition                 Sch�sse
+
+ Gaussgesch�tz                  16
+ Maschinengewehr               100
+
+                                                                                                         Linke Seite (40)                         Rechte Seite (40)
+
+                                                                                                          Heck (26)
+
+                                                                            � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+                                                                            Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+                                                                            das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+                                                                             Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+
+                                                                                 USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+fahrzeugdaten            fahrzeug Datenblatt                    trefferzonen                                               Panzerungsdiagramm
+
+Typ: SALADIN (ULTRA VARIANTE)                         2W6 Trefferzone  2W6  Trefferzone                                               Front (15)
+                                                                         8      Front
+Bewegungspunkte:         Tonnage: 35                  2  Heck            9                                                             kein Turm
+                                                                        10  Linke Seite
+   Einsatz-BP: 8         Basistrefferwert: 4          3  Front          11      Turm
+                                                                        12      Turm
+                                                      4  Front                  Heck
+
+   H�hst-BP: 12                                       5 Rechte Seite
+
+                                                      6  Front
+
+Bewaffnung                             Trefferwurf-   7  Front
+                                       modifikatoren
+Anz. Typ                                              Ziehe jedes Mal, wenn ein Angriff diese Treffer-
+1 Ultra AK/20                          +0 +2 +4       zone besch�digt (unabh�ngig vom Schadens-
+                                                      wert), 1 von den Einsatz-BP ab (berechne die
+                         Zone Sch N. M. W.            H�chst-BP neu, indem die Einsatz-BP mit 1,5
+                                                      multipliziert werden - aufgerundet). Alle Modifi-
+                         RT 20/Sch. 3      7 10       katoren sind kumulativ und treten in der Endpha-
+                                                      se einer Runde ein. Wenn die Einsatz-BP einer
+                             R2 (R/C)                 Einheit auf 0 sinkt, kann sie sich f�r den Rest
+                                                      des Spiels nicht bewegen.
+Munition                 Sch�sse
+  Ultra AK/20               10
+
+                                                                                                         Linke Seite (8)   Heck (5)               Rechte Seite (8)
+
+                                                                            � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind
+                                                                            Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und
+                                                                            das Catalyst Game Labs Logo sind Warenzeichen von InMediaRes Production, LLC. Deutsche
+                                                                             Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc.,
+
+                                                                                 USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+gefechtsr�stungen datenblatt                                                                                    konventionelle infanterie datenblatt
+                                                                                                                 konventionelle infanterie DATEN
+gefechtsr�stungsdaten                                                                                            Typ: ENERGIEGEWEHR-ZUG (MOTORISIERT)
+                                                                                                                  Bewegungspunkte: 3 Basistrefferwert: 4
+Typ: INFILTRATOR MK II
+                                                                                                                  Energiewaffen -2 0 0 +2 +2 +4 +4 - - -
+Bewegungspunkte: 3 Basistrefferwert: 4                                                                                Maximaler Waffenschaden* je Anzahl der Soldaten
+
+Bewaffnung              Trefferwurf-                                                                                       *Schaden wird immer in Gruppen mit einem Schadenswert von 2 angewendet.
+                        modifikatoren
+
+                        +0 +2 +4
+
+Anz. Typ                Sch N. M. W.
+
+1 Magschuss Gausgesch�tz 2 3 6 9
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The   � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The
+  Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Waren-     Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Waren-
+
+zeichen von InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von  zeichen von InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von
+   The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.      The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+gefechtsr�stungsdaten                                                                                           konventionelle infanterie datenblatt
+                                                                                                                 konventionelle infanterie DATEN
+Typ: INFILTRATOR MK II                                                                                           Typ: MASCHINENGEWEHR-ZUG (MOTORISIERT)
+                                                                                                                  Bewegungspunkte: 3 Basistrefferwert: 4
+Bewegungspunkte: 3 Basistrefferwert: 4
+                                                                                                                  Maschinengewehre -2 0 +2 +4 - - - - - -
+Bewaffnung                Trefferwurf-                                                                                Maximaler Waffenschaden* je Anzahl der Soldaten
+                         modifikatoren
+                                                                                                                           *Schaden wird immer in Gruppen mit einem Schadenswert von 2 angewendet.
+                        +0 +2 +4
+
+Anz. Typ                Sch N. M. W.
+
+1 Magschuss Gausgesch�tz 2 3 6 9
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The   � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The
+  Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Waren-     Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Waren-
+
+zeichen von InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von  zeichen von InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von
+   The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.      The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+           schnellstartregeln tabellen
+
+         angriffsmodifikatoren (ALLe einheiten)
+
+Alle Waffenangriffe   Modifikator                  Alle Waffenangriffe                Modifikator
+                                                   Ziel
+Angreifer                                                                                  0                  Streuwaffen-
+                                                     Bewegung                             +1                      treffer
+Bewegung (alle Modifikatoren sind kumulativ)*             0-2 Hexe bewegt                 +2
+                                                          3-4 Hexe bewegt                 +3
+Stehengeblieben       keiner                              5-6 Hexe bewegt                 +4                  Wurf
+                                                          7-9 Hexe bewegt                 +5
+Gegangen              +1                                      10-17 Hexe                  +6                  (2W6) 2    3                         4
+                                                                bewegt
+Gerannt               +2                                      18-24 Hexe                 +1                   2     1    1                         2
+                                                                bewegt
+Gel�nde                                                   25+ Hexe bewegt                                     3     1    1                         2
+
+                       +1 pro Hex in                 Einheit in Gefechtsr�stung                               4     1    1                         2
+                         Sichtlinie,                      (gilt nur f�r Angreifer,
+Lichter Wald                                                  die selbst keine                                5     1    2                         2
+                      +1 wenn Ziel in                         Infanterie sind)
+                       lichtem Wald                                                                           6     1    2                         2
+
+                       +2 pro Hex in                                                                          7     1    2                         3
+                         Sichtlinie,
+Dichter Wald                                                                                                  8     2    2                         3
+                      +2 wenn Ziel in
+                       lichtem Wald                                                                           9     2    2                         3
+
+                                                                                                              10 2 3 3
+
+Entfernung                                                                                                    11 2 3 4
+
+Kurz                  keiner                                                                                  12 2 3 4
+
+Mittel                +2
+
+Weit                  +4                           *Gilt nicht f�r Infanterie
+
+         'MECH und fahrzeug                                                    nicht-infanterie waffenschaden
+          bewegungskosten
+                                                                                            gegen infanterie
+
+                                  BP Kosten pro Hex /                          Waffenart                            Anzahl getroffener
+                                    Gel�ndekosten                                                             konventioneller Infanteristen
+
+Handlung/Gel�ndeart                                                            Direktfeuerwaffen [DB/DE]
+                                                                               (Ballistisch oder Energie)
+Kosten beim Betreten eines Hexes               1                                                                 Schadenswert/10
+
+Gel�ndekosten beim Betreten eines neuen Hexes                                  Streuwaffen [C] (Ballistisch)  Schadenswert/10 + 1
+
+Offen                                          +0                              Impuls* [P]                    Schadenswert/10 + 2
+
+Lichter Wald                                   +1                              Anti-Infanterie [AI]             Siehe Salvenfeuer-
+                                                                                                              Waffenschaden Tabelle
+Dichter Wald                                   +2
+
+Bewegungsaktion                                                                *Au�er Leichte Impuls-Laser, die als salvenfeuernde Waffen gelten.
+                                                                               Br�che aufrunden.
+Ausrichtungs�nderung               1/Hexseite
+
+Anmerkung: Schweber und Radfahrzeuge d�rfen keine lichten Waldhexe
+  betreten; kein Fahrzeug darf dichte Waldhexe betreten.
+
+                                                                               salvenfeuernder waffenschaden
+
+                                                                               gegen konventionelle infanterie
+
+               infanterie                                                      Waffe                  Schaden geg. konventionelle Infanterie
+   bewegungskostentabelle
+                                                                               Leichter Impuls-Laser                2W6
+Handlung/Gel�ndeart BP-Kosten pro Hex / Gel�ndekosten
+Kosten beim Betreten eines Hexes 1                                             Maschinengewehr                      2W6
+
+     (unabh�ngig vom Gel�nde)                                                  Flammer                              4W6
+Bewegungsaktion
+Ausrichtungs�nderung: Infanterie hat keine Ausrichtung                                         � 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und
+                                                                                             BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbe-
+                                                                                            halten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen
+
+                                                                                                von InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele
+                                                                                              GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte
+
+                                                                                                    vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: com-2D commando
+
+Bewegungspunkte:           Tonnage: 25             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    6                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 9                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          3 6 9                                                                       Torso-
+                                         3 6 9                                                                       Mitte
+1 KSR-6           TM 4 2/Rak. -          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                                                                                                    Torso-
+1 KSR-4           RA 3 2/Rak. -                                                                                      Mitte                                                                                                               Rechtes
+                                                                                                                    R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser LA 3 5 -
+
+                                                                                            Linkes
+                                                                                             Bein
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                                    Interne Struktur                                                                                                                 W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator               Linker      Torso-                         Rechter
+   Mittelschwerer Laser                                         KSR-4                       Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher                25 -5 Bewegungspunkte
+   W�rmetauscher               KSR-6                            W�rmetauscher                24 Waffen +4
+   Munition (KSR-6) 15         KSR-6                            Munition (KSR-4) 25          23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln                  22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                  20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                    Panzerung
+
+                                                                                          Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                       kriegerDaten
+
+Typ: sdr-5v spider
+
+Bewegungspunkte:           Tonnage: 30           Sch�tzenwert:        Pilotenwert:
+                                                                                     Tot
+Gehen:    8                Technologie:                     Treffer:
+                                                 Bewusstseinswurf:
+Rennen: 12                 Innere Sph�re
+
+Springen: 8                Sternenbund
+
+Bewaffnung & Ausr�stung                  (Hexe)
+
+Anz. Typ     Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                  Mitte
+2 Mittelschwerer Laser TM 3 5 - 3 6 9                                                     Linker Arm                                                                                                                                 Rechter Arm
+
+                                                                                          Linkes                  Torso-                                                                                                             Rechtes
+                                                                                           Bein                    Mitte                                                                                                               Bein
+                                                                                                                  R�cken
+
+                                                                                          Linker                                                                                                                                     Rechter
+                                                                                           Torso                                                                                                                                      Torso
+                                                                                          R�cken                                                                                                                                     R�cken
+
+   Bauteile                 Kopf                                                                  Interne Struktur                                                                                                                   W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                    Kopf
+                               Sensoren                                                   Linker Torso                                                                                                                                 �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            W�rmetauscher                    Oberarmaktivator                                  Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator             Linker      Torso-                         Rechter
+   neu w�rfeln                                                  neu w�rfeln               Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                             Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                 Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                     tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln               Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln               level Auswirkungen                     Einfach
+                               Gyroskop                                                    30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                 28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                     26 Stilllegung, Stoppzahl 10+
+   Sprungd�se                  Reaktor                          Sprungd�se                 25 -5 Bewegungspunkte
+   Sprungd�se                  Mittelschwerer Laser             Sprungd�se                 24 Waffen +4
+   Sprungd�se                  Mittelschwerer Laser             Sprungd�se                 23 Munitionsexplosion, Stoppzahl 6+
+   Sprungd�se                                                   Sprungd�se                 22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                 18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                            8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                   5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: jr7-d jenner
+
+Bewegungspunkte:           Tonnage: 35             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    7                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 11                 Innere Sph�re
+
+Springen: 5                Nachfolgekriege
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          3 6 9                                                                       Torso-
+                                         3 6 9                                                                       Mitte
+2 Mittelschwerer Laser RA 3 5 -          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                                                                                                    Torso-
+2 Mittelschwerer Laser LA 3 5 -                                                                                      Mitte                                                                                                               Rechtes
+                                                                                                                    R�cken                                                                                                                  Bein
+1 KSR-4           TM 3 2/Rak. -
+
+                                                                                            Linkes
+                                                                                             Bein
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                                    Interne Struktur                                                                                                                 W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            W�rmetauscher                    Oberarmaktivator                                    Rechter Torso
+   Mittelschwerer Laser        Sensoren                         Mittelschwerer Laser
+   Mittelschwerer Laser        Lebenserhaltung                  Mittelschwerer Laser        Linker      Torso-                         Rechter
+   neu w�rfeln                                                  neu w�rfeln                 Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   Sprungd�se                  Reaktor                          Sprungd�se                   25 -5 Bewegungspunkte
+   Sprungd�se                  Sprungd�se                       Sprungd�se                   24 Waffen +4
+   neu w�rfeln                 KSR-4                            Munition (KSR-4) 25          23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln                  22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                  20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                    Panzerung
+
+                                                                                          Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                       kriegerDaten
+
+Typ: com-2D commando
+
+Bewegungspunkte:           Tonnage: 25           Sch�tzenwert:        Pilotenwert:
+                                                                                     Tot
+Gehen:    6                Technologie:                     Treffer:
+                                                 Bewusstseinswurf:
+Rennen: 9                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                  (Hexe)
+
+Anz. Typ     Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                  Mitte
+1 PPK             RA 10 10 3 6 12 18                                                      Linker Arm                                                                                                                                 Rechter Arm
+
+1 KSR-4           TM 3 2/Rak. - 3 6 9
+
+                                                                                          Linkes                  Torso-                                                                                                             Rechtes
+                                                                                           Bein                    Mitte                                                                                                               Bein
+                                                                                                                  R�cken
+
+                                                                                          Linker                                                                                                                                     Rechter
+                                                                                           Torso                                                                                                                                      Torso
+                                                                                          R�cken                                                                                                                                     R�cken
+
+   Bauteile                 Kopf                                                                  Interne Struktur                                                                                                                   W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                    Kopf
+                               Sensoren                                                   Linker Torso                                                                                                                                 �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                  Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator             Linker      Torso-                         Rechter
+   neu w�rfeln                                                  PPK                       Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         PPK                                    (11)
+                                                                                             Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          PPK                           Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                 Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                     tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln               Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln               level Auswirkungen                     Einfach
+                               Gyroskop                                                    30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                 28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                     26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher              25 -5 Bewegungspunkte
+   W�rmetauscher               KSR-4                            W�rmetauscher              24 Waffen +4
+   W�rmetauscher               neu w�rfeln                      W�rmetauscher              23 Munitionsexplosion, Stoppzahl 6+
+   W�rmetauscher                                                W�rmetauscher              22 Stilllegung, Stoppzahl 8+
+   Munition (KSR-4) 25       Reaktortreffer                     neu w�rfeln                20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                 18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                            8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                   5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: asn-21 assassin
+
+Bewegungspunkte:           Tonnage: 40             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    7                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 11                 Innere Sph�re
+
+Springen: 7                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          3 6 9                                                                       Torso-
+                                         7 14 21                                                                     Mitte
+1 Mittelschwerer Laser RA 3 5 -          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                                                                                                    Torso-
+1 LSR-5           RT 2 1/Rak. 6                                                                                      Mitte                                                                                                               Rechtes
+                                                                                                                    R�cken                                                                                                                  Bein
+1 KSR-2           RA 2 2/Rak. -
+
+                                                                                            Linkes
+                                                                                             Bein
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                                    Interne Struktur                                                                                                                 W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Mittelschwerer Laser        Linker      Torso-                         Rechter
+   neu w�rfeln                                                  neu w�rfeln                 Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   Sprungd�se                  Reaktor                          Sprungd�se                   25 -5 Bewegungspunkte
+   Sprungd�se                  Sprungd�se                       Sprungd�se                   24 Waffen +4
+   Sprungd�se                  neu w�rfeln                      Sprungd�se                   23 Munitionsexplosion, Stoppzahl 6+
+   KSR-2                                                        LSR-5                        22 Stilllegung, Stoppzahl 8+
+   Munition (KSR-2) 50       Reaktortreffer                     Munition (LSR-5) 24          20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                  Panzerung
+
+                                                                                        Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: cDA-2A CICADA
+
+Bewegungspunkte:           Tonnage: 40         Sch�tzenwert:        Pilotenwert:
+                                                                                   Tot
+Gehen:    8                Technologie:                   Treffer:
+                                               Bewusstseinswurf:
+Rennen: 12                 Innere Sph�re
+
+Springen: 0                Nachfolgekriege
+
+Bewaffnung & Ausr�stung                (Hexe)
+                               Min N. M. W.
+Anz. Typ     Zone W�rme Sch                                                                                      Torso-
+                                - 369                                                                            Mitte
+1 Mittelschwerer Laser RT 3 5   - 369                                                   Linker Arm                                                                                                                                   Rechter Arm
+                                - 123                                                                           Torso-
+1 Mittelschwerer Laser LT 3 5                                                                                    Mitte                                                                                                                   Rechtes
+                                                                                                                R�cken                                                                                                                      Bein
+1 Leichter Laser TM 1 3
+
+                                                                                        Linkes
+                                                                                         Bein
+
+                                                                                        Linker                                                                                                                                       Rechter
+                                                                                         Torso                                                                                                                                        Torso
+                                                                                        R�cken                                                                                                                                       R�cken
+
+   Bauteile                 Kopf                                                                Interne Struktur                                                                                                                     W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                  Kopf
+                               Sensoren                                                 Linker Torso                                                                                                                                   �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                Rechter Torso
+   neu w�rfeln                 Sensoren                         neu w�rfeln
+   neu w�rfeln                 Lebenserhaltung                  neu w�rfeln             Linker      Torso-                         Rechter
+   neu w�rfeln                                                  neu w�rfeln             Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                           Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                 Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln               Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                   tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             level Auswirkungen                     Einfach
+                               Gyroskop                                                  30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso               28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                   26 Stilllegung, Stoppzahl 10+
+   Mittelschwerer Laser        Reaktor                          Mittelschwerer Laser     25 -5 Bewegungspunkte
+   neu w�rfeln                 Leichter Laser                   neu w�rfeln              24 Waffen +4
+   neu w�rfeln                 neu w�rfeln                      neu w�rfeln              23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln              22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln              20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln              19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                               18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln              17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln              15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln              14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln              13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln              10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                          8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                 5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                `Mech Datenblatt
+
+`MechDaten                                      kriegerDaten
+
+Typ: CLNT-2-3T CLINT
+
+Bewegungspunkte:           Tonnage: 40          Sch�tzenwert:        Pilotenwert:
+                                                                                    Tot
+Gehen:    6                Technologie:                    Treffer:
+                                                Bewusstseinswurf:
+Rennen: 9                  Innere Sph�re
+
+Springen: 6                Sternenbund
+
+Bewaffnung & Ausr�stung                 (Hexe)
+                                Min N. M. W.
+Anz. Typ        Zone W�rme Sch                                                                                    Torso-
+                                 3 6 12 18                                                                        Mitte
+1 Autokanone 5    RA 1 5         - 369                                                   Linker Arm                                                                                                                                  Rechter Arm
+                                 - 369                                                                           Torso-
+1 Mittelschwerer Laser LT 3 5                                                                                     Mitte                                                                                                                  Rechtes
+                                                                                                                 R�cken                                                                                                                     Bein
+1 Mittelschwerer Laser TM 3 5
+
+                                                                                         Linkes
+                                                                                          Bein
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                 Kopf                                                                 Interne Struktur                                                                                                                    W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                   Kopf
+                               Sensoren                                                  Linker Torso                                                                                                                                  �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                 Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Autokanone 5             Linker      Torso-                         Rechter
+   neu w�rfeln                                                  Autokanone 5             Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         Autokanone 5
+                                                                                            Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          Autokanone 5                 Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                    tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln              Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln              level Auswirkungen                     Einfach
+                               Gyroskop                                                   30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                    26 Stilllegung, Stoppzahl 10+
+   Sprungd�se                  Reaktor                          Sprungd�se                25 -5 Bewegungspunkte
+   Mittelschwerer Laser        Mittelschwerer Laser             W�rmetauscher             24 Waffen +4
+   neu w�rfeln                 neu w�rfeln                      Munition (AK 5) 20        23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln               22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln               20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln               19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln               17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln               15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln               14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln               13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln               10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                           8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                  5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                `Mech Datenblatt
+
+`MechDaten                                      kriegerDaten
+
+Typ: HER-2S HERMES II
+
+Bewegungspunkte:           Tonnage: 40          Sch�tzenwert:        Pilotenwert:
+                                                                                    Tot
+Gehen:     6               Technologie:                    Treffer:
+                                                Bewusstseinswurf:
+Rennen: 9                  Innere Sph�re
+
+Springen: 0                Nachfolgekriege
+
+Bewaffnung & Ausr�stung                 (Hexe)
+                                Min N. M. W.
+Anz. Typ        Zone W�rme Sch                                                                                    Torso-
+                                 3 6 12 18                                                                        Mitte
+1 Autokanone 5    RT 1 5         - 369                                                   Linker Arm                                                                                                                                  Rechter Arm
+                                 - 123                                                                           Torso-
+1 Mittelschwerer Laser RA 3 5                                                                                     Mitte                                                                                                                  Rechtes
+                                                                                                                 R�cken                                                                                                                     Bein
+1 Flammer         LA 3 2
+
+                                                                                         Linkes
+                                                                                          Bein
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                 Kopf                                                                 Interne Struktur                                                                                                                    W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                   Kopf
+                               Sensoren                                                  Linker Torso                                                                                                                                  �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                 Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Flammer                     Lebenserhaltung                  Handaktivator            Linker      Torso-                         Rechter
+   neu w�rfeln                                                  Mittelschwerer Laser     Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                            Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                  Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                    tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln              Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln              level Auswirkungen                     Einfach
+                               Gyroskop                                                   30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                    26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          Autokanone 5              25 -5 Bewegungspunkte
+   Munition (AK 5) 20          neu w�rfeln                      Autokanone 5              24 Waffen +4
+   neu w�rfeln                 neu w�rfeln                      Autokanone 5              23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  Autokanone 5              22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln               20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln               19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln               17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln               15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln               14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln               13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln               10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                           8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                  5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: WTH-1-WHITWORTH
+
+Bewegungspunkte:           Tonnage: 40             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    4                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 4                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          7 14 21                                                                     Torso-
+                                         7 14 21                                                                     Mitte
+1 LSR-10          LT 4 1/Rak. 6          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 LSR-10          RT 4 1/Rak. 6          3 6 9                                                Linkes                 Mitte                                                                                                               Rechtes
+                                                                                               Bein                 R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser K 3 5 -
+
+1 Mittelschwerer Laser RA 3 5 -
+
+1 Mittelschwerer Laser LA 3 5 -
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                            Interne Struktur                                                                                                                         W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Mittelschwerer Laser             Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Mittelschwerer Laser        Lebenserhaltung                  Mittelschwerer Laser        Linker      Torso-                         Rechter
+   neu w�rfeln                                                  neu w�rfeln                 Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher                25 -5 Bewegungspunkte
+   W�rmetauscher               neu w�rfeln                      W�rmetauscher                24 Waffen +4
+   LSR-10                      neu w�rfeln                      LSR-10                       23 Munitionsexplosion, Stoppzahl 6+
+   LSR-10                                                       LSR-10                       22 Stilllegung, Stoppzahl 8+
+   Munition (LSR-10) 12      Reaktortreffer                     Munition (LSR-10) 12         20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: VND-1R Vindicator
+
+Bewegungspunkte:           Tonnage: 45             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    4                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 4                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ          Zone W�rme Sch Min     7 14 21                                                                     Torso-
+                                         6 12 18                                                                     Mitte
+1 LRM-5           LT 2 1/Rak. 6          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         1 2 3                                                                      Torso-
+1 PPK             RA 10 10 3                                                                                         Mitte                                                                                                               Rechtes
+                                                                                                                    R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser K 3 5 -
+
+1 Leichter Laser  LA 1 3 -
+
+                                                                                            Linkes
+                                                                                             Bein
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                                    Interne Struktur                                                                                                                 W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Mittelschwerer Laser             Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  PPK                         Linker      Torso-                         Rechter
+   Leichter Laser                                               PPK                         Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         PPK
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher                25 -5 Bewegungspunkte
+   W�rmetauscher               Sprungd�se                       W�rmetauscher                24 Waffen +4
+   W�rmetauscher               Sprungd�se                       W�rmetauscher                23 Munitionsexplosion, Stoppzahl 6+
+   W�rmetauscher                                                W�rmetauscher                22 Stilllegung, Stoppzahl 8+
+   LSR-5                     Reaktortreffer                     W�rmetauscher                20 -4 Bewegungspunkte
+   Munition (LSR-5) 24     Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                     Panzerung
+
+                                                                                           Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                        kriegerDaten
+
+Typ: ENF-4R ENFORCER
+
+Bewegungspunkte:           Tonnage: 50            Sch�tzenwert:        Pilotenwert:
+                                                                                      Tot
+Gehen:    4                Technologie:                      Treffer:
+                                                  Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 4                Nachfolgekriege
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                  Min N. M. W.
+Anz. Typ          Zone W�rme Sch   -- 5 10 15                                                                       Torso-
+                                   -- 5 10 15                                                                       Mitte
+1 Autokanone 10 RA 3 10            -- 123                                                  Linker Arm                                                                                                                                Rechter Arm
+                                                                                                                   Torso-
+1 Schwerer Laser LA 8 8                                                                                             Mitte                                                                                                                Rechtes
+                                                                                                                   R�cken                                                                                                                   Bein
+1 Leichter Laser  LT 1 3
+
+                                                                                           Linkes
+                                                                                            Bein
+
+                                                                                           Linker                                                                                                                                    Rechter
+                                                                                            Torso                                                                                                                                     Torso
+                                                                                           R�cken                                                                                                                                    R�cken
+
+   Bauteile                 Kopf                                                                   Interne Struktur                                                                                                                  W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                     Kopf
+                               Sensoren                                                    Linker Torso                                                                                                                                �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                   Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Schwerer Laser              Lebenserhaltung                  Autokanone 10              Linker      Torso-                         Rechter
+   Schwerer Laser                                               Autokanone 10              Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         Autokanone 10
+                                                                                              Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          Autokanone 10                  Bein                                Bein
+   neu w�rfeln                 Reaktor                          Autokanone 10
+   neu w�rfeln                 Reaktor                          Autokanone 10                Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         Autokanone 10                                                    tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                level Auswirkungen                     Einfach
+                               Gyroskop                                                     30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                  28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                      26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher               25 -5 Bewegungspunkte
+   W�rmetauscher               neu w�rfeln                      W�rmetauscher               24 Waffen +4
+   Leichter Laser              neu w�rfeln                      Munition (AK 10) 10         23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln                 22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                 20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                 19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                  18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                 17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                 15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                 14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                 13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                 10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                             8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                    5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                     Panzerung
+
+                                                                                           Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                        kriegerDaten
+
+Typ: HBK-4G HUNCHBACK
+
+Bewegungspunkte:           Tonnage: 50            Sch�tzenwert:        Pilotenwert:
+                                                                                      Tot
+Gehen:    4                Technologie:                      Treffer:
+                                                  Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                  Min N. M. W.
+Anz. Typ          Zone W�rme Sch                                                                                    Torso-
+                                   - 369                                                                            Mitte
+1 Mittelschwerer Laser RA 3 5      - 369                                                   Linker Arm                                                                                                                                Rechter Arm
+                                   - 369                                                                           Torso-
+1 Mittelschwerer Laser LA 3 5      - 123                                                                            Mitte                                                                                                                Rechtes
+                                                                                                                   R�cken                                                                                                                   Bein
+1 Autokanone 20 RT 7 20
+
+1 Leichter Laser  K 13
+
+                                                                                           Linkes
+                                                                                            Bein
+
+                                                                                           Linker                                                                                                                                    Rechter
+                                                                                            Torso                                                                                                                                     Torso
+                                                                                           R�cken                                                                                                                                    R�cken
+
+   Bauteile                 Kopf                                                                   Interne Struktur                                                                                                                  W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                     Kopf
+                               Sensoren                                                    Linker Torso                                                                                                                                �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Leichter Laser                   Oberarmaktivator                                   Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator              Linker      Torso-                         Rechter
+   Mittelschwerer Laser                                         Mittelschwerer Laser       Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                              Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                    Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                  Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                      tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                level Auswirkungen                     Einfach
+                               Gyroskop                                                     30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                  28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                      26 Stilllegung, Stoppzahl 10+
+   Munition (AK 20) 5          Reaktor                          Autokanone 20               25 -5 Bewegungspunkte
+   Munition (AK 20) 5          W�rmetauscher                    Autokanone 20               24 Waffen +4
+   neu w�rfeln                 neu w�rfeln                      Autokanone 20               23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  Autokanone 20               22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     Autokanone 20               20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      Autokanone 20               19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                  18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      Autokanone 20               17 Waffen +3
+   neu w�rfeln                                                  Autokanone 20               15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     Autokanone 20               14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        Autokanone 20               13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                 10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                             8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                    5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   W�rmetauscher                                                W�rmetauscher
+   W�rmetauscher                                                W�rmetauscher
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: TBT-5N TREBUCHET
+
+Bewegungspunkte:           Tonnage: 50             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    5                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 8                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          7 14 21                                                                     Torso-
+                                         7 14 21                                                                     Mitte
+1 LSR-15          LA 5 1/Rak. 6          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 LSR-15          RT 5 1/Rak. 6                                                                                      Mitte                                                                                                               Rechtes
+                                                                                                                    R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser LA 3 5 -
+
+2 Mittelschwerer Laser RA 3 5 -
+
+                                                                                            Linkes
+                                                                                             Bein
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                                    Interne Struktur                                                                                                                 W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Mittelschwerer Laser        Linker      Torso-                         Rechter
+   LSR-15                                                       Mittelschwerer Laser        Arm         Mitte                           Arm
+   LSR-15                   Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   LSR-15                      Reaktor                          neu w�rfeln                     Bein                                Bein
+   Mittelschwerer Laser        Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   Munition (LSR-15) 8         Reaktor                          LSR-15                       25 -5 Bewegungspunkte
+   neu w�rfeln                 neu w�rfeln                      LSR-15                       24 Waffen +4
+   neu w�rfeln                 neu w�rfeln                      LSR-15                       23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  Munition (LSR-15) 8          22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                  20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: DV-6m dervish
+
+Bewegungspunkte:           Tonnage: 55             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    5                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 8                  Innere Sph�re
+
+Springen: 5                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          7 14 21                                                                     Torso-
+                                         7 14 21                                                                     Mitte
+1 LSR-10          LT 4 1/Rak. 6          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 LSR-10          LT 4 1/Rak. 6          3 6 9                                                Linkes                 Mitte                                                                                                               Rechtes
+                                         3 6 9                                                 Bein                 R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser LA 3 5 -
+
+1 Mittelschwerer Laser RA 3 5 -
+
+1 KSR-2           LA 2 2/Rak. -
+
+1 KSR-2           RA 2 2/Rak. -
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                            Interne Struktur                                                                                                                         W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Mittelschwerer Laser        Lebenserhaltung                  Mittelschwerer Laser        Linker      Torso-                         Rechter
+   KSR-2                                                        KSR-2                       Arm         Mitte                           Arm
+   Munition (KSR-2) 50      Torso Mitte                         Munition (KSR-2) 50
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   LSR-10                      Reaktor                          LSR-10                       25 -5 Bewegungspunkte
+   LSR-10                      Sprungd�se                       LSR-10                       24 Waffen +4
+   Munition (LSR-10) 12        neu w�rfeln                      Munition (LSR-10) 12         23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln                  22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                  20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                        Panzerung
+
+                                                                                              Linker Torso Kopf Rechter Torso
+
+                `Mech Datenblatt
+
+`MechDaten                                           kriegerDaten
+
+Typ: drg-1n dragon
+
+Bewegungspunkte:             Tonnage: 60             Sch�tzenwert:        Pilotenwert:
+                                                                                         Tot
+Gehen:    5                  Technologie:                       Treffer:
+                                                     Bewusstseinswurf:
+Rennen: 8                    Innere Sph�re
+
+Springen: 0                  Sternenbund
+
+Bewaffnung & Ausr�stung                     (Hexe)
+                                           N. M. W.
+Anz. Typ        Zone W�rme Sch Min         7 14 21                                                                     Torso-
+                                           6 12 18                                                                     Mitte
+1 LSR-10          TM 4 1/Rak. 6            3 6 9                                              Linker Arm                                                                                                                             Rechter Arm
+                                           3 6 9                                                                      Torso-
+1 Autokanone 5    RA 1 5 3                                                                                             Mitte                                                                                                             Rechtes
+                                                                                                                      R�cken                                                                                                                Bein
+1 Mittelschwerer Laser LA 3 5 -
+
+1 Mittelschwerer Laser LT(R) 3 5 -
+
+                                                                                              Linkes
+                                                                                               Bein
+
+                                                                                              Linker                                                                                                                                 Rechter
+                                                                                               Torso                                                                                                                                  Torso
+                                                                                              R�cken                                                                                                                                 R�cken
+
+   Bauteile                   Kopf                                                                    Interne Struktur                                                                                                               W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                       Lebenserhaltung               Rechter Arm                                      Kopf
+                                 Sensoren                                                     Linker Torso                                                                                                                             �berhitzung
+   Schulter                      Cockpit                          Schulter
+   Oberarmaktivator              neu w�rfeln                      Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator             Sensoren                         Unterarmaktivator
+   Mittelschwerer Laser          Lebenserhaltung                  Autokanone 5                Linker      Torso-                         Rechter
+   neu w�rfeln                                                    Autokanone 5                Arm         Mitte                           Arm
+   neu w�rfeln                Torso Mitte                         Autokanone 5
+                                                                                                 Linkes                             Rechtes
+   neu w�rfeln                   Reaktor                          Autokanone 5                    Bein                                Bein
+   neu w�rfeln                   Reaktor                          neu w�rfeln
+   neu w�rfeln                   Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                   Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                   Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                   Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                                 Gyroskop                                                      30 Stilllegung
+Linker Torso                     Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                                 Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   Mittelschwerer Laser (R)      Reaktor                          Munition (AK 5) 20           25 -5 Bewegungspunkte
+   Munition (LSR-10) 12          LSR-10                           Munition (AK 5) 20           24 Waffen +4
+   Munition (LSR-10) 12          LSR-10                           neu w�rfeln                  23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                    neu w�rfeln                  22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln                 Reaktortreffer                     neu w�rfeln                  20 -4 Bewegungspunkte
+   neu w�rfeln               Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                             Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln               Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                    neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                              Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                    diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                    neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                    neu w�rfeln
+                                                                                                8 Waffen +1
+Rechtes Bein                                                   Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                     H�ftgelenk
+   Oberschenkelaktivator                                          Oberschenkelaktivator
+   Unterschenkelaktivator                                         Unterschenkelaktivator
+   Fu�aktivator                                                   Fu�aktivator
+   neu w�rfeln                                                    neu w�rfeln
+   neu w�rfeln                                                    neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: qkd-4G QUICKDRAW
+
+Bewegungspunkte:           Tonnage: 60             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    5                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 8                  Innere Sph�re
+
+Springen: 5                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          7 14 21                                                                     Torso-
+                                         3 6 9                                                                       Mitte
+1 LSR-10          LT 4 1/Rak. 6          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 KSR-4           TM 3 2/Rak. -          3 6 9                                                Linkes                 Mitte                                                                                                               Rechtes
+                                                                                               Bein                 R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser LA 3 5 -
+
+1 Mittelschwerer Laser RA 3 5 -
+
+2 Mittelschwerer Laser RT(R) 3 5 -
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                            Interne Struktur                                                                                                                         W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            W�rmetauscher                    Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator               Linker      Torso-                         Rechter
+   Mittelschwerer Laser                                         Mittelschwerer Laser        Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   Sprungd�se                  Reaktor                          Sprungd�se                   25 -5 Bewegungspunkte
+   Sprungd�se                  Sprungd�se                       Sprungd�se                   24 Waffen +4
+   LSR-10                      KSR-4                            Mittelschwerer Laser (R)     23 Munitionsexplosion, Stoppzahl 6+
+   LSR-10                                                       Mittelschwerer Laser (R)     22 Stilllegung, Stoppzahl 8+
+   Munition (LSR-10) 12      Reaktortreffer                     Munition (KSR-4) 25          20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: CPLT-c1 catapult
+
+Bewegungspunkte:           Tonnage: 65             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    4                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 4                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          7 14 21                                                                     Torso-
+                                         7 14 21                                                                     Mitte
+1 LSR-15          RA 5 1/Rak. 6          3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 LSR-15          LA 5 1/Rak. 6          3 6 9                                                Linkes                 Mitte                                                                                                               Rechtes
+                                                                                               Bein                 R�cken                                                                                                                  Bein
+2 Mittelschwerer Laser TM 3 5 -
+
+1 Mittelschwerer Laser LT 3 5 -
+
+1 Mittelschwerer Laser RT 3 5 -
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                            Interne Struktur                                                                                                                         W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            W�rmetauscher                    Oberarmaktivator                                    Rechter Torso
+   LRM-15                      Sensoren                         LRM-15
+   LRM-15                      Lebenserhaltung                  LRM-15                      Linker      Torso-                         Rechter
+   LRM-15                                                       LRM-15                      Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   Sprungd�se                  Reaktor                          Sprungd�se                   25 -5 Bewegungspunkte
+   Sprungd�se                  Mittelschwerer Laser             Sprungd�se                   24 Waffen +4
+   Mittelschwerer Laser        Mittelschwerer Laser             Mittelschwerer Laser         23 Munitionsexplosion, Stoppzahl 6+
+   Munition (LRM-15) 8                                          Munition (LRM-15) 8          22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln                  20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                  19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   W�rmetauscher                                                W�rmetauscher
+   W�rmetauscher                                                W�rmetauscher
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                `Mech Datenblatt
+
+`MechDaten                                      kriegerDaten
+
+Typ: JM6-S JAGERMECH
+
+Bewegungspunkte:           Tonnage: 65          Sch�tzenwert:        Pilotenwert:
+                                                                                    Tot
+Gehen:    4                Technologie:                    Treffer:
+                                                Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                 (Hexe)
+                                Min N. M. W.
+Anz. Typ        Zone W�rme Sch                                                                                    Torso-
+                                 3 6 12 18                                                                        Mitte
+1 Autokanone 5    RA 1 5         3 6 12 18                                               Linker Arm                                                                                                                                  Rechter Arm
+                                 4 8 16 24                                                                       Torso-
+1 Autokanone 5    LA 1 5         4 8 16 24                                                 Linkes                 Mitte                                                                                                                  Rechtes
+                                 - 369                                                      Bein                 R�cken                                                                                                                     Bein
+1 Autokanone 2    RA 1 2         - 369
+
+1 Autokanone 2    LA 1 2
+
+1 Mittelschwerer Laser RT 3 5
+
+1 Mittelschwerer Laser LT 3 5
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                 Kopf                                                         Interne Struktur                                                                                                                            W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                   Kopf
+                               Sensoren                                                  Linker Torso                                                                                                                                  �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                 Rechter Torso
+   Autokanone 5                Sensoren                         Autokanone 5
+   Autokanone 5                Lebenserhaltung                  Autokanone 5             Linker      Torso-                         Rechter
+   Autokanone 5                                                 Autokanone 5             Arm         Mitte                           Arm
+   Autokanone 5             Torso Mitte                         Autokanone 5
+                                                                                            Linkes                             Rechtes
+   Autokanone 2                Reaktor                          Autokanone 2                 Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                    tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln              Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln              level Auswirkungen                     Einfach
+                               Gyroskop                                                   30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                    26 Stilllegung, Stoppzahl 10+
+   Mittelschwerer Laser        Reaktor                          Mittelschwerer Laser      25 -5 Bewegungspunkte
+   Munition (AK 5) 20          Munition (AK 2) 45               Munition (AK 5) 20        24 Waffen +4
+   neu w�rfeln                 neu w�rfeln                      neu w�rfeln               23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                  neu w�rfeln               22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln               Reaktortreffer                     neu w�rfeln               20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln               19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln               17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln               15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln               14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln               13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln               10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                           8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                  5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: GHR-5H Grasshopper
+
+Bewegungspunkte:           Tonnage: 70             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    4                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 4                Nachfolgekriege
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          5 10 15                                                                     Torso-
+                                         3 6 9                                                                       Mitte
+1 Schwerer Laser TM 8 8 -                3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 Mittelschwerer Laser LT 3 5 -          3 6 9                                                Linkes                 Mitte                                                                                                               Rechtes
+                                         7 14 21                                               Bein                 R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser RA 3 5 -
+
+1 Mittelschwerer Laser LA 3 5 -
+
+1 Mittelschwerer Laser RT 3 5 -
+
+1 LSR-5           K 2 1/Rak. 6
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                            Interne Struktur                                                                                                                         W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            LSR-5                            Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator               Linker      Torso-                         Rechter
+   W�rmetauscher                                                W�rmetauscher               Arm         Mitte                           Arm
+   Mittelschwerer Laser     Torso Mitte                         Mittelschwerer Laser
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher                25 -5 Bewegungspunkte
+   W�rmetauscher               Schwerer Laser                   W�rmetauscher                24 Waffen +4
+   W�rmetauscher               Schwerer Laser                   W�rmetauscher                23 Munitionsexplosion, Stoppzahl 6+
+   W�rmetauscher                                                W�rmetauscher                22 Stilllegung, Stoppzahl 8+
+   W�rmetauscher             Reaktortreffer                     Mittelschwerer Laser         20 -4 Bewegungspunkte
+   Mittelschwerer Laser    Gyroskoptreffer                      Munition (LSR-5) 24          19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                  17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                  15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                  14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                  13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                  10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                     Panzerung
+
+                                                                                           Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                        kriegerDaten
+
+Typ: AWS-8Q AWESOME
+
+Bewegungspunkte:           Tonnage: 80            Sch�tzenwert:        Pilotenwert:
+                                                                                      Tot
+Gehen:    3                Technologie:                      Treffer:
+                                                  Bewusstseinswurf:
+Rennen: 5                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                  Min N. M. W.
+Anz. Typ          Zone W�rme Sch                                                                                    Torso-
+                                   3 6 12 18                                                                        Mitte
+1 PPK             RA 10 10         3 6 12 18                                               Linker Arm                                                                                                                                Rechter Arm
+                                   3 6 12 18                                                                       Torso-
+1 PPK             RT 10 10         - 123                                                                            Mitte                                                                                                                Rechtes
+                                                                                                                   R�cken                                                                                                                   Bein
+1 PPK             LT 10 10
+
+1 Leichter Laser  LT 1 3
+
+                                                                                           Linkes
+                                                                                            Bein
+
+                                                                                           Linker                                                                                                                                    Rechter
+                                                                                            Torso                                                                                                                                     Torso
+                                                                                           R�cken                                                                                                                                    R�cken
+
+   Bauteile                 Kopf                                                                   Interne Struktur                                                                                                                  W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                     Kopf
+                               Sensoren                                                    Linker Torso                                                                                                                                �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                   Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  W�rmetauscher              Linker      Torso-                         Rechter
+   neu w�rfeln                                                  W�rmetauscher              Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         W�rmetauscher
+                                                                                              Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          W�rmetauscher                  Bein                                Bein
+   neu w�rfeln                 Reaktor                          W�rmetauscher
+   neu w�rfeln                 Reaktor                          PPK                          Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         PPK                                                              tauscher
+   neu w�rfeln                 Gyroskop                         PPK                        Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                level Auswirkungen                     Einfach
+                               Gyroskop                                                     30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                  28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                      26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          W�rmetauscher               25 -5 Bewegungspunkte
+   W�rmetauscher               W�rmetauscher                    W�rmetauscher               24 Waffen +4
+   W�rmetauscher               W�rmetauscher                    W�rmetauscher               23 Munitionsexplosion, Stoppzahl 6+
+   PPK                                                          PPK                         22 Stilllegung, Stoppzahl 8+
+   PPK                       Reaktortreffer                     PPK                         20 -4 Bewegungspunkte
+   PPK                     Gyroskoptreffer                      PPK                         19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                  18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                 17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                 15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                 14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                 13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                 10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                             8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                    5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   W�rmetauscher                                                W�rmetauscher
+   W�rmetauscher                                                W�rmetauscher
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                    Panzerung
+
+                                                                                          Linker Torso Kopf Rechter Torso
+
+                `Mech Datenblatt
+
+`MechDaten                                    kriegerDaten
+
+Typ: ZEU-6S ZEUs
+
+Bewegungspunkte:  Tonnage: 80                 Sch�tzenwert:        Pilotenwert:
+                  Technologie:                                                    Tot
+Gehen:    4        Innere Sph�re                         Treffer:
+                   Sternenbund                Bewusstseinswurf:
+Rennen: 6
+
+Springen: 0
+
+Bewaffnung & Ausr�stung              (Hexe)
+                                    N. M. W.
+Anz. Typ        Zone W�rme Sch Min  5 10 15                                                                        Torso-
+                                    7 14 21                                                                        Mitte
+1 Schwerer Laser LT 8 8 -           3 6 9                                                 Linker Arm                                                                                                                                 Rechter Arm
+                                    3 6 9                                                                         Torso-
+1 LSR-15          RA 5 1/Rak. 6     6 12 18                                                 Linkes                 Mitte                                                                                                                 Rechtes
+                                                                                             Bein                 R�cken                                                                                                                    Bein
+1 Mittelschwerer Laser LT(R) 3 5 -
+
+1 Mittelschwerer Laser TM 3 5 -
+
+1 Autokanone 5    LA 1 5 3
+
+                                                                                          Linker                                                                                                                                     Rechter
+                                                                                           Torso                                                                                                                                      Torso
+                                                                                          R�cken                                                                                                                                     R�cken
+
+   Bauteile                   Kopf                                                        Interne Struktur                                                                                                                           W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                       Lebenserhaltung               Rechter Arm                                  Kopf
+                                 Sensoren                                                 Linker Torso                                                                                                                                 �berhitzung
+   Schulter                      Cockpit                          Schulter
+   Oberarmaktivator              neu w�rfeln                      Oberarmaktivator                                Rechter Torso
+   Unterarmaktivator             Sensoren                         Unterarmaktivator
+   Autokanone 5                  Lebenserhaltung                  LSR-15                  Linker      Torso-                         Rechter
+   Autokanone 5                                                   LSR-15                  Arm         Mitte                           Arm
+   Autokanone 5               Torso Mitte                         LSR-15
+                                                                                             Linkes                             Rechtes
+   Autokanone 5                  Reaktor                          neu w�rfeln                 Bein                                Bein
+   Munition (AK 5) 20            Reaktor                          neu w�rfeln
+   neu w�rfeln                   Reaktor                          neu w�rfeln               Hitzedaten                          W�rme-
+   neu w�rfeln                   Gyroskop                         neu w�rfeln                                                   tauscher
+   neu w�rfeln                   Gyroskop                         neu w�rfeln             Hitze-
+   neu w�rfeln                   Gyroskop                         neu w�rfeln             level Auswirkungen                     Einfach
+                                 Gyroskop                                                  30 Stilllegung
+Linker Torso                     Reaktor                       Rechter Torso               28 Munitionsexplosion, Stoppzahl 8+
+                                 Reaktor                                                   26 Stilllegung, Stoppzahl 10+
+   Schwerer Laser                Reaktor                          Munition (LSR-15) 8      25 -5 Bewegungspunkte
+   Schwerer Laser                W�rmetauscher                    neu w�rfeln              24 Waffen +4
+   Mittelschwerer Laser (R)      Mittelschwerer Laser             neu w�rfeln              23 Munitionsexplosion, Stoppzahl 6+
+   neu w�rfeln                                                    neu w�rfeln              22 Stilllegung, Stoppzahl 8+
+   neu w�rfeln                 Reaktortreffer                     neu w�rfeln              20 -4 Bewegungspunkte
+   neu w�rfeln               Gyroskoptreffer                      neu w�rfeln              19 Munitionsexplosion, Stoppzahl 4+
+                             Sensorentreffer                                               18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln               Lebenserhaltung                      neu w�rfeln              17 Waffen +3
+   neu w�rfeln                                                    neu w�rfeln              15 -3 Bewegungspunkte
+   neu w�rfeln                              Schadenstransfer-     neu w�rfeln              14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                    diagramm        neu w�rfeln              13 Waffen +2
+   neu w�rfeln                                                    neu w�rfeln              10 -2 Bewegungspunkte
+   neu w�rfeln                                                    neu w�rfeln
+                                                                                            8 Waffen +1
+Rechtes Bein                                                   Rechtes Bein                 5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                     H�ftgelenk
+   Oberschenkelaktivator                                          Oberschenkelaktivator
+   Unterschenkelaktivator                                         Unterschenkelaktivator
+   Fu�aktivator                                                   Fu�aktivator
+   W�rmetauscher                                                  W�rmetauscher
+   W�rmetauscher                                                  W�rmetauscher
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                      Panzerung
+
+                                                                                            Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                         kriegerDaten
+
+Typ: cp-10-Z cyclops
+
+Bewegungspunkte:           Tonnage: 90             Sch�tzenwert:        Pilotenwert:
+                                                                                       Tot
+Gehen:    4                Technologie:                       Treffer:
+                                                   Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                         N. M. W.
+Anz. Typ     Zone W�rme Sch Min          3 6 9                                                                       Torso-
+                                         7 14 21                                                                     Mitte
+1 Autokanone 20 RT 7 20 -                3 6 9                                              Linker Arm                                                                                                                               Rechter Arm
+                                         3 6 9                                                                      Torso-
+1 LSR-10          LT 4 1/Rak. 6          3 6 9                                                Linkes                 Mitte                                                                                                               Rechtes
+                                                                                               Bein                 R�cken                                                                                                                  Bein
+1 Mittelschwerer Laser RA 3 5 -
+
+1 Mittelschwerer Laser LA 3 5 -
+
+1 KSR-4           TM 3 2/Rak. -
+
+                                                                                            Linker                                                                                                                                   Rechter
+                                                                                             Torso                                                                                                                                    Torso
+                                                                                            R�cken                                                                                                                                   R�cken
+
+   Bauteile                 Kopf                                                            Interne Struktur                                                                                                                         W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                      Kopf
+                               Sensoren                                                     Linker Torso                                                                                                                               �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            neu w�rfeln                      Oberarmaktivator                                    Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator               Linker      Torso-                         Rechter
+   Mittelschwerer Laser                                         Mittelschwerer Laser        Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                               Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                     Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                   Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                       tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                 level Auswirkungen                     Einfach
+                               Gyroskop                                                      30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                   28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                       26 Stilllegung, Stoppzahl 10+
+   LSR-10                      Reaktor                          Autokanone 20                25 -5 Bewegungspunkte
+   LSR-10                      KSR-4                            Autokanone 20                24 Waffen +4
+   Munition (AK 20) 5          Munition (KSR-4) 25              Autokanone 20                23 Munitionsexplosion, Stoppzahl 6+
+   Munition (AK 20) 5                                           Autokanone 20                22 Stilllegung, Stoppzahl 8+
+   Munition (LSR-10) 12      Reaktortreffer                     Autokanone 20                20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      Autokanone 20                19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                   18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      Autokanone 20                17 Waffen +3
+   neu w�rfeln                                                  Autokanone 20                15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     Autokanone 20                14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        Autokanone 20                13 Waffen +2
+   neu w�rfeln                                                  Munition (AK 20) 5           10 -2 Bewegungspunkte
+   neu w�rfeln                                                  Munition (AK 20) 5
+                                                                                              8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                     5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                     Panzerung
+
+                                                                                           Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                        kriegerDaten
+
+Typ: BNC-3E Banshee
+
+Bewegungspunkte:           Tonnage: 95            Sch�tzenwert:        Pilotenwert:
+                                                                                      Tot
+Gehen:    4                Technologie:                      Treffer:
+                                                  Bewusstseinswurf:
+Rennen: 6                  Innere Sph�re
+
+Springen: 0                Sternenbund
+
+Bewaffnung & Ausr�stung                   (Hexe)
+                                  Min N. M. W.
+Anz. Typ          Zone W�rme Sch                                                                                    Torso-
+                                   3 6 12 18                                                                        Mitte
+1 PPC             RT 10 10         3 6 12 18                                               Linker Arm                                                                                                                                Rechter Arm
+                                   -- 123                                                                          Torso-
+1 Autokanone 5    LT 1 5                                                                                            Mitte                                                                                                                Rechtes
+                                                                                                                   R�cken                                                                                                                   Bein
+1 Leichter Laser  K 13
+
+                                                                                           Linkes
+                                                                                            Bein
+
+                                                                                           Linker                                                                                                                                    Rechter
+                                                                                            Torso                                                                                                                                     Torso
+                                                                                           R�cken                                                                                                                                    R�cken
+
+   Bauteile                 Kopf                                                                   Interne Struktur                                                                                                                  W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                     Kopf
+                               Sensoren                                                    Linker Torso                                                                                                                                �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Leichter Laser                   Oberarmaktivator                                   Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator              Linker      Torso-                         Rechter
+   neu w�rfeln                                                  KSR-4                      Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                              Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                    Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln                  Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                      tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                level Auswirkungen                     Einfach
+                               Gyroskop                                                     30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso                  28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                      26 Stilllegung, Stoppzahl 10+
+   Autokanone 5                Reaktor                          PPK                         25 -5 Bewegungspunkte
+   Autokanone 5                neu w�rfeln                      PPK                         24 Waffen +4
+   Autokanone 5                neu w�rfeln                      PPK                         23 Munitionsexplosion, Stoppzahl 6+
+   Autokanone 5                                                 neu w�rfeln                 22 Stilllegung, Stoppzahl 8+
+   Munition (AK 5) 20        Reaktortreffer                     neu w�rfeln                 20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      neu w�rfeln                 19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                  18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      neu w�rfeln                 17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln                 15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln                 14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                 13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                 10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                             8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                    5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                  Panzerung
+
+                                                                                        Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                    kriegerDaten
+
+Typ: AS7-D ATLAS
+
+Bewegungspunkte:           Tonnage: 100       Sch�tzenwert:        Pilotenwert:
+                           Technologie:                                           Tot
+Gehen:    3                 Innere Sph�re                Treffer:
+                            Sternenbund       Bewusstseinswurf:
+Rennen: 5
+
+Springen: 0
+
+Bewaffnung & Ausr�stung              (Hexe)
+                                    N. M. W.
+Anz. Typ     Zone W�rme Sch Min     3 6 9                                                                        Torso-
+                                    7 14 21                                                                      Mitte
+1 Autokanone 20 RT 7 20 -           3 6 9                                               Linker Arm                                                                                                                                   Rechter Arm
+                                    3 6 9                                                                       Torso-
+1 LSR-20          LT 6 1/Rak. 6     3 6 9                                                 Linkes                 Mitte                                                                                                                   Rechtes
+                                    3 6 9                                                  Bein                 R�cken                                                                                                                      Bein
+2 Mittelschwerer Laser CT(R) 3 5 -                                                                                (14)
+
+1 Mittelschwerer Laser RA 3 5 -
+
+1 Mittelschwerer Laser LA 3 5 -
+
+1 KSR-6           LT 4 2/Rak. -
+
+                                                                                        Linker                                                                                                                                       Rechter
+                                                                                         Torso                                                                                                                                        Torso
+                                                                                        R�cken                                                                                                                                       R�cken
+
+   Bauteile                 Kopf                                                        Interne Struktur                                                                                                                             W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                  Kopf
+                               Sensoren                                                 Linker Torso                                                                                                                                   �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            W�rmetauscher                    Oberarmaktivator                                Rechter Torso
+   Unterarmaktivator           Sensoren                         Unterarmaktivator
+   Handaktivator               Lebenserhaltung                  Handaktivator           Linker      Torso-                         Rechter
+   W�rmetauscher                                                W�rmetauscher           Arm         Mitte                           Arm
+   Mittelschwerer Laser     Torso Mitte                         Mittelschwerer Laser
+                                                                                           Linkes                             Rechtes
+   neu w�rfeln                 Reaktor                          neu w�rfeln                 Bein                                Bein
+   neu w�rfeln                 Reaktor                          neu w�rfeln
+   neu w�rfeln                 Reaktor                          neu w�rfeln               Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                   tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             level Auswirkungen                     Einfach
+                               Gyroskop                                                  30 Stilllegung
+Linker Torso                   Reaktor                       Rechter Torso               28 Munitionsexplosion, Stoppzahl 8+
+                               Reaktor                                                   26 Stilllegung, Stoppzahl 10+
+   W�rmetauscher               Reaktor                          Autokanone 20            25 -5 Bewegungspunkte
+   LSR-20                      Mittelschwerer Laser (R)         Autokanone 20            24 Waffen +4
+   LSR-20                      Mittelschwerer Laser (R)         Autokanone 20            23 Munitionsexplosion, Stoppzahl 6+
+   LSR-20                                                       Autokanone 20            22 Stilllegung, Stoppzahl 8+
+   LSR-20                    Reaktortreffer                     Autokanone 20            20 -4 Bewegungspunkte
+   LSR-20                  Gyroskoptreffer                      Autokanone 20            19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                               18 Stilllegung, Stoppzahl 6+
+   KSR-6                   Lebenserhaltung                      Autokanone 20            17 Waffen +3
+   KSR-6                                                        Autokanone 20            15 -3 Bewegungspunkte
+   Munition (LSR-20) 6                    Schadenstransfer-     Autokanone 20            14 Stilllegung, Stoppzahl 4+
+   Munition (LSR-20) 6                          diagramm        Autokanone 20            13 Waffen +2
+   Munition (KSR-6) 15                                          Munition (AK 20) 5       10 -2 Bewegungspunkte
+   neu w�rfeln                                                  Munition (AK 20) 5
+                                                                                          8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                 5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   W�rmetauscher                                                W�rmetauscher
+   W�rmetauscher                                                W�rmetauscher
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: _____________________________
+
+Bewegungspunkte:       Tonnage: ________       Sch�tzenwert: ___    Pilotenwert: ___
+                                                                                   Tot
+Gehen:    ____                                            Treffer:
+                                               Bewusstseinswurf:
+Rennen: ____
+
+Springen: ____
+
+Bewaffnung & Ausr�stung    (Hexe)
+
+Anz. Typ    Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                 Mitte
+                                                                                         Linker Arm                                                                                                                                  Rechter Arm
+
+                                                                                         Linkes                  Torso-                                                                                                              Rechtes
+                                                                                          Bein                    Mitte                                                                                                                Bein
+                                                                                                                 R�cken
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                Kopf                                                                  Interne Struktur                                                                                                                    W�rme-
+ Linker Arm                                                                                                                                                                                                                           skala
+                              Lebenserhaltung                 Rechter Arm                                  Kopf
+    Schulter                  Sensoren                                                   Linker Torso                                                                                                                                  �berhitzung
+    Oberarmaktivator          Cockpit                             Schulter
+    Unterarmaktivator                                             Oberarmaktivator                               Rechter Torso
+    Handaktivator             Sensoren                            Unterarmaktivator
+                              Lebenserhaltung                     Handaktivator          Linker      Torso-                         Rechter
+Linker Torso                                                                             Arm         Mitte                           Arm
+                           Torso Mitte                        Rechter Torso
+                                                                                            Linkes                             Rechtes
+                              Reaktor                                                        Bein                                Bein
+                              Reaktor
+                              Reaktor
+                              Gyroskop
+                              Gyroskop
+                              Gyroskop
+
+                              Gyroskop
+                              Reaktor
+                              Reaktor
+                              Reaktor
+
+                             Reaktortreffer                                                Hitzedaten                          W�rme-
+                           Gyroskoptreffer                                                                                     tauscher
+                           Sensorentreffer                                               Hitze-
+Rechtes Bein               Lebenserhaltung                    Rechtes Bein               level Auswirkungen
+                                                                                          30 Stilllegung
+   H�ftgelenk                              Schadenstransfer-     H�ftgelenk               28 Munitionsexplosion, Stoppzahl 8+
+   Oberschenkelaktivator                        diagramm         Oberschenkelaktivator    26 Stilllegung, Stoppzahl 10+
+   Unterschenkelaktivator                                        Unterschenkelaktivator   25 -5 Bewegungspunkte
+   Fu�aktivator                                                  Fu�aktivator             24 Waffen +4
+                                                                                          23 Munitionsexplosion, Stoppzahl 6+
+                                                                                          22 Stilllegung, Stoppzahl 8+
+                                                                                          20 -4 Bewegungspunkte
+                                                                                          19 Munitionsexplosion, Stoppzahl 4+
+                                                                                          18 Stilllegung, Stoppzahl 6+
+                                                                                          17 Waffen +3
+                                                                                          15 -3 Bewegungspunkte
+                                                                                          14 Stilllegung, Stoppzahl 4+
+                                                                                          13 Waffen +2
+                                                                                          10 -2 Bewegungspunkte
+
+                                                                                           8 Waffen +1
+                                                                                           5 -1 Bewegungspunkt
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+    Die zukunft deiner gefechte!
+
+Spieler k�nnen die auf den folgenden Seiten abgedruckten Datenbl�tter des Loki und des Thor direkt in ihre Spiele einbauen, um einen Einblick in die
+fortschrittlichen Technologien und ihren beeindruckenden Einfluss auf die Gefechtsfelder zu erhalten. Verwendet daf�r die folgenden Zusatzregeln:
+
+Gaussgesch�tz                                                                   � Wenn ein Spieler die doppelte Feuerrate verwendet und beim
+                                                                                  Trefferwurf eine 2 w�rfelt, hat die Waffe eine Ladehemmung und kann
+Ein Gaussgesch�tz wird genauso wie eine Autokanone abgefeu-                       f�r den Rest des Spiels nicht mehr eingesetzt werden. Die Waffe ver-
+ert. Die einzige Ausnahme ist dabei, dass ein kritischer Treffer auf das          braucht trotzdem die 2 Sch�sse und erzeugt die volle Abw�rme. Sollte
+Gaussgesch�tz die Energielader zerst�rt, welche die Waffe speisen, was            der modifizierte Trefferwert 2 oder niedriger sein, ist der Trefferwurf
+wiederum eine 20 Punkte Explosion ausl�st, welche dieselben Folgen                automatisch erfolgreich - es muss aber trotzdem gew�rfelt werden,
+hat wie eine Munitionsexplosionen in der Trefferzone mit der Waffe.               um zu pr�fen, ob die Waffe blockiert. Trotzdem l�sen sich in diesem Fall
+�berh�hte W�rme f�hrt weder bei dem Gaussgesch�tz selbst noch bei                 noch beide Sch�sse mit den oben beschriebenen Auswirkungen.
+der Munition zu einer Explosion.
+                                                                               Feuerleitcomputer
+LB-X Autokanonen
+                                                                               Um einen Angriff unter Verwendung des Feuerleitcomputers durchzuf�h-
+Vor Spielbeginn m�ssen die Spieler festlegen, ob die LB-X Munition             ren, gelten die normalen Regeln f�r Waffen dieses Typs, mit der Ausnahme,
+entweder Standardmunition oder B�ndelmunition ist. Munition                    dass der Trefferwert f�r die Waffenangriffe dieser Einheit zus�tzlich mit -1
+muss in vollst�ndigen Tonnen eingeteilt werden. Wenn ein Spieler               modifiziert wird; beim Loki Prime k�nnen nur die ER PPK, die 3 ER-M-Laser
+einen Angriff mit einer LB-X ansagt, muss er dabei festlegen, welcher          und die 2 Maschinengewehre den Feuerleitcomputer nutzen.
+Munitionstyp f�r den Angriff verwendet wird und sie entsprechend auf
+dem Datenblatt abstreichen.                                                    Raketenabwehrsystem
+
+   Bei LB-X Angriffen, welche mit B�ndelmunition durchgef�hrt werden,          Jedes Mal, wenn ein Raketenwerfer einen erfolgreichen Angriff gegen
+wird ein Modifikator von -1 auf den Trefferwert f�r alle Entfernungen          eine mit einem RAS ausger�stete Einheit durchf�hrt und dieser Angriff
+angewendet. Bei erfolgreichen Angriffen mit B�ndelmunition werden              aus einer Richtung kommt, die im vom RAS abgedeckten Schussfeld liegt,
+2W6 geworfen und auf der Tabelle Streuwaffentreffer in der Spalte ent-         greift das RAS automatisch mit folgendem Ergebnis ein:
+sprechend der Gr��e der LB-X Autokanone nachgesehen, wie viele                  � Der angreifende Spieler modifiziert das Wurfergebnis auf der Tabelle
+Einzelgeschosse das Ziel treffen. W�rfelt f�r jeden Treffer eine eigene
+Trefferzone, wobei jeder Treffer einen Schadenspunkt verursacht.                  Streuwaffentreffer mit -4 (ein RAS vermindert das W�rfelergebnis nie
+                                                                                  unter 2).
+   Mit B�ndelmunition k�nnen LB-X Autokanonen nicht verwendet                   � Wenn es sich bei dem Raketenwerfer um einen Blitz-Werfer handelt,
+werden, um mit der Waffe gezielte Sch�sse zu machen. Zus�tzlich verliert          wird der Werfer so behandelt, als ob der angreifende Spieler eine 11
+die Waffe die Vorteile eines eventuell vorhandenen Feuerleitcomputers.            auf der entsprechenden Spalte der Tabelle Streuwaffentreffer gew�rfelt
+                                                                                  h�tte. Dann wir der Modifikator von -4 angewadt, um zu bestimmen,
+Blitz KSR                                                                         wie viele Raketen das Ziel treffen.
+                                                                               Der Spieler kann nicht entscheiden, dass das RAS nicht eingreift - es ist
+Blitz-KSR (Kurzstreckenraketen) werden wie normale KSR abgefeuert.             immer aktiv, solange es noch Munition hat und nicht zerst�rt ist. Jedes
+Allerdings treffen bei einem Blitz-Werfer alle Raketen automatisch (es ist     Mal, wenn das RAS eingreift, wird ein Schuss Munition abgestrichen.
+kein Wurf auf der Tabelle Streuwaffentreffer erforderlich) und die Spieler        Wenn in einer einzelnen Waffeneinsatzphase mehr als ein Raketen-
+w�rfeln normal, um die Trefferzonen zu ermitteln. Wenn der Trefferwurf         werfer das Ziel aus einer Richtung trifft, die vom Schussfeld des RAS abge-
+fehl schl�gt, hat die Waffe das Ziel noch nicht sicher erfasst und l�st den    deckt wird, kann der verteidigende Spieler entscheiden, gegen welchen
+Schuss nicht aus. Deshalb wird auch keine Munition verbraucht oder             Werfer das RAS eingesetzt wird.
+Hitze aufgebaut.
+                                                                               Baugruppen
+   Die Spieler m�ssen in jeder Runde neu w�rfeln, ob die Waffe das Ziel
+erfasst hat, auch wenn dasselbe Ziel schon in der letzten Runde erfolg-         � Eine Bauteilzeile Ferrofibrit wird wie ein,,Neu w�rfeln" behandelt.
+reich erfasst wurde. Es muss f�r jede abgefeuerte Blitz-KSR einzeln gew�r-      � Jeder Doppelte W�rmetauscher baut jede Runde 2 Hitzepunkte ab;
+felt werden.
+                                                                                  wenn eine einzelne Bauteilzeile eines Doppelten W�rmetauschers
+Ultra Autokanonen                                                                 zerst�rt ist, verringert sich die W�rmeabbaukapazit�t des �Mechs um
+                                                                                  2 Punkte.
+Wenn ein Spieler den Schuss einer Ultra-Autokanone ansagt, muss er fest-        � Die Bauteilzeilen eines XL-Reaktors in den Seitentorsos werden
+legen, ob die Waffe mit einfacher oder doppelter Feuergeschwindigkeit             genauso wie andere Zeilen eines Reaktors behandelt. 3 Reaktortreffer,
+abgeschossen wird. Bei normaler Feuergeschwindigkeit gelten die                   unabh�ngig von den Trefferzonen, f�hren zur Zerst�rung des �Mechs.
+Standardregeln f�r Autokanonen. Bei Verwendung der doppelten
+Feuerrate gelten die folgenden Regeln:                                         Andere Waffensysteme
+ � Eine im Doppelmodus abgeschossene Ultra-Autokanone erzeugt die              und Ausr�stungen
+
+   doppelte Menge an Abw�rme und verbraucht 2 Schuss Munition an               Die Regeln f�r Beagle Sonden, Splitterkapseln, W�chter ECMs und NARC
+   Stelle von einem Schuss. Wenn der normale Trefferwurf erfolgreich war,      Bojen gehen �ber den Rahmen der hier vorgestellten Regeln hinaus. Im
+   w�rfelt der Spieler auf der Spalte ,,2" der Tabelle Streuwaffentreffer, um  Total Warfare findest Du die vollst�ndigen Regeln f�r diese Waffen.
+   zu bestimmen, wie viele Sch�sse das Ziel treffen. W�rfle f�r jeden tref-
+   fenden Schuss eine separate Trefferzone aus, der dort den f�r die Gr��e
+   der Autokanone �blichen Schaden verursacht. Beide Sch�sse m�ssen
+   auf dasselbe Ziel abgeschossen werden.
+
+
+                                                                                                       Panzerung
+
+                                                                                             Linker Torso Kopf Rechter Torso
+
+                     `Mech Datenblatt
+
+`MechDaten                                          kriegerDaten
+
+Typ: LOKI prime
+
+Bewegungspunkte:           Tonnage: 65              Sch�tzenwert:        Pilotenwert:
+                           Technologie:                                                 Tot
+Gehen:            5         Clan                               Treffer:
+                            Nachfolgekriege         Bewusstseinswurf:
+Rennen: 8
+
+Springen: 0
+
+Bewaffnung & Ausr�stung                    (Hexe)
+                                          N. M. W.
+Anz. Typ             Zone W�rme Sch Min   7 14 23                                                                      Torso-
+                                          7 14 23                                                                      Mitte
+1 ER PPK             RA 15 15 (DE) --     4 8 12                                             Linker Arm                                                                                                                              Rechter Arm
+                                                                                                                      Torso-
+1 ER PPK             LA 15 15 (DE) --     1 2 3                                               Linkes                   Mitte                                                                                                             Rechtes
+                                                                                               Bein                   R�cken                                                                                                                Bein
+1 Blitz KSR-6        RT 4 2/Rak. --       -- -- 6
+                                          -- -- 5                                                 Linker
+                           (M,C)          5 10 15                                                 Torso
+                                          -- -- --                                               R�cken
+2 Maschinengewehr RT 0 2 --               -- -- --
+                                          -- -- --
+                           (DB,AI)        -- -- --
+
+1 W�chter ECM        LT 0 (E) --
+
+1 Beagle Sonde       LT 0 (E) --
+
+3 ER-M-Laser         LT 5 7 --
+
+1 Raketenabwehrsystem K 1 1W6 (PD) --
+
+2 Splitterkapsel     RB 0 (PD,WEG,AI) --
+
+2 Splitterkapsel     RB 0 (PD,WEG,AI) --
+
+1 Feuerleitcomputer Lt 0 (E) --
+
+                                                                                                                                                                                                                                     Rechter
+                                                                                                                                                                                                                                      Torso
+                                                                                                                                                                                                                                     R�cken
+
+   Bauteile                 Kopf                                                                        Interne Struktur                                                                                                             W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                        Kopf
+                               Sensoren                                                      Linker Torso                                                                                                                              �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Raketenabwehrsystem              Oberarmaktivator                                      Rechter Torso
+   ER PPK                      Sensoren                         ER PPK
+   ER PPK                      Lebenserhaltung                  ER PPK                       Linker       Torso-                       Rechter
+   neu w�rfeln                                                  neu w�rfeln                  Arm          Mitte                          Arm
+   neu w�rfeln              Torso Mitte                         neu w�rfeln
+                                                                                                Linkes                             Rechtes
+   neu w�rfeln                 XL Reaktor                       neu w�rfeln                      Bein                                Bein
+   neu w�rfeln                 XL Reaktor                       neu w�rfeln
+   neu w�rfeln                 XL Reaktor                       neu w�rfeln                    Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                        tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                  Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                  level Auswirkungen                     Doppelt
+                               Gyroskop                                                       30 Stilllegung
+Linker Torso                   XL Reaktor                    Rechter Torso                    28 Munitionsexplosion, Stoppzahl 8+
+                               XL Reaktor                                                     26 Stilllegung, Stoppzahl 10+
+   XL Reaktor                  XL Reaktor                       XL Reaktor                    25 -5 Bewegungspunkte
+   XL Reaktor                  Muniton (RAS) 24                 XL Reaktor                    24 Waffen +4
+   Feuerleitcomputer           neu w�rfeln                      Blitz KSR-6                   23 Munitionsexplosion, Stoppzahl 6+
+   Feuerleitcomputer                                            Blitz KSR-6                   22 Stilllegung, Stoppzahl 8+
+   Feuerleitcomputer         Reaktortreffer                     Maschinengewehr               20 -4 Bewegungspunkte
+   W�chter ECM             Gyroskoptreffer                      Maschinengewehr               19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                    18 Stilllegung, Stoppzahl 6+
+   Beagle Sonde            Lebenserhaltung                      Munition (Blitz KSR-6) 15     17 Waffen +3
+   ER-M-Laser                                                   Munition (MG) 100             15 -3 Bewegungspunkte
+   ER-M-Laser                             Schadenstransfer-     neu w�rfeln                   14 Stilllegung, Stoppzahl 4+
+   ER-M-Laser                                   diagramm        neu w�rfeln                   13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                   10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                               8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                      5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Splitterkapsel                                               Splitterkapsel
+   Splitterkapsel                                               Splitterkapsel
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                    Panzerung
+
+                                                                                          Linker Torso Kopf Rechter Torso
+
+                 `Mech Datenblatt
+
+`MechDaten                                       kriegerDaten
+
+Typ: LOKI A
+
+Bewegungspunkte:           Tonnage: 65           Sch�tzenwert:        Pilotenwert:
+                           Technologie:                                              Tot
+Gehen:        5             Clan                            Treffer:
+                            Nachfolgekriege      Bewusstseinswurf:
+Rennen: 8
+
+Springen: 0
+
+Bewaffnung & Ausr�stung                 (Hexe)
+                                       N. M. W.
+Anz. Typ         Zone W�rme Sch Min    7 14 21                                                                      Torso-
+                                                                                                                    Mitte
+1 Ultra AK/5      RA 1/Sch. 5/Sch. --  8 15 25                                            Linker Arm                                                                                                                                 Rechter Arm
+                                       7 14 21                                                                     Torso-
+                           (DB,R/C)                                                        Linkes                   Mitte                                                                                                                Rechtes
+                                       1 2 3                                                Bein                   R�cken                                                                                                                   Bein
+2 ER-S-Laser      LA 12 10 (DE) --
+                                       4 8 12
+1 LSR-20          RT 6 1/Rak. --       -- -- 5
+                                       5 10 15
+                           (M,C,S)
+
+2 Maschinengewehr RT 0 2 --
+
+                           (DB,AI)
+
+1 NARC-Boje       LT 0 (E) --
+
+1 Beagle Sonde    LT 0 (E) --
+
+1 ER-M-Laser      K 5 7--
+
+                                                                                          Linker                                                                                                                                     Rechter
+                                                                                           Torso                                                                                                                                      Torso
+                                                                                          R�cken                                                                                                                                     R�cken
+
+   Bauteile                 Kopf                                                                     Interne Struktur                                                                                                                W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                     Kopf
+                               Sensoren                                                   Linker Torso                                                                                                                                 �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            ER-M-Laser                       Oberarmaktivator                                   Rechter Torso
+   Unterarmaktivator           Sensoren                         Ultra AK/5
+   ER-S-Laser                  Lebenserhaltung                  Ultra AK/5                Linker      Torso-                        Rechter
+   ER-S-Laser                                                   Ultra AK/5                Arm         Mitte                           Arm
+   neu w�rfeln              Torso Mitte                         Munition (Ultra AK/5) 20
+                                                                                             Linkes                             Rechtes
+   neu w�rfeln                 XL Reaktor                       neu w�rfeln                   Bein                                Bein
+   neu w�rfeln                 XL Reaktor                       neu w�rfeln
+   neu w�rfeln                 XL Reaktor                       neu w�rfeln                 Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                     tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln               Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln               level Auswirkungen                     Doppelt
+                               Gyroskop                                                    30 Stilllegung
+Linker Torso                   XL Reaktor                    Rechter Torso                 28 Munitionsexplosion, Stoppzahl 8+
+                               XL Reaktor                                                  26 Stilllegung, Stoppzahl 10+
+   XL Reaktor                  XL Reaktor                       XL Reaktor                 25 -5 Bewegungspunkte
+   XL Reaktor                  Munition (MG) 200                XL Reaktor                 24 Waffen +4
+   NARC-Boje                   neu w�rfeln                      LSR-20                     23 Munitionsexplosion, Stoppzahl 6+
+   Beagle Sonde                                                 LSR-20                     22 Stilllegung, Stoppzahl 8+
+   Munition (NARC) 6         Reaktortreffer                     LSR-20                     20 -4 Bewegungspunkte
+   neu w�rfeln             Gyroskoptreffer                      LSR-20                     19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                                 18 Stilllegung, Stoppzahl 6+
+   neu w�rfeln             Lebenserhaltung                      Maschinengewehr            17 Waffen +3
+   neu w�rfeln                                                  Maschinengewehr            15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     Munition (LSR-20) 6        14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln                13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln                10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                            8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                   5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   neu w�rfeln                                                  neu w�rfeln
+   neu w�rfeln                                                  neu w�rfeln
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                  Panzerung
+
+                                                                                        Linker Torso Kopf Rechter Torso
+
+                 `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: THOR PRime
+
+Bewegungspunkte:           Tonnage: 70         Sch�tzenwert:        Pilotenwert:
+                           Technologie:                                            Tot
+Gehen:        5             Clan                          Treffer:
+                            Nachfolgekriege    Bewusstseinswurf:
+Rennen: 8
+
+Springen: 5
+
+Bewaffnung & Ausr�stung                (Hexe)
+
+Anz. Typ         Zone W�rme Sch Min N. M. W.                                                                      Torso-
+                                                                                                                  Mitte
+1 ER PPK          RA 15 15 (DE) -- 7 14 23                                              Linker Arm                                                                                                                                   Rechter Arm
+                                                                                                                 Torso-
+1 LB-X AK/10      LA 2 10 -- 6 12 18                                                     Linkes                   Mitte                                                                                                                  Rechtes
+                                                                                          Bein                   R�cken                                                                                                                     Bein
+                           (DB,C,F/S)
+
+1 LSR-15          LT 5 1/Rak. -- 7 14 21
+
+                           (M,C,S)
+
+                                                                                        Linker                                                                                                                                       Rechter
+                                                                                         Torso                                                                                                                                        Torso
+                                                                                        R�cken                                                                                                                                       R�cken
+
+   Bauteile                 Kopf                                                                   Interne Struktur                                                                                                                  W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                   Kopf
+                               Sensoren                                                 Linker Torso                                                                                                                                   �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Ferrofibrit                      Oberarmaktivator                                 Rechter Torso
+   LB-X AK/10                  Sensoren                         ER PPK
+   LB-X AK/10                  Lebenserhaltung                  ER PPK                  Linker      Torso-                        Rechter
+   LB-X AK/10                                                   Ferrofibrit             Arm         Mitte                           Arm
+   LB-X AK/10               Torso Mitte                         neu w�rfeln
+                                                                                           Linkes                             Rechtes
+   LB-X AK/10                  XL Reaktor                       neu w�rfeln                 Bein                                Bein
+   Munition (LBX) 10           XL Reaktor                       neu w�rfeln
+   Ferrofibrit                 XL Reaktor                       neu w�rfeln               Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                   tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             level Auswirkungen                     Doppelt
+                               Gyroskop                                                  30 Stilllegung
+Linker Torso                   XL Reaktor                    Rechter Torso               28 Munitionsexplosion, Stoppzahl 8+
+                               XL Reaktor                                                26 Stilllegung, Stoppzahl 10+
+   XL Reaktor                  XL Reaktor                       XL Reaktor               25 -5 Bewegungspunkte
+   XL Reaktor                  Sprungd�se                       XL Reaktor               24 Waffen +4
+   LSR-15                      neu w�rfeln                      Ferrofibrit              23 Munitionsexplosion, Stoppzahl 6+
+   LSR-15                                                       Ferrofibrit              22 Stilllegung, Stoppzahl 8+
+   Munition (LSR-15) 8       Reaktortreffer                     neu w�rfeln              20 -4 Bewegungspunkte
+   Munition (LSR-15) 8     Gyroskoptreffer                      neu w�rfeln              19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                               18 Stilllegung, Stoppzahl 6+
+   Ferrofibrit             Lebenserhaltung                      neu w�rfeln              17 Waffen +3
+   Ferrofibrit                                                  neu w�rfeln              15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln              14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln              13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln              10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                          8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                 5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                  Panzerung
+
+                                                                                        Linker Torso Kopf Rechter Torso
+
+             `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: THOR A
+
+Bewegungspunkte:           Tonnage: 70         Sch�tzenwert:        Pilotenwert:
+                           Technologie:                                            Tot
+Gehen:    5                 Clan                          Treffer:
+                            Nachfolgekriege    Bewusstseinswurf:
+Rennen: 8
+
+Springen: 5
+
+Bewaffnung & Ausr�stung               (Hexe)
+                                     N. M. W.
+Anz. Typ     Zone W�rme Sch Min      6 14 20                                                                      Torso-
+                                                                                                                  Mitte
+1 Schwerer Impuls-Laser RA 10 10 --  7 15 22                                            Linker Arm                                                                                                                                   Rechter Arm
+                                     3 6 9                                                                       Torso-
+                           (DE,P)                                                        Linkes                   Mitte                                                                                                                  Rechtes
+                                                                                          Bein                   R�cken                                                                                                                     Bein
+1 Gaussgesch�tz LA 1 15 (DB) 2
+
+1 KSR-6           LT 4 2/Rak. --
+
+                           (M,C,S)
+
+                                                                                        Linker                                                                                                                                       Rechter
+                                                                                         Torso                                                                                                                                        Torso
+                                                                                        R�cken                                                                                                                                       R�cken
+
+   Bauteile                 Kopf                                                                   Interne Struktur                                                                                                                  W�rme-
+                                                                                                                                                                                                                                      skala
+Linker Arm                     Lebenserhaltung               Rechter Arm                                   Kopf
+                               Sensoren                                                 Linker Torso                                                                                                                                   �berhitzung
+   Schulter                    Cockpit                          Schulter
+   Oberarmaktivator            Ferrofibrit                      Oberarmaktivator                                 Rechter Torso
+   Gaussgesch�tz               Sensoren                         Unterarmaktivator
+   Gaussgesch�tz               Lebenserhaltung                  Schwerer Impuls-Laser   Linker      Torso-                        Rechter
+   Gaussgesch�tz                                                Schwerer Impuls-Laser   Arm         Mitte                           Arm
+   Gaussgesch�tz            Torso Mitte                         neu w�rfeln
+                                                                                           Linkes                             Rechtes
+   Gaussgesch�tz               XL Reaktor                       neu w�rfeln                 Bein                                Bein
+   Gaussgesch�tz               XL Reaktor                       neu w�rfeln
+   Munition (Gauss) 8          XL Reaktor                       neu w�rfeln               Hitzedaten                          W�rme-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln                                                   tauscher
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             Hitze-
+   neu w�rfeln                 Gyroskop                         neu w�rfeln             level Auswirkungen                     Doppelt
+                               Gyroskop                                                  30 Stilllegung
+Linker Torso                   XL Reaktor                    Rechter Torso               28 Munitionsexplosion, Stoppzahl 8+
+                               XL Reaktor                                                26 Stilllegung, Stoppzahl 10+
+   XL Reaktor                  XL Reaktor                       XL Reaktor               25 -5 Bewegungspunkte
+   XL Reaktor                  Sprungd�se                       XL Reaktor               24 Waffen +4
+   KSR-6                       neu w�rfeln                      Ferrofibrit              23 Munitionsexplosion, Stoppzahl 6+
+   Munition (KSR-6) 15                                          Ferrofibrit              22 Stilllegung, Stoppzahl 8+
+   Munition (KSR-6) 15       Reaktortreffer                     neu w�rfeln              20 -4 Bewegungspunkte
+   Ferrofibrit             Gyroskoptreffer                      neu w�rfeln              19 Munitionsexplosion, Stoppzahl 4+
+                           Sensorentreffer                                               18 Stilllegung, Stoppzahl 6+
+   Ferrofibrit             Lebenserhaltung                      neu w�rfeln              17 Waffen +3
+   neu w�rfeln                                                  neu w�rfeln              15 -3 Bewegungspunkte
+   neu w�rfeln                            Schadenstransfer-     neu w�rfeln              14 Stilllegung, Stoppzahl 4+
+   neu w�rfeln                                  diagramm        neu w�rfeln              13 Waffen +2
+   neu w�rfeln                                                  neu w�rfeln              10 -2 Bewegungspunkte
+   neu w�rfeln                                                  neu w�rfeln
+                                                                                          8 Waffen +1
+Rechtes Bein                                                 Rechtes Bein                 5 -1 Bewegungspunkt
+
+   H�ftgelenk                                                   H�ftgelenk
+   Oberschenkelaktivator                                        Oberschenkelaktivator
+   Unterschenkelaktivator                                       Unterschenkelaktivator
+   Fu�aktivator                                                 Fu�aktivator
+   Sprungd�se                                                   Sprungd�se
+   Sprungd�se                                                   Sprungd�se
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: _____________________________
+
+Bewegungspunkte:       Tonnage: ________       Sch�tzenwert: ___    Pilotenwert: ___
+                                                                                   Tot
+Gehen:    ____                                            Treffer:
+                                               Bewusstseinswurf:
+Rennen: ____
+
+Springen: ____
+
+Bewaffnung & Ausr�stung    (Hexe)
+
+Anz. Typ    Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                 Mitte
+                                                                                         Linker Arm                                                                                                                                  Rechter Arm
+
+                                                                                         Linkes                  Torso-                                                                                                              Rechtes
+                                                                                          Bein                    Mitte                                                                                                                Bein
+                                                                                                                 R�cken
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                Kopf                                                                  Interne Struktur                                                                                                                    W�rme-
+ Linker Arm                                                                                                                                                                                                                           skala
+                              Lebenserhaltung                 Rechter Arm                                  Kopf
+    Schulter                  Sensoren                                                   Linker Torso                                                                                                                                  �berhitzung
+    Oberarmaktivator          Cockpit                             Schulter
+    Unterarmaktivator                                             Oberarmaktivator                               Rechter Torso
+    Handaktivator             Sensoren                            Unterarmaktivator
+                              Lebenserhaltung                     Handaktivator          Linker      Torso-                         Rechter
+Linker Torso                                                                             Arm         Mitte                           Arm
+                           Torso Mitte                        Rechter Torso
+                                                                                            Linkes                             Rechtes
+                              Reaktor                                                        Bein                                Bein
+                              Reaktor
+                              Reaktor
+                              Gyroskop
+                              Gyroskop
+                              Gyroskop
+
+                              Gyroskop
+                              Reaktor
+                              Reaktor
+                              Reaktor
+
+                             Reaktortreffer                                                Hitzedaten                          W�rme-
+                           Gyroskoptreffer                                                                                     tauscher
+                           Sensorentreffer                                               Hitze-
+Rechtes Bein               Lebenserhaltung                    Rechtes Bein               level Auswirkungen
+                                                                                          30 Stilllegung
+   H�ftgelenk                              Schadenstransfer-     H�ftgelenk               28 Munitionsexplosion, Stoppzahl 8+
+   Oberschenkelaktivator                        diagramm         Oberschenkelaktivator    26 Stilllegung, Stoppzahl 10+
+   Unterschenkelaktivator                                        Unterschenkelaktivator   25 -5 Bewegungspunkte
+   Fu�aktivator                                                  Fu�aktivator             24 Waffen +4
+                                                                                          23 Munitionsexplosion, Stoppzahl 6+
+                                                                                          22 Stilllegung, Stoppzahl 8+
+                                                                                          20 -4 Bewegungspunkte
+                                                                                          19 Munitionsexplosion, Stoppzahl 4+
+                                                                                          18 Stilllegung, Stoppzahl 6+
+                                                                                          17 Waffen +3
+                                                                                          15 -3 Bewegungspunkte
+                                                                                          14 Stilllegung, Stoppzahl 4+
+                                                                                          13 Waffen +2
+                                                                                          10 -2 Bewegungspunkte
+
+                                                                                           8 Waffen +1
+                                                                                           5 -1 Bewegungspunkt
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: _____________________________
+
+Bewegungspunkte:       Tonnage: ________       Sch�tzenwert: ___    Pilotenwert: ___
+                                                                                   Tot
+Gehen:    ____                                            Treffer:
+                                               Bewusstseinswurf:
+Rennen: ____
+
+Springen: ____
+
+Bewaffnung & Ausr�stung    (Hexe)
+
+Anz. Typ    Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                 Mitte
+                                                                                         Linker Arm                                                                                                                                  Rechter Arm
+
+                                                                                         Linkes                  Torso-                                                                                                              Rechtes
+                                                                                          Bein                    Mitte                                                                                                                Bein
+                                                                                                                 R�cken
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                Kopf                                                                  Interne Struktur                                                                                                                    W�rme-
+ Linker Arm                                                                                                                                                                                                                           skala
+                              Lebenserhaltung                 Rechter Arm                                  Kopf
+    Schulter                  Sensoren                                                   Linker Torso                                                                                                                                  �berhitzung
+    Oberarmaktivator          Cockpit                             Schulter
+    Unterarmaktivator                                             Oberarmaktivator                               Rechter Torso
+    Handaktivator             Sensoren                            Unterarmaktivator
+                              Lebenserhaltung                     Handaktivator          Linker      Torso-                         Rechter
+Linker Torso                                                                             Arm         Mitte                           Arm
+                           Torso Mitte                        Rechter Torso
+                                                                                            Linkes                             Rechtes
+                              Reaktor                                                        Bein                                Bein
+                              Reaktor
+                              Reaktor
+                              Gyroskop
+                              Gyroskop
+                              Gyroskop
+
+                              Gyroskop
+                              Reaktor
+                              Reaktor
+                              Reaktor
+
+                             Reaktortreffer                                                Hitzedaten                          W�rme-
+                           Gyroskoptreffer                                                                                     tauscher
+                           Sensorentreffer                                               Hitze-
+Rechtes Bein               Lebenserhaltung                    Rechtes Bein               level Auswirkungen
+                                                                                          30 Stilllegung
+   H�ftgelenk                              Schadenstransfer-     H�ftgelenk               28 Munitionsexplosion, Stoppzahl 8+
+   Oberschenkelaktivator                        diagramm         Oberschenkelaktivator    26 Stilllegung, Stoppzahl 10+
+   Unterschenkelaktivator                                        Unterschenkelaktivator   25 -5 Bewegungspunkte
+   Fu�aktivator                                                  Fu�aktivator             24 Waffen +4
+                                                                                          23 Munitionsexplosion, Stoppzahl 6+
+                                                                                          22 Stilllegung, Stoppzahl 8+
+                                                                                          20 -4 Bewegungspunkte
+                                                                                          19 Munitionsexplosion, Stoppzahl 4+
+                                                                                          18 Stilllegung, Stoppzahl 6+
+                                                                                          17 Waffen +3
+                                                                                          15 -3 Bewegungspunkte
+                                                                                          14 Stilllegung, Stoppzahl 4+
+                                                                                          13 Waffen +2
+                                                                                          10 -2 Bewegungspunkte
+
+                                                                                           8 Waffen +1
+                                                                                           5 -1 Bewegungspunkt
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: _____________________________
+
+Bewegungspunkte:       Tonnage: ________       Sch�tzenwert: ___    Pilotenwert: ___
+                                                                                   Tot
+Gehen:    ____                                            Treffer:
+                                               Bewusstseinswurf:
+Rennen: ____
+
+Springen: ____
+
+Bewaffnung & Ausr�stung    (Hexe)
+
+Anz. Typ    Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                 Mitte
+                                                                                         Linker Arm                                                                                                                                  Rechter Arm
+
+                                                                                         Linkes                  Torso-                                                                                                              Rechtes
+                                                                                          Bein                    Mitte                                                                                                                Bein
+                                                                                                                 R�cken
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                Kopf                                                                  Interne Struktur                                                                                                                    W�rme-
+ Linker Arm                                                                                                                                                                                                                           skala
+                              Lebenserhaltung                 Rechter Arm                                  Kopf
+    Schulter                  Sensoren                                                   Linker Torso                                                                                                                                  �berhitzung
+    Oberarmaktivator          Cockpit                             Schulter
+    Unterarmaktivator                                             Oberarmaktivator                               Rechter Torso
+    Handaktivator             Sensoren                            Unterarmaktivator
+                              Lebenserhaltung                     Handaktivator          Linker      Torso-                         Rechter
+Linker Torso                                                                             Arm         Mitte                           Arm
+                           Torso Mitte                        Rechter Torso
+                                                                                            Linkes                             Rechtes
+                              Reaktor                                                        Bein                                Bein
+                              Reaktor
+                              Reaktor
+                              Gyroskop
+                              Gyroskop
+                              Gyroskop
+
+                              Gyroskop
+                              Reaktor
+                              Reaktor
+                              Reaktor
+
+                             Reaktortreffer                                                Hitzedaten                          W�rme-
+                           Gyroskoptreffer                                                                                     tauscher
+                           Sensorentreffer                                               Hitze-
+Rechtes Bein               Lebenserhaltung                    Rechtes Bein               level Auswirkungen
+                                                                                          30 Stilllegung
+   H�ftgelenk                              Schadenstransfer-     H�ftgelenk               28 Munitionsexplosion, Stoppzahl 8+
+   Oberschenkelaktivator                        diagramm         Oberschenkelaktivator    26 Stilllegung, Stoppzahl 10+
+   Unterschenkelaktivator                                        Unterschenkelaktivator   25 -5 Bewegungspunkte
+   Fu�aktivator                                                  Fu�aktivator             24 Waffen +4
+                                                                                          23 Munitionsexplosion, Stoppzahl 6+
+                                                                                          22 Stilllegung, Stoppzahl 8+
+                                                                                          20 -4 Bewegungspunkte
+                                                                                          19 Munitionsexplosion, Stoppzahl 4+
+                                                                                          18 Stilllegung, Stoppzahl 6+
+                                                                                          17 Waffen +3
+                                                                                          15 -3 Bewegungspunkte
+                                                                                          14 Stilllegung, Stoppzahl 4+
+                                                                                          13 Waffen +2
+                                                                                          10 -2 Bewegungspunkte
+
+                                                                                           8 Waffen +1
+                                                                                           5 -1 Bewegungspunkt
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+
+
+                                                                                                   Panzerung
+
+                                                                                         Linker Torso Kopf Rechter Torso
+
+                  `Mech Datenblatt
+
+`MechDaten                                     kriegerDaten
+
+Typ: _____________________________
+
+Bewegungspunkte:       Tonnage: ________       Sch�tzenwert: ___    Pilotenwert: ___
+                                                                                   Tot
+Gehen:    ____                                            Treffer:
+                                               Bewusstseinswurf:
+Rennen: ____
+
+Springen: ____
+
+Bewaffnung & Ausr�stung    (Hexe)
+
+Anz. Typ    Zone W�rme Sch Min N. M. W.                                                                          Torso-
+                                                                                                                 Mitte
+                                                                                         Linker Arm                                                                                                                                  Rechter Arm
+
+                                                                                         Linkes                  Torso-                                                                                                              Rechtes
+                                                                                          Bein                    Mitte                                                                                                                Bein
+                                                                                                                 R�cken
+
+                                                                                         Linker                                                                                                                                      Rechter
+                                                                                          Torso                                                                                                                                       Torso
+                                                                                         R�cken                                                                                                                                      R�cken
+
+   Bauteile                Kopf                                                                  Interne Struktur                                                                                                                    W�rme-
+ Linker Arm                                                                                                                                                                                                                           skala
+                              Lebenserhaltung                 Rechter Arm                                  Kopf
+    Schulter                  Sensoren                                                   Linker Torso                                                                                                                                  �berhitzung
+    Oberarmaktivator          Cockpit                             Schulter
+    Unterarmaktivator                                             Oberarmaktivator                               Rechter Torso
+    Handaktivator             Sensoren                            Unterarmaktivator
+                              Lebenserhaltung                     Handaktivator          Linker      Torso-                         Rechter
+Linker Torso                                                                             Arm         Mitte                           Arm
+                           Torso Mitte                        Rechter Torso
+                                                                                            Linkes                             Rechtes
+                              Reaktor                                                        Bein                                Bein
+                              Reaktor
+                              Reaktor
+                              Gyroskop
+                              Gyroskop
+                              Gyroskop
+
+                              Gyroskop
+                              Reaktor
+                              Reaktor
+                              Reaktor
+
+                             Reaktortreffer                                                Hitzedaten                          W�rme-
+                           Gyroskoptreffer                                                                                     tauscher
+                           Sensorentreffer                                               Hitze-
+Rechtes Bein               Lebenserhaltung                    Rechtes Bein               level Auswirkungen
+                                                                                          30 Stilllegung
+   H�ftgelenk                              Schadenstransfer-     H�ftgelenk               28 Munitionsexplosion, Stoppzahl 8+
+   Oberschenkelaktivator                        diagramm         Oberschenkelaktivator    26 Stilllegung, Stoppzahl 10+
+   Unterschenkelaktivator                                        Unterschenkelaktivator   25 -5 Bewegungspunkte
+   Fu�aktivator                                                  Fu�aktivator             24 Waffen +4
+                                                                                          23 Munitionsexplosion, Stoppzahl 6+
+                                                                                          22 Stilllegung, Stoppzahl 8+
+                                                                                          20 -4 Bewegungspunkte
+                                                                                          19 Munitionsexplosion, Stoppzahl 4+
+                                                                                          18 Stilllegung, Stoppzahl 6+
+                                                                                          17 Waffen +3
+                                                                                          15 -3 Bewegungspunkte
+                                                                                          14 Stilllegung, Stoppzahl 4+
+                                                                                          13 Waffen +2
+                                                                                          10 -2 Bewegungspunkte
+
+                                                                                           8 Waffen +1
+                                                                                           5 -1 Bewegungspunkt
+
+� 2010 The Topps Company, Inc. Classic Battletech, Battletech, `Mech und BattleMech sind Warenzeichen von The Topps Company, Inc. Alle Rechte vorbehalten. Catalyst Game Labs und das Catalyst Game Labs Logo sind Warenzeichen von
+              InMediaRes Production, LLC. Deutsche Version � 2011 Ulisses Spiele GmbH, Waldems, unter Lizenz von The Topps Company, Inc., USA. Alle Rechte vorbehalten. Darf zum pers�nlichen Gebrauch photokopiert werden.
+

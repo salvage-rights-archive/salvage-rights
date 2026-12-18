@@ -1,0 +1,104 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/daishilonewolf.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_daishilonewolf_zip_20261218.zip
+TITLE: daishilonewolf.zip (Old BattleTech custom design)
+
+ZIP archive with 3 entries:
+  mfuk_lonewolf.jpg (13434 bytes)
+  Dire Wolf (Daishi) Lone Wolf.hmp (1161 bytes)
+  Dire Wolf (Daishi) Lone Wolf.txt (3321 bytes)
+
+--- Preview: Dire Wolf (Daishi) Lone Wolf.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Dire Wolf (Daishi) Lone Wolf
+Tech:          Clan / 3050
+Config:        Biped OmniMech
+Rules:         Level 2, Standard design
+
+Mass:          100 tons
+Chassis:       Standard
+Power Plant:   300 XL Fusion
+Walking Speed: 32,4 km/h
+Maximum Speed: 54,0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  3 Medium Pulse Lasers
+  1 Gauss Rifle
+  1 LB 20-X AC
+  2 LRM 10s
+  1 SRM 4 (OS)
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+---------------------------------------------------------------------------
+==Overview:==
+Daishi-Konfiguration, die Phelan Kell in seinem Positionstest zum Clankrieger
+führte(siehe Blood of Kerensky-Trilogie).
+
+Quelle: MechForce UK Record Sheet Book #1.
+
+Umsetzung auf HMPro: Dave Hill.
+
+Anmerkungen:
+Design calls for O/S SRM6 ...overweight by .5 ton switched to O/S SRM4 to m
+correct weight .
+
+--------------------------------------------------------
+Type/Model:    Dire Wolf (Daishi) Lone Wolf
+Mass:          100 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  152 pts Standard              0     10,00
+Engine:        300 XL Fusion                10      9,50
+   Walking MP:   3
+   Running MP:   5
+   Jumping MP:   0
+Heat Sinks:     20 Double [40]              16     10,00
+ (Heat Sink Loc: 3 RA, 2 LT, 1 RT, 1 LL, 1 RL)
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:  304 pts Standard              0     19,00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             31         47      
+   Center Torso (Rear):                 14      
+   L/R Side Torso:           21      32/32      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  17      34/34      
+   L/R Leg:                  21      41/41      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 Medium Pulse Lasers    RA     12           3      6,00
+1 Gauss Rifle            LA      1   32     10     16,00
+  (Ammo Locations: 4 LA)
+1 LB 20-X AC             RT      6   15     12     15,00
+  (Ammo Locations: 3 LT)
+1 LRM 10                 RT      4   24      3      4,50
+  (Ammo Locations: 2 LT)
+1 LRM 10                 LT      4           1      2,50
+1 SRM 4 (OS)             HD      3           1      1,50
+--------------------------------------------------------
+TOTALS:                         27          77    100,00
+Crits & Tons Left:                           1       ,00
+
+Calculated Factors:
+Total Cost:        29.000.000 C-Bills
+Battle Value:      2.431
+Cost per BV:       11.929,25
+Weapon Value:      5.236 / 5.236 (Ratio = 2,15 / 2,15)
+Damage Factors:    SRDmg = 65;  MRDmg = 39;  LRDmg = 12
+BattleForce2:      MP: 3,  Armor/Structure: 8/6
+                   Damage PB/M/L: 9/7/3,  Overheat: 0
+                   Class: MA;  Point Value: 24
+                   Specials: omni
+
+

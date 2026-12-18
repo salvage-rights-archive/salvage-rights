@@ -1,0 +1,178 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Massacre.mtf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_massacre_mtf_20261218.mtf
+TITLE: Massacre.mtf (Jeremy L Thompson BattleTech)
+
+uuid:01a269a8-951c-76d2-a156-4170ba324641
+generator:MegaMek Suite 0.51.01.16 on 2026-12-12
+chassis:Massacre
+model:
+
+Config:Biped
+techbase:Inner Sphere
+era:3052
+source:TR:3050,TR:CI
+published:RSFP:Wave 2
+rules level:2
+role:Missile Boat
+
+quirk:imp_target_long
+quirk:ramshackle
+quirk:prototype
+
+mass:85
+engine:255 Fusion Engine
+structure:Clan Standard
+myomer:Standard
+
+heat sinks:10 IS Double
+walk mp:3
+jump mp:0
+
+armor:Standard(Inner Sphere)
+LA armor:28
+RA armor:28
+LT armor:27
+RT armor:27
+CT armor:41
+HD armor:9
+LL armor:36
+RL armor:36
+RTL armor:9
+RTR armor:9
+RTC armor:13
+
+Weapons:14
+LRM 15, Left Arm
+LRM 15, Right Arm
+LRM 15, Left Arm
+LRM 15, Right Arm
+Rocket Launcher 20, Left Torso
+Rocket Launcher 20, Right Torso
+Rocket Launcher 15, Left Torso
+Rocket Launcher 15, Left Torso
+Rocket Launcher 15, Right Torso
+Rocket Launcher 15, Right Torso
+Rocket Launcher 10, Left Torso
+Rocket Launcher 10, Left Torso
+Rocket Launcher 10, Right Torso
+Rocket Launcher 10, Right Torso
+
+Left Arm:
+Shoulder
+Upper Arm Actuator
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Arm:
+Shoulder
+Upper Arm Actuator
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+LRM 15
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Torso:
+RL20
+RL20
+RL20
+RL15
+RL15
+RL15 (R)
+RL15 (R)
+RL10
+RL10 (R)
+IS Ammo LRM-15
+IS Ammo LRM-15
+-Empty-
+
+Right Torso:
+RL20
+RL20
+RL20
+RL15
+RL15
+RL15 (R)
+RL15 (R)
+RL10
+RL10 (R)
+IS Ammo LRM-15
+IS Ammo LRM-15
+-Empty-
+
+Center Torso:
+Fusion Engine
+Fusion Engine
+Fusion Engine
+Gyro
+Gyro
+Gyro
+Gyro
+Fusion Engine
+Fusion Engine
+Fusion Engine
+-Empty-
+-Empty-
+
+Head:
+Life Support
+Sensors
+Cockpit
+-Empty-
+Sensors
+Life Support
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Left Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+Right Leg:
+Hip
+Upper Leg Actuator
+Lower Leg Actuator
+Foot Actuator
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+-Empty-
+
+overview:Part of an experimental program to refit salvaged clan frames with the cheapest Periphery tech possible, the Massacre takes the venerable Warhawk and converts it to a missile boat. The extended range PPCs were replaced with LRM-15s; however this left the design vulnerable at short range, as the mech also could not move as fast with its new 255 fusion engine. As a result, the designers added forward and rear facing rocket launchers to provide emergency close range defense if enemy units got in under the reach of the LRMs. Described as 'a Longbow but worse' and 'dezgra', it is rumored that Clan Goliath Scorpion seekers lost a Trial of Possession for the prototype due to the devastating effect of almost 100 rockets hitting the challenging ‘Mech at once. Despite this success, the design was largely considered a death trap by pilots.
+
+fluffdate:2026-02-28 17:47:08
+
+
+

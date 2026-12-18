@@ -1,0 +1,99 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/AlphaStrikeEpic-Sevon-SLDF.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_alphastrikeepic_sevon_sldf_pdf_20261218.pdf
+TITLE: AlphaStrikeEpic-Sevon-SLDF.pdf (Jeremy L Thompson BattleTech)
+
+Alpha Strike Epic
+
+                                            SLDF Event Packet
+
+       The SLDF forces represent the 16th Royal Brigade, 1st Regiment. There are separate PV limits
+for the BattleMech and conventional forces, and these limits may adjust during force creation.
+BattleMech PV Limit: 1400
+Conventional PV Limit: 300
+Special Abilities:
+
+    +1 bonus to Initiative rolls
+    Force the Initiative
+
+                                                                                                                          1
+
+
+                                Force Options
+
+Master Unit List:
+       Star League Royal Faction List
+
+Availability Table:
+       Light:
+               FLC-4N Falcon, FS9-A FS9-H Firestarter, LCT-1V Locust, STG-3R Stinger,
+               THE-N Thorn, WSP-1A Wasp
+       Medium:
+               GRF-1N Griffin, HOP-4C Hoplite, HBK-4G Hunchback, KTO-19 Kintaro,
+               PXH-1 Phoenix Hawk, SHD-2H Shadow Hawk, WVR-6R Wolverine
+       Heavy:
+               ARC-2R Archer, BL-6-KNT Black Knight, CPLT-C1 Catapult, CRD-3R Crusader,
+               GLD-2D Galahad, LNC25-01 Lancelot, GLT-3N Guillotine, ON1-K Orion,
+               OSR-2C Ostroc, WHM-6R Warhammer
+       Assault:
+               BNC-3E Banshee, HGN-732 Highlander, MSK-9H Mackie, STK-3F Stalker,
+               STC-2C Striker, PLG-1N PLG-3Z Pillager, THG-11E Thug, TDR-5S Thunderbolt,
+               VTR-9B Victor
+       Combat Vehicles:
+               AC Carrier, Alacorn Heavy Tank, Alacorn Heavy Tank Mk. VI, Burke Defense Tank,
+               LRM Carrier, LVT-4 Hovertank, Merkava Mk. VIII, SRM Carrier,
+               Tuhan Urban Combat Vehicle, T-12 Tiger Medium Tank,
+               Cobra Transport VTOL, Nightshade ECM VTOL
+
+                                                                                                                          2
+
+
+                                Force Building
+
+Command Lance:
+       4 BattleMechs, any chassis from the Master Unit List faction/era list up to 2581,
+       may be a mixed lance
+       Battalion commander is skill 2
+       Commander has an SPA up to cost 3 (no disruptive ones that break phase flow)
+       Command lance members are skill 3
+
+BattleMech Companies:
+       Each company must consist of "pure" lances of a single chassis, but a lance may mix variants.
+       For example, a light lance may contain both FS9-A and FS9-H Firestarters.
+       All BattleMech forces must follow the availability table. 1/4 of the units may be swapped to a
+       different variant from on the Master Unit List from up to 2581.
+       Company commander is skill 3
+       Company members are skill 4
+       Striker Company:
+               3 lances, light and medium mechs only, at least 1 light lance
+       Battle Company:
+               3 lances, medium and heavy mechs only, at least 1 medium lance
+       Heavy Company:
+               3 lances, heavy and assault mechs only, at least 1 heavy lance
+
+Armor Company:
+       All of the combat vehicles must come from the availability table but may be a different variant
+       2 ground vehicle lances, each lance has 2 pairs of matching ground vehicles
+       1 VTOL lance, 2 pairs of matching VTOLs
+       Company members are skill 4
+
+Infantry Company:
+       Units come from the Master Unit List faction/era list
+       1-2 mechanized platoons from the Master Unit List with movement type "w" or "t"
+       1-2 conventional platoons from the Master Unit List with movement type "f" or "j"
+       Minimum 3 platoons
+       Company members are skill 4
+
+                                                                                                                          3
+
+
+                                      Assets
+
+The SLDF has the following assets available:
+            1 Command Post (dropship)
+            1 Fire Control center (dropship)
+            1 Forward Controller center (dropship)
+            1 Mech repair station (can only repair armor, not structures or crits)
+            Off-map artillery and aerospace assets
+
+                                                                                                                          4

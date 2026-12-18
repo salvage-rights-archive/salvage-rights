@@ -1,0 +1,125 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Riever_FB-100D.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_riever_fb_100d_pdf_20261218.pdf
+TITLE: Riever_FB-100D.pdf (Jeremy L Thompson BattleTech)
+
+EXTERNAL STORES/BOMBS
+
+                           AEROSPACE FIGHTER RECORD SHEET
+
+                                                                             ARMOR DIAGRAM
+
+FIGHTER DATA                                                                 Standard Armor
+
+Type: Riever FB-100D "Raven"                                                        Nose Damage
+                                                                             Threshold (Total Armor)
+Thrust:                           Tonnage: 100
+                                                                                        9 ( 90 )
+Safe Thrust:               5      Tech Base: Mixed                                                                                                                  Key:
+                                                                                                                                                                    HE - High Explosive
+Maximum Thrust: 8                 Rules Level: Standard                                                                                                             LG - Laser Guided
+                                                                                                                                                                    C - Cluster
+Engine Type: 300 XL               Role:         Fire Support                                                                                                        RL - Rocket Launcher
+
+Weapons & Equipment Inventory                                                                                                                   Right Wing
+                                                                                                                                            Damage Threshold
+Standard Scale                             (1-6) (7-12) (13-20) (21-25)
+                                           SRV MRV LRV ERV                                                                                     (Total Armor)
+# Type                            Loc Ht                                                                                                           7 ( 62 )
+                                             0 ------
+1 TAG (C)                         NOS --    10 10 -- --                                                                                                                               Heat
+                                            --------                                                                                                                                 Scale
+1 AC/10 [DB,S]                    AFT 3     --------
+                                             3 ------                                                                                                                                                   Overflow
+5 Cargo (6 tons) [E]              FSLG --    3 ------
+
+1 Angel ECM Suite [E]             NOS --
+
+1 Laser AMS (C) [PB]              LWG 5
+
+1 Laser AMS (C) [PB]              RWG 5                                                                           Structural
+                                                                                                                  Integrity:
+
+                                                                                                                       10
+
+                                                                                  Left Wing
+                                                                             Damage Threshold
+
+                                                                                (Total Armor)
+                                                                                    7 ( 62 )
+
+Ammo: (AC/10) 10
+Fuel Points: 400
+Features Cargo (30 tons)
+Quirks: Internal Bomb Bay
+
+ BV: 1,215
+
+NOTES
+
+                                                                                                                                                       30 *
+
+                                                                                                                                                       29
+
+                                                                                         A                                                             28 *
+
+                                                                         Advanced F          B                    Aft Damage                           27
+
+                                                                         Movement                                 Threshold                            26 *
+
+                                                                         Compass E           C                    (Total Armor)                        25 *
+
+                                                                                         D                        5 ( 50 )                             24 *
+
+CRITICAL DAMAGE                                                              PILOT DATA                           HEAT DATA                            23 *
+
+                                                                                                                                                Heat Sinks: 22 *
+                                                                                                                   Heat                                21
+                                                                         Name:                                    Level*                           28
+Avionics            +1 +2 +5      Engine        24D                      Gunnery Skill:                                                                20 *
+FCS                 +2 +4 D       Landing Gear                 +5                            Piloting Skill:                     Effects
+
+                                                                                                                  30 Shutdown                          19 *
+
+                                                                             Hits Taken 1 2 3 4 5 6               28 Ammo Exp avoid on 8+              18 *
+
+Sensors             +1 +2 +5 Life Support                     +2             Consciousness # 3 5 7 10 11 Dead     27 Pilot damage, avoid on 9+         17 *
+
+                                                                             Modifier +1 +2 +3 +4 +5              26 Shutdown, avoid on 10+            16
+
+                                                                                                                  25 Random Movement,                  15 *
+
+                                                                                                                              avoid on 10+             14 *
+
+VELOCITY RECORD                                                                                                   24 +4 Modifier to Fire               13 *
+
+                                                                                                                  23 Ammo Exp avoid on 6+              12
+
+Turn #                        1   2        3        4              5     6   7           8      9             10  22 Shutdown, avoid on 8+             11
+
+Thrust                                                                                                            21 Pilot damage, avoid on 6+         10 *
+
+Velocity                                                                                                          20 Random Movement, avoid on 8+      9
+Effective Velocity
+Altitude                                                                                                          19 Ammo Exp avoid on 4+              8*
+
+                                                                                                                  18 Shutdown, avoid on 6+             7
+
+                                                                                                                  17 +3 Modifier to Fire 6
+
+Turn #                        11  12       13   14                15     16  17          18     19            20  15 Random Movement, avoid on 7+      5*
+
+Thrust                                                                                                            14 Shutdown, avoid on 4+ 4
+
+Velocity                                                                                                          13 +2 Modifier to Fire
+                                                                                                                                                                                           3
+Effective Velocity                                                                                                10 Random Movement, avoid on 6+
+
+Altitude                                                                                                          8 +1 Modifier to Fire                2
+
+                                                                                                                  5 Random Movement, avoid on 5+       1
+
+                                                                                                                                                       0
+
+� 2026 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

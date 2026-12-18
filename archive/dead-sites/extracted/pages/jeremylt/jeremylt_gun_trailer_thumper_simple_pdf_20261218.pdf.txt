@@ -1,0 +1,118 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Gun_Trailer_(Thumper,_Simple).pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_gun_trailer_thumper_simple_pdf_20261218.pdf
+TITLE: Gun_Trailer_(Thumper,_Simple).pdf (Jeremy L Thompson BattleTech)
+
+ARMOR DIAGRAM
+                                                                                                                                                                                      Standard Armor
+
+                                                                                                                                                                                       Front Armor
+                                                                                                                                                                                             ( 8 )
+
+                     WHEELED VEHICLE RECORD SHEET
+
+VEHICLE DATA                                                       CREW DATA
+
+Type: Gun Trailer (Thumper, Simple)                                Crew:
+                                                                   Gunnery Skill:
+Movement Points:                        Tonnage: 28                                                   Driving Skill:
+
+Cruising: 0                             Tech Base: Inner Sphere
+
+Flanking: 0                             Rules Level: Advanced
+
+Movement Type: Wheeled                  Role:  Missile Boat        Commander Hit +1 Driver Hit                                         +2
+
+Engine Type: 0 None                                                Modifier to all skill rolls        Modifier to Driving skill rolls                                                                                                           Right S ide Armor ( 10 )
+
+Weapons & Equipment Inventory                       (hexes)                                                                                            Le ft S ide Armor ( 10 )
+                                               Min Sht Med Lng
+Qty Type                  Loc Dmg               --------
+
+1 Trailer Hitch           FR [E]                                   CRITICAL DAMAGE
+
+1 Thumper                 RR 15[AE,S,F] -- 1 2 21                  Engine Hit
+                                                                   Sensor Hits
+                                                                   Motive System Hits                                              +1 +2 +3 D
+                                                                                                                                   +1 +2 +3
+                                                                                           Stabilizers
+                                                                                                                                   Right
+                                                                   Front                        Left
+
+                                                                   Rear
+
+Ammo: (Thumper) 120                                                                                                                                                                  Rear Armor
+  BV: 141                                                                                                                                                                                ( 12 )
+
+                 GROUND COMBAT VEHICLE HIT LOCATION                                                                                            MOTIVE SYSTEM DAMAGE TABLE
+
+                                               ATTACK DIRECTION                                                                    2D6 ROLL                                      EFFECT*
+                                                                                                                                       2-5                                       No Effect
+                     FRONT                                 REAR    SIDES                                                               6-7                                       Minor damage; +1 modifier to all Driving Skill Rolls
+                                                                                                                                       8-9                                       Moderate damage; -1 Cruising MP, +2 modifier to all
+2*                   Front (critical)          Rear (critical)     Side (critical)                                                                                               Driving Skill Rolls
+                                                                                                                                     10-11                                       Heavy damage; only half Cruising MP (round fractions up),
+3                       Front                              Rear          Side                                                                                                    +3 modifier to all Driving Skill Rolls
+                                                                                                                                       12                                        Major damage; no movement for the rest of the game
+4                       Front                              Rear          Side                                                                                                    Vehicle is immobile.
+
+5                    Right Side                Left Side           Front
+
+6                        Front                              Rear          Side
+
+7                        Front                              Rear          Side
+
+8                        Front                              Rear   Side (critical)*
+
+9                    Left Side                 Right Side          Rear
+
+10                      Turret                             Turret  Turret                                                          Attack Direction Modifier:                        Vehicle Type Modifier:
+
+11                      Turret                             Turret  Turret                                                          Hit from rear                                 +1  Tracked, Naval                                         +0
+
+12*                  Turret (critical)         Turret (critical)   Turret (critical)                                               Hit from the sides                            +2  Wheeled                                                +2
+
+                                                                                                                                                                                     Hovercraft, Hydrofoil                                  +3
+
+                                                                                                                                                                                     WiGE                                                   +4
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the vehicle. For each result of 2 or  *All movement and Driving Skill Roll penalties are cumulative. However, each Driving Skill Roll
+12 (or 8 for side attacks), apply damage normally to the armor in that section. The attacking player then automatically rolls      modifier can only be applied once. For example, if a roll of 6-7 is made for a vehicle, inflicting
+once on the Ground Combat Vehicle Critical Hits Table below (see Combat, p. 192, inTotal Warfare for more information).            a +1 modifier, that is the only time that particular +1 can be applied; a subsequent roll of 6-7
+A result of 12 on the Ground Combat Vehicles Hit Location Table may inflict critical hit against the turret; if the vehicle has    has no additional effect. This means the maximum Driving Skill Roll modifier that can be
+no turret, a 12 indicates the chance of a critical hit on the side corresponding to the attack direction.                          inflicted from the Motive System Damage Table is +6. If a unit's Cruising MP is reduced
+ The vehicle may suffer motive system damage even if its armor remains intact. Apply damage normally to the armor in               to 0, it cannot move for the rest of the game, but is not considered an immobile target. In
+that section, but the attacking player also rolls once on the Motive System Damage Table at right (see Combat, p. 192, in          addition, all motive system damage takes effect at the end of the phase in which the damage
+Total Warfare for more information).                                                                                               occurred. For example, if two units are attacking the same Combat Vehicle during the
+� Side hits strike the side as indicated by the attack direction. For example, if an attack hits the right side, all Side results  Weapon Attack Phase and the frst unit inflicts motive system damage and rolls a 12, the -4
+strike the right side armor. If the vehicle has no turret, a turret hit strikes the armor on the side attacked.                    immobile target modifier would not apply for the second unit. However, the -4 modifier would
+                                                                                                                                   take effect during the Physical Attack Phase. If a hover vehicle is rendered immobile while
+                                                                                                                                   over a Depth 1 or deeper water hex, it sinks and is destroyed.
+
+                                                                GROUND COMBAT VEHICLE CRITICALS TABLE
+
+                                                                                                LOCATION HIT
+
+                                               FRONT               SIDE                                                            REAR                                                     TURRET
+                                                                                                                                                                                         No Critical Hit
+                     2-5                       No Critical Hit     No Critical Hit                                                 No Critical Hit
+                                                                                                                                                                                            Stabilizer
+                     6                         Driver Hit          Cargo/Infantry Hit                                              Weapon Malfunction                                     Turret Jam
+                                                                                                                                                                                     Weapon Malfunction
+                     7                  Weapon Malfunction         Weapon Malfunction                                              Cargo/Infantry Hit                                     Turret Locks
+                                                                                                                                                                                     Weapon Destroyed
+                     8                         Stabilizer          Crew Stunned                                                    Stabilizer                                           Ammunition**
+                                                                                                                                                                                       Turret Blown Off
+                     9                         Sensors             Stabilizer                                                      Weapon Destroyed
+
+                     10                 Commander Hit              Weapon Destroyed                                                Engine Hit
+
+                     11                 Weapon Destroyed           Engine Hit                                                      Ammunition**
+
+                     12                        Crew Killed         Fuel Tank*                                                      Fuel Tank*
+
+                 *If Combat Vehicle has ICE engine only. If Combat Vehicle has a fusion engine, treat this result as Engine Hit.
+                 ** If Combat Vehicle carries no ammunition, treat this result as Weapon Destroyed.
+
+� 2026 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

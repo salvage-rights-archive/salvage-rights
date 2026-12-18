@@ -1,0 +1,21 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/mwdaindustrials.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_mwdaindustrials_zip_20261218.zip
+TITLE: mwdaindustrials.zip (Old BattleTech custom design)
+
+ZIP archive with 15 entries:
+  MiningMech.hmp (767 bytes)
+  Agromech Mk II MOD.hmp (799 bytes)
+  Agromech Mk II.hmp (772 bytes)
+  AgroMech MOD.hmp (748 bytes)
+  AgroMech MOD-B.hmp (795 bytes)
+  AgroMech.hmp (744 bytes)
+  ConstructionMech MOD.hmp (779 bytes)
+  ConstructionMech.hmp (752 bytes)
+  ForestryMech MOD.hmp (752 bytes)
+  ForestryMech V.hmp (748 bytes)
+  ForestryMech.hmp (727 bytes)
+  MiningMech MOD V.hmp (792 bytes)
+  MiningMech MOD.hmp (771 bytes)
+  MiningMech V.hmp (767 bytes)
+  MiningMech MOD.pdf (47365 bytes)

@@ -1,0 +1,390 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html">
+
+    <link rel="shortcut icon" href="_static/Icon.ico"><!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
+        <title>Star League Monthly Mech Design Contest - BattleTech</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=7db070a2" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --font-stack: sans-serif;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --font-family: sans-serif;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --font-family: sans-serif;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="index.html"><div class="brand">BattleTech</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky">
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="view-this-page">
+  <a class="muted-link" href="_sources/star-league.rst.txt" title="View this page">
+    <svg><use href="#svg-eye"></use></svg>
+    <span class="visually-hidden">View this page</span>
+  </a>
+</div>
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="star-league-monthly-mech-design-contest">
+<h1>Star League Monthly Mech Design Contest<a class="headerlink" href="#star-league-monthly-mech-design-contest" title="Link to this heading">¶</a></h1>
+<p>The Star League Discord server runs a monthly mech design contest.
+Here are my submissions.</p>
+<section id="july-2026-irrwicht-irw-1t">
+<h2>July 2026 - Irrwicht IRW-1T<a class="headerlink" href="#july-2026-irrwicht-irw-1t" title="Link to this heading">¶</a></h2>
+<p>The Federated Suns Ministry of Information, Intelligence, and Operations (MIIO) found themselves operating under strong resource constraints following reclaiming of New Avalon and the Dragon’s Tongue during Operation SOLAR FLARE. MIIO created task forces to investigate low cost approaches to deter aggression from the Federated Sun’s historical enemies. The Covert Operations Division proposed designing an inexpensive BattleMech which could be supplied to rebels in neighboring realms to help destabilize their traditional rivals. The design team started with a 55 ton chassis, allowing the Irrwicht to share common components with many prolific designs, such as the Griffin, Shadow Hawk, and Wolverine BattleMechs. From there, the team focused on designing a platform for pilots with minimal military training but reasonable experience piloting agricultural or industrial ‘Mechs. The resulting design proved highly popular in the Periphery, especially when paired with units with longer range capabilities, such as the Merlin. The initial production run used components from as many different manufacturers to demonstrate the ease of maintenance for this platform, with no two units in this production run containing identically matching components. The MIIO intended to use a shell company to collect licensing fees for the design to fund covert operations; however, the simplicity of the design proved easy to replicate and soon several Periphery manufacturers were creating unlicensed replicas.</p>
+<p>In its first deployment, the base design, the Irrwicht IRW-1T, proved successful in border raids against the Raven Alliance from pirate forces operating out of the Outworlds Wastes. The Draconis Combine also encountered the design during in border raids in short order. Unfortunately, the rugged design rapidly proliferated, and the Federated Suns soon found themselves fighting their own design, much to the disappointment of MIIO. As these raiders captured ‘Mechs equipped with clan technology, the various medium lasers on the Irrwicht often received field upgrades, resulting in a wide variance in range capabilities, complicating MIIO’s efforts to provide intelligence on the unit to border militia units.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> IRW-1T: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Irrwicht_IRW-1T.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Irrwicht_IRW-1T.mtf">MegaMekLab file</a></div>
+</div>
+</section>
+<section id="august-2026-juncus-js-93-and-gallinago-pa-l">
+<h2>August 2026 - Juncus JS-93 and Gallinago PA(L)<a class="headerlink" href="#august-2026-juncus-js-93-and-gallinago-pa-l" title="Link to this heading">¶</a></h2>
+<section id="juncus-js-93">
+<h3>Juncus JS-93<a class="headerlink" href="#juncus-js-93" title="Link to this heading">¶</a></h3>
+<p>The Outworlds Alliance historically has relied upon its superior aerospace pilots to protect their citizens from pirates and other external threats. However, the Alliance Military Corps remained concerned about the growing skill gap between their ground forces and those of neighboring realms or even some pirate bands. To this end, leadership commissioned the Juncus project - a fast, low observable VTOL platform designed to insert sharpshooters behind enemy lines to target commanders and specialists. Development of the Juncus proved to be fraught with problems, as the Outworlds Alliance does not have particularly many factories capable of producing military combat vehicles. Ultimately, the contract went to Kukk Transportation Industries, which was primarily known for their Sparrowhawk SPR-DH but proved to be up to the task of a limited production run of the Jancus.</p>
+<p>The Juncus saw limited deployment with the Alliance Military Corps. However, the Outworlds Alliance Intelligence service found the platform well suited to their needs, especially with the Infiltration Division. The platform’s low heat signature and mast mounted surveillance equipment made it ideal for stealthy insertions.</p>
+<p>Given the principal usage of the Juncus is by the Outworlds Alliance Intelligence service, details about its deployment history are difficult to come by. While government officials reported the platform was successful at suppressing pirate raids, this has not been independently confirmed. The bulk of sightings of the Juncus in Outworlds Alliance territory have been on Dante and Baliggora, fueling suspicion that the platform has primarily seen usage against ‘internal threats’.</p>
+</section>
+<section id="gallinago-pa-l">
+<h3>Gallinago PA(L)<a class="headerlink" href="#gallinago-pa-l" title="Link to this heading">¶</a></h3>
+<p>Equipped with advanced camouflage and surveillance equipment, the Gallinago suits are designed for monitoring and eliminating high value targets. The limited jump-jet capabilities on the suits was added when the Juncus VTOL was added to the Outworlds Alliance Intelligence inventory.</p>
+<p>When Outworlds Alliance Intelligence received two Tornado power armor suits, they were unsure if they should disassemble the suits for research or preserve them for special operations. Ultimately, OAI leadership decided to disassemble the suits to research and develop clones. While the the Gallinago suits have significantly reduced capabilities, they represent a significant advantage against their typical targets, ultimately proving the decision to disassemble the Tornado suits to be the right one for the OAI.</p>
+<p>Unconfirmed sightings of the Gallinago have been reported on Dante and Baliggora.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> JS-93: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Juncus_JS-93.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Juncus_JS-93.blk">MegaMekLab file</a></div>
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> Gallinago: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Gallinago_PA(L).pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Gallinago_PA(L).blk">MegaMekLab file</a></div>
+</div>
+</section>
+</section>
+<section id="september-2026-lightning-bug-ltn-gb16">
+<h2>September 2026 - Lightning Bug LTN-GB16<a class="headerlink" href="#september-2026-lightning-bug-ltn-gb16" title="Link to this heading">¶</a></h2>
+<p>During the Long Road program, United Outworlders Corporation saw an opportunity to try to replicate the success of Mountain Wolf BattleMechs and get Outworlds Alliance support in the development and deployment of a new BattleMech. Given the Outworlds Alliance Militia’s traditional preference for Aerospace Fighters, United Outworlders proposed the development of a ground-capable variant of the venerable LGN-G15 that had been a mainstay of OAM Aerospace Arm.</p>
+<p>The design team was tasked with maintaining the basic airframe and capabilities of the LTN-GB16 Lightning while modifying the unit to have ground capabilities. Due to some fortunate corporate espionage, United Outworlders Corporation acquired a pair of Federated Suns prototype improved jump jets. The greater weight of these components, combined with the bulky transition gear, made it challenging for the engineers to fit all of the requested equipment. The team found themselves prohibited from decreasing armament and were forced to decrease the engine size and remove heat sinks. The resulting LAM had relatively slow ground speed and 2 of the medium lasers were replaced with small lasers to provide improved anti-infantry protection. Ultimately, these compromises left the LTN-GB16 inadequate in all of its roles.</p>
+<p>During testing, 2 lances of LTN-GB16 prototypes faced a flight of Lightning ASFs and a lance of Locust BattleMechs. Despite their numerical advantage, the Lightning Bugs were soundly defeated in all test scenarios. These defeats at the hands of not only fellow ASF pilots but also ground forces they traditionally looked down upon lead to a strong negative review of the program by all 8 test pilots, sealing the fate of the program.</p>
+<p>The non-standard components and experimental gear would have required extensive maintenance support, which lead to an additional negative review from OAM’s logistics division. The program was cancelled, with the unit deemed to be under-gunned, under-sunk, carrying too small of an engine, and too difficult to maintain.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> LTN-GB16: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Lightning_Bug_LTN-GB16.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Lightning_Bug_LTN-GB16.mtf">MegaMekLab file</a></div>
+</div>
+</section>
+<section id="october-2026-atlas-as7-c3">
+<h2>October 2026 - Atlas AS7-C3<a class="headerlink" href="#october-2026-atlas-as7-c3" title="Link to this heading">¶</a></h2>
+<blockquote>
+<div><p>“What do you mean ‘nuke them’?!?” Jance pressed the heels of their hands into their eyes. “Please tell me you are kidding. Do you know how heavy and expensive equipment to launch a Davy Crockett is?”</p>
+<p>The Chairman chewed on the end of his cigar. “I don’t care; rip out whatever you need, just make sure it can launch a Davy and won’t die until it does. We have 10 million to spend on this.”</p>
+<p>As he was walking out the door, the Chairman said over his shoulder, “Oh, and make it jump. Parliament’ll grumble less about the price if they can see it flying through the air.”</p>
+<p>Jance sighed. This was going to be a painfully long month.</p>
+</div></blockquote>
+<p>Born from a crash requirement to make a nuclear capable Atlas, the Atlas AS7-C3 can be thought of as a ‘budget’ Atlas C 3. The entire weapons loadout of the Atlas AS7-D was sacrificed to fit the Arrow IV launcher.  An extra ton of armor and a 10 ton cape was added to improve survivability, as well as machine guns and anti-infantry pods. In the sole concession to sanity that the design team was able to convince planetary leadership to follow, a command console was added and both the pilot and commander had to agree to launch the Davy Crockett.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> AS7-C3: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Atlas_AS7-C3.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Atlas_AS7-C3.mtf">MegaMekLab file</a></div>
+</div>
+</section>
+<section id="november-2026-bo-tat-bh-123k">
+<h2>November 2026 - Bo Tat BH-123K<a class="headerlink" href="#november-2026-bo-tat-bh-123k" title="Link to this heading">¶</a></h2>
+<blockquote>
+<div><p>Jance was starting to get really sick of being the ‘genius’ for the Chairman’s absurd schemes.</p>
+<p>The booster was needed to keep the bloody VTOL survivable, but it guzzled so much petrol that the ammunition for the anti-missile systems was uncomfortably low.
+But the only other nob to adjust was the armor, and going under 2 tons would not be comfortable for the troopers inside.</p>
+<p>If it wasn’t for the Traiq troopers inside, Jance’d have just fumbled this one in the hopes of getting a break from this stream of stupid ‘special projects’.
+Maybe with enough beer they could be bribed to fly over the Chairman’s house while accidentally sweeping out Tariq turds…</p>
+</div></blockquote>
+<p>The Bo Tat was designed in the Outworlds Alliance to provide planetary airlift for Tariq mounted infantry.
+Standard airlift options generally proved to be preferable to the limited range and protection of the Bo Tat, so wide production was not adopted in the Outworlds Alliance.
+However, the Branth Irregulars in the Free Worlds League purchased several of these VTOL to allow them to deploy fresh Branth from midair into battle.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> BH-123K: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Bo_Tat_BH-123K.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Bo_Tat_BT-123K.blk">MegaMekLab file</a></div>
+</div>
+</section>
+<section id="december-2026-massacre">
+<h2>December 2026 - Massacre<a class="headerlink" href="#december-2026-massacre" title="Link to this heading">¶</a></h2>
+<blockquote>
+<div><p>This had to be the one.
+This design surely had to be so awful that Jance could finally stop being ‘Mech Design Engineering Lead’, a totally pointless and time consuming role that the Chairman had created…. on top of their already full plate.</p>
+<p>Fast, cheap rebuild of a captured Warhawk?
+Easy, LRM-15s are basically the same weight and shape as ER PPCs.
+Jance just had to make room in the torso for the ammo, but that was easy because the Chairman was too cheap to budget a replacement clan-spec XL engine, so the replacement Longbow engine left plenty of room in the frame.
+Speed-tape a few rocket launchers on the torso to cover close range threats and surely it will be something the Chairman hates… right?!?</p>
+</div></blockquote>
+<p>Part of an experimental program to refit salvaged clan frames with the cheapest Periphery tech possible, the Massacre takes the venerable Warhawk and converts it to a missile boat.
+The extended range PPCs were replaced with LRM-15s; however this left the design vulnerable at short range, as the mech also could not move as fast with its new 255 fusion engine.
+As a result, the designers added forward and rear facing rocket launchers to provide emergency close range defense if enemy units got in under the reach of the LRMs.</p>
+<p>Described as ‘a Longbow but worse’ and ‘dezgra’, it is rumored that Clan Goliath Scorpion seekers lost a Trial of Possession for the prototype due to the devastating effect of almost 100 rockets hitting the challenging ‘Mech at once.
+Despite this success, the design was largely considered a death trap by pilots.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> Massacre: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Massacre.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Massacre.mtf">MegaMekLab file</a></div>
+</div>
+</section>
+<section id="christmas-bonus-cooper-cp-1">
+<h2>Christmas Bonus - Cooper CP-1<a class="headerlink" href="#christmas-bonus-cooper-cp-1" title="Link to this heading">¶</a></h2>
+<blockquote>
+<div><p>Ugh, this request came in at the same time as the Massacre prototype was finished, so Jance was stuck on another rebuild of a clan mech.
+This one would <em>almost</em> be good if there was budget for double heat sinks.</p>
+</div></blockquote>
+<p>Designed as a Periphery clone of the Clan Snow Raven Starhawk, which was in turn a clone of the popular Hellbringer, the Cooper is remarkably over-armored and has far too few heat sinks.
+The Outworlds Alliance designers could not afford an XL engine, which drove many of the design decisions which ultimately lead to this design being abandoned in favor of more capable and supported designs.</p>
+<div class="line-block">
+<div class="line"><i class="fa-fw fa-solid fa-robot"></i> CP-1: <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Cooper_CP-1.pdf">PDF</a>, <a class="reference external" href="https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/mekfiles/Cooper_CP-1.mtf">MegaMekLab file</a></div>
+</div>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          
+          
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026, Jeremy L Thompson
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Star League Monthly Mech Design Contest</a><ul>
+<li><a class="reference internal" href="#july-2026-irrwicht-irw-1t">July 2026 - Irrwicht IRW-1T</a></li>
+<li><a class="reference internal" href="#august-2026-juncus-js-93-and-gallinago-pa-l">August 2026 - Juncus JS-93 and Gallinago PA(L)</a><ul>
+<li><a class="reference internal" href="#juncus-js-93">Juncus JS-93</a></li>
+<li><a class="reference internal" href="#gallinago-pa-l">Gallinago PA(L)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#september-2026-lightning-bug-ltn-gb16">September 2026 - Lightning Bug LTN-GB16</a></li>
+<li><a class="reference internal" href="#october-2026-atlas-as7-c3">October 2026 - Atlas AS7-C3</a></li>
+<li><a class="reference internal" href="#november-2026-bo-tat-bh-123k">November 2026 - Bo Tat BH-123K</a></li>
+<li><a class="reference internal" href="#december-2026-massacre">December 2026 - Massacre</a></li>
+<li><a class="reference internal" href="#christmas-bonus-cooper-cp-1">Christmas Bonus - Cooper CP-1</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="_static/documentation_options.js?v=5929fcd5"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    <script defer="defer" src="https://kit.fontawesome.com/4cef94740e.js"></script>
+    </body>
+</html>

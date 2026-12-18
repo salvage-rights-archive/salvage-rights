@@ -1,0 +1,124 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/collinyukinov.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_collinyukinov_zip_20261218.zip
+TITLE: collinyukinov.zip (Old BattleTech custom design)
+
+ZIP archive with 3 entries:
+  collinyukinov/Collin Yukinov.pdf (89659 bytes)
+  collinyukinov/Cougar Collin Yukinov.hmp (2901 bytes)
+  collinyukinov/Cougar Collin Yukinov.txt (4899 bytes)
+
+--- Preview: collinyukinov/Cougar Collin Yukinov.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Cougar Collin Yukinov
+Tech:          Mixed Tech  /  3132
+Config:        Biped OmniMech
+Rules:         Level 3, Standard design
+
+Mass:          35 tons
+Chassis:       Prototype Serial  Composite (C)
+Power Plant:   175 JF XL Fusion (C)
+Walking Speed: 54.0 km/h
+Maximum Speed: 86.4 km/h
+Jump Jets:     5 Prototype Improved Series 1 Improved Jump Jets
+Jump Capacity: 150 meters
+Armor Type:    Compound JF Ferro-Fibrous 
+Armament:      
+  2 Magna Firestar ER PPCs (IS)
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  JF Integrated
+Targeting & Tracking System:  Series JFVIII KITT
+
+---------------------------------------------------------------------------
+==Overview:==
+The original Cougar saw its birth by Clan Jade Falcon following the disastr
+Trial of Refusal against Clan Wolf that devastated both of their Toumans
+(military forces). A light mech, it was designed to be slower than normal, 
+pack the punch of a medium design. 
+
+As the Cougar was created off of the stock chassis of another mech- The Pum
+it is relatively easy to customize. As such, when a chassis was selected to
+build a prototype design fielding the most advanced weaponry coming from th
+Jade Falcon Clan's scientist caste, the Cougar was a prime candidate. 
+
+Almost a one of a kind design , this Cougar was in the process of field tes
+on the world of Pandora when it was raided by the Wolf's Dragoons mercenari
+they managed to capture the 'Mech and lift off planet with their prize inta
+
+
+Since that time this Cougar has been wreaking havoc for multiple factions,
+where its current pilot has sold his services.
+
+
+==Notable 'Mechs & MechWarriors:==
+Collin Yukinov is well aware that he is a descendent of a line of mechwarri
+that both in and out of the Wolf's Dragoons has become synonymous with
+superlative leadership capabilities adn preternatural field skills. The fir
+to rise to prominence was Kelly Yukinov, who served as second-in-command to
+Jamie Wolf himself for nearly two decades. His son Joshua Yukinov-named to
+honor Jamie's long-dead brother-earned his own fame as he exttricated the
+surviving members of the Dragoons from the horror of Outreach during the
+darkest days of the Word of Blake Jihad. 
+
+All this has not gone to his head, nor have the Yukinov's ever been accused
+nepotism and Collin has earned his stripes at every step. His dedication to
+the Dragoons and his own mastery of light Battlemech combat assured that wh
+the mercenaries secured the prototype Cougar, it was entrusted to him for
+their own field testing in the hopes of eventually replicating the technolo
+
+
+Because of the deadliness of the design and an insult at the Jade Falcons,
+Collin has named the machine "Raptor".
+
+--------------------------------------------------------
+Type/Model:    Cougar Collin Yukinov
+Mass:          35 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  58 pts Composite (C)          0      2.00
+Engine:        175 XL Fusion                10      3.50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   5
+Heat Sinks:     10 Double (C) [20]           6       .00
+ (Heat Sink Loc: 1 LA, 1 RA, 1 RT)
+Gyro:                                        4      2.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA    R: Sh+UA             12       .00
+Armor Factor:  106 (C)                       7      5.50
+ (Armor Crit Loc: 3 RT, 2 LL, 2 RL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             11         14      
+   Center Torso (Rear):                  6      
+   L/R Side Torso:            8      12/12      
+   L/R Side Torso (Rear):              4/4      
+   L/R Arm:                   6      11/11      
+   L/R Leg:                   8      12/12      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC (IS)            RA     15           3      7.00
+1 ER PPC (IS)            LA     15           3      7.00
+5 Improved Jump Jets:                       10      5.00
+ (Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+--------------------------------------------------------
+TOTALS:                         30          60     35.00
+Crits & Tons Left:                          18       .00
+
+Calculated Factors:
+Total Cost:        6'612'187 C-Bills
+Battle Value:      1'022
+Cost per BV:       6'469.85
+Weapon Value:      490 / 490 (Ratio = .48 / .48)
+Damage Factors:    SRDmg = 13;  MRDmg = 10;  LRDmg = 6
+BattleForce2:      MP: 5J,  Armor/Structure: 3/2
+                   Damage PB/M/L: 2/1/1,  Overheat: 1
+                   Class: ML;  Point Value: 10
+                   Specials: omni
+
+

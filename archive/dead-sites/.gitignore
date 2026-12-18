@@ -73,3 +73,10 @@ pages/francisco_duarte/*
 !pages/francisco_duarte/*.html
 pages/oldbattletech/*.zip
 pages/oldbattletech/*.pdf
+
+# Pass 11 custom content sources (2026-12-18): raw binaries stay local; HTML and MegaMek text files tracked.
+pages/jeremylt/*.pdf
+pages/scottsgameroom/*.pdf
+pages/builtforwar/*.pdf
+pages/aanhet/*.zip
+pages/aanhet/*.xls

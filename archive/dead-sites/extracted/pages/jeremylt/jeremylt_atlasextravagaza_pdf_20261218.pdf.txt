@@ -1,0 +1,148 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/AtlasExtravagaza.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_atlasextravagaza_pdf_20261218.pdf
+TITLE: AtlasExtravagaza.pdf (Jeremy L Thompson BattleTech)
+
+Atlas Extravagaza
+
+Delta Aimag and Defiance Industries invite you to Steiner Stadium to
+witness an exhibition displaying the combat capabilities of modern
+Atlas assault platforms. Various new and legacy platforms will be
+demonstrated, and sales representatives will be available during and
+after the event to select and finance the best options for your
+forces. With each Atlas unit purchased, spectators will get a free
+use of the Aggressive Audience Participation system, where you can
+remotely control weapons in the area. Additionally, authorized
+representatives of military and militia forces may request specific
+weapons platforms be tested against various Atlas models in the area
+to demonstrate their capabilities.
+
+Scenario Rules
+
+Participants select one Tier 1 Atlas variant to start with. This unit
+starts at any full hex touching the wall of the area. After
+destroying an enemy unit or having your unit destroyed, participants
+may select a new Atlas from a higher tier.
+Enhanced networked targeting software is in use in Steiner Stadium.
+Apply a -2 modifier to all Target Numbers for physical and weapon
+attacks.
+
+
+Crowd controlled weapons systems may make attacks on player units at
+any point.
+After destroying an enemy unit or having your unit destroyed,
+participants may select 1 physical prize mini to take home. All prize
+minis will be distributed by the end of the scenario.
+
+Optional Rules
+
+Card initiative, fire for effect, Stackpoling, the GM is bribable for
+one time effects (I like gummy candies and soda!)
+
+Atlas Variants
+
+Tier 1
+
+AS7-A, 0/1 Pilot (LRM10, AC/5, SRM 6, Med Las)
+AS7-C, 2/1 Pilot (Gauss, LRM 20, ER Lg Las, Med Pulse Las, AMS)
+AS7-D, 1/1 Pilot (LRM 20, AC/20, SRM 6, Med Las)
+AS7-K, 2/1 Pilot (Gauss, LRM 20, ER Lg Las, Med Pulse Las, AMS)
+AS7-S, 1/1 Pilot (LRM 20, AC/20, SRM 6, Med Las, Streak SRM 2)
+
+Tier 2
+
+AS7-D-H, 2/1 Pilot (LRM 20, ER Lg Las, LB 10-x, SRM 6, Med Pulse Las)
+AS7-D-HT, 2/1 Pilot (LRM 20, ER Lg Las, AC/20, SRM 6, Med Pulse Las)
+AS7-D-H2, 2/2 Pilot (Gauss, ER PPC, LRM 20, SRM 6, Med Pulse Las)
+AS7-DK-H, 3/1 Pilot (ER Lg Las, LRM 20, ER Med Las, Rotary AC/5, SRM 6)
+
+Tier 3
+
+Atlas C, 2/2 Pilot (LRM 20, Ultra AC/20, Streak SRM 6, Med Las)
+Atlas C 2, 3/2 Pilot (ER Lg Las, ER PPC, LB 20-X, Streak SRM 6, Med Pulse Las)
+
+
+Atlas C 3, 3/1 Pilot (ER Lg Las, Gauss, Arrow IV)
+
+Tier 4
+
+AS7-D2, 3/2 Pilot (HAG/30, Streak LRM 20, Med X-Pulse Las, Streak SRM 6, Target Comp)
+
+AS7-D3, 2/3 Pilot (Streak LRM 20, Rotary AC/2, Med X-Pulse Las, Streak SRM 6, Shield, Rad HS Sys)
+
+Bounties
+
+The following bounties have been issued. Players may select 1
+physical prize mini for each bounty claimed once each participant has
+received at least 1 kill prize (killer or kill-e). Additionally,
+players select one `Buff' for each bounty claimed. Note - prize
+distribution may be adjusted to ensure that every participant
+receives a few minis to take home. No `I get to take them all' here!
+
+Fisticuffs - Complete a physical attack (earn 1x per striking limb,
+e.g. left arm, right leg, etc)
+
+Naptime - Knock a pilot unconscious (earn any number of times)
+
+Ranger - Score a weapon hit at each range bracket in the same weapons
+phase (earn 1x)
+
+Headshot - Complete an attack to the head (earn any number of times)
+
+Atlas Budged - Kill an Atlas from a higher Tier. Your pilot must take
+1 point of damage from the literary pun before claiming a `Buff'.
+
+I Can Do This All Day - Take over 100 damage in a single phase and
+survive (earn any number of times)
+
+Is It Hot In Here - Suffer an ammo explosion (earn any number of
+times)
+
+Buffs
+
+Players may select 1 `Buff' each time a bounty is claimed. You can
+only select each `Buff' once until you have used every `Buff".
+
+
+Artillery Strike - Select a hex in your front weapon attack arc
+within 10 hexes of you at the start of the weapon attack phase. The
+targeted hex will receive a Long Tom artillery strike. 20 damage is
+applied in 5 point clusters to all units in the target hex, and 10
+damage is applied in 5 point clusters to all units in hexes adjacent
+to the target hex.
+
+Fire Bomb - Select a hex in your front weapon attack arc within 10
+hexes of you at the start of the weapon attack phase. Immediately
+apply 20 heat to all units in the target hex and 10 heat to all units
+in adjacent hexes.
+
+Ballistic Triple Shot - Receive a -2 modifier to all ballistic weapon
+attacks for this weapon attack phase. Also, receive a +4 to all
+cluster hit rolls.
+
+Energy Triple Shot - Receive a -2 modifier to all energy weapon
+attacks for this weapon attack phase.
+
+Homing Missile - Receive a -2 modifier to all missile weapon attacks
+for this weapon attack phase. Also, receive a +4 to all cluster hit
+rolls.
+
+Invisibility - Remove your unit from the map during the movement
+phase and secretly record your movement and final hex. Replace your
+unit on the map immediately before making your weapon attacks.
+
+Super Speed - Double all of your MPs for the current movement phase.
+
+Super Strength - Triple your physical attack damage for the current
+physical attack phase.
+
+Stumble - At the end of the movement phase, select a target unit.
+This unit moves 1D6 hexes in a random direction. Reduce the number of
+hexes moved if the final hex contains a barrier, such as a wall or
+enemy unit.
+
+Tornado - Every unit is randomly displaced per the instructions for
+Stumble.
+
+Bad Tech - Apply a critical hit to any component in any unit in any
+non-head location during any phase.

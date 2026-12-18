@@ -1,0 +1,170 @@
+SOURCE: http://builtforwar.blogspot.com/2020/06/
+LIVE FETCH: 20261218 UTC
+FILE: pages/builtforwar/builtforwar_06_1af3ee_index_20261218.html
+TITLE: Built for War: 06
+
+Tuesday, June 16, 2020
+Layout Design: A Retrospective
+Clearing out a bunch of old files, and I thought it would be interesting to show how the layout ideas evolved. There are some steps missing, but it's got all the major changes.
+Not pretty.
+We looked at mimicking the 3145 format:
+But it wastes a ton of page space, and we wanted to be a bit more distinct.
+So I whipped up this side-and-top bar layout (top two in the picture, compared to two official TRO layouts):
+And that was good enough for us to get the first preview out the door.
+But it still wasn't great.
+We dabbled in madness with unit type icons in the sidebar and factional banners along the top.
+The unit icons we quickly discarded, but people were quite enthusiastic about the banner, to the extent that I tried making the sidebar itself a banner. It was pretty popular and we were working with this one for a while:
+Eventually I nixed it because we couldn't get the banners for all the
+factions and we didn't want to have them be inconsistent. And also,
+their "fair use" status was particularly uncertain, since they were from
+the HBS BT. I still have a soft spot for that one though.
+In moving on, debate raged over the plain three-column layout vs the top-and-bottom section layout (I don't have a picture of the two-column ones, sadly):
+Finally, we settled on two sections of three columns.
+The bars were intended to change with each faction, but the purple metal look was never great and it would add a lot of unecessary layout hassle, so we moved to a more neutral look:
+And finally, replaced the slapdash textured bar with a cleaner, more vibrant hand-drawn one:
+And that's where we're at now. Not half bad, I think.
+Posted by
+J DeBoe
+at
+1:42 AM
+1 comment:
+Email This BlogThis! Share to X Share to Facebook Share to Pinterest
+Wednesday, June 10, 2020
+New Sketches!
+Hot off the press, sketches for five new mechs (or...is it four mechs and a proto?) just came in! Check 'em out:
+Posted by
+J DeBoe
+at
+2:51 AM
+1 comment:
+Email This BlogThis! Share to X Share to Facebook Share to Pinterest
+Newer Posts
+Older Posts
+Home
+Subscribe to:
+Posts (Atom)
+Contact
+Feedback, questions, praise?
+Talk to us!
+Preview TRO Download
+Get it here
+Contribute
+Your contribution will go directly to paying for art.
+We're immensely grateful for your support.
+If you have any questions about contributing, email me.
+What is Built for War?
+Built for War is a collaborative fan TRO for the Battletech universe that features new units with new art, stats, and writing.
+The TRO will cover units produced by the nations of the Inner Sphere and Periphery to fight in the renewed conflicts of the 32nd century. New mechs are the primary focus, though they'll be accompanied by tanks, battle armor, and more. Bleeding-edge technical advancements and ancient technologies revived in desperation will meet in battle.
+For more info, read this post.
+Meet the Team
+Josh DeBoe: Head Developer
+I got started on Mechwarrior 2 back in 1995, and was interested in Battletech forever after. I didn't really get into the tabletop game until 2008, when I ran across a thread on Battletech and was drawn in. What really hooked me was the ability to design and build your own units and use them on the table alongside the official stuff. After years of designing mechs and helping others make their own, I decided to start work on a fan TRO to bring our designs to life. I've also been running a campaign set in 3145 since 2014, in which agents of SAFE try to protect the reformed FWL from exterior plots.
+Chris Hart: Assistant Developer
+I've been playing Battletech in one form or another since 1998, whether computer games or tabletop. I've run a number of tabletop campaigns in the Battletech setting, most often set in an alternate history - experience that will help with setting things up for this TRO. My biggest ran from 2005 to 2012, with two days of gaming a week. Started in 3049, with nine players taking the role invading Clans and spheroid Houses, and ran until the end of our AU version of the Jihad that left the Inner Sphere almost unrecognizable. My current game follows the players and their mercenary company, Wallen's Vanguards, as they adventure around the Inner Sphere in the 3100's and face an oncoming attack from the resurgent Republic of the Sphere.
+Doug Buchanan: Assistant Developer
+Unlike Josh and Chris, I was only introduced to BattleTech in 2011. I was hooked after playing an introductory MegaMek game. Then I was introduced to Solaris SkunkWerks and my productivity has never quite recovered. I've since played in or run several MegaMek and AToW campaigns, and introduced a few people to tabletop BattleTech. I got involved in this project as one of the big custom unit nuts in our little community and to promote my obsessive love of light mechs.
+Archive
+▼
+2020
+(6)
+►
+July
+(2)
+▼
+June
+(2)
+Layout Design: A Retrospective
+New Sketches!
+►
+May
+(1)
+►
+April
+(1)
+►
+2019
+(2)
+►
+April
+(1)
+►
+February
+(1)
+►
+2018
+(6)
+►
+August
+(1)
+►
+April
+(3)
+►
+March
+(1)
+►
+February
+(1)
+►
+2017
+(13)
+►
+December
+(1)
+►
+November
+(1)
+►
+October
+(1)
+►
+September
+(1)
+►
+July
+(1)
+►
+June
+(1)
+►
+May
+(1)
+►
+April
+(1)
+►
+March
+(1)
+►
+February
+(2)
+►
+January
+(2)
+►
+2016
+(13)
+►
+December
+(1)
+►
+November
+(2)
+►
+October
+(2)
+►
+September
+(2)
+►
+August
+(1)
+►
+July
+(1)
+►
+April
+(4)
+|
+|
+Awesome Inc. theme. Powered by Blogger .

@@ -1,0 +1,246 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/ryokenii.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_ryokenii_zip_20261218.zip
+TITLE: ryokenii.zip (Old BattleTech custom design)
+
+ZIP archive with 7 entries:
+  Ryoken II.txt (2857 bytes)
+  Ryoken II 2.hmp (862 bytes)
+  Ryoken II 2.txt (2830 bytes)
+  Ryoken II Tassa.hmp (908 bytes)
+  Ryoken II Tassa.txt (3116 bytes)
+  Ryoken II.gif (17718 bytes)
+  Ryoken II.hmp (862 bytes)
+
+--- Preview: Ryoken II.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ryoken II 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          75 tons
+Chassis:       Endo Steel
+Power Plant:   375 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  2 LRM 15s
+  4 LB 2-X ACs
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Ryoken II 
+Mass:          75 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  114 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 1 HD, 2 CT, 2 LL, 2 RL)
+Engine:        375 XL Fusion                10     19,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  216 pts Standard              0     13,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             23         32      
+   Center Torso (Rear):                 11      
+   L/R Side Torso:           16      22/22      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  12      22/22      
+   L/R Leg:                  16      30/30      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 15                 RT      5   16      4      5,50
+  (Ammo Locations: 1 LT, 1 RT)
+2 LB 2-X ACs             RT      2   90      8     12,00
+  (Ammo Locations: 1 LT, 1 RT)
+1 LRM 15                 LT      5           2      3,50
+2 LB 2-X ACs             LT      2           6     10,00
+--------------------------------------------------------
+TOTALS:                         14          62     75,00
+Crits & Tons Left:                          16       ,00
+
+Calculated Factors:
+Total Cost:        18.840.500 C-Bills
+Battle Value:      1.607
+Cost per BV:       11.724,02
+Weapon Value:      1.835 / 1.835 (Ratio = 1,14 / 1,14)
+Damage Factors:    SRDmg = 23;  MRDmg = 20;  LRDmg = 13
+BattleForce2:      MP: 5,  Armor/Structure: 5/4
+                   Damage PB/M/L: 3/2/2,  Overheat: 0
+                   Class: MH;  Point Value: 16
+                   Specials: if
+
+
+
+--- Preview: Ryoken II 2.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ryoken II 2 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          75 tons
+Chassis:       Endo Steel
+Power Plant:   375 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Standard
+Armament:      
+  2 LRM 15s
+  2 Ultra AC/10s
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Ryoken II 2 
+Mass:          75 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  114 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 1 HD, 2 CT, 2 LL, 2 RL)
+Engine:        375 XL Fusion                10     19,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  184 pts Standard              0     11,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             23         28      
+   Center Torso (Rear):                  9      
+   L/R Side Torso:           16      19/19      
+   L/R Side Torso (Rear):              6/6      
+   L/R Arm:                  12      19/19      
+   L/R Leg:                  16      25/25      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LRM 15                 RT      5   16      4      5,50
+  (Ammo Locations: 1 LT, 1 RT)
+1 Ultra AC/10            RT      3   40      8     14,00
+  (Ammo Locations: 2 LT, 2 RT)
+1 LRM 15                 LT      5           2      3,50
+1 Ultra AC/10            LT      3           4     10,00
+--------------------------------------------------------
+TOTALS:                         22          60     75,00
+Crits & Tons Left:                          18       ,00
+
+Calculated Factors:
+Total Cost:        18.952.500 C-Bills
+Battle Value:      1.842
+Cost per BV:       10.289,09
+Weapon Value:      2.328 / 2.328 (Ratio = 1,26 / 1,26)
+Damage Factors:    SRDmg = 40;  MRDmg = 29;  LRDmg = 14
+BattleForce2:      MP: 5,  Armor/Structure: 5/4
+                   Damage PB/M/L: 6/4/4,  Overheat: 0
+                   Class: MH;  Point Value: 18
+
+
+
+--- Preview: Ryoken II Tassa.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Ryoken II Tassa 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          75 tons
+Chassis:       Endo Steel
+Power Plant:   375 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 km/h
+Jump Jets:     5 Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  2 Streak SRM 6s
+  2 ER PPCs
+  2 ER Medium Lasers
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+
+--------------------------------------------------------
+Type/Model:    Ryoken II Tassa 
+Mass:          75 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  114 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 1 LA, 1 RA, 2 LT, 2 RT, 1 CT)
+Engine:        375 XL Fusion                10     19,50
+   Walking MP:   5
+   Running MP:   8
+   Jumping MP:   5
+Heat Sinks:     15 Double [30]               0      5,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:  231 pts Ferro-Fibrous         7     12,50
+ (Armor Crit Loc: 1 HD, 2 LA, 2 RA, 1 LT, 1 RT)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             23         34      
+   Center Torso (Rear):                 12      
+   L/R Side Torso:           16      24/24      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  12      24/24      
+   L/R Leg:                  16      32/32      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Streak SRM 6           RT      4   30      4      5,00
+  (Ammo Locations: 1 LT, 1 RT)
+1 ER PPC                 RT     15           2      6,00
+1 ER Medium Laser        RT      5           1      1,00
+1 Streak SRM 6        

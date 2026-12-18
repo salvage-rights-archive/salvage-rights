@@ -1,0 +1,132 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/tamaraduke.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_tamaraduke_zip_20261218.zip
+TITLE: tamaraduke.zip (Old BattleTech custom design)
+
+ZIP archive with 3 entries:
+  Wolfhound Tamara Duke.txt (5040 bytes)
+  Tamara Duke.pdf (136778 bytes)
+  Wolfhound Tamara Duke.hmp (2930 bytes)
+
+--- Preview: Wolfhound Tamara Duke.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Wolfhound Tamara Duke
+Tech:          Inner Sphere / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          35 tons
+Chassis:       Arc-Royal KH/ Endo Steel
+Power Plant:   210 GM Fusion
+Walking Speed: 64,8 km/h
+Maximum Speed: 97,2 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Durallex Medium Standard
+Armament:      
+  1 Cyclops XII ER Large Laser
+  3 Martell Medium Lasers
+Manufacturer:  Eire Mechs
+  Location:    Arc-Royal
+Communications System:  O/P COM-22/H47
+Targeting & Tracking System:  Digital Scanlok 347
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+WICHTIG: KEIN offizielles Design!
+
+
+
+
+==Capabilities:==
+A signature light 'Mech of the Lyran state, the Wolfhound debuted during the
+Fourth Succession War as a counter to the Draconis Combine's Panther. It is
+fast, efficient, and rugged for its size, and it is built as a walking laser
+battery for long-distance, long-duration combat. Highly efficient heat sinks
+keep the Wolfhound mobile and effective even during heavy action, all but
+assuring its battlefield superiority.
+
+==Notable 'Mechs & MechWarriors:==
+Name: Tamara Duke
+
+Faction: Stormhammers 
+Regiment: Lyran Rangers
+Mech: Wolfhound 
+DOB: 12/18/3109
+Hair: Red
+Eyes: Black
+
+Tamara Duke is one of the few Lyran Rangers who are fanatically loyal to Jasek
+Kelswa-Steiner - regardless of his politics. To her, the decision to return
+Skye to Lyran authority isn't treason, but rather a natural reaction to the
+ultimate failure of the Republic. This root of Duke's fanatic devotion,
+however, likely has less to do with politics than an intense, almost obsessive
+personal attraction for the Landgrave himself. Indeed, it appears that she'll
+do almost anything to capture Kelswa-Steiner's attention and praise -
+including selling out any of her fellow Rangers who speak ill of him. This
+behavior has all but isolated Duke from her comrades in arms, to the point
+where she operates virtually without support on the battlefield. Rather than
+complain, however, Duke appears to see this as a chance to demonstrate her
+combat skills, and she often "showboats" for the benefit of the Stormhammers
+leader.
+Tamara Duke's Wolfhound actually served with the famous Kell Hounds mercenary
+unit through the Clan invasion of 3050 and every major conflict since. Over an
+uncounted number of missions, the 'Mech was shot apart many times, only to be
+rebuilt on each occasion with a different configuration - a testament to the
+survivability of the design. After the Jihad, many Kell Hounds migrated to the
+Republic, and took their 'Mechs with them, including this model, which Duke
+has nicknamed "Eisenfaust" (Iron Fist) in reference to the Lyran standard.
+
+--------------------------------------------------------
+Type/Model:    Wolfhound Tamara Duke
+Mass:          35 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  58 pts Endo Steel            14      2,00
+ (Endo Steel Loc: 1 HD, 2 LA, 2 RA, 2 LT, 2 RT, 1 CT, 2 LL, 2 RL)
+Engine:        210 Fusion                    6      9,00
+   Walking MP:   6
+   Running MP:   9
+   Jumping MP:   0
+Heat Sinks:     12 Double [24]              12      2,00
+ (Heat Sink Loc: 2 LT, 2 RT)
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA     15       ,00
+Armor Factor:  119 pts Standard              0      7,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             11         16      
+   Center Torso (Rear):                  6      
+   L/R Side Torso:            8      11/11      
+   L/R Side Torso (Rear):              5/5      
+   L/R Arm:                   6      12/12      
+   L/R Leg:                   8      16/16      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER Large Laser         RA     12           2      5,00
+1 Medium Laser           RT      3           1      1,00
+1 Medium Laser           LT      3           1      1,00
+1 Medium Laser           CT      3           1      1,00
+--------------------------------------------------------
+TOTALS:                         21          61     34,50
+Crits & Tons Left:                          17       ,50
+
+Calculated Factors:
+Total Cost:        3.160.080 C-Bills
+Battle Value:      920
+Cost per BV:       3.434,87
+Weapon Value:      847 / 847 (Ratio = ,92 / ,92)
+Damage Factors:    SRDmg = 19;  MRDmg = 8;  LRDmg = 2
+BattleForce2:      MP: 6,  Armor/Structure: 3/3
+                   Damage PB/M/L: 3/2/1,  Overheat: 0
+                   Class: ML;  Point Value: 9
+
+

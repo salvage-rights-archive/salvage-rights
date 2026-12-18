@@ -1,0 +1,137 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Lightning_Bug_LTN-GB16.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_lightning_bug_ltn_gb16_pdf_20261218.pdf
+TITLE: Lightning_Bug_LTN-GB16.pdf (Jeremy L Thompson BattleTech)
+
+ARMOR DIAGRAM
+                                                                                                                                Standard Armor
+
+                                                                                                                                              He ad ( 9 )
+
+                                                                                                                               Le ft Tors o                Right Tors o
+                                                                                                                                      ( 9 )                 ( 9 )
+
+                BIMODAL LAND-AIR 'MECH RECORD SHEET
+
+'MECH DATA                                                                 WARRIOR DATA
+
+Type: Lightning Bug LTN-GB16                                               Name:
+
+Tonnage: 50                             Tech Base: Inner Sphere            BattleMech
+                                                                           Gunnery Skill:
+Engine Type: 150 Fusion                 Rules Level: Experimental          Aerospace       Piloting Skill:
+                                                                           Gunnery Skill:  Piloting Skill:
+Movement Points:
+
+BattleMech               AirMech        Fighter
+
+Walking: 3 Walking: -- Cruising: -- Safe Thrust: 5
+
+Running: 5 Running: -- Flanking: -- Max Thrust: 8                               Hits Taken 1 2 3 4 5 6
+                                                                           Consciousness # 3 5 7 10 11 Dead
+Jumping: 5
+
+Weapons & Equipment Inventory            (hexes)
+                                        Min Sht Med Lng
+# Type            Loc Ht Dmg             --3 6 9                                                                 Le ft Arm                    Ce nte r                   Right Arm
+                                                                                                                   ( 7 )                       Tors o                        ( 7 )
+1 AC/20           RT 7 20 [DB,S]                                                                                                               ( 12 )
+                                                                                                               Le ft                                                           Rig ht
+1 Medium Laser    RA 3 5 [DE]           --3 6 9                                                                Le g                           Ce nte r                          Le g
+                                                                                                               ( 10 )                         Tors o                           ( 10 )
+1 Medium Laser    LA 3 5 [DE]           --3 6 9                                                                                                 ( 3 )
+
+1 Small Laser     RA 1 3 [DE]           --1 2 3
+
+1 Small Laser     LA 1 3 [DE]           --1 2 3
+
+                                                                                                        A   B        Le ft                                           Rig ht
+                                                                                                                                                                 Tors o Re ar
+ Ammo: (AC/20) 5                                                           Advanced F                          Tors o Re ar
+ Quirks: Non-Standard Parts, Prototype                                     Movement                                                                                   ( 2 )
+                                                                            Compass                                  ( 2 )
+  BV: 846
+                                                                                               E            C
+ CRITICAL TABLE                                                                                                          INTERNAL STRUCTURE DIAGRAM
+                                                                                                        D
+        Left Arm                                                                                                               Standard Structure                               Heat
+                                                                                                                                                                                Scale
+       1. Shoulder                              Head                                                                                   He ad               Right Tors o ( 12 )
+       2. Upper Arm Actuator                                                                                   Le ft Tors o ( 12 )                                              Overflow
+       3. Lower Arm Actuator                   1. Life Support
+                                               2. Sensors                          Right Arm                                                                                    30 *
+1-3 4. Hand Actuator                           3. Cockpit
+                                               4. Avionics                        1. Shoulder                                                                                   29
+       5. Medium Laser                         5. Sensors                         2. Upper Arm Actuator
+       6. Small Laser                          6. Life Support                    3. Lower Arm Actuator                                                                         28 *
+
+       1. Roll Again                            Center Torso               1-3 4. Hand Actuator                Le ft                                       Rig ht               27
+       2. Roll Again
+       3. Roll Again                           1. Fusion Engine                   5. Medium Laser              Arm                                               Arm            26 *
+                                               2. Fusion Engine                   6. Small Laser
+4-6 4. Roll Again                                                                                              ( 8 ) ( 8 ) 25 *
+                                        1-3 4. Gyro 3. Fusion Engine              1. Roll Again
+       5. Roll Again                                                              2. Roll Again                                              Ce nte r                           24 *
+       6. Roll Again                           5. Gyro                            3. Roll Again                                              Tors o
+                                               6. Gyro                                                                                        ( 16 )                            23 *
+        Left Torso                                                         4-6 4. Roll Again
+                                               1. Gyro                                                                 Le ft                                                    22 *
+       1. Landing Gear                         2. Fusion Engine                   5. Roll Again                        Le g                                Right 21
+       2. Avionics                             3. Fusion Engine                   6. Roll Again                        ( 12 )                              Le g
+       3. Heat Sink                                                                                                                                                             20 *
+                                        4-6 4. Fusion Engine                       Right Torso                                                             ( 12 )
+1-3 4. Heat Sink
+                                               5. Landing Gear                    1. Landing Gear                                                                               19 *
+       5. Heat Sink                            6. Prototype Imp. Jump Jet         2. Avionics
+       6. Heat Sink                                                               3. AC/20                                                                                      18 *
+                                                Avionics Hits
+       1. Heat Sink                               Engine Hits              1-3 4. AC/20                                                                                         17 *
+       2. Ammo (AC/20) 5                            Gyro Hits
+       3. Roll Again                             Sensor Hits                      5. AC/20                     HEAT DATA                                                        16
+                                                                                  6. AC/20
+4-6 4. Roll Again                              Landing Gear                                                    Heat                                        Heat Sinks:          15 *
+                                                Life Support                      1. AC/20
+       5. Roll Again                                                              2. AC/20                     Level*          Effects                     (AirMech +3) 11 14 *
+       6. Roll Again                               Structural Integrity           3. AC/20
+                                                                                                               30 Shutdown
+                                                                           4-6 4. AC/20
+                                                                                                               28 Ammo Exp, avoid on 8+                                         13 *
+                                                                                  5. AC/20
+                                                                                  6. AC/20                     26 Shutdown, avoid on 10+                                        12
+
+                                                                                                               25 -5 Movement Points
+
+                                                                                                                       /Rand. Movement 10+                                      11
+
+                                                                                                               24 +4 Modifier to Fire                                           10 *
+
+                                                                                                               23 Ammo Exp, avoid on 6+
+
+                                                                                                               22 Shutdown, avoid on 8+ 20 -4 Movement Points 9
+
+                                                                                                                       /Rand. Movement 8+                                       8*
+
+                                                                                                               19 Ammo Exp, avoid on 4+                                         7
+
+                                                                                                               18 Shutdown, avoid on 6+
+
+  Left Leg                                                                   Right Leg                         17 +3 Modifier to Fire                                           6
+
+1. Hip                                                                     1. Hip                              15 -3 Movement Points                                            5*
+2. Upper Leg Actuator                                                      2. Upper Leg Actuator
+3. Lower Leg Actuator                                                      3. Lower Leg Actuator                       /Rand. Movement 7+
+4. Foot Actuator                                                           4. Foot Actuator
+5. Prototype Imp. Jump Jet                                                 5. Prototype Imp. Jump Jet          14 Shutdown, avoid on 4+ 13 +2 Modifier to Fire 4
+6. Prototype Imp. Jump Jet                                                 6. Prototype Imp. Jump Jet
+                                                                                                               10 -2 Movement Points                                            3
+
+                                                                                                                       /Rand. Movement 6+                                       2
+
+                                        Damage Transfer                                                        8 +1 Modifier to Fire
+                                             Diagram
+                                                                                                               5 -1 Movement Points                                             1
+
+                                                                                                                       /Rand. Movement 5+                                       0
+
+� 2026 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

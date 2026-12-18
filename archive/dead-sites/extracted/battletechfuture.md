@@ -5242,3 +5242,677 @@ Kingdom of Thespira becomes dominant “balancing” political force on the plan
 Destruction of the United Republics, separation into multiple smaller, independent states.
 Planetary resources partially exhausted, exo-planetary exploitation required to maintain industrial base.
 
+## CAZ-series Cazador (IS) - Battletech Homebrew Rules
+
+- Local file: `pages/battletechfuture/battletechfuture_caz_series_cazador_index_20261218.html`
+- Source: https://battletechfuture.com/battletech-homebrew-rules/caz-series-cazador-is/
+- Live fetch: 20261218 UTC
+
+Skip to content
+News and Releases
+Meme By Amaris
+Painted Minis
+Fiction
+Video Releases
+Videos by the Prof
+The Sixth World
+Intros to Battletech
+Alternate History Submissions
+Product Review
+Challenges and Events
+Corporate Warfare Event
+Police Event 2024
+Timelines
+Resurgence Era
+Davion Triumphant
+History and Timeline
+Dramatis Personae
+Battletech Vengeance
+Conflict Zone Wolf Empire and Tamar Hinterlands
+Conflict Zone Wolf Empire Dramatis Personae
+War of the Reaches: Conflict Zone
+Conflict Zone War for Terra Again
+Dramatis Personae War for Terra Again
+Vengeance Dramatis Personae
+Factions of Battletech Vengeance
+King to Pawn system
+Ruleset
+Settings
+GI Joe X Battletech Super Crossover
+GI Joe X Battletech Rules
+GI Joe in Battletech
+Cobra in battletech
+Allies of Joes and Cobra
+Worst Setting in History
+SL ComNet
+Resources
+Site Info
+About
+Contact
+Privacy
+Battletech Into The Future
+Battletech Fandom, for the fans, by the fans
+Recent releases
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+CAZ-series Cazador (IS)
+Home
+Battletech Homebrew Rules
+by professorheyteen
+flanaganrandr@battletechfuture.com
+15 May 2024
+0
+3 yrs
+CAZ-series Cazador Medium mech
+The CAZ-series Cazador is a copy made of the famous Rifleman mech by House Davion during the Reunification War , using parts of the famous Wolverine battlemech to help ease the R&D costs involved. The design was ultimately hamstrung and killed by the death of the factory, but what ultimately killed the design was the difficulty with the design’s target tracking computer the “Federated Coffman Vent-Rib” with it’s construction being more costly then the then in production “Garret DJ2” used in the rifleman, thanks to the Coffman having a “predictive Variable lead” feature.
+CAZ-1L Cazador
+Record sheet
+Cazador Caz-1L
+Base Tech Level: Introductory (IS) Level
+Weight: 50 tons
+BV: 1,215
+Cost: 3,583,000 C-bills
+Role: Sniper
+Movement: 4/6/4
+Engine: 200 Fusion
+Heat Sinks: 16
+Cockpit: Standard Cockpit
+Gyro: Standard Gyro
+Internal: 83
+Armor: 168/169 (Standard) Internal Armor
+—————————————- Head 3 9 Center Torso 16 24 Center Torso (rear) 7 Right Torso 12 19 Right Torso (rear) 5 Left Torso 12 19 Left Torso (rear) 5 Right Arm 8 16 Left Arm 8 16 Right Leg 12 24 Left Leg 12 24
+Weapons Loc Heat ———————————
+Medium Laser LT 3
+Medium Laser RT 3
+Large Laser LA 8
+Large Laser RA 8
+Medium Laser CT 3
+Quirks —— Searchlight Ubiquitous (Clans) Anti-Aircraft Targeting Ubiquitous (Inner Sphere) Improved Communications
+XXXG-01H Heavyarms Gundam
+by professorheyteen
+6 December 2026
+0
+3 mins 2 weeks
+ZGMF-1017 GINN (Gundamtech)
+by professorheyteen
+3 December 2026
+0
+2 mins 2 weeks
+Gundamtech: Rules Prototype 1
+by professorheyteen
+2 December 2026
+14 mins 2 weeks
+Catalog: The Ostsol
+by professorheyteen
+2 November 2026
+1 min 2 mths
+Catalog: The Crusader
+by professorheyteen
+15 September 2026
+1 min 3 mths
+Catalog: The Dragon
+by professorheyteen
+8 September 2026
+1 min 3 mths
+Catalog: The Victor
+by professorheyteen
+7 September 2026
+1 min 3 mths
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+Proudly powered by WordPress |
+Theme: Color NewsMagazine WordPress Theme by Postmagthemes
+
+## ZGMF-1017 GINN (Gundamtech) - Battletech Into The Future
+
+- Local file: `pages/battletechfuture/battletechfuture_zgmf_1017_ginn_index_20261218.html`
+- Source: https://battletechfuture.com/2026/12/03/zgmf-1017-ginn-gundamtech/
+- Live fetch: 20261218 UTC
+
+Skip to content
+News and Releases
+Meme By Amaris
+Painted Minis
+Fiction
+Video Releases
+Videos by the Prof
+The Sixth World
+Intros to Battletech
+Alternate History Submissions
+Product Review
+Challenges and Events
+Corporate Warfare Event
+Police Event 2024
+Timelines
+Resurgence Era
+Davion Triumphant
+History and Timeline
+Dramatis Personae
+Battletech Vengeance
+Conflict Zone Wolf Empire and Tamar Hinterlands
+Conflict Zone Wolf Empire Dramatis Personae
+War of the Reaches: Conflict Zone
+Conflict Zone War for Terra Again
+Dramatis Personae War for Terra Again
+Vengeance Dramatis Personae
+Factions of Battletech Vengeance
+King to Pawn system
+Ruleset
+Settings
+GI Joe X Battletech Super Crossover
+GI Joe X Battletech Rules
+GI Joe in Battletech
+Cobra in battletech
+Allies of Joes and Cobra
+Worst Setting in History
+SL ComNet
+Resources
+Site Info
+About
+Contact
+Privacy
+Battletech Into The Future
+Battletech Fandom, for the fans, by the fans
+Recent releases
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+ZGMF-1017 GINN (Gundamtech)
+Home
+2026
+December
+3
+by professorheyteen
+flanaganrandr@battletechfuture.com
+3 December 2026
+0
+2 mins 2 weeks
+Gundamtech background:
+ZAFT’s first mass production Mobile Suit was the ZGMF-1017 GINN , which was based off the original OZ-00MS Tallgeese. However, it was also based on George Glenn’s, the first Coordinator, construction and repair suits which were used during his trip to Jupiter.
+Compared to other first generation Mobile Suits, the GINN is remarkably mobile thanks to its paired Vernier Thrusters, inherited from the OZ-00MS. While not incredibly powerful, the GINN could outmanoeuvre the OZ-05MS Leo and MS-05B Zaku while being able to carry similar ordinance.
+One of the major issue with the GINN was the necessity for the pilot to be both extremely physically fit and hyperaware, which limited it to use by Coordinators. This was not a problem for ZAFT, but it meant that the various GINN which were captured could not effectively be used by the Principality of Zeon, OZ or the Earth Alliance forces.
+This particular GINN is a representation of Captain Jaime Wolf’s equipment during the prelude to the Battle of Loum, where ZAFT retaliated against Blue Cosmos’s terrorist attack on one of the PLANT colony. Gilbert Wolf requested his suit be armed with some heavy anti-ship weaponry as he expected to engage an OZ mercenary division with early Space Leos. With this loadout, he destroyed two Mobile Suit Carriers before taking out 4 Space Leos. He would later be the leader of Wolf’s Dragoons, an elite mercenary force within the Earth Sphere.
+Post navigation
+Previous post
+Next post
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Website
+Save my name, email, and website in this browser for the next time I comment.
+Type in the text displayed above
+Δ
+XXXG-01H Heavyarms Gundam
+by professorheyteen
+6 December 2026
+3 mins 1 week
+ZGMF-1017 GINN (Gundamtech)
+by professorheyteen
+3 December 2026
+2 mins 2 weeks
+Gundamtech: Rules Prototype 1
+by professorheyteen
+2 December 2026
+14 mins 2 weeks
+Catalog: The Ostsol
+by professorheyteen
+2 November 2026
+1 min 1 mth
+Catalog: The Crusader
+by professorheyteen
+15 September 2026
+1 min 3 mths
+Catalog: The Dragon
+by professorheyteen
+8 September 2026
+1 min 3 mths
+Catalog: The Victor
+by professorheyteen
+7 September 2026
+1 min 3 mths
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+Proudly powered by WordPress |
+Theme: Color NewsMagazine WordPress Theme by Postmagthemes
+
+## Gundamtech: Rules Prototype 1 - Battletech Into The Future
+
+- Local file: `pages/battletechfuture/battletechfuture_gundamtech_rules_prototype_1_index_20261218.html`
+- Source: https://battletechfuture.com/2026/12/02/gundamtech-rules-prototype-1/
+- Live fetch: 20261218 UTC
+
+Skip to content
+News and Releases
+Meme By Amaris
+Painted Minis
+Fiction
+Video Releases
+Videos by the Prof
+The Sixth World
+Intros to Battletech
+Alternate History Submissions
+Product Review
+Challenges and Events
+Corporate Warfare Event
+Police Event 2024
+Timelines
+Resurgence Era
+Davion Triumphant
+History and Timeline
+Dramatis Personae
+Battletech Vengeance
+Conflict Zone Wolf Empire and Tamar Hinterlands
+Conflict Zone Wolf Empire Dramatis Personae
+War of the Reaches: Conflict Zone
+Conflict Zone War for Terra Again
+Dramatis Personae War for Terra Again
+Vengeance Dramatis Personae
+Factions of Battletech Vengeance
+King to Pawn system
+Ruleset
+Settings
+GI Joe X Battletech Super Crossover
+GI Joe X Battletech Rules
+GI Joe in Battletech
+Cobra in battletech
+Allies of Joes and Cobra
+Worst Setting in History
+SL ComNet
+Resources
+Site Info
+About
+Contact
+Privacy
+Battletech Into The Future
+Battletech Fandom, for the fans, by the fans
+Recent releases
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+6 December 2026
+3 mins
+XXXG-01H Heavyarms Gundam
+Gundamtech: Rules Prototype 1
+Home
+2026
+December
+2
+by professorheyteen
+flanaganrandr@battletechfuture.com
+2 December 2026
+0
+14 mins 2 weeks
+Gundamtech Rules
+How To Play
+Turn Sequence
+Initiative Phase
+Movement Phase
+Melee Attack Phase
+Ranged Attack Phase
+Heat Phase
+Clean-up Phase
+Initiative Phase
+Each player rolls 2D6, adding modifiers based on the situation on the field.
+If you lost the initiative the previous round, add 1 to your roll. This modifier can add up to +3 if you lose multiple Initiatives in a row.
+For every unit without Communication Equipment or destroyed Communication equipment, apply a -1 to your Initiative roll.
+Units with the Command trait grant a +1 to your roll, up to a maximum of +3.
+If you control a unit with the Zero System equipment, you get a +2 to your Initiative roll.
+The winner of the Initiative moves last during the Movement phase, allowing them to have a better understanding of the positions on the battlefield.
+Mobile Dolls
+All Mobile Dolls in a single network count as a single activation.
+Movement Phase
+Ground Movement
+Each Mobile Suit declares their movement in order, based on the result of the Initiative. Mobile Suits can Walk or Run, with the running speed being 50% higher than the Walking speed.
+1 Movement point allows you to move forward 1 hex.
+Changing facing in a hex costs 1 Movement point.
+Crossing difficult terrain (debris, light woods) costs 1 extra movement point.
+Crossing dangerous terrain (deep woods) costs 2 extra movement point.
+Entering or exiting Water costs 1 extra movement point.
+Changing elevations, up or down, costs 1 extra movement point.
+You can cross any hex occupied by a friendly unit with no penalty, but you cannot stop in a hex that is already occupied.
+You cannot cross any hex occupied by an enemy unit.
+Pilots with the Menace ability prevents you from moving past them easily (See special rules).
+Space Movement
+In Space, movement is the same, going in initiative order. However, a Mobile Suit can only spend its Walking MP while in space to move. After you are done moving, note the number of forward hexes you moved.
+In the next turn, you keep moving in the same direction for the noted number of hexes. You can use MP to slow down your movement or use extra MP to move forward extra hexes.
+If you end up moving faster than your Mobile Suit Structural Integrity (SI), you must make a Piloting Skill Roll. If you fail the check, you lose control of the Mobile Suit (Out of Control).
+Using Boost
+All Mobile Suits have access to Boost equipment, allowing them to do rapid movement outside the ordinary movement of walking or running. Boost can be used at any time during the Movement Phase.
+Whenever a point of Boost is used, it generates 1 point of Heat during the Heat Phase.
+You can use 1 Boost MP to move forward one hex.
+You can use 1 Boost MP to change your facing to any other facing.
+You can use 1 Boost MP to move laterally, keeping the same facing.
+You can use 1 Boost MP to move up two elevations.
+You can use 1 Boost MP to move down any number of elevations, without a Piloting Skill Roll.
+Boost MPs can be used to reduce your movement while in space.
+Melee Attack Phase
+All Mobile Suits can perform melee attacks based on what equipment they have available.
+All attacks are resolved simultaneously, except for pilots with the Newtype trait. Once the attacks are resolved, if any Mobile Suit or unit is destroyed, remove it for play and it can’t perform additional actions this turn. Newtypes attacks resolve before all other attacks.
+Melee Attack Roll
+Attacker Piloting – Defender Evasion + Attacker Movement + Defender Movement + Other Modifier
+Attacker Movement
+Attacker Walked: +2
+Attacker Ran: +1
+Attacker is moving less or equal to their Walk speed in space: +2
+Attacker is moving faster than their Walk speed in space: +1
+Attacker is moving faster than their Run speed in space: +0
+Defender Movement
+Immobile: -2 (An immobile target is a target that cannot move)
+Stationary: -1 (A stationary target is one that can move but did not)
+Moved 1-2 hexes: +0
+Moved 3-4 hexes: +1
+Moved 5-6 hexes: +2
+Moved 7-8 hexes: +3
+Moved 9-10 hexes: +4
+Moved 11-12 hexes: +5
+Moved 13+ hexes: +6
+Using a Shield
+Many Mobile Suits have a Shield, which they can use to deflect attacks. Once per attack, you can make a Shield check, where you need to roll higher than the shield’s Defense rating. For every hit deflected, mark a box next to the shield. Once the shield no longer have tick boxes, it can no longer be used.
+Ranged Attack Phase
+All Mobile Suits can perform ranged attacks based on what equipment they have available.
+All attacks are resolved simultaneously, except for pilots with the Newtype trait. Once the attacks are resolved, if any Mobile Suit or unit is destroyed, remove it for play and it can’t perform additional actions this turn. Newtypes attacks resolve before all other attacks.
+Ranged Attack Roll
+Attacker Gunnery – Defender Evasion + Attacker Movement + Defender Movement + Other Modifier + Range
+Gunnery
+Green: 5
+Rookie: 4
+Regular: 3
+Veteran: 2
+Elite: 1
+Ace: 0
+Newtype: Add -1
+Panoramic Cockpit: Add -1
+Range
+Point-blank: -1
+Short range: +0
+Medium range: +2
+Long range: +4
+Extreme range: +6
+Mobile Dolls always calculate their range modifiers from the nearest Mobile Doll or Mobile Doll Command Unit to the target.
+Evasion
+Rookie: -2
+Green: -1
+Regular: +0
+Veteran: +1
+Elite: +2
+Ace: +3
+Newtype: Add +1
+Panoramic Cockpit: Add +1
+Attacker Movement
+Stationnary: -1
+Walk: +1
+Run: +2
+Boost: Add +1
+Target Movement
+Immobile: -2 (Immobile is a target that CANNOT move, not that DIDN’T move)
+Stationnary: -1 (Stationnary is a target that CAN move, but didn’t)
+1-2: 0
+3-4: +1
+5-6: +2
+7-8: +3
+9-10: +4
+11-12: +5
+13+: +6
+Other Modifiers
+Concealment
+Light +1
+Heavy +2
+Cover
+Low: +1, prevent hits to legs
+High: +2, on hit, roll 2D6. On 8+, damage is ignored
+Elevation
+Target is at lower elevation: -1
+Target is on higher elevation: +1
+Equipment
+ECM: Add +1
+Mobile Suit Stealth system: Add +1
+Sizes
+Size 1 (infantry): +2
+Size 2 (Vehicle / Protosuits): +1
+Size 3 (Mobile Suits): +0
+Size 4 (Mobile Armor): -1
+Size 5 (Small ship): -2
+Size 6 (Large ship): -3
+Weapon Modifiers
+Weapon has the Innacurate trait: +2
+Weapon has the Accurate trait: -1
+Applying Damage (Both melee and ranged)
+Damage is applied to a target hit location rolled on the Hit Location table, removing armor ponts first before reaching Internal Structure. If a location no longer has any internal structure left, it is considered destroyed.
+A Mobile Suit with a destroyed Center Torso, non-functional Engine or Fission Dampener or destroyed cockpit can no longer take further actions in the turn. If a unit is destroyed during the Melee phase, it can still take Melee actions but will not be able to participate in the Ranged Attack phase.
+BAR
+BAR, or Barrier Armor Rating, determines how effective the armor on a particular unit to prevent penetrating hits. If a hit location takes more damage than its BAR in a single turn, there is the possibility of a Critical Hit (or Critical Hit Chance). For every point of damage above the BAR, add 1 to the Critical Hit Chance roll.
+As an example, a Zaku II F (BAR 5) takes a hit from a Gundam Beam Rifle (Damage 8), after the damage is applied to the armor, it will suffer a Critical Hit Chance roll at +3, forcing the pilot to at least take a Piloting Skill roll or be Out of Control. On the other hand, Gundam Wing Zero hits Gundam Epyon with a fully charged Twin Buster Rifle shot (30 damage), even if it has only BAR 8 armor, it will take a +5 to the Critical Chance Roll, not +22.
+BAR 10 operates differently, however. BAR 10 Armor, either hard mounted or gained through technology like Phase Shift or I-Field, prevents all penetrating hits, however much damage is taken by a location.
+Critical Hits
+If a unit takes damage to its internal structure, it automatically has a Critical Hit Chance. A location cannot have more than one Critical Hit Chance per source of damage.
+If a unit takes a Critical Hit Chance from any source, roll 2D6 on the following table to see what effect it has.
+2-4: No effect
+5-7: Piloting Skill roll required or become Out of Control until Clean Up Phase (cannot take other actions, -1 to all attack rolls made against the target)
+8-11: Roll Critical Hit on the target hit location
+12-14: Roll 2 Critical Hit on the hit location
+15+: Roll 3 Critical Hit or Limb Blown Off (Arm, Leg or Head)
+Damage dealt above the target BAR: +1 per damage point, up to a maximum of +5.
+Weapons with the Crushing property have a +2 to all Critical rolls.
+If the damage taken by a Mobile Suit is over its Structural Integrity, add +1 to all Critical Rolls.
+Critical Hit Effects
+Sensors: 1st hit: +2 to all Ranged hit rolls, 2nd Hit: +4 to all Range hit rolls.
+Life Support : 1st hit: Pilot hit on 11+/9+/7+/5+/3+, 2nd hit: Mech destroyed (Forced ejection)
+Cockpit: 1st hit: +2 to all Piloting skill rolls, +2 to all Gunnery rolls, 2 Consciousness Hits. 2nd hit: Mech destroyed (Pilot killed)
+Communications System: A unit with a damaged Communication System causes a -1 to its owner Initiative Roll and must be activated first during the Movement phase.
+Mobile Dolls: Mobile Dolls without a Communication System cannot operate.
+Microfusion Drive: 1st hit: -2 Walk movement, 2nd hit: -4 Walk Movement, ½ Boost, 3rd Hit: Unit Destroyed (Engine collapse)
+Fission Dampener : 1st hit: +5 Heat per turn, 2nd Hit: +10 Heat per turn, 3rd Hit: Unit destroyed (Catastrophic Failure, Mobile Suit explodes)
+GN Drive Tau : 1st hit: -1 Walk Movement, +2 Heat per turn, 2nd hit: -2 Walk Movement, +4 Heat per turn, 3rd hit: Unit destroyed. Does not require a Fission Dampener.
+GN Drive : 1st hit: -1 Walk Movement, 2nd Hit: -2 Walk Movement, 3rd hit: Unit destroyed.
+Arm Actuators:
+Shoulder: When destroyed, cannot move the arm, cannot be used for melee attack
+Elbow actuator: When destroyed, +1 to all hit rolls with weapons in that arm.
+Hand actuator: When destroyed, +1 to all hit rolls with weapons in that arm, no melee weapons can be used.
+Leg Actuators:
+Hip: ½ Walk movement, +2 to all Piloting skill rolls.
+Knee: -1 Walk movement, +1 to all PIloting skill rolls.
+Foot: -1 Walk movement, +1 to all PIloting skill rolls.
+Heat Sink: Reduce Heat Sinking of the unit by 1.
+Boost Equipment: Reduce Boost by 1.
+Ammo: Destroys the ammunition bin. For every unused ammo, deal the weapon damage to the location, not transferring to the next hit location.
+Weapon with built-in ammunition or single shot weapons: Weapons like missile launchers generally do not have extra ammunition but when they are hit, they deal the remainder of the shots in the weapon as damage to the location, not transferring to the next hit location.
+Shields: A critical hit to a shield removes 1 pip to the shield health meter.
+Piloting Skill Rolls
+After all this is calculated, verify if you are required to take a Piloting Skill Roll. You can only have 1 PSR per Damage phase, but you might be forced to take PSR in other phases independently (including the movement phase).
+You must take a PSR, with applied modifiers being cumulative, in the following situations:
+Mobile Suit takes more than its Structural Integrity in damage during the round: PSR at +1
+For every 10 damage above the Structural Integrity: Add +1 to the roll.
+Damage to leg actuators from Critical Hit: PSR at +1
+For every actuator damaged: Add +1 to the roll.
+Mobile Suit on unstable ground that takes damage: Regular PSR
+Adds a +1 to all other PSR.
+If a PSR is failed by 4 or less, the affected unit is Out of Control, and the pilot takes a Consciousness Hit.
+If the PSR is failed by more than 4, the affected unit falls, and the pilot takes a Consciousness Hit.
+Heat Phase
+During the Heat Phase, calculate all Heat that was generated from movement, melee attacks and ranged attacks, while adding external heat factors.
+A Mobile Suit is affected by all effects on the Heat Scale up to the level of heat they currently are at.
+If a Mobile Suit is Shutdown while in space, it continues moving in the same direction it is moving now. Shutdown Mobile Suits in space automatically count as Out of Control.
+A Mobile Suit that is Shutdown on the previous turn either turns back on if they do not have to make another Shutdown check or make a new Shutdown check based on its current Heat Scale.
+Clean Up Phase
+Roll for all Pilot Consciousness checks.
+Check damage on all units on the board.
+If the unit is destroyed, remove it from the board.
+Remove all temporary effects from units on the board.
+Out of Control units make a PSR to regain control.
+Check Objectives.
+If one of the two player has completed their Objective, the mission ends.
+Gundamtech
+More Stories
+Post navigation
+Previous post
+Next post
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Website
+Save my name, email, and website in this browser for the next time I comment.
+Type in the text displayed above
+Δ
+XXXG-01H Heavyarms Gundam
+by professorheyteen
+6 December 2026
+3 mins 1 week
+ZGMF-1017 GINN (Gundamtech)
+by professorheyteen
+3 December 2026
+2 mins 2 weeks
+Gundamtech: Rules Prototype 1
+by professorheyteen
+2 December 2026
+14 mins 2 weeks
+Catalog: The Ostsol
+by professorheyteen
+2 November 2026
+1 min 1 mth
+Catalog: The Crusader
+by professorheyteen
+15 September 2026
+1 min 3 mths
+Catalog: The Dragon
+by professorheyteen
+8 September 2026
+1 min 3 mths
+Catalog: The Victor
+by professorheyteen
+7 September 2026
+1 min 3 mths
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+Proudly powered by WordPress |
+Theme: Color NewsMagazine WordPress Theme by Postmagthemes
+
+## XXXG-01H Heavyarms Gundam - Battletech Into The Future
+
+- Local file: `pages/battletechfuture/battletechfuture_xxxg_01h_heavyarms_index_20261218.html`
+- Source: https://battletechfuture.com/2026/12/06/xxxg-01h-heavyarms-gundam/
+- Live fetch: 20261218 UTC
+
+Skip to content
+News and Releases
+Meme By Amaris
+Painted Minis
+Fiction
+Video Releases
+Videos by the Prof
+The Sixth World
+Intros to Battletech
+Alternate History Submissions
+Product Review
+Challenges and Events
+Corporate Warfare Event
+Police Event 2024
+Timelines
+Resurgence Era
+Davion Triumphant
+History and Timeline
+Dramatis Personae
+Battletech Vengeance
+Conflict Zone Wolf Empire and Tamar Hinterlands
+Conflict Zone Wolf Empire Dramatis Personae
+War of the Reaches: Conflict Zone
+Conflict Zone War for Terra Again
+Dramatis Personae War for Terra Again
+Vengeance Dramatis Personae
+Factions of Battletech Vengeance
+King to Pawn system
+Ruleset
+Settings
+GI Joe X Battletech Super Crossover
+GI Joe X Battletech Rules
+GI Joe in Battletech
+Cobra in battletech
+Allies of Joes and Cobra
+Worst Setting in History
+SL ComNet
+Resources
+Site Info
+About
+Contact
+Privacy
+Battletech Into The Future
+Battletech Fandom, for the fans, by the fans
+Recent releases
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+2 December 2026
+14 mins
+Gundamtech: Rules Prototype 1
+XXXG-01H Heavyarms Gundam
+Home
+2026
+December
+6
+by professorheyteen
+flanaganrandr@battletechfuture.com
+6 December 2026
+0
+3 mins 1 week
+XXXG-01H Heavyarms Gundam
+Gundamtech Lore:
+After breaking off from the Barton Foundation and then splitting away after the Gundam Wing Zero project, the 5 “Gundam Scientists” all started their own projects based on bits of technology they remembered and carried with them.
+Doktor S decided to focus on his speciality, which was ballistics and multibarrel weaponry in the design of the XXXG-01H Heavyarms Gundam. While early analysts believed it to be a lower performance machine, it uses a similar Minovski Microfusion drive as the Wing Zero, but the sheer weapon load on the machine slows it down significantly even with that extra power.
+The primary weapon on the Heavyarms is the arm mounted Beam Gatling gun, which is also the most advanced weapon on the design, matching the firepower of more advanced beam rifles but with a much higher rate of fire. Supporting this are a pair of ballistic gatling guns in the chest area, which opens up to fire its 60mm rounds. On top of this, the shoulders mount 30mm rotary autocannons comparable to the GAU-8 of the old A-10 warplane. Finally, the head mounts a pair of M-61 vulcans borrowed from other Osean planes.
+This is still not enough, mind you, as each shoulder mounts a set of short range missiles capable of crippling enemy mobile suits and conventional armor, while the legs have a set of rapid engagement missiles.
+FINALLY, the left arm also includes a Gundanium bayonnet army knife for close combat engagement.
+Gundam Heavyarms was piloted during Operation METEOR by a child soldier named “Trowa Barton”, a nameless child who stole the name of the Barton foundation’s heir after murdering him with the help of Doktor S. While fighting against OZ, Trowa Barton was also known to lead the Erusean resistance against the Earth Alliance. Heavyarms was upgraded to Heavyarms Kai later on, and was the basis for the Erusean Gundam Leopard series.
+Gundamtech
+More Stories
+Post navigation
+Previous post
+Leave a Reply Cancel reply
+Your email address will not be published. Required fields are marked *
+Comment *
+Name *
+Email *
+Website
+Save my name, email, and website in this browser for the next time I comment.
+Type in the text displayed above
+Δ
+XXXG-01H Heavyarms Gundam
+by professorheyteen
+6 December 2026
+3 mins 1 week
+ZGMF-1017 GINN (Gundamtech)
+by professorheyteen
+3 December 2026
+2 mins 2 weeks
+Gundamtech: Rules Prototype 1
+by professorheyteen
+2 December 2026
+14 mins 2 weeks
+Catalog: The Ostsol
+by professorheyteen
+2 November 2026
+1 min 1 mth
+Catalog: The Crusader
+by professorheyteen
+15 September 2026
+1 min 3 mths
+Catalog: The Dragon
+by professorheyteen
+8 September 2026
+1 min 3 mths
+Catalog: The Victor
+by professorheyteen
+7 September 2026
+1 min 3 mths
+XXXG-01H Heavyarms Gundam
+ZGMF-1017 GINN (Gundamtech)
+Gundamtech: Rules Prototype 1
+Proudly powered by WordPress |
+Theme: Color NewsMagazine WordPress Theme by Postmagthemes
+

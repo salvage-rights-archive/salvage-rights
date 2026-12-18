@@ -1,0 +1,135 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/dmitryvoskavich.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_dmitryvoskavich_zip_20261218.zip
+TITLE: dmitryvoskavich.zip (Old BattleTech custom design)
+
+ZIP archive with 4 entries:
+  Warhammer IIC Dmitry Voskavich.txt (5267 bytes)
+  Dmitry Voskavich.pdf (268438 bytes)
+  Warhammer IIC Dmitry Voskavich.hmp (2995 bytes)
+  diesellocust.zip (26011 bytes)
+
+--- Preview: Warhammer IIC Dmitry Voskavich.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Warhammer IIC Dmitry Voskavich
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          80 tons
+Chassis:       SFX-80 Endo Steel
+Power Plant:   320 Type 10 Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Forging ZK11 Standard
+Armament:      
+  2 Series 4D-2 Heavy Large Lasers
+  2 MPA-14 Mod. 12a Streak SRM 6s
+  1 Series 7JA ER Medium Laser
+Manufacturer:  Clan Sea Fox
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+WICHTIG: KEIN offizielles Design!
+
+==Capabilities:==
+The Warhammer IIC breathed new life into an ancient, but well-respected heavy
+BattleMech design. Rebuilt from the ground up by the Clans, using more
+advanced technology and higher production standards than existed event at the
+peak of the Star League, the new Warhammer boasted massive armor, incredible
+firepower, and excellent battlefield endurance even during protracted
+engagements. Inner Sphere Warhammer upgrades were hard-pressed to compete with
+the new, improved Clan version when the fearsome assault 'Mech first debuted
+during the invasion.
+
+==Notable 'Mechs & MechWarriors:==
+Faction: House Liao
+Regiment: McCarron's Armored Cavalry
+Mech: Warhammer IIC
+DOB: 3/10/3099
+Hair: None
+Eyes: Black
+
+Dmitry Voskavich harbors a deep, burning hatred for The Republic of the
+Sphere. Remarkably, however, this hatred does not stem so much from the fact
+that The Republic claims his family's ancestral home of Tikonov (where they
+were titled landholders of some stature), but from much more recent events.
+Three years ago, while defending the world of Corey against a
+Republic-sanctioned reprisal strike, his company was ambushed and decimated by
+the Republican mercenaries. Wounded, and with his own 'Mech disarmed and
+virtually crippled, Voskavich could do nothing but watch as the attackers
+dragged away several of his comrades' machines for salvage. Humiliated by
+defeat, and outraged that The Republic would use mercenaries rather than its
+own troops to settle some score with the Confederation, he vowed revenge.
+Voskavich grants and expects no quarter when facing Republican troops, and
+attacks with almost berserker fury.
+Serial number SF1789-48B is a hard-hitting modification on the Warhammer IIC
+models manufactured for sale by the Sea Fox Clan during the Jihad, with heavy
+lasers and standard armor replacing the PPCs and lightweight ferro-fibrous
+plate. McCarron's Armored Cavalry apparently acquired the machine when one of
+its traveling convoys made a rare visit to
+Confederation space. Dmitry Voskavich, its current commander, has nicknamed it
+"Raging Bull."
+
+
+--------------------------------------------------------
+Type/Model:    Warhammer IIC Dmitry Voskavich
+Mass:          80 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  122 pts Endo Steel            7      4,00
+ (Endo Steel Loc: 2 LA, 3 RA, 1 LT, 1 RT)
+Engine:        320 Fusion                    6     22,50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     22 Double [44]              20     12,00
+ (Heat Sink Loc: 1 LA, 1 RA, 3 LT, 3 RT, 1 LL, 1 RL)
+Gyro:                                        4      4,00
+Cockpit, Life Supt.:                         5      3,00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       ,00
+Armor Factor:  247 pts Standard              0     15,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             25         38      
+   Center Torso (Rear):                 12      
+   L/R Side Torso:           17      26/26      
+   L/R Side Torso (Rear):              8/8      
+   L/R Arm:                  13      26/26      
+   L/R Leg:                  17      34/34      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Heavy Large Laser      RA     18           3      4,00
+1 Heavy Large Laser      LA     18           3      4,00
+1 Streak SRM 6           RT      4   30      4      5,00
+  (Ammo Locations: 1 LT, 1 RT)
+1 Streak SRM 6           LT      4           2      3,00
+1 ER Medium Laser        HD      5           1      1,00
+1 Targeting Computer     CT                  2      2,00
+--------------------------------------------------------
+TOTALS:                         49          71     80,00
+Crits & Tons Left:                           7       ,00
+
+Calculated Factors:
+Total Cost:        9.035.401 C-Bills
+Battle Value:      1.954
+Cost per BV:       4.624,05
+Weapon Value:      4.031 / 3.610 (Ratio = 2,06 / 1,85)
+Damage Factors:    SRDmg = 49;  MRDmg = 28;  LRDmg = 2
+BattleForce2:      MP: 4,  Armor/Structure: 6/6
+                   Damage PB/M/L: 8/6/-,  Overheat: 0
+                   Class: MA;  Point Value: 20
+
+

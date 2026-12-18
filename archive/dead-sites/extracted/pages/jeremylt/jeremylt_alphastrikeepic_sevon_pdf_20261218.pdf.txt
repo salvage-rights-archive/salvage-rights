@@ -1,0 +1,143 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/AlphaStrikeEpic-Sevon.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_alphastrikeepic_sevon_pdf_20261218.pdf
+TITLE: AlphaStrikeEpic-Sevon.pdf (Jeremy L Thompson BattleTech)
+
+Alpha Strike Epic
+
+       This Epic scale Alpha Strike Event will recreate the Battle of Sevon in the Outworlds Alliance
+during the Reunification War. General Forlough's SLDF II Corps encountered heavy resistance from
+The Pitcairn Legion for the first time during Operation UNION HOLD on Sevon. The efforts of The
+Pitcairn Legion left the Outworlds Alliance in the strongest negotiating position of all the Periphery
+nations during the Reunification War and led to the relative independence and self governance of the
+Outworlds Alliance as a Star League protectorate.
+
+       Players sign up on the side of the SLDF 16th Royal Brigade or The Pitcairn Legion. Each side
+will command a full battalion of BattleMechs with supporting conventional assets and each player will
+control a part of the battalion. Miniatures and unit Alpha Strike cards will be provided by the
+organizers! Individual players will also track accomplishments to determine MVPs for each side. All
+participants will receive at least 1 CGL BattleTech miniature!
+
+       This event will be held at the Wizard's Chest on September 28, 2024. Players may sign up for
+the full event or only part of the day! Sign Up Sheet
+
+       10:30 Start
+       12:30 Lunch
+       1:15 Resume
+       5:15 Wrap-up
+       5:30 Prizes
+
+                                                                                                                          1
+
+
+                                        Map
+
+The map spans 12' by 4'. TOs will set up the map as follows:
+   - SLDF Zone S1: Desert terrain, 3 DropShips are placed here, at least 6" apart. One DropShip is
+       at most 6" from Zone S3. One DropShip is at most 15" from Zone S3. The last DropShip is at
+       most 24" from Zone S3. Each DropShip represents a center described below.
+   - SLDF Zone S2: Hilly terrain placed here and the SLDF repair station, on the Zone S3 border.
+   - SLDF Zone S3, Pitcairn Zone P3: Wooded terrain with dirt road linking the two Zone 2s.
+   - Pitcairn Zone P2: City terrain placed here and the Pitcairn repair station, on the Zone P3 border.
+   - Pitcairn Zone P1: City terrain, 3 important buildings placed here, at least 6" apart. One building
+       is at most 6" from Zone P3. One building is at most 15" from Zone P3. The last building is at
+       most 24" from Zone P3. Each important building represents a center described below.
+
+Each side has the following structures:
+   - Command Center: Construction Factor 60, gives +1 initiative bonus
+   - Fire Control Center: Construction Factor 40, gives 1 Long Tom Artillery Support per round.
+       Artillery Support is downgraded to Sniper if this structure is captured or destroyed.
+   - Forward Control Center: Construction Factor 40, gives 1 Strafing Offensive Aerospace Support
+       per round. Aerospace Support is downgraded to Heavy or Light Strike if this structure is
+       captured or destroyed.
+   - Repair Station: Construction Factor 50, may repair the armor for any `Mechs or Combat
+       Vehicles that are within 4" of the Repair Station during the End Phase and did not make any
+       attacks during the turn. Internal structure and critical components cannot be field repaired.
+
+                                                                                                                          2
+
+
+Structures may be captured or destroyed:
+   - Capture: The side with the highest total size within 2" of a structure controls it
+   - Destroy: A structure is destroyed when it is reduced to Construction Factor 0
+
+The Repair Station can be used on subsequent turns if captured by the opponent. For example, a
+Repair Station captured on turn 3 may be used on turn 4 if you still retain control.
+
+The Repair Station and one other objective will be within 1' of Zone 3. The remaining objectives will
+be at most 3' from Zone 3.
+
+                                     Scoring
+
+Scoring:
+   - Earn 10 VP for each enemy structure captured
+   - Earn 5 VP for each enemy structure destroyed
+   - Surprise objectives will provide additional scoring
+
+                             Force Deployment
+
+The forces are deployed as follows:
+   - Striker Company deploys to Zone 3
+   - 3 Lances from the Battle and Heavy companies deploy to Zone 2
+   - The remaining 3 Lances from the Battle and Heavy companies deploy to Zone 1
+   - Command lance may deploy to Zone 1 or Zone 2.
+   - Combat Vehicles may deploy to any zone with a number equal to or lower than their TMM. For
+       example, the Cobra VTOL has a TMM of 3 and may deploy to Zone 1, Zone 2, or Zone 3.
+
+Some forces may be allowed to deploy as hidden units.
+   - If deploying hidden lances, take three tokens for every 2 hidden lances deploying. Two tokens
+       represent the actual lances and the third is a sensor ghost. The tokens must be labeled.
+   - Place these tokens appropriately per the deployment zones for the hidden lances.
+   - These tokens may move 4" during the Movement Phase.
+   - These tokens may not attack or be attacked.
+   - During the End Phase, the token is automatically revealed if an enemy unit is within 24".
+   - Any token may also voluntarily reveal itself during the End Phase.
+   - When revealed, units from the lance deploy immediately within 4" of the token, or the nearest
+       legal spot to the token if there is no space within 4" of the token.
+
+                                                                                                                          3
+
+
+                                Optional Rules
+
+The following optional rules are in effect:
+   - Multiple Attack Roll
+   - Formation initiative - each player moves at least one lance per initiative activation. There will
+       be 3 activations. 1/3rd of the mech lances and conventional forces move per activation. If the
+       number of mech lances or conventional forces doesn't evenly split into thirds, the first
+       activation will be the biggest third of the forces. For example, with 10 mech lances, 4 lances
+       would move, then 3 lances, then the last 3 lances.
+
+                                                                                                                          4
+
+
+                                      Scorecard
+
+During the event, players earn points for the following achievements. The players
+
+ Kills
+ (1 pt each)
+ Objectives
+ (3 pts per objective captured, 2 pt per objective destroyed)
+ Sniper
+ (successful long range attack on 11 or 12, 1 pt each)
+ I Can Do This All Day
+ (survive a turn with 3 critical hits, 1 pt each)
+ Over the Hill
+ (successful indirect fire, 1 pt total)
+ Top Off
+ (have `Mech repaired, 3 pt total)
+ Headshot
+ (roll a 12 Critical hit, 2 pts each)
+ Highlander Burial
+ (successful DFA, 2 pts each)
+ Headhunter
+ (destroy command lance `Mech, 3 pts each)
+ Most Kills
+ (5 pt bonus)
+ Most PV killed
+ (5 pt bonus)
+ Most VP from Objectives
+ (5 pt bonus)
+
+                                                                                                                          5

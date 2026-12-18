@@ -2071,3 +2071,569 @@ Lance/Point (Regular) | 2 Fighters | 20 |
 Lance/Point (Veteran) | 2 Fighters | 25 |
 V. Finishing Touches
 
+## The Battletech Memorial: gallery.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_gallery_index_20261218.html`
+- Source: http://battletechmemorial.com/gallery.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Over the years I have accumulated quite a few Battletech™ miniatures. Most of them are older sculpts from the technical readouts
+3025, 3026 and 3050. These galleries are designed to showcase some of the units I have painted over the years.
+Miniatures Galleries |
+Inner Sphere |
+Clan |
+Unofficial Units |
+|
+|
+|
+A Note on Antenna Wire
+For many years, I have used the stiff steel wire which Ral Partha used to include
+in its Battletech miniature blisters to make antennae for my Battletech
+miniatures. Sadly, Iron Wind Metals does not include any extra wire for this
+purpose, making the old wire a rare and valuable commodity. Eventually, I extracted all
+the wire from my old blue blisters and ran out.
+I have seen recommendations for using everything from boar's hair to toothbrush bristles
+on the web, but the best substitute I have been able to locate is 0.020" brass wire, which I
+buy at a local art supply store. It's much more ridgid than natural or nylon fiber, but
+it's easier to cut than the old steel wire. I highly recommend it. It's manufactured
+by KS Manufacturing. You can try searching in stores which cater to art or architecture
+students; it worked for me. Failing that, a wide selection of brass stock is available
+from MicroMark along with a whole host of other
+handy tools and accessories.
+Copyight © 2002-2010 Peter Shah
+
+## The Battletech Memorial: links.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_links_index_20261218.html`
+- Source: http://battletechmemorial.com/links.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Official Links
+Ironwind Metals : Ironwind makes all of the
+classic Battletech miniatures and a whole range of other good gaming miniatures.
+The Battlecorps : Fanpro's latest fan support
+community web site.
+Camo Specs Online : An online photo gallery of
+Battletech miniatures painted in official Battletech Universe colors.
+Other Sites
+The SLDF Mapping Agency
+has a wide range of detailed maps of the Battletech universe.
+Brian's cache : A website devoted mostly to
+Battletech minitatures past and present including some excellent how-to
+articles.
+
+## The Battletech Memorial: 2003_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2003_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2003_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Battletech Memorial 2003 news archive
+12/30/03
+I made a few corrections and updates to the schticks page.
+08/11/03
+I've filled in a tentative description for the parry schtick on the
+schticks page.
+07/25/03
+New images have been added to the miniatures
+gallery . In particular ComGuards and Free Worlds Guard galleries
+have been added.
+07/23/03
+I have corrected the schtick path diagram for the Path of the Hornet's Nest
+on the schticks page. Perfect Arc now appears only
+once in the chart.
+New miniatures images have been added to the Miniatures
+Gallery .
+04/08/03
+I have added a sample elite character to the GURPS character creation page.
+01/02/03
+Thanks to a correction from Theo Brinkman, the optional speed rules for aerospace fighters have been removed from the House Rules page.
+12/13/02
+A tentative definition has been filled in for the Superior Mastery schtick on the schtick page.
+Older News:
+Archived news for 2002
+Return to the Battletech Memorial news page
+
+## The Battletech Memorial: 2004_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2004_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2004_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Battletech Memorial 2004 news archive
+October 27, 2004
+I've added a new Gallery to the
+miniatures gallery.
+July 23, 2004
+Although it's not obvious to the reader, I've started cleaning up and
+modernizing the HTML on this site.
+Q2 Update (date unknown)
+I've added some official 20th anniversary banners to to the main Battletech
+page. It's hard to imagine that I've been playing Battletech for more than
+17 years now.
+02/16/04
+The schtick Rock Crushes Scissors now has rules! Go check it out here .
+There is a short new Fu path on the schticks
+page. Go check out the path of the Soaring Titan.
+02/12/04
+I've started to update the look of the miniatures galleries. While I expect this to be a progressive
+ongoing process, check out the initial improvements here .
+02/05/04
+I've added a third miniatures gallery page dedicated specifically to converted miniatures and custom models. Check it out here
+01/06/04
+The Blindspot schtick has been filled in on the schticks page.
+01/05/04
+The Total Concealment schtick has been replaced with a new place holder schtick called Blindspot
+The schtick Hidden in Plain Sight has been filled in on the schticks page.
+Older News:
+Archived news for 2003
+Archived news for 2002
+Return to the Battletech Memorial news page
+
+## The Battletech Memorial: 2005_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2005_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2005_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Battletech Memorial 2005 news archive
+May 21, 2005 : I have started to work on updating the Campaign Guide so that it
+can be used in conjunction with the Field Manual: Mercenaries, Revised and Mercenaries: Supplemental published by FanPro .
+For those of you who still use the old books: fear not! The old first eddition Mercenary's Handbook material will stick around too.
+March 6, 2005 : Most of the site has been updated with the new look
+and artwork. I'm still re-organizing the miniatures
+gallery but that should be done by the end of the week.
+March 1, 2005 : I've begun a complete overhaul of the appearance and
+organization of the Memorial. Check back soon to see the new look and catch any
+updates.
+Older News:
+Archived news for 2004
+Archived news for 2003
+Archived news for 2002
+Return to the Battletech Memorial news page
+
+## The Battletech Memorial: 2007_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2007_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2007_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Archived news for 2007
+May 18th, 2007 : I've added a movement restriction to the
+Nowhere to Run schtick. As originally written, it was too good for an entry
+level schtick.
+April 16th, 2007 : I've updated the Hidden in Plain Sight
+schtick so the rules include provisions for stealth armor. I have also added rules
+for the smooth sailing schtick.
+February 28th, 2007 : I updated the Nimble Movement
+schtick to bring it more into line with the appropriate power level for an
+entry level schtick.
+Older News
+Archived news for 2006
+Archived news for 2005
+Archived news for 2004
+Archived news for 2003
+Archived news for 2002
+Return to the Battletech Memorial news page
+
+## The Battletech Memorial: 2006_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2006_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2006_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Battletech Memorial 2006 news archive
+November 25th, 2006 : There'a not much there yet, but I've finally activated
+the Clan Miniatures Gallery .
+Stay tuned for more updates!
+November 15th, 2006 : I updated a few of the schticks in
+an on-going effort to improve game balance. I also re-worded the Patient Aim
+schtick to reflect the fact that the "careful aim" special rule hasn't
+existed for several revisions of the Battletech rules.
+October 17, 2006 : Quite some time ago, I undertook a project
+to port the warships from the Battletech Universe to the Babylon 5 Wars
+space combat system. I am now ready to make the first fruits of that effort
+available to the web. You can see it on my
+all new
+Battlespace conversion page . Let me know what you think!
+July 30, 2006
+Updated the ComGuards
+miniatures gallery.
+Added a new converted miniature design to the gallery. Feast your
+eyes on the Rifleman II
+July 25, 2006
+Updated sevral Inner Sphere miniatures
+galleries, including the Lyran Guard and Atrean Dragoons.
+Added a new unofficial unit to the miniatures gallery
+June 20, 2006 : In addition to some formatting improvements,
+I've added some new advantages and rules relating to Clan characters.
+June 19, 2006
+Revised the character sheet format used for the sample characters on the GURPS
+character creation page
+Added new character race packages for clan mechwarriors and clan elementals.
+Added a new Freebirth disadvantage for clan warriors
+June 2nd, 2006 : I filled in the Leap schtick in the
+new and improved path of the Soaring Titan
+June 2nd, 2006 : I filled in the Leap schtick in the new and improved path of the Soaring Titan
+June 1st, 2006
+The path of the Soaring Titan is now a full schtick path with five schticks of its own!.
+The path of the Roaring Avalanche has been re-organized and boasts a new place-holder
+schtick: Freight Train
+The path diagram for the path of the Hornet's Nest now displays the correct name for
+Spreading the Pain
+See it all for yourself on the schticks page!
+May 31, 2006 : The Flying Charge schtick has been replaced with a
+new Flying Tackle schtick on the schticks page. The
+new schtick is both more interesting and more in-line with the current revision of the
+CBT rules.
+May 23, 2006 : The path of the
+roaring avalanche is now complete! Check it out on the
+schticks page .
+May 16, 2006 : I've finally filled in the Avalanche of Steel 'mech
+schtick on the schticks page.
+April 29, 2006 : I've made some updates to the sample character builds including
+a brand new rookie pilot example on the GURPS
+character design page in the campaign guide .
+January 17, 2006
+We're back! : I've finally started updating things on the web again.
+Look forward to new updates in the coming months.
+I've updated the Crucis Lancers
+gallery to reflect the updated look of this site. Time permitting the rest of the galleries
+will follow soon.
+Older News:
+Archived news for 2005
+Archived news for 2004
+Archived news for 2003
+Archived news for 2002
+Return to the Battletech Memorial news page
+
+## The Battletech Memorial: 2008_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2008_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2008_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Archived news for 2008
+March 24th, 2008 : Reduced the odds of jamming an autocannon when
+using the Rain of Brass schtick. (2-3 instead of 2-4 for a normal autocannon,
+3-4 instead of 3-5 for an ultra)
+March 20th, 2008 : I've updated the Paper Covers Rock
+schtick to reflect the new partial cover rules found in Total Warfare
+March 20th, 2008 : I am not dead! It's been almost a year since
+my last update, but I have not abandoned this site!
+Older News
+Archived news for 2007
+Archived news for 2006
+Archived news for 2005
+Archived news for 2004
+Archived news for 2003
+Archived news for 2002
+
+## The Battletech Memorial: 2009_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2009_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2009_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Archived news for 2009
+November 3rd, 2009 : I have tentatively filled in the text for the Freight Train
+schtick on the schticks page. A
+s of today, all schticks have rules
+available.
+July 6th, 2009 : Catalyst Game Labs has announced the return ofthe so-called "unseen" artwork to Battletech . This is just too awesome. Go
+check it out at classicbattletech.com .
+Older News
+Archived news for 2008
+Archived news for 2007
+Archived news for 2006
+Archived news for 2005
+Archived news for 2004
+Archived news for 2003
+Archived news for 2002
+
+## The Battletech Memorial: 2010_archive.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_2010_archive_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/2010_archive.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Archived news for 2010
+October 20th, 2010
+I found and fixed a number of errors and omissions left over from the migration.
+I have started an updated fast unit generation system for
+the campaign guide
+I have finally added a sample 'regular' pilot to the GURPS character
+creation page
+October 18th, 2010 : We are now OPEN! All of the content from my old web
+site has been migrated to the new (and improved) Battletech Memorial. From now on, new
+content and updates will show up here, and not there.
+October 15th, 2010 : Major Changes! The Battletech Memorial is settling into its new home.
+This site now resides in its own domain!
+The new site is still coming online, so for now, I suggest you keep reading the
+original version for now.
+October 14th, 2010
+Updated the schtick diagram for the Path of the
+Glittering Rain to reflect the new Torrent of Steel schtick.
+Made a few more additions and corrections to the miniatures gallery
+October 13th, 2010
+I have added a new schtick named Torrent of Steel to the Path of
+the Glittering Rain on the
+schticks page. With any luck, an updated path diagram will follow shortly.
+I have updated the First Succession War mini-campaign to use the more modern Battle Value
+2 unit costs from the Master Unit List. (All categories have been raised by 100 BV)
+I have added a campaign synopsis for a Third Succession War mercenary campaign to the
+Campaigns page
+I have made a number of updates and improvements to the miniatures gallery; the WolfClan now boasts an actual gallery page!
+January 25th, 2010 : I have posted the campaign synopsis for my upcoming First Succession
+War mini-campaign to the Campaigns page
+Older News
+Archived news for 2009
+Archived news for 2008
+Archived news for 2007
+Archived news for 2006
+Archived news for 2005
+Archived news for 2004
+Archived news for 2003
+Archived news for 2002
+
+## The Battletech Memorial: archive_news_11_02.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_archive_archive_news_11_02_index_20261218.html`
+- Source: http://battletechmemorial.com/archive/archive_news_11_02.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Archived news for 2002.
+12/13/02
+A tentative definition has been filled in for the Superior Mastery schtick on the schtick page.
+11/30/02
+All schtick paths now have appropriate path diagrams to accompany them.
+The Ultimate Mastery Schtick has been filled in.
+11/26/02
+New rules for age and aging in the Battletech universe have been added on the GURPS character creation page.
+The Mastery of Self schtick has been altered. See the changes on the schticks page.
+11/25/02
+Most of the rest of the schtick paths have illustrative diagrams. Hopefully the rest will follow by the end of the Thanksgiving Weekend.
+11/24/02
+A few schtick paths now have helpful diagrams that illustrate the flow of schticks and prerequisites in each path. More to come soon!
+11/22/02
+A new place-holder schtick called Avalanche of Steel has been added to the path of the roaring avalanche on the schticks page.
+Another place-holder schtick named Rock Crushes Scissors has been added to the path of the clenched fist on the same page.
+The schtick Ride the Kickback has been toned down slightly. It no longer allows you to auto-hit your opponent. (A second to-hit roll is required.)
+11/14/02
+A new schtick: Fluid Steel has been added to the path of the graceful behemoth on the schticks page.
+The schtick Living Cover has been added to the path of the shadow's companion.
+The schtick Paper Covers Rock has been changed. It's prerequisite is now Know the Path rather than Stirring the Nest .
+11/4/02
+The schticks Nowhere to Hide and Squirrel's Shelter have been updated with new, more balanced rules.
+Players in my current Battletech campaign have the option of choosing either the new version
+of Nowhere to Hide or the old version, but may not use both.
+A new place-holder schtick called Juggernaut has been added to the path of the roaring avalanche on the schticks page.
+The wealth section of the GURPS character creation rules has been updated with a more
+complete treatment of the benefits of wealth related advantages in the Inner Sphere.
+11/1/02
+The house rules page has been updated with new rules for the Cyclops' crazy pit helmet.
+10/29/02
+I added this news page to track future updates
+The mercenary campaign page has been updated with some new rules for maintaining dropships and jumpships as well as their cargos.
+The 3044 milieu page is now linked to from the main page.
+Return to the Battletech Memorial news page
+
+## The Battletech Memorial: clanminis.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_clanminis_index_20261218.html`
+- Source: http://battletechmemorial.com/clanminis.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Over the years I have accumulated quite a few Battletech™ miniatures. Most of them are older sculpts from the technical readouts
+3025, 3026 and 3050. These galleries are designed to showcase some of the units I have painted over the years.
+Clan Units
+These miniatures are painted based on the unit colors of official
+Clan units from the Battletech universe.
+Clan Ghost Bear |
+Delta Galaxy |
+Omega Galaxy |
+TBA |
+|
+|
+|
+Clan Jade Falcon |
+Delta Galaxy |
+Iota Galaxy |
+TBA |
+|
+|
+|
+Clan Wolf |
+Beta Galaxy |
+TBA |
+TBA |
+|
+|
+|
+Next: Unofficial Units
+Back: Canon Inner Sphere Gallery
+Return to the Battletech Memorial miniatures gallery
+All images on this page are copyright (c) 2002 - 2010 by Peter Shah. All rights are reserved.
+All of the original Battletech material is copyrighted by Topps Inc.
+See the intellectual property statements on the Battletech Memorial for
+more information about Topps trademarks.
+
+## The Battletech Memorial: isminis.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_isminis_index_20261218.html`
+- Source: http://battletechmemorial.com/isminis.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Over the years I have accumulated quite a few Battletech™ miniatures. Most of them are older sculpts from the technical readouts
+3025, 3026 and 3050. These galleries are designed to showcase some of the units I have painted over the years.
+Inner Sphere Units
+These miniatures are painted based on the unit colors of official
+units from the Battletech universe.
+AFFS Units |
+8th Crucis Lancers |
+New Ivaarsen Chasseurs |
+Davion Heavy Guards |
+|
+|
+|
+DCMS Units |
+14th Alshain Avengers |
+8th Sword of Light |
+Otomo |
+|
+|
+|
+LCAF Units |
+Lyran Guards |
+TBA |
+TBA |
+|
+|
+|
+FWLM Units |
+Free Worlds Guards |
+First Atrean Dragoons |
+13th Marik Militia |
+|
+|
+|
+Capellan Units |
+House Imarra |
+House Hiritsu |
+TBA |
+|
+|
+|
+Other Inner Sphere Units |
+Comguards |
+SLDF |
+TBA |
+|
+|
+|
+Next: Clan Units
+All images on this page are copyright (c) 2002 - 2010 by Peter Shah. All rights are reserved.
+All of the original Battletech material is copyrighted by Topps Inc.
+See the intellectual property statements on the Battletech Memorial for
+more information about Topps trademarks.
+
+## The Battletech Memorial: ncminis.html
+
+- Local file: `pages/battletechmemorial/battletechmemorial_ncminis_index_20261218.html`
+- Source: http://battletechmemorial.com/ncminis.html
+- Live fetch: 20261218 UTC
+
+Home
+House Rules
+Campaigns
+Gallery
+Links
+Over the years I have accumulated quite a few Battletech™ miniatures. Most of them are older sculpts from the technical readouts
+3025, 3026 and 3050. These galleries are designed to showcase some of the units I have painted over the years.
+Unofficial Unit Gallery
+These miniatures are painted unofficial units set in the
+Battletech universe.
+Omega Battalion |
+The Mook Brigade |
+Donald's Daffodils |
+|
+|
+|
+Spartans |
+Bloody Skulls |
+TBA |
+|
+|
+|
+Next: Conversions and Variant Battlemechs
+Back: Clan gallery
+All images on this page are copyright (c) 2002 - 2010 by Peter Shah. All rights are reserved.
+All of the original Battletech material is copyrighted by Topps Inc.
+See the intellectual property statements on the Battletech Memorial for
+more information about Topps trademarks.
+

@@ -1,0 +1,93 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/tanakaspanther.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_tanakaspanther_zip_20261218.zip
+TITLE: tanakaspanther.zip (Old BattleTech custom design)
+
+ZIP archive with 2 entries:
+  Tanakas Panther.txt (3052 bytes)
+  Tanakas Panther.hmp (985 bytes)
+
+--- Preview: Tanakas Panther.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Tanakas Panther 
+Tech:          Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules:         Level 1, Standard design
+
+Mass:          35 tons
+Chassis:       Alshain 56-Carrier Standard
+Power Plant:   140 Hermes Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     4 Lexington Lifters Standard Jump Jets
+Jump Capacity: 120 meters
+Armor Type:    Maximillian 42 Standard
+Armament:      
+  1 Diverse Optics Type 30 Large Laser
+  1 Argra 3L Medium Laser
+  1 Telos SRM 4
+Manufacturer:  Alshain Weapons
+  Location:    Alshain
+Communications System:  Sipher CommCon CSU-4
+Targeting & Tracking System:  Cat's Eyes 5
+
+---------------------------------------------------------------------------
+==Overview:==
+Solarisvariante des Panthers
+veroeffentlicht von Fasa in First Strike (Erstschlag) Seite 24
+
+Umsetzung auf HMPro:
+AK Technik und Design der 
+Mechforce Germany e.V.
+
+--------------------------------------------------------
+Type/Model:    Tanakas Panther 
+Mass:          35 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  58 pts Standard               0      3.50
+Engine:        140 Fusion                    6      5.00
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   4
+Heat Sinks:     14 Single                    9      4.00
+ (Heat Sink Loc: 1 RA, 4 LT, 4 RT)
+Gyro:                                        4      2.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       .00
+Armor Factor:  104 pts Standard              0      6.50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             11         14      
+   Center Torso (Rear):                  7      
+   L/R Side Torso:            8      10/10      
+   L/R Side Torso (Rear):              5/5      
+   L/R Arm:                   6      10/10      
+   L/R Leg:                   8      12/12      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Large Laser            RA      8           2      5.00
+1 Medium Laser           RA      3           1      1.00
+1 SRM 4                  CT      3   25      2      3.00
+  (Ammo Locations: 1 LT)
+4 Standard Jump Jets:                        4      2.00
+ (Jump Jet Loc: 2 LL, 2 RL)
+--------------------------------------------------------
+TOTALS:                         14          49     35.00
+Crits & Tons Left:                          29       .00
+
+Calculated Factors:
+Total Cost:        2'407'410 C-Bills
+Battle Value:      658
+Cost per BV:       3'658.68
+Weapon Value:      442 / 442 (Ratio = .67 / .67)
+Damage Factors:    SRDmg = 15;  MRDmg = 6;  LRDmg = 0
+BattleForce2:      MP: 4J,  Armor/Structure: 3/3
+                   Damage PB/M/L: 3/2/-,  Overheat: 0
+                   Class: ML;  Point Value: 7
+
+

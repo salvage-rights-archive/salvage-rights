@@ -1,0 +1,161 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/AlphaStrikeEpic-Antallos.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_alphastrikeepic_antallos_pdf_20261218.pdf
+TITLE: AlphaStrikeEpic-Antallos.pdf (Jeremy L Thompson BattleTech)
+
+Alpha Strike Epic
+
+       This Epic scale Alpha Strike Event will recreate the Battle of Antallos on the outskirts of the
+Outworlds Alliance during the Blakist "Jihad". Clan Snow Raven invaded Antallos with the goal of
+destroying all of the mercenary, pirate, and Dark Caste activities on the planet. The Snow Ravens
+destroyed all forces on the planet, eliminating what they saw as a grave security threat on the border of
+their new allies, the Outworlds Alliance.
+
+       Players sign up on the side of Clan Snow Raven or the Antallos defenders. Each side will
+command approximately 75 BattleMechs and supporting conventional assets and each player will
+control a part of the forces. Miniatures and unit Alpha Strike cards will be provided by the
+organizers! Individual players will also track accomplishments to determine MVPs for each side. All
+participants will receive at least 1 CGL BattleTech miniature!
+
+ This event will be held at the Wizard's Chest on September 06, 2025. Players may sign up for
+the full event or only part of the day! Sign Up Sheet
+
+       10:30Start
+       12:30Lunch
+       1:15 Resume
+       5:15 Wrap-up
+       5:30 Prizes
+
+                                                                                                                          1
+
+
+                                        Map
+
+The map spans 12' by 4'. TOs will set up the map as follows:
+   - CSR Zone S1: Desert terrain, with hills and water along the north edge.
+   - CSR Zone S2: Desert terrain, with hills.
+   - One building is placed in Zone S1, at least 1' away from the map edges and no closer than 2'
+       from Zone S3. This represents the forward control post for calling in CSR ASF attacks.
+   - CSR Zone S3, Pirate Zone P3: Low city buildings.
+   - Place 1 dropship pad in Zone S3, 1 in Zone P3, and 1 on the center of the map. Various pirate
+       forces are attempting to escape on these dropships.
+   - Pirate Zone P2: Heavy city terrain, with water along the north edge.
+   - Pirate Zone P1: Heavy city terrain.
+   - One building is placed in Zone P1, at least 1' away from the map edges and no closer than 2'
+       from Zone P3. This represents the fire control center for calling in pirate artillery.
+
+Each side has the following structures:
+   - Fire Control Center: Construction Factor 40, gives 1 Long Tom Artillery Support per round.
+       Artillery Support is downgraded to Sniper if this structure is captured or destroyed.
+   - Forward Control Center: Construction Factor 40, gives 1 Strafing Offensive Aerospace Support
+       per round. Aerospace Support is downgraded to Heavy or Light Strike if this structure is
+       captured or destroyed.
+
+                                                                                                                          2
+
+
+Structures may be captured or destroyed:
+   - Capture: The side with the highest total size within 2" of a structure controls it
+   - Destroy: A structure is destroyed when it is reduced to Construction Factor 0
+   - These structures are designed for combat durability. Apply an immoble targeting bonus of -2 at
+       long range, -3 at medium range, and -4 at short range. All attacks against these structures
+       receive a -1 to the total damage.
+
+               Scoring
+
+- Earn 5 VP for each enemy structure destroyed
+- Earn 10 VP for each enemy structure captured
+- Earn 10 VP for each pirate command force that escapes or is destroyed, awarded by the
+
+   percentage of the units that escape or are destroyed
+- Earn VP per the Win/Loss table
+
+                                         % Enemy PV Destroyed
+
+      0%    25%    50%                                 75%    100%
+
+0%    5 VP  10 VP  15 VP                               20 VP  25 VP
+
+25%   -     5 VP   10 VP                               15 VP  20 VP
+
+50%   -     -      5 VP                                10 VP  15 VP
+
+75%   -     -      -                                   5 VP   10 VP
+
+100%  -     -      -                                   -      5 VP
+
+- Surprise objectives will provide additional scoring
+
+                             Force Deployment
+
+The forces are deployed as follows:
+   - A `Mech force must deploy in friendly Zone 1 if the average size is 3 or 4.
+   - A `Mech force may deploy in friendly Zone 1 or 2 if the average size is 1 or 2.
+   - Conventional forces may deploy in any friendly Zone.
+
+Pirate forces are allowed to deploy as hidden units.
+   - Pirate conventional forces may start hidden inside of city buildings.
+   - These units remain hidden until they are voluntarily revealed during any End Phase or
+       discovered by a Snow Raven unit moving into the building.
+   - Hidden units may not move or make attacks.
+   - A unit discovered during the Movement Phase may make attacks during the Attack Phase.
+                                                                                                                          3
+
+
+Reinforcements:
+   - Each side may hold back up to 20% of their `Mech units as reinforcements, but must hold back
+       full lances, stars, or level IIs.
+   - The Snow Ravens may hot drop their reinforcements at the end of the Movement Phase of turn
+       2. Each dropping unit selects a clear location within 6" of a friendly unit. Roll 2D6 with a target
+       number of 5. On a success, the unit drops at the targeted location. On a failure, the unit suffers 1
+       point of damage and scatters like an artillery strike. Dropping units may not move or make
+       attacks on the turn they drop.
+   - The pirates may deploy from hidden points within 6" of a friendly unit at the end of the
+       Movement Phase of turn 2. Roll 2D6 with a target number of 5. On a success, the unit may
+       move normally. On a failure, the unit may only move half of its standard distance and receives
+       half of the TMM, as if it had suffered an MP hit. Deploying units may not make attacks on the
+       turn they deploy.
+
+                                Optional Rules
+
+The following optional rules are in effect:
+   - Multiple Attack Roll
+   - Formation initiative - each player moves at least one lance/star/level II per initiative activation.
+       There will be 3 activations. 1/3rd of the mech lances and conventional forces move per
+       activation. If the number of mech lances or conventional forces doesn't evenly split into thirds,
+       the first activation will be the biggest third of the forces. For example, with 10 mech lances, 4
+       lances would move, then 3 lances, then the last 3 lances.
+
+                                                                                                                          4
+
+
+                                      Scorecard
+
+During the event, players earn points for the following achievements. The players
+
+ Kills
+ (1 pt each, no max)
+ Objectives
+ (3 pts per building captured, 2 pt per building destroyed)
+ Sniper
+ (attempt long range attack on 11 or 12, 1 pt each, 3 pts max)
+ I Can Do This All Day
+ (survive a turn with 3 critical hits, 1 pt each)
+ Over the Hill
+ (attempt indirect fire, 1 pt total, 3 pts max)
+ Oh Yeah
+ (destroy a city building, 3 pt total)
+ Headshot
+ (roll a 12 Critical hit, 2 pts each)
+ Highlander Burial
+ (attempt a DFA, 2 pts each, 6 pts max)
+ Headhunter
+ (destroy (or evac) command lance `Mech, 3 pts each)
+ Most Kills
+ (5 pt bonus)
+ Most PV killed
+ (5 pt bonus)
+ Most VP from Objectives
+ (5 pt bonus)
+
+                                                                                                                          5

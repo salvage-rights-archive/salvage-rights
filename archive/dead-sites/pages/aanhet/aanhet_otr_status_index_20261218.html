@@ -1,0 +1,54 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html>
+<head>
+<link rel="stylesheet" type="text/css" href="/css/bt.css" title="Style">
+<link rel="shortcut icon" HREF="/gfx/sl.ico" />
+<title>Open Technical Readout status</title>
+</head>
+<body><div class="main">
+<h2><a href="/bt/index.html">BattleTech</a>: Open Technical Readout status</h2>
+<p><img name="snapshot" src="/gfx/otr/otro-20051107.gif" title="OTR 07-nov-2005" alt="" align="right">
+'Open TRO' is a program to design battle tech units on non-Windows systems.
+Target platforms at this time are *nix and Mac-OS*. Windows is a bit of a
+problem: it should work, but I do not want to attack HM.
+In principle I would like this program to be free or at a very modest fee,
+but at this time I'm not sure about the legal stuff.
+I'm writing this for my own pleasure, to learn wxWidgets,
+and to be able to design BT stuff on Linux.</p>
+
+<p>First target it a Linux vehicle and mech designer. It should also be able
+to read HM* files and TDB files (the first I know I can parse, I assume the
+second isn't much harder.). It should contain all level 1 - 3 tech. Target date
+for the first alpha is jun&nbsp;2006, but it won't be stable by then.</p>
+
+<dl>
+<dt>11 nov 2005</dt>
+<dd>Redesigning dropdown boxes (wxChoice) using reflection. Tricky question: is
+an XL the same equipment as a Light engine, or is it different, but should a
+unit have 1 of the 'group'. I need to think this out for those people who will
+try to create a large (compact) engine with torso mounted cockpit and xl
+gyro: you can't because you're 1 CT crit short...<br>
+The other problem I just posted on the <A href="http://forums.classicbattletech.com/">CBT</a> forum: can you put equipment in split criticals (small head).</dd>
+<dt><a href="javascript:window.document.images.snapshot.src='/gfx/otr/otro-20051107.gif';void 1;">7 nov 2005</a></dt>
+<dd>Mech setup formatting more or less final.<br>
+Split to several source files, more Makefile magic.</dd>
+<dt><a href="javascript:window.document.images.snapshot.src='/gfx/otr/otro-20051104.gif';void 1;">4 nov 2005</a></dt>
+<dd>Some formatting improvement.<br>
+Mech widgets grouping are now close to final.<br>
+Still thinking about equipment, but getting grips on the problem. I could just code it out, but let's see if there is a really elegant solution - which would also make it a lot more maintainable.</dd>
+<dt><a href="javascript:window.document.images.snapshot.src='/gfx/otr/otro-20051031.gif';void 1;">31 oct 2005</a></dt>
+<dd>Started on mech builder, designed (starleague) icon.<br>
+Much thinking about how to handle equipment.</dd>
+<dt><a href="javascript:window.document.images.snapshot.src='/gfx/otr/otro-20051027.gif';void 1;">27 oct 2005</a></dt>
+<dd>1st status field is now safe from menu.<br>
+Markup now in &lt;label&gt; &lt;value&gt; &lt;type&gt; style.<br>
+Select boxes depend on technology (okay so vehicles still can have compact
+engines in level-3 :-()<br>
+Better self awareness, and added engine and mech IS tables.</dd>
+<dt><a href="javascript:window.document.images.snapshot.src='/gfx/otr/otro-20051026.gif';void 1;">26 oct 2005</a></dt>
+<dd>Understands the correct weight/speed limitations.<br>
+Correctly nags when trowing away an altered design.<br>
+Need to figure out how I can stop the menu overwriting the 1st status field.
+</dd>
+</dl>
+</div></body></html>

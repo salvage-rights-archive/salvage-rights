@@ -1,0 +1,111 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Juncus_JS-93.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_juncus_js_93_pdf_20261218.pdf
+TITLE: Juncus_JS-93.pdf (Jeremy L Thompson BattleTech)
+
+VTOL RECORD SHEET                                                                                                                              ARMOR DIAGRAM
+                                                                                                                                                                                        Standard Armor
+VEHICLE DATA                                                        CREW DATA
+                                                                                                                                                                                            Front Armor
+Type: Juncus JS-93                    Tonnage: 23                   Crew:                                               Driving Skill:                                                           ( 10 )
+                                      Tech Base: Inner Sphere       Gunnery Skill:
+ Movement Points:                     Rules Level: Standard                                                                                                                                                              Rotor
+ Cruising: 12                                                                                                                                                                                                           Armor
+ Flanking: 18 [24]                                                  Co-Pilot Hit                 +1 Pilot Hit                                            +2
+ Movement Type: VTOL                                                                                                                                                                                                      ( 2 )
+ Engine Type: 140 Fuel Cell                                         Modifier to all skill rolls                         Modifier to Driving skill rolls
+                                                                                                                                                                                            Rear Armor
+Weapons & Equipment Inventory                    (hexes)                                                                                                                                          ( 6 )
+                                                Min Sht Med Lng
+# Type              Loc Dmg                      ---- -- --
+
+1 VTOL Jet Booster  BD [E]                                          CRITICAL DAMAGE
+
+1 Mast Mount        RO [E]                      ---- -- --                                                                                                      Left Side Armor ( 7 )                                          Right Side Armor ( 7 )
+
+1 Recon Camera      RO [E]                      ---- -- --          Flight Stabilizer*                                  +3 Engine Hit
+
+1 Remote            RO [E]                      ---- -- --          Sensor Hits                                                      +1 +2 +3 D
+
+Sensors/Dispenser                                                                                                       Stabilizers
+
+1 Vehicular Mine    BD [E]                      ---- -- --          Front                        Left                                Right
+
+Dispenser                                                           Rear
+
+1 Machine Gun       RS 2 [DB,AI]                --1 2 3             *Move at Cruising speed only
+
+1 Machine Gun       LS 2 [DB,AI]                --1 2 3
+
+                                                                    NOTES
+
+Ammo: (MG) 100, (Remote Sensors/Dispenser) 30,
+(Vehicular Mine Dispenser) 2
+Features Infantry Compartment (4 tons)
+
+  BV: 223
+
+                    VTOL COMBAT VEHICLE HIT LOCATION                                                                                                           VTOL ELEVATION TRACK
+
+                                          ATTACK DIRECTION                                                                                                   1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+
+                    FRONT                       REAR                SIDES
+
+        2*          Front (critical)            Rear (critical)     Side (critical)                                                     Turn
+                                                                                                                                        Elevation
+        3           Rotors                      Rotors              Rotors
+
+        4           Turret                      Turret              Turret
+
+        5           Right Side                  Left Side           Front
+
+        6           Front                       Rear                       Side
+
+        7           Front                       Rear                       Side
+
+        8           Front                       Rear                Side (critical)*                                                    Turn                 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+                                                                                                                                        Elevation
+        9           Left Side                   Right Side                 Rear
+
+        10          Rotors                      Rotors              Rotors
+
+        11          Rotors                      Rotors              Rotors
+
+12*                 Rotors (critical)*          Rotors (critical)*  Rotors (critical)*
+
+* A result of 2 or 12 (or an 8 if the attack strikes the side) may inflict a critical hit on the VTOL. For each such attack, apply          PHYSICAL ATTACKS AGAINST VTOLS TABLE
+damage normally to the armor in that section. The attacking player then immediately rolls once on the VTOL Combat Vehicle
+Critical Hits Table, below.                                                                                                             DIFFERENCE IN LEVELS                           TYPES OF PHYSICAL ATTACKS ALLOWED
+                                                                                                                                                   -1 or lower                                                     None
+ Damage Value / 10 (round up); see Rotor Hits, p. 197,Total Warfare. Additionally, damage to rotors slows down the                                       0
+VTOL. Each hit reduces the VTOL's Cruising MP by 1, meaning that the controlling player must also recalculate Flank MP;                                 1-2                                                 All except Punch
+multiply the new Cruising MP by 1.5 and round up. As with all damage, such movement penalties do not apply until the end                                 3                                                  All except Kick
+of the phase in which the damage occurred.                                                                                                              4+                                        Club and Physical Weapons Only
+
+ If the VTOL has no turret, a turret strike hits Rotors                                                                                                                                                            None
+
+                                                VTOL COMBAT VEHICLE CRITICAL HITS TABLE
+
+                               FRONT                        SIDE                     LOCATION HIT                                                                 ROTORS                     TURRET
+                                                                                          REAR                                                                  No Critical Hit           No Critical Hit
+               2-5  No Critical Hit             No Critical Hit                                                                                                 Rotor Damage
+                                                                                     No Critical Hit                                                            Rotor Damage                  Stabilizer
+                6          Copilot Hit          Weapon Malfunction                 Cargo/Infantry Hit                                                           Rotor Damage                 Turret Jam
+                                                                                  Weapon Malfunction                                                         Flight Stabilizer Hit     Weapon Malfunction
+                7   Weapon Malfunction          Cargo/Infantry Hit                                                                                           Flight Stabilizer Hit          Turret Locks
+                                                                                         Stabilizer                                                                                     Weapon Destroyed
+                8           Stabilizer                  Stabilizer                 Weapon Destroyed                                                               Engine Hit              Ammunition**
+                                                                                                                                                              RotorsDestroyed            Turret Blown Off
+                9              Sensors          Weapon Destroyed                          Sensors
+                                                                                     Ammunition**
+               10              Pilot Hit              Engine Hit
+                                                                                       Fuel Tank*
+               11   Weapon Destroyed            RotorsDestroyed
+
+               12   Crew Killed                       Fuel Tank*
+
+                  *Only if the VTOL has an ICE engine. For VTOLs with fusion engines, treat this result as Engine Hit.
+                  ** If the VTOL carries no ammunition, treat this result as Weapon Destroyed.
+
+� 2026 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

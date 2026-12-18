@@ -1,0 +1,123 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Atlas_AS7-C3.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_atlas_as7_c3_pdf_20261218.pdf
+TITLE: Atlas_AS7-C3.pdf (Jeremy L Thompson BattleTech)
+
+ARMOR DIAGRAM
+
+                                                                                                                                  Standard Armor
+
+                                                                                                                                                   He ad ( 9 )
+
+                                                                                                                                  Le ft Tors o                  Right Tors o
+                                                                                                                                         ( 32 )                  ( 32 )
+
+                              BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                                    WARRIOR DATA
+
+Type: Atlas AS7-C3            Tonnage: 100                                    Name:           Piloting Skill:
+                                                                              Gunnery Skill:
+ Movement Points:             Tech Base: Inner Sphere
+ Walking: 2
+ Running: 3                   Rules Level: Experimental                            Hits Taken 1 2 3 4 5 6
+ Jumping: 2                                                                   Consciousness # 3 5 7 10 11 Dead
+ Engine Type: 300 Fusion      Role:       Juggernaut
+
+Weapons & Equipment Inventory              (hexes)
+                                          Min Sht Med Lng
+# Type               Loc Ht Dmg            --1 2 8
+
+1 Arrow IV           LT/LA 10 20[AE,S,F]
+
+2 Machine Gun        RA -- 2 [DB,AI]      --1 2 3                                                                    Le ft Arm                     Ce nte r                   Right Arm
+                                                                                                                        ( 34 )                      Tors o                       ( 34 )
+1 Light Machine Gun  RL -- 1 [DB,AI]      --2 4 6                                                                                                   ( 48 )
+                                                                                                                    Le ft                                                           Rig ht
+2 A-Pod              LL -- [PB,OS,AI]     ---- -- --                                                                Le g                           Ce nte r                          Le g
+                                                                                                                    ( 42 )                         Tors o                           ( 42 )
+1 Chain Drape        RT/LT -- [E]         ---- -- --                                                                                                ( 14 )
+
+(Poncho)
+
+2 Cargo (0.5 tons)   RT -- [E]            ---- -- --
+
+Ammo: (Arrow IV) 5, (Arrow IV DC-M) 1, (Arrow IV FA) 5,                                                                  Le ft                                      Rig ht
+(Arrow IV Inferno) 5, (Arrow IV T-FASCAM) 5, (LMG) 200,                                                             Tors o Re ar                                Tors o Re ar
+(MG) 200
+Quirks: Battle Fists (LA), Battle Fists (RA), Command Mech,                                                             ( 10 )                                      ( 10 )
+Distracting, Improved Communications
+
+  BV: 1,527                                                                                                         INTERNAL STRUCTURE DIAGRAM
+
+ CRITICAL TABLE                                                                                                                   Standard Structure                                 Heat
+                                                                                                                                                                                     Scale
+        Left Arm                           Head                                                                                             He ad               Right Tors o ( 21 )
+                                                                                                                    Le ft Tors o ( 21 )                                              Overflow
+       1. Shoulder                        1. Life Support
+       2. Upper Arm Actuator              2. Sensors                                  Right Arm                                                                                      30 *
+       3. Lower Arm Actuator              3. Cockpit
+                                          4. Command Console                         1. Shoulder                                                                                     29
+1-3 4. Hand Actuator                      5. Sensors                                 2. Upper Arm Actuator
+                                          6. Life Support                            3. Lower Arm Actuator                                                                           28 *
+       5. Arrow IV
+       6. Arrow IV                         Center Torso                       1-3 4. Machine Gun                    Le ft                                       Rig ht               27
+                                                                                                                    Arm
+       1. Arrow IV                        1. Fusion Engine                           5. Machine Gun                 ( 17 )                                      Arm                  26 *
+       2. Arrow IV                        2. Fusion Engine                           6. Ammo (MG) 200
+       3. Arrow IV                                                                                                         Le ft                                ( 17 )               25 *
+                                   1-3 4. Gyro 3. Fusion Engine                      1. Roll Again                         Le g
+4-6 4. Arrow IV                                                                      2. Roll Again                        ( 21 )                 Ce nte r                            24 *
+                                          5. Gyro                                    3. Roll Again                                               Tors o
+       5. Roll Again                      6. Gyro                                                                                                 ( 31 )                             23 *
+       6. Roll Again                                                          4-6 4. Roll Again
+                                          1. Gyro                                                                                                                                    22 *
+        Left Torso                        2. Fusion Engine                           5. Roll Again
+                                          3. Fusion Engine                           6. Roll Again                                                              Rig ht               21
+       1. Arrow IV
+       2. Arrow IV                 4-6 4. Fusion Engine                               Right Torso                                                               Le g 20 *
+       3. Arrow IV
+                                          5. Jump Jet                                1. Heat Sink                                                               ( 21 )
+1-3 4. Arrow IV                           6. Jump Jet                                2. Ammo (Arrow IV DC-M) 1
+                                                                                     3. Ammo (Arrow IV FA) 5                                                                   19 *
+       5. Arrow IV                          Engine Hits
+       6. Arrow IV                             Gyro Hits                      1-3 4. Ammo (Arrow IV Inferno) 5                                                                       18 *
+
+       1. Arrow IV                         Sensor Hits                               5. Ammo (Arrow IV T-FASCAM) 5                                                                   17 *
+       2. Arrow IV                         Life Support                              6. Ammo (Arrow IV) 5
+       3. Arrow IV                                                                                                  HEAT DATA                                                        16
+                                                                                     1. Chain Drape Poncho
+4-6 4. Chain Drape Poncho                                                            2. Chain Drape Poncho           Heat                                       Heat Sinks:          15 *
+                                                                                     3. Chain Drape Poncho          Level*
+       5. Chain Drape Poncho                                                                                                        Effects                     13 14 *
+       6. Chain Drape Poncho                                                  4-6 4. Cargo                            30    Shutdown
+                                                                                                                      28    Ammo Exp, avoid on 8+                                    13 *
+        Left Leg                                                                     5. Cargo                         26    Shutdown, avoid on 10+
+                                                                                     6. Roll Again                    25    -5 Movement Points                                       12
+       1. Hip                                                                                                         24    +4 Modifier to Fire
+       2. Upper Leg Actuator                                                                                          23    Ammo Exp, avoid on 6+                                    11
+       3. Lower Leg Actuator                                                                                          22    Shutdown, avoid on 8+
+       4. Foot Actuator                                                                                               20    -4 Movement Points                                       10 *
+       5. A-Pod                                                                                                       19    Ammo Exp, avoid on 4+
+       6. A-Pod                                                                                                       18    Shutdown, avoid on 6+                                    9
+                                                                                                                      17    +3 Modifier to Fire
+                                                                                                                      15    -3 Movement Points                                       8*
+                                                                                                                      14    Shutdown, avoid on 4+
+                                                                                                                      13    +2 Modifier to Fire                                      7
+                                                                                                                      10    -2 Movement Points
+                                                                                Right Leg                              8    +1 Modifier to Fire                                      6
+                                                                                                                       5    -1 Movement Points
+                                                                              1. Hip                                                                                                 5*
+                                                                              2. Upper Leg Actuator
+                                                                              3. Lower Leg Actuator                                                                                  4
+                                                                              4. Foot Actuator
+                                                                              5. Light Machine Gun                                                                                   3
+                                                                              6. Ammo (LMG) 200
+                                                             Damage Transfer                                                                                                         2
+                                                                  Diagram
+                                                                                                                                                                                     1
+
+                                                                                                                                                                                     0
+
+� 2026 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

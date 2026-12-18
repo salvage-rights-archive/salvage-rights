@@ -1,0 +1,209 @@
+SOURCE: http://builtforwar.blogspot.com/2020/05/
+LIVE FETCH: 20261218 UTC
+FILE: pages/builtforwar/builtforwar_05_d2383e_index_20261218.html
+TITLE: Built for War: 05
+
+Monday, May 11, 2020
+Art Process: the Mystic
+Someone was recently asking me how the art process goes, and I said, "Sounds like a blog post". So, how does a unit get from this:
+To a piece of TRO-ready art?
+To an extent, it depends on the artist. When we got our first units done by Anthony Scroggins (ShimmeringSword) I just gave him the stat sheet and then hung out in a stream and gave feedback while he sketched. But that's an unusual way to do it.
+The more typical process starts with looking through a ton of pictures and picking out a few for inspiration. For the Mystic , I went through and looked at all the Nova Cat mechs and picked out the classic Nova Cat as the main inspiration, with influence from the Huntsman as well.
+Looking at other Mechs, the Nova Cat influenced the final choice of leg design.
+I always try to include a couple of pieces that aren't connected with BattleTech, to try to keep everything from looking too samey. I had two pieces that I liked for the more smooth and organic look I wanted for the Mystic , to reflect it's reflective (heh) armor.
+Having got a bit of an idea of what I want, I then wrote a short bit about what I was looking for:
+MYSTIC
+Look - Sleek and sharp. Torso
+shape based on Mystic1, Mystic2, Huntsman, and Shadow Cat.  Ignore the
+shoulders on the Huntsman, I'm not counting those as part of the torso.
+The legs, like the Novastar, should have the same joints as the Nova Cat
+and Cave Lion. The missile tubes should have a hatch or cover so that
+when they're closed the torso looks relatively smooth.
+Pose/Background
+- Directly inspired by the piece labelled Mystic_Scene, as well as the
+brief shots of mechs walking through the forest in the Mechwarrior 4
+intro cinematic.The Mystic should look like it's
+moving a bit faster, though, as if it's evading a distant target's
+fire. I'd say the legs should be angled towards the side, as opposed to
+being in line with the way the torso is pointing. The PoV angle doesn't
+need to be exactly the same. Only environmental difference is it should
+be snowy or misty. Should have commissioned the Spirit Cat's new BA in
+that last batch, so they could fill in for the Elementals here...
+Quirks - Low Profile
+Overall, my goal is usually to provide a visual palette to work from,
+rather than looking for very specific things. The "Pose/Background" is
+sometimes totally ignored, sometimes directly implemented. I usually
+don't really care - I'm just trying to provide a lot to work from to
+avoid wasting artist time. With a bit of a painting and drawing
+background, I know things can change as you put them on paper, and
+something you thought would look great you end up trying to scrape off
+the canvas the next day, so I don't want to be too restrictive.
+That done, I send it off to the artist (for the Mystic , Matt Plog). And then, anticipation.
+A little while later, Matt sends back this sketch:
+Then I send the sketch to a few test viewers. Sadly, I don't have those comments archived for the Mystic , but as I recall there weren't that many for it. I know the shoulders, oddly, drew the most comments. Anyways, once I gather some feedback, I pick out the issues that I think need addressing, and add my own thoughts:
+MYSTIC: Structurally, the legs are the wrong way around - they should have the
+"cat's leg" look the Huntsman and Nova Cat do, where there's a knee at
+the front. The pelvis assembly is also bit too big. The armor should
+bring in a bit of the smoothness the Quicksilver has, I think that
+worked really well to indicate reflective armor visually. Only other
+tweaks are minor - move the LRM rack over towards the shoulder a bit,
+and possibly back towards the rear of the mech a little. I think the AMS
+should be moved, and look less bulbous. You can move it wherever you
+like on the torso, I can rearrange crits as needed so that it fits the
+visual. Same goes for the ECM if it needs to move to accommodate the
+AMS.
+One thing that I like about this back-and-forth that you can see here is that I try to have the stats, fiction, and art all work together. Here it's pretty minor, two small systems being moved around. Sometimes it's bigger, like a big gun moving from a torso to an arm, or giving the unit a quirk like "Low Profile".
+That feedback goes to the artist, and then the next sketch comes back. I had actually forgotten that the Mystic went through as much revision as it did - I was uploading the picture below this one when I said "Wait a second, sketch III?" and went and dug out sketch II.
+Matt Plog is a pro and most of the time I can approve his second sketch with maybe one minor tweak and just trust him to fix it and finalize it in one go. In the case of the Mystic , however, there were a couple of specific things I was looking for.
+Mystic : I was trying to communicate that it
+should feel like, for example, the attached "Mystic2" pic, in terms of
+both being both smooth and "sharp". Sorry for the confusion. Also
+attached an edit to show what I mean about the leg joints. Lose the ammo
+drum on top of the AMS. The TAG should move to the other side of the
+cockpit.
+Sometimes I quickly make a mockup showing something that I want, and this was one of those times, because I really wanted a particular look to the legs.
+Sketch III came back, and was pretty close to what I had in mind:
+So I said:
+Like the even sleeker look, largely good to go. I think the thighs
+should keep their overall length but the lower legs should be moved down
+and some poleyns added. Only other change is to move the SRMs over a
+little and make them a bit larger so they fit into that large part of
+the curve. Also, the little "winglets" coming off the cockpit have
+confused people. Go ahead and finish it, I trust you to make it look
+good.
+And then waited for the finished piece. As I said above, Matt is a pro and working with him is usually not this involved. I picked the Mystic for this post because it had more "process" to it than most, so it's got some more room for insight. And the final product is one of my favorites:
+Posted by
+J DeBoe
+at
+9:51 PM
+1 comment:
+Email This BlogThis! Share to X Share to Facebook Share to Pinterest
+Newer Posts
+Older Posts
+Home
+Subscribe to:
+Posts (Atom)
+Contact
+Feedback, questions, praise?
+Talk to us!
+Preview TRO Download
+Get it here
+Contribute
+Your contribution will go directly to paying for art.
+We're immensely grateful for your support.
+If you have any questions about contributing, email me.
+What is Built for War?
+Built for War is a collaborative fan TRO for the Battletech universe that features new units with new art, stats, and writing.
+The TRO will cover units produced by the nations of the Inner Sphere and Periphery to fight in the renewed conflicts of the 32nd century. New mechs are the primary focus, though they'll be accompanied by tanks, battle armor, and more. Bleeding-edge technical advancements and ancient technologies revived in desperation will meet in battle.
+For more info, read this post.
+Meet the Team
+Josh DeBoe: Head Developer
+I got started on Mechwarrior 2 back in 1995, and was interested in Battletech forever after. I didn't really get into the tabletop game until 2008, when I ran across a thread on Battletech and was drawn in. What really hooked me was the ability to design and build your own units and use them on the table alongside the official stuff. After years of designing mechs and helping others make their own, I decided to start work on a fan TRO to bring our designs to life. I've also been running a campaign set in 3145 since 2014, in which agents of SAFE try to protect the reformed FWL from exterior plots.
+Chris Hart: Assistant Developer
+I've been playing Battletech in one form or another since 1998, whether computer games or tabletop. I've run a number of tabletop campaigns in the Battletech setting, most often set in an alternate history - experience that will help with setting things up for this TRO. My biggest ran from 2005 to 2012, with two days of gaming a week. Started in 3049, with nine players taking the role invading Clans and spheroid Houses, and ran until the end of our AU version of the Jihad that left the Inner Sphere almost unrecognizable. My current game follows the players and their mercenary company, Wallen's Vanguards, as they adventure around the Inner Sphere in the 3100's and face an oncoming attack from the resurgent Republic of the Sphere.
+Doug Buchanan: Assistant Developer
+Unlike Josh and Chris, I was only introduced to BattleTech in 2011. I was hooked after playing an introductory MegaMek game. Then I was introduced to Solaris SkunkWerks and my productivity has never quite recovered. I've since played in or run several MegaMek and AToW campaigns, and introduced a few people to tabletop BattleTech. I got involved in this project as one of the big custom unit nuts in our little community and to promote my obsessive love of light mechs.
+Archive
+▼
+2020
+(6)
+►
+July
+(2)
+►
+June
+(2)
+▼
+May
+(1)
+Art Process: the Mystic
+►
+April
+(1)
+►
+2019
+(2)
+►
+April
+(1)
+►
+February
+(1)
+►
+2018
+(6)
+►
+August
+(1)
+►
+April
+(3)
+►
+March
+(1)
+►
+February
+(1)
+►
+2017
+(13)
+►
+December
+(1)
+►
+November
+(1)
+►
+October
+(1)
+►
+September
+(1)
+►
+July
+(1)
+►
+June
+(1)
+►
+May
+(1)
+►
+April
+(1)
+►
+March
+(1)
+►
+February
+(2)
+►
+January
+(2)
+►
+2016
+(13)
+►
+December
+(1)
+►
+November
+(2)
+►
+October
+(2)
+►
+September
+(2)
+►
+August
+(1)
+►
+July
+(1)
+►
+April
+(4)
+|
+|
+Awesome Inc. theme. Powered by Blogger .

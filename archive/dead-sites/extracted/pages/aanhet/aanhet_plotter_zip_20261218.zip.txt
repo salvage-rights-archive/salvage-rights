@@ -1,0 +1,27 @@
+SOURCE: http://games.aanhet.net/bt/plotter/plotter.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/aanhet/aanhet_plotter_zip_20261218.zip
+TITLE: Fallguy's Distance Plotter zip (games.aanhet.net)
+
+ZIP archive with 2 entries:
+  readme.txt (823 bytes)
+  Distance Plotter.xls (4487680 bytes)
+
+--- Preview: readme.txt ---
+This spreadsheet was made using Excel 97 on my home computer. It is specificly
+for calculating the distances between BattleTech systems and plotting Jumpship
+paths using rule conventions of Classic Battletech©. Feel free to use this
+worksheet for your own use, but you may not sell it or use it in a commercial
+way without my express permition or the permision of WizKids, LLC or Fantasy
+Productions LLC.
+
+Note: This version is a very early release for general bug testing in public use.
+The final release should be a lot cleaner looking.
+
+Any questions or comments may be directed to me at:
+RobM1973@sbcglobal.net
+
+BattleTech is a registered trademark of WizKids, LLC © 2001 All Rights Reserved.
+ClassicBattleTech.com copyright © 2001 Fantasy Productions LLC.
+www.wizkidsgames.com
+www.classicbattletech.com

@@ -1,0 +1,13 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/dbmechs.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_dbmechs_zip_20261218.zip
+TITLE: dbmechs.zip (Old BattleTech custom design)
+
+ZIP archive with 7 entries:
+  3025.zip (120887 bytes)
+  2751.zip (16095 bytes)
+  3050.zip (114845 bytes)
+  3055.zip (55383 bytes)
+  3058.zip (49395 bytes)
+  3060.zip (40139 bytes)
+  clans.zip (107143 bytes)

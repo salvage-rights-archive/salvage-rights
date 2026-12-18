@@ -1,0 +1,134 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/Atlas_AS7-X_B.1.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_atlas_as7_x_b_1_pdf_20261218.pdf
+TITLE: Atlas_AS7-X_B.1.pdf (Jeremy L Thompson BattleTech)
+
+ARMOR DIAGRAM
+
+                                                                                                                                  Standard Armor
+
+                                                                                                                                                   He ad ( 9 )
+
+                                                                                                                                  Le ft Tors o                  Right Tors o
+                                                                                                                                         ( 32 )                  ( 32 )
+
+                                      BATTLEMECH RECORD SHEET
+
+'MECH DATA                                                                   WARRIOR DATA
+
+Type: Atlas AS7-X B "Nutcracker"                                             Name:
+                                                                             Gunnery Skill:
+Movement Points:                      Tonnage: 100                                                 Piloting Skill:
+
+Walking: 3                            Tech Base: Mixed
+
+Running: 5                            Rules Level: Standard                         Hits Taken 1 2 3 4 5 6
+                                                                             Consciousness # 3 5 7 10 11 Dead
+Jumping: 0                            Role:       Juggernaut
+
+Engine Type: 300 Fusion
+
+Weapons & Equipment Inventory                          (hexes)
+                                                  Min Sht Med Lng
+Qty Type                      Loc Ht Dmg           --3 6 9
+
+1 Medium Laser                LA 3 5 [DE]
+
+1 Medium Laser                RA 3 5 [DE]         --3 6 9                                                            Le ft Arm                     Ce nte r                   Right Arm
+                                                                                                                        ( 34 )                      Tors o                       ( 34 )
+1 LRM 20                      LT 6 1/Msl          6 7 14 21                                                                                         ( 47 )
+                                                                                                                    Le ft                                                           Rig ht
+                                      [M,C,S]                                                                       Le g                           Ce nte r                          Le g
+                                                                                                                    ( 41 )                         Tors o                           ( 41 )
+1 SRM 6                       LT 4 2/Msl          --3 6 9                                                                                           ( 14 )
+
+                                      [M,C,S]
+
+1 AC/20                       RT 7 20 [DB,S] -- 3 6 9
+
+2 Medium Laser                CT 3 5 [DE]         --3 6 9
+
+Total Heat (Dissipation): 29 (40)
+
+Ammo: (AC/20) 10, (LRM 20) 12, (SRM 6) 15                                                                                Le ft                                      Rig ht
+Quirks: Battle Fists (LA), Battle Fists (RA), Command Mek,                                                          Tors o Re ar                                Tors o Re ar
+Distracting, Improved Communications
+                                                                                                                        ( 10 )                                      ( 10 )
+
+BV: 1,955                                                                                                                 INTERNAL STRUCTURE DIAGRAM
+
+                                                                                                                                  Standard Structure                                 Heat
+                                                                                                                                                                                     Scale
+CRITICAL TABLE                                                                                                                              He ad
+                                                                                                                    Le ft Tors o ( 21 )                                              Overflow
+                                               Head                                                                                                             Right Tors o ( 21 )
+
+          Left Arm                           1. Life Support                          Right Arm                                                                                      30*
+                                             2. Sensors
+         1. Shoulder                         3. Cockpit                              1. Shoulder                                                                                     29
+         2. Upper Arm Actuator               4. Roll Again                           2. Upper Arm Actuator
+         3. Lower Arm Actuator               5. Sensors                              3. Lower Arm Actuator                                                                           28*
+                                             6. Life Support
+1-3 4. Hand Actuator                                                         1-3 4. Hand Actuator
+                                                                                                                    Le ft                                       Rig ht               27
+         5. Double Heat Sink [Clan]                                                  5. Double Heat Sink [Clan]     Arm                                         Arm                  26*
+         6. Double Heat Sink [Clan]                                                  6. Double Heat Sink [Clan]     ( 17 )                                      ( 17 )               25*
+
+         1.  Double Heat Sink [Clan]           Center Torso                          1.  Double Heat Sink [Clan]                                 Ce nte r                            24*
+         2.  Double Heat Sink [Clan]                                                 2.  Double Heat Sink [Clan]                                 Tors o                              23*
+         3.  Medium Laser                     1. Fusion Engine                       3.  Double Heat Sink [Clan]                                  ( 31 )                             22*
+             Roll Again                       2. Fusion Engine                           Double Heat Sink [Clan]                                                                     21
+4-6 4.       Roll Again                       3. Fusion Engine               4-6 4.      Medium Laser                     Le ft                                 Rig ht               20*
+             Roll Again                                                                  Roll Again                       Le g                                   Le g                19*
+         5.                           1-3 4. Gyro                                    5.                                   ( 21 )                                ( 21 )
+         6.                                                                          6.
+                                              5. Gyro
+                                              6. Gyro
+
+          Left Torso                          1.  Gyro                                Right Torso                                                                                    18*
+                                              2.  Fusion Engine
+         1. Double Heat Sink [Clan]           3.  Fusion Engine                      1. AC/20                                                                                        17*
+         2. Double Heat Sink [Clan]               Fusion Engine                      2. AC/20
+         3. LRM 20                    4-6 4.      Medium Laser                       3. AC/20                       HEAT DATA                                                        16
+                                                  Medium Laser
+1-3 4. LRM 20                                 5.                             1-3 4. AC/20                                                          Double Heat Sinks:                15*
+                                              6.
+         5. LRM 20                                                                   5. AC/20
+         6. LRM 20                                                                   6. AC/20                       Heat                                        20 (40)
+
+                                                   Engine Hits                                                      Level*        Effects                                            14*
+                                                     Gyro Hits
+         1.  LRM 20                                                                  1.  AC/20                      30 Shutdown                                                      13*
+         2.  SRM 6                                Sensor Hits                        2.  AC/20
+         3.  SRM 6                                Life Support                       3.  AC/20                      28 Ammo Exp, avoid on 8+ 12
+             Ammo (LRM 20) 6                                                             AC/20                      26 Shutdown, avoid on 10+
+4-6 4.       Ammo (LRM 20) 6                                                 4-6 4.      Ammo (AC/20) 5
+             Ammo (SRM 6) 15                                                             Ammo (AC/20) 5             25 -5 Movement Points                                            11
+         5.                                                                          5.
+         6.                                                                          6.                             24 +4 Modifier to Fire                                           10*
+
+                                                                                                                    23 Ammo Exp, avoid on 6+                                         9
+
+                                                                                                                    22 Shutdown, avoid on 8+
+                                                                                                                    20 -4 Movement Points 8*
+
+                                                                                                                    19 Ammo Exp, avoid on 4+                                         7
+
+  Left Leg                                                                     Right Leg                            18 Shutdown, avoid on 6+                                         6
+
+1. Hip                                                                       1. Hip                                 17 +3 Modifier to Fire                                           5*
+2. Upper Leg Actuator                                                        2. Upper Leg Actuator
+3. Lower Leg Actuator                                                        3. Lower Leg Actuator                  15 -3 Movement Points                                            4
+4. Foot Actuator                                                             4. Foot Actuator
+5. Double Heat Sink [Clan]                                                   5. Double Heat Sink [Clan]             14 Shutdown, avoid on 4+
+6. Double Heat Sink [Clan]                                                   6. Double Heat Sink [Clan]
+                                                                                                                    13 +2 Modifier to Fire                                           3
+
+                                                            Damage Transfer                                         10 -2 Movement Points                                            2
+                                                                 Diagram
+                                                                                                                    8 +1 Modifier to Fire                                            1
+
+                                                                                                                    5 -1 Movement Points                                             0
+
+� 2026 The Topps Company, Inc. Classic BattleTech, BattleTech, 'Mech and BattleMech are trademarks of The Topps Company, Inc. All rights reserved.
+       Catalyst Game Labs and the Catalyst Game Labs logo are trademarks of InMediaRes Production, LLC. Permission to photocopy for personal use.

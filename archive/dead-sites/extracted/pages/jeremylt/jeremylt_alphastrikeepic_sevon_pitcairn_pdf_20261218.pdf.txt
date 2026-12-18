@@ -1,0 +1,101 @@
+SOURCE: https://raw.githubusercontent.com/Eudicods/battletech-site/main/source/pdfs/AlphaStrikeEpic-Sevon-Pitcairn.pdf
+LIVE FETCH: 20261218 UTC
+FILE: pages/jeremylt/jeremylt_alphastrikeepic_sevon_pitcairn_pdf_20261218.pdf
+TITLE: AlphaStrikeEpic-Sevon-Pitcairn.pdf (Jeremy L Thompson BattleTech)
+
+Alpha Strike Epic
+
+                                      Pitcairn Legion Event Packet
+
+       The Outworlds Alliance forces represent the First Pitcairn Legion. There are separate PV limits
+for the BattleMech and conventional forces, and these limits may adjust during force creation.
+BattleMech PV Limit: 1400
+Conventional PV Limit: 300
+Special Abilities:
+
+    Bank Initiative
+
+                                                                                                                          1
+
+
+                                Force Options
+
+Master Unit List:
+       Federated Suns Faction List
+
+Availability Table:
+       Light:
+               COM-2D Commando, FLC-4N Falcon, FS9-A Firestarter, STG-3R Stinger,
+               WSP-1 WSP-1A Wasp
+       Medium:
+               DV-1S DV-6M Dervish, SHD-1R SHD-2H Shadow Hawk, WVR-6R Wolverine
+       Heavy:
+               BKX-1X BKX-7K BattleAxe, CRD-3R Crusader, HMH-3D Hammerhands,
+               RFL-1N Rifleman, WHM-6R Warrhammer
+       Assault:
+               BNC-1E BNC-3E Banshee, LGB-0W Longbow, MSK-6S MSK-8B Mackie,
+               STK-3F Stalker
+       Combat Vehicles:
+               AC/2 Carrier, Condor Heavy Hover Tank, LRM Carrier, LTV-4 Hovertank,
+               SRM Carrier, T-12 Tiger Medium Tank,
+               Cobra Transport VTOL
+       Industrial Mechs:
+               Buster (AC, PPC), Crosscut (Flamer, Rocket), GTX2 Daedalus (Mil),
+               Harvester Ant (MG, LRM), Powerman (Laser, SRM), QUA-51T Quasit
+
+                                                                                                                          2
+
+
+                                Force Building
+
+Command Lance:
+       4 BattleMechs, any chassis from the Master Unit List faction/era list up to 2581,
+       may be a mixed lance
+       Battalion commander is skill 2
+       Commander has an SPA up to cost 3 (no disruptive ones that break phase flow)
+       Command lance members are skill 3
+
+BattleMech Companies:
+       Each company must consist of "pure" lances of a single chassis, but a lance may mix variants.
+       For example, a light lance may contain both WSP-1 and WSP-1A Wasps.
+       All BattleMech forces must follow the availability table. 1/4 of the units may be swapped to a
+       different variant from on the Master Unit List from up to 2581.
+       Company commander is skill 3
+       Company members are skill 4
+       Striker Company:
+               3 lances, light and medium mechs only, at least 1 light lance
+       Battle Company:
+               3 lances, medium and heavy mechs only, at least 1 medium lance
+       Heavy Company:
+               3 lances, heavy and assault mechs only, no more than 1 assault lance
+
+Armor Company:
+       All of the combat vehicles must come from the availability table but may be a different variant
+       2 ground vehicle lances, each lance has 2 pairs of matching ground vehicles
+       1 VTOL lance, 2 pairs of matching VTOLs
+       Company members are skill 4
+
+Militia Lance:
+       4 IndustrialMechs, does not need to be "pure"
+       All of the IndustrialMechs must come from the availability table.
+       Militia members are skill 5
+
+Infantry Company:
+       Units come from the Master Unit List faction/era list
+       3-4 conventional platoons from the Master Unit List with movement type "f" or "j"
+       Company members are skill 4
+
+                                                                                                                          3
+
+
+                                      Assets
+
+The Pitcairn Legion has the following assets available:
+            6 irregular platoons (Foot Ballistic Rifle Infantry, skill 6, commanded by GM)
+            1 Command Post
+            1 Fire Control center
+            1 Forward Controller center
+            1 Mech repair station (can only repair armor, not structures or crits)
+            Off-map artillery and aerospace assets
+
+                                                                                                                          4

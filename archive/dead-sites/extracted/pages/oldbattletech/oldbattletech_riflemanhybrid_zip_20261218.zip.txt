@@ -1,0 +1,104 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/riflemanhybrid.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_riflemanhybrid_zip_20261218.zip
+TITLE: riflemanhybrid.zip (Old BattleTech custom design)
+
+ZIP archive with 3 entries:
+  riflemanhybrid.gif (28568 bytes)
+  Rifleman Hybrid.hmp (1076 bytes)
+  Rifleman Hybrid.txt (3626 bytes)
+
+--- Preview: Rifleman Hybrid.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Rifleman Hybrid
+Tech:          Inner Sphere / 3025
+Config:        Biped BattleMech
+Rules:         Level 1, Custom design
+
+Mass:          60 tons
+Chassis:       Kallon Type 4/Earthwerk Archer/StarCorp 100 Standard
+Power Plant:   240 Pitban Fusion
+Walking Speed: 43.2 km/h
+Maximum Speed: 64.8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Kallon Royalstar/Maximilian 100/Leviathan Plus Standard
+Armament:      
+  1 Donal PPC
+  2 Diverse Optics Type 18 Medium Lasers
+  2 Magna Mk II Medium Lasers
+  1 Doombud LRM 20
+Manufacturer:  Samuel SHORTY Sneede  Snords Irregulars
+  Location:    Clinton
+Communications System:  Tek BattleCom
+Targeting & Tracking System:  Tek Tru-Trak
+
+Overview: 25
+Cranston Snord's Irregulars
+
+Designed, Constructed, Maintained, & piloted by Samuel 
+"Shorty" Sneede, Snord's unofficial chief tech.
+
+     "Shorty's mech is a homemade monster.  Most of the 
+parts were scavanged from a Warhammer and  Rifleman.  
+Though the mech looks lopsided, Sneede's excellent 
+technician skills have it in good working order.
+     At first glimpse of Shorty's 'Mech, most Warriors burst 
+into laughter.  It has the right and center torso of a 
+Rifleman, the right arm of a Warhammer, and the left arm 
+and torso from a specially refitted Archer.  Shorty did a lot 
+of painstaking work on the 'Mech, however, and it 
+functions perfectly."
+
+--------------------------------------------------------
+Type/Model:    Rifleman Hybrid
+Mass:          60 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  99 pts Standard               0      6.00
+Engine:        240                  6     11.50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     14 Single                    5      4.00
+ (Heat Sink Loc: 1 HD, 1 RA, 1 CT, 1 LL, 1 RL)
+Gyro:                                        4      3.00
+Cockpit, Life Supt., Sensors:                5      3.00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA        14       .00
+Armor Factor:  143 pts Standard              0      9.00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             20         22      
+   Center Torso (Rear):                  4      
+   L/R Side Torso:           14      22/15      
+   L/R Side Torso (Rear):              6/2      
+   L/R Arm:                  10      20/20      
+   L/R Leg:                  14      12/12      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 PPC                    RA     10           3      7.00
+1 Medium Laser           LA      3           1      1.00
+1 Medium Laser           RT      3           1      1.00
+1 Medium Laser           LT      3           1      1.00
+1 LRM 20                 LT      6   12      7     12.00
+  (Ammo Locations: 2 LT)
+1 Medium Laser           CT(R)   3           1      1.00
+--------------------------------------------------------
+TOTALS:                         28          48     59.50
+Crits & Tons Left:                          30       .50
+
+Calculated Factors:
+Total Cost:        5'126'080 C-Bills
+Battle Value:      947
+Cost per BV:       5'412.97
+Weapon Value:      918 / 918 (Ratio = .97 / .97)
+Damage Factors:    SRDmg = 13;  MRDmg = 14;  LRDmg = 7
+BattleForce2:      MP: 4,  Armor/Structure: 4/5
+                   Damage PB/M/L: 2/2/1,  Overheat: 2
+                   Class: MH;  Point Value: 9
+
+

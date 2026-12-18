@@ -1,0 +1,200 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/cygnus.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_cygnus_zip_20261218.zip
+TITLE: cygnus.zip (Old BattleTech custom design)
+
+ZIP archive with 8 entries:
+  Dossier Domonic Voeller.pdf (219925 bytes)
+  Cygnus Collin Tolek.hmp (3514 bytes)
+  Cygnus Collin Tolek.txt (5496 bytes)
+  Cygnus Domonic Voeller.hmp (3164 bytes)
+  Cygnus Domonic Voeller.txt (5150 bytes)
+  Cygnus.hmp (910 bytes)
+  Cygnus.txt (2920 bytes)
+  Dossier Collin Tolek.pdf (171433 bytes)
+
+--- Preview: Cygnus Collin Tolek.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Cygnus Collin Tolek 
+Tech:          Mixed Tech  /  3075
+Config:        Biped BattleMech
+Rules:         Level 3, Standard design
+
+Mass:          95 tons
+Chassis:       Type BMH-7 Endo Steel (C)
+Power Plant:   380 GM XL Fusion (C)
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    HH34 Standard
+Armament:      
+  2 Mydron Excel Ultra Type 10 Ultra AC/10s (IS)
+  4 Kolibri Omega Series Medium Pulse Lasers(C)
+Manufacturer:  Clan Hell`s Horses
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Clan Hell's Horses initially fielded the fearsome Cygnus in 3075 as a part of
+their ongoing effort to revitalize their armed forces after their massive
+assault on Clan Wolf's Inner Sphere holdings. The new design called for
+simplicity, survivability, and above all, quick lethality. In the wake of the
+Jihad and the Horses' assault on the Clan Wolf, the Horses' and the exiled
+Clan Wolf forces operating on the Lyran front formed an uneasy alliance. Part
+of this alliance included the trade of equipment, including the new Cygnus,
+among which was HH992-19X. The Wolves in Exile shared the fruits of this
+venture with their shattered allies in the Wolf's Dragoons, who continue to
+struggle even today to recover from the horrors of the Jihad. Collin Tolek has
+named this Cygnus "Hell's Angel" in an obvious reference to the 'mech's
+origins.
+
+==Notable 'Mechs & MechWarriors:==
+Name: Collin Tolek
+Faction: Mercenary 
+Regiment: Wolf's Dragoons
+Mech: Cygnus
+DOB: 5/06/3105 
+Hair: Brown 
+Eyes: Black
+
+Recklessness, ill-timed bravery, and ill-conceived battle plans all epitomize
+the spirit of mechwarrior Collin Tolek, proving once more that simply being in
+a mercenary unit known across human-occupied space does not qualify a warrior
+as "elite." Collin is brash, self assured, and uninhibited, both inside the
+cockpit and out, and has a flair for overplaying his hand and overstepping his
+role. Were it not for the fact that he actually manages to get results at
+least half the time, there is little doubt that Collin would have been
+cashiered by the Dragoons long ago.
+
+Too young to remeber the horrors of the Jihad, or the tremendous loss of the
+Blakists' razing of Outreach inflicted on the Wolf's Dragoons, Collin does not
+share the often-brooding, still in mourning attitude held by the Dragoons'
+older warriors. For this reason, many of his superiors sneer at this "young
+pup" and hope that one day he realizes how lucky he is to have gotten as far
+as he has in life.
+
+Collin Tolek fights the same way he approaches everything in his life, and is
+often at the forefront of any attacking force. His arrogance and carelessness
+have seperated him from his support troops on many occasions, and many times
+he has made a battle much more costly than it needed be. Though he has
+received numerous reprimands and even a demotion from captain to lieutenant,
+Collin still seems unable to learn from his mistakes. But despite his many
+flaws, the men in his lance all seem to regard this brash young hotshot as a
+friend and comrade for whom they would gladly give their lives.
+
+
+--------------------------------------------------------
+Type/Model:    Cygnus Collin Tolek 
+Mass:          95 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  145 pts Endo Steel (C)        7      5,00
+ (Endo Steel Loc: 1 HD, 2 LT, 2 RT, 1 LL, 1 RL)
+Engine:        380 XL Fusion                10     20,50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     16 Double (C) [32]           2      6,00
+ (Heat Sink Loc: 1 CT)
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       ,00
+Armor Factor:  293 (C)                       0     18,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             30         45      
+   Center Torso (Rear):                 15      
+   L/R Side Torso:           20      30/30      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  16      32/32      
+   L/R Leg:                  20      40/40      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 Ultra AC/10 (IS)       RA      4   40     11     17,00
+  (Ammo Locations: 2 LA, 2 RA)
+1 Ultra AC/10 (IS)       LA      4           7     13,00
+2 Medium Pulse Lasers (C)RT      8           2      4,00
+2 Medium Pulse Lasers (C)LT      8           2      4,00
+--------------------------------------------------------
+TOTALS:                         32          64     95,00
+Crits & Tons Left:                          14       ,00
+
+Calculated Factors:
+Total Cost:        25.374.701 C-Bills
+Battle Value:      2.160
+Cost per BV:       11.747,55
+Weapon Value:      4.649 / 4.649 (Ratio = 2,15 / 2,15)
+Damage Factors:    SRDmg = 52;  MRDmg = 33;  LRDmg = 7
+BattleForce2:      MP: 4,  Armor/Structure: 7/5
+                   Damage PB/M/L: 8/6/3,  Overheat: 0
+                   Class: MA;  Point Value: 22
+
+
+
+--- Preview: Cygnus Domonic Voeller.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Cygnus Domonic Voeller 
+Tech:          Clan / 3075
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          95 tons
+Chassis:       Type BMH-7 Endo Steel
+Power Plant:   380 GM XL Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    HH34 Standard
+Armament:      
+  2 Type MU-X Ultra AC/20s
+  4 Kolibri Omega Series Medium Pulse Lasers
+Manufacturer:  Clan Hell`s Horses
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+------------------------------------------------------------------------------
+==Overview:==
+Clan Hell's Horses' massive Cygnus entered service in 3075 during the
+Clan-wide revitalization that followed their successful invasion of Clan
+Wolf's Inner Sphere holdings. Built for simplicity, survivability, and
+lethality, the Cygnus delivers tremendous firepower for quick, brutal
+victories in any Trial, often flattening the opposition with a powerful
+one-two blast from its rapid-firing assault autocannons.
+
+==Notable 'Mechs & MechWarriors:==
+Name: Domonic Voeller
+Faction: Highlanders
+Regiment: First Kearny
+Mech: Cygnus
+DOB: 6/20/3096
+Hair: Gray
+Eyes: Blue
+
+Though "grizzled" may not yet apply to this veteran of countless battles in
+defense on the Republic, Domonic Voeller certainly qualifies as "seasoned" at
+the very least. Since joining the Highlanders First Kearny at age 19, this man
+has seen combat on more Republic border worlds than he'd care to count, and
+can tell chilling stories of barbarism from any one of them. His favorite
+slogan, "Be grateful you live in the Republic, kid," ends every one of these
+tales - a sentiment he feels from the heart.
+
+When the HPG network crashed, Voeller's greatest fears were realized as the
+horrors of war blossomed across the Republic. Never exactly an idealist, his
+strong love of the Republic and its people's well-being nonetheless left him
+enraged that leaders such as Duchess Tormark and Galaxy Commander Radick would
+so quickly toss aside their own allegiances and bring war to innocents.
+
+Assured that the Highlanders' devotion to Devlin Stone's dream is absolute,
+Voeller automatically treats any who oppose them as an emeny of the Republic,
+and shows little mercy in battle. This fanatical mentality has won him the
+personal friendship of the like-minded Joel Nguye

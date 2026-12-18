@@ -1,0 +1,230 @@
+SOURCE: https://oldbattletech.de/img/downloads/mechs/mwdamechs2.zip
+LIVE FETCH: 20261218 UTC
+FILE: pages/oldbattletech/oldbattletech_mwdamechs2_zip_20261218.zip
+TITLE: mwdamechs2.zip (Old BattleTech custom design)
+
+ZIP archive with 6 entries:
+  Hellstar.txt (2659 bytes)
+  Dasher II.hmp (816 bytes)
+  Dasher II.txt (2536 bytes)
+  Gyrfalcon.hmp (900 bytes)
+  Gyrfalcon.txt (2880 bytes)
+  Hellstar.hmp (885 bytes)
+
+--- Preview: Hellstar.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Hellstar 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          95 tons
+Chassis:       Model MA-58 Endo Steel
+Power Plant:   380 XL Fusion
+Walking Speed: 43,2 km/h
+Maximum Speed: 64,8 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Royal-7 Standard
+Armament:      
+  4 Ripper Series A1 ER PPCs
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Hellstar 
+Mass:          95 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  145 pts Endo Steel            7      5,00
+ (Endo Steel Loc: 1 HD, 3 LA, 3 RA)
+Engine:        380 XL Fusion                10     20,50
+   Walking MP:   4
+   Running MP:   6
+   Jumping MP:   0
+Heat Sinks:     30 Double [60]              30     20,00
+ (Heat Sink Loc: 2 LA, 2 RA, 4 LT, 4 RT, 1 CT, 1 LL, 1 RL)
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA    R: Sh+UA+LA       14       ,00
+Armor Factor:  293 pts Standard              0     18,50
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             30         45      
+   Center Torso (Rear):                 15      
+   L/R Side Torso:           20      30/30      
+   L/R Side Torso (Rear):            10/10      
+   L/R Arm:                  16      32/32      
+   L/R Leg:                  20      40/40      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 ER PPC                 RA     15           2      6,00
+1 ER PPC                 LA     15           2      6,00
+1 ER PPC                 RT     15           2      6,00
+1 ER PPC                 LT     15           2      6,00
+--------------------------------------------------------
+TOTALS:                         60          78     95,00
+Crits & Tons Left:                           0       ,00
+
+Calculated Factors:
+Total Cost:        25.873.901 C-Bills
+Battle Value:      2.817
+Cost per BV:       9.184,91
+Weapon Value:      6.696 / 6.696 (Ratio = 2,38 / 2,38)
+Damage Factors:    SRDmg = 55;  MRDmg = 43;  LRDmg = 25
+BattleForce2:      MP: 4,  Armor/Structure: 7/5
+                   Damage PB/M/L: 8/6/6,  Overheat: 0
+                   Class: MA;  Point Value: 28
+
+
+
+--- Preview: Dasher II.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Dasher II 
+Tech:          Clan / 3132
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          40 tons
+Chassis:       Endo Steel
+Power Plant:   400 XL Fusion
+Walking Speed: 108,0 km/h
+Maximum Speed: 162,0 km/h
+Jump Jets:     None
+Jump Capacity: 0 meters
+Armor Type:    Ferro-Fibrous 
+Armament:      
+  6 ER Micro Lasers
+Manufacturer:  (Unknown)
+  Location:    (Unknown)
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Dasher II 
+Mass:          40 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  67 pts Endo Steel             7      2,00
+ (Endo Steel Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+Engine:        400 XL Fusion                10     26,50
+   Walking MP:  10
+   Running MP:  15
+   Jumping MP:   0
+Heat Sinks:     10 Double [20]               0       ,00
+Gyro:                                        4      4,00
+Cockpit, Life Supt., Sensors:                5      3,00
+Actuators: L: Sh+UA+LA+H    R: Sh+UA+LA+H   16       ,00
+Armor Factor:   58 pts Ferro-Fibrous         7      3,00
+ (Armor Crit Loc: 1 LA, 1 RA, 1 LT, 1 RT, 1 CT, 1 LL, 1 RL)
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          8      
+   Center Torso:             12          6      
+   Center Torso (Rear):                  2      
+   L/R Side Torso:           10        6/6      
+   L/R Side Torso (Rear):              2/2      
+   L/R Arm:                   6        5/5      
+   L/R Leg:                  10        8/8      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+3 ER Micro Lasers        RT      3           3       ,75
+3 ER Micro Lasers        LT      3           3       ,75
+--------------------------------------------------------
+TOTALS:                          6          55     40,00
+Crits & Tons Left:                          23       ,00
+
+Calculated Factors:
+Total Cost:        8.633.894 C-Bills
+Battle Value:      421
+Cost per BV:       20.508,06
+Weapon Value:      99 / 99 (Ratio = ,24 / ,24)
+Damage Factors:    SRDmg = 5;  MRDmg = 0;  LRDmg = 0
+BattleForce2:      MP: 10,  Armor/Structure: 1/3
+                   Damage PB/M/L: 2/1/-,  Overheat: 0
+                   Class: MM;  Point Value: 4
+
+
+
+--- Preview: Gyrfalcon.txt ---
+               BattleMech Technical Readout
+
+Type/Model:    Gyrfalcon 
+Tech:          Clan / 3114
+Config:        Biped BattleMech
+Rules:         Level 2, Standard design
+
+Mass:          55 tons
+Chassis:       Olivetti Stage Standard
+Power Plant:   275 XL Fusion
+Walking Speed: 54,0 km/h
+Maximum Speed: 86,4 [108,0] km/h
+Jump Jets:     5 Clan Standard Type A1 Standard Jump Jets
+Jump Capacity: 150 meters
+Armor Type:    Raydient Advanced Series 4  Standard
+Armament:      
+  2 LB 2-X ACs
+  2 Series 6b ER Large Lasers
+Manufacturer:  Olivetti Weaponry
+  Location:    Sudeten 
+Communications System:  (Unknown)
+Targeting & Tracking System:  (Unknown)
+
+--------------------------------------------------------
+Type/Model:    Gyrfalcon 
+Mass:          55 tons
+
+Equipment:                                 Crits    Mass
+Int. Struct.:  91 pts Standard               0      5,50
+Engine:        275 XL Fusion                10      8,00
+   Walking MP:   5
+   Running MP:   8 [10]
+   Jumping MP:   5
+Heat Sinks:     14 Double [28]               6      4,00
+ (Heat Sink Loc: 1 LT, 1 RT, 1 RL)
+Gyro:                                        4      3,00
+Cockpit, Life Supt., Sensors:                5      3,00
+MASC:                                        2      2,00
+Actuators: L: Sh+UA    R: Sh+UA             12       ,00
+Armor Factor:  112 pts Standard              0      7,00
+
+                          Internal    Armor
+                          Structure   Value
+   Head:                      3          9      
+   Center Torso:             18         16      
+   Center Torso (Rear):                  5      
+   L/R Side Torso:           13      11/11      
+   L/R Side Torso (Rear):              4/4      
+   L/R Arm:                   9      11/11      
+   L/R Leg:                  13      15/15      
+
+Weapons and Equipment    Loc  Heat  Ammo   Crits    Mass
+--------------------------------------------------------
+1 LB 2-X AC              RA      1   90      5      7,00
+  (Ammo Locations: 1 LA, 1 RA)
+1 ER Large Laser         RA     12           1      4,00
+1 LB 2-X AC              LA      1           3      5,00
+1 ER Large Laser         LA     12           1      4,00
+5 Standard Jump Jets:                        5      2,50
+ (Jump Jet Loc: 2 LT, 2 RT, 1 CT)
+--------------------------------------------------------
+TOTALS:                         26          54     55,00
+Crits & Tons Left:                          24       ,00
+
+Calculated Factors:
+Total Cost:        11.249.641 C-Bills
+Battle Value:      1.754
+Cost per BV:       6.413,71
+Weapon Value:      1.367 / 1.367 (Ratio = ,78 / ,78)
+Damage Factors:    SRDmg = 20;  MRDmg = 18;  LRDmg = 12
+BattleForce2:      MP: 5J,  Armor/Structure: 3/3
+                   Damage PB/M
