@@ -15,6 +15,7 @@ import type { Field } from "./ArchaeologyEntries";
 import { SiteEmblem } from "./ArchaeologyTiles";
 import { StateMark } from "./WiringMark";
 import { sampsonItemsOf } from "./sampson-records";
+import { OwnersNote } from "./OwnersNote";
 import "../classic.scss";
 import "./fan-tro.scss";
 
@@ -229,6 +230,7 @@ export default function ArchaeologySitePage() {
           </a>
         </p>
         <Fields fields={siteFields(site)} />
+        <OwnersNote />
       </section>
       {site.editingNote !== undefined && (
         <section className="ft-panel" aria-labelledby="ft-site-editing">

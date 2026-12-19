@@ -8,6 +8,7 @@ import Solaris7VehicleRules from "./Solaris7VehicleRules";
 import TileBrowser from "./TileBrowser";
 import type { BrowsableTile } from "./TileBrowser";
 import { StateMark } from "./WiringMark";
+import { OwnersNote } from "./OwnersNote";
 import "../classic.scss";
 import "./fan-tro.scss";
 
@@ -46,6 +47,7 @@ export default function Solaris7ArmoriesPage() {
         pageSize={60}
       />
       <Solaris7VehicleRules />
+      <OwnersNote />
     </div>
   );
 }

@@ -6,6 +6,7 @@ import { NUTS_AND_BOLTS_BAY } from "../../data/nuts-and-bolts";
 import { SOLARIS7_COMMANDS } from "../../data/solaris7-commands";
 import { ARMORIES_HOME, ARMORY_BLURB, armoryTotalLine, armoryTotals } from "./armories";
 import { CommandList, Fields } from "./ArchaeologyEntries";
+import { OwnersNote } from "./OwnersNote";
 import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import { StateMark } from "./WiringMark";
 import "../classic.scss";
@@ -109,6 +110,7 @@ export default function Solaris7Page() {
           ]}
         />
         <p>{SOLARIS7_META.note}</p>
+        <OwnersNote />
       </section>
     </div>
   );

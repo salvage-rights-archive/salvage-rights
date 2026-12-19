@@ -38,6 +38,8 @@ describe("The armories of the old Solaris7 site", () => {
   it("lists designs that add up to the counts, type by type, and leaves out the official collections and Lionel Industries", async () => {
     const { ARMORY_DESIGNS } = await import("../../data/solaris7-armory-designs");
     expect(Object.keys(ARMORY_DESIGNS).sort()).toEqual(SOLARIS7_ARMORIES.map((row) => row[0]).sort());
+    // An armory's own description was once read as a design: a name is short, and what an owner wrote is theirs.
+    for (const [key, groups] of Object.entries(ARMORY_DESIGNS)) for (const group of groups) for (const [name] of group) expect(name.length, key).toBeLessThanOrEqual(100);
     for (const row of SOLARIS7_ARMORIES) {
       const groups = ARMORY_DESIGNS[row[0]] ?? [];
       expect(groups.map((group) => group.length), row[0]).toEqual([...row[5]]);

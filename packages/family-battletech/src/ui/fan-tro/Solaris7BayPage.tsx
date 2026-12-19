@@ -4,6 +4,7 @@ import { Link, useSearchParams } from "react-router";
 import { SOLARIS7_HOME, bayByAuthor, bayMeta, bayState } from "./archaeology";
 import { commandsOf } from "../../data/solaris7-commands";
 import { CommandList, Solaris7WorkEntry } from "./ArchaeologyEntries";
+import { OwnersNote } from "./OwnersNote";
 import { BayEmblem } from "./ArchaeologyTiles";
 import { groupByChassis } from "./chassis-groups";
 import { StateMark } from "./WiringMark";
@@ -74,6 +75,7 @@ export default function Solaris7BayPage() {
           <CommandList commands={commands} players={false} />
         </section>
       )}
+      <OwnersNote />
     </div>
   );
 }

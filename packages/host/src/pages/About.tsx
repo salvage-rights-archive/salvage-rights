@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
-import { CommunityButtons, HOST_A_TABLE_PATH, communityLinksFor, hasSharedTable } from "@salvage-rights/shared";
+import { CommunityButtons, HOST_A_TABLE_PATH, RIGHTS_PATH, communityLinksFor, hasSharedTable, keepsFanArchive } from "@salvage-rights/shared";
 import type { FamilyManifest } from "@salvage-rights/shared";
 import { LinkedText } from "../components/LinkedText";
 import { resetAppCache, workerVersion } from "../pwa";
@@ -89,6 +89,21 @@ export function About({ families, editionId }: { families: FamilyManifest[]; edi
           </p>
         )}
       </section>
+
+      {keepsFanArchive(families) && (
+        <section aria-labelledby="owners-heading">
+          <h2 id="owners-heading">To the owners of the old bays and sites</h2>
+          <p>
+            We keep designs from old fan sites so that people can still play them. If one of them was yours and you would like us to
+            remove your username or hide it further, tell us and we will. If you do not want the words you wrote here, we will replace
+            them with our own.
+          </p>
+          <p>
+            <Link to={RIGHTS_PATH}>Names, privacy and copyright</Link> says how to ask, and what the GDPR and copyright law do and do not
+            cover.
+          </p>
+        </section>
+      )}
 
       <section id="credits" aria-labelledby="credits-heading">
         <h2 id="credits-heading">Credits</h2>

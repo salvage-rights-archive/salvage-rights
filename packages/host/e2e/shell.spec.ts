@@ -86,7 +86,7 @@ test.describe("dev edition", () => {
 
   test("no page scrolls sideways at 320 px wide", async ({ page }) => {
     await page.setViewportSize({ width: 320, height: 700 });
-    for (const path of ["/", "/about", "/about/images", "/settings"]) {
+    for (const path of ["/", "/about", "/about/images", "/about/rights", "/settings"]) {
       await page.goto(`${DEV}${path}`);
       await expectPage(page.getByRole("heading", { level: 1 })).toBeVisible();
       const widths = await page.evaluate(() => ({

@@ -1,0 +1,33 @@
+name: Names, privacy or copyright
+description: Your name, your words or your picture is in our archive and you want it changed, hidden or taken down.
+title: "[Rights]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for telling us. **This form is public.** Please do not write your real name, e-mail address or other personal details in it. If we need to check that the work is yours, we will find a private way to do it.
+        What we change and why is on the page "Names, privacy and copyright", linked from the bottom of every page of the site.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What would you like us to do?
+      options:
+        - Hide my name
+        - Put my name back, or credit me another way
+        - Replace text I wrote with your own words
+        - Take down a picture I made
+        - Correct a mistake
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where is it?
+      description: The address of the page here, or the name of the bay, armory or design. Do not repeat a name you want hidden.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else we should know?

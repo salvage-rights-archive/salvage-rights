@@ -43,7 +43,7 @@ test("dev edition has no axe violations in either theme", async ({ page }) => {
   test.setTimeout(150_000);
   const editorPath = await importForScan(page);
   const sheetPath = editorPath.replace("/editor", "/sheet");
-  await expectNoViolations(page, DEV, ["/", "/about", "/about/images", "/settings", `${CLASSIC}/home`, `${CLASSIC}/home?type=vehicle`, `${CLASSIC}/home?type=infantry`, `${CLASSIC}/home?type=building`, `${CLASSIC}/import`, `${CLASSIC}/import?type=vehicle`, `${CLASSIC}/import?type=battle-armor`, editorPath, sheetPath]);
+  await expectNoViolations(page, DEV, ["/", "/about", "/about/images", "/about/rights", "/settings", `${CLASSIC}/home`, `${CLASSIC}/home?type=vehicle`, `${CLASSIC}/home?type=infantry`, `${CLASSIC}/home?type=building`, `${CLASSIC}/import`, `${CLASSIC}/import?type=vehicle`, `${CLASSIC}/import?type=battle-armor`, editorPath, sheetPath]);
 });
 
 

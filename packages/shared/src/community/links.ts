@@ -15,6 +15,12 @@ export const REPO_URL = "https://github.com/salvage-rights-archive/salvage-right
  */
 export const HOST_A_TABLE_PATH = "/about/host-a-table";
 
+/** "Names, privacy and copyright", a route of the host like the one above. Only a build that keeps old fan sites has it (see `keepsFanArchive`). */
+export const RIGHTS_PATH = "/about/rights";
+
+/** The form for someone whose name, words or pictures are in the archive. It is public, and says so. */
+export const RIGHTS_REQUEST_URL = `${REPO_URL}/issues/new?template=rights.yml`;
+
 /** The full written steps for running a table server, kept in the repository. */
 export const HOSTING_DOC_URL = `${REPO_URL}/blob/main/docs/host-your-own-table.md`;
 

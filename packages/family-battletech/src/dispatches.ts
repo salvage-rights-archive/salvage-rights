@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
+    kind: "patched",
+    title: "Old fan sites: full names are now initials, and your rights in plain words",
+    text: "The old Solaris7 site printed whatever its players typed as their name, and some typed what looks like a full name. We now show those as initials, such as User J.B., on the armories, the designs and the list of commands. Handles stay as they were. Three armories also showed a long text their owner wrote as if it were a design; those texts are gone. If a bay, an armory or a site was yours and you want your name hidden further, or put back, tell us. A new page, Names, privacy and copyright, says how to ask and what the GDPR and copyright law do and do not cover. It is linked at the bottom of every page.",
+  },
+  {
+    date: "2026-12-19",
     kind: "added",
     title: "Two rebuilt vehicles: the Duke and the MASH Truck",
     text: "Two vehicle pages on the old Solaris7 site were never finished: the Duke 01 by Tigershark and the MASH truck Mk-IV by ammoman. Enough was there to go on, so we built our own versions. The Duke DUK-1SR is a 55-ton tank with an ER large laser, and the MASH Truck Mk-IVSR is a 51-ton unarmed field hospital. They are in the Salvage Rights Archive Team's TRO under Rebuilt designs, for Classic and Alpha Strike. Each entry says what came from the old page and what is ours, and links to the page. A vehicle with a MASH unit now gets the MASH ability on its converted Alpha Strike card too.",

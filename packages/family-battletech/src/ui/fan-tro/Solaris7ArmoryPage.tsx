@@ -27,6 +27,7 @@ import { countText } from "./chassis-groups";
 import { armoryUnits, groupFanUnits } from "./fan-units";
 import TitleGroups from "./TitleGroups";
 import { StateMark } from "./WiringMark";
+import { OwnersNote } from "./OwnersNote";
 import "../classic.scss";
 import "./fan-tro.scss";
 
@@ -103,6 +104,7 @@ export default function Solaris7ArmoryPage() {
           </Link>
         </p>
         <Fields fields={fields} />
+        <OwnersNote />
       </section>
       {built.length > 0 && (
         <section aria-labelledby="ft-armory-built">

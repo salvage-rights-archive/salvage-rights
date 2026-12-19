@@ -1,6 +1,6 @@
 // The commands players listed on the old Solaris7.com (its "Unit Technical Readout"): mercenary companies, regiments and Clan clusters, 472 of them by 391 players.
 // Generated from archive/dead-sites/data/solaris7_custom_units.csv, the Internet Archive's copies of the list from 2007 and 2011. The list is all that was
-// saved: the page of each command is lost. Names are as their players typed them.
+// saved: the page of each command is lost. Names are as their players typed them, except that what looks like a person's full name is shown by its initials.
 
 export interface Solaris7Command {
   readonly name: string;

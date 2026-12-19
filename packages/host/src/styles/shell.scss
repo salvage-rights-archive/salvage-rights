@@ -332,6 +332,23 @@ h1:focus {
 }
 
 .sr-host {
+  .sr-table-scroll {
+    overflow-x: auto;
+  }
+
+  .sr-table {
+    width: 100%;
+    border-collapse: collapse;
+
+    th,
+    td {
+      padding: var(--sr-space-2);
+      border: var(--sr-border) solid var(--sr-line);
+      text-align: left;
+      vertical-align: top;
+    }
+  }
+
   code {
     overflow-wrap: anywhere;
   }
