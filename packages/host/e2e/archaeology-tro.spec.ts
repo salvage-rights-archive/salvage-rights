@@ -19,6 +19,20 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   await page.getByRole("link", { name: "Solaris7 author bays" }).click();
   await expect(page.getByRole("heading", { name: "Author bays (46)" })).toBeVisible();
 
+  // The sites found but not built yet: every tile has the orange mark, the filters narrow the list, and a found site opens on its own page.
+  await page.goto(`${DEV}/battletech/fan-tros/home`);
+  const found = page.getByRole("region", { name: "Found, not built yet" });
+  await expect(found.getByText(/^\d+ sites found\./)).toBeVisible();
+  const filterBox = await found.getByLabel("Show sites with").boundingBox();
+  expect(filterBox?.height ?? 0).toBeGreaterThanOrEqual(44);
+  await found.getByLabel("Find a site by name or maker").fill("cartography");
+  await expect(found.getByRole("link")).toHaveCount(1);
+  await expect(found.getByRole("list").getByRole("img", { name: /^Not in any game yet/ })).toHaveCount(1);
+  await found.getByRole("link", { name: /^ISCS Map Archive/ }).click();
+  await expect(page.getByRole("heading", { level: 1, name: "ISCS Map Archive" })).toBeVisible();
+  const linkBox = await page.getByRole("link", { name: "Original page" }).boundingBox();
+  expect(linkBox?.height ?? 0).toBeGreaterThanOrEqual(44);
+
   const pages = {
     home: "/battletech/fan-tros/home",
     units: "/battletech/fan-tros/units",
@@ -27,6 +41,8 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
     bay: "/battletech/fan-tros/archaeology/solaris7/bay?author=Thunder",
     catalog: "/battletech/fan-tros/archaeology/solaris7/bay?author=Nuts%20and%20Bolts%20catalog",
     lionel: "/battletech/fan-tros/archaeology/solaris7/bay?author=LoneWolf",
+    lead: "/battletech/fan-tros/archaeology/site?id=iscs",
+    leadWithBay: "/battletech/fan-tros/archaeology/site?id=geo-lonewolf",
   };
   for (const theme of ["Light", "Dark"]) {
     await page.goto(`${DEV}/settings`);

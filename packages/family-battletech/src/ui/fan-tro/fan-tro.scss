@@ -523,3 +523,24 @@
   margin: var(--sr-space-3) 0 var(--sr-space-2);
   font-size: 1rem;
 }
+
+// The sites found but not built yet: a total line and two filters above the tiles.
+.ft-leads {
+  margin-top: var(--sr-space-4);
+
+  &__total {
+    max-width: 60rem;
+    margin: 0 0 var(--sr-space-3);
+  }
+
+  &__filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--sr-space-3);
+    margin-bottom: var(--sr-space-2);
+
+    .bt-field {
+      flex: 1 1 16rem;
+    }
+  }
+}

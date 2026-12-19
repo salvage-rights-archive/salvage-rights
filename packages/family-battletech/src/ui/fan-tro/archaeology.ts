@@ -8,6 +8,8 @@ import type { FanGame, Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
 import type { Solaris7Bay, Solaris7Work } from "../../data/solaris7-bays";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
+import { ARCHAEOLOGY_LEADS, LEAD_KINDS } from "../../data/archaeology-leads";
+import type { ArchaeologyLead, LeadKind } from "../../data/archaeology-leads";
 
 export const FAN_TRO_HOME = "/battletech/fan-tros/home";
 /** Every fan unit on one page, whoever made it. */
@@ -69,3 +71,37 @@ export const bayState = (bay: Solaris7Bay): WiringState => familyState(bay.works
 export const siteState = (site: ArchaeologySite): WiringState =>
   familyState([...site.itemIds.map(rowWiring), ...(site.armor ?? []).map(() => ARMOR_WIRING), ...(site.designs ?? []).map(designWiring)].map(wiringState));
 export const solaris7State = (): WiringState => familyState(SOLARIS7_BAYS.map(bayState));
+
+// The leads: fan sites found and archived but not built into any game (data/archaeology-leads.ts). Their mark comes from the same wiring code as the rest,
+// so a lead turns yellow or green when a game is added to its `builtIn`.
+export const leadById = (id: string | null): ArchaeologyLead | undefined => ARCHAEOLOGY_LEADS.find((lead) => lead.id === id);
+export const leadWiring = (lead: ArchaeologyLead): Wiring => {
+  const built = lead.builtIn ?? [];
+  return [...new Set<FanGame>(["Classic", "Alpha Strike", ...built])].map((game) => ({ game, wired: built.includes(game) }));
+};
+export const leadState = (lead: ArchaeologyLead): WiringState => wiringState(leadWiring(lead));
+export const leadWorkCount = (lead: ArchaeologyLead): number => Object.values(lead.counts).reduce((sum, count) => sum + count, 0);
+/** The kinds a lead holds, most numerous first. */
+export const leadKinds = (lead: ArchaeologyLead): [LeadKind, number][] =>
+  LEAD_KINDS.flatMap((kind): [LeadKind, number][] => (lead.counts[kind] === undefined ? [] : [[kind, lead.counts[kind]]])).sort((a, b) => b[1] - a[1]);
+
+/** "Offline · 120 works · Units 80 · Rules 12", or the pages saved where the works are not yet counted by kind. */
+export function leadMeta(lead: ArchaeologyLead): string {
+  const works = leadWorkCount(lead);
+  const where = lead.offline === true ? "Offline" : "Online";
+  if (works === 0) return `${where} · ${String(lead.pages ?? 0)} pages saved, not sorted yet`;
+  const top = leadKinds(lead).slice(0, 3);
+  return `${where} · ${String(works)} ${works === 1 ? "work" : "works"} · ${top.map(([kind, count]) => `${kind} ${String(count)}`).join(" · ")}`;
+}
+
+/** What all the leads hold: sites, works by kind, and the sites not yet counted by kind. */
+export function leadTotals(leads: readonly ArchaeologyLead[]) {
+  const byKind = new Map<LeadKind, number>();
+  let uncounted = 0;
+  for (const lead of leads) {
+    if (leadWorkCount(lead) === 0) uncounted += 1;
+    for (const [kind, count] of leadKinds(lead)) byKind.set(kind, (byKind.get(kind) ?? 0) + count);
+  }
+  const kinds = LEAD_KINDS.flatMap((kind): [LeadKind, number][] => (byKind.has(kind) ? [[kind, byKind.get(kind) ?? 0]] : [])).sort((a, b) => b[1] - a[1]);
+  return { sites: leads.length, works: kinds.reduce((sum, [, count]) => sum + count, 0), kinds, uncounted };
+}

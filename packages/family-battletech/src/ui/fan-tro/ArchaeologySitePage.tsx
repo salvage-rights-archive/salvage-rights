@@ -8,7 +8,8 @@ import type { ArchaeologySite } from "../../data/archaeology-tro";
 import type { SampsonDesign } from "../../data/archaeology-sampson";
 import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
-import { FAN_TRO_HOME, siteById, siteState } from "./archaeology";
+import { FAN_TRO_HOME, leadById, siteById, siteState } from "./archaeology";
+import ArchaeologyLeadPage from "./ArchaeologyLeadPage";
 import { ArmorEntry, DesignEntry, EquipmentEntry, Fields, PageEntry } from "./ArchaeologyEntries";
 import type { Field } from "./ArchaeologyEntries";
 import { SiteEmblem } from "./ArchaeologyTiles";
@@ -122,6 +123,8 @@ export default function ArchaeologySitePage() {
       <span aria-hidden="true">&larr; </span>Fan TROs
     </Link>
   );
+  const lead = leadById(params.get("id"));
+  if (site === undefined && lead !== undefined) return <ArchaeologyLeadPage lead={lead} />;
   if (site === undefined) {
     return (
       <div className="sr-page ft-page">
