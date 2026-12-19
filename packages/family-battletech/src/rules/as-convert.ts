@@ -6,7 +6,7 @@
 // sums. Part three (the end of this file) adds the heat steps: heat output, dissipation, heat-modified damage, the final whole-number
 // damage values, the Overheat Value and the Long-range check for the OVL ability, and `convertMech`, which runs all three parts.
 // Specials, role and Point Value are later pieces.
-import { FAN_AS_WEAPON_TABLE, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { FAN_AS_WEAPON_TABLE, FAN_LRM_AMMO_IDS, FAN_WEAPON_ROW_OF, fanAmmoIds } from "../data/as-convert-fan";
 import { lamModes } from "./lam-modes";
 import { ARMOR, ENGINE_TYPES, HEAT_SINKS, STRUCTURE_TYPES } from "../data/chassis";
 import {
@@ -415,7 +415,7 @@ function ammoIdsFor(weaponId: string): string[] {
   const stem = stemOf(weaponId).replace(/-lsw$/, "");
   const lb = /^lb-(\d+)-x-ac$/.exec(stem);
   if (lb) return [`ammo-lb-${lb[1]}-x-${tech}`, `ammo-lb-${lb[1]}-x-cluster-${tech}`];
-  return [`ammo-${stem}-${tech}`, `ammo-${stem}-half-${tech}`];
+  return [`ammo-${stem}-${tech}`, `ammo-${stem}-half-${tech}`, ...fanAmmoIds(weaponId)];
 }
 
 const shotsOf = (item: Item): number | undefined => item.row.shots ?? (item.row.shotsPerTon === undefined ? undefined : item.row.shotsPerTon * (item.tons ?? 1));
@@ -556,7 +556,15 @@ export function convertWeapons(record: MechRecord, catalog: Catalog): Step<Weapo
     const need = /^(Prototype )?Ultra/.test(row.name) ? WEAPON_RULES.ammunition.ultraShots : /^Rotary/.test(row.name) ? WEAPON_RULES.ammunition.rotaryShots : WEAPON_RULES.ammunition.shots;
     // A special munition (Artemis-capable, Inferno and the rest) shares the launcher's bins; the book gives no rule for assigning its shots.
     const family = /^(lrm|srm|mml)-/.exec(id)?.[1];
-    const specials = family ? ammoItems.filter((a) => a.row.feeds?.includes(family as "lrm" | "srm" | "mml")) : [];
+    const munitions = family ? ammoItems.filter((a) => a.row.feeds?.includes(family as "lrm" | "srm" | "mml")) : [];
+    // Our own LRM rounds do count as shots (data/as-convert-fan.ts), when the unit has one size of LRM launcher, so that no shot is counted twice.
+    const oneSize = family === "lrm" && [...counted.keys()].filter((x) => x.startsWith("lrm-")).length === 1;
+    const ours = oneSize ? munitions.filter((a) => FAN_LRM_AMMO_IDS.includes(a.row.id)) : [];
+    if (ours.length > 0) {
+      shots += ours.reduce((s, a) => s + (catalog.byId(ids[0]!)?.shotsPerTon ?? 0) * (a.tons ?? 1), 0);
+      shotsText = `${String(shots)} shots`;
+    }
+    const specials = munitions.filter((a) => !ours.includes(a));
     if (specials.length > 0) {
       const perTon = mml ? Math.max(catalog.byId(ids[0]!)?.shotsPerTon ?? 0, catalog.byId(ids[1]!)?.shotsPerTon ?? 0) : (catalog.byId(ids[0]!)?.shotsPerTon ?? 0);
       const most = shots + specials.reduce((s, a) => s + perTon * (a.tons ?? 1) * (a.row.shotsFactor ?? 1), 0);

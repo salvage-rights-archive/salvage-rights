@@ -11,13 +11,22 @@ import { PLEIADES_SUITS } from "../../data/pleiades-suits";
 import { SALVAGE_RIGHTS_PUBLISHER } from "../../data/fan-tro";
 import { TEAM_SAMPLES } from "../../data/team-samples";
 import manifest from "../../index";
+import { groupByChassis } from "./chassis-groups";
+import { entryName, pleiadesKey } from "./fan-units";
 import FanTroHomePage from "./FanTroHomePage";
 
 afterEach(cleanup);
 
 const PLEIADES_UNITS = [...PLEIADES_DESIGNS, ...PLEIADES_SUITS];
-/** The entries' names: an OmniMech has one, named by its chassis. */
-const ENTRY_NAMES = [...new Set(PLEIADES_UNITS.map((spec) => (spec.family === "mech" && spec.omni === true ? spec.chassis : spec.name)))];
+const GROUPS = groupByChassis(PLEIADES_UNITS, pleiadesKey);
+/** The entries' names: one for each chassis, named by it where it has several models. */
+const ENTRY_NAMES = GROUPS.map(entryName);
+/** Choose this design in its chassis entry, where the entry has a choice. */
+async function choose(user: ReturnType<typeof userEvent.setup>, spec: (typeof PLEIADES_UNITS)[number]) {
+  if ((GROUPS.find((group) => group.models.includes(spec))?.models.length ?? 0) < 2) return;
+  const word = spec.family === "mech" && spec.omni === true ? "configuration" : "model";
+  await user.selectOptions(screen.getByRole("combobox", { name: `${spec.chassis} ${word}` }), pleiadesDesignId(spec));
+}
 
 describe("Fan TROs home", () => {
   it("is a ready game on the BattleTech tile, with its picture and icon", () => {
@@ -129,6 +138,7 @@ describe("Fan TROs home", () => {
     );
     await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
     for (const spec of PLEIADES_UNITS) {
+      await choose(user, spec);
       const id = encodeURIComponent(pleiadesDesignId(spec));
       const kind = spec.family === "mech" ? "" : spec.family === "vehicle" ? "vehicle-" : "battlearmor-";
       const query = spec.family === "mech" && spec.omni === true ? `id=${pleiadesChassisId(spec)}&c=${pleiadesConfigurationId(spec)}` : `id=${id}`;
@@ -153,6 +163,7 @@ describe("Fan TROs home", () => {
     );
     await user.click(screen.getByRole("button", { name: /^Pleiades Mechworks/ }));
     for (const spec of PLEIADES_UNITS) {
+      await choose(user, spec);
       const fluff = PLEIADES_FLUFF[spec.book];
       if (fluff === undefined) throw new Error(`${spec.name} has no fluff`);
       // An OmniMech has one entry, named by its chassis.

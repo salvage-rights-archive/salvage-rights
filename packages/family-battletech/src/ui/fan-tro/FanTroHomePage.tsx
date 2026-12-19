@@ -5,7 +5,7 @@
 import { Fragment, useState } from "react";
 import type { ReactNode } from "react";
 import { Link } from "react-router";
-import { CREDIT_NOTE, PLEIADES_UNITS, pleiadesChassisId, pleiadesConfigurationId, pleiadesConfigurationsOf, pleiadesDesignId } from "../../data/pleiades-designs";
+import { CREDIT_NOTE, PLEIADES_DESIGNS, pleiadesChassisId, pleiadesDesignId } from "../../data/pleiades-designs";
 import type { PleiadesMechSpec, PleiadesVehicleSpec } from "../../data/pleiades-designs";
 import { PLEIADES_FLUFF, PLEIADES_ITEM_FLUFF, pleiadesPostUrl } from "../../data/pleiades-fluff";
 import { PLEIADES_EQUIPMENT, PLEIADES_PILOT_SUIT } from "../../data/pleiades-mechworks";
@@ -19,6 +19,12 @@ import { expand } from "../../rules/catalog";
 import type { EquipmentRow } from "../../rules/catalog";
 import GamePicture from "../GamePicture";
 import ArchaeologyTro from "./ArchaeologyTro";
+import { FAN_UNITS_PAGE } from "./archaeology";
+import { countText, groupByChassis } from "./chassis-groups";
+import type { ChassisGroup } from "./chassis-groups";
+import { entryName, modelOf, pleiadesKey, pleiadesLinks } from "./fan-units";
+import type { PleiadesAnySpec as AnySpec } from "./fan-units";
+import ModelPicker from "./ModelPicker";
 import { familyState, itemWiring, pleiadesWiring, wiringState } from "../../data/fan-tro-wiring";
 import type { Wiring, WiringState } from "../../data/fan-tro-wiring";
 import { MarkKey, StateMark, WiringMark, wiringWords } from "./WiringMark";
@@ -121,7 +127,13 @@ function suitFields(spec: PleiadesSuitSpec): FanTroField[] {
   ];
 }
 
-type AnySpec = PleiadesMechSpec | PleiadesVehicleSpec | PleiadesSuitSpec;
+/** The designs, one entry for each chassis (chassis-groups.ts); an OmniMech's configurations are its models. */
+const DESIGN_GROUPS = groupByChassis<AnySpec>([...PLEIADES_DESIGNS, ...PLEIADES_SUITS], pleiadesKey);
+const DESIGN_KINDS = [
+  { family: "mech", title: "BattleMechs" },
+  { family: "vehicle", title: "Vehicles" },
+  { family: "battlearmor", title: "Battle armor" },
+] as const;
 
 /** A team unit: each mode's own game (Classic, or AeroTech for a shuttle), and Alpha Strike, whose cards the samples carry (rules/team-samples.ts). */
 function teamWiring(unitId: string): Wiring {
@@ -133,7 +145,7 @@ function teamWiring(unitId: string): Wiring {
 const classState = (classId: string): WiringState => familyState(SALVAGE_RIGHTS_PUBLISHER.units.filter((unit) => unit.classId === classId).map((unit) => wiringState(teamWiring(unit.id))));
 const TEAM_STATE = familyState(SALVAGE_RIGHTS_PUBLISHER.classes.map((type) => classState(type.id)));
 const PLEIADES_STATE = familyState([
-  ...[...PLEIADES_UNITS, ...PLEIADES_SUITS].map((spec) => wiringState(pleiadesWiring(spec))),
+  ...[...PLEIADES_DESIGNS, ...PLEIADES_SUITS].map((spec) => wiringState(pleiadesWiring(spec))),
   ...PLEIADES_ROWS.map((row) => wiringState(itemWiring(row.id, row.units))),
 ]);
 
@@ -162,13 +174,6 @@ function PostLink({ name, post }: { name: string; post: string }) {
   );
 }
 
-/** The Classic pages of each kind of design: its editor and its record sheet. */
-const PAGES = {
-  mech: { editor: "/battletech/classic/editor", sheet: "/battletech/classic/sheet" },
-  vehicle: { editor: "/battletech/classic/vehicle-editor", sheet: "/battletech/classic/vehicle-sheet" },
-  battlearmor: { editor: "/battletech/classic/battlearmor-editor", sheet: "/battletech/classic/battlearmor-sheet" },
-} as const;
-
 function metaOf(spec: AnySpec): string {
   if (spec.family === "battlearmor") return `Battle armor, PA(L), ${String(spec.year)}, BV ${String(spec.bv.squad)}`;
   const kind = spec.family === "mech" ? mechKind(spec) : `Vehicle, ${motiveLabel(spec.motive)}`;
@@ -176,20 +181,21 @@ function metaOf(spec: AnySpec): string {
   return `${kind}, ${String(spec.tons)} t${year}${spec.bv === undefined ? "" : `, BV ${spec.bv.toLocaleString("en-US")}`}`;
 }
 
-/** The links of one design, or of one configuration of an OmniMech (on its chassis, which has its other configurations and its base). */
+const isOmni = (spec: AnySpec): spec is PleiadesMechSpec => spec.family === "mech" && spec.omni === true;
+
+/** The links of one design, or of one configuration of an OmniMech. */
 function DesignLinks({ spec }: { spec: AnySpec }) {
-  const id = encodeURIComponent(pleiadesDesignId(spec));
-  const query = spec.family === "mech" && spec.omni === true ? `id=${encodeURIComponent(pleiadesChassisId(spec))}&c=${encodeURIComponent(pleiadesConfigurationId(spec))}` : `id=${id}`;
+  const { editor, sheet, card } = pleiadesLinks(spec);
   return (
     <>
-      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={`${PAGES[spec.family].editor}?${query}`}>
+      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Open in Classic`} to={editor}>
         Open in Classic
       </Link>
-      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Record sheet`} to={`${PAGES[spec.family].sheet}?${query}`}>
+      <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Record sheet`} to={sheet}>
         Record sheet
       </Link>
-      {spec.family !== "battlearmor" && (
-        <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={`/battletech/alpha-strike/unit?id=${id}`}>
+      {card !== undefined && (
+        <Link className="bt-button bt-button--secondary" aria-label={`${spec.name}: Alpha Strike card`} to={card}>
           Alpha Strike card
         </Link>
       )}
@@ -197,72 +203,59 @@ function DesignLinks({ spec }: { spec: AnySpec }) {
   );
 }
 
-/** An OmniMech: one entry with the post's fluff, the base's sheet, and the links and figures of each configuration. */
-function OmniEntry({ configurations }: { configurations: readonly PleiadesMechSpec[] }) {
-  const first = configurations[0];
-  if (first === undefined) return null;
-  const fluff = PLEIADES_FLUFF[first.book];
-  const name = first.chassis;
+/** What an entry's summary says: the facts its models share, and their names. A chassis with one model gives that model's own line. */
+function groupMeta(group: ChassisGroup<AnySpec>): string {
+  const first = group.models[0];
+  if (group.models.length === 1) return metaOf(first);
+  const kind = first.family === "mech" ? mechKind(first) : first.family === "vehicle" ? `Vehicle, ${motiveLabel(first.motive)}` : group.type;
+  return `${kind}, ${group.mass}, ${isOmni(first) ? "configurations" : "models"}: ${group.models.map(modelOf).join(", ")}`;
+}
+
+/** One chassis: its model to choose, where it has several, then that model's links, its post's fluff and its figures. */
+function ChassisEntry({ group }: { group: ChassisGroup<AnySpec> }) {
+  const first = group.models[0];
+  const [picked, setPicked] = useState(pleiadesDesignId(first));
+  const spec = group.models.find((one) => pleiadesDesignId(one) === picked) ?? first;
+  const name = entryName(group);
+  const fluff = PLEIADES_FLUFF[spec.book];
+  // An OmniMech's post and note are the whole chassis's; any other model has its own.
+  const omni = isOmni(spec) && isOmni(first);
+  const told = omni ? name : spec.name;
   return (
     <details className="ft-entry">
       <summary>
         <span className="ft-entry__name">
           {name}
-          <WiringMark wiring={pleiadesWiring(first)} />
-        </span>
-        <span className="ft-entry__meta">{`OmniMech, ${String(first.tons)} t, ${String(first.year)}, configurations: ${configurations.map((one) => one.model).join(", ")}`}</span>
-      </summary>
-      <div className="ft-entry__body">
-        <p className="ft-links">
-          <Link className="bt-button bt-button--secondary" aria-label={`${name}: Base record sheet`} to={`${PAGES.mech.sheet}?id=${encodeURIComponent(pleiadesChassisId(first))}&c=base`}>
-            Base record sheet
-          </Link>
-          {fluff !== undefined && <PostLink name={name} post={fluff.post} />}
-        </p>
-        {fluff !== undefined && <PostFluff name={name} fluff={fluff} />}
-        {configurations.map((spec) => (
-          <section key={spec.name} aria-label={spec.name}>
-            <h5>{spec.name}</h5>
-            <p className="ft-links">
-              <DesignLinks spec={spec} />
-            </p>
-            <Fields fields={mechFields(spec)} />
-            {spec.slips?.map((slip) => (
-              <p key={slip} className="bt-hint">
-                {slip}
-              </p>
-            ))}
-          </section>
-        ))}
-        {/* The note is the whole OmniMech's; the slips above are each configuration's own. */}
-        <Notes spec={{ ...first, slips: [] }} />
-      </div>
-    </details>
-  );
-}
-
-function DesignEntry({ spec }: { spec: AnySpec }) {
-  const configurations = spec.family === "mech" ? pleiadesConfigurationsOf(spec) : undefined;
-  if (configurations !== undefined) return <OmniEntry configurations={configurations} />;
-  const fluff = PLEIADES_FLUFF[spec.book];
-  return (
-    <details className="ft-entry">
-      <summary>
-        <span className="ft-entry__name">
-          {spec.name}
           <WiringMark wiring={pleiadesWiring(spec)} />
         </span>
-        <span className="ft-entry__meta">{metaOf(spec)}</span>
+        <span className="ft-entry__meta">{groupMeta(group)}</span>
       </summary>
       <div className="ft-entry__body">
+        {group.models.length > 1 && (
+          <>
+            <ModelPicker
+              chassis={group.chassis}
+              word={omni ? "configuration" : "model"}
+              options={group.models.map((one) => ({ id: pleiadesDesignId(one), label: modelOf(one) }))}
+              value={pleiadesDesignId(spec)}
+              onChange={setPicked}
+            />
+            <h5>{spec.name}</h5>
+          </>
+        )}
         <p className="ft-links">
           <DesignLinks spec={spec} />
-          {fluff !== undefined && <PostLink name={spec.name} post={fluff.post} />}
+          {omni && (
+            <Link className="bt-button bt-button--secondary" aria-label={`${name}: Base record sheet`} to={`/battletech/classic/sheet?id=${encodeURIComponent(pleiadesChassisId(spec))}&c=base`}>
+              Base record sheet
+            </Link>
+          )}
+          {fluff !== undefined && <PostLink name={told} post={fluff.post} />}
         </p>
-        {fluff !== undefined && <PostFluff name={spec.name} fluff={fluff} />}
+        {fluff !== undefined && <PostFluff name={told} fluff={fluff} />}
         <h5>Figures</h5>
         <Fields fields={spec.family === "mech" ? mechFields(spec) : spec.family === "vehicle" ? vehicleFields(spec) : suitFields(spec)} />
-        <Notes spec={spec} />
+        <Notes spec={omni ? { ...first, slips: spec.slips ?? [] } : spec} />
       </div>
     </details>
   );
@@ -429,9 +422,6 @@ function TroCard({ id, title, meta, state, children }: { id: string; title: stri
 }
 
 export default function FanTroHomePage() {
-  const mechs = PLEIADES_UNITS.filter((spec): spec is PleiadesMechSpec => spec.family === "mech");
-  const vehicles = PLEIADES_UNITS.filter((spec): spec is PleiadesVehicleSpec => spec.family === "vehicle");
-  const designers = mechs.length + vehicles.length + PLEIADES_SUITS.length;
   return (
     <div className="sr-page ft-page">
       <h1>Fan TROs</h1>
@@ -443,7 +433,13 @@ export default function FanTroHomePage() {
         Rights Archive Team section describes each new unit class with its own fluff and rules, then lists the chassis
         built under them with their figures and links. Every Pleiades design and every Salvage Rights Archive Team sample
         links to its built-out Classic unit and to its Alpha Strike card (battle armor has none yet, and three 'Mechs' cards are incomplete); every Pleiades
-        design, every settled sample and the Gabion also links to its record sheet. A link opens a preview: nothing is saved until you press Save.
+        design, every settled sample and the Gabion also links to its record sheet. Models of one chassis share an entry: choose the
+        model inside it. A link opens a preview: nothing is saved until you press Save.
+      </p>
+      <p className="ft-links ft-all">
+        <Link className="bt-button bt-button--secondary" to={FAN_UNITS_PAGE}>
+          All fan units, from every maker
+        </Link>
       </p>
 
       <MarkKey />
@@ -453,7 +449,7 @@ export default function FanTroHomePage() {
           id="pleiades"
           title="Pleiades Mechworks"
           state={PLEIADES_STATE}
-          meta={`${String(designers)} designs, ${String(PLEIADES_ROWS.length)} equipment rows`}
+          meta={`${countText(DESIGN_GROUPS)}, ${String(PLEIADES_ROWS.length)} equipment rows`}
         >
           <div className="ft-publisher">
             <p>
@@ -466,31 +462,22 @@ export default function FanTroHomePage() {
               the author's posts and comments, spelling and all. Never OFFICIAL.
             </p>
 
-            <h3 id="ft-pleiades-designs">{`Designs (${String(designers)})`}</h3>
-            <h4 className="ft-kind">{`BattleMechs (${String(mechs.length)})`}</h4>
-            <ul className="ft-entries" aria-labelledby="ft-pleiades-designs">
-              {mechs.map((spec) => (
-                <li key={spec.name}>
-                  <DesignEntry spec={spec} />
-                </li>
-              ))}
-            </ul>
-            <h4 className="ft-kind">{`Vehicles (${String(vehicles.length)})`}</h4>
-            <ul className="ft-entries">
-              {vehicles.map((spec) => (
-                <li key={spec.name}>
-                  <DesignEntry spec={spec} />
-                </li>
-              ))}
-            </ul>
-            <h4 className="ft-kind">{`Battle armor (${String(PLEIADES_SUITS.length)})`}</h4>
-            <ul className="ft-entries">
-              {PLEIADES_SUITS.map((spec) => (
-                <li key={spec.name}>
-                  <DesignEntry spec={spec} />
-                </li>
-              ))}
-            </ul>
+            <h3 id="ft-pleiades-designs">{`Designs (${countText(DESIGN_GROUPS)})`}</h3>
+            {DESIGN_KINDS.map(({ family, title }) => {
+              const groups = DESIGN_GROUPS.filter((group) => group.models[0].family === family);
+              return (
+                <Fragment key={family}>
+                  <h4 className="ft-kind" id={`ft-pleiades-${family}`}>{`${title} (${countText(groups)})`}</h4>
+                  <ul className="ft-entries" aria-labelledby={`ft-pleiades-${family}`}>
+                    {groups.map((group) => (
+                      <li key={group.key}>
+                        <ChassisEntry group={group} />
+                      </li>
+                    ))}
+                  </ul>
+                </Fragment>
+              );
+            })}
 
             <h3 id="ft-pleiades-equipment">{`Equipment (${String(PLEIADES_ROWS.length)})`}</h3>
             {PLEIADES_EQUIPMENT_POSTS.map(({ book, title, rows }) => {

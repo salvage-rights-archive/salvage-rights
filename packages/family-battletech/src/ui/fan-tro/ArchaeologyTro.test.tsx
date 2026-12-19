@@ -1,8 +1,12 @@
-import { cleanup, render, screen, within } from "@testing-library/react";
+import { cleanup, fireEvent, render, screen, within } from "@testing-library/react";
 import { createElement } from "react";
 import { MemoryRouter } from "react-router";
 import { afterEach, describe, expect, it } from "vitest";
-import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
+import { SOLARIS7_AUTHOR_BAYS, SOLARIS7_BAYS } from "../../data/solaris7-bays";
+import { NUTS_AND_BOLTS_BAY } from "../../data/nuts-and-bolts";
+import { SOLARIS7_MORDEL } from "../../data/solaris7-mordel";
+import { parseMordelRef } from "../../rules/mordel";
+import { groupByChassis } from "./chassis-groups";
 import { bayHref, initials } from "./archaeology";
 import ArchaeologySitePage, { sectionOf } from "./ArchaeologySitePage";
 import FanTroHomePage from "./FanTroHomePage";
@@ -22,7 +26,7 @@ describe("The Archaeology-TRO", () => {
       "/battletech/fan-tros/archaeology/site?id=pryderock",
       "/battletech/fan-tros/archaeology/solaris7",
     ]);
-    expect(within(card).getByRole("link", { name: /Solaris7.*29 author bays · 141 works/ })).toBeTruthy();
+    expect(within(card).getByRole("link", { name: /Solaris7.*46 author bays · 443 works/ })).toBeTruthy();
     expect(within(card).queryByText("Ultra PPC")).toBeNull();
     expect(within(card).queryByText("Snowjeepney")).toBeNull();
   });
@@ -109,9 +113,10 @@ describe("The Archaeology-TRO", () => {
 
   it("gives Solaris7 a tile for every author, and no works on that page", () => {
     show(Solaris7Page);
-    const bays = within(screen.getByRole("list", { name: "Author bays (29)" })).getAllByRole("link");
-    expect(bays.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_BAYS.map((bay) => bayHref(bay.author)));
-    expect(bays).toHaveLength(29);
+    const bays = within(screen.getByRole("list", { name: "Author bays (46)" })).getAllByRole("link");
+    expect(bays.map((link) => link.getAttribute("href"))).toEqual(SOLARIS7_AUTHOR_BAYS.map((bay) => bayHref(bay.author)));
+    expect(bays).toHaveLength(46);
+    expect(screen.getByRole("link", { name: /^Nuts and Bolts catalog/ }).getAttribute("href")).toBe(bayHref("Nuts and Bolts catalog"));
     expect(document.querySelectorAll(".ft-bay-work")).toHaveLength(0);
   });
 
@@ -120,15 +125,70 @@ describe("The Archaeology-TRO", () => {
       show(Solaris7BayPage, bayHref(bay.author));
       expect(screen.getByRole("heading", { level: 1 }).textContent).toBe(bay.author);
       expect([...document.querySelectorAll(".ft-bay-work > summary .ft-entry__name")].map((name) => name.textContent)).toEqual(
-        bay.works.map((work) => work.title),
+        groupByChassis(bay.works, (work) => work.unit ?? { chassis: work.id, type: "Thread", mass: "" }).map(({ chassis, models }) => (models.length > 1 ? chassis : models[0].title)),
       );
       cleanup();
     }
   });
 
+  it("credits a contest design nobody claimed to the forum, the catalog and its volume, and files the others with their authors", () => {
+    show(Solaris7BayPage, bayHref("Nuts and Bolts catalog"));
+    expect(NUTS_AND_BOLTS_BAY.works).toHaveLength(139);
+    expect(screen.getAllByRole("heading", { level: 3 }).map((node) => node.textContent)).toEqual([
+      "Volume I: Star League 'Mechs", "Volume I: Clan 'Mechs", "Volume I: Level 3 'Mechs", "Volume II: Vehicles", "Volume II: Succession Wars 'Mechs", "Volume II: Aerospace",
+    ]);
+    const vespa = screen.getByText("Vespa VPA-2X", { selector: ".ft-entry__name" }).closest("details");
+    expect(vespa?.querySelector(".ft-entry__meta")?.textContent).toBe("BattleMech · Contest · 25 t · 2005");
+    expect(vespa?.textContent).toContain("page 10 of TRO: Nuts & Bolts (Volume I)");
+    expect(vespa?.textContent).toContain("credited to the Solaris7 forum's Nuts and Bolts contests");
+    expect(screen.queryByText(/Minotaur/)).toBeNull();
+    cleanup();
+    show(Solaris7BayPage, bayHref("Cypher Himura"));
+    expect(screen.getByText("Minotaur MNT-8H", { selector: ".ft-entry__name" })).toBeTruthy();
+  });
+
+  it("gives Lionel Industries its bay, linked to the author's GeoCities site, with the models of a chassis under one entry", () => {
+    show(Solaris7BayPage, bayHref("LoneWolf"));
+    expect(screen.getByRole("heading", { level: 1, name: "LoneWolf" })).toBeTruthy();
+    expect(screen.getByRole("link", { name: "GeoCities site: Lone Wolf's Battletech Den" }).getAttribute("href")).toContain("geocities.com/TimesSquare/Maze/8509/");
+    expect(screen.getByRole("link", { name: "Solaris7: the armory's page" }).getAttribute("href")).toContain("armoryinfo.asp?ID=178");
+    // The list's 52 'Mechs: five VertiMechs and two Lion Crabs are one entry each; the three Seraphs differ in tonnage, so they stay apart.
+    const mechs = screen.getByRole("list", { name: "BattleMechs on the armory's list" });
+    expect(mechs.querySelectorAll(":scope > li")).toHaveLength(47);
+    expect(within(mechs).getByRole("combobox", { name: /VertiMech/, hidden: true }).querySelectorAll("option")).toHaveLength(5);
+    // The two Hunters weigh 40 and 50 tons: two entries.
+    expect(screen.getByRole("list", { name: "BattleMechs with a full write-up (GeoCities)" }).querySelectorAll(":scope > li")).toHaveLength(7);
+  });
+
+  it("gives every work an id of its own in its bay, and every Mordel reference a work", () => {
+    for (const bay of SOLARIS7_BAYS) expect(new Set(bay.works.map((work) => work.id)).size, bay.author).toBe(bay.works.length);
+    const works = new Set(SOLARIS7_BAYS.flatMap((bay) => bay.works.map((work) => `${bay.author}/${work.id}`)));
+    expect(Object.keys(SOLARIS7_MORDEL).filter((key) => !works.has(key))).toEqual([]);
+  });
+
+  it("links a design that Mordel holds to its page there and to the import with the unit filled in", () => {
+    show(Solaris7BayPage, bayHref("Snowjeepney"));
+    expect(screen.getByRole("link", { name: "Francisca FRC-5A: Mordel page" }).getAttribute("href")).toBe("https://www.mordel.net/tro.php?a=vt&ut=bm&id=5308");
+    const to = (name: string) => new URL(screen.getByRole("link", { name }).getAttribute("href") ?? "", "http://app");
+    expect(parseMordelRef(to("Francisca FRC-5A: Import from Mordel").searchParams.get("ref") ?? "")).toEqual({ unitType: "bm", id: 5308 });
+    cleanup();
+    show(Solaris7BayPage, bayHref("Thunder"));
+    const perun = to("Perun: Import from Mordel");
+    expect(perun.searchParams.get("type")).toBe("vehicle");
+    expect(parseMordelRef(perun.searchParams.get("ref") ?? "")).toEqual({ unitType: "cv", id: 1041 });
+  });
+
+  it("puts an author's threads on two models of one chassis under one entry, with the model to choose", () => {
+    show(Solaris7BayPage, bayHref("Snowjeepney"));
+    const originals = () => [...document.querySelectorAll<HTMLAnchorElement>(".ft-bay-work a")].map((a) => a.href).filter((href) => href.includes("atlas"));
+    expect(originals()).toEqual(["http://solaris7.com/thread/atlas-as7-d3/"]);
+    fireEvent.change(screen.getByRole("combobox", { name: "Atlas model" }), { target: { value: "atlas-as7-jb" } });
+    expect(originals()).toEqual(["http://solaris7.com/thread/atlas-as7-jb/"]);
+  });
+
   it("links Thunder's 6 Legged mechs thread and its archive.org copy, then gives our fluff and rules, crediting Thunder", () => {
     show(Solaris7BayPage, bayHref("Thunder"));
-    expect(screen.getByRole("link", { name: "Archive.org copy" }).getAttribute("href")).toBe("https://web.archive.org/web/20260516075618/http://solaris7.com/thread/6-legged-mechs/");
+    expect(screen.getAllByRole("link", { name: "Archive.org copy" }).map((link) => link.getAttribute("href"))).toContain("https://web.archive.org/web/20260516075618/http://solaris7.com/thread/6-legged-mechs/");
     const rules = screen.getByRole("region", { name: "Hexapod rules as the team wrote them out" });
     expect(rules.textContent).toContain("game mechanics are Thunder's idea");
     expect(rules.textContent).toContain("Hit locations (rule F)");
@@ -164,7 +224,7 @@ describe("The Archaeology-TRO", () => {
     const solaris7 = within(card).getByRole("link", { name: /Solaris7/ });
     expect(within(solaris7).getByRole("img", { name: SOME })).toBeTruthy();
     expect(solaris7.querySelector(".ft-emblem--built")).toBeNull();
-    // Pleiades' battle armor and most of its equipment have no Alpha Strike side; the team's units all do.
+    // Pleiades' battle armor and three of its 'Mechs have no Alpha Strike card; the team's units all do.
     expect(within(screen.getByRole("button", { name: /^Pleiades Mechworks/ })).getByRole("img", { name: SOME })).toBeTruthy();
     expect(within(screen.getByRole("button", { name: /^Salvage Rights Archive Team/ })).getByRole("img", { name: ALL })).toBeTruthy();
     expect(within(screen.getByRole("list", { name: "What the marks mean" })).getAllByRole("listitem")).toHaveLength(3);
@@ -174,8 +234,10 @@ describe("The Archaeology-TRO", () => {
     expect(screen.queryAllByRole("img", { name: NONE })).toHaveLength(0);
     expect(screen.getAllByRole("img", { name: ALL }).length).toBeGreaterThan(50);
     // Each design entry links the units built from it: the Avenger series' five tanks, the Halifax on the BattleSpace section.
+    expect(screen.getAllByRole("link", { name: /^Avenger AVG-\d: Open$/ })).toHaveLength(1);
+    fireEvent.change(screen.getByRole("combobox", { name: "Avenger model" }), { target: { value: "sampson-avenger-avg-5" } });
     expect(screen.getByRole("link", { name: "Avenger AVG-5: Record sheet" }).getAttribute("href")).toBe("/battletech/classic/vehicle-sheet?id=sampson-avenger-avg-5");
-    expect(screen.getAllByRole("link", { name: /^Avenger AVG-\d: Open$/ })).toHaveLength(5);
+    expect(within(screen.getByRole("combobox", { name: "Avenger model" })).getAllByRole("option").map((one) => one.textContent)).toEqual(["AVG-1", "AVG-2", "AVG-3", "AVG-4", "AVG-5"]);
     expect(screen.getByRole("link", { name: "Halifax Exploratory Cruiser: Open" }).getAttribute("href")).toBe("/battletech/aerotech/editor?id=sampson-halifax-exploratory-cruiser");
     expect(screen.getByRole("link", { name: "Halifax Exploratory Cruiser: Alpha Strike card" }).getAttribute("href")).toBe("/battletech/alpha-strike/unit?id=sampson-halifax-exploratory-cruiser");
   });

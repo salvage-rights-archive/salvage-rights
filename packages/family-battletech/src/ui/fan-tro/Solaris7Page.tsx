@@ -1,8 +1,10 @@
 // Solaris7 as a family of its own: what the site was, and a tile for each author's bay. Each tile opens that author's page.
 import { Link } from "react-router";
-import { SOLARIS7_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
+import { SOLARIS7_AUTHOR_BAYS, SOLARIS7_META } from "../../data/solaris7-bays";
 import { FAN_TRO_HOME, SOLARIS7_WORK_COUNT, bayHref, bayMeta, bayState, solaris7State } from "./archaeology";
-import { Fields } from "./ArchaeologyEntries";
+import { NUTS_AND_BOLTS_BAY } from "../../data/nuts-and-bolts";
+import { SOLARIS7_COMMANDS } from "../../data/solaris7-commands";
+import { CommandList, Fields } from "./ArchaeologyEntries";
 import { BayEmblem, SiteEmblem, Tiles } from "./ArchaeologyTiles";
 import { StateMark } from "./WiringMark";
 import "../classic.scss";
@@ -22,16 +24,16 @@ export default function Solaris7Page() {
             <StateMark state={solaris7State()} />
           </div>
           <p className="ft-banner__meta">
-            {`Dead site · ${String(SOLARIS7_BAYS.length)} author bays · ${String(SOLARIS7_WORK_COUNT)} works`}
+            {`Dead site · ${String(SOLARIS7_AUTHOR_BAYS.length)} author bays · ${String(SOLARIS7_WORK_COUNT)} works`}
           </p>
         </div>
       </div>
       <section aria-labelledby="ft-bays-title">
-        <h2 id="ft-bays-title">{`Author bays (${String(SOLARIS7_BAYS.length)})`}</h2>
+        <h2 id="ft-bays-title">{`Author bays (${String(SOLARIS7_AUTHOR_BAYS.length)})`}</h2>
         <p>Every author has a bay of their own. Open one to see the works saved from it.</p>
         <Tiles
           labelledBy="ft-bays-title"
-          items={SOLARIS7_BAYS.map((bay) => ({
+          items={SOLARIS7_AUTHOR_BAYS.map((bay) => ({
             id: bay.author,
             to: bayHref(bay.author),
             name: bay.author,
@@ -40,6 +42,38 @@ export default function Solaris7Page() {
             state: bayState(bay),
           }))}
         />
+      </section>
+      <section aria-labelledby="ft-solaris7-contests">
+        <h2 id="ft-solaris7-contests">Design contests</h2>
+        <p>The designs of the forum&apos;s Nuts and Bolts contests whose authors nobody could name. The others are in their authors&apos; bays.</p>
+        <Tiles
+          labelledBy="ft-solaris7-contests"
+          items={[
+            {
+              id: NUTS_AND_BOLTS_BAY.author,
+              to: bayHref(NUTS_AND_BOLTS_BAY.author),
+              name: NUTS_AND_BOLTS_BAY.author,
+              meta: bayMeta(NUTS_AND_BOLTS_BAY.works),
+              emblem: <BayEmblem author={NUTS_AND_BOLTS_BAY.author} state={bayState(NUTS_AND_BOLTS_BAY)} />,
+              state: bayState(NUTS_AND_BOLTS_BAY),
+            },
+          ]}
+        />
+      </section>
+      <section aria-labelledby="ft-solaris7-commands">
+        <h2 id="ft-solaris7-commands">{`Commands from the old site (${String(SOLARIS7_COMMANDS.length)})`}</h2>
+        <p>
+          The old site let players list their own commands: mercenary companies, regiments, Clan clusters. Only the list
+          was saved, not the page of each command.
+        </p>
+        <details className="ft-entry">
+          <summary>
+            <span className="ft-entry__name">Show the list</span>
+          </summary>
+          <div className="ft-entry__body">
+            <CommandList commands={SOLARIS7_COMMANDS} />
+          </div>
+        </details>
       </section>
       <section className="ft-panel" aria-labelledby="ft-solaris7-about">
         <h2 id="ft-solaris7-about">Where it came from</h2>
@@ -56,7 +90,7 @@ export default function Solaris7Page() {
             { label: "Original URL", value: SOLARIS7_META.url },
             {
               label: "What was gathered",
-              value: `${String(SOLARIS7_WORK_COUNT)} fan works by ${String(SOLARIS7_BAYS.length)} authors from the surviving forum, plus the old armory and unit indexes.`,
+              value: `${String(SOLARIS7_WORK_COUNT)} fan works, ${String(SOLARIS7_WORK_COUNT - NUTS_AND_BOLTS_BAY.works.length)} of them by ${String(SOLARIS7_AUTHOR_BAYS.length)} named authors, from the surviving forum, the books of its design contests and the old site's saved pages, plus the old site's list of players' commands.`,
             },
             { label: "Rights", value: SOLARIS7_META.rights },
           ]}

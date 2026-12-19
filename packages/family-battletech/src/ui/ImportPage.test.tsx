@@ -64,6 +64,23 @@ function renderImport(client: MordelClient, search = "") {
 }
 
 describe("Import from Mordel", () => {
+  it("opened for a named unit, asks for the player's own key first, then has the unit filled in", async () => {
+    const asked: [string, number][] = [];
+    renderImport(fakeClient({ unit: (type, id) => { asked.push([type, id]); return Promise.resolve(failure("not-found", "none")); } }), "?ref=bm+5308");
+    const user = userEvent.setup();
+    expect(await screen.findByText(/^To import Mordel unit bm 5308, save your own Mordel key here first/)).toBeTruthy();
+    await user.type(screen.getByLabelText("Mordel key"), "k-1");
+    await waitFor(() => { expect(screen.getByRole<HTMLButtonElement>("button", { name: "Save key" }).disabled).toBe(false); });
+    await user.click(screen.getByRole("button", { name: "Save key" }));
+    const box = await screen.findByLabelText<HTMLInputElement>("Unit number or address");
+    expect(box.value).toBe("bm 5308");
+    expect(screen.queryByText(/^To import Mordel unit/)).toBeNull();
+    // Nothing is loaded until the player asks for it.
+    expect(asked).toEqual([]);
+    await user.type(box, "{Enter}");
+    await waitFor(() => { expect(asked).toEqual([["bm", 5308]]); });
+  });
+
   it("with no key shows the key field and the credit", async () => {
     renderImport(fakeClient());
     expect(await screen.findByRole("heading", { level: 1, name: "Import from Mordel" })).toBeTruthy();

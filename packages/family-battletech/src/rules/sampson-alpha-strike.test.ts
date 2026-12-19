@@ -59,9 +59,10 @@ const blocks = (conversion: { findings: readonly { code: string }[] }) => conver
 describe("Sampson's weapons in Alpha Strike", () => {
   it("each have one of our rows, named apart from the book's, and cited to the site's card", () => {
     const weapons = ROWS.filter((row) => row.kind === "weapon" && SITE_IDS.has(row.id)).map((row) => row.id);
-    expect(FAN_WEAPON_ROW_OF.map((entry) => entry.id).sort()).toEqual([...weapons].sort());
+    const ours = FAN_WEAPON_ROW_OF.filter((entry) => SITE_IDS.has(entry.id));
+    expect(ours.map((entry) => entry.id).sort()).toEqual([...weapons].sort());
     const book = new Set(AS_WEAPON_TABLE.map((row) => `${row.tech}/${row.name}`));
-    for (const entry of FAN_WEAPON_ROW_OF) {
+    for (const entry of ours) {
       const row = FAN_AS_WEAPON_TABLE.find((one) => one.tech === entry.tech && one.name === entry.name);
       expect(row, entry.id).toBeDefined();
       expect(book.has(`${entry.tech}/${entry.name}`), entry.name).toBe(false);

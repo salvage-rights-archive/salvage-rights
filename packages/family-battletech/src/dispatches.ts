@@ -7,6 +7,30 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-18",
+    kind: "found",
+    title: "Lionel Industries, from the old Solaris7 and GeoCities",
+    text: "LoneWolf's armory on the old Solaris7 was thought lost with the rest of the armory database. The Internet Archive kept it, and it now has a bay in the Fan TROs with 105 works. Seven 'Mechs have their full write-ups, saved from the author's own site on GeoCities, and the bay links to that site. Two ships and eleven custom weapons have their figures and rules. Of the other 83 designs only the name, model, mass and rating are left. If you have the files, tell us.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "found",
+    title: "Solaris7: the contest designs, more authors' bays and links to Mordel",
+    text: "We went through every saved copy of Solaris7 again. The 177 designs of the forum's Nuts and Bolts contests now have an entry each, with the volume and page they stand on. We could name the authors of 38; those are in their authors' bays. The other 139 are in the new Nuts and Bolts catalog, and if one is yours, tell us. Designs posted in someone else's thread are now in their own author's bay, and the old site's list of 472 player commands is back. We also checked the bays against mordel.net. Where the author keeps the same design there, the entry links to it and can import it with your own Mordel key.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "added",
+    title: "Fan TROs: one entry for a chassis, and a page of all fan units",
+    text: "Models of one chassis now share one entry, and you pick the model inside it. They share it when the chassis name, the kind of unit and the tonnage are the same. The rule holds in the Fan TROs, the Solaris7 bays and the Alpha Strike list of fan-made designs. A new page, All fan units, lists every unit in the Fan TROs whoever made it, with a search.",
+  },
+  {
+    date: "2026-12-18",
+    kind: "added",
+    title: "Pleiades Mechworks' equipment in Alpha Strike",
+    text: "All 32 pieces of Pleiades Mechworks' equipment now work on an Alpha Strike card. The improved weapons use the standard weapon's figures. The Autocannon/12, the light and rotary /10 and /20 and the recoilless rifle have rows of our own, built the way the Companion builds its own. The rest earns abilities with play text on the card: the Blue Saviour field, Alcyone, the smoke launcher, the recon drones, the jettisoned heat sink, and boosted, Spitfire and Beehive rounds. Those three rounds are in the alternate munitions calculator too. The figures and codes are ours and unofficial. Pleiades stays yellow until its battle armor, the Thagomizer 2 and 2.5 and the Merman have complete cards.",
+  },
+  {
+    date: "2026-12-18",
     kind: "added",
     title: "Fan TROs: marks that say which games an entry is in",
     text: "Every entry and family in the Fan TROs now carries a mark. A green check means it is in every game it applies to: Classic, Alpha Strike, and AeroTech where it flies. A yellow X means some of them, and an orange X means none yet. Sampson is green throughout: its drones, Screamer pods and ground-effect jump jets now do something on an Alpha Strike card, under codes of our own. Thunder's extendable turret gets its card code by itself too. The Alpha Strike page has a new list, Fan-made designs, that opens any of the Fan TROs' cards. Pleiades is yellow: most of its equipment, its battle armor and three of its 'Mechs still lack an Alpha Strike side.",

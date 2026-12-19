@@ -3,7 +3,7 @@
 // the special abilities, a suggested role and the Point Value. Combat Vehicles do not track heat, so they have no heat step, no heat
 // modification and no Overheat Value; their damage rounds up to whole numbers (0* under 0.5). Pure functions over the record and the
 // catalog; nothing throws on a record it does not understand. The tables are in data/as-convert-vehicle.ts and data/as-convert.ts.
-import { FAN_AS_WEAPON_TABLE, FAN_EXPLOSIVE_IDS, FAN_HEAT_WEAPONS, FAN_WEAPON_ROW_OF } from "../data/as-convert-fan";
+import { FAN_AS_WEAPON_TABLE, FAN_EXPLOSIVE_IDS, FAN_HEAT_WEAPONS, FAN_LRM_AMMO_IDS, FAN_WEAPON_ROW_OF, fanAmmoIds } from "../data/as-convert-fan";
 import { fanGearSpecials } from "./as-convert-fan-gear";
 import {
   AS_WEAPON_TABLE,
@@ -209,7 +209,7 @@ function ammoIdsFor(weaponId: string): string[] {
   const stem = stemOf(weaponId).replace(/-lsw$/, "");
   const lb = /^lb-(\d+)-x-ac$/.exec(stem);
   if (lb) return [`ammo-lb-${lb[1]}-x-${tech}`, `ammo-lb-${lb[1]}-x-cluster-${tech}`];
-  return [`ammo-${stem}-${tech}`, `ammo-${stem}-half-${tech}`];
+  return [`ammo-${stem}-${tech}`, `ammo-${stem}-half-${tech}`, ...fanAmmoIds(weaponId)];
 }
 
 const shotsOf = (item: VehicleItem): number | undefined => item.row.shots ?? (item.row.shotsPerTon === undefined ? undefined : item.row.shotsPerTon * (item.mount.amount ?? 1));
@@ -331,6 +331,12 @@ export function convertVehicleWeapons(record: VehicleRecord, catalog: Catalog): 
     if (shots === undefined) {
       block({ code: "ammunition-shots", part: item.mount.name, message: "Our catalog gives no shot count for this weapon's ammunition, so the ammunition rule cannot be applied.", cite: WEAPON_RULES.ammunition.cite });
       return null;
+    }
+    // Our own LRM rounds count as shots, as on a 'Mech (rules/as-convert.ts).
+    const ours = id.startsWith("lrm-") && [...counted.keys()].filter((x) => x.startsWith("lrm-")).length === 1 ? feeders([...FAN_LRM_AMMO_IDS]) : [];
+    if (ours.length > 0) {
+      shots += ours.reduce((s, a) => s + (catalog.byId(ids[0]!)?.shotsPerTon ?? 0) * (a.mount.amount ?? 1), 0);
+      shotsText = `${String(shots)} shots`;
     }
     const need = /^(Prototype )?Ultra/.test(row.name) ? WEAPON_RULES.ammunition.ultraShots : /^Rotary/.test(row.name) ? WEAPON_RULES.ammunition.rotaryShots : WEAPON_RULES.ammunition.shots;
     const per = shots / count;

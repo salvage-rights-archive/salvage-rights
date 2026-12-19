@@ -2,7 +2,7 @@
 // (pp. 138-141, errata v1.6). A pure function of the card: the same method gives a Point Value to a card the player typed, imported or
 // converted. It returns the value with the working (our own short wording and the page) and its findings; where the book's method needs
 // a figure the card does not hold (an artillery blast radius) the value is null and a finding says so, never a guess.
-import { FAN_FORCE_BONUS } from "../data/as-fan-abilities";
+import { FAN_ABILITIES, FAN_FORCE_BONUS } from "../data/as-fan-abilities";
 import {
   PV_ARMOR_MULTIPLIER,
   PV_BLANKET,
@@ -112,7 +112,8 @@ function armorMultiplierFor(card: AsCard, specials: AsSpecial[]): number {
     else base = PV_ARMOR_MULTIPLIER.trackedOrNaval;
     if (has(specials, "ARS")) base = tidy(base + PV_ARMOR_MULTIPLIER.armoredMotiveBonus);
   }
-  return tidy(base * (bar ? PV_ARMOR_MULTIPLIER.barHalves : 1));
+  const ours = FAN_ABILITIES.reduce((sum, one) => sum + (one.pvArmor !== undefined && has(specials, one.code) ? one.pvArmor : 0), 0);
+  return tidy(base * (bar ? PV_ARMOR_MULTIPLIER.barHalves : 1) * (1 + ours));
 }
 
 export function pointValue(card: AsCard): PointValue {
@@ -183,6 +184,18 @@ export function pointValue(card: AsCard): PointValue {
     value = tidy(value);
     specialFactor = tidy(specialFactor + value);
     specialParts.push(`${sp.code} ${fmt(value)}`);
+  }
+  // Our fan-made gear that raises its launchers' worth (data/as-fan-abilities.ts): a share of the LRM and SRM values, Medium twice as above.
+  const part = (text: string | undefined): number => (text === "0*" ? PV_DAMAGE.minimal : Number(text ?? 0) || 0);
+  const missiles = ["LRM", "SRM"].reduce((sum, code) => {
+    const v = find(specials, code)?.values ?? [];
+    return sum + part(v[0]) + 2 * part(v[1]) + part(v[2]);
+  }, 0);
+  for (const one of FAN_ABILITIES) {
+    if (one.pvMissiles === undefined || !has(specials, one.code)) continue;
+    const value = tidy(missiles * one.pvMissiles);
+    specialFactor = tidy(specialFactor + value);
+    specialParts.push(`${one.code} ${fmt(value)}`);
   }
   for (const a of artilleryParts) {
     const value = tidy(a.count * a.each);

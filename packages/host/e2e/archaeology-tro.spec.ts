@@ -17,13 +17,16 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   await page.getByRole("link", { name: /^Thunder/ }).click();
   await expect(page.getByRole("heading", { level: 1, name: "Thunder" })).toBeVisible();
   await page.getByRole("link", { name: "Solaris7 author bays" }).click();
-  await expect(page.getByRole("heading", { name: "Author bays (29)" })).toBeVisible();
+  await expect(page.getByRole("heading", { name: "Author bays (46)" })).toBeVisible();
 
   const pages = {
     home: "/battletech/fan-tros/home",
+    units: "/battletech/fan-tros/units",
     site: "/battletech/fan-tros/archaeology/site?id=sampson",
     solaris7: "/battletech/fan-tros/archaeology/solaris7",
     bay: "/battletech/fan-tros/archaeology/solaris7/bay?author=Thunder",
+    catalog: "/battletech/fan-tros/archaeology/solaris7/bay?author=Nuts%20and%20Bolts%20catalog",
+    lionel: "/battletech/fan-tros/archaeology/solaris7/bay?author=LoneWolf",
   };
   for (const theme of ["Light", "Dark"]) {
     await page.goto(`${DEV}/settings`);
@@ -43,15 +46,18 @@ test("the Archaeology-TRO opens site by site and bay by bay, clean in both theme
   }
 });
 
-test("a Sampson design opens from the Alpha Strike home, saves, and joins the player's units; the list is clean in both themes and at 320 px", async ({ page }) => {
+test("a Sampson design opens from the Alpha Strike home, saves, and joins the player's units; the list is clean in both themes and at 320 px", async ({ page }, info) => {
   test.setTimeout(120_000);
   for (const theme of ["Light", "Dark"]) {
     await page.setViewportSize({ width: 1280, height: 900 });
     await page.goto(`${DEV}/settings`);
     await page.getByRole("radio", { name: theme }).check();
     await page.goto(`${DEV}/battletech/alpha-strike/home`);
-    await page.getByText("Sampson Mechanized Industries (38)").click();
+    await page.getByText("Sampson Mechanized Industries (31 chassis, 38 models)").click();
     await expect(page.getByRole("link", { name: "Gunslinger GUN-3R: open the card" })).toBeVisible();
+    await page.getByLabel("Avenger model").selectOption("AVG-4");
+    await expect(page.getByRole("link", { name: "Avenger AVG-4: open the card" })).toBeVisible();
+    await page.screenshot({ path: info.outputPath(`as-home-${theme}.png`), fullPage: true });
     expect((await new AxeBuilder({ page }).analyze()).violations, theme).toEqual([]);
     await page.setViewportSize({ width: 320, height: 700 });
     const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
@@ -76,10 +82,16 @@ test("the Pleiades Mechworks fluff reads in its entries, clean in both themes an
     await bumblebee.locator("summary").click();
     await expect(page.getByRole("region", { name: "Bumblebee BBB-1 fluff" })).toBeVisible();
     await page.getByText("Spitfire LRM", { exact: false }).first().click();
-    const hardsuit = entryOf(page, "VTOL Hardsuit");
+    const hardsuit = entryOf(page, "Hardsuit");
     await hardsuit.locator("summary").click();
+    await page.getByLabel("Hardsuit model").selectOption("VTOL");
+    await expect(page.getByRole("region", { name: "VTOL Hardsuit fluff" })).toBeVisible();
+    const hammerhands = entryOf(page, "Hammerhands");
+    await hammerhands.locator("summary").click();
+    await page.getByLabel("Hammerhands model").selectOption("HMH-4P");
     expect((await new AxeBuilder({ page }).analyze()).violations, theme).toEqual([]);
     await bumblebee.screenshot({ path: info.outputPath(`fluff-unit-${theme}.png`) });
+    await hammerhands.screenshot({ path: info.outputPath(`chassis-${theme}.png`) });
     await page.getByRole("region", { name: "Improved Weaponry", exact: true }).screenshot({ path: info.outputPath(`fluff-equipment-${theme}.png`) });
     await page.setViewportSize({ width: 320, height: 700 });
     const widths = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
@@ -89,12 +101,13 @@ test("the Pleiades Mechworks fluff reads in its entries, clean in both themes an
 
 test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and their editor preview", async ({ page }, info) => {
   test.setTimeout(120_000);
-  // An OmniMech has one entry, named by its chassis, with the links of each configuration.
-  for (const [name, entryName = name] of [["Gotterdammerung GDM-1"], ["Piranha IIC L", "Piranha IIC"], ["BattleLoader"], ["VTOL Hardsuit"], ["Thagomizer 2.5"], ["Dart SCT-I"]] as [string, string?][]) {
+  // A chassis with several models (an OmniMech's configurations too) has one entry, named by the chassis, with the model to choose.
+  for (const [name, entryName = name, choice] of [["Gotterdammerung GDM-1"], ["Piranha IIC L", "Piranha IIC", "L"], ["BattleLoader"], ["VTOL Hardsuit", "Hardsuit", "VTOL"], ["Thagomizer 2.5"], ["Dart SCT-I", "Dart", "SCT-I"]] as [string, string?, string?][]) {
     await page.goto(`${DEV}/battletech/fan-tros/home`);
     await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
     const entry = entryOf(page, entryName);
     await entry.locator("summary").click();
+    if (choice !== undefined) await entry.getByRole("combobox").selectOption(choice);
     await entry.screenshot({ path: info.outputPath(`entry-${name}.png`) });
     await page.getByRole("link", { name: `${name}: Record sheet` }).click();
     await expect(page.getByRole("heading", { level: 1, name: /record sheet/i })).toBeVisible();
@@ -103,6 +116,7 @@ test("a new Pleiades 'Mech, vehicle and suit each open their record sheet and th
     await page.goBack();
     await page.getByRole("button", { name: /^Pleiades Mechworks/ }).click();
     await entryOf(page, entryName).locator("summary").click();
+    if (choice !== undefined) await entryOf(page, entryName).getByRole("combobox").selectOption(choice);
     await page.getByRole("link", { name: `${name}: Open in Classic` }).click();
     await expect(page.getByText(/is not saved yet/)).toBeVisible();
   }

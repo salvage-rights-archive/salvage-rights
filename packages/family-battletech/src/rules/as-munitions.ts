@@ -40,6 +40,10 @@ export const MUNITIONS: readonly Munition[] = [
   { id: "narc-explosive", name: "Narc explosive pod", weapon: "NARC", page: 148, summary: "1 damage for every 2 pods that hit." },
   { id: "narc-haywire", name: "iNarc Haywire pod", weapon: "NARC", page: 148, summary: "Through the next turn the target has +1 on its weapon attacks and cannot spot." },
   { id: "narc-sit", name: "Narc shoot-and-sit pod", weapon: "NARC", page: 148, summary: "1 damage for every 2 hits, now or stored on the target and set off later by a unit that can see it." },
+  // Fan-made rounds (Pleiades Mechworks; the abilities BAC, BEE and SPF of data/as-fan-abilities.ts).
+  { id: "boosted-ac", name: "Boosted rounds, fan-made", weapon: "AC", page: "fan-made", summary: "An attack with the AC value alone: +1 to hit at Short range, -1 at Long, and no change at Medium, except -1 for a 20 bore. A 5 bore also reaches Extreme range with its Long value, a 10 bore Long range with its Medium value. Bores of 10 and up add 1 heat to the firer." },
+  { id: "beehive", name: "Beehive, fan-made", weapon: "LRM", page: "fan-made", summary: "An attack with the LRM value alone, at 12\" or less: +1 to hit. Use the Medium LRM value even at Short range." },
+  { id: "spitfire", name: "Spitfire, fan-made", weapon: "LRM", page: "fan-made", summary: "1 less damage (least 1). If the attack damages structure, make two critical hit rolls and not one." },
 ];
 
 export const munitionById = (id: string): Munition | undefined => MUNITIONS.find((m) => m.id === id);
@@ -61,6 +65,9 @@ export interface MunitionInput {
   airborne?: boolean;
   /** A friend has hit it with TAG this turn. */
   tagged?: boolean;
+  /** Boosted autocannon rounds: the range, and whether the bore is 20. */
+  range?: string;
+  bore20?: boolean;
 }
 
 export interface MunitionEffect {
@@ -134,6 +141,12 @@ export function munitionEffect(input: MunitionInput): MunitionEffect {
       return { ...out, piercing: !["BA", ...AEROSPACE].includes(type) && input.aba !== true };
     case "thunder":
       return { ...out, damage: Math.max(0, damage - value), density: Math.min(5, Math.max(1, value)) };
+    case "boosted-ac":
+      return { ...out, tn: input.range === "S" ? 1 : input.range === "L" || (input.range === "M" && input.bore20 === true) ? -1 : 0, damage: value };
+    case "beehive":
+      return { ...out, tn: 1, damage: value };
+    case "spitfire":
+      return { ...out, damage: damage > 0 ? Math.max(1, damage - 1) : 0 };
     default:
       return out;
   }
@@ -261,6 +274,8 @@ const munitionCalc: Calculator = {
     number("heat", "Target heat", 0, 0, 4, munitionIs("heat-seeking")),
     check("air", "The target is in the air, or flew this turn", munitionIs("flak")),
     check("tag", "A friend hit the target with TAG this turn", munitionIs("semi-guided")),
+    choice("range", "Range", [["S", "Short"], ["M", "Medium"], ["L", "Long"], ["E", "Extreme"]], munitionIs("boosted-ac")),
+    check("bore20", "The autocannon is a 20 bore", munitionIs("boosted-ac")),
     check("myomer", "The target has prototype (TSMX) or industrial (I-TSM) myomer", munitionIs("anti-tsm")),
     check("aba", "The target has ablative armor (ABA)", munitionIs("ap", "tandem")),
     roll2("pierce", "2D6 to pierce, on a hit", munitionIs("ap", "tandem")),
@@ -274,7 +289,7 @@ const munitionCalc: Calculator = {
       return lines;
     }
     const value = num(v, "value");
-    const e = munitionEffect({ id: m.id, damage: num(v, "damage"), value, targetType: v.type ?? "BM", aba: on(v, "aba"), weakMyomer: on(v, "myomer"), tmm: num(v, "tmm"), heat: num(v, "heat"), airborne: on(v, "air"), tagged: on(v, "tag") });
+    const e = munitionEffect({ id: m.id, damage: num(v, "damage"), value, targetType: v.type ?? "BM", aba: on(v, "aba"), weakMyomer: on(v, "myomer"), tmm: num(v, "tmm"), heat: num(v, "heat"), airborne: on(v, "air"), tagged: on(v, "tag"), range: v.range ?? "S", bore20: on(v, "bore20") });
     lines.push(`On a hit: ${String(e.damage)} damage${e.heat > 0 ? ` and ${String(e.heat)} heat` : ""}${e.tn !== 0 ? `, at ${signed(e.tn)} to the Target Number` : ""}.`);
     if (e.nearMiss > 0) lines.push(`A miss by ${e.nearMiss === 1 ? "1" : `${String(e.nearMiss)} or less`} still does ${String(e.nearDamage)}.`);
     if (e.critical) lines.push("Stage it with a critical hit roll.");

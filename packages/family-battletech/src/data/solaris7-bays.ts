@@ -1,7 +1,11 @@
 // Solaris7 dead-site author bays. Generated from the 2026-11-24 Solaris7 scrape.
 // Full page text is in archive/dead-sites/extracted/pages/solaris7/.
+// Checked again on 2026-12-18 against every scrape we hold: a design posted in someone else's thread is in its poster's bay, and the Nuts and Bolts contests of the
+// old forum come from the two books the BattleTech Fanon Wiki kept. Threads that are only chat (41 of the 184) have no entry.
 
 import type { FanGame } from "./fan-tro-wiring";
+import { LIONEL_BAY } from "./lionel-industries";
+import { NUTS_AND_BOLTS_BAY, withContestDesigns } from "./nuts-and-bolts";
 
 export interface Solaris7Work {
   readonly id: string;
@@ -18,11 +22,20 @@ export interface Solaris7Work {
   readonly built?: string;
   /** The games it is wired into, where we built it. */
   readonly builtIn?: readonly FanGame[];
-  readonly archiveFile: string;
+  /** Our saved copy: a file of archive/dead-sites/pages/solaris7, or a path from the repository's root where another site's scrape holds it. */
+  readonly archiveFile?: string;
+  /** The unit a thread is about, given where the same author posted another model of its chassis: the bay lists the two as one entry (ui/fan-tro/chassis-groups.ts). */
+  readonly unit?: { readonly chassis: string; readonly model: string; readonly type: string; readonly mass: string };
+  /** The heading the work stands under, in a bay that has headings. */
+  readonly section?: string;
 }
 
 export interface Solaris7Bay {
   readonly author: string;
+  /** What the bay is, where its works need an introduction. */
+  readonly about?: string;
+  /** The author's other sites and pages, where the bay links to them. */
+  readonly links?: readonly { readonly label: string; readonly url: string }[];
   readonly works: readonly Solaris7Work[];
 }
 
@@ -32,11 +45,11 @@ export const SOLARIS7_META = {
   status: "Dead site (HTTP 404; HTTP only; HTTPS certificate error; registration and mail dead)",
   checkedOn: "17 December 2026",
   archivedOn: "24 November 2026",
-  note: "The old armory database (478 armories by 407 owners) is gone, but the later forum survives in this archive. The root now returns HTTP 404, HTTPS has a certificate name mismatch, the registration page returns 404, and the mailing system is mostly dead; new accounts cannot be made.",
+  note: "The old armory database (478 armories by 407 owners) is gone from the site, but the Internet Archive kept many of its pages; two armories, Thunder's and LoneWolf's, are in their bays so far. The later forum survives in this archive. The root now returns HTTP 404, HTTPS has a certificate name mismatch, the registration page returns 404, and the mailing system is mostly dead; new accounts cannot be made.",
   rights: "No reuse permission was found; works remain their authors'.",
 } as const;
 
-export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
+const FORUM_BAYS: readonly Solaris7Bay[] = [
   {
     author: "Snowjeepney",
     works: [
@@ -72,6 +85,7 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         posts: 2,
         originalUrl: "http://solaris7.com/thread/atlas-as7-d3/",
         archiveFile: "s7_thread_atlas-as7-d3.html",
+        unit: { chassis: "Atlas", model: "AS7-D3", type: "'Mech", mass: "100 t" },
       },
       {
         id: "atlas-as7-jb",
@@ -83,6 +97,7 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         posts: 2,
         originalUrl: "http://solaris7.com/thread/atlas-as7-jb/",
         archiveFile: "s7_thread_atlas-as7-jb.html",
+        unit: { chassis: "Atlas", model: "AS7-JB", type: "'Mech", mass: "100 t" },
       },
       {
         id: "barsark",
@@ -425,6 +440,29 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/wolfhound-iic-3/",
         archiveFile: "s7_thread_wolfhound-iic-3.html",
       },
+      {
+        id: "stalker-ii-stk-9d",
+        title: "Stalker II STK-9D",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "06 August 2017",
+        summary: "Snowjeepney's 85-ton entry, dated 3140. Posted in Prince's Stalker II Competition.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/stalker-ii-competition/",
+        archiveFile: "s7_thread_stalker-ii-competition.html",
+      },
+      {
+        id: "commando-iic-2",
+        title: "Commando IIC 2",
+        kinds: ["BattleMech"],
+        postedWhen: "18 April 2015",
+        summary: "A 25-ton Clan 'Mech. Only its line on the old site's list of new additions was saved: the design itself is lost.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "http://www.solaris7.com/NewAdditions.asp",
+        waybackUrl: "https://web.archive.org/web/20150419012903/http://www.solaris7.com/NewAdditions.asp",
+        archiveFile: "s7_new_additions_20150419.html",
+      },
     ],
   },
   {
@@ -664,6 +702,40 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/the-taint/",
         archiveFile: "s7_thread_the-taint.html",
       },
+      {
+        id: "untitled-battle-armor",
+        title: "Untitled battle armor",
+        kinds: ["Battle Armor"],
+        postedWhen: "29 September 2016",
+        summary: "A four-legged heavy battle armor with mixed technology and custom equipment, left without a name. Posted in MajorTom's thread Test Design Post.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/test-design-post/",
+        archiveFile: "s7_thread_test-design-post.html",
+      },
+      {
+        id: "stolen-images",
+        title: "Stolen Images",
+        kinds: ["Artwork", "Alpha Strike"],
+        postedWhen: "25 June 2018",
+        summary: "Thunder's custom Alpha Strike cards, posted as pictures: among them the Badb, the Sekhmet, the Relentless, \"Omni tanks\", 100-ton fighters and DropShips. The card art comes from other artists, so the pictures are not shown here.",
+        contributors: ["Prince", "icehellion", "Snowjeepney"],
+        posts: 21,
+        originalUrl: "http://solaris7.com/thread/stolen-images/",
+        archiveFile: "s7_thread_stolen-images.html",
+      },
+      {
+        id: "things-and-stuff",
+        title: "Things And Stuff (armory)",
+        kinds: ["Archive", "BattleMech"],
+        postedWhen: "19 December 2002",
+        summary: "Thunder's armory on the old site, founded on this date, as it stood in January 2005. It lists one design, the 100-ton Clan 'Mech Gauzzilla-Boom: its name and tonnage are all that was saved.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=59",
+        waybackUrl: "https://web.archive.org/web/20050128214253/http://www.solaris7.com/Armory/ArmoryInfo.asp?ID=59",
+        archiveFile: "s7_armory_20050128.html",
+      },
     ],
   },
   {
@@ -867,6 +939,50 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/wolf-redesigns-of-solaris-7-dueling-mechs/",
         archiveFile: "s7_thread_wolf-redesigns-of-solaris-7-dueling-mechs.html",
       },
+      {
+        id: "gunner-gun-4d",
+        title: "Gunner GUN-4D",
+        kinds: ["BattleMech"],
+        postedWhen: "03 October 2019",
+        summary: "Prince's own 65-ton variant of Snowjeepney's Gunner. Posted in Snowjeepney's thread on the Gunner GUN-3D.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/gunner-gun-3d/",
+        archiveFile: "s7_thread_gunner-gun-3d.html",
+      },
+      {
+        id: "commando-com-9x",
+        title: "Commando COM-9X",
+        kinds: ["BattleMech"],
+        postedWhen: "30 April 2017",
+        summary: "A 25-ton hunter built on the Commando, with experimental equipment. Posted in Tiedhog's thread Idle Thoughts.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/idle-thoughts/",
+        archiveFile: "s7_thread_idle-thoughts.html",
+      },
+      {
+        id: "ninja-to-njt-5",
+        title: "Ninja-To NJT-5",
+        kinds: ["BattleMech"],
+        postedWhen: "03 October 2019",
+        summary: "A 65-ton charging 'Mech with a supercharger and TSM. Posted in Thunder's thread on the RAM.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/ram/",
+        archiveFile: "s7_thread_ram.html",
+      },
+      {
+        id: "sagittaire-refit",
+        title: "Sagittaire SGT (Prince's refit)",
+        kinds: ["BattleMech"],
+        postedWhen: "04 March 2017",
+        summary: "A 95-ton refit with X-pulse lasers and a plasma rifle. Prince gave it no model number. Posted in Questia's thread on the Sagittaire SGT-8S.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/sagittaire-sgt-8s-custom-unit/",
+        archiveFile: "s7_thread_sagittaire-sgt-8s-custom-unit.html",
+      },
     ],
   },
   {
@@ -1004,6 +1120,17 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/venom-sdr-9kcv/",
         archiveFile: "s7_thread_venom-sdr-9kcv.html",
       },
+      {
+        id: "stalker-ii-stk-10q",
+        title: "Stalker II STK-10Q",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "31 August 2017",
+        summary: "Luxan's 85-ton entry, a four-legged Stalker II, dated 3137. Posted in Prince's Stalker II Competition.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/stalker-ii-competition/",
+        archiveFile: "s7_thread_stalker-ii-competition.html",
+      },
     ],
   },
   {
@@ -1086,6 +1213,39 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/volksturm-militia-omnimech/",
         archiveFile: "s7_thread_volksturm-militia-omnimech.html",
       },
+      {
+        id: "stalker-ii-stk-9x",
+        title: "Stalker II STK-9X",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "21 August 2017",
+        summary: "Captain's 85-ton entry, with Ferro-Lamellor armor and Clan medium pulse lasers. Posted in Prince's Stalker II Competition.",
+        contributors: [],
+        posts: 3,
+        originalUrl: "http://solaris7.com/thread/stalker-ii-competition/",
+        archiveFile: "s7_thread_stalker-ii-competition.html",
+      },
+      {
+        id: "inner-sphere-heavy-laser",
+        title: "Inner Sphere Heavy Laser",
+        kinds: ["Equipment", "Rules"],
+        postedWhen: "15 April 2020",
+        summary: "A Word of Blake copy of the Clan heavy large laser: no to-hit penalty and less heat, but much heavier and bulkier. Posted in Thunder's thread LosTech custom weapons.",
+        contributors: [],
+        posts: 3,
+        originalUrl: "http://solaris7.com/thread/lostech-custom-weapons/",
+        archiveFile: "s7_thread_lostech-custom-weapons.html",
+      },
+      {
+        id: "home-defense-meme",
+        title: "Home Defense Meme",
+        kinds: ["Fiction", "Humor"],
+        postedWhen: "18 August 2023",
+        summary: "A short comic piece: four pirates, one hangar, and an Atlas kept for home defense, as General Kerensky intended.",
+        contributors: ["Warhawk", "Prince"],
+        posts: 5,
+        originalUrl: "http://solaris7.com/thread/home-defense-meme/",
+        archiveFile: "s7_thread_home-defense-meme.html",
+      },
     ],
   },
   {
@@ -1156,6 +1316,17 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         posts: 7,
         originalUrl: "http://solaris7.com/thread/use-of-protomechs/",
         archiveFile: "s7_thread_use-of-protomechs.html",
+      },
+      {
+        id: "shere-khan",
+        title: "Shere Khan",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "A 35-ton Star League 'Mech, entered in the Nuts and Bolts contests. It stands on page 16 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
       },
     ],
   },
@@ -1326,6 +1497,55 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         originalUrl: "http://solaris7.com/thread/thanatos-omnimech-apocryphal-au/",
         archiveFile: "s7_thread_thanatos-omnimech-apocryphal-au.html",
       },
+      {
+        id: "stalker-ii-stk-10m",
+        title: "Stalker II STK-10M",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "04 August 2017",
+        summary: "Questia's 85-ton entry, dated 3139. Posted in Prince's Stalker II Competition.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/stalker-ii-competition/",
+        archiveFile: "s7_thread_stalker-ii-competition.html",
+      },
+    ],
+  },
+  {
+    author: "Fabrizo",
+    works: [
+      {
+        id: "list-of-other-people-s-designs-i-have-from-the-old-solaris-7",
+        title: "List of Other People's Designs I Have From the Old Solaris 7",
+        kinds: ["Archive", "BattleMech"],
+        postedWhen: "14 January 2018",
+        summary: "A list of BattleTech 'Mech designs collected by Fabrizo from old Solaris 7 files, including contributions from designers like Warhawk, Thunder, and others, with a Google Doc spreadsheet containing the designs. Fabrizo's linked sheet names the authors of many of them, and we used it to file the Nuts and Bolts designs. A copy of the sheet is in the archive beside the thread (s7_fabrizo_design_list_20261218.csv).",
+        contributors: ["icehellion", "Captain", "Thunder", "Madlizardx", "Cmdr_Kronos_Riker", "toxicpixie", "Azkaiel", "wolfcannon"],
+        posts: 21,
+        originalUrl: "http://solaris7.com/thread/list-of-other-people-s-designs-i-have-from-the-old-solaris-7/",
+        archiveFile: "s7_thread_list-of-other-people-s-designs-i-have-from-the-old-solaris-7.html",
+      },
+      {
+        id: "armored-car-type-d",
+        title: "Armored Car Type D",
+        kinds: ["Vehicle"],
+        postedWhen: "26 January 2018",
+        summary: "A 25-ton wheeled vehicle from Fabrizo's old designs, offered as a reference for how much armor a light tank needs. Posted in icehellion's thread on tank armor.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/tank-armour/",
+        archiveFile: "s7_thread_tank-armour.html",
+      },
+      {
+        id: "aurora",
+        title: "Aurora",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "A 45-ton Star League 'Mech built around a single weapon type, entered in the Nuts and Bolts contests. It stands on page 20 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
+      },
     ],
   },
   {
@@ -1475,6 +1695,60 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
     ],
   },
   {
+    author: "true grit",
+    works: [
+      {
+        id: "tro-nuts-and-bolts",
+        title: "Technical Readout: Nuts & Bolts",
+        kinds: ["BattleMech", "Contest", "Archive"],
+        postedWhen: "2005",
+        summary: "true grit's book of the Nuts and Bolts design contests, which Lord Cain ran on the forum from July 2005. It has 124 'Mechs: Star League, Clan and Level 3 designs, from the 25-ton Vespa to the 100-ton Archfiend. The book credits its writers together, and names the author of only seven designs. Each design has an entry of its own: in its author's bay where we could name the author, or else in the Nuts and Bolts catalog.",
+        contributors: [".Dragon", "C.C. Comet", "Cain", "cavalcanti", "Cypher Himura", "Fabrizo", "Gauntlet", "Ghost_Bear", "greykitsune", "Ice Hellion", "Iron Wolf", "Ironraven", "Knightmare", "Lonely Coyote", "Lord Cain", "Lycaon", "Madlizardx", "Major Tom", "Nova_Wolf", "OdMagnus", "Prometheus Fire", "Ragnarok", "Samak", "Spectre", "steelviper", "Stolen_Thunder", "Thunder", "Vejut", "Warhawk"],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
+      },
+      {
+        id: "tro-nuts-and-bolts-ii",
+        title: "Technical Readout: Nuts & Bolts II",
+        kinds: ["Vehicle", "BattleMech", "Aerospace / WarShip", "Contest", "Archive"],
+        postedWhen: "2007",
+        summary: "The second book, with three side contests: 53 vehicles, Succession Wars 'Mechs, fighters, WarShips and other craft, from the Buzzer to the space station Hyperborea. The book credits its writers together, not design by design. Each design has an entry of its own: in its author's bay where we could name the author, or else in the Nuts and Bolts catalog.",
+        contributors: [".Dragon", "Cain", "cavalcanti", "Gauntlet", "Ghost_Bear", "Ice Hellion", "Iron Wolf", "Knightmare", "Lonely Coyote", "Madlizardx", "Rage Mage", "Samak", "Spectre", "Stolen Thunder", "Warhawk"],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B_II",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_ii_20261218.pdf",
+      },
+    ],
+  },
+  {
+    author: "Warhawk",
+    works: [
+      {
+        id: "2-part-design-contest",
+        title: "2-part Design Contest",
+        kinds: ["BattleMech", "Mercenary unit", "Contest"],
+        postedWhen: "25 April 2019",
+        summary: "A BattleTech design contest challenge involving creating 'Mech units under a 30-point allocation and a subsequent upgrade scenario based on a fictional star system with two contrasting planets.",
+        contributors: ["Thunder", "icehellion", "Prince"],
+        posts: 21,
+        originalUrl: "http://solaris7.com/thread/2-part-design-contest/",
+        archiveFile: "s7_thread_2-part-design-contest.html",
+      },
+      {
+        id: "drake",
+        title: "Drake",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "A 45-ton Star League 'Mech, which the book calls the contest's best multi-role design. It stands on page 24 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
+      },
+    ],
+  },
+  {
     author: "warlock",
     works: [
       {
@@ -1529,6 +1803,23 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
     ],
   },
   {
+    author: "Captain Wulfson",
+    works: [
+      {
+        id: "paladin-pdn-o",
+        title: "Paladin PDN-O",
+        kinds: ["Aerospace fighter"],
+        postedWhen: "13 April 2015",
+        summary: "A 95-ton Inner Sphere fighter. Only its line on the old site's list of new additions was saved: the design itself is lost.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "http://www.solaris7.com/NewAdditions.asp",
+        waybackUrl: "https://web.archive.org/web/20150419012903/http://www.solaris7.com/NewAdditions.asp",
+        archiveFile: "s7_new_additions_20150419.html",
+      },
+    ],
+  },
+  {
     author: "Cmdr_Kronos_Riker",
     works: [
       {
@@ -1561,6 +1852,22 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
     ],
   },
   {
+    author: "Cypher Himura",
+    works: [
+      {
+        id: "raydric",
+        title: "Raydric",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "A 55-ton Star League 'Mech for close fighting, built around a single weapon type. It stands on page 40 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
+      },
+    ],
+  },
+  {
     author: "Donteras",
     works: [
       {
@@ -1577,18 +1884,18 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
     ],
   },
   {
-    author: "Fabrizo",
+    author: "Gauntlet",
     works: [
       {
-        id: "list-of-other-people-s-designs-i-have-from-the-old-solaris-7",
-        title: "List of Other People's Designs I Have From the Old Solaris 7",
-        kinds: ["Archive", "BattleMech"],
-        postedWhen: "14 January 2018",
-        summary: "A list of BattleTech 'Mech designs collected by Fabrizo from old Solaris 7 files, including contributions from designers like Warhawk, Thunder, and others, with a Google Doc spreadsheet containing the designs.",
-        contributors: ["icehellion", "Captain", "Thunder", "Madlizardx", "Cmdr_Kronos_Riker", "toxicpixie", "Azkaiel", "wolfcannon"],
-        posts: 21,
-        originalUrl: "http://solaris7.com/thread/list-of-other-people-s-designs-i-have-from-the-old-solaris-7/",
-        archiveFile: "s7_thread_list-of-other-people-s-designs-i-have-from-the-old-solaris-7.html",
+        id: "balrog",
+        title: "Balrog",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "A 90-ton Star League 'Mech, entered in the Nuts and Bolts contests. It stands on page 84 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
       },
     ],
   },
@@ -1637,6 +1944,71 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
         posts: 4,
         originalUrl: "http://solaris7.com/thread/disgruntled-reptilian-amalgamated-designs/",
         archiveFile: "s7_thread_disgruntled-reptilian-amalgamated-designs.html",
+      },
+    ],
+  },
+  {
+    author: "Mechwarrior Hajime Saito",
+    works: [
+      {
+        id: "juggernaut-jg-n1",
+        title: "Juggernaut JG-N1",
+        kinds: ["BattleMech"],
+        postedWhen: "12 April 2015",
+        summary: "A 90-ton Inner Sphere 'Mech. Only its line on the old site's list of new additions was saved: the design itself is lost.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "http://www.solaris7.com/NewAdditions.asp",
+        waybackUrl: "https://web.archive.org/web/20150419012903/http://www.solaris7.com/NewAdditions.asp",
+        archiveFile: "s7_new_additions_20150419.html",
+      },
+    ],
+  },
+  {
+    author: "OdMagnus",
+    works: [
+      {
+        id: "braveheart",
+        title: "Braveheart",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "A 95-ton Star League 'Mech, entered in the Nuts and Bolts contests. It stands on page 88 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
+      },
+    ],
+  },
+  {
+    author: "Prometheus Fire",
+    works: [
+      {
+        id: "bear",
+        title: "Bear",
+        kinds: ["BattleMech", "Contest"],
+        postedWhen: "2005",
+        summary: "An 85-ton Star League 'Mech, with a story tied to the first Star League. It stands on page 78 of TRO: Nuts & Bolts, whose section introduction names its author.",
+        contributors: [],
+        posts: 0,
+        originalUrl: "https://battletechfanon.fandom.com/wiki/Technical_Readout:_N_%26_B",
+        archiveFile: "archive/dead-sites/pages/battletechfanon/battletechfanon_tro_nuts_bolts_i_20261218.pdf",
+      },
+    ],
+  },
+  {
+    author: "Skyhigh",
+    works: [
+      {
+        id: "destroyer-dest-2a",
+        title: "Destroyer DEST-2A",
+        kinds: ["BattleMech"],
+        postedWhen: "30 September 2016",
+        summary: "A 75-ton Inner Sphere 'Mech with two Gauss rifles, posted by the site's administrator to show how a design reads on the new forum. Posted in MajorTom's thread Test Design Post.",
+        contributors: [],
+        posts: 1,
+        originalUrl: "http://solaris7.com/thread/test-design-post/",
+        archiveFile: "s7_thread_test-design-post.html",
       },
     ],
   },
@@ -1705,22 +2077,6 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
     ],
   },
   {
-    author: "Warhawk",
-    works: [
-      {
-        id: "2-part-design-contest",
-        title: "2-part Design Contest",
-        kinds: ["BattleMech", "Mercenary unit", "Contest"],
-        postedWhen: "25 April 2019",
-        summary: "A BattleTech design contest challenge involving creating 'Mech units under a 30-point allocation and a subsequent upgrade scenario based on a fictional star system with two contrasting planets.",
-        contributors: ["Thunder", "icehellion", "Prince"],
-        posts: 21,
-        originalUrl: "http://solaris7.com/thread/2-part-design-contest/",
-        archiveFile: "s7_thread_2-part-design-contest.html",
-      },
-    ],
-  },
-  {
     author: "Yeden",
     works: [
       {
@@ -1737,3 +2093,9 @@ export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [
     ],
   },
 ];
+
+/** A bay for each author. */
+export const SOLARIS7_AUTHOR_BAYS: readonly Solaris7Bay[] = withContestDesigns([...FORUM_BAYS, LIONEL_BAY]);
+
+/** Every bay: the authors' and the contest catalog's. */
+export const SOLARIS7_BAYS: readonly Solaris7Bay[] = [...SOLARIS7_AUTHOR_BAYS, NUTS_AND_BOLTS_BAY];

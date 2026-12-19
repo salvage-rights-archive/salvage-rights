@@ -10,6 +10,8 @@ import type { Solaris7Bay, Solaris7Work } from "../../data/solaris7-bays";
 import { ARCHAEOLOGY_EQUIPMENT } from "../../data/archaeology-tro";
 
 export const FAN_TRO_HOME = "/battletech/fan-tros/home";
+/** Every fan unit on one page, whoever made it. */
+export const FAN_UNITS_PAGE = "/battletech/fan-tros/units";
 export const SOLARIS7_HOME = "/battletech/fan-tros/archaeology/solaris7";
 export const siteHref = (id: string): string => `/battletech/fan-tros/archaeology/site?id=${encodeURIComponent(id)}`;
 export const bayHref = (author: string): string => `${SOLARIS7_HOME}/bay?author=${encodeURIComponent(author)}`;

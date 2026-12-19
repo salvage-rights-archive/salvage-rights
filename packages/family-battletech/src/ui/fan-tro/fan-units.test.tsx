@@ -1,0 +1,132 @@
+// One entry for each chassis wherever fan units are listed (chassis-groups.ts), and the page that lists every maker's.
+import { cleanup, render, screen, within } from "@testing-library/react";
+import userEvent from "@testing-library/user-event";
+import { MemoryRouter } from "react-router";
+import { afterEach, describe, expect, it } from "vitest";
+import { PLEIADES_WITHOUT_CARD } from "../../data/fan-tro-wiring";
+import { SOLARIS7_BAYS } from "../../data/solaris7-bays";
+import AsFanMade from "../as/AsFanMade";
+import FanUnitsPage from "./FanUnitsPage";
+import { countText, groupByChassis } from "./chassis-groups";
+import { FAN_UNITS, entryName, groupFanUnits, optionLabel } from "./fan-units";
+import type { FanUnit } from "./fan-units";
+import { SAMPSON_DESIGNS } from "../../data/archaeology-sampson";
+import { sampsonUnitsOf } from "./sampson-records";
+
+afterEach(cleanup);
+
+const GROUPS = groupFanUnits(FAN_UNITS);
+const unit = (over: Partial<FanUnit>): FanUnit => ({ chassis: "Atlas", type: "'Mech", mass: "100 t", id: "a", name: "Atlas A", model: "A", maker: "One", about: "/", editor: "/", wiring: [], ...over });
+
+describe("the chassis rule", () => {
+  it("puts models under one chassis only where name, type and tonnage agree", () => {
+    const items = [
+      unit({ id: "a" }),
+      unit({ id: "b", chassis: "atlas " }),
+      unit({ id: "c", mass: "95 t" }),
+      unit({ id: "d", type: "Vehicle" }),
+      unit({ id: "e", chassis: "Atlas II" }),
+    ];
+    expect(groupByChassis(items, (one) => one).map((group) => group.models.map((one) => one.id))).toEqual([["a", "b"], ["c"], ["d"], ["e"]]);
+    expect(countText(groupFanUnits(items))).toBe("4 chassis, 5 models");
+  });
+
+  it("puts every maker's models under the chassis, and names the maker in the choice only then", () => {
+    const [mixed] = groupFanUnits([unit({ id: "a" }), unit({ id: "b", model: "B", maker: "Two" })]);
+    expect(mixed?.models.map((one) => optionLabel(one, mixed))).toEqual(["A (One)", "B (Two)"]);
+    const [own] = groupFanUnits([unit({ id: "a" }), unit({ id: "b", model: "B" })]);
+    expect(own?.models.map((one) => optionLabel(one, own))).toEqual(["A", "B"]);
+  });
+
+  it("groups the app's fan units, and keeps chassis of another name or tonnage apart", () => {
+    const several = GROUPS.filter((group) => group.models.length > 1);
+    expect(several.map((group) => [group.chassis, group.type, group.models.length])).toEqual([
+      ["Avenger", "Vehicle", 5],
+      ["Arrow II", "Aerospace fighter", 2],
+      ["Conqueror", "DropShip", 3],
+      ["Bishop", "'Mech", 2],
+      ["Cavalier", "'Mech", 2],
+      ["Sparrow", "'Mech", 2],
+      ["Piranha IIC", "'Mech", 2],
+      ["Hammerhands", "'Mech", 3],
+      ["Huntsman", "'Mech", 3],
+      ["Quarterback", "'Mech", 4],
+      ["Dart", "Vehicle", 2],
+      ["Hardsuit", "Battle armor", 2],
+      ["Ravelin", "Transforming unit", 2],
+      ["Redoubt", "Transforming unit", 2],
+      ["Palisade", "Transforming unit", 2],
+      ["Bartizan", "Transforming unit", 2],
+      ["Glacis", "Transforming unit", 2],
+      ["Buttress", "Transforming unit", 2],
+      ["Moat", "Transforming unit", 2],
+    ]);
+    expect(GROUPS.filter((group) => group.chassis === "Black Widow").map((group) => group.mass)).toEqual(["75 t", "50 t"]);
+    expect(new Set(FAN_UNITS.map((one) => one.id)).size).toBe(FAN_UNITS.length);
+    for (const group of several) expect([group.chassis, new Set(group.models.map((one) => one.model)).size]).toEqual([group.chassis, group.models.length]);
+  });
+
+  it("gives no chassis two entries on the Sampson site page", () => {
+    const entries = new Map<string, Set<string>>();
+    for (const design of SAMPSON_DESIGNS) {
+      for (const one of sampsonUnitsOf(design.id)) {
+        const key = [one.chassis, one.type, one.mass].join("|");
+        entries.set(key, (entries.get(key) ?? new Set()).add(design.id));
+      }
+    }
+    expect([...entries].filter(([, ids]) => ids.size > 1)).toEqual([]);
+  });
+
+  it("gives no bay of Solaris7 two threads titled for one chassis without saying so", () => {
+    // "Atlas AS7-D3": a chassis name, then a model with a hyphen in it. A new pair must be given its `unit`, or a reason here.
+    for (const bay of SOLARIS7_BAYS) {
+      const chassis = bay.works.filter((work) => work.unit === undefined).flatMap((work) => /^([A-Z][A-Za-z ]*?) [A-Z0-9]+-[A-Z0-9]+$/.exec(work.title)?.[1] ?? []);
+      expect([bay.author, chassis.length]).toEqual([bay.author, new Set(chassis).size]);
+    }
+  });
+});
+
+describe("All fan units", () => {
+  const show = () => render(<MemoryRouter><FanUnitsPage /></MemoryRouter>);
+
+  it("lists every chassis once and opens every model of it", async () => {
+    const user = userEvent.setup();
+    show();
+    expect(screen.getAllByRole("heading", { level: 3 }).map((node) => node.textContent).sort()).toEqual(GROUPS.map(entryName).sort());
+    expect(screen.getByRole("status").textContent).toBe(`${countText(GROUPS)}.`);
+    for (const group of GROUPS.filter((one) => one.models.length > 1)) {
+      const choice = screen.getByRole("combobox", { name: `${group.chassis} ${group.type === "Transforming unit" ? "mode" : "model"}` });
+      for (const one of group.models) {
+        await user.selectOptions(choice, one.id);
+        expect(screen.getByRole("link", { name: `${one.name}: Open` }).getAttribute("href")).toBe(one.editor);
+        expect(screen.queryByRole("link", { name: `${one.name}: Alpha Strike card` })?.getAttribute("href")).toBe(one.card);
+      }
+    }
+  });
+
+  it("finds a chassis by a model and shows that model", async () => {
+    const user = userEvent.setup();
+    show();
+    await user.type(screen.getByRole("searchbox"), "hmh-4p");
+    expect(screen.getAllByRole("heading", { level: 3 }).map((node) => node.textContent)).toEqual(["Hammerhands"]);
+    expect(screen.getByRole("link", { name: "Hammerhands HMH-4P: Open" })).toBeTruthy();
+    await user.clear(screen.getByRole("searchbox"));
+    await user.type(screen.getByRole("searchbox"), "no such thing");
+    expect(screen.getByRole("status").textContent).toBe("No fan unit matches.");
+  });
+});
+
+describe("the Alpha Strike home's fan-made list", () => {
+  it("has one row for each chassis, and leaves out the designs without a complete card", async () => {
+    const user = userEvent.setup();
+    render(<MemoryRouter><AsFanMade /></MemoryRouter>);
+    await user.click(screen.getByText(/^Pleiades Mechworks \(/));
+    const row = screen.getByText("Quarterback", { selector: ".bt-row__text" }).closest("li");
+    if (row === null) throw new Error("no row");
+    expect(within(row).getAllByRole("link")).toHaveLength(1);
+    await user.selectOptions(within(row).getByRole("combobox", { name: "Quarterback model" }), "QBK-3");
+    expect(within(row).getByRole("link", { name: "Quarterback QBK-3: open the card" }).getAttribute("href")).toContain("qbk-3");
+    for (const name of PLEIADES_WITHOUT_CARD) expect(screen.queryByText(name, { selector: ".bt-row__text" })).toBeNull();
+    expect(screen.queryByText("Hardsuit", { selector: ".bt-row__text" })).toBeNull();
+  });
+});
