@@ -1,0 +1,124 @@
+SOURCE: https://btbr.club/a-retirada-do-dragao/
+WAYBACK CAPTURE: 20260419085411
+FILE: pages/btbr_club/btbr_club_a_retirada_do_dragao_20261219.html
+TITLE: A Retirada do Dragão
+
+Skip to content
+Battletech Brasil
+Comunidade Brasileira de Battletech
+Início
+Comece aqui
+Campanhas
+Campanha Battletech Histórias
+Página Inicial
+O que é?
+Regras
+Prelúdio
+Posts
+Capítulos e Missões
+Cronologia
+[Campanha] Batalha de Tukayyid
+Regras Batalha de Tukayyid
+Tilhas Batalha de Tukayyid
+Inscrições
+A conquista de Ankaa
+Battletech em Português (pt-BR)
+Search for:
+Home
+Alpha Strike
+A Retirada do Dragão
+A Retirada do Dragão
+glebeduarte
+07/11/2025
+Alpha Strike
+Battletech
+Cenários e Missões
+Localização: Summer (Comunidade Lyran)
+Era: Guerras de Sucessão Tardia (c. 3039)
+Escala de Comando: Escala 2 (Aproximadamente 5200 BV).
+Situação
+Summer, um mundo da Comunidade Lyran, está sob forte pressão de uma campanha de guerrilha do Combinado Draconis (Kurita). Uma unidade de inteligência Kurita, que detém dados vitais (códigos de salto e logísticas Lyran), foi isolada em um posto avançado de comunicações desativado. Para evitar o comprometimento de forças regulares da DCMS (Draconis Combine Mustered Soldiery), os mercenários Ronin Vipers foram contratados sob um contrato de “Direitos de Comando Integrado” para realizar uma extração aérea dos agentes. Sua missão é honrosa e lucrativa: proteger o Agente a todo custo e garantir sua fuga.
+A Liga dos Mundos Livres (Marik), vendo no caos uma oportunidade de ganho político, contratou os mercenários Mirrorshade Brawlers para interceptar a extração Kurita. O verdadeiro objetivo de Marik não é a defesa de Summer, mas a captura da inteligência Kurita . Os Brawlers estão posicionados para cortar todas as rotas de fuga.
+Configuração do Jogo
+Mapas: Use as folhas de mapa oficiais Desert #2 e Grassland #2 . Coloque-as lado a lado, unidas pela borda longa.
+Ativos/Objetivo Primário (CCD): O Complexo de Comunicações Desativado (CCD) é uma Posição Fixa. Coloque um marcador de Edifício (Posição Fixa) no centro do mapa Desert #2. O CCD tem TN de Teste de Destruição 7 e Limiar 5. O veículo Packrat LPRV (o Agente) deve começar adjacente ao CCD.
+Forças
+As forças são balanceadas usando o Valor de Batalha (BV), assumindo Habilidade de Artilharia/Pilotagem (G/P) 4/5 para a maioria dos pilotos, e 3/4 para os comandantes ( Veteranos ).
+Atacante: Ronin Vipers (Kurita) – Extração
+Unidade (BT) | Tipo/Classe (TP) | Função (Role) | Skill (G/P) | BV (Aprox.) | Notas/Especiais (AS) |
+Centurion CN9-A | BattleMech (BM) | Brawler | 3/4 (Comandante) | 1247 | BattleMech Médio. |
+Jenner JR7-D | BattleMech (BM) | Striker | 4/5 | 875 | Striker Rápido. |
+Wolverine WVR-6M | BattleMech (BM) | Skirmisher | 4/5 | 1291 | Skirmisher Versátil. |
+Trebuchet TBT-5J | BattleMech (BM) | Missile Boat | 4/5 | 1191 | Suporte Mísseis. |
+2x Warrior H8 (VTOL) | Ativo (VTOL) | Ataque Aéreo | 4/5 | 419 cada | Assets (BSA) . Requeridos. |
+Packrat LPRV | Ativo (SV) | Logística/Objetivo | 4/5 | 344 | BSA , Veículo objetivo. |
+2x Foot Platoon (Laser) | Ativo (Infantaria) | Infantaria Convencional | 4/5 | 85 cada | Assets (BSA) . |
+Defensor: Mirrorshade Brawlers (Marik) – Interceptação
+Unidade (BT) | Tipo/Classe (TP) | Função (Role) | Skill (G/P) | BV (Aprox.) | Notas/Especiais (AS) |
+Awesome AWS-8Q | BattleMech (BM) | Juggernaut | 3/4 (Comandante) | 2119 | Assault Brawler, Ícone FWL. |
+Shadow Hawk SHD-2H | BattleMech (BM) | Skirmisher | 4/5 | 1064 | Versátil, Batedor. |
+Vindicator VND-1AA | BattleMech (BM) | Striker | 4/5 | 966 | BattleMech Médio, Striker. |
+Whitworth WTH-1 | BattleMech (BM) | Missile Boat | 4/5 | 982 | Suporte Mísseis. |
+Galleon Light Tank | Ativo (CV) | Scout/Striker | 4/5 | 309 | Asset (BSA) , Veículo de Combate. |
+2x Foot Platoon (SRM) | Ativo (Infantaria) | Infantaria Convencional | 4/5 | 79 cada | Assets (BSA) . |
+Desdobramento
+Desembarque de Ativos (Primeiro): Se ambos os lados tiverem Ativos, eles são desembarcados primeiro.
+O jogador Kurita coloca o Packrat LPRV e os dois Warrior H8 VTOLs adjacentes ao CCD (centro do Desert #2). A Infantaria Kurita deve começar a até 6 hexes do Packrat .
+O jogador Marik posiciona o Galleon Light Tank e a Infantaria Marik em qualquer lugar na metade Sul do mapa Grassland #2, a pelo menos 8 hexágonos da borda Sul.
+Desembarque de BattleMechs (Segundo):
+Ronin Vipers (Atacante): Entram pela borda Norte do mapa Desert #2 na Fase de Movimento do Turno 1.
+Mirrorshade Brawlers (Defensor): Posicionam todos os seus BattleMechs restantes (Awesome, Shadow Hawk, Vindicator, Whitworth) em qualquer lugar na metade Sul do mapa Grassland #2, a até 8 hexes da borda Sul.
+Regras Especiais
+Comandante: Cada força deve designar uma unidade como comandante. Se a unidade comandante for destruída, a força recebe uma penalidade de -2 nas rolagens de Iniciativa.
+Extração de Agente: O Packrat LPRV é considerado imóvel no Turno 1. Na Fase de Movimento do Turno 2, o Packrat se torna móvel. Para vencer, o Packrat deve sair da área de jogo pela borda Norte .
+Restrição de VTOL (Warrior H8): Os VTOLs (Ativos) nunca recebem modificadores de terreno para o hexágono em que estão. Eles devem estar sempre pelo menos um nível acima do hexágono que ocupam. Eles pagam 1 PM por nível alterado. Seus arcos de tiro são de 360 graus (assumindo que não têm o Especial Sem Torre ).
+Complexo de Comunicações Desativado (CCD): Se o CCD for destruído antes do Turno 2 (antes que o Packrat se torne móvel), o Packrat LPRV e o Agente são destruídos, resultando em vitória para Marik.
+Dano Incapacitante (Forçada Retirada): Se qualquer BattleMech sofrer dano incapacitante (como destruição de um torso lateral, dois acertos críticos no motor, ou quatro ou mais pontos de dano ao MechWarrior), ele deve recuar em direção à sua borda inicial. O Packrat LPRV (Objetivo de Kurita) não pode se retirar.
+Temperatura Extrema (Opcional – Simulação de Summer): O cenário ocorre em temperatura de 60 graus Celsius. Todos os ‘Mechs adicionam +1 ponto de calor na Fase de Calor. Veículos (Ativos) reduzem sua velocidade de cruzeiro em 1 MP.
+Condições de Vitória
+O jogo termina ao final do Turno 8, ou se um lado for forçado à Retirada Forçada. O lado que acumular o maior valor de Pontos de Vitória (VP) vence a Trilha.
+Ronin Vipers (Kurita – Atacante) Vencem se:
+Extração de Sucesso (Principal – 800 VP): O Packrat LPRV (com o Agente) sair da área de jogo pela borda Norte .
+Domínio de Força (300 VP): Destruir ou Aleijar (Dano Incapacitante) o comandante Marik ( Awesome AWS-8Q ) e pelo menos 50% dos BattleMechs Marik.
+Mirrorshade Brawlers (Marik – Defensor) Vencem se:
+Interceptação (Principal – 800 VP): Destruir o Packrat LPRV (com o Agente) antes que ele saia do mapa.
+Caçador de Cabeças (500 VP): Destruir (não aleijar) o comandante Kurita ( Centurion CN9-A ).
+Destruição de Extração (400 VP): Destruir o Packrat LPRV e o Complexo de Comunicações Desativado (CCD) antes do Turno 2.
+.
+glebeduarte
+Battletech
+Encontro Capixaba de Battletech – Mech Bay ES
+21/03/2026
+No dia 21/03/2026, a cena capixaba de BattleTech ganhou um marco: nasceu o Mech Bay ES, encontro presencial realizado na Taverna Geek, em Vitória/ES, com a presença de Pablo Ofrante, Alex Fuzari e Rosemberg Alves. A proposta foi simples e poderosa: colocar BattleTech na mesa, abrir espaço para curiosos e iniciar, de forma organizada, um […]
+veja mais
+Battletech
+Cenários e Missões
+Lore
+Sem Categoria
+Ecos no Lamento de Sísifo
+15/03/2026
+Olá MechWarriors, sejam todos bem-vindos. Hoje trazemos um evento único — e histórico — porque ele marca o instante em que a Esfera Interior percebeu que existia algo além de todas as guerras que ela já conhecia. Sim, estamos falando do primeiro confronto real entre duas forças que se tornariam lendárias e temidas por toda […]
+veja mais
+Alpha Strike
+Battletech
+Cenários e Missões
+O Crepúsculo de Metal em Ankaa
+08/01/2026
+Narrativa O ar em Ankaa não é apenas quente; ele tem gosto de cobre e poeira radioativa. A 65°C na sombra das torres brutalistas deixadas pela ocupação original, o horizonte treme em uma miragem constante. O Major Julian, da vanguarda dos Sóis Federados, ajustou os filtros de seu neurohelmet enquanto seu Marauder avançava pesadamente pelas […]
+veja mais
+Categorias
+Alpha Strike
+Battletech
+Cenários e Missões
+Conto
+Ferramentas
+Lore
+Materiais
+Regras
+Sem Categoria
+Encontro Capixaba de Battletech – Mech Bay ES
+Ecos no Lamento de Sísifo
+O Crepúsculo de Metal em Ankaa
+Especial de Natal 2025
+O ESTRANGULAMENTO DE HIGHLANDER
+Comunidade Brasileira de Battletech

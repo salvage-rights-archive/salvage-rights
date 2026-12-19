@@ -65,6 +65,11 @@ LANGUAGES = {
     'fondationdraco': 'fr',
     'edgepedia_hi': 'hi',
     'edgepedia_ar': 'ar',
+    'btbr_club': 'pt',
+    'forum_adrenaline': 'pt',
+    'cabattletech': 'es',
+    'cbtenargentina': 'es',
+    'btchile': 'es',
 }
 LANGUAGE_NAMES = {'ja': 'Japanese', 'de': 'German', 'ru': 'Russian', 'pt': 'Portuguese', 'fr': 'French', 'es': 'Spanish', 'zh': 'Chinese', 'ko': 'Korean', 'hi': 'Hindi', 'ar': 'Arabic'}
 

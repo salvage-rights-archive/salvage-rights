@@ -1,0 +1,24 @@
+# English translation (machine translation)
+Source file: pages/btbr_club/btbr_club_o_crepusculo_de_metal_em_ankaa_20261219.html
+Title: o-crepusculo-de-metal-em-ankaa
+Source URL: https://btbr.club/o-crepusculo-de-metal-em-ankaa/
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (8460 characters)
+Translation date: 2026-12-19
+---
+Skip to content Battletech Brazil Brazilian Battletex Community Start Starting page Start here Campaigns Battletec Campaign Stories Home Page What is it? Rules Preview Posts Chapters and Missions Chronology [Campagne] Battle of Tukayyid Battle of tukayyid Rules Battle of Tilhas Battle oftukayyid Instructions The conquest of Ankaa Battleteck in Portuguese (pt-BR) Search for: Home Alpha Strike The Metal Twilight in Ankaa The Metal twilight in ankaa Gleb 08/01/2026 Only Alpha Strikes Battletez Cenários and Weights Native Miss Ankaa Weight The air in Ankaan does not taste like copper and radio dust only.
+
+The answer came loaded with static:  Vanguard One, proceed carefully. MIIO reports indicate that the 16th Hean Duskriders have not left the sector. They are just... above you. Suddenly, the sky, before a pale yellow, was torn apart by traces of fire. The capel's descending capsules were cutting the atmosphere like meteors of revenge.  Aerial falling discipline! They are conducting a direct orbital landing!  ??  The sergeant shouted in the channel of his spear.
+
+The battlefield is a barren plain surrounded by wind-wearing concrete ruins. Ground: Radioactive Desert with areas of Dry Lama (which counts as hard terrain) and Brutalist Towers (Hardened Buildings with CF 30). Close proximity: Lake Magua Tu, a salt water mass, lies to the north, but thermal radiation prevents any effective rescue.
+
+Objectives: The Defender places five Mobile Goal tokens on the map. These tokens must have a control radius of 0 hexagons and be placed at least 5 hexagon from each other and from any starting edge. Duration and Complications: The mission has a standard duration of 8 rounds (unless the Duration Random complex is activated) and requires the rolling of an initial Battle. Conditions of the Victory Scale: The victory is focused on the Attacker's performance. He wins 1 Victory Point (PV) for each goal he controls on the field and 1 PV for each unit by carrying a goal he can achieve from his starting edges. The attacker is recovered in the winning battle as he declares 3 or more rounds of the battle.
+
+2. Configuration plays (Determined) Side: Davion (Striker) and Liao (Defender). Complication Mandatory: 4  War Nevoeiro . Effect: All Davion units start as hidden markers. The unfolding occurs after the first stage of movement. Place a marker, without revealing to the opponent who that unit represented by the marker is, write somewhere to identify at the time of unfold. Environmental condition: Extreme heat (Nable 1) . AS: Units generate +1 heat if they overheat, or suffer +1 in the Target Number if they do not use heat rules. CBT: Embark the Mechs generate +3 points of No additional heat in the Heat Phase.
+
+Collect: Any Mech with a functional hand actuator can pick up a token when finishing the move in base-to-base contact. Penalty:  Mechs carrying targets cannot use weapons in the arm holding the item. 5. Victory Conditions (Victory Points  PV) Striker (Davion): 1 PV per target controlled in the field at the end of turn 8. 1 PV for target extracted (going out of the edge with the token). Goal: Vence if adding 3 or more PVs. Defender (Liao): Vence should prevent the Striker from reaching 3 PVs.[citation needed] Special Rules Forced Retreat: Any unit reduced to 0 of armor and half of its heroic armor must retreat to its Christmas edge.[citations needed] Sensors to Christmas Eve: Due to the half-pocketed, the range of the vehicle detected by the first-round of the battle was not exceeded.[cittion needed]
+
+Alpha Strike Scenarios and Missions The HIGHLANDER STRANGLING 01/12/2025 Game System: BattleTech Alpha Strake Theme: Sabotage and Point Defence (Northwind Highlanders vs. Elite Clan) PV Limit: Approximately 230250 PV per side. Maximum Duration: 10 Rounds. This scenario is ideal for anyone who owns the Alpha Strikes box, but is easily adaptable to any other mechs.
+
+The Brazilian Community of Battletech

@@ -1,0 +1,112 @@
+SOURCE: https://btbr.club/a-traicao-do-erebo/
+WAYBACK CAPTURE: 20260419075210
+FILE: pages/btbr_club/btbr_club_a_traicao_do_erebo_20261219.html
+TITLE: A Traição do Érebo
+
+Skip to content
+Battletech Brasil
+Comunidade Brasileira de Battletech
+Início
+Comece aqui
+Campanhas
+Campanha Battletech Histórias
+Página Inicial
+O que é?
+Regras
+Prelúdio
+Posts
+Capítulos e Missões
+Cronologia
+[Campanha] Batalha de Tukayyid
+Regras Batalha de Tukayyid
+Tilhas Batalha de Tukayyid
+Inscrições
+A conquista de Ankaa
+Battletech em Português (pt-BR)
+Search for:
+Home
+Alpha Strike
+A Traição do Érebo
+A Traição do Érebo
+glebeduarte
+14/11/2025
+Alpha Strike
+Battletech
+Cenários e Missões
+Kurita
+mercenaries
+Missão
+Situação
+Cenário baseado no conto “O Legado de 85 Toneladas”
+O Capitão Rossi e as Lâminas de Érebo descobriram que seu contrato era uma armadilha política, e que a força de defesa Kurita foi reforçada por mercenários de elite — os Viúvos Negros — liderados pela Capitã Kerensky . A missão mudou drasticamente: de ataque a objetivo para sobrevivência e retirada forçada .
+CONFIGURAÇÃO DO JOGO
+Terreno: O campo de batalha está situado em um Desfiladeiro Acidentado com vasta neblina, exigindo a utilização de duas folhas de mapa. O terreno deve incluir áreas que simulem a topografia irregular e a neblina que interfere na visibilidade, como terrenos de Mata e Acidentado .
+Condições Ambientais Especiais:
+Neblina Densa: Para simular a visibilidade reduzida, adicione um modificador de +1 ao Número de Acerto (TN) para todos os ataques com armas de fogo em alcances Médio e Longo.
+Linha de Visão (LDV): A LDV é considerada bloqueada se a linha de visão passar por 7 polegadas (7 hex) ou mais de terreno de Mata ou Acidentado.
+FORÇAS ENVOLVIDAS
+LADO ATACANTE: Lâminas de Érebo (Mercenários Vendidos)
+A força é composta por BattleMechs de diferentes classes de peso , sendo Rossi o Comando Integrado da lança, o que confere à sua força um modificador positivo em rolagens de Iniciativa.
+Unidade | Piloto (Artilharia/Pilotagem) | Função de Combate | Descrição Narrativa da Unidade |
+BattleMaster BLR-1G (85t, Assalto) | Capitão Aleksandr Rossi (3/4) | Comando / Quebra-Linhas | Um poderoso ’Mech de assalto de oitenta e cinco toneladas, projetado para comando e controle , com precisão de tiro afiada . |
+Warhammer WHM-6D (70t, Pesado) | Sargento Louis Hague (4/4) | Lutador (Brawler) | Uma plataforma de suporte de fogo devastador , pilotada por um veterano que luta pela manutenção de seu equipamento. |
+Shadow Hawk SHD-2H (55t, Médio) | Tenente Ryo Sato (4/4) | Reconhecimento / Escaramuça | Um ’Mech médio versátil, valorizado pela sua mobilidade e pilotado por um Ronin exilado da Casa Kurita. |
+Commando COM-2D (25t, Leve) | Sargento Elias “Ghost” Vargas (5/4) | Batedor (Scout) | Um ’Mech leve e rápido, otimizado para velocidade e manobrabilidade em missões de reconhecimento, compensando sua blindagem mais leve. |
+LADO DEFENSOR: Viúvas Negras & Executores Kurita
+A força de execução inimiga demonstra disciplina implacável e alta habilidade de atirador .
+Unidade | Piloto (Artilharia/Pilotagem) | Função de Combate | Descrição Narrativa da Unidade |
+Marauder MAD-3R (75t, Pesado) | Capitã Natasha Kerensky (2/3) | Atirador (Sniper) | O ’Mech de comando da Viúva Negra , uma máquina lendária de setenta e cinco toneladas, capaz de comando e controle . |
+Stalker STK-3F (85t, Assalto) | Warrior Dieron Veterano (3/4) | Juggernaut / Brawler | Um brutal ’Mech de assalto Kurita de oitenta e cinco toneladas, conhecido por sua capacidade destrutiva e blindagem pesada , frequentemente visto em forças mercenárias. |
+Rifleman RFL-3N (60t, Pesado) | MechWarrior Dieron Regular (4/5) | Suporte de Fogo / Antiaéreo | Um ’Mech de suporte de fogo , menos eficaz em combate próximo, mas excelente em manter alvos à distância. |
+Phoenix Hawk PXH-1K (45t, Médio) | MechWarrior Dieron Regular (4/5) | Escaramuça (Skirmisher) | Um ’Mech médio rápido, utilizado para reconhecimento e assédio, com alta mobilidade, característica das variantes Kuritas. |
+PREPARO DO JOGO
+Escolha de Lados: Ambos os jogadores rolam 2D6 para determinar a Iniciativa. O jogador com o resultado maior escolhe se será o Defensor ou o Atacante.
+Implantação: O Defensor escolhe uma borda curta do mapa como sua Zona Inicial (ou borda-base ) e posiciona suas unidades em qualquer hexágono Limpo ou Acidentado dentro de seis hexes da borda, voltadas para qualquer direção.
+O Atacante entra no campo de batalha a partir da borda oposta (a outra borda curta) durante a Fase de Movimento do Turno 1. Unidades atacantes só podem sair do mapa com segurança pela borda base oposta (do Defensor), pois a missão é uma Retirada Forçada .
+CONDIÇÕES DE VITÓRIA
+O jogo termina ao final da Fase Final do Turno 8 ou se uma das condições abaixo for alcançada.
+ATACANTE (Lâminas de Érebo) VENCE SE:
+Concluir a Retirada Forçada : Conseguir que três unidades da Lança de Érebo saiam da borda base do Defensor (a borda oposta à de entrada).
+DEFENSOR (Lança de Execução) VENCE SE:
+Caçador de Cabeças: Destruir (não apenas aleijar) o BattleMaster BLR-1G do Capitão Aleksandr Rossi.
+Destruição Total: Destruir ou Aleijar (Incapacitar) toda a força inimiga. Uma unidade é considerada aleijada se tiver uma ou ambas as pernas destruídas, todas as suas armas destruídas, seu giroscópio destruído, ou sofrer dois acertos críticos no motor.
+REGRAS ESPECIAIS
+Comando e Iniciativa: Devido ao BattleMaster ser um ’Mech de Comando , o lado Atacante (Lâminas de Érebo) recebe um modificador de +1 em todas as rolagens de Iniciativa .
+Retirada Forçada: Qualquer ’Mech da Lança de Érebo que sofra Dano Incapacitante deve se mover imediatamente em direção à borda do mapa inicial do Defensor (a borda oposta). Danos Incapacitantes incluem a destruição de todas as armas de longo alcance (se a unidade possuía tais armas) ou a destruição de um torso lateral.
+glebeduarte
+Battletech
+Encontro Capixaba de Battletech – Mech Bay ES
+21/03/2026
+No dia 21/03/2026, a cena capixaba de BattleTech ganhou um marco: nasceu o Mech Bay ES, encontro presencial realizado na Taverna Geek, em Vitória/ES, com a presença de Pablo Ofrante, Alex Fuzari e Rosemberg Alves. A proposta foi simples e poderosa: colocar BattleTech na mesa, abrir espaço para curiosos e iniciar, de forma organizada, um […]
+veja mais
+Battletech
+Cenários e Missões
+Lore
+Sem Categoria
+Ecos no Lamento de Sísifo
+15/03/2026
+Olá MechWarriors, sejam todos bem-vindos. Hoje trazemos um evento único — e histórico — porque ele marca o instante em que a Esfera Interior percebeu que existia algo além de todas as guerras que ela já conhecia. Sim, estamos falando do primeiro confronto real entre duas forças que se tornariam lendárias e temidas por toda […]
+veja mais
+Alpha Strike
+Battletech
+Cenários e Missões
+O Crepúsculo de Metal em Ankaa
+08/01/2026
+Narrativa O ar em Ankaa não é apenas quente; ele tem gosto de cobre e poeira radioativa. A 65°C na sombra das torres brutalistas deixadas pela ocupação original, o horizonte treme em uma miragem constante. O Major Julian, da vanguarda dos Sóis Federados, ajustou os filtros de seu neurohelmet enquanto seu Marauder avançava pesadamente pelas […]
+veja mais
+Categorias
+Alpha Strike
+Battletech
+Cenários e Missões
+Conto
+Ferramentas
+Lore
+Materiais
+Regras
+Sem Categoria
+Encontro Capixaba de Battletech – Mech Bay ES
+Ecos no Lamento de Sísifo
+O Crepúsculo de Metal em Ankaa
+Especial de Natal 2025
+O ESTRANGULAMENTO DE HIGHLANDER
+Comunidade Brasileira de Battletech

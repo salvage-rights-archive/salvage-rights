@@ -1,0 +1,22 @@
+# English translation (machine translation)
+Source file: pages/btbr_club/btbr_club_torre_fixas_campos_minados_edificios_para_cenarios_de_battet_20261219.html
+Title: Torre fixas, campos minados, edifícios para cenários de Battetech
+Source URL: https://btbr.club/torre-fixas-campos-minados-edificios-para-cenarios-de-battetech/
+Source language: Portuguese (pt)
+Method: Local neural machine translation (facebook/nllb-200-distilled-600M model), offline.
+Coverage: full extracted text (7209 characters)
+Translation date: 2026-12-19
+---
+Skip to content Battletech Brazil Brazilian Community of Battletex Start Start Start here Campaigns Battletec Campaign Stories Home Page What is it? Rules Prelude Posts Chapters and Missions Chronology [Campaign] Battle of Tukayyid Rules Battle of tukayyid Tilhas Battle oftukayyid Entries Conquest of Ankaa Quiz Search for: Home Fixed Tower Rules, Mined Fields, Battetech Buildings for Fixed tower Scenarios, Mining Fields Battletez Building for Battetec Scenarioes 10/12/2021 Battleteck Rules Rules Rules for use of these components can be found in Total Warfare. These non-artificial rules are a further option for players without the game of Battetyx.
+
+It encompasses any construction without weapons. They can occupy one or more hexagons and have one or several elevation levels. A level 2 building has the same average height as a mech, for example. For each building it must be determined how many damage points are needed to destroy it. A building will only be destroyed when all these points are eliminated by mechs weapons. Light (residential) buildings have less than 30 damage resistance points. Industrial buildings and bridges over rivers have 30 to 90 damage points. Reinforced buildings (military command centers, for instance) have 100 to 150 residence points. Note bridages that support a ton of resistance point equivalent to the one they have.
+
+When all the points are removed the building will be destroyed and the hexagon becomes a difficult terrain due to the remaining debris. A hexagonal occupied by a building cannot be occupies by a mech. To cross the hexeagon the mech has to destroy the building. The foss has a -4 red roller to fix a building. MURES AND FOSS are used to protect cities from enemy attack from mech. The walls are treated the same way as the minimization tables. Only hexags hexages (hexagons hexage - 3), etc. can be crossed with the mech mech mech. Note 6 (POSS) or higher levels of mech can only result in the mech.
+
+The mech has a -4 reducer to hit but can only use ballistic weapons (cannon, missiles, machine guns and flame-throwers) to clear minefields. The location of the minefield will not be known by attacking mechs until one of them is hit. So it is interesting that a person also knows the location of target hexagons and get 20 or more damage points.
+
+Every time a tower is hit, use the following damage location chart: in 2d6 ∙ Effect: ∙ 2 ∙ Critical shot: destroyed weapons ∙ 3 ∙ Tower and tower mounted to the bow where it is pointed ∙ 4-5 ∙ Tower ∙ 6-8 ∙ Base ∙ 9-10 ∙ Torch ∙ 11 ∙ tower and towar mounting to the arc where it's pointed
+
+Operation Christmas Star Mission The Good Old Man Mercenary Company Grinch  Defender [Gamer] Mercenaries Company Red-Nosed Reindeer  Attacker [IA MegaMek] or [Adversary Players] Winter Situation, December 24, 3077, 11 a.m. After two years of relentless pursuit, the trail of General Noel has finally been found. Amid the brutal snowfall of Winter, planet [...] see more Battletech Cenários and Solaris Special Missions September 03/09/2024 September 7 Battle MechWor Legendary MegaTechMek Solaris Mission September 7  Participate in 3059, on the iconic Solaris Solaris VII planet, a new group of players emerges: September 7th.
+
+In a retreat mission after a forgotten conflict at the edges of the Inner Sphere, the warrior lance found more than stellar voids waiting for it. [...] see more Categories Alpha Strike Battletech Scenes and Missions Materials Rules Special Christmas 2024 Special Solaris 7 September Aurora in Christmas Special Fall 2023 Special Halloween  Battletex Brazilian Community of Battletechs

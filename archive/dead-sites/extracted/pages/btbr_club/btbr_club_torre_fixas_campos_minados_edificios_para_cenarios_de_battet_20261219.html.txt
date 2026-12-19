@@ -1,0 +1,114 @@
+SOURCE: https://btbr.club/torre-fixas-campos-minados-edificios-para-cenarios-de-battetech/
+WAYBACK CAPTURE: 20250522100751
+FILE: pages/btbr_club/btbr_club_torre_fixas_campos_minados_edificios_para_cenarios_de_battet_20261219.html
+TITLE: Torre fixas, campos minados, edifícios para cenários de Battetech
+
+Skip to content
+Battletech Brasil
+Comunidade Brasileira de Battletech
+Início
+Comece aqui
+Campanhas
+Campanha Battletech Histórias
+Página Inicial
+O que é?
+Regras
+Prelúdio
+Posts
+Capítulos e Missões
+Cronologia
+[Campanha] Batalha de Tukayyid
+Regras Batalha de Tukayyid
+Tilhas Batalha de Tukayyid
+Inscrições
+A conquista de Ankaa
+Quiz
+Search for:
+Home
+Regras
+Torre fixas, campos minados, edifícios para cenários de Battetech
+Torre fixas, campos minados, edifícios para cenários de Battetech
+10/12/2021
+Battletech
+Regras
+Regras completas para uso desses componentes podem ser encontradas no suplemento Total Warfare. Estas regras não-oficiais são uma opção mais simples para os jogadores sem afetar o balanceamento do jogo
+A caixa básica de Battletech traz apenas regras para combates entre mechs em terrenos com obstáculos naturais. No entanto, muitos obstáculos artificiais podem tomar parte de um combate, como prédios, muralhas e fossos. Além disso, incluímos regras para a utilização de torres fixas de armamento e campos minados.
+EDIFICIOS
+Engloba qualquer construção sem armamento. Podem ocupar um ou mais hexágonos e ter um ou mais níveis de elevação. Um edifício de nível 2 tem a mesma altura média de um mech, por exemplo. Para cada edifício deve ser determinado quantos pontos de dano são necessários para destruí-lo. Um edifício só estará destruído quando todos esses pontos forem eliminados pelas armas do mechs.  Construções leves (residenciais) têm menos de 30 pontos de resistência a dano. Prédios industriais e pontes sobre rios tem de 30 a 90 pontos de dano. Prédios reforçados (centros de comando militares, por exemplo) tem de 100 a 150 pontos de resitência.
+Note que pontes suportam uma tonelagem equivalente ao pontos de resistência a dano que possuem. Ou seja, uma ponte de 50 pontos que tenha recebido 30 pontos de dano, suporta mechs de no máximo 20 toneladas.
+Para representar o edifício use um pedaço de cartolina recortada, indicando quantos níveis de elevação ele têm e quantos pontos de dano ele resiste antes de ser destruído. Anote em uma folha separada o dano de cada edifício. Quando todos os pontos forem eliminados o prédio será destruído e o hexágono se torna um Terreno Difícil em função dos escombros restantes.
+Um hexágono ocupado por um edifício não pode ser ocupado por um mech. Para atravessar o hexágono o mech tem de destruir o edifício. O mech tem um redutor de -4 para acertar um edifício.
+MUROS E FOSSOS
+São utilizados para proteger cidades do ataque de mech inimigos.Muros são tratados da mesma maneira dos edifícios.Fossos são apenas hexágonos com elevação negativa (-3, -2, etc.).
+Note que os mechs são incapazes de escalar elevações acima de 2 níveis, portanto muros ou fossos com 3 ou mais níveis de elevação só podem ser transpostos com mechs equipados com jatos de salto (o que dá proteção contra os mechs mais pesados).
+CAMPOS MINADOS
+Toda vez que o mech atravessar um hexágono minado role 2d6. Se o resultado for igual ou maior a 7, o mech sofrerá 6 pontos de dano (use a tabela de localização de pontapés).
+Campos minados podem realizar infinitos ataques até que sejam “limpos”. Para limpar um campo minado é necessário atacar o hexágono-alvo e conseguir 20 ou mais pontos de dano. O mech tem um redutor de -4 para acertar mas só pode utilizar armas balísticas (autocanhões, misseis, metralhadoras e lança-chamas) para limpar campos minados.
+A localização do campo minado não será conhecida pelos mechs atacantes até que um deles seja atingido. Por isso, é interessante que uma pessoa neutra conheça também a localização dos hexágonos minados.
+TORRES FIXAS
+Torres fixas são usadas para defender alvos estratégicos e costumam ser combinados com muros, fossos e campos minados para defender as cidades e bases dos mechs.
+Criar um torre fixa é simples: basta escolher as armas usadas e a armadura que as protege. Cada torre fixa tem um valor de armadura para base e outro para a torre. Torres fixas atiram normalmente como os mechs. Os mechs também não recebem nenhum modificador especial para acertar as torres (apesar de serem imóveis, são alvos pequenos).
+Assim como os mechs reagem ao movimento girando seus torsos, as torres também reagem aos movimento, só que em 360º de raio.
+Toda vez que uma torre for atingida utilize a seguinte tabela de localização de dano:
+em 2d6 | Efeito: |
+2 | Tiro crítico: armas destruídas |
+3 | Torre e torre travada no arco em que estiver apontada |
+4-5 | Torre |
+6-8 | Base |
+9-10 | Torre |
+11 | Torre e torre travada no arco em que estiver apontada |
+12 | Tripulação morta (armas ficam intactas) |
+Exemplos de torres fixas:
+Torre leve: 1 AC/5 (60tiros), Armadura Torre / Base: 24/24
+Torre média: 1 PPC, Armadura Torre / Base: 40/40
+Torre pesada: 2 AC/10 (120tiros), Armadura Torre / Base: 60/60
+glebeduarte
+Deixe um comentário Cancelar resposta
+O seu endereço de e-mail não será publicado. Campos obrigatórios são marcados com *
+Comentário *
+Nome *
+E-mail *
+Site
+Salvar meus dados neste navegador para a próxima vez que eu comentar.
+Δ
+Battletech
+Cenários e Missões
+Especial de Natal 2024
+16/12/2024
+Operação Estrela de Natal Missão O Bom Velhinho Companhia Mercenária Grinch – Defensor [Jogadores] Companhia Mercenária Red-Nosed Reindeer – Atacante [IA MegaMek] ou [Jogadores adversários] Situação Winter, 24 de dezembro de 3077, 11h. Após dois anos de perseguição implacável, o rastro do General Noel finalmente foi encontrado. Em meio às nevascas brutais de Winter, planeta […]
+veja mais
+Battletech
+Cenários e Missões
+Especial Solaris 7 de Setembro
+03/09/2024
+7 de setembro
+BattleTech
+MechWarrior
+MegaMek
+Missão
+Arena Solaris 7 de Setembro – Participe Agora!
+Em 3059, no icônico planeta Solaris VII, uma nova arena surge: a Solaris 7 de Setembro. Este campo de batalha lendário vai desafiar os pilotos mais habilidosos de BattleMechs de toda a Esfera Interior. Com apenas uma oportunidade anual, a arena oferece fama, glória e uma chance única de escrever seu nome na história.
+Data do Torneio: 7 de setembro
+Plataforma: MegaMek
+Inscrições: Exclusivamente pelo grupo de WhatsApp Battletech Brasil.
+Prepare-se para a batalha mais aguardada do ano e mostre que você é o verdadeiro campeão! Inscreva-se agora e não perca a chance de ser coroado o herói da Solaris 7 de Setembro!
+veja mais
+Battletech
+Cenários e Missões
+Aurora em Queda
+31/03/2024
+“A escuridão do espaço sempre foi um lar para aqueles que buscam a liberdade entre as estrelas. Mas, mesmo no vazio, o perigo espreita onde menos se espera. Em uma missão de retirada após um conflito esquecido nos confins da Esfera Interior, a lança de guerreiros encontrou mais do que vazios estelares à sua espera. […]
+veja mais
+Categorias
+Alpha Strike
+Battletech
+Cenários e Missões
+Ferramentas
+Materiais
+Regras
+Especial de Natal 2024
+Especial Solaris 7 de Setembro
+Aurora em Queda
+Especial de Natal 2023
+Especial de Halloween – Battletech
+Comunidade Brasileira de Battletech
