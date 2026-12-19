@@ -7,6 +7,12 @@ import type { Dispatch } from "@salvage-rights/shared";
 export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
+    kind: "added",
+    title: "Open the files of the old 'Mech builders",
+    text: "If you still have designs from Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), or the builders that wrote .bmi, .bmc and .mek files, you can bring them in. Use the 'Mech file import on the Classic BattleTech home page. The design opens in the editor with its armor, its equipment and every slot where the file has it. Some rare item numbers we could not identify: they keep their slots, and a note tells you which to replace. An OmniMech comes in with its first configuration. Heavy Metal Vehicle and Heavy Metal Aero files cannot be read yet.",
+  },
+  {
+    date: "2026-12-19",
     kind: "found",
     title: "Solaris7: the old armories are on the list",
     text: "The old Solaris7 let players keep their own armories of custom designs. We have found 629 of them in the Internet Archive so far, with 8,469 designs between them. Eleven stood on both versions of the site. Each armory now has a page that lists its designs by name. None of them is built into our games yet, so every one has the orange X.",

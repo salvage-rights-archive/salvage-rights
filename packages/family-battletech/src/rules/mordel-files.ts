@@ -290,6 +290,20 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
   // mount, weighed once. A short run with no partner is kept at the length the file gives, with a note.
   // MegaMek lays its largest items over three (a Thumper artillery piece: 7, 1 and 7 slots in the side torsos and the center torso); three
   // runs that add up are one mount too, which the split check names as outside the book's rule.
+  // Two such weapons can meet in one location, a Heavy Gauss Rifle from each side torso in the center: the run there is each one's last slots, so it is cut in two.
+  for (const run of [...items]) {
+    const size = run.short?.size;
+    if (!run.short || size === undefined) continue;
+    const mates = items.filter((x) => x !== run && x.short?.size === size && x.name === run.name && x.tech === run.tech && x.location !== run.location);
+    if (mates.length < 2 || mates.reduce((sum, x) => sum + size - x.slots, 0) !== run.slots) continue;
+    let slot = run.slot;
+    const pieces = mates.map((x) => {
+      const piece: Item = { ...run, slot, slots: size - x.slots };
+      slot += piece.slots;
+      return piece;
+    });
+    items.splice(items.indexOf(run), 1, ...pieces);
+  }
   let pairs = 0;
   for (const a of items) {
     if (!a.short || a.pair !== undefined) continue;

@@ -18,6 +18,7 @@ import type { AeroType } from "../data/aero";
 import { loadCatalog } from "../rules/catalog";
 import { mechTypeOf, newRecord } from "../rules/mech";
 import { mtfBlocked, toMtf } from "../rules/megamek/mtf-write";
+import { BUILDER_EXTENSIONS, builderKind, fromBuilderFile } from "../rules/builder-files";
 import { fileKind, fromMtf, wrongFileMessage } from "../rules/mordel-files";
 import { copyChassisToEdition, copyName, copyState, copyToEdition, fitToEdition, importEdition, importLacks, lackNotes, omniImportLacks } from "../rules/copy-edition";
 import { DEFAULT_LEVEL } from "../rules/levels";
@@ -726,10 +727,13 @@ function ClassicHome({ type }: { type: ClassicType }) {
     else if (/\.pdf$/i.test(chosen.name)) message = wrongFileMessage("pdf", "mtf");
     else {
       try {
-        const text = await chosen.text();
-        const kind = fileKind(text, chosen.name);
+        // An old 'Mech builder's file is told by its first bytes; it holds a 'Mech and goes the way of a 'Mech file.
+        const bytes = new Uint8Array(await chosen.arrayBuffer());
+        const builder = builderKind(bytes);
+        const text = builder ? "" : await chosen.text();
+        const kind = builder ? "mtf" : fileKind(text, chosen.name);
         // A file of another kind than this page's is not imported, silently or otherwise: the page says what it holds and offers to switch to that kind.
-        const holds = kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
+        const holds = builder ? (builder === "hmv" || builder === "hma" ? undefined : "mech") : kind === "mtf" || kind === "blk" ? fileUnitType(text, kind) : undefined;
         const otherKind = holds !== undefined && holds !== type ? holds : undefined;
         const opened = kind === "blk" && otherKind === undefined ? openBlkFile(text, edition) : undefined;
         if (otherKind !== undefined) {
@@ -777,12 +781,13 @@ function ClassicHome({ type }: { type: ClassicType }) {
           setOfferAs(kind === "as-conversion");
         } else {
           const catalog = await loadCatalog();
-          const result = fromMtf(text, catalog, edition, new Date().toISOString(), () => crypto.randomUUID());
+          const now = new Date().toISOString();
+          const result = (builder ? fromBuilderFile(bytes, catalog, edition, now, () => crypto.randomUUID()) : undefined) ?? fromMtf(text, catalog, edition, now, () => crypto.randomUUID());
           if (!result.ok) message = result.message;
           else if (result.fixedIds !== undefined) {
             // An OmniMech file that marks its pods comes in as a chassis: the base and the file's configuration, saved and opened in the editor.
             // The store is opened here if the page has not opened it yet, so a file chosen at once is not read as a plain 'Mech.
-            const omni = importOmniSingle(result.record, catalog, () => crypto.randomUUID(), "A unit file holds one configuration.", result.fixedIds);
+            const omni = importOmniSingle(result.record, catalog, () => crypto.randomUUID(), builder ? "We read one configuration." : "A unit file holds one configuration.", result.fixedIds);
             const chassis = fitToEdition(omni.chassis);
             try {
               await (storage ?? (await openFamilyStorage())).saveOmni(chassis);
@@ -1444,11 +1449,11 @@ function ClassicHome({ type }: { type: ClassicType }) {
           <p className="bt-hint">{`mordel.net serves no ${here.lower}; import a MegaMekLab file below.`}</p>
         )}
         <div className="bt-field">
-          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf)" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)`}</label>
+          <label htmlFor="bt-mordel-file">{type === "mech" ? "Import a MegaMekLab or Mordel 'Mech file (.mtf), or an old builder's" : `Import a MegaMekLab or Mordel ${here.one} file (.blk)`}</label>
           <input
             id="bt-mordel-file"
             type="file"
-            accept={type === "mech" ? ".mtf,.txt,text/plain" : ".blk,.txt,text/plain"}
+            accept={type === "mech" ? [".mtf", ".txt", "text/plain", ...BUILDER_EXTENSIONS].join(",") : ".blk,.txt,text/plain"}
             aria-describedby="bt-mordel-file-hint"
             onChange={(event) => {
               void uploadMordel(event);
@@ -1456,7 +1461,7 @@ function ClassicHome({ type }: { type: ClassicType }) {
           />
           <p id="bt-mordel-file-hint" className="bt-hint">
             {type === "mech"
-              ? "A MegaMekLab file, or one from a mordel.net unit page. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
+              ? "A MegaMekLab file, one from a mordel.net unit page, or the file of an old 'Mech builder: Heavy Metal Pro (.hmp), The Drawing Board (.dbm), Solaris Skunk Werks (.ssw), .bmi, .bmc or .mek. A 'Mech opens in the editor for you to review and is saved only when you save it (an OmniMech is saved at once). A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed."
               : `The .blk file of a ${here.one}, from MegaMekLab or a mordel.net unit page. It is saved and opens in its own editor. A file of another kind is not imported: we say which kind it is and offer to switch. No key is needed.`}
           </p>
         </div>

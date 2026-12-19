@@ -5,6 +5,7 @@ import { IDBFactory } from "fake-indexeddb";
 import { MemoryRouter, Route, RouterProvider, Routes, createMemoryRouter, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { BLK, CRAWLER, STRIDER, TANK_BLK } from "../rules/mordel-files.fixtures";
+import { mekFile } from "../rules/builder-files/fixtures";
 import { openVehicleStorage } from "./vehicle/storage";
 import EditorPage from "./EditorPage";
 import HomePage from "./HomePage";
@@ -60,6 +61,25 @@ describe("Importing a Mordel file on the Classic home", () => {
     await waitFor(() => {
       expect(screen.queryByText(/is not saved yet/)).toBeNull();
     });
+  });
+
+  it("opens an old 'Mech builder's file in the editor, with no credit to mordel.net", async () => {
+    const user = userEvent.setup();
+    renderClassic();
+    await user.upload(await screen.findByLabelText(/^Import a MegaMekLab or Mordel/), new File([mekFile()], "Walker123.mek"));
+    expect(await screen.findByRole("heading", { level: 1, name: "Test Walker TW-1" })).toBeTruthy();
+    expect(screen.getByText(/We read this from a file of the \.mek 'Mech builder/)).toBeTruthy();
+    expect(screen.queryByText(/on mordel\.net/)).toBeNull();
+  });
+
+  it("says a Heavy Metal Vehicle file cannot be read yet, and offers the 'Mech page for an old 'Mech file", async () => {
+    const user = userEvent.setup({ applyAccept: false });
+    renderClassic("?type=vehicle");
+    const input = await screen.findByLabelText(/^Import a MegaMekLab or Mordel/);
+    await user.upload(input, file("V2.00\u0001 the rest of it", "Tank1.hmv"));
+    expect(await screen.findByText(/Heavy Metal Vehicle file \(\.hmv\)\. We cannot read those yet/)).toBeTruthy();
+    await user.upload(input, new File([mekFile()], "Walker123.mek"));
+    expect(await screen.findByText(/This file holds a 'Mech, and this page imports/)).toBeTruthy();
   });
 
   it("opens an OmniMek file that marks its pods as a saved chassis, and the editor offers it back as a MegaMekLab file", async () => {
