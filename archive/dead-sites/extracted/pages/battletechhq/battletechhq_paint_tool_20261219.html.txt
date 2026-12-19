@@ -1,0 +1,73 @@
+SOURCE: https://battletechhq.com/paint-tool/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_paint_tool_20261219.html
+TITLE: BattleTech Paint Schemes Matched to Real Paints | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Tools › Paint Schemes
+Paint Schemes
+Pick a unit and you get its primary, secondary and accent colours matched
+to a real pot in three ranges, plus the five steps to put them on a model. There is no colour
+picker here on purpose: the question a painter actually has is which pots do I buy, and in
+what order do I use them , and that is answerable from a table.
+Paint hexes are approximations used for matching, not manufacturer
+specifications — paint on plastic under a lamp never matches a backlit screen. Treat a
+match as a starting point and check it against a real pot or a printed swatch card.
+Choose a scheme
+Colours and paint matches
+Painting it
+Paints
+Schemes marked as an interpretation have not been checked against a
+sourcebook — the colours are a reasonable reading of general canon, not a citation.
+If you have the plate for one of them and the colours are wrong,
+tell me and I will fix the data: the whole list
+lives in one JSON file.
+Built a lance to paint?
+The Lance Builder gives you the roster and a print sheet. This page gives you the
+shopping list of pots for it.
+Open Lance Builder →
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

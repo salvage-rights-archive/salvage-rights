@@ -1,0 +1,207 @@
+SOURCE: https://battletechhq.com/phoenix-hawk/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_phoenix_hawk_20261219.html
+TITLE: Phoenix Hawk: Variants Ranked & How to Play It | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Phoenix Hawk
+Phoenix Hawk
+45 tons · Inner Sphere · 31 variants · 2568 to 3142
+Forty-five tons, six jump jets, and a large laser it carries like a rifle and can, in theory, drop.
+It carries its main gun in its hand.
+Not built into the forearm the way almost every other BattleMech does it. The Phoenix Hawk's large laser is a hand-held weapon, a rifle in a fist, and the design is one of the very few with a quirk that lets the pilot throw it away. I have never seen anybody actually do it. I have seen a lot of people pose the miniature like they are about to.
+It was built to look first. The Terran Hegemony introduced the PXH-1 in 2568 as a reconnaissance machine, and the idea behind it is credited to Orguss Industries: take the light Stinger's chassis, reinforce it, and scale it up to forty-five tons. The result walked six, ran nine and jumped six, with a large laser, two medium lasers, two machine guns and good communications gear for passing back what it saw.
+It became the benchmark. For a long time, when someone wrote down what a reconnaissance BattleMech should be, they were describing a Phoenix Hawk. The Star League Defense Force built recon lances around it, and when the Star League fell, the Phoenix Hawk carried on in every House army that could still get parts.
+Its look has a history of its own. The original artwork was licensed from a Japanese animated series, and when that became a legal problem in the 1990s the art was pulled. For years the Phoenix Hawk was one of the "Unseen": still in the rules, with no picture. It has since been redrawn, and that redrawn machine is the one you will find in the Inner Sphere Battle Lance ForcePack.
+What it is. Forty-five tons, walking six and running nine on a 270-rated fusion engine, with six jump jets on almost every variant. 31 configurations on record, the earliest from 2568, the newest from 3142.
+2026 Core Rulebook: Ultra autocannons no longer jam, so the Clan-built C can double-tap its twin Ultra AC/2s every turn. A failed MASC roll is now one critical check on a random leg instead of two automatic crits, which makes the PXH-3S and 7S much safer to push. What changed in the new rules →
+Why it earns its tonnage
+Forty-five tons, walk six, run nine, jump six. Most mediums of the Succession Wars run at five and jump less, if they jump at all. The Phoenix Hawk gets light-mech mobility and still carries a large laser, which was the whole point: a scout that can see something and then do something about it.
+On the Alpha Strike card the PXH-1 is 2/2/0. The price for the movement is armour. With 4 on the card, it takes hits like a much lighter machine, and a Phoenix Hawk that stands still is a Phoenix Hawk that is about to leave the game.
+What never changed. 29 of the 31 variants keep the jump jets, and 27 of them keep the 270 engine's walk six. Almost every refit changes the guns and leaves the legs alone.
+Five centuries of scouting
+The Star League Defense Force used it as the standard recon medium, and its good communications gear made it a natural command machine for light lances. When the Star League fell, the Phoenix Hawk stayed in every House army, and its quirks still include Command BattleMech, Improved Communications and Ubiquitous, which says a lot about how it was used.
+The Clan Invasion brought a wave of upgrades. Achernar BattleMechs built the PXH-3D with endo steel and two ER large lasers, MASC went into the 3S and the Lyran 7S, and the Draconis Combine built the jumpless 2K. Later the Capellans added stealth armour, C3 versions appeared, and somebody in the Dark Age built the PXH-99, a nearly immobile armoured box that only shares the name.
+How these are rated
+Every verdict below is against other Phoenix Hawk configurations , almost always within the same era. These are separate builds with different armour and structure, so the Trap test has something to measure. It finds one: the PXH-3D (Jiemin), which the PXH-3PL beats for less.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 31 Phoenix Hawk variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The variants worth arguing about
+All 31 are in the table further down. These are the ones that change how you think about the chassis.
+PXH-1: the original recon benchmark
+Worth it
+45 tons · BV 1041 · PV 26 · Skirmisher · 2568
+Walk 6 / Run 9 / Jump 6 · 10 Single · 270 Fusion Engine
+2x Medium Laser, 2x Machine Gun, 1x Large Laser
+The original. Large laser, two mediums, two machine guns, six jump jets. Light on armour and heat sinks, but it is one of the most mobile mediums of its era and the template every later variant works from.
+PXH-1K: no jump jets, more armour
+Worth it
+45 tons · BV 1073 · PV 29 · Skirmisher · 2603
+Walk 6 / Run 9 / Jump 0 · 13 Single · 270 Fusion Engine
+2x Medium Laser, 1x Large Laser, 1x Small Laser
+House Kurita took the jump jets out and spent the weight on armour, a small laser and three heat sinks. It cannot fly any more, but it hits harder at short range than any early Phoenix Hawk and costs less than a PXH-1D.
+PXH-3K: the Clan Invasion upgrade
+Worth it
+45 tons · BV 1359 · PV 32 · Striker · 3050
+Walk 6 / Run 9 / Jump 6 · 12 IS Double · 270 XL Engine
+2x ER Large Laser, 2x Medium Pulse Laser
+Two ER large lasers and two medium pulse lasers, keeping the jump jets. Three, three and two on the card. If you want a jumping Phoenix Hawk in the Clan Invasion era, take this one.
+PXH-3PL: the best value of the Civil War
+Worth it
+45 tons · BV 1244 · PV 34 · Striker · 3067
+Walk 6 / Run 9 / Jump 6 · 12 IS Double · 270 XL Engine
+2x Medium Pulse Laser, 1x Large Pulse Laser, 2x ER Small Laser
+A large pulse laser, two medium pulses and two ER small lasers. Four damage at short and medium for under 1250 Battle Value. The best value Phoenix Hawk of the Civil War.
+PXH-99: the one that should not exist
+Situational
+45 tons · BV 1444 · PV 26 · Juggernaut · 3134
+Walk 1 / Run 2 / Jump 2 · 10 IS Double · 45 Fusion Engine
+2x ER Medium Laser, 2x ER Small Laser, 1x Large X-Pulse Laser
+A failed Dark Age experiment: walk one, armour 11, and almost no reason to exist. Field it for the joke.
+On the table
+Piloting one. Jump every turn you can. The six jump jets are your armour. A Phoenix Hawk that jumps behind something, shoots the large laser and jumps away gives the enemy a terrible target. One that walks into the open has four points of armour and will be gone in two turns. Use it to spot for your heavier machines, take the shots that come to you, and never trade fire with something bigger.
+Opposing one. Hit it once and keep hitting it. It is fragile, and every point of damage counts. Do not waste long shots on it while it is jumping. Wait until it lands in the open, then put everything you have into it. At 1041 to 2187 Battle Value, the old ones are cheap enough to come in pairs.
+Against OpFor Command
+If you run solo games with our AI opponent , the Phoenix Hawk is mostly an aggressive machine: 22 of the 31 variants are tagged Striker.
+The Strikers will close on anything already hurt, and with six jump jets they get there fast.
+The 8 Skirmishers, including the original PXH-1 , keep moving and reposition rather than chase.
+The PXH-99 is a Juggernaut that walks one hex a turn. It will not be coming for you.
+The PXH-1K and PXH-2K cannot jump, which makes them much easier to predict.
+A Striker Phoenix Hawk diving onto a damaged unit is a good lesson in keeping your wounded machines covered.
+All 31 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Phoenix Hawk PXH-1, PXH-1K and PXH-3K side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Age of War |
+PXH-1 | 2568 | 1041 | 26 | Skirmisher | 2x Medium Laser, 2x Machine Gun, 1x Large Laser | 2/2/0 | Worth it |
+Star League |
+PXH-1D | 2586 | 1083 | 26 | Skirmisher | 2x Medium Laser, 1x Large Laser | 2/2/0 | Solid |
+PXH-2 | 2599 | 1145 | 30 | Striker | 2x Medium Laser, 1x Large Laser | 2/2/0 | Situational |
+PXH-1K | 2603 | 1073 | 29 | Skirmisher | 2x Medium Laser, 1x Large Laser, 1x Small Laser | 3/2/0 | Worth it |
+PXH-1b 'Special' | 2760 | 1512 | 28 | Skirmisher | 2x Medium Laser, 2x Machine Gun, 1x ER PPC, 1x ER Large Laser | 2/2/2 | Situational |
+PXH-1c 'Special' | 2765 | 1443 | 31 | Striker | 2x Medium Laser, 2x Machine Gun, 1x Snub-Nose PPC, 1x ER Large Laser | 3/2/1 | Solid |
+Early Succession War |
+PXH-1-EC | 2819 | 1206 | 29 | Skirmisher | 2x Prototype ER Medium Laser (CP), 1x Improved Large Laser, 1x Anti-Missile System | 2/2/0 | Situational |
+C | 2831 | 1396 | 31 | Striker | 2x Medium Pulse Laser, 2x Ultra AC/2, 2x Machine Gun | 3/3/1 | Solid |
+Late Succession War - Renaissance |
+PXH-3S | 3042 | 1237 | 37 | Striker | 2x Medium Laser, 2x Machine Gun, 1x Large Pulse Laser, 1x Anti-Missile System | 3/2/0 | Solid |
+PXH-3M | 3045 | 1307 | 27 | Striker | 2x ER Large Laser, 2x Medium Pulse Laser, 1x Machine Gun, 1x Anti-Missile System | 2/2/2 | Solid |
+PXH-3D | 3048 | 1315 | 30 | Striker | 2x ER Large Laser, 2x Medium Pulse Laser, 1x Anti-Missile System | 3/3/2 | Worth it |
+Clan Invasion |
+PXH-2K | 3050 | 1271 | 34 | Striker | 4x Medium Laser, 1x ER Large Laser, 1x Small Laser | 4/3/1 | Worth it |
+PXH-3K | 3050 | 1359 | 32 | Striker | 2x ER Large Laser, 2x Medium Pulse Laser | 3/3/2 | Worth it |
+PXH-3M (Masters) | 3051 | 1154 | 30 | Striker | 2x SRM 4, 2x Medium Pulse Laser, 1x Machine Gun, 1x ER Large Laser, 1x Anti-Missile System | 3/3/1 | Solid |
+PXH-1bC | 3052 | 1174 | 27 | Skirmisher | 2x Medium Laser, 1x Narc, 1x ER Large Laser, 1x Flamer | 2/2/1 | Situational |
+Civil War |
+PXH-3D (Jiemin) | 3065 | 1322 | 34 | Striker | 1x Medium X-Pulse Laser, 1x Large X-Pulse Laser | 2/2/0 | Trap beaten by PXH-3PL |
+PXH-4L | 3066 | 1282 | 35 | Striker | 2x ER Medium Laser, 2x Machine Gun, 1x ER Large Laser | 2/2/1 | Situational |
+PXH-3PL | 3067 | 1244 | 34 | Striker | 2x Medium Pulse Laser, 1x Large Pulse Laser, 2x ER Small Laser | 4/4/0 | Worth it |
+PXH-6D | 3067 | 1665 | 33 | Striker | 4x ER Medium Laser, 1x ER PPC | 3/3/2 | Solid |
+PXH-7CS | 3067 | 1281 | 31 | Skirmisher | 2x ER Medium Laser, 1x ER Large Laser, 1x iNarc | 2/2/1 | Situational |
+PXH-7S | 3067 | 1496 | 40 | Striker | 4x Medium Laser, 1x Large Pulse Laser, 1x Small Laser | 3/3/0 | Solid |
+Jihad |
+PXH-4L (Sante) | 3068 | 1442 | 36 | Striker | 2x ER Medium Laser, 2x Machine Gun, 1x ER Large Laser, 1x TAG | 2/2/1 | Situational |
+PXH-5L | 3069 | 1530 | 34 | Skirmisher | 2x ER Medium Laser, 1x Plasma Rifle | 2/2/0 | Situational |
+PXH-7K | 3070 | 1241 | 35 | Striker | 1x ER Medium Laser, 1x Snub-Nose PPC | 2/2/0 | Situational |
+PXH-4W | 3079 | 1395 | 35 | Striker | 2x Light PPC, 2x ER Medium Laser | 2/2/1 | Solid |
+PXH-8CS | 3080 | 1442 | 37 | Striker | 2x Snub-Nose PPC | 2/2/0 | Situational |
+Early Republic |
+PXH-4M | 3087 | 1327 | 31 | Striker | 2x Light PPC, 2x Medium X-Pulse Laser, 2x Small X-Pulse Laser | 3/3/1 | Worth it |
+Dark Age |
+PXH-99 | 3134 | 1444 | 26 | Juggernaut | 2x ER Medium Laser, 2x ER Small Laser, 1x Large X-Pulse Laser | 2/2/0 | Situational |
+C 2 | 3140 | 2187 | 43 | Striker | 2x Medium Pulse Laser, 2x AP Gauss Rifle, 1x Large Pulse Laser | 4/4/2 | Solid |
+PXH-9 | 3140 | 1244 | 37 | Striker | 2x Medium Laser, 2x Light Machine Gun, 1x Large X-Pulse Laser | 3/3/0 | Worth it |
+PXH-7KJ 'Jasmine' | 3142 | 1513 | 29 | Striker | 2x ER Medium Laser, 1x Snub-Nose PPC, 1x Rocket Launcher 10 | 2/2/0 | Situational |
+Where and when you can field it
+Availability for the PXH-1 by era, straight off the Master Unit List.
+Era | Available to |
+Star League (2571 - 2780) | Draconis Combine, Federated Suns, Free Worlds League, Lyran Commonwealth, Mercenary, Periphery General, Star League General |
+Early Succession War (2781 - 2900) | Clan Ghost Bear, Clan Ice Hellion, Clan Jade Falcon, Inner Sphere General, Mercenary, Periphery General, Star League in Exile |
+Late Succession War - LosTech (2901 - 3019) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Late Succession War - Renaissance (3020 - 3049) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Clan Invasion (3050 - 3061) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Civil War (3062 - 3067) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General |
+Late Republic (3101 - 3130) | Escorpión Imperio, Federated Suns, Filtvelt Coalition, Free Worlds League (Non-Aligned Worlds), Free Worlds League (Oriente Protectorate), Free Worlds League (Regulan Fiefs), Free Worlds League (Rim Commonality), Lyran Commonwealth, Marian Hegemony, Mercenary, Taurian Concordat |
+Dark Age (3131 - 3150) | Escorpión Imperio, Filtvelt Coalition, Marian Hegemony, Mercenary, Scorpion Empire |
+ilClan (3151 - 9999) | Filtvelt Coalition, Marian Hegemony, Mercenary, Scorpion Empire |
+Other machines doing a similar job
+Stinger
+20 tons · Mixed · 17 variants · BV 341 to 754
+The light scout whose chassis the Phoenix Hawk was built from. Half the weight, the same job, and a lot less armour.
+Wolverine
+55 tons · Inner Sphere · 23 variants · BV 867 to 1925
+Ten tons heavier and a little slower. Carries more armour and three weapons for three range bands.
+Griffin
+55 tons · Inner Sphere · 24 variants · BV 1024 to 2249
+Another jumping medium, built around one long-range PPC. Heavier and slower, but much harder to kill.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Phoenix Hawk in the opposing force and let the AI drive it.
+Common questions
+What is the best Phoenix Hawk variant?
+For Succession Wars games, the PXH-1 is the reference point and the PXH-1K is the pick if you would rather brawl than jump. Once Clan Invasion technology is allowed, the PXH-2K and PXH-3K both hit much harder. The PXH-3PL is the best value of the Civil War refits.
+Is the Phoenix Hawk in a starter box?
+No, but it is in the Inner Sphere Battle Lance ForcePack, alongside the Warhammer, Rifleman and Wasp, which is how most players end up owning one.
+Can the Phoenix Hawk really drop its gun?
+Yes. The large laser is built as a hand-held weapon, and the design carries the Jettison-Capable Weapon quirk for it. It is the only Phoenix Hawk quirk most players ever notice, and it almost never comes up in a game.
+Why is the Phoenix Hawk one of the "Unseen"?
+Its original artwork was licensed from a Japanese animated series. When that licence became a legal problem in the 1990s, the art was pulled and the design spent years without an official picture. Catalyst later redrew it, and the Phoenix Hawk you see today is that newer design.
+Who builds the Phoenix Hawk?
+The Terran Hegemony introduced it in 2568, and the idea of building it on a reinforced Stinger chassis is credited to Orguss Industries. Over the centuries it was built by many others, including Achernar BattleMechs, Alshain Weapons, Ceres Metals Industries and Earthwerks Incorporated.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

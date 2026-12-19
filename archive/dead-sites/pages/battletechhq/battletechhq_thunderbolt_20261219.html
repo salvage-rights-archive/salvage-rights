@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Thunderbolt variant ranked by a MechTech. Why commanders park it in lakes, the Capellan origin story, and the trial that settled a factory dispute.">
+    <meta name="keywords" content="Thunderbolt BattleTech, best Thunderbolt variant, TDR-5S, TDR-9M, T-Bolt, Earthwerks, BattleTech heavy mech">
+    <title>Thunderbolt: Variants Ranked &amp; How to Play It | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/thunderbolt">
+    <meta property="og:title" content="Thunderbolt: Every Variant Ranked and How to Play It">
+    <meta property="og:description" content="All 30 Thunderbolt variants ranked, and the oldest design on the site.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/thunderbolt">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/thunderbolt.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Thunderbolt: Every Variant Ranked and How to Play It">
+    <meta name="twitter:description" content="All 30 Thunderbolt variants ranked, and the oldest design on the site.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/thunderbolt.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/thunderbolt#article","headline":"Thunderbolt: Variants Ranked & How to Play It","description":"Every Thunderbolt variant ranked by a MechTech. Why commanders park it in lakes, the Capellan origin story, and the trial that settled a factory dispute.","image":"https://battletechhq.com/assets/images/og/thunderbolt.jpg","url":"https://battletechhq.com/thunderbolt","mainEntityOfPage":"https://battletechhq.com/thunderbolt","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","datePublished":"2026-09-23","dateModified":"2026-12-18","breadcrumb":{"@id":"https://battletechhq.com/thunderbolt#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/thunderbolt#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Thunderbolt","item":"https://battletechhq.com/thunderbolt"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Thunderbolt</p>
+
+        <div class="mech-hero">
+            <h1>Thunderbolt</h1>
+            <p class="sub">65 tons &middot; Inner Sphere &middot; 30 variants &middot; 2491 to 3127</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/thunderbolt-schematic.webp" type="image/webp">
+                    <img src="assets/images/thunderbolt-schematic.png"
+                         alt="Illustration of a TDR-5S Thunderbolt BattleMech, showing the LRM 15 launcher on the shoulder, the large laser barrel in the left arm and the machine standing in shallow water"
+                         width="460" height="518" loading="eager" decoding="async">
+                </picture>
+                <figcaption>Standing in a puddle, whether the artist meant it or not. It&#x27;s the correct instinct either way.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>Start with the year. 2491. That's not just old for this site, it's the oldest design we've covered by a genuine margin: older than the Locust, older than the Warhammer, older than anything else that's had a page here. This thing predates most of what people think of as classic BattleTech by decades.</p>
+                <p>The manufacturer's identity is the surprising part. Earthwerks set up shop on Tikonov for the Capellan Confederation, a nation that had almost no BattleMech manufacturing experience at the time, and under an engineer named Sarkia Menendez they got the thing working anyway, quickly enough to draw attention from every neighbour watching. That one lucky design turned Earthwerks into a serious manufacturer almost overnight.</p>
+                <p>Here's the twist Sarna doesn't dwell on but I think about a lot. The Thunderbolt was a Capellan mech first. By the time most people meet it, Steiner and Marik are the ones fielding most of them, because Earthwerks and Olivetti both chased sales across every border rather than keeping the design to themselves. The Confederation built the thing and then watched everyone else end up with more of them.</p>
+                <p><strong>What you've got.</strong> A large laser, an LRM 15, three medium lasers positioned to focus their damage into one spot, an SRM 2, and two machine guns. That's a weapon for every range band, which is the whole point: the Thunderbolt was never built to specialise. It covers every range band adequately rather than mastering one.</p>
+                <p><strong>And the catch, which is a famous one.</strong> Fifteen heat sinks trying to cope with all of that firing at once, and they can't. It's the T-Bolt's one real flaw, bad enough that the standard fix is genuinely to stand the mech in a lake before the shooting starts. Sit in water and it sheds heat the sinks never could on their own. That's not a house rule anyone made up for their table, it's what the source material says crews actually did.</p>
+                <p><strong>If you're choosing one:</strong> the <strong>TDR-5S</strong> is the classic and still fine, the <strong>TDR-7M</strong> fixes the ammunition and heat problems properly, the <strong>TDR-9M</strong> has the best story of any variant here, and the <strong>TDR-17S</strong> is the best-built of the late ones.</p>
+            </div>
+            </div>
+        </div>
+
+        
+
+        <div class="mech-body">
+
+                        <h2>Why it earns its tonnage</h2>
+            <p>Thirteen tons of armour on sixty-five tons is a lot, and it's the reason the old readouts point out a Thunderbolt can carry more plate than some assault mechs. That's not spin. Go and check an Awesome or a Banshee's armour tonnage and you'll find plenty of hundred-tonners that don't beat this heavy.</p>
+            <p>The weapon spread is deliberate rather than an accident of history. A large laser and an LRM 15 handle the approach, three medium lasers mounted close together concentrate their damage into one spot rather than spreading it thin, and an SRM 2 finishes whatever the lasers opened up. Two machine guns handle infantry. There's a reason for every piece of this loadout, and none of it is wasted tonnage.</p>
+            <p>What it doesn't have is the heat sinks to run all of it. Fifteen singles against a full alpha strike leaves you well into the red, and every pilot learns the same lesson: pick two or three weapon groups and stick to them, or find water. I mentioned the waterhole tactic already because it's genuinely how the mech gets used, not a joke people make about it.</p>
+            <p>One more thing worth knowing before you climb in: the cockpit's roomy. Genuinely, notably roomy, enough that Sarna calls it out by name against the Atlas and the BattleMaster. It's a small thing and pilots apparently notice it.</p>
+
+            <div class="heat-callout">
+                <h3>The Tempest, and the duel that settled it</h3>
+                <p>This is my favourite Thunderbolt story and it isn't really about the Thunderbolt at all.</p>
+                <p>By 3067 the design was old enough that Irian BattleMechs Unlimited had built something meant to replace it outright: the Tempest. When Earthwerks announced the TDR-9M, a proper modern rebuild, Irian didn't take it well. They lobbied the Free Worlds League's own governing body to block any new Thunderbolt production outright, on the grounds that their replacement already existed.</p>
+                <p style="margin-top:16px;">It was heading for a genuine legal fight until the Word of Blake stepped in with a compromise that reads like something out of an old legend: let the two designs settle it in combat, and whichever one won would be the one supplying the Blakist military going forward. The TDR-9M won. Starting in April 3067 the Word of Blake got their Thunderbolts, and the Free Worlds League followed not long after.</p>
+                <p style="margin-top:16px;">A design old enough to have been mothballed twice over had to prove itself against the machine built specifically to end it, and came out on top.</p>
+            </div>
+
+                        <h2>Six centuries, and a Capellan start nobody remembers</h2>
+            <p>Within fifteen years of that first Tikonov production run, Earthwerks pushed outward into the Free Worlds League and set up on Keystone to build the upgraded TDR-5S, and Olivetti Weaponry on Sudeten picked the design up not long after. That's what made Steiner and Marik the biggest Thunderbolt users through the Succession Wars, even though both were perfectly happy selling the design on to anyone else who'd buy it. Which is how the Thunderbolt ends up everywhere: not because one faction guarded it jealously, the way Clan Wolf did with the Timber Wolf, but because everyone who built it wanted to sell as many as possible.</p>
+            <p>The Taurian Concordat became one of the biggest Periphery users off the back of two separate manufacturers, Vandenberg and Taurus Territorial, both building the thing from their own factories and selling heavily to mercenaries. By the time the Clan Invasion arrived, both Earthwerks and Olivetti had pushed lostech-era upgrades into the field, right up until Clan Jade Falcon took Sudeten and the Olivetti line went with it. They kept building Thunderbolts on outdated tech anyway, right through to 3054, because there was still a market for them even under new management.</p>
+            <p>Then the Tempest business, which I've already covered above because it deserved its own section. A design that had been in service since the Age of War beat the machine purpose-built to retire it, and kept its factory.</p>
+            <p>The Jihad wasn't kind to the Periphery side of the story. Taurian production took heavy damage: the SRM factories on Perdition were destroyed outright, the plants on Sterope and MacLeod's Land badly hurt, and the entire Taurus Territorial Industries facility on the Concordat's own capital wiped out. A design that had survived six centuries by being everywhere came within one bad campaign of losing a big piece of its manufacturing base in one go.</p>
+            <p>It's still around. Trellshire Heavy Industries and Earthwerks were both fielding new variants into the 3120s, over six hundred years after Sarkia Menendez's team on Tikonov got the first one working ahead of schedule.</p>
+
+                        <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Thunderbolts available in the same era</strong>. Thirty variants over six centuries means the era filtering does real work here, more than on most of the chassis we've covered.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 30 Thunderbolt variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+
+                        <h2>The variants worth arguing about</h2>
+            <p>All 30 are in the table further down. These are the ones that change how the machine plays.</p>
+
+            <div class="vcard">
+  <div class="vcard-head">
+    <h3>TDR-5S: the one everyone means</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 1335 &middot; PV 36 &middot; Brawler &middot; 2505<br>
+  Walk 4 / Run 6 / Jump 0 &middot; 15 Single &middot; 260 Fusion Engine<br>
+  2x Machine Gun, 1x Large Laser, 3x Medium Laser, 1x LRM 15, 1x SRM 2</p>
+  <p>The one everyone means, 2505. A large laser, an LRM 15, three medium lasers clustered for concentrated fire, an SRM 2, and two machine guns. Something for every range and fifteen heat sinks that can&#x27;t keep up with any of it at once. Still the definitive T-Bolt.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>TDR-5Sb: the Royal</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 1613 &middot; PV 41 &middot; Brawler &middot; 2753<br>
+  Walk 4 / Run 6 / Jump 0 &middot; 14 IS Double &middot; 260 Fusion Engine<br>
+  2x Small Pulse Laser, 1x ER PPC, 3x Medium Laser, 1x LRM 15, 1x Streak SRM 2</p>
+  <p>The SLDF Royal from 2753. Endo steel, an ER PPC instead of the large laser, Artemis on the LRM, a Streak SRM 2, small pulse lasers instead of the machine guns, and fourteen doubles. Better than the standard everywhere it counts.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>TDR-7M: the fix</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 1495 &middot; PV 39 &middot; Brawler &middot; 3049<br>
+  Walk 4 / Run 6 / Jump 0 &middot; 15 IS Double &middot; 260 Fusion Engine<br>
+  2x Machine Gun, 1x ER Large Laser, 3x Medium Laser, 1x Streak SRM 2, 1x LRM 15</p>
+  <p>The 3049 Star League upgrade. Ferro-fibrous cuts armour weight without cutting protection, the freed tonnage buys double heat sinks and a Streak SRM 2, and CASE finally protects the ammunition. This is what the classic loadout should&#x27;ve been from the start.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>TDR-9M: won a duel</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 1648 &middot; PV 38 &middot; Skirmisher &middot; 3067<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 10 IS Double &middot; 260 Fusion Engine<br>
+  1x Light Gauss Rifle, 3x ER Medium Laser, 1x LRM 15</p>
+  <p>Earthwerks&#x27; 3067 rebuild, and the one that won a duel. Rotary AC/5, three ER mediums, a Streak SRM 6, a targeting computer, and the cockpit moved to the left torso after decades of pilots complaining they were sitting out in front of the mech. Won a legal fight by combat trial, which is a sentence I don&#x27;t get to write often.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>TDR-7SE: the sniper build</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 1809 &middot; PV 42 &middot; Skirmisher &middot; 3067<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 10 IS Double &middot; 260 Fusion Engine<br>
+  4x Medium Pulse Laser, 1x Gauss Rifle</p>
+  <p>3067, and it turns the T-Bolt into a long-range specialist. Endo steel, ferro-fibrous, doubles, a Gauss rifle, four medium pulse lasers, four jump jets and a Guardian ECM. Barely resembles the original and it&#x27;s better for it.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>TDR-17S: the best late one</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 1803 &middot; PV 40 &middot; Skirmisher &middot; 3070<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 10 IS Double &middot; 260 Compact Engine<br>
+  4x Medium Pulse Laser, 1x ER PPC</p>
+  <p>3070, and the one that actually pulls off triple-strength myomer on this chassis: an ER PPC, four medium pulse lasers, a compact engine and gyro for the weight, and TSM to compensate for the resulting heat rather than fight it. Ten doubles, four jump jets, a Guardian ECM. The best-integrated late Thunderbolt there is.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>Thunderbolt C 2: the hardest hitter</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">65 tons &middot; BV 2170 &middot; PV 46 &middot; Juggernaut &middot; 3054<br>
+  Walk 4 / Run 6 / Jump 0 &middot; 17 Clan Double &middot; 260 Fusion (Clan) Engine<br>
+  4x ER Medium Laser, 2x ER Small Laser, 1x ER PPC, 1x Streak SRM 6, 2x Small Pulse Laser, 1x Anti-Missile System</p>
+  <p>Clan Jade Falcon&#x27;s rebuild after they took Sudeten. An ER PPC, an ER medium and two ER smalls in the arms, a Streak SRM 6 and three more ER mediums in the left torso, twin small pulse lasers and an anti-missile system in the right, on seventeen doubles. The heaviest hitter in the whole chassis.</p>
+</div>
+
+                        <h2>On the table</h2>
+            <p><strong>Piloting one.</strong> Manage the heat before it manages you. Decide before the game which weapon groups you're actually going to fire together and stick to the plan rather than alpha-striking because the target's in range. If there's water on the map, use it, because that's not a gimmick, it's how the design's meant to be played. Lean on the armour: you can absorb hits most machines your weight class can't.</p>
+            <p><strong>Fighting one.</strong> It's dangerous at every range and outstanding at none of them, so pick the range where your own mech has the bigger edge and stay there. Watch for it parking in water early, because a Thunderbolt that's solved its own heat problem is a much nastier fight than one that hasn't. Against the XL-engine variants, a side torso hit is still the fastest way to end things.</p>
+            <p><strong>What I see go wrong.</strong> New pilots fire everything every turn because the mech's carrying so much. Two or three turns of that and you're standing still with a heat penalty while everyone shoots the thing that can't move. Restraint is the actual skill this mech asks for.</p>
+
+                        <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Thunderbolt spreads wider across role tags than almost anything else on the site: 11 Brawlers, 9 Skirmishers, 4 Snipers, 3 Missile Boats and 3 Juggernauts.</p>
+            <ul>
+                <li>The <strong>TDR-5S</strong> and most of the classic-era fits are Brawlers: balanced weighting, willing to close, and durable enough to make that a reasonable plan.</li>
+                <li>The jump-capable late variants, the <strong>TDR-9M</strong>, <strong>TDR-17S</strong> and others, mostly land as Skirmishers, going after whatever's already hurt rather than committing hard.</li>
+                <li>The Clan-tech <strong>C 2</strong> is the one Juggernaut worth worrying about: short-range weighting and the strongest aggression modifier in the engine, on the hardest-hitting variant in the chassis.</li>
+            </ul>
+            <p>A useful chassis to put opposite a scenario where you don't want the AI's behaviour to be predictable from the model number alone.</p>
+
+                        <h2>All 30 variants</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.</p>
+            <p>Want to see the Thunderbolt TDR-5S, TDR-5Sb and TDR-5SE side by side? <a href="/compare?m=thunderbolt-tdr-5s,thunderbolt-tdr-5sb,thunderbolt-tdr-5se" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other variant.</p>
+
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Age of War</th></tr>
+<tr><td class="vname">TDR-1C</td><td>2491</td><td>1237</td><td>33</td><td>Missile Boat</td><td class="wpn">2x Machine Gun, 1x Large Laser, 3x Medium Laser, 1x LRM 15, 1x SRM 2</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">TDR-5S</td><td>2505</td><td>1335</td><td>36</td><td>Brawler</td><td class="wpn">2x Machine Gun, 1x Large Laser, 3x Medium Laser, 1x LRM 15, 1x SRM 2</td><td class="num">3/3/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Star League</th></tr>
+<tr><td class="vname">TDR-5Sb</td><td>2753</td><td>1613</td><td>41</td><td>Brawler</td><td class="wpn">2x Small Pulse Laser, 1x ER PPC, 3x Medium Laser, 1x LRM 15, 1x Streak SRM 2</td><td class="num">4/4/3</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Succession War</th></tr>
+<tr><td class="vname">TDR-5D</td><td>2821</td><td>1231</td><td>35</td><td>Brawler</td><td class="wpn">1x LRM 10, 1x AC/20</td><td class="num">3/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">C</td><td>2832</td><td>1671</td><td>39</td><td>Sniper</td><td class="wpn">1x ER Medium Laser, 2x ER Small Laser, 1x Large Pulse Laser, 1x ER Large Laser</td><td class="num">4/4/3</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Succession War - LosTech</th></tr>
+<tr><td class="vname">TDR-5SS</td><td>2930</td><td>1337</td><td>35</td><td>Brawler</td><td class="wpn">1x PPC, 1x SRM 6, 3x Medium Laser, 1x Flamer</td><td class="num">3/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">TDR-5SE</td><td>3000</td><td>1414</td><td>35</td><td>Skirmisher</td><td class="wpn">1x Large Laser, 1x LRM 10, 3x Medium Laser</td><td class="num">3/3/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Succession War - Renaissance</th></tr>
+<tr><td class="vname">TDR-5S-T (Tallman)</td><td>3025</td><td>1447</td><td>37</td><td>Brawler</td><td class="wpn">1x Large Laser, 8x Medium Laser</td><td class="num">4/4/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">TDR-7M</td><td>3049</td><td>1495</td><td>39</td><td>Brawler</td><td class="wpn">2x Machine Gun, 1x ER Large Laser, 3x Medium Laser, 1x Streak SRM 2, 1x LRM 15</td><td class="num">4/4/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-9SE</td><td>3049</td><td>1439</td><td>37</td><td>Skirmisher</td><td class="wpn">1x Large Pulse Laser, 1x LRM 10, 3x Medium Laser</td><td class="num">3/4/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">TDR-9S</td><td>3050</td><td>1494</td><td>37</td><td>Brawler</td><td class="wpn">2x Machine Gun, 1x ER PPC, 1x SRM 6, 3x Medium Laser, 2x Flamer, 1x Anti-Missile System</td><td class="num">4/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">TDR-9W</td><td>3053</td><td>1985</td><td>42</td><td>Brawler</td><td class="wpn">1x Large Pulse Laser, 3x Medium Pulse Laser, 1x LRM 10</td><td class="num">5/5/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">C 2</td><td>3054</td><td>2170</td><td>46</td><td>Juggernaut</td><td class="wpn">4x ER Medium Laser, 2x ER Small Laser, 1x ER PPC, 1x Streak SRM 6, 2x Small Pulse Laser, 1x Anti-Missile System</td><td class="num">6/6/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-8M</td><td>3058</td><td>1644</td><td>38</td><td>Brawler</td><td class="wpn">1x ER Large Laser, 3x ER Medium Laser, 1x LRM 15</td><td class="num">3/4/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Civil War</th></tr>
+<tr><td class="vname">TDR-10SE</td><td>3067</td><td>2008</td><td>44</td><td>Missile Boat</td><td class="wpn">1x ER PPC, 1x LRM 10, 3x ER Medium Laser</td><td class="num">3/3/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-7SE</td><td>3067</td><td>1809</td><td>42</td><td>Skirmisher</td><td class="wpn">4x Medium Pulse Laser, 1x Gauss Rifle</td><td class="num">4/5/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-9M</td><td>3067</td><td>1648</td><td>38</td><td>Skirmisher</td><td class="wpn">1x Light Gauss Rifle, 3x ER Medium Laser, 1x LRM 15</td><td class="num">3/4/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-9NAIS</td><td>3067</td><td>1864</td><td>47</td><td>Skirmisher</td><td class="wpn">1x Rotary AC/5, 1x Streak SRM 6, 3x ER Medium Laser</td><td class="num">6/6/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">TDR-11SE</td><td>3069</td><td>1754</td><td>38</td><td>Skirmisher</td><td class="wpn">1x Snub-Nose PPC, 3x ER Medium Laser, 1x MML 7</td><td class="num">3/3/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-17S</td><td>3070</td><td>1803</td><td>40</td><td>Skirmisher</td><td class="wpn">4x Medium Pulse Laser, 1x ER PPC</td><td class="num">3/3/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-60-RLA</td><td>3072</td><td>1975</td><td>38</td><td>Skirmisher</td><td class="wpn">2x Snub-Nose PPC, 2x Medium Pulse Laser, 2x Small Laser, 3x ER Medium Laser, 1x Small Pulse Laser</td><td class="num">3/3/0</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by TDR-17S</span></td></tr>
+<tr><td class="vname">TDR-9Nr</td><td>3072</td><td>1635</td><td>47</td><td>Skirmisher</td><td class="wpn">2x Anti-BattleArmor Pods (B-Pods), 1x Large VSP Laser, 1x Light PPC, 1x Streak SRM 6, 3x ER Medium Laser</td><td class="num">4/4/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">TDR-11S</td><td>3074</td><td>1570</td><td>37</td><td>Juggernaut</td><td class="wpn">4x Machine Gun, 1x ER PPC, 1x SRM 6, 3x ER Medium Laser, 1x Anti-Missile System</td><td class="num">4/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Republic</th></tr>
+<tr><td class="vname">TDR-10M</td><td>3082</td><td>1727</td><td>37</td><td>Sniper</td><td class="wpn">1x Heavy PPC, 1x Snub-Nose PPC, 1x Light PPC, 1x ER Medium Laser, 1x MML 5</td><td class="num">3/3/3</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">TDR-9T</td><td>3083</td><td>1589</td><td>40</td><td>Missile Boat</td><td class="wpn">2x Light PPC, 3x ER Medium Laser, 1x LRM 10</td><td class="num">3/3/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-10M (Ilyena)</td><td>3085</td><td>1616</td><td>43</td><td>Sniper</td><td class="wpn">1x Heavy PPC, 2x Light PPC, 1x ER Medium Laser, 1x MML 5, 1x C3 Computer (Master)</td><td class="num">2/3/3</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">TDR-10M (Salazar)</td><td>3085</td><td>1763</td><td>37</td><td>Brawler</td><td class="wpn">1x Plasma Rifle, 1x Snub-Nose PPC, 1x Medium Pulse Laser, 1x Light PPC, 1x MML 5, 1x Flamer, 1x Small VSP Laser</td><td class="num">3/2/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-10S</td><td>3086</td><td>1766</td><td>38</td><td>Sniper</td><td class="wpn">1x ER PPC, 1x ER Large Laser, 3x ER Medium Laser, 1x LRM 15</td><td class="num">3/3/3</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">TDR-7S</td><td>3091</td><td>1582</td><td>37</td><td>Brawler</td><td class="wpn">2x Small X-Pulse Laser, 1x ER Large Laser, 1x LRM 15, 3x ER Medium Laser, 1x SRM 2</td><td class="num">3/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Republic</th></tr>
+<tr><td class="vname">TDR-12R</td><td>3127</td><td>1975</td><td>41</td><td>Juggernaut</td><td class="wpn">2x Medium Laser, 1x Plasma Rifle, 1x LRM 15, 3x Small VSP Laser, 2x Thunderbolt 5</td><td class="num">4/4/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Where and when you can field it</h2>
+            <p>Availability for the TDR-5S by era, straight off the Master Unit List.</p>
+
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Star League (2571 - 2780)</td><td>Inner Sphere General, Mercenary, Periphery General, Star League General</td></tr>
+<tr><td class="vname">Early Succession War (2781 - 2900)</td><td>HW Clan General, Inner Sphere General, Mercenary, Periphery General, Star League in Exile</td></tr>
+<tr><td class="vname">Late Succession War - LosTech (2901 - 3019)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Late Succession War - Renaissance (3020 - 3049)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Capellan Confederation, Escorpión Imperio, Free Worlds League (Marik-Stewart Commonwealth), Free Worlds League (Non-Aligned Worlds), Free Worlds League (Oriente Protectorate), Free Worlds League (Regulan Fiefs), Lyran Commonwealth, Mercenary, Periphery General</td></tr>
+<tr><td class="vname">Dark Age (3131 - 3150)</td><td>Calderon Protectorate, Escorpión Imperio, Marian Hegemony, Mercenary, Pirates, Scorpion Empire, Taurian Concordat</td></tr>
+<tr><td class="vname">ilClan (3151 - 9999)</td><td>Calderon Protectorate, Fronc Reaches, Marian Hegemony, Mercenary, Pirates, Scorpion Empire, Taurian Concordat</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>The rest of the Thunderbolt family</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Thunderbolt IIC</h3>
+  <p class="vstats">70 tons &middot; Inner Sphere &middot; 1 variants &middot; BV 2174 to 2174</p>
+  <p>Clan Jade Falcon’s post-Jihad revision of the design, built after they had already been fielding captured examples for decades.</p>
+</div>
+</div>
+
+                        <h2>Other machines that do the same job</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Marauder</h3>
+  <p class="vstats">75 tons &middot; Inner Sphere &middot; 36 variants &middot; BV 1335 to 2708</p>
+  <p>No relation, but the machine the Thunderbolt kept getting paired with, because there were never enough Marauders to go round on their own.</p>
+</div>
+<div class="fam">
+  <h3>Warhammer</h3>
+  <p class="vstats">70 tons &middot; Mixed &middot; 31 variants &middot; BV 1299 to 2772</p>
+  <p>The third leg of that same Succession Wars trio: Warhammer, Marauder, Thunderbolt, routinely fielded together because none of them alone was common enough.</p>
+</div>
+<div class="fam">
+  <h3>Crusader</h3>
+  <p class="vstats">65 tons &middot; Mixed &middot; 28 variants &middot; BV 1204 to 2264</p>
+  <p>The other heavy built around a similarly broad weapon spread, from roughly the same generation.</p>
+</div>
+</div>
+
+                        <h2>Take it to the table</h2>
+
+
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Thunderbolt in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+                        <h2>Common questions</h2>
+
+
+            <div class="faq">
+                <h3>What is the best Thunderbolt variant?</h3>
+                <p>The TDR-5S is the classic and it's still perfectly good. The TDR-7M fixes the original's ammunition and heat problems without changing the concept. For a late-era pick, the TDR-17S at BV 1803 is the best-integrated of the modern variants, and the TDR-9M has the best story attached to it of any Thunderbolt built.</p>
+
+                <h3>Why does the Thunderbolt have such bad heat management?</h3>
+                <p>Fifteen heat sinks trying to support a large laser, an LRM 15, three medium lasers and an SRM 2 firing together, which adds up to considerably more heat than fifteen sinks can shed. It's the design's one acknowledged flaw, serious enough that commanders developed a standing tactic for it: putting the mech in water at the start of a battle so it can vent heat faster.</p>
+
+                <h3>Is the Thunderbolt a Capellan mech?</h3>
+                <p>It started as one. Earthwerks built the first Thunderbolt on Tikonov for the Capellan Confederation, and it stayed a traditionally Capellan design until the Fourth Succession War and the Andurien Wars. By then Earthwerks and Olivetti had both expanded outward and sold the design so widely that Steiner and Marik ended up fielding more of them than the Confederation that built it first.</p>
+
+                <h3>What is the TDR-9M and why is it famous?</h3>
+                <p>It's Earthwerks' 3067 rebuild of the Thunderbolt, and it's notable because a rival manufacturer's replacement design, the Tempest, tried to have it legally blocked from production. The Word of Blake settled the dispute by having the two designs fight it out in a combat trial. The TDR-9M won, and the Word of Blake began receiving Thunderbolts that same year.</p>
+
+                <h3>How old is the Thunderbolt compared to other classic designs?</h3>
+                <p>Very old. It entered production in 2491, which makes it the oldest chassis covered on this site, older than the Locust, the Warhammer and the Marauder. It was still getting new variants in the 3120s, which puts its production run at well over six hundred years.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Thunderbolt variant?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The TDR-5S is the classic and it's still perfectly good. The TDR-7M fixes the original's ammunition and heat problems without changing the concept. For a late-era pick, the TDR-17S at BV 1803 is the best-integrated of the modern variants, and the TDR-9M has the best story attached to it of any Thunderbolt built."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the Thunderbolt have such bad heat management?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Fifteen heat sinks trying to support a large laser, an LRM 15, three medium lasers and an SRM 2 firing together, which adds up to considerably more heat than fifteen sinks can shed. It's the design's one acknowledged flaw, serious enough that commanders developed a standing tactic for it: putting the mech in water at the start of a battle so it can vent heat faster."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Thunderbolt a Capellan mech?",
+      "acceptedAnswer": {"@type": "Answer", "text": "It started as one. Earthwerks built the first Thunderbolt on Tikonov for the Capellan Confederation, and it stayed a traditionally Capellan design until the Fourth Succession War and the Andurien Wars. By then Earthwerks and Olivetti had both expanded outward and sold the design so widely that Steiner and Marik ended up fielding more of them than the Confederation that built it first."}
+    },
+    {
+      "@type": "Question",
+      "name": "What is the TDR-9M and why is it famous?",
+      "acceptedAnswer": {"@type": "Answer", "text": "It's Earthwerks' 3067 rebuild of the Thunderbolt, and it's notable because a rival manufacturer's replacement design, the Tempest, tried to have it legally blocked from production. The Word of Blake settled the dispute by having the two designs fight it out in a combat trial. The TDR-9M won, and the Word of Blake began receiving Thunderbolts that same year."}
+    },
+    {
+      "@type": "Question",
+      "name": "How old is the Thunderbolt compared to other classic designs?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Very old. It entered production in 2491, which makes it the oldest chassis covered on this site, older than the Locust, the Warhammer and the Marauder. It was still getting new variants in the 3120s, which puts its production run at well over six hundred years."}
+    }
+  ]
+}
+</script>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'thunderbolt';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+</body>
+</html>

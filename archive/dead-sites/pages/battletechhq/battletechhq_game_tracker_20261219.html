@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Game Tracker — Alpha Strike & Classic | BattleTech HQ</title>
+<meta name="description" content="Free BattleTech game tracker. Load your force from the Lance Builder: Alpha Strike cards with tappable armor and heat, plus a Classic heat calculator.">
+<link rel="canonical" href="https://battletechhq.com/game-tracker.html">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+  body { background:#0a0a0a; color:#ddd; font-family:'Rajdhani',sans-serif; margin:0; padding:20px; }
+  .gt-wrap { max-width:1200px; margin:0 auto; }
+  .gt-head { display:flex; justify-content:space-between; align-items:flex-end; gap:14px; flex-wrap:wrap;
+             border-bottom:2px solid #d32f2f; padding-bottom:14px; margin-bottom:18px; }
+  .gt-head h1 { margin:0; color:#ff8c00; letter-spacing:0.04em; font-size:1.7rem; }
+  .gt-head .sub { color:#888; font-family:'Share Tech Mono',monospace; font-size:0.78rem; }
+  .gt-btn { background:#161616; border:1px solid #333; color:#ff8c00; padding:9px 16px; border-radius:5px;
+            cursor:pointer; font-family:'Rajdhani'; font-weight:600; font-size:0.85rem; text-decoration:none; display:inline-block; }
+  .gt-btn:hover { border-color:#ff8c00; }
+  .gt-btn.danger { color:#ff4c4c; }
+
+  .gt-lance-title { color:#ff8c00; font-size:1.05rem; letter-spacing:0.12em; text-transform:uppercase;
+                    margin:22px 0 10px; border-left:3px solid #d32f2f; padding-left:10px; }
+  .gt-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; }
+
+  .card { background:#141414; border:1px solid #2a2a2a; border-radius:8px; padding:14px 16px; position:relative; }
+  .card.dead { opacity:0.45; }
+  .card.dead::after { content:"DESTROYED"; position:absolute; top:40%; left:50%; transform:translate(-50%,-50%) rotate(-12deg);
+                      color:#ff4c4c; border:2px solid #ff4c4c; padding:4px 14px; font-weight:700; letter-spacing:0.2em; border-radius:4px; }
+  .card.shut { border-color:#ffc107; }
+  .card h3 { margin:0 0 2px; color:#eee; font-size:1.05rem; }
+  .meta { font-family:'Share Tech Mono',monospace; font-size:0.72rem; color:#888; margin-bottom:10px; }
+  .meta b { color:#ccc; font-weight:600; }
+
+  .dmg-table { display:flex; gap:6px; margin:8px 0; }
+  .dmg-cell { flex:1; background:#0e0e0e; border:1px solid #262626; border-radius:4px; text-align:center; padding:5px 2px; }
+  .dmg-cell .v { font-family:'Share Tech Mono'; color:#ff8c00; font-size:1.05rem; }
+  .dmg-cell .l { font-size:0.6rem; color:#777; letter-spacing:0.1em; }
+
+  .pip-row { display:flex; align-items:center; gap:8px; margin:6px 0; flex-wrap:wrap; }
+  .pip-row .lbl { width:52px; font-family:'Share Tech Mono'; font-size:0.66rem; color:#888; letter-spacing:0.06em; }
+  .weap-list { font-size:0.74rem; color:#999; margin-top:8px; line-height:1.5; }
+  .weap-list span { color:#8b8b8b; font-size:0.62rem; letter-spacing:0.14em; }
+  .pips { display:flex; gap:4px; flex-wrap:wrap; }
+  .pip { width:18px; height:18px; border-radius:50%; border:2px solid #555; background:transparent; cursor:pointer; padding:0; }
+  .pip.armor.on { background:#3ad17a; border-color:#3ad17a; }
+  .pip.struct { border-radius:3px; }
+  .pip.struct.on { background:#ff8c00; border-color:#ff8c00; }
+  .pip.off { background:#2a2a2a; border-color:#333; }
+
+  .heat-row { display:flex; align-items:center; gap:8px; margin-top:10px; }
+  .heat-row .lbl { width:52px; font-family:'Share Tech Mono'; font-size:0.66rem; color:#888; letter-spacing:0.06em; }
+  .heat-steps { display:flex; gap:5px; }
+  .hstep { width:34px; height:28px; border:1px solid #444; background:#0e0e0e; color:#888; cursor:pointer;
+           font-family:'Share Tech Mono'; font-size:0.85rem; border-radius:4px; }
+  .hstep.cur { background:#d32f2f; border-color:#ff4c4c; color:#fff; font-weight:700; }
+  .hstep.s.cur { background:#ffc107; color:#000; }
+  .effects { font-family:'Share Tech Mono'; font-size:0.72rem; margin-top:8px; min-height:1em; }
+  .effects.ok { color:#3ad17a; }
+  .effects.hot { color:#ffc107; }
+  .effects.down { color:#ff4c4c; font-weight:700; }
+
+  .abil { font-size:0.7rem; color:#777; font-family:'Share Tech Mono'; margin-top:6px; word-break:break-all; }
+  .abil-tap { cursor:pointer; }
+  .abil-tap:hover { color:#ffc107; }
+  .abil-defs { background:#0e0e0e; border:1px solid #262626; border-radius:5px; padding:8px 10px; margin-top:6px; }
+  .abil-defs div { font-size:0.7rem; color:#999; line-height:1.5; padding:2px 0; }
+  .abil-defs b { color:#ffc107; font-family:'Share Tech Mono'; }
+  .card-foot { display:flex; justify-content:flex-end; margin-top:8px; }
+  .mini { background:none; border:1px solid #333; color:#8b8b8b; font-size:0.68rem; padding:3px 9px; border-radius:4px; cursor:pointer; }
+  .mini:hover { color:#ff4c4c; border-color:#ff4c4c; }
+
+  .empty { text-align:center; padding:70px 20px; color:#888; }
+  .empty h2 { color:#ff8c00; }
+  .notice { background:#161616; border:1px solid #333; border-radius:6px; padding:10px 14px;
+            font-size:0.8rem; color:#999; margin-bottom:14px; }
+
+  /* mode toggle */
+  .mode-toggle { display:flex; border:1px solid #333; border-radius:6px; overflow:hidden; }
+  .mode-toggle button { background:#161616; color:#888; border:none; padding:9px 16px;
+                        font-family:'Rajdhani'; font-weight:700; font-size:0.85rem; cursor:pointer; letter-spacing:0.04em; }
+  .mode-toggle button.on { background:#d32f2f; color:#fff; }
+
+  /* classic mode */
+  .heatbox { display:flex; align-items:center; gap:12px; margin:8px 0; }
+  .heatnum { font-family:'Share Tech Mono'; font-size:2rem; min-width:64px; text-align:center;
+             padding:4px 8px; border-radius:6px; background:#0e0e0e; border:1px solid #333; }
+  .heatnum.h0 { color:#3ad17a; } .heatnum.h1 { color:#ffc107; } .heatnum.h2 { color:#ff8c00; } .heatnum.h3 { color:#ff4c4c; }
+  .step { width:30px; height:30px; background:#161616; border:1px solid #444; color:#ccc;
+          border-radius:4px; cursor:pointer; font-size:1rem; font-family:'Share Tech Mono'; }
+  .step:hover { border-color:#ff8c00; }
+  .weap { display:flex; align-items:center; gap:8px; padding:4px 0; border-bottom:1px solid #1c1c1c; font-size:0.84rem; }
+  .weap .wname { flex:1; color:#ccc; }
+  .weap .wheat { width:44px; background:#0e0e0e; border:1px solid #333; color:#ff8c00; font-family:'Share Tech Mono';
+                 text-align:center; border-radius:4px; padding:3px 2px; }
+  .weap .wheat.unknown { border-color:#ffc107; }
+  .weap .wammo { width:52px; background:#0e0e0e; border:1px solid #2a4a2a; color:#3ad17a; font-family:'Share Tech Mono';
+                 text-align:center; border-radius:4px; padding:3px 2px; font-size:0.78rem; }
+  .weap .wammo::placeholder { color:#8b8b8b; font-size:0.62rem; }
+  .weap .wammo.empty { border-color:#ff4c4c; color:#ff4c4c; background:rgba(255,76,76,0.08); }
+
+  /* GATOR */
+  .arm-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; margin-top:6px; }
+  .arm-loc { border:1px solid #262626; border-radius:5px; padding:5px 6px; font-family:'Share Tech Mono',monospace; font-size:0.74rem; color:#bbb; background:#121212; }
+  .arm-loc b { color:#ff8c00; font-family:'Rajdhani',sans-serif; font-size:0.8rem; letter-spacing:.05em; }
+  .arm-loc.hurt { border-color:#7a5a00; }
+  .arm-loc.open { border-color:#8a1b12; background:#1a0f0e; }
+  .arm-loc.gone { opacity:.45; text-decoration:line-through; }
+  .arm-loc input { width:42px; background:#0a0a0a; border:1px solid #333; color:#eee; font:inherit; padding:2px 4px; }
+  .arm-loc.pick { cursor:pointer; }
+  .arm-loc.sel { outline:2px solid #ffc107; }
+  .arm-msg { font-size:0.74rem; color:#e0b060; margin-top:6px; line-height:1.4; }
+  .crit-row { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-top:6px; font-size:0.72rem; color:#8b8b8b; letter-spacing:.06em; }
+  .crit-row .chip { padding:3px 8px; }
+  .gator { margin:8px 0 2px; border:1px solid #262626; border-radius:6px; background:#0e0e0e; }
+  .gator-head { width:100%; background:none; border:none; color:#888; text-align:left; padding:8px 12px;
+                cursor:pointer; font-family:'Share Tech Mono'; font-size:0.7rem; letter-spacing:0.1em; }
+  .gator-head:hover { color:#ffc107; }
+  .tn-mini { color:#ff8c00; font-weight:700; float:right; }
+  .gator-body { padding:4px 12px 12px; border-top:1px solid #1c1c1c; }
+  .grow { display:flex; align-items:center; gap:8px; margin:7px 0; flex-wrap:wrap; }
+  .glbl { width:14px; color:#ff8c00; font-family:'Share Tech Mono'; font-weight:700; font-size:0.85rem; }
+  .gauto { font-family:'Share Tech Mono'; color:#3ad17a; min-width:26px; }
+  .ghint { color:#8b8b8b; font-size:0.68rem; }
+  .gbtns { display:flex; gap:4px; flex-wrap:wrap; }
+  .gbtns button { background:#141414; border:1px solid #333; color:#888; padding:4px 8px; border-radius:4px;
+                  cursor:pointer; font-family:'Share Tech Mono'; font-size:0.68rem; }
+  .gbtns button.on { background:#1976d2; border-color:#00b0ff; color:#fff; }
+  .tn-line { display:flex; align-items:baseline; gap:12px; margin-top:10px; padding-top:8px; border-top:1px solid #1c1c1c; flex-wrap:wrap; }
+  .tn-big { font-family:'Share Tech Mono'; font-size:1.8rem; color:#ffc107; font-weight:700; }
+  .tn-big.impossible { color:#ff4c4c; font-size:1.1rem; }
+  .tn-sub { font-family:'Share Tech Mono'; font-size:0.72rem; color:#888; }
+  .weap .fired { font-family:'Share Tech Mono'; color:#ccc; min-width:34px; text-align:center; }
+  .movesel { display:flex; gap:5px; margin:8px 0; flex-wrap:wrap; align-items:center; }
+  .movesel .extra-group { display:inline-flex; align-items:center; gap:5px; white-space:nowrap; }
+  .movesel button { background:#0e0e0e; border:1px solid #444; color:#888; padding:5px 12px;
+                    border-radius:4px; cursor:pointer; font-family:'Share Tech Mono'; font-size:0.75rem; }
+  .movesel button.on { background:#1976d2; border-color:#00b0ff; color:#fff; }
+  .apply-btn { width:100%; background:#d32f2f; color:#fff; border:none; padding:10px; border-radius:5px;
+               font-family:'Rajdhani'; font-weight:700; letter-spacing:0.05em; cursor:pointer; margin-top:10px; }
+  .apply-btn:hover { background:#ff1744; }
+  .net { font-family:'Share Tech Mono'; font-size:0.78rem; color:#888; text-align:center; margin-top:6px; }
+  .pilot-row { display:flex; align-items:center; gap:8px; margin-top:8px; font-size:0.8rem; color:#888; }
+  .notes-in { width:100%; background:#0e0e0e; border:1px solid #2a2a2a; color:#aaa; border-radius:4px;
+              padding:6px 8px; font-size:0.78rem; margin-top:8px; font-family:'Rajdhani'; }
+  .equip-row { display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin:8px 0 2px; }
+  .equip-lbl { font-size:0.6rem; color:#8b8b8b; letter-spacing:0.14em; }
+  .chip { background:#0e0e0e; border:1px solid #333; color:#777; padding:4px 10px; border-radius:12px;
+          cursor:pointer; font-family:'Share Tech Mono'; font-size:0.66rem; letter-spacing:0.06em; }
+  .chip:hover { border-color:#ffc107; color:#ffc107; }
+  .chip.on { background:#ffc107; border-color:#ffc107; color:#000; font-weight:700; }
+</style>
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://battletechhq.com/game-tracker.html">
+    <meta property="og:title" content="Game Tracker — Alpha Strike &amp; Classic | BattleTech HQ">
+    <meta property="og:description" content="Free in-game tracker for BattleTech. Loads your saved force from the Lance Builder — Alpha Strike cards with tappable armor and heat, plus a Classic mode heat calculator with per-weapon heat and the full 0–30 scale.">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Game Tracker — Alpha Strike &amp; Classic | BattleTech HQ">
+    <meta name="twitter:description" content="Free in-game tracker for BattleTech. Loads your saved force from the Lance Builder — Alpha Strike cards with tappable armor and heat, plus a Classic mode heat calculator with per-weapon heat and the full 0–30 scale.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://battletechhq.com/game-tracker#app","name":"Game Tracker","url":"https://battletechhq.com/game-tracker","description":"Free BattleTech game tracker. Load your force from the Lance Builder: Alpha Strike cards with tappable armor and heat, plus a Classic heat calculator.","applicationCategory":"GameApplication","operatingSystem":"Any (runs in a web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://battletechhq.com/assets/images/og-default.jpg","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"}},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body data-wake-lock>
+<a class="skip-link" href="#main">Skip to main content</a>
+<style>
+  .bt-back { display:inline-block; margin:14px 0 0 0; color:#ff8c00;
+      text-decoration:underline; font-size:0.85rem; }
+</style>
+<header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools" aria-current="page">Tools</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<div class="gt-wrap">
+  <div class="gt-head">
+    <div>
+      <h1>⚔ GAME TRACKER</h1>
+      <div class="sub" id="mode-sub">ALPHA STRIKE MODE · tap armor/structure · heat and crits auto-apply</div>
+    </div>
+    <div style="display:flex; gap:8px; flex-wrap:wrap; align-items:center;">
+      <div class="mode-toggle">
+        <button id="mode-as" class="on" onclick="setMode('as')">ALPHA STRIKE</button>
+        <button id="mode-cl" onclick="setMode('classic')">CLASSIC</button>
+      </div>
+      <a class='gt-btn' href='/lance-builder'>← Lance Builder</a>
+      <a class='gt-btn' href='/opfor-command' title='Run the enemy force alongside this tracker'>🎯 OpFor Command</a>
+      <a class="gt-btn" href="/dice-roller" title="To-hit, hit locations, cluster hits and crits">🎲 Dice Roller</a>
+      <button class="gt-btn" id="cool-btn" onclick="newRound()" title="Units marked HELD FIRE drop to heat 0; shut-down units restart at 0">End Phase: Cool Down</button>
+      <button class="gt-btn" id="undo-btn" onclick="undoLast()" disabled
+              title="Nothing to undo yet">↩ Undo</button>
+      <button class="gt-btn danger" onclick="resetGame()">Reset Game</button>
+    </div>
+  </div>
+  <style>
+.imp-hide{display:none}
+.imp-b{font:600 12px/1 'Rajdhani',sans-serif;letter-spacing:.05em;text-transform:uppercase;
+  padding:9px 13px;border:1px solid currentColor;border-radius:4px;background:transparent;
+  color:inherit;opacity:.75;cursor:pointer}
+.imp-b:hover{opacity:1}
+.imp-ta{width:100%;box-sizing:border-box;font-family:ui-monospace,monospace;font-size:12px;
+  padding:8px;border:1px solid currentColor;border-radius:4px;background:transparent;color:inherit}
+.imp-note{font-size:12px;opacity:.75}
+.imp-ok{color:#2e7d32}.imp-warn{color:#b3261e}
+</style>
+<div id="mission-bar" class="imp-hide" style="margin:0 0 12px 0;padding:12px 14px;
+     border:1px solid #8a1b12;border-radius:6px;background:rgba(138,27,18,0.10)">
+  <div style="font-family:'Rajdhani',sans-serif;font-weight:700;letter-spacing:.05em;font-size:1.02rem"
+       id="mission-title">MISSION</div>
+  <div class="imp-note" id="mission-obj" style="margin-top:2px"></div>
+  <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">
+    <button id="btn-complete" class="imp-b"
+      style="border-color:#8a1b12;color:#e08a80;opacity:1">Mission complete</button>
+    <button id="btn-withdraw" class="imp-b">Withdraw</button>
+  </div>
+  <div class="imp-note" id="mission-hint" style="margin-top:8px"></div>
+</div>
+<div id="imp-bar" style="margin:0 0 12px 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+  <button id="imp-file-btn" class="imp-b">Import .mul or JSON</button>
+  <button id="imp-paste-btn" class="imp-b">Paste a force</button>
+  <input type="file" id="imp-file" accept=".mul,.json,application/xml,text/xml,application/json" style="display:none">
+  <span id="imp-status" class="imp-note"></span>
+</div>
+<div id="imp-paste-wrap" class="imp-hide" style="margin:0 0 12px 0">
+  <textarea id="imp-paste" rows="6" spellcheck="false" class="imp-ta"
+    placeholder="Paste a MegaMek .mul file, a JSON force, or one 'Mech per line:&#10;Atlas AS7-D&#10;Warhammer WHM-6R"></textarea>
+  <div style="margin-top:6px;display:flex;gap:8px">
+    <button id="imp-paste-go" class="imp-b">Load these units</button>
+    <button id="imp-paste-cancel" class="imp-b">Cancel</button>
+  </div>
+</div>
+<div id="app"></div>
+
+  <!-- support strip -->
+  <div class="support-strip">
+    <div class="support-copy">
+      <h4>Enjoying the Game Tracker?</h4>
+      <p>It's free and always will be. If it's kept your table moving, you can chuck a couple of bucks in the tip jar to help cover hosting. No pressure — the tools stay free either way.</p>
+    </div>
+    <a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">☕ Buy me a coffee</a>
+  </div>
+</div>
+
+<script>
+/* ============ GAME TRACKER v1 — Alpha Strike ============
+   Reads the force saved by the Lance Builder (localStorage: battletechForce).
+   Game state persists separately (battletechGameState) so refreshes are safe.
+   AS heat rules (AS:CE + v2.5 errata):
+     - scale 0..3 then S(hutdown at 4). Each heat level: +1 attack TN, -2" ground Move (jump unaffected)
+     - no weapon attack this turn -> heat drops to 0 (mark HELD FIRE, then "End Phase: Cool Down")
+     - shutdown unit restarts at heat 0
+======================================================== */
+
+// Escape user-controlled strings (names, notes, custom-mech fields) before
+// HTML interpolation. Share links can deliver attacker-crafted customs.
+function safeSave(key, value) {
+    try { localStorage.setItem(key, JSON.stringify(value)); return true; }
+    catch(e) { console.error('Could not save game state:', e); return false; }
+}
+function esc(v) {
+    return String(v ?? '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+}
+
+let force = [];
+let gs = [];   // per-unit state: {a,s,h,dead} (AS) + {ch, pilot, notes, fired, move, extra} (Classic)
+let mode = localStorage.getItem('battletechTrackerMode') || 'as';
+
+const BLANK = () => ({a:0,s:0,h:0,dead:false, ch:0, pilot:0, notes:'', fired:{}, move:'none', extra:0, pod:false, pwing:false, rhs:false, ammo:{}, ammoMax:{}, gator:{open:false,g:null,tmm:0,tjump:false,imm:false,range:'s',other:0}});
+
+
+/* ---------------- Force import ----------------
+   The tracker has only ever been fed by the Lance Builder through
+   localStorage. That is a closed door: a player who built their force in
+   MegaMek, MegaMekLab or anywhere else could not get it in here at all.
+   .mul is the interchange format those tools share, so accepting it (plus a
+   plain paste) opens the tracker to any force from any source.
+   Units arrive without card stats; hydrateMissing() looks those up from
+   mechs.json by name exactly as it already does for older saved forces. */
+function isMulXML(text){
+  return /^\s*(<\?xml|<!--|<unit\b|<record\b|<entities\b)/i.test(text)
+      && /<entity\b/i.test(text);
+}
+function mulToUnits(text){
+  let doc;
+  try{ doc = new DOMParser().parseFromString(text,'application/xml'); }
+  catch(_){ return {units:[],err:'That file could not be read as XML.'}; }
+  if(doc.getElementsByTagName('parsererror').length)
+    return {units:[],err:'That .mul file is malformed XML.'};
+  const ents = Array.from(doc.getElementsByTagName('entity'));
+  if(!ents.length) return {units:[],err:'No entity elements found in that .mul file.'};
+  const units=[], skipped=[];
+  for(const en of ents){
+    const type=(en.getAttribute('type')||'').trim();
+    if(type && !/^(mek|mech|biped|quad|tripod|lam)/i.test(type)){
+      skipped.push((en.getAttribute('chassis')||'unnamed')+' ('+type+')');
+      continue;
+    }
+    const chassis=(en.getAttribute('chassis')||'').trim();
+    const model=(en.getAttribute('model')||'').trim();
+    if(!chassis && !model) continue;
+    const p=en.getElementsByTagName('pilot')[0];
+    let pilotName='', gunnery=4, piloting=5;
+    if(p){
+      const nm=(p.getAttribute('name')||'').trim();
+      const nick=(p.getAttribute('nick')||'').trim();
+      pilotName = nick ? (nm ? nm+' "'+nick+'"' : '"'+nick+'"') : nm;
+      const g=parseInt(p.getAttribute('gunnery'),10);
+      const q=parseInt(p.getAttribute('piloting'),10);
+      if(Number.isFinite(g)) gunnery=g;
+      if(Number.isFinite(q)) piloting=q;
+    }
+    units.push({ name:(chassis+' '+model).trim(), chassis:chassis||model,
+                 pilotName:pilotName, gunnery:gunnery, piloting:piloting });
+  }
+  return {units,skipped};
+}
+/* One 'Mech per line, the way people paste a list into chat or a forum post. */
+function linesToUnits(text){
+  return text.split(/\r?\n/).map(l=>l.trim())
+    .filter(l=>l && !/^[#/]/.test(l))
+    .map(l=>{
+      const m=/^(.*?)[,;|\t]/.exec(l);
+      const name=(m?m[1]:l).trim();
+      if(!name) return null;
+      return { name, chassis:name.split(/\s+/).slice(0,-1).join(' ')||name,
+               pilotName:'', gunnery:4, piloting:5 };
+    }).filter(Boolean);
+}
+function importForceText(text, label){
+  const st=document.getElementById('imp-status');
+  const say=(cls,msg)=>{ if(st){ st.className=cls; st.textContent=msg; } };
+  text=(text||'').trim();
+  if(!text){ say('imp-warn','Nothing to import yet.'); return; }
+  let units=[], skipped=[];
+  if(isMulXML(text)){
+    const r=mulToUnits(text);
+    if(!r.units.length){ say('imp-warn', r.err||'No BattleMechs found in that .mul file.'); return; }
+    units=r.units; skipped=r.skipped||[];
+  } else {
+    try{
+      const j=JSON.parse(text);
+      const arr=Array.isArray(j)?j:(j.units||j.force||j.lance||j.mechs);
+      if(Array.isArray(arr)) units=arr.map(u=>({
+        name:u.name||((u.chassis||'')+' '+(u.variant||u.model||'')).trim(),
+        chassis:u.chassis||u.name||'', pilotName:u.pilotName||u.pilot||'',
+        gunnery:u.gunnery??4, piloting:u.piloting??5 })).filter(u=>u.name);
+    }catch(_){}
+    if(!units.length) units=linesToUnits(text);
+  }
+  if(!units.length){ say('imp-warn','Could not read that. Try a .mul file, JSON, or one unit per line.'); return; }
+  /* Replaces the roster rather than appending: importing a force is starting a
+     new game, and silently merging with a half-played one loses the state. */
+  force=[{ name:'Imported force', type:'Lance', units }];
+  safeSave('battletechForce', force);
+  localStorage.removeItem('battletechGameState');
+  localStorage.removeItem('battletechGameStateFp');
+  loadState();
+  say('imp-ok','Loaded '+units.length+" 'Mech"+(units.length===1?'':'s')+' from '+label
+      + (skipped.length ? '. Skipped '+skipped.length+' non-\u2019Mech unit'
+         +(skipped.length===1?'':'s')+': '+skipped.slice(0,4).join(', ')
+         +(skipped.length>4?'\u2026':'') : '') + '.');
+  const w=document.getElementById('imp-paste-wrap'); if(w) w.classList.add('imp-hide');
+  const b=document.getElementById('imp-paste'); if(b) b.value='';
+  hydrateMissing().then(render).catch(()=>render());
+}
+/* ---------------- Campaign hand-back ----------------
+   The Campaign Tracker sends a lance here with a mission attached. When the
+   mission ends we write the surviving state back for the campaign to pick up:
+   armour and structure taken per unit, and who died.
+
+   Mission complete and Withdraw are deliberately BOTH available. Gating the
+   end of a mission on completing the objective sounds tidy but traps a player
+   who is getting mauled and wants to pull out, and choosing to withdraw with a
+   damaged lance rather than push on is exactly the decision a campaign should
+   be asking for. */
+let MISSION = null;
+function loadMission(){
+    try { MISSION = JSON.parse(localStorage.getItem('battletechMission') || 'null'); }
+    catch(e) { MISSION = null; }
+    const bar = document.getElementById('mission-bar');
+    if (!bar || !MISSION) return;
+    bar.classList.remove('imp-hide');
+    document.getElementById('mission-title').textContent =
+        ('MISSION ' + MISSION.mission + ': ' + MISSION.type).toUpperCase();
+    document.getElementById('mission-obj').textContent =
+        MISSION.campaign + ' \u00b7 objective: ' + MISSION.objective +
+        (MISSION.target ? ' \u00b7 ' + MISSION.target : '');
+    document.getElementById('mission-hint').textContent =
+        'Ending the mission sends damage and losses back to the campaign.';
+}
+function endMission(outcome){
+    if (!MISSION) return;
+    const units = [];
+    let i = 0;
+    force.forEach(L => L.units.forEach(u => {
+        const st = gs[i] || {};
+        units.push({ campaignUid: u.campaignUid || null, name: u.name,
+                     a: st.a|0, s: st.s|0, dead: !!st.dead });
+        i++;
+    }));
+    const lost = units.filter(u => u.dead).length;
+    const word = outcome === 'won' ? 'complete' : 'a withdrawal';
+    if (!confirm('End the mission as ' + word + '?' +
+        (lost ? ' ' + lost + ' unit' + (lost===1?'':'s') + ' destroyed.' : '') +
+        '\n\nDamage and losses go back to the campaign.')) return;
+    try {
+        localStorage.setItem('battletechMissionResult', JSON.stringify({
+            mission: MISSION.mission, outcome, units }));
+        localStorage.removeItem('battletechMission');
+        localStorage.removeItem('battletechGameState');
+        localStorage.removeItem('battletechGameStateFp');
+        location.href = 'campaign.html';
+    } catch(e) { alert('Could not write the result back.'); }
+}
+function wireMission(){
+    const c = document.getElementById('btn-complete');
+    const w = document.getElementById('btn-withdraw');
+    if (c) c.onclick = () => endMission('won');
+    if (w) w.onclick = () => endMission('withdrew');
+}
+
+function wireImport(){
+  const fi=document.getElementById('imp-file');
+  if(fi) fi.onchange=ev=>{
+    const f=ev.target.files[0]; if(!f) return;
+    const rd=new FileReader();
+    rd.onload=()=>{ importForceText(String(rd.result||''), f.name); ev.target.value=''; };
+    rd.readAsText(f);
+  };
+  const bf=document.getElementById('imp-file-btn');
+  if(bf) bf.onclick=()=>fi&&fi.click();
+  const bp=document.getElementById('imp-paste-btn');
+  if(bp) bp.onclick=()=>{
+    const w=document.getElementById('imp-paste-wrap');
+    w.classList.toggle('imp-hide');
+    if(!w.classList.contains('imp-hide')) document.getElementById('imp-paste').focus();
+  };
+  const go=document.getElementById('imp-paste-go');
+  if(go) go.onclick=()=>importForceText(document.getElementById('imp-paste').value,'a pasted force');
+  const cx=document.getElementById('imp-paste-cancel');
+  if(cx) cx.onclick=()=>{
+    document.getElementById('imp-paste-wrap').classList.add('imp-hide');
+    document.getElementById('imp-paste').value='';
+  };
+}
+
+function loadForce() {
+    try { force = JSON.parse(localStorage.getItem('battletechForce') || '[]'); }
+    catch(e) { force = []; }
+}
+function unitKeyCount() { return force.reduce((n,L)=>n+L.units.length, 0); }
+function forceFingerprint() {
+    return force.map(L => L.units.map(u => u.id || u.name).join(',')).join('|');
+}
+function loadState() {
+    try { gs = JSON.parse(localStorage.getItem('battletechGameState') || '[]'); } catch(e) { gs = []; }
+    const n = unitKeyCount();
+    const fp = forceFingerprint();
+    const savedFp = localStorage.getItem('battletechGameStateFp');
+    // Reset if the roster changed shape OR composition — length alone can match
+    // while every unit's state belongs to a different 'Mech (edited force).
+    if (gs.length !== n || (savedFp !== null && savedFp !== fp)) {
+        gs = Array.from({length:n}, BLANK);
+        /* A campaign unit that limped out of the last mission limps into this
+           one, so seed the tracker with the damage it is already carrying. */
+        let k = 0;
+        force.forEach(L => L.units.forEach(u => {
+            if (u.startDamage) { gs[k].a = u.startDamage.a|0; gs[k].s = u.startDamage.s|0; }
+            k++;
+        }));
+    }
+    gs = gs.map(st => Object.assign(BLANK(), st));   // migrate older saves missing newer fields
+    localStorage.setItem('battletechGameStateFp', fp);
+    /* Baseline for undo: without this the first change after opening the page
+       would have nothing to step back to. A fresh import starts a new game,
+       so the history from the previous one is dropped. */
+    undoStack = [];
+    lastSnapshot = snapshotNow();
+    updateUndoButton();
+}
+/* ---------------- Undo ----------------
+   Every mutation here ends in saveState(), and one of them is Reset Game,
+   which sits next to the end-phase button and wipes the board. There was no
+   way back from a mistap: the tracker saved eagerly and kept no history.
+
+   saveState() sees the state *after* the change, so the snapshot taken at the
+   previous save is the one worth keeping. */
+const UNDO_LIMIT = 40;
+let undoStack = [];
+let lastSnapshot = null;
+
+function snapshotNow() { return JSON.stringify(gs); }
+
+function updateUndoButton() {
+    const b = document.getElementById('undo-btn');
+    if (!b) return;
+    b.disabled = undoStack.length === 0;
+    b.title = undoStack.length
+        ? 'Undo the last change (' + undoStack.length + ' step'
+          + (undoStack.length === 1 ? '' : 's') + ' available)'
+        : 'Nothing to undo yet';
+}
+
+function saveState() {
+    const now = snapshotNow();
+    if (lastSnapshot !== null && lastSnapshot !== now) {
+        undoStack.push(lastSnapshot);
+        if (undoStack.length > UNDO_LIMIT) undoStack.shift();
+    }
+    lastSnapshot = now;
+    updateUndoButton();
+    safeSave('battletechGameState', gs);
+}
+
+function undoLast() {
+    if (!undoStack.length) return;
+    const prev = undoStack.pop();
+    try { gs = JSON.parse(prev); }
+    catch (e) { console.error('Could not undo:', e); return; }
+    // Restore without recording the undo itself as a new step.
+    lastSnapshot = prev;
+    updateUndoButton();
+    safeSave('battletechGameState', gs);
+    render();
+}
+
+document.addEventListener('keydown', e => {
+    const k = (e.key || '').toLowerCase();
+    if (k !== 'z' || !(e.ctrlKey || e.metaKey) || e.shiftKey) return;
+    // never steal undo from a field someone is typing in
+    const t = e.target;
+    if (t && /^(input|textarea|select)$/i.test(t.tagName)) return;
+    e.preventDefault();
+    undoLast();
+});
+
+/* Motive type sits in the vehicle's Alpha Strike move string as a suffix:
+   8"t tracked, 12"h hover, 16"w wheeled, 24"v VTOL, g WiGE, n naval,
+   s submarine. It decides which Motive Hit results apply, so it is read out
+   rather than left buried in the string. */
+const MOTIVE = { t:'Tracked', h:'Hover', w:'Wheeled', v:'VTOL',
+                 g:'WiGE', n:'Naval', s:'Submarine' };
+function motiveOf(bfMove) {
+    const m = /([a-z])\s*$/.exec(String(bfMove || ''));
+    return m ? (MOTIVE[m[1]] || '') : '';
+}
+
+/* Older saved forces lack card stats. Look them up by name from mechs.json,
+   and from vehicles.json for combat vehicles, which are keyed on the MUL's own
+   full name rather than chassis plus variant. */
+async function hydrateMissing() {
+    const missing = force.some(L => L.units.some(u => !u.bf && !u.custom));
+    if (!missing) return;
+    const lookup = {};
+    try {
+        const res = await fetch('mechs.json');
+        const db = await res.json();
+        db.forEach(m => m.variants.forEach(v => {
+            lookup[`${m.chassis} ${v.name}`] = { v, vehicle:false };
+        }));
+    } catch(e) { /* offline; cards render without stats */ }
+    try {
+        const res = await fetch('vehicles.json');
+        const db = await res.json();
+        db.forEach(m => m.variants.forEach(v => {
+            const key = v.full_name || `${m.chassis} ${v.name}`;
+            lookup[key] = { v, vehicle:true, tons:v.tons || m.tons };
+            // also key without the bracketed variant, for looser matches
+            if (v.name === 'Standard') lookup[m.chassis] = { v, vehicle:true, tons:v.tons || m.tons };
+        }));
+    } catch(e) { /* vehicles.json is optional */ }
+
+    force.forEach(L => L.units.forEach(u => {
+        if (u.bf) return;
+        const hit = lookup[u.name];
+        if (!hit) return;
+        const v = hit.v;
+        u.bf = { armor:v.bf_armor, structure:v.bf_structure, damage:v.bf_damage,
+                 overheat:v.bf_overheat, abilities:v.bf_abilities };
+        u.movement = u.movement || v.movement || v.bf_move || '';
+        if (hit.vehicle) {
+            u.isVehicle = true;
+            u.bfMove = v.bf_move || '';
+            u.motive = motiveOf(v.bf_move);
+            u.tons = u.tons || hit.tons;
+        }
+    }));
+}
+
+/* Vehicles have no heat track. Most carry no heat sinks at all, so showing a
+   heat scale on a tank is not a cosmetic issue, it invites a player to apply
+   penalties that do not exist. */
+function hasHeat(u) { return !u.isVehicle; }
+/* Alpha Strike skill PV adjustment (AS: Commander's Edition), same function as
+   the Lance Builder and Campaign tracker. Units carry base PV plus gunnery,
+   which stands in for the single Alpha Strike Skill. */
+function asSkillPV(pv, skill) {
+    pv = pv | 0; skill = skill == null ? 4 : skill;
+    if (skill < 4) return pv + (4 - skill) * Math.max(1, Math.floor((pv + 2) / 5));
+    if (skill > 4) return Math.max(1, pv - (skill - 4) * Math.max(1, Math.floor((pv + 5) / 10)));
+    return pv;
+}
+
+/* Motive Hit results, Alpha Strike. Vehicles take these where a 'Mech would
+   take a critical, and they degrade movement rather than systems. */
+const MOTIVE_STEPS = [
+    { n:0, label:'Undamaged',      eff:'Full movement.' },
+    { n:1, label:'Motive hit',     eff:'Move reduced by 2". Cannot use special moves.' },
+    { n:2, label:'Motive hit x2',  eff:'Move reduced by 4".' },
+    { n:3, label:'Immobilised',    eff:'Move 0". Attacks against it gain +2 to hit and it has no TMM.' }
+];
+function motiveEffect(st) {
+    const n = Math.min(3, st.motive || 0);
+    return MOTIVE_STEPS[n];
+}
+
+/* AS Move. Vehicles arrive with the Alpha Strike figure already in inches
+   (e.g. 8"t), so use it directly rather than deriving it from a Classic
+   Walk/Run string they do not have. */
+function asMove(u) {
+    if (u.isVehicle && u.bfMove) {
+        const g = /(\d+)\s*"/.exec(u.bfMove);
+        return { ground: g ? parseInt(g[1]) : null, jump: 0 };
+    }
+    const m = /Walk (\d+)/.exec(u.movement || '');
+    const j = /Jump (\d+)/.exec(u.movement || '');
+    return { ground: m ? parseInt(m[1]) * 2 : null, jump: j ? parseInt(j[1]) * 2 : 0 };
+}
+
+function heatEffects(u, st) {
+    if (st.h >= 4) return { cls:'down', txt:'SHUT DOWN — restarts next End Phase at heat 0. Attacks vs this unit: −4 TN, no TMM.' };
+    if (st.h === 0) return { cls:'ok', txt:'Running cool — no penalties.' };
+    const mv = asMove(u);
+    const g = mv.ground != null ? Math.max(0, mv.ground - st.h * 2) : null;
+    return { cls:'hot', txt:`+${st.h} to attack TN · Move ${g != null ? g + '"' : '−' + st.h*2 + '"'}${mv.jump ? ' / ' + mv.jump + '"j (jump unaffected)' : ''}` };
+}
+
+function setMotive(i, n) {
+    const st = gs[i]; if (!st) return;
+    st.motive = (st.motive === n) ? 0 : n;   // tap the current step to clear it
+    saveState(); render();
+}
+
+function setMode(m) {
+    mode = m;
+    localStorage.setItem('battletechTrackerMode', m);
+    document.getElementById('mode-as').classList.toggle('on', m === 'as');
+    document.getElementById('mode-cl').classList.toggle('on', m === 'classic');
+    document.getElementById('cool-btn').style.display = m === 'as' ? '' : 'none';
+    document.getElementById('mode-sub').textContent = m === 'as'
+        ? 'ALPHA STRIKE MODE · tap armor/structure · heat and crits auto-apply'
+        : 'CLASSIC MODE · tick fired weapons + movement · track armour by location, Apply End Phase computes net heat';
+    render();
+}
+
+function render() {
+    const app = document.getElementById('app');
+    if (!force.length) {
+        app.innerHTML = `<div class="empty"><h2>No force loaded</h2>
+            <p>Build a lance in the Lance Builder and hit <b style="color:#ff8c00;">Add This Lance to Force</b> — it'll show up here automatically.</p>
+            <a class="gt-btn" href="lance-builder.html">Open the Lance Builder →</a></div>`;
+        return;
+    }
+    if (mode === 'classic') { renderClassic(); return; }
+    renderAS();
+}
+
+function renderAS() {
+    const app = document.getElementById('app');
+    let gi = 0, html = '';
+    force.forEach(L => {
+        html += `<div class="gt-lance-title">${esc(L.name)} <span style="color:#8b8b8b;">· ${esc(L.type)}</span></div><div class="gt-grid">`;
+        L.units.forEach(u => {
+            const i = gi++;
+            const st = gs[i];
+            const bf = u.bf || {};
+            const mv = asMove(u);
+            const dmg = bf.damage || {};
+            const dead = st.dead || (bf.structure && st.s >= bf.structure);
+            if (dead && !st.dead) { st.dead = true; }
+            const fx = heatEffects(u, st);
+            const cr = st.crit || {};
+            const wHit = u.isVehicle ? 0 : (cr.wpn || 0);
+            const dv = v => (v == null ? '—' : /^\d+$/.test(String(v)) ? Math.max(0, +v - wHit) + (wHit && +v ? '<small style="color:#e0b060">*</small>' : '') : esc(v));
+            const mvG = mv.ground != null ? critMove(Math.max(0, mv.ground - (u.isVehicle ? (st.motive||0)*2 : 0)), u.isVehicle ? 0 : (cr.mp||0)) : null;
+            const mvJ = mv.jump ? critMove(mv.jump, u.isVehicle ? 0 : (cr.mp||0)) : 0;
+            const critTxt = u.isVehicle ? [] : [
+                cr.eng ? (cr.eng >= 2 ? 'ENGINE DESTROYED' : 'Engine hit: +1 heat whenever it attacks') : '',
+                cr.fc ? `Fire control: +${cr.fc*2} to attack TN` : '',
+                cr.mp ? `MP hit${cr.mp>1?' x'+cr.mp:''}: Move halved` : '',
+                cr.wpn ? `Weapon hit${cr.wpn>1?' x'+cr.wpn:''}: −${cr.wpn} damage` : ''
+            ].filter(Boolean);
+            const pip = (type, total, lost, idx) =>
+                `<button class="pip ${type} ${idx < (total-lost) ? 'on' : 'off'}" onclick="tapPip(${i},'${type==='armor'?'a':'s'}',${idx},${total})" title="${type} ${idx+1}"></button>`;
+            html += `<div class="card ${st.dead?'dead':''} ${st.h>=4?'shut':''}">
+                <h3>${esc(u.name)}</h3>
+                <div class="meta">MV <b>${mvG!=null? mvG+'"' : '?'}${mv.jump? '/'+mvJ+'"j':''}</b>${u.isVehicle ? ` \u00b7 <b>${esc(u.motive||'Vehicle')}</b>` : ` \u00b7 OV <b>${bf.overheat ?? '\u2014'}</b>`} \u00b7 ${u.tons}t · PV <b>${u.pv != null ? asSkillPV(u.pv, u.gunnery) : '—'}</b> <span style="color:#8b8b8b;">(Skill ${u.gunnery ?? 4})</span></div>
+                <div style="font-size:0.62rem; color:#8b8b8b; letter-spacing:0.14em; text-transform:uppercase; margin-top:2px;">Damage dealt at range</div>
+                <div class="dmg-table">
+                    <div class="dmg-cell"><div class="v">${dv(dmg.short)}</div><div class="l">SHORT 0–6"</div></div>
+                    <div class="dmg-cell"><div class="v">${dv(dmg.medium)}</div><div class="l">MED ≤24"</div></div>
+                    <div class="dmg-cell"><div class="v">${dv(dmg.long)}</div><div class="l">LONG ≤42"</div></div>
+                    <div class="dmg-cell"><div class="v">${dv(dmg.extreme)}</div><div class="l">EXTR ≤60"</div></div>
+                </div>
+                <div class="pip-row"><span class="lbl">ARMOR</span><span class="pips">${bf.armor ? Array.from({length:bf.armor},(_,x)=>pip('armor',bf.armor,st.a,x)).join('') : '<span style="color:#8b8b8b;font-size:0.75rem;">no card data</span>'}</span></div>
+                <div class="pip-row"><span class="lbl">STRUCT</span><span class="pips">${bf.structure ? Array.from({length:bf.structure},(_,x)=>pip('struct',bf.structure,st.s,x)).join('') : ''}</span></div>
+                ${hasHeat(u) ? `
+                <div class="heat-row"><span class="lbl">HEAT</span><span class="heat-steps">
+                    ${[0,1,2,3].map(h=>`<button class="hstep ${st.h===h?'cur':''}" onclick="setHeat(${i},${h})">${h}</button>`).join('')}
+                    <button class="hstep s ${st.h>=4?'cur':''}" onclick="setHeat(${i},4)">S</button>
+                </span></div>
+                <div class="effects ${fx.cls}">${fx.txt}</div>
+                <div style="margin-top:6px"><button class="chip ${st.held?'on':''}" onclick="toggleHeld(${i})" title="Made no weapon attack this turn: heat drops to 0 at End Phase">HELD FIRE${st.held?' ✓':''}</button></div>
+                <div class="crit-row">CRITS
+                    ${[['eng','ENGINE'],['fc','FIRE CTRL'],['mp','MP'],['wpn','WEAPON']].map(([k,l]) => `<button class="chip ${cr[k]?'on':''}" onclick="critStep(${i},'${k}')" title="Tap to add a hit; tap past the maximum to clear">${l}${cr[k]?' '+cr[k]:''}</button>`).join('')}
+                </div>
+                ${critTxt.length ? `<div class="effects ${cr.eng>=2?'down':'hot'}">${critTxt.join(' · ')}</div>` : ''}` : `
+                <div class="heat-row"><span class="lbl">MOTIVE</span><span class="heat-steps">
+                    ${[0,1,2,3].map(h=>`<button class="hstep ${(st.motive||0)===h?'cur':''}" onclick="setMotive(${i},${h})">${h===3?'IM':h}</button>`).join('')}
+                </span></div>
+                <div class="effects ${(st.motive||0)>=3?'down':((st.motive||0)?'hot':'ok')}">${esc(motiveEffect(st).label)} \u00b7 ${esc(motiveEffect(st).eff)}</div>`}
+                ${bf.abilities ? `<div class="abil abil-tap" onclick="toggleAbil(${i})" title="Tap to expand ability definitions">${esc(bf.abilities)} <span style="color:#8b8b8b;">${st.abilOpen?'▾':'ⓘ'}</span></div>
+                ${st.abilOpen ? `<div class="abil-defs">${expandAbilities(bf.abilities).map(a=>`<div><b>${esc(a.tok)}</b> · ${esc(a.def.replace(/^[^—]+—\s*/,''))}</div>`).join('')}</div>` : ''}` : ''}
+                <div class="card-foot"><button class="mini" onclick="toggleDead(${i})">${st.dead?'revive':'mark destroyed'}</button></div>
+            </div>`;
+        });
+        html += `</div>`;
+    });
+    app.innerHTML = html;
+}
+
+/* fill-to behavior: tapping an intact pip damages it and everything right of it;
+   tapping a damaged pip heals it and everything left of it */
+function tapPip(i, field, idx, total) {
+    const st = gs[i];
+    const intactBefore = total - st[field];
+    const lost = (idx < intactBefore) ? (total - idx) : (total - idx - 1);
+    st[field] = Math.min(total, Math.max(0, lost));
+    if (field === 's') st.dead = st.s >= total;
+    saveState(); render();
+}
+function setHeat(i, h) { gs[i].h = h; saveState(); render(); }
+function toggleDead(i) { gs[i].dead = !gs[i].dead; saveState(); render(); }
+function toggleHeld(i) { gs[i].held = !gs[i].held; saveState(); render(); }
+function newRound() {
+    const held = gs.filter(st => st.held && !st.dead && st.h > 0 && st.h < 4).length;
+    const down = gs.filter(st => !st.dead && st.h >= 4).length;
+    if (!confirm("End Phase:\n• " + held + " unit" + (held===1?'':'s') + " marked HELD FIRE drop to heat 0\n• " + down + " shut-down unit" + (down===1?'':'s') + " restart at heat 0\n\nUnits that attacked keep their heat. HELD FIRE marks clear for the next turn.")) return;
+    gs.forEach(st => { if (st.h >= 4 || st.held) st.h = 0; st.held = false; });
+    saveState(); render();
+}
+function resetGame() {
+    if (!confirm("Reset all damage and heat for a new game? (Ammo refills to your set amounts; Partial Wing stays.)")) return;
+    gs = gs.map(old => {
+        const b = BLANK();
+        b.pwing = old.pwing;                                  // physical equipment persists
+        if (old.arm && old.arm.max) b.arm = { max: old.arm.max, a:{}, s:{}, open: old.arm.open, edit:false, loc:'CT', amt:5, msg:'' };
+        b.ammoMax = old.ammoMax || {};
+        b.ammo = JSON.parse(JSON.stringify(b.ammoMax));       // refill to set maximums
+        return b;
+    });
+    saveState(); render();
+}
+
+/* ============ CLASSIC MODE — TW heat scale ============
+   Weapon heat defaults (Total Warfare values). Every value is editable
+   on the card; unknown weapons show 0 with an amber field to fill in. */
+const WEAPON_HEAT = {
+  "small laser":1,"medium laser":3,"large laser":8,
+  "er small laser":2,"er medium laser":5,"er large laser":12,
+  "small pulse laser":2,"medium pulse laser":4,"large pulse laser":10,
+  "micro pulse laser":1,"er micro laser":1,
+  "small x-pulse laser":3,"medium x-pulse laser":6,"large x-pulse laser":14,
+  "small vsp laser":3,"medium vsp laser":7,"large vsp laser":10,
+  "heavy small laser":3,"heavy medium laser":7,"heavy large laser":18,
+  "improved heavy small laser":3,"improved heavy medium laser":7,"improved heavy large laser":18,
+  "ppc":10,"er ppc":15,"heavy ppc":15,"light ppc":5,"snub-nose ppc":10,
+  "ac/2":1,"ac/5":1,"ac/10":3,"ac/20":7,
+  "ultra ac/2":1,"ultra ac/5":1,"ultra ac/10":4,"ultra ac/20":8,
+  "lb 2-x ac":1,"lb 5-x ac":1,"lb 10-x ac":2,"lb 20-x ac":6,
+  "rotary ac/2":1,"rotary ac/5":1,
+  "light ac/2":1,"light ac/5":1,
+  "gauss rifle":1,"light gauss rifle":1,"heavy gauss rifle":2,"ap gauss rifle":1,
+  "hag/20":4,"hag/30":6,"hag/40":8,
+  "lrm 5":2,"lrm 10":4,"lrm 15":5,"lrm 20":6,
+  "srm 2":2,"srm 4":3,"srm 6":4,
+  "streak srm 2":2,"streak srm 4":3,"streak srm 6":4,
+  "mml 3":2,"mml 5":3,"mml 7":4,"mml 9":5,
+  "mrm 10":4,"mrm 20":6,"mrm 30":10,"mrm 40":12,
+  "atm 3":2,"atm 6":4,"atm 9":6,"atm 12":8,
+  "machine gun":0,"light machine gun":0,"heavy machine gun":0,
+  "flamer":3,"er flamer":4,"plasma rifle":10,"plasma cannon":7,
+  "anti-missile system":1,"laser ams":5,
+  "narc":0,"inarc":0,"tag":0,"light tag":0,
+  "c3 computer (master)":0,"c3 computer (slave)":0,"c3 boosted (master)":0,"c3 boosted (slave)":0
+};
+
+function parseWeapons(u) {
+    return (u.weapons || []).map(w => {
+        const m = /^(\d+)x\s*(.+)$/.exec(w);
+        const count = m ? parseInt(m[1]) : 1;
+        const name = (m ? m[2] : w).trim();
+        const heat = WEAPON_HEAT[name.toLowerCase()];
+        return { count, name, heat: heat != null ? heat : 0, known: heat != null };
+    });
+}
+/* Effective dissipation for the turn, including equipment.
+   Coolant Pod (TacOps): singles sink 2 each, doubles 3 each, for one turn.
+   RHS (IntOps): +50% total dissipation while active (verified vs canon units:
+   Doloire 32->48, Lament 30->45). Failure roll is the player's — see toggle hint.
+   Partial Wing (TacOps): +3 heat sunk on a turn the unit jumps. */
+function baseSinks(u) {
+    const m = /^(\d+)/.exec(u.heatsinks || '');
+    return m ? { n: parseInt(m[1]), dbl: /double/i.test(u.heatsinks) } : null;
+}
+function dissipation(u, st) {
+    const s = baseSinks(u);
+    if (!s) return 0;
+    const perSink = s.dbl ? (st && st.pod ? 3 : 2) : (st && st.pod ? 2 : 1);
+    let total = s.n * perSink;
+    if (st && st.rhs) total = Math.ceil(total * 1.5);
+    if (st && st.pwing && st.move === 'jump') total += 3;
+    return total;
+}
+const MOVE_HEAT = { none:0, walk:1, run:2, jump:3 };
+/* Jumping costs 1 heat per hex jumped, minimum 3. Default the hexes to the
+   unit's full Jump MP; the card has a stepper for shorter jumps. */
+function jumpMP(u) { const j = /Jump (\d+)/.exec(u.movement || ''); return j ? parseInt(j[1]) : 0; }
+function jumpHexes(u, st) { return st.jumpHexes != null ? st.jumpHexes : jumpMP(u); }
+function moveHeat(u, st) {
+    const mv = st.move || 'none';
+    return mv === 'jump' ? Math.max(3, jumpHexes(u, st)) : MOVE_HEAT[mv];
+}
+function jumpStep(i, d) {
+    const u = idxToUnit(i), st = gs[i];
+    st.jumpHexes = Math.max(1, Math.min(Math.max(jumpMP(u), 1), jumpHexes(u, st) + d));
+    saveState(); render();
+}
+
+function classicEffects(h) {
+    const parts = [];
+    const mp = h>=25?5:h>=20?4:h>=15?3:h>=10?2:h>=5?1:0;
+    const th = h>=24?4:h>=17?3:h>=13?2:h>=8?1:0;
+    if (mp) parts.push(`−${mp} MP`);
+    if (th) parts.push(`+${th} to-hit`);
+    if (h>=30) parts.push('AUTO SHUTDOWN');
+    else if (h>=26) parts.push('shutdown: avoid on 10+');
+    else if (h>=22) parts.push('shutdown: avoid on 8+');
+    else if (h>=18) parts.push('shutdown: avoid on 6+');
+    else if (h>=14) parts.push('shutdown: avoid on 4+');
+    if (h>=28) parts.push('ammo exp: avoid on 8+');
+    else if (h>=23) parts.push('ammo exp: avoid on 6+');
+    else if (h>=19) parts.push('ammo exp: avoid on 4+');
+    return parts;
+}
+
+// Official BV2 pilot skill multiplier (TechManual errata / MUL): gunnery ±20%/step, piloting ±10%/step from 4/5.
+function getPilotMultiplier(gunnery, piloting) {
+    const g = Math.min(Math.max(gunnery ?? 4, 0), 8);
+    const p = Math.min(Math.max(piloting ?? 5, 0), 8);
+    return Math.max(0.2, 1 + 0.2 * (4 - g)) * Math.max(0.3, 1 + 0.1 * (5 - p));
+}
+
+/* ============ Alpha Strike ability glossary ============
+   Definitions for the codes that appear in this database. Anything
+   unmapped gets an honest pointer to AS:CE instead of a guess. */
+const AS_ABILITIES = {
+  CASE:  "CASE — protects against ammo explosions: an Ammo Hit critical deals limited damage instead of crippling the unit.",
+  CASEII:"CASE II — advanced ammo protection: Ammo Hit criticals are ignored.",
+  ENE:   "Energy — carries no ammunition; immune to Ammo Hit criticals.",
+  OMNI:  "OmniMech — pod-based configuration; can carry a battle armor squad (mechanized BA).",
+  IF:    "Indirect Fire — may attack without line of sight using a spotter, dealing the listed damage at long range.",
+  ECM:   "ECM — electronic countermeasures; disrupts enemy C3, Artemis, Narc and probes nearby.",
+  AECM:  "Angel ECM — advanced ECM suite; counts as double-strength countermeasures.",
+  MHQ:   "Mobile HQ — command vehicle rating; grants initiative/command benefits in advanced rules.",
+  C3S:   "C3 Slave — networked targeting: units in a C3 network may use the best member's range bracket.",
+  C3M:   "C3 Master — controls a C3 targeting network (see C3 rules).",
+  C3I:   "C3i — improved peer-to-peer C3 network (no master required).",
+  C3BSS: "C3 Boosted Slave — ECM-resistant C3 network member.",
+  C3BSM: "C3 Boosted Master — ECM-resistant C3 network master.",
+  C3EM:  "C3 Emergency Master — can take over as network master.",
+  FLK:   "Flak — improved fire against airborne targets, using the listed S/M/L values.",
+  RCN:   "Recon — scouting specialist; benefits in advanced reconnaissance rules.",
+  PRB:   "Active Probe — detects hidden units; counters ECM in advanced rules.",
+  LPRB:  "Light Active Probe — shorter-ranged active probe.",
+  BH:    "Bloodhound Probe — advanced active probe with superior detection.",
+  REAR:  "Rear weapons — may attack targets behind it with the listed values.",
+  MEL:   "Melee — physical-attack specialist (hatchet, sword, etc.); +1 damage on physical attacks.",
+  JMPS:  "Strong Jumper — increases the to-hit/TMM benefit when this unit jumps (by the listed number).",
+  JMPW:  "Weak Jumper — reduces the to-hit/TMM benefit when this unit jumps (by the listed number).",
+  AMS:   "Anti-Missile System — reduces damage from missile attacks (LRM/SRM/IF) against this unit by 1.",
+  LRM:   "LRM — the listed portion of its damage comes from LRMs; enables indirect fire and special munitions.",
+  SRM:   "SRM — the listed portion of its damage comes from SRMs; enables special munitions.",
+  AC:    "AC — the listed portion of its damage comes from autocannons; enables special munitions.",
+  TOR:   "Torpedoes — underwater missile attacks with the listed values.",
+  TAG:   "TAG — laser designator; guides homing artillery and semi-guided munitions onto targets.",
+  LTAG:  "Light TAG — shorter-ranged target designator.",
+  TSM:   "Triple-Strength Myomer — while at heat 1+, gains +2\" Move and improved physical attacks.",
+  STL:   "Stealth — stealth armor system; attackers suffer extra to-hit penalties at range.",
+  OVL:   "Overheat Long — may use its Overheat value on long-range attacks, not just short/medium.",
+  HT:    "Heat — its attacks can add heat to the target (listed by range band).",
+  CR:    "Critical-Resistant — armored components; reduced chance of critical hits taking effect.",
+  ARM:   "Armored Components — the first critical hit against this unit is ignored.",
+  SNARC: "Narc — launches homing pods that improve friendly missile fire against the tagged target.",
+  INARC: "iNarc — improved Narc pod launcher.",
+  TUR:   "Turret — the listed weapons are turret-mounted with a 360° field of fire.",
+  NOVA:  "Nova CEWS — combined advanced ECM and C3-style network in one system.",
+  WAT:   "Watchdog CEWS — combined ECM and active probe.",
+  TSEMP: "TSEMP — cannon that can temporarily shut down a target's electronics/systems.",
+  UMU:   "UMU — underwater maneuvering units; can move while submerged.",
+  BHJ:   "HarJel — self-sealing armor; repairs/withstands breaches (higher marks regenerate armor).",
+  RHS:   "Radical Heat Sinks — can boost heat dissipation with a risk of failure.",
+  RFA:   "Reflective Armor — laser-reflective plating; reduces damage from energy attacks.",
+  RCA:   "Reactive Armor — reduces damage from missile and area-effect attacks.",
+  DRO:   "Drone — remotely operated unit.",
+  OVLR:  "Overheat Long — may apply Overheat at long range."
+};
+function expandAbilities(str) {
+    return (str || '').split(/[,;]\s*/).filter(Boolean).map(tok => {
+        const fam = (tok.match(/^C3\w*/) || tok.match(/^[A-Za-z]+/) || [tok])[0].toUpperCase();
+        return { tok, def: AS_ABILITIES[fam] || (tok + " — Alpha Strike special ability; see AS: Commander's Edition.") };
+    });
+}
+function toggleAbil(i) { gs[i].abilOpen = !gs[i].abilOpen; saveState(); render(); }
+
+function heatToHit(h) { return h>=24?4:h>=17?3:h>=13?2:h>=8?1:0; }
+
+/* ============ GATOR to-hit calculator ============
+   TN = Gunnery + Attacker move (this turn's selection, auto)
+      + Target move (TMM by hexes, +1 if it jumped; immobile = -4 flat)
+      + Other (heat auto from current heat + manual terrain/cover/min-range)
+      + Range (S +0 / M +2 / L +4)                                    */
+const ATT_MOVE_MOD = { none:0, walk:1, run:2, jump:3 };
+const RANGE_MOD = { s:0, m:2, l:4 };
+const TMM_HEX = ['0–2 hexes','3–4 hexes','5–6 hexes','7–9 hexes','10–17 hexes','18–24 hexes','25+ hexes'];
+
+function gatorTN(u, st) {
+    const g = st.gator.g != null ? st.gator.g : (u.gunnery ?? 4);
+    const A = ATT_MOVE_MOD[st.move || 'none'];
+    const T = st.gator.imm ? -4 : (st.gator.tmm + (st.gator.tjump ? 1 : 0));
+    const O = (u.isVehicle ? 0 : heatToHit(st.ch)) + (st.gator.sec ? 1 : 0) + (st.gator.other || 0);
+    const R = RANGE_MOD[st.gator.range || 's'];
+    return { g, A, T, O, R, tn: g + A + T + O + R };
+}
+function hitChance(tn) {
+    if (tn > 12) return 0;
+    if (tn <= 2) return 100;
+    return {3:97,4:92,5:83,6:72,7:58,8:42,9:28,10:17,11:8,12:3}[tn];
+}
+function setGator(i, key, val) { gs[i].gator[key] = val; saveState(); render(); }
+function toggleGator(i) { gs[i].gator.open = !gs[i].gator.open; saveState(); render(); }
+
+function pendingHeat(u, st) {
+    const weps = parseWeapons(u);
+    let gen = 0;
+    weps.forEach((w, wi) => {
+        const fired = st.fired[wi] || 0;
+        const heat = st.wheat && st.wheat[wi] != null ? st.wheat[wi] : w.heat;
+        gen += fired * heat;
+    });
+    gen += moveHeat(u, st) + (st.extra || 0);
+    return { gen, sink: dissipation(u, st), net: gen - dissipation(u, st) };
+}
+
+function renderClassic() {
+    const app = document.getElementById('app');
+    let gi = 0, html = '';
+    force.forEach(L => {
+        html += `<div class="gt-lance-title">${esc(L.name)} <span style="color:#8b8b8b;">· ${esc(L.type)}</span></div><div class="gt-grid">`;
+        L.units.forEach(u => {
+            const i = gi++;
+            const st = gs[i];
+            const weps = parseWeapons(u);
+            const p = pendingHeat(u, st);
+            const fx = classicEffects(st.ch);
+            const hcls = st.ch>=20?'h3':st.ch>=10?'h2':st.ch>=5?'h1':'h0';
+            const pilotTN = ['—','3+','5+','7+','10+','11+','DEAD'][st.pilot] || '—';
+            html += `<div class="card ${st.dead?'dead':''} ${st.ch>=30?'shut':''}">
+                <h3>${esc(u.name)}</h3>
+                <div class="meta"><b>${esc(u.movement || '?')}</b> ${u.isVehicle ? '' : `· Sinks <b>${esc(u.heatsinks || '?')} (−${p.sink})</b>`} · ${u.tons}t · BV <b>${u.bv != null ? Math.round(u.bv * getPilotMultiplier(u.gunnery, u.piloting)) : '—'}</b> <span style="color:#8b8b8b;">(${u.gunnery ?? 4}/${u.piloting ?? 5})</span></div>
+                ${u.isVehicle ? `<div class="effects ok" style="margin-top:6px;">Vehicles don't track heat in Classic. Use the weapon counters for ammo.</div>` : `<div class="heatbox">
+                    <button class="step" onclick="adjHeat(${i},-1)">−</button>
+                    <div class="heatnum ${hcls}">${st.ch}</div>
+                    <button class="step" onclick="adjHeat(${i},1)">+</button>
+                    <div class="effects ${st.ch>=30?'down':fx.length?'hot':'ok'}" style="margin-top:0; flex:1;">${st.ch>=30?'SHUT DOWN':(fx.length?fx.join(' · '):'Running cool')}</div>
+                </div>`}
+                <div style="font-size:0.68rem; color:#8b8b8b; letter-spacing:0.12em; text-transform:uppercase; margin-top:6px;">Weapons fired this turn</div>
+                ${weps.map((w,wi)=>{
+                    const heat = st.wheat && st.wheat[wi] != null ? st.wheat[wi] : w.heat;
+                    const tracksAmmo = usesAmmo(w.name);
+                    const a = st.ammo ? st.ammo[wi] : null;
+                    return `<div class="weap">
+                        <button class="step" onclick="fireStep(${i},${wi},-1,${w.count})">−</button>
+                        <span class="fired">${st.fired[wi]||0}/${w.count}</span>
+                        <button class="step" onclick="fireStep(${i},${wi},1,${w.count})">+</button>
+                        <span class="wname">${esc(w.name)}</span>
+                        ${tracksAmmo ? `<input class="wammo ${a===0?'empty':''}" type="number" min="0" placeholder="ammo" value="${a ?? ''}" title="shots remaining — set once from your record sheet, fires auto-deduct. Reset Game refills to the highest number you've entered; to lower that maximum, clear the field and re-enter. Clear to stop tracking." onchange="setAmmo(${i},${wi},this.value)">` : ''}
+                        <input class="wheat ${w.known?'':'unknown'}" type="number" min="0" value="${heat}" title="heat per shot${w.known?'':' — unknown weapon, set manually'}" onchange="setWHeat(${i},${wi},this.value)">
+                    </div>`;}).join('')}
+                <div class="movesel">
+                    ${['none','walk','run','jump'].filter(mv=>mv!=='jump'||jumpMP(u)).map(mv=>{const h = u.isVehicle ? 0 : mv==='jump' ? Math.max(3, jumpHexes(u, st)) : MOVE_HEAT[mv]; return `<button class="${st.move===mv?'on':''}" onclick="setMoveHeat(${i},'${mv}')">${mv.toUpperCase()}${h?' +'+h:''}</button>`;}).join('')}
+                    ${st.move==='jump' && !u.isVehicle ? `<span class="extra-group"><span style="color:#8b8b8b; font-size:0.72rem;">hexes jumped:</span><button class="step" onclick="jumpStep(${i},-1)">−</button><span class="fired">${jumpHexes(u, st)}</span><button class="step" onclick="jumpStep(${i},1)">+</button></span>` : ''}
+                    <span class="extra-group"><span style="color:#8b8b8b; font-size:0.72rem;">extra:</span><button class="step" onclick="extraStep(${i},-1)">−</button><span class="fired">${st.extra||0}</span><button class="step" onclick="extraStep(${i},1)">+</button></span>
+                </div>
+                ${u.isVehicle ? '' : `<div class="equip-row">
+                    <span class="equip-lbl">EQUIPMENT</span>
+                    <button class="chip ${st.pod?'on':''}" onclick="togglePod(${i})" title="Coolant Pod — one turn: singles sink 2 each, doubles 3 each. Consumed on use.">COOLANT POD${(u.weapons||[]).some(w=>/coolant pod/i.test(w))?' ●':''}</button>
+                    <button class="chip ${st.pwing?'on':''}" onclick="togglePwing(${i})" title="Partial Wing — sinks 3 extra heat on turns this unit jumps. LAMs count as having one.">PARTIAL WING${(u.weapons||[]).some(w=>/partial wing/i.test(w))?' ●':''}</button>
+                    <button class="chip ${st.rhs?'on':''}" onclick="toggleRhs(${i})" title="Radical Heat Sink System — +50% dissipation while active. Roll your own failure check per IntOps each turn it runs.">RHS${(u.weapons||[]).some(w=>/radical heat/i.test(w))?' ●':''}</button>
+                </div>`}
+                ${u.isVehicle ? '' : armourHTML(u, i, st)}
+                ${(() => {
+                    const gt = gatorTN(u, st);
+                    const pct = hitChance(gt.tn);
+                    return `<div class="gator ${st.gator.open?'open':''}">
+                    <button class="gator-head" onclick="toggleGator(${i})">🎯 TO-HIT (GATOR) ${st.gator.open?'▾':'▸'}${st.gator.open?'':` <span class="tn-mini">${gt.tn>12?'—':gt.tn+'+'}</span>`}</button>
+                    ${st.gator.open ? `
+                    <div class="gator-body">
+                        <div class="grow"><span class="glbl" title="Gunnery skill — edit if this pilot differs">G</span>
+                            <input class="wheat" type="number" min="0" max="8" value="${gt.g}" onchange="setGator(${i},'g',Math.min(8,Math.max(0,parseInt(this.value,10)||0)))">
+                            <span class="ghint">gunnery</span></div>
+                        <div class="grow"><span class="glbl" title="Attacker movement — follows the movement you selected this turn">A</span>
+                            <span class="gauto">+${gt.A}</span><span class="ghint">${(st.move||'none')==='none'?'stationary':st.move} (auto)</span></div>
+                        <div class="grow"><span class="glbl" title="Target movement modifier by hexes moved">T</span>
+                            <span class="gbtns">${TMM_HEX.map((hx,t)=>`<button class="${!st.gator.imm && st.gator.tmm===t?'on':''}" title="${hx}" onclick="setGator(${i},'imm',false)||setGator(${i},'tmm',${t})">+${t}</button>`).join('')}</span></div>
+                        <div class="grow"><span class="glbl"></span>
+                            <button class="chip ${st.gator.tjump?'on':''}" onclick="setGator(${i},'tjump',!gs[${i}].gator.tjump)" title="Target jumped: +1">JUMPED +1</button>
+                            <button class="chip ${st.gator.imm?'on':''}" onclick="setGator(${i},'imm',!gs[${i}].gator.imm)" title="Immobile target: −4 (replaces TMM)">IMMOBILE −4</button>
+                            <button class="chip ${st.gator.sec?'on':''}" onclick="setGator(${i},'sec',!gs[${i}].gator.sec)" title="Not your first target this turn: +1 (2026 Core Rulebook)">SECONDARY +1</button></div>
+                        <div class="grow"><span class="glbl" title="Heat to-hit penalty (auto) plus manual terrain / cover / minimum range">O</span>
+                            <span class="gauto">+${u.isVehicle ? 0 : heatToHit(st.ch)}</span><span class="ghint">heat (auto)</span>
+                            <span class="extra-group"><span class="ghint">terrain/other:</span><button class="step" onclick="setGator(${i},'other',Math.max(-4,(gs[${i}].gator.other||0)-1))">−</button><span class="fired">${st.gator.other||0}</span><button class="step" onclick="setGator(${i},'other',(gs[${i}].gator.other||0)+1)">+</button></span></div>
+                        <div class="grow"><span class="glbl" title="Range bracket">R</span>
+                            <span class="gbtns">${[['s','SHORT +0'],['m','MED +2'],['l','LONG +4']].map(([k,l])=>`<button class="${st.gator.range===k?'on':''}" onclick="setGator(${i},'range','${k}')">${l}</button>`).join('')}</span></div>
+                        <div class="tn-line">${gt.tn>12
+                            ? `<span class="tn-big impossible">NO SHOT</span><span class="tn-sub">needs ${gt.tn} — impossible on 2d6</span>`
+                            : `<span class="tn-big">${gt.tn}+</span><span class="tn-sub">${pct}% on 2d6 · G${gt.g} A+${gt.A} T${gt.T>=0?'+':''}${gt.T} O+${gt.O} R+${gt.R}</span>`}</div>
+                    </div>` : ''}
+                    </div>`;
+                })()}
+                ${u.isVehicle ? '' : `<button class="apply-btn" onclick="applyTurn(${i})">APPLY END PHASE → ${p.net>=0?'+':''}${p.net} heat</button>
+                <div class="net">generates ${p.gen} − sinks ${p.sink} · jumping is 1 heat per hex, minimum 3</div>`}
+                <div class="pilot-row">PILOT HITS
+                    <button class="step" onclick="pilotStep(${i},-1)">−</button>
+                    <span class="fired">${st.pilot}</span>
+                    <button class="step" onclick="pilotStep(${i},1)">+</button>
+                    <span>consciousness: <b style="color:${st.pilot>=6?'#ff4c4c':'#ccc'};">${pilotTN}</b></span>
+                </div>
+                <input class="notes-in" placeholder="notes / ammo…" value="${esc(st.notes||'')}" onchange="setNotes(${i},this.value)">
+                <div class="card-foot"><button class="mini" onclick="toggleDead(${i})">${st.dead?'revive':'mark destroyed'}</button></div>
+            </div>`;
+        });
+        html += `</div>`;
+    });
+    app.innerHTML = html;
+}
+
+function adjHeat(i,d){ gs[i].ch = Math.max(0, Math.min(50, gs[i].ch + d)); saveState(); render(); }
+/* Does this weapon consume ammo? Energy weapons and pure electronics don't. */
+function usesAmmo(name) {
+    const n = name.toLowerCase();
+    if (/laser ams/.test(n)) return false;
+    if (/(laser|ppc|flamer|tag|c3|ecm|probe|partial wing|coolant pod|radical heat|masc|supercharger)/.test(n) && !/vehicle flamer/.test(n)) return false;
+    return /(ac\/|lb \d|ultra|rotary|gauss|hag|magshot|lrm|srm|mrm|mml|atm|streak|thunderbolt|machine gun|narc|inarc|anti-missile|ams\b|plasma|arrow|long tom|sniper|thumper|rifle \(|vehicle flamer)/.test(n);
+}
+
+function fireStep(i,wi,d,max){
+    const st = gs[i];
+    const before = st.fired[wi] || 0;
+    const after = Math.max(0, Math.min(max, before + d));
+    st.fired[wi] = after;
+    // auto-decrement tracked ammo on fire; refund on un-fire
+    if (st.ammo && st.ammo[wi] != null) {
+        st.ammo[wi] = Math.max(0, st.ammo[wi] - (after - before));
+        if (st.ammoMax[wi] != null) st.ammo[wi] = Math.min(st.ammoMax[wi], st.ammo[wi]);
+    }
+    saveState(); render();
+}
+function setAmmo(i,wi,v){
+    const st = gs[i];
+    const n = parseInt(v);
+    if (isNaN(n) || n < 0) { delete st.ammo[wi]; delete st.ammoMax[wi]; }
+    else {
+        st.ammo[wi] = n;
+        // first set (or raising above previous max) defines the refill maximum
+        if (st.ammoMax[wi] == null || n > st.ammoMax[wi]) st.ammoMax[wi] = n;
+    }
+    saveState(); render();
+}
+function setWHeat(i,wi,v){ gs[i].wheat = gs[i].wheat || {}; gs[i].wheat[wi] = Math.max(0, parseInt(v)||0); saveState(); render(); }
+function setMoveHeat(i,mv){ gs[i].move = mv; saveState(); render(); }
+function extraStep(i,d){ gs[i].extra = Math.max(0, (gs[i].extra||0) + d); saveState(); render(); }
+function pilotStep(i,d){ gs[i].pilot = Math.max(0, Math.min(6, gs[i].pilot + d)); saveState(); render(); }
+function setNotes(i,v){ gs[i].notes = v; saveState(); }
+function togglePod(i){ gs[i].pod = !gs[i].pod; saveState(); render(); }
+function togglePwing(i){ gs[i].pwing = !gs[i].pwing; saveState(); render(); }
+function toggleRhs(i){ gs[i].rhs = !gs[i].rhs; saveState(); render(); }
+function applyTurn(i){
+    const u = idxToUnit(i);
+    const p = pendingHeat(u, gs[i]);
+    gs[i].ch = Math.max(0, gs[i].ch + p.net);
+    gs[i].fired = {}; gs[i].move = 'none'; gs[i].extra = 0;
+    gs[i].pod = false;   // coolant pods are one-use — expended this turn
+    saveState(); render();
+}
+/* ============ CLASSIC ARMOUR AND STRUCTURE ============
+   The unit data carries no per-location armour, so the player types it in once
+   from the record sheet (or starts from the legal maximum, twice the internal
+   structure, head 9). Internal structure comes from the standard Internal
+   Structure Table by tonnage. Damage overflows armour into structure, then
+   transfers inward: arm or leg to its side torso, side torso to the centre
+   torso. Rear hits strip rear armour, then the shared torso structure. */
+const ARM_LOCS = ['LA','HD','RA','LT','CT','RT','LTR','CTR','RTR','LL','','RL'];
+const LOC_NAME = { HD:'Head', CT:'Centre torso', LT:'Left torso', RT:'Right torso', LA:'Left arm', RA:'Right arm',
+                   LL:'Left leg', RL:'Right leg', CTR:'CT rear', LTR:'LT rear', RTR:'RT rear' };
+const REAR_OF = { CTR:'CT', LTR:'LT', RTR:'RT' };
+const TRANSFER = { LA:'LT', RA:'RT', LL:'LT', RL:'RT', LT:'CT', RT:'CT' };
+// tons -> [head, centre torso, side torso, arm, leg]
+const IS_TABLE = { 10:[3,4,3,1,2], 15:[3,5,4,2,3], 20:[3,6,5,3,4], 25:[3,8,6,4,6], 30:[3,10,7,5,7],
+  35:[3,11,8,6,8], 40:[3,12,10,6,10], 45:[3,14,11,7,11], 50:[3,16,12,8,12], 55:[3,18,13,9,13],
+  60:[3,20,14,10,14], 65:[3,21,15,10,15], 70:[3,22,15,11,15], 75:[3,23,16,12,16], 80:[3,25,17,13,17],
+  85:[3,27,18,14,18], 90:[3,29,19,15,19], 95:[3,30,20,16,20], 100:[3,31,21,17,21] };
+function internals(u) {
+    const t = Math.max(10, Math.min(100, Math.round((u.tons || 50) / 5) * 5));
+    const r = IS_TABLE[t] || IS_TABLE[50];
+    return { HD:r[0], CT:r[1], LT:r[2], RT:r[2], LA:r[3], RA:r[3], LL:r[4], RL:r[4] };
+}
+function armState(st) {
+    if (!st.arm) st.arm = { max:null, a:{}, s:{}, open:false, edit:false, loc:'CT', amt:5, msg:'' };
+    return st.arm;
+}
+function maxArmour(u) {
+    const is = internals(u), m = {};
+    Object.keys(is).forEach(k => { m[k] = k === 'HD' ? 9 : is[k] * 2; });
+    // split torso maximums 3:1 front to rear, a common record-sheet layout
+    ['CT','LT','RT'].forEach(k => { const tot = m[k]; m[k] = Math.ceil(tot * 0.75); m[k+'R'] = tot - m[k]; });
+    return m;
+}
+function toggleArm(i) { const A = armState(gs[i]); A.open = !A.open; if (A.open && !A.max) A.edit = true; saveState(); render(); }
+function armEdit(i, on) { const A = armState(gs[i]); A.edit = on; if (on && !A.max) A.max = maxArmour(idxToUnit(i)); saveState(); render(); }
+function armFillMax(i) { const A = armState(gs[i]); A.max = maxArmour(idxToUnit(i)); saveState(); render(); }
+function armSetMax(i, loc, v) { const A = armState(gs[i]); A.max = A.max || {}; A.max[loc] = Math.max(0, parseInt(v, 10) || 0); saveState(); }
+function armPick(i, loc) { const A = armState(gs[i]); A.loc = loc; saveState(); render(); }
+function armAmt(i, d) { const A = armState(gs[i]); A.amt = Math.max(1, Math.min(60, (A.amt || 1) + d)); saveState(); render(); }
+function armRepair(i) {
+    if (!confirm('Clear all armour and structure damage on this unit?')) return;
+    const A = armState(gs[i]); A.a = {}; A.s = {}; A.msg = ''; saveState(); render();
+}
+function locGone(u, A, k) { return (A.s[k] || 0) >= internals(u)[k]; }
+function applyHit(i) {
+    const u = idxToUnit(i), st = gs[i], A = armState(st), is = internals(u);
+    if (!A.max) return;
+    let loc = A.loc, dmg = A.amt | 0;
+    const notes = [];
+    // rear armour first, then the torso's own structure
+    if (REAR_OF[loc]) {
+        const left = (A.max[loc] || 0) - (A.a[loc] || 0);
+        const take = Math.min(left, dmg);
+        A.a[loc] = (A.a[loc] || 0) + take; dmg -= take;
+        loc = REAR_OF[loc];
+        if (dmg > 0) dmg = structureHit(u, A, loc, dmg, notes);
+    } else {
+        while (dmg > 0 && loc) {
+            if (locGone(u, A, loc)) { loc = TRANSFER[loc]; continue; }
+            const left = (A.max[loc] || 0) - (A.a[loc] || 0);
+            const take = Math.min(left, dmg);
+            A.a[loc] = (A.a[loc] || 0) + take; dmg -= take;
+            if (dmg > 0) dmg = structureHit(u, A, loc, dmg, notes);
+            if (dmg > 0) { const nx = TRANSFER[loc]; if (nx) notes.push(`${dmg} transfers to the ${LOC_NAME[nx].toLowerCase()}.`); loc = nx; }
+        }
+    }
+    // a destroyed side torso takes its arm with it
+    [['LT','LA'],['RT','RA']].forEach(([t,a]) => {
+        if (locGone(u, A, t) && !locGone(u, A, a)) { A.s[a] = is[a]; A.a[a] = A.max[a] || 0; notes.push(`${LOC_NAME[a]} lost with the ${LOC_NAME[t].toLowerCase()}.`); }
+    });
+    if (locGone(u, A, 'CT') || locGone(u, A, 'HD')) { st.dead = true; notes.push('DESTROYED.'); }
+    if (locGone(u, A, 'LL') && locGone(u, A, 'RL')) notes.push('Both legs gone: the unit cannot move.');
+    A.msg = `${A.amt} damage to ${LOC_NAME[A.loc].toLowerCase()}. ` + notes.join(' ');
+    saveState(); render();
+}
+function structureHit(u, A, loc, dmg, notes) {
+    const cap = internals(u)[loc] - (A.s[loc] || 0);
+    const take = Math.min(cap, dmg);
+    if (take > 0) {
+        A.s[loc] = (A.s[loc] || 0) + take;
+        notes.push(`Structure hit on the ${LOC_NAME[loc].toLowerCase()}: roll for critical hits.`);
+        if (locGone({ tons: u.tons }, A, loc)) notes.push(`${LOC_NAME[loc]} destroyed.`);
+    }
+    return dmg - take;
+}
+function armourHTML(u, i, st) {
+    const A = armState(st), is = internals(u);
+    const head = `<button class="gator-head" onclick="toggleArm(${i})">🛡 ARMOUR & STRUCTURE ${A.open?'▾':'▸'}${!A.open && A.max ? ` <span class="tn-mini">${armTotals(u, A)}</span>` : ''}</button>`;
+    if (!A.open) return `<div class="gator">${head}</div>`;
+    let body;
+    if (A.edit || !A.max) {
+        body = `<div class="ghint" style="margin-top:6px">Type the armour from your record sheet once. Structure is set from tonnage (${u.tons}t).</div>
+          <div class="arm-grid">${ARM_LOCS.map(k => k ? `<div class="arm-loc"><b>${k}</b><br>
+            <input type="number" min="0" value="${(A.max||{})[k] ?? ''}" aria-label="${LOC_NAME[k]} armour" onchange="armSetMax(${i},'${k}',this.value)">
+            ${is[k] ? `<br>S ${is[k]}` : '<br>rear'}</div>` : '<div></div>').join('')}</div>
+          <div class="grow"><button class="chip" onclick="armFillMax(${i})" title="Legal maximum: twice the structure (head 9), torsos split 3:1 front to rear">FILL MAXIMUM</button>
+          <button class="chip on" onclick="armEdit(${i},false)">DONE</button></div>`;
+    } else {
+        body = `<div class="arm-grid">${ARM_LOCS.map(k => {
+            if (!k) return '<div></div>';
+            const am = A.max[k] || 0, al = am - (A.a[k] || 0);
+            const base = REAR_OF[k] || k;
+            const gone = locGone(u, A, base);
+            const sl = REAR_OF[k] ? null : is[k] - (A.s[k] || 0);
+            const cls = gone ? 'gone' : (sl != null && sl < is[k]) ? 'open' : al < am ? 'hurt' : '';
+            return `<div class="arm-loc pick ${cls} ${A.loc===k?'sel':''}" onclick="armPick(${i},'${k}')" title="${LOC_NAME[k]}: tap to aim the next hit here">
+              <b>${k}</b><br>A ${al}/${am}${sl != null ? `<br>S ${sl}/${is[k]}` : ''}</div>`;
+        }).join('')}</div>
+        <div class="grow"><span class="ghint">hit ${A.loc}:</span>
+          <button class="step" onclick="armAmt(${i},-1)">−</button><span class="fired">${A.amt}</span><button class="step" onclick="armAmt(${i},1)">+</button>
+          <button class="chip on" onclick="applyHit(${i})">APPLY DAMAGE</button>
+          <button class="chip" onclick="armEdit(${i},true)">EDIT</button>
+          <button class="chip" onclick="armRepair(${i})">REPAIR</button></div>
+        ${A.msg ? `<div class="arm-msg">${esc(A.msg)}</div>` : ''}`;
+    }
+    return `<div class="gator open">${head}<div class="gator-body">${body}</div></div>`;
+}
+function armTotals(u, A) {
+    const is = internals(u);
+    const a = Object.keys(A.max).reduce((n,k)=>n + (A.max[k]||0) - (A.a[k]||0), 0);
+    const s = Object.keys(is).reduce((n,k)=>n + is[k] - (A.s[k]||0), 0);
+    return `A${a} S${s}`;
+}
+
+/* ============ ALPHA STRIKE CRITICAL HITS ============
+   AS: Commander's Edition critical hit effects for 'Mechs:
+   Engine: +1 heat whenever the unit attacks; a second Engine hit destroys it.
+   Fire Control: +2 to attack target numbers per hit.
+   MP: Move (and jump) halved per hit, rounding normally, losing at least 2".
+   Weapon: -1 damage at every range per hit, to a minimum of 0. */
+const CRIT_MAX = { eng:2, fc:4, mp:4, wpn:4 };
+function critStep(i, k) {
+    const st = gs[i]; st.crit = st.crit || {};
+    const n = ((st.crit[k] || 0) + 1) % (CRIT_MAX[k] + 1);
+    st.crit[k] = n;
+    if (k === 'eng' && n >= 2) st.dead = true;
+    saveState(); render();
+}
+function critMove(inches, hits) {
+    let m = inches;
+    for (let h = 0; h < hits; h++) m = Math.max(0, Math.min(m - 2, Math.round(m / 2)));
+    return m;
+}
+
+function idxToUnit(i){ let n=0; for (const L of force) for (const u of L.units) { if (n===i) return u; n++; } return null; }
+
+(async function init(){
+    loadForce();
+    await hydrateMissing();
+    loadState();
+    setMode(mode);
+    wireImport();
+    loadMission();
+    wireMission();
+})();
+</script>
+
+<style>
+  .nl-box { max-width:1100px; margin:34px auto 8px; padding:18px 20px;
+    border:1px solid rgba(255,140,0,.28); border-radius:10px;
+    background:linear-gradient(135deg, rgba(255,140,0,.06), rgba(20,20,20,.9));
+    display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  .nl-copy { flex:1; min-width:240px; line-height:1.6; }
+  .nl-copy strong { display:block; color:#ff8c00; font-family:'Rajdhani',sans-serif;
+    font-size:1.02rem; letter-spacing:.02em; }
+  .nl-copy span { color:#8b8578; font-size:.82rem; }
+  .nl-form { display:flex; gap:8px; flex-wrap:wrap; }
+  .nl-form input { background:#111; border:1px solid #333; color:#ddd;
+    padding:11px 14px; border-radius:4px; font-size:.92rem; min-width:200px; }
+  .nl-form button { background:#ff8c00; color:#000; border:none; padding:11px 20px;
+    border-radius:4px; font-weight:700; font-family:'Rajdhani',sans-serif;
+    letter-spacing:.05em; text-transform:uppercase; cursor:pointer; white-space:nowrap; }
+  .nl-form button:hover { background:#ffa333; }
+  @media (max-width:620px){ .nl-form, .nl-form input, .nl-form button { width:100%; } }
+</style>
+
+<!-- ── newsletter ─────────────────────────────────────────────── -->
+<div class="nl-box">
+  <div class="nl-copy">
+    <strong>Good game? I keep building these.</strong>
+    <span>I email when a tool ships or gets a real update. Roughly monthly, never more.</span>
+  </div>
+  <form class="nl-form" action="https://battletechhq.us19.list-manage.com/subscribe/post?u=76039b4cbf83da28f7d3f0bfd&amp;id=b634226e1c&amp;f_id=008c82e4f0" method="post" data-mc-ajax>
+    <label class="sr-only" for="nl-email-1">Email address</label><input type="email" name="EMAIL" required placeholder="Email address" id="nl-email-1" autocomplete="email">
+    <div style="position:absolute;left:-5000px" aria-hidden="true">
+      <input type="text" name="b_76039b4cbf83da28f7d3f0bfd_b634226e1c" tabindex="-1" value="">
+    </div>
+    <button type="submit">Keep me posted</button>
+  </form>
+</div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+SOURCE: https://battletechhq.com/jenner/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_jenner_20261219.html
+TITLE: Jenner: Every Variant Ranked and How to Play It | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Jenner
+Jenner
+35 tons · Inner Sphere · 14 variants · 2779 to 3120
+Thirty-five tons, four medium lasers, and armour you could cut with a tin opener.
+Four medium lasers on a thirty-five ton machine that runs eleven and jumps five.
+That is the Jenner, and that is why people are scared of it. The Draconis Combine built it as a raider: get in fast, put four lasers and an SRM 4 into something, and jump out before the enemy can answer. For a 35-ton machine, that is a lot of firepower.
+The catch is the armour. The JR7-D carries about four tons of it. That is very little for its weight, and anyone who has piloted one knows the feeling of watching a single autocannon hit take off half a leg. The design also runs hot. Four lasers on ten single heat sinks is a lot of heat if you fire them all and jump.
+Diplan 'Mechyards introduced it for the Combine in the 2780s, and it became the standard light machine of the Draconis Combine Mustered Soldiery when the First Succession War broke out. Its reputation was badly damaged by the Kentares Massacre, and its production history is rough: a mineral shortage stopped the line in 2815, it restarted in 2823 and reached 1,350 machines a year by 2830, and the last factory was destroyed in 2848.
+For two hundred years after that, every Jenner in the Combine was an old one. Luthien Armor Works only got production going again in 3046, just in time for the Clans.
+What it is. Thirty-five tons, walking seven and running eleven on a 245-rated fusion engine, with five jump jets on most variants. 14 configurations on record, the earliest from 2779, the newest from 3120.
+2026 Core Rulebook: C3 networks are no longer switched off by ECM, which helps the JR7-C, C2, C3 and C4 stay linked. The Angel ECM on the JR10-X now only affects hostile units inside its radius. What changed in the new rules →
+Why it earns its tonnage
+Thirty-five tons, walk seven, run eleven, jump five. That is fast enough to reach any target on the map and get away from most of what is chasing you. On top of that the Jenner carries four medium lasers, the same as many fifty-ton machines.
+On the Alpha Strike card the JR7-D is 2/2/0, and its armour is 2. That pair of numbers is the Jenner. It hits as hard as a medium at short range and dies like a light.
+What never changed. All 14 variants keep the 245 engine's walk seven, and 12 of the 14 jump. The Combine never wanted it to be anything except fast.
+Two hundred years of old machines
+The Jenner was the Combine's workhorse light from the start of the First Succession War. After the last factory fell in 2848, the DCMS kept its surviving Jenners running for two centuries, many of them still in service during the War of 3039.
+When Luthien Armor Works reopened the line in 3046, the new Jenners started to change. The JR7-K added CASE. The C-series added C3, which suited the Combine's networked lances. The JR10-X tried stealth armour, and the Republic-era JR7-N finally gave it the firepower and sensors a modern raider needs.
+How these are rated
+Every verdict below is against other Jenner configurations , almost always within the same era. Armour and structure genuinely differ between these builds, so the Trap test has something to measure. On this chassis it finds nothing: every Jenner gives you something the others do not.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 0 of the 14 Jenner variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The variants worth arguing about
+All 14 are in the table further down. These are the ones that change how you think about the chassis.
+JR7-D: the classic raider
+Worth it
+35 tons · BV 875 · PV 26 · Striker · 2785
+Walk 7 / Run 11 / Jump 5 · 10 Single · 245 Fusion Engine
+4x Medium Laser, 1x SRM 4
+The classic: four medium lasers, an SRM 4 and five jump jets. Cheap, fast and very fragile. If you own one Jenner, this is probably it.
+JR7-F: the one with armour
+Worth it
+35 tons · BV 1011 · PV 32 · Striker · 2784
+Walk 7 / Run 11 / Jump 5 · 10 Single · 245 Fusion Engine
+4x Medium Laser
+The missiles come out and armour goes in: four medium lasers and double the JR7-D's armour on the card. Costs more, and survives long enough to use the lasers. My pick of the early Jenners.
+JR7-K: the classic with CASE
+Solid
+35 tons · BV 889 · PV 26 · Striker · 3047
+Walk 7 / Run 11 / Jump 5 · 10 Single · 245 Fusion Engine
+4x Medium Laser, 1x SRM 4
+The JR7-D's loadout with CASE protecting the missile ammunition. The sensible way to build the classic once CASE is available.
+JR10-X: seven ever built
+Situational
+35 tons · BV 1269 · PV 35 · Striker · 3072
+Walk 7 / Run 11 / Jump 7 · 10 IS Double · 245 XL Engine
+6x Medium Laser
+Six medium lasers, Angel ECM and null-signature stealth on an XL engine. Only seven were built. Hard to see, impossible to hit hard, and easy to destroy with structure 1.
+JR7-N: the modern Jenner
+Worth it
+35 tons · BV 1233 · PV 38 · Striker · 3120
+Walk 7 / Run 11 / Jump 7 · 11 IS Double · 245 XL Engine
+4x ER Medium Laser, 1x SRM 4
+Four ER medium lasers, an SRM 4, an active probe and seven jump jets. Three and three on the card, the most of any Jenner. The best Jenner in the record.
+On the table
+Piloting one. Hit and leave. Jump in behind something, fire the lasers into its back, and get out of sight. Never stand where two enemies can shoot you. Watch your heat: four medium lasers and a jump will push ten single heat sinks hard. Fire three and jump, or fire four and stay put, but think before you do both.
+Opposing one. Anything that hits it will hurt it. Keep your heavy machines close together so a Jenner cannot find a lonely back to shoot, and keep a weapon ready for when it lands. At 702 to 1269 Battle Value, they come cheap and in numbers, so expect more than one.
+Against OpFor Command
+If you run solo games with our AI opponent , the Jenner splits three ways.
+8 of the 14 are Strikers, including the JR7-D . They will close on anything already damaged, and fast.
+The JR7-A , Grace and Grace II are Scouts. They hang back, spot and avoid a fair fight.
+The Samuli , JR7-C2 and JR7-C4 are Missile Boats and keep their distance.
+A pair of Striker Jenners is a good test of whether you have learned to protect your damaged units.
+All 14 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Jenner JR7-D, JR7-F and JR7-N side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Star League |
+JR7-A | 2779 | 712 | 20 | Scout | 1x Large Laser | 1/1/0 | Situational |
+Early Succession War |
+JR7-F | 2784 | 1011 | 32 | Striker | 4x Medium Laser | 2/2/0 | Worth it |
+JR7-D | 2785 | 875 | 26 | Striker | 4x Medium Laser, 1x SRM 4 | 2/2/0 | Worth it |
+Late Succession War - Renaissance |
+JR7-F (Smith) | 3030 | 1070 | 33 | Striker | 6x Medium Laser | 2/2/0 | Solid |
+JR7-K (Grace) | 3039 | 702 | 25 | Scout | 2x Medium Laser, 1x Narc | 1/1/0 | Situational |
+JR7-K | 3047 | 889 | 26 | Striker | 4x Medium Laser, 1x SRM 4 | 2/2/0 | Solid |
+Clan Invasion |
+JR7-C | 3050 | 832 | 28 | Striker | 3x Medium Laser, 1x SRM 4 | 2/2/0 | Situational |
+JR7-K (Samuli) | 3060 | 1001 | 26 | Missile Boat | 4x Medium Laser, 1x LRM 15 | 2/2/1 | Situational |
+Civil War |
+JR7-K (Grace II) | 3067 | 787 | 24 | Scout | 2x Light PPC, 1x Narc | 1/1/1 | Situational |
+Jihad |
+JR7-C3 | 3068 | 1069 | 31 | Striker | 4x ER Medium Laser | 2/2/0 | Solid |
+JR7-C2 | 3071 | 769 | 35 | Missile Boat | 3x MML 5 | 2/2/1 | Situational |
+JR10-X | 3072 | 1269 | 35 | Striker | 6x Medium Laser | 2/2/0 | Situational |
+JR7-C4 | 3077 | 703 | 32 | Missile Boat | 2x MML 5 | 2/1/1 | Situational |
+Late Republic |
+JR7-N | 3120 | 1233 | 38 | Striker | 4x ER Medium Laser, 1x SRM 4 | 3/3/0 | Worth it |
+Where and when you can field it
+Availability for the JR7-D by era, straight off the Master Unit List.
+Era | Available to |
+Early Succession War (2781 - 2900) | Draconis Combine, Federated Suns, Mercenary, Outworlds Alliance |
+Late Succession War - LosTech (2901 - 3019) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Late Succession War - Renaissance (3020 - 3049) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Clan Invasion (3050 - 3061) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Civil War (3062 - 3067) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Clan Nova Cat, Draconis Combine, Escorpión Imperio, Federated Suns, Lyran Commonwealth, Mercenary, Periphery General |
+Late Republic (3101 - 3130) | Clan Nova Cat, Escorpión Imperio, Mercenary, Periphery General |
+Other light machines doing a similar job
+Commando
+25 tons · Inner Sphere · 24 variants · BV 458 to 1105
+Ten tons lighter, slower and no jump jets, but the same idea: a light that hits harder than it should.
+Locust
+20 tons · Inner Sphere · 24 variants · BV 424 to 956
+The other cheap light everybody owns. Faster on the ground, and nowhere near as dangerous.
+Panther
+35 tons · Inner Sphere · 17 variants · BV 726 to 1291
+Its partner in the Striker Lance ForcePack. Same weight, slower, built around a PPC, and much better armoured.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Jenner in the opposing force and let the AI drive it.
+Common questions
+What is the best Jenner variant?
+For Succession Wars games, the JR7-D is the classic and the JR7-F trades its missiles for more armour, which is usually the better deal. In the Clan Invasion era the JR7-K adds CASE for the same loadout. The JR7-N is the best modern Jenner by a distance.
+Is the Jenner in a starter box?
+No, but it is in the Inner Sphere Striker Lance ForcePack with the Blackjack, Panther and Wolfhound, which is where most players get theirs.
+Why does the Jenner have so little armour?
+The JR7-D carries only about four tons of armour. The Draconis Combine wanted a fast raider that could hit hard with four medium lasers and an SRM 4, and they paid for the speed, jump jets and guns with protection. Several later variants, the JR7-F included, put some of it back.
+Who builds the Jenner?
+Diplan 'Mechyards and Luthien Armor Works, both for the Draconis Combine. Production stopped when the last factory was destroyed in 2848, and Luthien only got it going again in 3046.
+What is the JR10-X?
+An experimental Jenner built on New Samarkand in 3072. It dropped the missiles for six medium lasers and added an Angel ECM suite and null-signature stealth. Only seven were built.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

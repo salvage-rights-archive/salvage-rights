@@ -1,0 +1,184 @@
+SOURCE: https://battletechhq.com/adder/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_adder_20261219.html
+TITLE: Adder (Puma): Every Configuration Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Adder
+Adder
+35 tons · Clan OmniMech · 14 configurations · 3010 to 3147
+Thirty-five tons, a wide armoured torso on bird legs, and two ER PPCs in the Prime.
+Two ER PPCs on a thirty-five ton machine.
+That is the Adder Prime, and that is why the Inner Sphere learned its shape so quickly. Their own light machines of the period carried a medium laser or two. The Adder carried two of our best long-range weapons and a targeting computer, and it could hit a target before that target could reply.
+Clan Star Adder designed it for the invasion, and it was in production by 3010. It was built well enough that it did not stay with the Star Adders. By 3045 it had spread through every Clan by trade and by Trial, and the Inner Sphere met it from almost every direction.
+It does not jump. For a Clan light OmniMech, that is unusual, and it was a deliberate choice. The weight went into the guns and the pod space instead. Only the L configuration, from 3147, carries jump jets at all.
+The Inner Sphere calls it the Puma. One flamer is fixed to the chassis, not to a pod, so every Adder carries it, whatever else is fitted.
+What it is. Thirty-five tons. Walk six, run nine, on a 210 extralight engine, with endo steel and ferro-fibrous armour. Every one of the 14 configurations below shares that frame and that armour. What changes is in the pods.
+A note on this one. Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.
+2026 Core Rulebook: Ultra autocannons no longer jam, which helps the D's Ultra AC/5. Anti-missile systems can now fire twice a turn, which helps the TC and K, and the K's rotary AC/2 now unjams in the Movement Phase without losing the turn. What changed in the new rules →
+Why it earns its tonnage
+Thirty-five tons, walk six, run nine. That is not fast for a Clan light. What the Adder does with its weight is carry about sixteen tons of pod space, more than most machines of its size, and that is why its configurations can mount two ER PPCs or two LRM 20s.
+On the Alpha Strike card the Prime is 3/3/3. Few light machines on either side reach three damage at long range. The armour is 4, which is light, so the Adder wants to fight from range and let its weapons do the work.
+Understand the pods and you understand the machine. Everything that fires is pod-mounted except the flamer. Every Adder on this page has the same four points of armour and two of structure.
+A light machine for every Clan
+The Star Adders built it to prepare for the invasion, and the B and D configurations were designed from intelligence that Wolf's Dragoons sent back from the Inner Sphere. The C was built mainly for Kappa Galaxy. The TC was a temporary configuration used at Tukayyid.
+The Adder also led to other designs. Clan Jade Falcon's Cougar is a slower, better-armed machine built from it, and the Pouncer is five tons heavier and adds jump jets.
+How these are rated
+Every verdict below is against other Adder configurations . They share the same armour, structure and movement, so the Trap test compares firepower and Battle Value alone. It finds one: the T, which the cheaper L beats.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 14 Adder variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The configurations worth arguing about
+All 14 are in the table further down. These are the ones that change what you are actually facing.
+Prime: two ER PPCs
+Solid
+35 tons · BV 2083 · PV 30 · Sniper · 3010
+Walk 6 / Run 9 / Jump 0 · 11 Clan Double · 210 XL (Clan) Engine
+2x ER PPC, 1x Flamer
+Two ER PPCs and a targeting computer. Three damage at every range, and very accurate. It also runs hot, and it is the most expensive of the original configurations by far.
+A: the missile boat
+Worth it
+35 tons · BV 1437 · PV 35 · Missile Boat · 3012
+Walk 6 / Run 9 / Jump 0 · 10 Clan Double · 210 XL (Clan) Engine
+2x LRM 20, 2x Small Pulse Laser, 1x Flamer
+Two LRM 20s and two small pulse lasers. Four, four and three on the card, and strong indirect fire. The best missile configuration, and cheaper than the Prime.
+S: sixteen machine guns
+Worth it
+35 tons · BV 1427 · PV 38 · Scout · 3050
+Walk 6 / Run 9 / Jump 0 · 10 Clan Double · 210 XL (Clan) Engine
+4x Medium Pulse Laser, 16x Machine Gun, 1x Flamer
+Four medium pulse lasers and sixteen machine guns, with ECM and a probe. Seven damage at short range. A scout that kills anything that comes close.
+E: the best value
+Worth it
+35 tons · BV 1272 · PV 31 · Sniper · 3060
+Walk 6 / Run 9 / Jump 0 · 10 Clan Double · 210 XL (Clan) Engine
+2x ATM 9, 4x Micro Pulse Laser, 1x Flamer
+Two ATM 9s and four micro pulse lasers. Six damage at short range for under 1300 Battle Value. The best value Adder.
+L: the only one that jumps
+Solid
+35 tons · BV 1738 · PV 33 · Striker · 3147
+Walk 6 / Run 9 / Jump 6 · 10 Clan Double · 210 XL (Clan) Engine
+4x Streak LRM 5, 2x ER Medium Laser, 1x Flamer
+Four Streak LRM 5s, two ER mediums, ECM, and six jump jets. The only Adder that jumps.
+On the table
+Fielding one. Keep your distance. The Prime and A do their work at long range, and four points of armour will not survive a close fight. Without jump jets you rely on terrain and on staying further away than the enemy can shoot. Watch the Prime's heat: two ER PPCs on eleven double heat sinks is more heat than you can shed every turn.
+Opposing one. If you are reading this from the Inner Sphere: close the distance. An Adder cannot jump away, and once you are close most configurations lose their advantage. Watch out for the S, which wants you close. At 1222 to 2182 Battle Value it is never cheap for a light, so killing one is worth the effort.
+Against OpFor Command
+If you run solo games with our AI opponent , the Adder mostly hangs back. 7 of the 14 configurations are tagged Sniper.
+The Snipers, including the Prime , hold a firing lane and do not come to you.
+The A and C are Missile Boats and stay further back.
+The S is a Scout and the H a Brawler. The TC , I and L are Strikers and will close on damaged targets.
+A Sniper Adder on a hill is a good lesson in using cover on the way in.
+All 14 configurations
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Adder Prime, A and E side by side? Open them in Mech Compare , then swap in any other configuration.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Late Succession War - LosTech |
+B | 3010 | 1422 | 28 | Sniper | 1x LB 5-X AC, 1x Large Pulse Laser, 2x ER Medium Laser, 1x Flamer | 3/3/2 | Solid |
+D | 3010 | 1255 | 28 | Sniper | 1x ER Large Laser, 1x Ultra AC/5, 2x Streak SRM 2, 1x Flamer | 3/3/2 | Solid |
+Prime | 3010 | 2083 | 30 | Sniper | 2x ER PPC, 1x Flamer | 3/3/3 | Solid |
+A | 3012 | 1437 | 35 | Missile Boat | 2x LRM 20, 2x Small Pulse Laser, 1x Flamer | 4/4/3 | Worth it |
+C | 3012 | 1372 | 31 | Missile Boat | 2x LRM 15, 1x Medium Pulse Laser, 1x Narc, 1x Flamer | 3/3/2 | Situational |
+Clan Invasion |
+S | 3050 | 1427 | 38 | Scout | 4x Medium Pulse Laser, 16x Machine Gun, 1x Flamer | 7/4/0 | Worth it |
+TC | 3052 | 1247 | 30 | Striker | 10x Machine Gun, 1x Small Pulse Laser, 1x Anti-Missile System, 1x Large Pulse Laser, 1x Flamer | 4/2/2 | Solid |
+H | 3059 | 1453 | 28 | Brawler | 2x Heavy Large Laser, 1x Flamer | 4/3/0 | Solid |
+E | 3060 | 1272 | 31 | Sniper | 2x ATM 9, 4x Micro Pulse Laser, 1x Flamer | 6/3/2 | Worth it |
+Jihad |
+J | 3070 | 1222 | 28 | Sniper | 4x AP Gauss Rifle, 1x HAG/20, 1x Flamer | 3/3/2 | Solid |
+Late Republic |
+I | 3125 | 1575 | 36 | Striker | 2x Improved Heavy Medium Laser, 4x ER Medium Laser, 2x SRM 6, 1x Flamer | 5/5/0 | Worth it |
+K | 3125 | 1281 | 25 | Sniper | 1x ER Large Pulse Laser, 1x Rotary AC/2, 1x Laser AMS, 1x Flamer | 2/2/2 | Situational |
+Dark Age |
+T | 3142 | 2182 | 24 | Sniper | 2x ER PPC, 1x Flamer | 2/2/2 | Trap beaten by L |
+L | 3147 | 1738 | 33 | Striker | 4x Streak LRM 5, 2x ER Medium Laser, 1x Flamer | 4/3/2 | Solid |
+Where and when you can field it
+Availability for the Prime by era, straight off the Master Unit List.
+Era | Available to |
+Late Succession War - LosTech (2901 - 3019) | Clan Cloud Cobra, Clan Diamond Shark, Clan Star Adder |
+Late Succession War - Renaissance (3020 - 3049) | HW Clan General |
+Clan Invasion (3050 - 3061) | HW Clan General, IS Clan General, Wolf's Dragoons |
+Civil War (3062 - 3067) | HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Society, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Clan Diamond Shark, Clan Hell's Horses, Clan Jade Falcon, Clan Wolf, Clan Wolf (in Exile), Escorpión Imperio, Kell Hounds, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf's Dragoons |
+Late Republic (3101 - 3130) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Clan Wolf, Clan Wolf (in Exile), Escorpión Imperio, Kell Hounds, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf's Dragoons |
+Dark Age (3131 - 3150) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Clan Wolf, Clan Wolf (in Exile), Escorpión Imperio, Federated Suns, Kell Hounds, Lyran Commonwealth, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Scorpion Empire, Wolf's Dragoons |
+ilClan (3151 - 9999) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Federated Suns, Kell Hounds, Lyran Commonwealth, Mercenary, Rasalhague Dominion, Raven Alliance, Scorpion Empire, Star League (Clan Smoke Jaguar), Star League (Clan Wolf), Vesper Marches, Wolf Empire, Wolf's Dragoons |
+Related machines
+Grendel
+45 tons · Clan · 13 variants · BV 1465 to 2290
+Its partner in the Clan Invasion box. Ten tons heavier, much faster, and it jumps.
+Black Hawk
+50 tons · Clan · 18 variants · BV 1413 to 2761
+The Nova. Also in the Clan Invasion box, a medium that carries twelve ER medium lasers in the Prime.
+Jenner
+35 tons · Inner Sphere · 14 variants · BV 702 to 1269
+Their light machine of the same weight. Faster and jumps, with four medium lasers and far less reach.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Adder in the opposing force and let the AI drive it.
+Common questions
+What is the best Adder configuration?
+The E for value: six damage at short range for under 1300 Battle Value. The A is the best missile configuration, and the S, with sixteen machine guns, is a frightening close-range scout. The Prime in the Clan Invasion box is a good long-range machine but runs hot.
+Why is the Adder called the Puma?
+Puma is the code name Inner Sphere forces gave it when they first met it during the invasion. Adder is the Clan name. The miniature in the Clan Invasion box is sold as the Adder.
+Can the Adder jump?
+Only the L configuration, from 3147. Every other Adder has no jump jets, which is unusual for a Clan light OmniMech.
+Why does every Adder carry a flamer?
+The flamer is fixed to the chassis, not mounted in a pod, so every configuration keeps it. It is useful against infantry and for adding heat to an enemy at close range.
+Who built the Adder?
+Clan Star Adder designed it in preparation for the invasion, and it was in production by 3010. By 3045 it had spread through the Clans by trade and Trial.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

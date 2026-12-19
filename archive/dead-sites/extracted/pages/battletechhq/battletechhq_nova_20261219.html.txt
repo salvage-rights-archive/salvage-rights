@@ -1,0 +1,197 @@
+SOURCE: https://battletechhq.com/nova/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_nova_20261219.html
+TITLE: Nova (Black Hawk): Every Configuration Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Nova
+Nova
+50 tons · Clan OmniMech · 18 configurations · 2870 to 3142
+Fifty tons, two arms full of lasers, and handholds on the hull for the Elementals who ride it into battle.
+Its name is Nova. The Inner Sphere calls it the Black Hawk. Neither name tells you the first thing about it, which is that it was built to carry infantry.
+Clan Hell's Horses designed it, and the Horses have always believed that a BattleMech fights best with Elementals at its side. The Nova was the first OmniMech built with hardpoints that let battle armour climb on and drop off quickly. Every later design that does the same learned it here. Tokasha MechWorks began production in 2870.
+Its first battle was in 2872, on Foster. The Horses, Clan Coyote and Kindraa Payne attacked Kindraa Smythe-Jewel together, and when it was over Kindraa Smythe-Jewel no longer existed. The record does not say how much of that the Nova did. It does say the Nova was there.
+Then the Ghost Bears took the factory. In 2921 Clan Ghost Bear won Tokasha, and Nova production in the homeworlds stopped. For a century and a half, Tokasha made spare parts and nothing more. Clan Jade Falcon restarted production on Sudeten in 3073. The machines we fielded in between were kept running by my caste, one repair at a time.
+And the Prime. Twelve ER medium lasers. Eighteen double heat sinks. A warrior who fires every laser produces nearly twice the heat the machine can shed. The Inner Sphere looks at this and concludes the designers made an error. They did not. A Nova Prime does not fire twelve lasers every turn. It fires six, then six again, and chooses the turn when it fires all twelve. That is a decision for the warrior, not a flaw in the machine.
+What it is. Fifty tons. Walk five, run eight, jump five, on a 250 extralight engine. Every one of the 18 configurations in the table below shares that frame, those legs and that armour. What changes is in the pods.
+A note on this one. Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.
+2026 Core Rulebook: Ultra autocannons no longer jam, so the B can double-tap its Ultra AC/5 every turn. Anti-missile systems can now fire twice a turn, which helps the A and the S, and the K's rotary AC/2 unjams in the Movement Phase without losing the turn. What changed in the new rules →
+Why it earns its tonnage
+Fifty tons. Walk five, run eight, jump five. An Inner Sphere medium of 3050 manages that movement and carries perhaps two thirds of the Nova's firepower. The Nova can afford both because it is built from Clan technology: an extralight engine that survives a side-torso loss, double heat sinks, and weapons that weigh less and reach further than theirs.
+On the Alpha Strike card the Prime is 5/5/0. A WVR-6R, the medium they put in their own starter box, is 2/2/1. The Nova Prime more than doubles it at short and medium range, and pays for it in Battle Value: 2663 to the Wolverine's 1101.
+Understand the pods and you understand the machine. The frame, the engine, the armour and the jump jets are fixed. Everything that fires is pod-mounted, and my caste can change one configuration into another between battles. Every Nova on this page has the same five points of armour and the same three of structure. The difference between them is entirely what it shoots.
+Built to carry infantry
+The Hell's Horses do not fight the way other Clans fight. They believe in combined arms: BattleMechs, vehicles and Elementals working as one force. The Nova was designed for that. The handholds and mounting points on its hull let a Point of Elementals ride it to the battle and drop off where they are needed. Every Clan now builds OmniMechs this way. The Nova was the first.
+After the Ghost Bears took Tokasha in 2921, the remaining Novas spread through the Clans by trade, salvage and Trial. Clan Coyote produced the E. Clan Star Adder produced the H. The Horses themselves went on using it as a test platform, which is where the F and its hyper-assault Gauss rifle came from. When the Clans invaded the Inner Sphere, the Nova came with them, and the Draconis Combine studied captured examples closely enough to build their own Black Hawk-KU.
+How these are rated
+Every verdict below is against other Nova configurations . Every configuration shares the same armour, structure and movement, so the Trap test compares firepower and Battle Value alone. It still finds one: the C, with its Gauss rifle, is beaten by the cheaper B.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 18 Nova variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The configurations worth arguing about
+All 18 are in the table further down. These are the ones that change what you are actually facing.
+Prime: twelve lasers and a heat problem
+Solid
+50 tons · BV 2663 · PV 41 · Skirmisher · 2870
+Walk 5 / Run 8 / Jump 5 · 18 Clan Double · 250 XL (Clan) Engine
+12x ER Medium Laser
+Twelve ER medium lasers and the heat problem that comes with them. Five damage at short and medium, nothing at long. Iconic, and dearer than the H, which does the same job better.
+H: the Prime done properly
+Worth it
+50 tons · BV 1832 · PV 45 · Skirmisher · 3059
+Walk 5 / Run 8 / Jump 5 · 20 Clan Double · 250 XL (Clan) Engine
+10x Heavy Medium Laser
+Clan Star Adder's answer to the Prime: ten heavy medium lasers and twenty double heat sinks. More damage than the Prime at short and medium, and it costs over 800 less Battle Value. What the Prime should have been.
+E: the one for the Clan Invasion
+Worth it
+50 tons · BV 2078 · PV 40 · Skirmisher · 3054
+Walk 5 / Run 8 / Jump 5 · 14 Clan Double · 250 XL (Clan) Engine
+3x ER Medium Laser, 1x ATM 12
+Clan Coyote's configuration: an ATM 12 and three ER medium lasers. Six damage at short, five at medium, one at long, for over 500 less than the Prime. The Nova to take in the Clan Invasion era.
+G: the hardest hitter
+Worth it
+50 tons · BV 1822 · PV 46 · Skirmisher · 3092
+Walk 5 / Run 8 / Jump 5 · 14 Clan Double · 250 XL (Clan) Engine
+7x ER Small Laser, 1x ProtoMech AC/8, 2x Improved Heavy Medium Laser
+Seven ER small lasers, two improved heavy mediums and a ProtoMech autocannon. Seven damage at short and medium, the most of any Nova. The best close-range configuration in the record.
+A: the sniper
+Solid
+50 tons · BV 2422 · PV 35 · Sniper · 2870
+Walk 5 / Run 8 / Jump 5 · 14 Clan Double · 250 XL (Clan) Engine
+2x ER PPC, 1x Medium Pulse Laser, 2x Anti-Missile System
+Two ER PPCs, a medium pulse laser and two anti-missile systems. A sniper that does three damage at every range. Samson Furey of Wolf's Dragoons fought in a modified A.
+U: the one with a sword
+Situational
+50 tons · BV 1413 · PV 39 · Striker · 3077
+Walk 5 / Run 8 / Jump 5 · 14 Clan Double · 250 XL (Clan) Engine
+3x Micro Pulse Laser, 3x Heavy Medium Laser, 8x Machine Gun
+Built for boarding actions, with a sword: the first Clan unit with a dedicated melee weapon. Micro pulse lasers, heavy mediums, eight machine guns and ECM. Six damage at short and almost nothing beyond it. A specialist for a fight inside a ship.
+On the table
+Fielding one. Watch your heat on the Prime. Fire half the lasers on the turns you move a long way and all of them only when the shot matters. Use the jump jets to reach cover. Fifty tons of Clan medium has the armour of a fifty-ton machine, not of a heavy, and a warrior who stands in the open will lose the Nova before the firepower has done its work. If you play combined arms, put Elementals on it. That is what it was built for.
+Opposing one. If you are reading this from the Inner Sphere: range. Most Nova configurations do nothing at long range. The Prime, the H, the G and the T all have zero long-range damage. Keep it at a distance and make it walk to you through your fire. Then look at the heat. A Prime that has fired every laser twice will be shutting down, and a shut-down Nova is a very easy target. At 1413 to 2761 Battle Value it is never cheap, but it is still only fifty tons of armour.
+Against OpFor Command
+If you run solo games with our AI opponent , the Nova is mostly one behaviour. 12 of the 18 configurations are tagged Skirmisher.
+All 18 carry jump 5, so the engine will use terrain and elevation with every Nova it fields.
+The A , B and C are Snipers and will hold a firing lane.
+The D is a Missile Boat and stays at the back.
+The K is a Brawler and the U a Striker. Those two come looking for you.
+A Skirmisher Nova with no long-range weapons will close fast. Make sure you have something that can hit it before it arrives.
+All 18 configurations
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Nova Prime, H and E side by side? Open them in Mech Compare , then swap in any other configuration.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Early Succession War |
+A | 2870 | 2422 | 35 | Sniper | 2x ER PPC, 1x Medium Pulse Laser, 2x Anti-Missile System | 3/3/3 | Solid |
+B | 2870 | 1543 | 32 | Sniper | 1x Large Pulse Laser, 1x Ultra AC/5, 2x Machine Gun, 1x ER Small Laser | 3/3/2 | Solid |
+C | 2870 | 1515 | 31 | Sniper | 1x Gauss Rifle, 1x SRM 4, 1x Small Pulse Laser | 2/3/2 | Trap beaten by B |
+D | 2870 | 1450 | 29 | Missile Boat | 1x LB 5-X AC, 1x LRM 20 | 2/2/2 | Situational |
+Prime | 2870 | 2663 | 41 | Skirmisher | 12x ER Medium Laser | 5/5/0 | Solid |
+Clan Invasion |
+S | 3050 | 2056 | 43 | Skirmisher | 6x Medium Pulse Laser, 4x Machine Gun, 1x Anti-Missile System | 6/5/0 | Solid |
+E | 3054 | 2078 | 40 | Skirmisher | 3x ER Medium Laser, 1x ATM 12 | 6/5/1 | Worth it |
+H | 3059 | 1832 | 45 | Skirmisher | 10x Heavy Medium Laser | 6/6/0 | Worth it |
+Jihad |
+F | 3068 | 1976 | 36 | Skirmisher | 3x ER Medium Laser, 1x HAG/20 | 4/4/2 | Situational |
+U | 3077 | 1413 | 39 | Striker | 3x Micro Pulse Laser, 3x Heavy Medium Laser, 8x Machine Gun | 6/3/0 | Situational |
+Early Republic |
+G | 3092 | 1822 | 46 | Skirmisher | 7x ER Small Laser, 1x ProtoMech AC/8, 2x Improved Heavy Medium Laser | 7/7/0 | Worth it |
+I | 3094 | 2224 | 42 | Skirmisher | 5x Improved Heavy Medium Laser, 1x ER PPC | 5/5/2 | Solid |
+Late Republic |
+J | 3128 | 2295 | 33 | Skirmisher | 1x ER PPC, 1x Streak LRM 15 | 3/3/3 | Solid |
+Dark Age |
+K | 3134 | 1932 | 36 | Brawler | 1x Rotary AC/2, 1x ER Large Laser, 2x ER Medium Laser | 4/4/2 | Solid |
+L | 3134 | 2177 | 30 | Skirmisher | 2x Improved Heavy Large Laser, 2x Plasma Cannon | 2/2/0 | Situational |
+X | 3137 | 2761 | 40 | Skirmisher | 1x TSEMP Cannon, 6x ER Medium Laser | 4/4/0 | Situational |
+R | 3140 | 1597 | 36 | Skirmisher | 6x AP Gauss Rifle, 4x Medium Re-engineered Laser | 4/4/0 | Solid |
+T | 3142 | 1579 | 42 | Skirmisher | 12x Medium Chemical Laser | 6/6/0 | Worth it |
+Where and when you can field it
+Availability for the Prime by era, straight off the Master Unit List.
+Era | Available to |
+Early Succession War (2781 - 2900) | Clan Fire Mandrill, Clan Ghost Bear, Clan Star Adder |
+Late Succession War - LosTech (2901 - 3019) | HW Clan General |
+Late Succession War - Renaissance (3020 - 3049) | HW Clan General |
+Clan Invasion (3050 - 3061) | HW Clan General, IS Clan General, Wolf's Dragoons |
+Civil War (3062 - 3067) | HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Society, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Clan Hell's Horses, Clan Jade Falcon, Clan Wolf, Clan Wolf (in Exile), Escorpión Imperio, Rasalhague Dominion, Raven Alliance, Republic of the Sphere |
+Late Republic (3101 - 3130) | Clan Hell's Horses, Clan Jade Falcon, Clan Wolf, Clan Wolf (in Exile), Escorpión Imperio, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf's Dragoons |
+Dark Age (3131 - 3150) | Clan Hell's Horses, Clan Jade Falcon, Clan Wolf, Clan Wolf (in Exile), Escorpión Imperio, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Scorpion Empire, Wolf's Dragoons |
+ilClan (3151 - 9999) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Mercenary, Rasalhague Dominion, Raven Alliance, Scorpion Empire, Star League (Clan Jade Falcon), Star League (Clan Smoke Jaguar), Wolf's Dragoons |
+Related machines
+Black Hawk-KU
+60 tons · Inner Sphere · 12 variants · BV 1303 to 2377
+The Draconis Combine's copy, built by studying captured Novas. Heavier, Inner Sphere technology, and its own set of configurations.
+Black Hawk (Standard)
+50 tons · Clan · 2 variants · BV 2161 to 2317
+A standard BattleMech version of the Nova, without the pods. Fixed loadouts, the same frame.
+Grendel
+45 tons · Clan · 13 variants · BV 1465 to 2290
+Its partner in the Clan Invasion box. A lighter, faster Clan OmniMech that does a similar job at medium range.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Nova in the opposing force and let the AI drive it.
+Common questions
+What is the best Nova configuration?
+For Clan Invasion games, the E: an ATM 12 and three ER medium lasers, six damage at short range for well under the Prime's Battle Value. The H does the Prime's job better with heavy medium lasers. In later eras, the G hits hardest of any Nova, and the T is the cheapest way to get six damage at short and medium.
+Why is the Nova called the Black Hawk?
+Black Hawk is the code name the Inner Sphere gave it during the Clan Invasion, before they knew what the Clans called their machines. Nova is the Clan name. Both names are in use, and the miniature in the Clan Invasion box is sold as the Nova.
+Does the Nova Prime really overheat that much?
+Yes. Twelve ER medium lasers produce nearly twice the heat its eighteen double heat sinks can remove. Fire them all twice in a row and it will shut down. Fire half of them and it can keep going all game.
+Who built the Nova?
+Clan Hell's Horses designed it, and Tokasha MechWorks began producing it in 2870. Clan Ghost Bear took Tokasha in 2921 and production in the Clan homeworlds stopped. Clan Jade Falcon restarted it on Sudeten in 3073.
+What is the Black Hawk-KU?
+An Inner Sphere OmniMech the Draconis Combine built by studying captured Novas. It is a different, heavier machine with its own entry, but it exists because of this one.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

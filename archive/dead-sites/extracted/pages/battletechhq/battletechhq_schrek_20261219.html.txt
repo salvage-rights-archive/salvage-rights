@@ -1,0 +1,156 @@
+SOURCE: https://battletechhq.com/schrek/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_schrek_20261219.html
+TITLE: Schrek PPC Carrier: Every Variant Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Vehicles › Schrek PPC Carrier
+Schrek PPC Carrier
+80 tons · Tracked · Inner Sphere · 6 variants · 2813 to 3120
+Three PPCs and thirty heat sinks, on the same hull as the Demolisher.
+Three PPCs and enough heat sinks to fire them every turn. A gun platform on tracks.
+The Schrek PPC Carrier is the long arm of a tank company. It hits 3/3/3 on the Alpha Strike card, the same at every range, and it can do that turn after turn because it runs on a fusion engine with thirty heat sinks. Few units in the Succession Wars put out that much long-range damage for 935 Battle Value.
+The catch is everything near it. It is slow, its seven tons of armour are thin for eighty tons, and PPCs struggle at close range. Crews disliked it for exactly those reasons, and it was rarely sent anywhere without an escort, usually the Demolisher.
+Aldis Industries built it in 2813 on the same hull as the Demolisher, trading the autocannons for PPCs and heat sinks. Its fusion engine made it rare and expensive through the Succession Wars, and many were stripped for parts in the Third Succession War. It only became common again after the War of 3039.
+What it is. Eighty tons on tracks, a 240 fusion engine, cruising at three and running at five, three PPCs in the turret. 6 variants on record, from 2813 to 3120.
+Why it earns its tonnage
+Range. Three PPCs reach eighteen hexes and do ten damage each. A Schrek that is left alone on a hill will take something apart over a few turns, and the enemy has to come through your other units to reach it.
+What never changed. Every Schrek keeps the turret and 3 at long range on the card. The XL model is the only one that moves faster than three.
+The Demolisher's partner
+Aldis built the Schrek on the Demolisher hull, and the two belong together. The Demolisher holds the close ground, the Schrek fires over it. On its own the Schrek is vulnerable to anything fast enough to get close, and to counter-battery fire.
+The Third Succession War was hard on it. Fusion engines were too valuable to lose, so many Schreks were broken up for parts, and some were rebuilt as autocannon carriers on combustion engines. The PPC Carrier came back properly in the Clan Invasion era, with XL engines and heavy ferro-fibrous armour.
+What changes when it is a tank
+No heat. A vehicle never builds heat, so it fires everything that reaches, every turn.
+Motive damage. Hits can damage the drive system, costing movement or leaving the vehicle immobile. Tracked vehicles like this one are the least likely to suffer it.
+Crew, not pilot. Critical hits can stun the crew, jam the turret or knock out weapons.
+The full picture, with how to field tanks next to 'Mechs and Battle Armor, is in our combined arms guide .
+How these are rated
+Every verdict below is against other Schrek PPC Carrier configurations , almost always within the same era. Vehicles use the same rating scale as our 'Mech guides, with one addition: because tank variants often change speed, a variant only counts as beaten if the cheaper one is at least as fast.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, artillery, anti-infantry weapons, experimental kit.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure and on movement, and carries every special ability it has.
+Only the Trap tier is calculated, from the variant data rather than by me. The other three are my opinion. 0 of the 6 Schrek PPC Carrier variants fail the Trap test. The full rating scale is here .
+The variants worth arguing about
+All 6 are in the table further down. These are the ones that change how you think about the chassis.
+Schrek PPC Carrier: the original
+Worth it
+80 tons · BV 935 · PV 25 · Sniper · 2813
+Cruise 3 / Flank 5 · Tracked · AS 3/3/3, armour 4, structure 4
+3x PPC (turret)
+Three PPCs, 3/3/3 on the card, 935 BV. The best long-range firepower per BV in the Succession Wars.
+Schrek PPC Carrier (Anti-Infantry): the one with a machine gun
+Situational
+80 tons · BV 881 · PV 23 · Sniper · 2833
+Cruise 3 / Flank 5 · Tracked · AS 3/3/3, armour 3, structure 4
+3x PPC, anti-infantry weapon
+Gives up armour for a small anti-infantry weapon. Armour 3 on the card is a lot to give for a gun you will rarely fire. Only if infantry are a real threat.
+Schrek PPC Carrier (XL): the fast one
+Worth it
+80 tons · BV 1074 · PV 28 · Sniper · 3058
+Cruise 4 / Flank 6 · Tracked · AS 3/3/3, armour 5, structure 4
+3x PPC, XL engine, heavy ferro-fibrous armour
+An XL engine makes it walk four, and heavy ferro-fibrous armour gives it armour 5. Faster and tougher for 1074 BV.
+Schrek PPC Carrier (C3M): the lance leader
+Situational
+80 tons · BV 993 · PV 34 · Sniper · 3076
+Cruise 3 / Flank 5 · Tracked · AS 2/3/3, armour 4, structure 4
+2x PPC, Light PPC, C3 master, Guardian ECM, AMS
+One PPC becomes a light PPC to make room for a C3 master, ECM and anti-missile system. Worth it only if you are building a C3 network around it.
+Schrek PPC Carrier (LB-X): the modern one
+Solid
+80 tons · BV 1258 · PV 32 · Sniper · 3120
+Cruise 3 / Flank 5 · Tracked · AS 3/3/3, armour 7, structure 4
+PPC, 2x LB 10-X AC, CASE, hardened armour
+Two PPCs become LB 10-X autocannons and the armour is hardened. Armour 7 on the card, the toughest Schrek. Still 3/3/3, now with flak against aircraft.
+On the table
+Crewing one. Find a hill with a view and stay there. Fire every turn: you have the heat sinks for it. Keep a Demolisher, a Manticore or a pair of Bulldogs between the Schrek and the enemy, because anything that reaches it will win. If something fast gets close, move away from it rather than letting it sit inside your minimum range.
+Opposing one. Rush it. It cannot run and it hates close range. Light 'Mechs and hovercraft that get round its escort will kill it, and a motive hit will leave it stuck. If you have artillery or LRMs with indirect fire, it is a big, slow target.
+Against OpFor Command
+Our AI opponent fields vehicles too, and drives them by their Master Unit List role. The 6 Schrek PPC Carrier variants split into 6 Snipers. OpFor plays vehicles without heat and reminds you of motive damage on every order, so a Schrek PPC Carrier in the opposing force behaves like a tank, not a slow 'Mech.
+All 6 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0. Movement is cruise and flank in Classic BattleTech hexes.
+Variant | Intro | BV | PV | Role | Move | S/M/L | Arm/Str | Specials | Verdict |
+Early Succession War |
+Standard | 2813 | 935 | 25 | Sniper | 3/5 | 3/3/3 | 4/4 | ENE, SRCH, TUR(3/3/3) | Worth it |
+(Anti-Infantry) | 2833 | 881 | 23 | Sniper | 3/5 | 3/3/3 | 3/4 | SRCH, TUR(3/3/3) | Situational |
+Clan Invasion |
+(XL) | 3058 | 1074 | 28 | Sniper | 4/6 | 3/3/3 | 5/4 | ENE, SRCH, TUR(3/3/3) | Worth it |
+Jihad |
+(Armor) | 3072 | 1040 | 27 | Sniper | 3/5 | 3/3/3 | 5/4 | ENE, SRCH, TUR(3/3/3) | Solid |
+(C3M) | 3076 | 993 | 34 | Sniper | 3/5 | 2/3/3 | 4/4 | AMS, C3M, ECM, MHQ5, SRCH, TAG, TUR(2/3/3) | Situational |
+Late Republic |
+(LB-X) | 3120 | 1258 | 32 | Sniper | 3/5 | 3/3/3 | 7/4 | CASE, CR, FLK1/1/1, SRCH, TUR(3/3/3, FLK1/1/1) | Solid |
+Other vehicles doing a similar job
+Demolisher Heavy Tank
+80 tons · Inner Sphere · 9 variants · BV 891 to 1585
+Same hull, two AC/20s. The close-range partner it was built to work with.
+Manticore Heavy Tank
+60 tons · Inner Sphere · 10 variants · BV 957 to 1241
+Twenty tons lighter with one PPC and missiles. Less reach, more flexible.
+Schrek AC Carrier
+80 tons · Inner Sphere · 2 variants · BV 773 to 1005
+The combustion-engined field refit with autocannons, built when fusion engines ran out.
+More vehicle guides: Demolisher , Manticore , Bulldog , Pegasus .
+Take it to the table
+⚙ Build a force around it
+Switch on combat vehicles in the Lance Builder, track BV and tonnage live, and print the roster.
+⚔ Track it in a game
+The Game Tracker handles vehicle armour, structure and motive damage alongside your 'Mechs.
+Common questions
+What is the best Schrek variant?
+The original is excellent in the Succession Wars. Once XL engines arrive, the XL version is faster and better armoured for a modest increase in BV.
+How far can a Schrek shoot?
+Its PPCs reach 18 hexes in Classic BattleTech, with a minimum range of three. In Alpha Strike it does 3 damage at short, medium and long range.
+Why do Schreks need escorts?
+They are slow, thinly armoured for eighty tons, and PPCs are less effective at close range. Without something to keep enemies away, a Schrek is an easy kill.
+Stats on this page are generated from our vehicle database, which follows the Master Unit List for Battle Value, Point Value, introduction dates and Alpha Strike values. Weapon loadouts and history are from the Technical Readouts as summarised on Sarna.net . If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

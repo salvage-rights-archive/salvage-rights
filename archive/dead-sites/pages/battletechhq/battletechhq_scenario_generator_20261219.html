@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BattleTech Scenario Generator: Missions and Maps | BattleTech HQ</title>
+    <meta name="description" content="Roll a BattleTech mission, map sheet layout, deployment zones and objectives in one tap. Classic or Alpha Strike, and it feeds OpFor Command and the Campaign Tracker.">
+    <meta name="keywords" content="BattleTech scenario generator, BattleTech mission generator, BattleTech map generator, Alpha Strike scenario, BattleTech deployment zones, solo BattleTech">
+    <link rel="canonical" href="https://battletechhq.com/scenario-generator">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://battletechhq.com/scenario-generator">
+    <meta property="og:title" content="BattleTech Scenario Generator: Missions and Maps">
+    <meta property="og:description" content="Roll a mission, a map sheet layout, deployment zones and objectives for Classic BattleTech or Alpha Strike. Free, in the browser.">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BattleTech Scenario Generator: Missions and Maps">
+    <meta name="twitter:description" content="Roll a mission, a map sheet layout, deployment zones and objectives for Classic BattleTech or Alpha Strike. Free, in the browser.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+<style>
+  :root { --or:#ff8c00; --ink:#e8e4da; --dim:#8b8578; --line:#242424; --pan:#141414; --bg:#0d0d0d;
+          --you:#ff8c00; --opp:#ff5c7a; }
+  body { background:var(--bg); color:var(--ink); }
+  .wrap { max-width:1100px; margin:0 auto; padding:18px 16px 60px; }
+  .wrap h1 { font-family:'Rajdhani',sans-serif; font-size:1.9rem; margin:14px 0 2px; letter-spacing:.02em; }
+  .wrap h1 em { color:var(--or); font-style:normal; }
+  .sub { color:var(--dim); font-size:.86rem; margin-bottom:18px; line-height:1.6; max-width:var(--measure, 70ch); }
+  .panel { background:var(--pan); border:1px solid var(--line); border-radius:8px; padding:16px; margin-bottom:14px; }
+  .lbl { font-family:'Share Tech Mono',ui-monospace,monospace; font-size:.68rem; color:var(--dim);
+         letter-spacing:.12em; text-transform:uppercase; margin:0 0 8px; font-weight:400; }
+  .btn { background:transparent; color:var(--ink); border:1px solid #3a3a3a; border-radius:4px; padding:10px 14px;
+         font-family:'Rajdhani',sans-serif; font-weight:600; letter-spacing:.05em; text-transform:uppercase;
+         font-size:.82rem; cursor:pointer; min-height:44px; text-decoration:none; display:inline-flex; align-items:center; }
+  .btn:hover { border-color:var(--or); color:var(--or); }
+  .btn.pri { background:#8a1b12; border-color:#8a1b12; color:#fff; }
+  .btn.pri:hover { background:#a52216; color:#fff; }
+  .btn.big { font-size:1rem; padding:12px 22px; }
+  .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:14px; }
+  .controls label { display:flex; flex-direction:column; gap:5px; font-size:.75rem; color:var(--dim);
+                    font-family:'Rajdhani',sans-serif; letter-spacing:.06em; text-transform:uppercase; }
+  .controls select { background:#0d0d0d; color:var(--ink); border:1px solid #333; border-radius:4px;
+                     padding:10px; font-family:inherit; font-size:.92rem; min-height:44px; text-transform:none; letter-spacing:0; }
+  .check { flex-direction:row !important; align-items:center; gap:8px !important; align-self:end; min-height:44px; }
+  .check input { width:20px; height:20px; accent-color:var(--or); }
+  .hint { color:var(--dim); font-size:.8rem; line-height:1.6; }
+  .warn { color:#e3bd63; }
+  .hide { display:none !important; }
+  .camp-banner { border-color:#8a1b12; }
+  .out-grid { display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:14px; align-items:start; }
+  @media (max-width:860px){ .out-grid { grid-template-columns:1fr; } }
+  .mission-name { font-family:'Rajdhani',sans-serif; font-size:1.55rem; font-weight:700; color:var(--or); margin:0 0 2px; }
+  .mission-meta { font-family:'Share Tech Mono',ui-monospace,monospace; font-size:.72rem; color:var(--dim); letter-spacing:.06em; margin-bottom:10px; }
+  .brief { color:#cfcabd; line-height:1.7; margin:0 0 10px; font-size:.95rem; }
+  .brief .comp { color:var(--dim); }
+  .sec { margin-top:16px; }
+  .sec h2 { font-family:'Share Tech Mono',ui-monospace,monospace; font-size:.68rem; color:var(--dim);
+            letter-spacing:.12em; text-transform:uppercase; margin:0 0 6px; font-weight:400; border:0; padding:0; }
+  .sec ul { margin:0; padding-left:1.15em; color:#cfcabd; line-height:1.7; font-size:.92rem; }
+  .sec li { margin-bottom:4px; }
+  .sec p { margin:0 0 6px; color:#cfcabd; line-height:1.7; font-size:.92rem; }
+  .side-you { color:var(--you); font-weight:600; }
+  .side-opp { color:var(--opp); font-weight:600; }
+  .map-box { background:#0a0a0a; border:1px solid var(--line); border-radius:6px; padding:8px; }
+  .map-box svg { display:block; width:100%; height:auto; touch-action:manipulation; }
+  .legend { display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:10px; font-size:.74rem; color:var(--dim); }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .legend i { width:14px; height:14px; border-radius:3px; display:inline-block; border:1px solid #000; }
+  .sheets { margin:10px 0 0; padding-left:1.15em; color:#cfcabd; line-height:1.7; font-size:.9rem; }
+  .actions { margin-top:14px; }
+  .status { margin-top:10px; min-height:1.2em; }
+  .explain { max-width:var(--measure, 70ch); color:#bbb; line-height:1.75; }
+  .explain h2 { font-family:'Rajdhani',sans-serif; color:var(--or); font-size:1.4rem; margin:34px 0 8px; }
+  .explain p, .explain li { color:#bbb; }
+  @media print {
+    header, footer, .no-print, .explain, .skip-link { display:none !important; }
+    body { background:#fff; color:#000; }
+    .panel { border-color:#999; background:#fff; }
+    .brief, .sec p, .sec ul, .sheets { color:#000; }
+    .out-grid { grid-template-columns:1fr; }
+  }
+</style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://battletechhq.com/scenario-generator#app","name":"Scenario Generator","url":"https://battletechhq.com/scenario-generator","description":"Roll a BattleTech mission, map sheet layout, deployment zones and objectives in one tap. Classic or Alpha Strike, and it feeds OpFor Command and the Campaign Tracker.","applicationCategory":"GameApplication","operatingSystem":"Any (runs in a web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://battletechhq.com/assets/images/og-default.jpg","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"}},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools" aria-current="page">Tools</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<div class="wrap">
+  <p class="breadcrumb no-print"><a href="/">Home</a> &rsaquo; <a href="/tools">Tools</a> &rsaquo; Scenario Generator</p>
+  <h1>Scenario <em>Generator</em></h1>
+  <p class="sub">One tap rolls the mission, the objectives, how to lay out the map sheets and where each side deploys.
+  Play it with a friend, hand it to <a href="/opfor-command" style="color:var(--or)">OpFor Command</a> to play solo,
+  or attach it to a mission in the <a href="/campaign" style="color:var(--or)">Campaign Tracker</a>.</p>
+
+  <div class="panel camp-banner hide" id="camp-banner">
+    <p class="lbl">From your campaign</p>
+    <p class="hint" style="margin:0" id="camp-line"></p>
+  </div>
+
+  <div class="panel no-print" id="setup">
+    <div class="controls">
+      <label>Rules
+        <select id="o-rules">
+          <option value="classic">Classic BattleTech</option>
+          <option value="as">Alpha Strike</option>
+        </select>
+      </label>
+      <label>Force size
+        <select id="o-force">
+          <option value="skirmish">Skirmish: 1 or 2 a side</option>
+          <option value="lance" selected>Lance or Star: 4 or 5 a side</option>
+          <option value="double">Two lances: 8 to 10 a side</option>
+          <option value="company">Company: 12 or more a side</option>
+        </select>
+      </label>
+      <label>Mission
+        <select id="o-mission"><option value="any">Any mission</option></select>
+      </label>
+      <label>Terrain
+        <select id="o-terrain"><option value="any">Mixed, at random</option></select>
+      </label>
+      <label class="check"><input type="checkbox" id="o-wx"> Roll weather and light</label>
+    </div>
+    <div class="row">
+      <button class="btn pri big" id="btn-roll" type="button">Roll a scenario</button>
+      <button class="btn" id="btn-map" type="button">Re-roll the map only</button>
+    </div>
+  </div>
+
+  <div id="out" class="hide">
+    <div class="out-grid">
+      <div class="panel">
+        <p class="mission-name" id="m-name"></p>
+        <div class="mission-meta" id="m-meta"></div>
+        <p class="brief" id="m-brief"></p>
+        <div class="sec"><h2>Victory</h2><div id="m-win"></div></div>
+        <div class="sec"><h2>Objectives</h2><ul id="m-obj"></ul></div>
+        <div class="sec"><h2>Deployment</h2><ul id="m-dep"></ul></div>
+        <div class="sec"><h2>Bonus objectives</h2><ul id="m-bonus"></ul></div>
+        <div class="sec hide" id="wx-sec"><h2>Conditions</h2><p id="m-wx"></p></div>
+      </div>
+      <div class="panel">
+        <p class="lbl" id="map-title">Map</p>
+        <div class="map-box" id="map"></div>
+        <div class="legend" id="legend"></div>
+        <ul class="sheets" id="sheets"></ul>
+        <p class="hint" style="margin-top:8px">Use any mapsheet that matches the description, or build
+        it from terrain on a hex mat. The picture is a guide to where things go, not a copy of a
+        published sheet. Hex numbers read sheet, then column and row, as on a printed mapsheet.</p>
+      </div>
+    </div>
+
+    <div class="panel no-print actions">
+      <p class="lbl">Play it</p>
+      <div class="row">
+        <button class="btn pri" id="btn-opfor" type="button">Play solo in OpFor Command</button>
+        <button class="btn hide" id="btn-camp" type="button">Attach to campaign</button>
+        <button class="btn" id="btn-link" type="button">Copy link</button>
+        <button class="btn" id="btn-print" type="button">Print</button>
+      </div>
+      <p class="hint status" id="status" role="status" aria-live="polite"></p>
+      <p class="hint" style="margin:0">OpFor Command opens in a new tab with the objectives already set.
+      Add the force it commands there, or bring one from the Lance Builder. The link reproduces this exact
+      scenario, so you can send it to your opponent before game night.</p>
+    </div>
+  </div>
+
+  <div class="explain">
+    <h2>How it works</h2>
+    <p>Every scenario has four parts: a mission with a clear way to win, a map, a deployment and a turn
+    limit. The generator picks a mission, sizes the map to the forces you said you are bringing, lays
+    terrain across each sheet, then places the objectives and deployment zones so they make sense
+    together. A raid puts its targets deep in the defender's half. A breakthrough gives the attacker
+    the long way across. A hold mission puts the prize in the middle.</p>
+    <p>Map size follows the usual table habit: one mapsheet for a duel, two side by side for a lance on
+    each side, four for two lances and six for a company. A standard mapsheet is 15 hexes wide and 17
+    tall. In Alpha Strike the deployment depths are also given in inches, at two inches to the hex.</p>
+    <h2>Playing it solo</h2>
+    <p><strong>Play solo in OpFor Command</strong> sends the mission objectives across, with their hex
+    numbers, so the enemy works the objective rather than just walking at you. Set up its force there
+    as normal.</p>
+    <p>From the <a href="/campaign">Campaign Tracker</a>, use <strong>Roll map and deployment</strong> on
+    the current mission. The generator keeps the campaign's mission and target, rolls a battlefield for
+    it, and <strong>Attach to campaign</strong> puts the map and deployment on that mission's briefing.
+    Open the generator on its own with a campaign running and you can also swap the campaign's next
+    mission for the one you just rolled.</p>
+    <h2>Scenario rules are suggestions</h2>
+    <p>Target strength, turn limits and bonus objectives are scenario rules written for this tool, not
+    rules from a Catalyst book. They are there to give the game an ending. Change anything that does
+    not suit your table. Weather and light are off by default; if you turn them on, use whatever
+    environment rules you normally play with, or treat them as flavour.</p>
+  </div>
+</div>
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script>
+/* ============================================================================
+   Scenario Generator
+
+   Everything is rolled from two seeds: one for the mission (type, target,
+   briefing, bonus objectives, weather) and one for the battlefield (terrain,
+   objective markers, deployment). Both live in the URL hash, so a link
+   reproduces the scenario exactly and "re-roll the map" can keep the mission.
+
+   Hand-offs:
+   - OpFor Command reads #obj= (JSON list of {type,name}) and #rules=, the
+     same format the Campaign Tracker already sends it.
+   - The Campaign Tracker reads localStorage 'battletechScenario' on load and
+     on the storage event, so a tab left open updates by itself.
+   ========================================================================== */
+'use strict';
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, m =>
+  ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+/* --- seeded random -------------------------------------------------------- */
+function mulberry32(seed) {
+  let a = seed >>> 0;
+  return function () {
+    a = (a + 0x6D2B79F5) | 0;
+    let t = Math.imul(a ^ (a >>> 15), 1 | a);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+const newSeed = () => (1 + Math.floor(Math.random() * 2147483646));
+let R = Math.random;
+const ri = n => Math.floor(R() * n);
+const rr = (lo, hi) => lo + ri(hi - lo + 1);
+const pick = a => a[ri(a.length)];
+const weighted = list => {           // [[value, weight], ...]
+  const tot = list.reduce((a, x) => a + x[1], 0);
+  let n = R() * tot;
+  for (const [v, w] of list) { if ((n -= w) < 0) return v; }
+  return list[list.length - 1][0];
+};
+const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
+
+/* --- the table ------------------------------------------------------------- */
+const SW = 15, SH = 17;   // a standard mapsheet, in hexes
+const FORCES = {
+  skirmish: { cols:1, rows:1, depth:2 },
+  lance:    { cols:2, rows:1, depth:3 },
+  double:   { cols:2, rows:2, depth:3 },
+  company:  { cols:3, rows:2, depth:4 }
+};
+
+/* Targets borrow the Campaign Tracker's places so a campaign mission and a
+   generated one read like the same war. */
+const PLACES = ['the comms relay at Hazen Ridge','the supply depot outside Kelso',
+  'the airfield on the salt flats','a downed DropShip in the Tarn valley',
+  'the water reclamation plant','the rail junction at Mile 40',
+  'the listening post on Kestrel Hill','the ammunition dump at Grey Creek',
+  'the bridgehead over the Lethe','the ore processor at Pit Nine',
+  'the fuel farm south of the wire','the mag-lev terminus',
+  'the weather station at Corran Point','the pumping station on the old canal'];
+const PEOPLE = ['a stranded survey team','the employer\u2019s daughter and her staff',
+  'a defecting technician and the data she carries','two downed aerospace pilots',
+  'a field hospital that cannot move itself','the last of a shattered militia company',
+  'a ComStar adept nobody will explain','a prisoner the other side wants back'];
+const COMMANDERS = ['the enemy lance commander','their company commander',
+  'a decorated ace with a price on their head','the officer who burned Kelso',
+  'a Clan Star Captain on a vendetta','a defector the other side wants silenced'];
+
+/* role: who you are. 'attack' and 'defend' fix it; 'even' is a straight fight.
+   obj is the OpFor Command objective type; marks are objective markers. */
+const MISSIONS = {
+  meeting: { t:'Meeting Engagement', obj:'destroy', role:'even', turns:10, tgt:'place',
+    deploy:['edges','enter','corners'], marks:null,
+    brief:['Two columns walked into each other near {tgt}. Nobody planned this one and nobody is backing off.',
+           'Scouts on both sides reported the area near {tgt} clear. Both were wrong.'],
+    win:'Destroy or cripple more of the enemy than you lose. The game ends when one side is down to half its starting units, or at the end of turn {turns}. The side holding the field at the end may claim salvage.' },
+  raid: { t:'Objective Raid', obj:'destroy', role:'attack', turns:10, tgt:'place',
+    deploy:['edges','defcentre','reinf'], marks:{ n:[2,3], where:'deep', label:'Target' },
+    brief:['{Tgt} comes down this week. Put it out of action and do not get drawn into a stand-up fight.',
+           'Intelligence marks {tgt} as the soft spot in their line. Hit it and leave.'],
+    win:'You win by destroying {need} of the {n} targets and getting at least one unit off your home edge by the end of turn {turns}. The opposition wins by stopping you.' },
+  denial: { t:'Denial', obj:'destroy', role:'attack', turns:8, tgt:'place',
+    deploy:['edges','flank'], marks:{ n:[1,1], where:'centre', label:'Target' },
+    brief:['If we cannot hold {tgt}, nobody gets to use it. Wreck it and withdraw.'],
+    win:'You win by destroying the target before the end of turn {turns}. The opposition wins if it still stands.' },
+  hold: { t:'Hold the Line', obj:'hold', role:'defend', turns:8, tgt:'place',
+    deploy:['defcentre','reinf','edges'], marks:{ n:[1,1], where:'centre', label:'Hold' },
+    brief:['You are holding {tgt} until relief arrives. Ground given is ground you will pay for twice.',
+           '{Tgt} is the hinge of the whole line. Keep it.'],
+    win:'At the end of turn {turns}, whoever has a working unit in or next to the objective hex, and no enemy unit there, wins. If both or neither do, it is a draw.' },
+  recon: { t:'Recon in Force', obj:'recon', role:'attack', turns:10, tgt:'place',
+    deploy:['edges','enter','flank'], marks:{ n:[3,3], where:'deep', label:'Scan' },
+    brief:['Command wants eyes on {tgt} and is not paying for guesswork. Get in, get the scan, get out.'],
+    win:'A unit scans a site by ending its movement in or next to it. You win by scanning at least two sites and getting one unit that scanned off your home edge by the end of turn {turns}.' },
+  extract: { t:'Extraction', obj:'vip', role:'attack', turns:10, tgt:'people',
+    deploy:['edges','defcentre','flank'], marks:{ n:[1,1], where:'deep', label:'Pickup' },
+    brief:['{Tgt} has to come out with you. Everything else on this rock is secondary.'],
+    win:'A unit that ends its movement in the pickup hex collects the package and carries it from then on. If that unit is destroyed the package drops in its hex. You win by carrying it off your home edge by the end of turn {turns}.' },
+  breakthrough: { t:'Breakthrough', obj:'hold', role:'attack', turns:10, tgt:'edge',
+    deploy:['breakthrough'], marks:null,
+    brief:['The line breaks here or not at all. Get through and keep going.',
+           'Your relief force is on the far side of {tgt}. Get through to it.'],
+    win:'You win by moving half your starting units off the far edge by the end of turn {turns}. Units that leave by that edge are safe. The opposition wins by stopping you.' },
+  screen: { t:'Screen', obj:'hold', role:'defend', turns:8, tgt:'edge',
+    deploy:['breakthrough'], marks:null,
+    brief:['Sit between {tgt} and whatever is coming. You are buying time, not glory.'],
+    win:'The opposition is trying to get through you. It wins by moving half its starting units off your home edge by the end of turn {turns}. You win by stopping it.' },
+  hunt: { t:'Command Hunt', obj:'vip', role:'attack', turns:10, tgt:'commander',
+    deploy:['edges','corners','reinf'], marks:null,
+    brief:['{Tgt} is somewhere in that formation. Find them and finish it.'],
+    win:'Before the game, the opposition names one of its units as the commander, in writing, and reveals it the first time it is hit. You win by destroying that unit by the end of turn {turns}. The opposition wins if it survives.' }
+};
+
+/* Campaign mission types map onto these keys; the names match exactly. */
+const BY_NAME = Object.fromEntries(Object.entries(MISSIONS).map(([k, m]) => [m.t, k]));
+
+const COMPLICATIONS = [
+  'Local sensors are unreliable, so expect contact sooner than you would like.',
+  'There is civilian traffic in the area and both sides know it.',
+  'Ammunition resupply is not happening before this is over.',
+  'The opposition knows the ground and you do not.',
+  'Somebody has been here before you and left wreckage.',
+  'Your intelligence on their strength is a day old.',
+  'Relief is twelve hours out and nobody believes that number.',
+  'The command channel keeps dropping out. Expect to improvise.'
+];
+
+const BONUS = [
+  'First blood: the first side to destroy an enemy unit.',
+  'Bring your heaviest unit home with at least half its armour.',
+  'Lose no more than one unit.',
+  'End the game with a unit on the highest ground on the map.',
+  'Destroy the enemy\u2019s fastest unit.',
+  'Finish with every one of your units still able to move.',
+  'Destroy an enemy unit that is heavier than the unit that killed it.',
+  'Hold the field: have more working units on the map than the enemy at the end.'
+];
+
+const LIGHT = [['Daylight', 6], ['Dawn, with low sun from the east', 1], ['Dusk, light failing', 1], ['Night', 2]];
+const WEATHER = [['clear skies', 5], ['light rain', 2], ['heavy rain', 1], ['fog over low ground', 1],
+                 ['strong wind', 1], ['falling snow', 1], ['extreme heat', 1]];
+
+/* --- terrain --------------------------------------------------------------- */
+const T = { clear:'clear', lw:'lw', hw:'hw', rough:'rough', w1:'w1', w2:'w2', bld:'bld', pave:'pave' };
+const FILL = { clear:'#2b3322', lw:'#3e6a2d', hw:'#1f4219', rough:'#5c4c33', w1:'#2e6f8e', w2:'#1d4a6c',
+               bld:'#6e6e6e', pave:'#47474a' };
+const LEGEND = [['clear','Clear'],['lw','Light woods'],['hw','Heavy woods'],['rough','Rough'],
+                ['w1','Water, depth 1'],['w2','Water, depth 2'],['bld','Building'],['pave','Road']];
+
+const THEMES = {
+  grass:    { name:'Open grassland', note:'long sight lines and little cover', make:s => {
+              hills(s, rr(1,2), 4, 8, 0.15); scatter(s, T.lw, rr(2,4), 2, 5); scatter(s, T.hw, rr(0,1), 2, 3);
+              scatter(s, T.rough, rr(1,2), 1, 3); } },
+  woods:    { name:'Woodland', note:'heavy cover and short sight lines', make:s => {
+              hills(s, rr(0,1), 4, 7, 0.2); scatter(s, T.lw, rr(4,6), 4, 9); scatter(s, T.hw, rr(2,3), 3, 6); } },
+  hills:    { name:'Rolling hills', note:'high ground to fight over', make:s => {
+              hills(s, rr(3,4), 5, 11, 0.35); scatter(s, T.lw, rr(2,3), 3, 6); scatter(s, T.rough, rr(1,2), 1, 3); } },
+  river:    { name:'River valley', note:'a river to cross, with cover along the banks', make:s => {
+              hills(s, rr(1,2), 4, 7, 0.2); river(s); scatter(s, T.lw, rr(3,4), 3, 6); scatter(s, T.hw, rr(0,1), 2, 4); } },
+  urban:    { name:'Town outskirts', note:'buildings and a road through the middle', make:s => {
+              road(s); buildings(s, rr(5,8)); scatter(s, T.lw, rr(1,2), 2, 4); scatter(s, T.rough, rr(1,2), 1, 3); } },
+  badlands: { name:'Badlands', note:'broken ground, ridges and very little green', make:s => {
+              hills(s, rr(3,4), 4, 9, 0.4); scatter(s, T.rough, rr(4,6), 2, 4); scatter(s, T.lw, rr(0,1), 2, 3); } },
+  lake:     { name:'Lakeside', note:'open water that cuts the sheet in two', make:s => {
+              lake(s); scatter(s, T.lw, rr(2,4), 3, 6); hills(s, rr(1,2), 4, 7, 0.2); } }
+};
+
+let G = null;   // the battlefield grid: G.w, G.h, G.cell[c][r] = {t, e}
+
+function cellAt(c, r) { return (c >= 0 && r >= 0 && c < G.w && r < G.h) ? G.cell[c][r] : null; }
+/* Flat-topped hexes in columns, odd columns pushed down half a hex, which is
+   how a printed mapsheet reads (column 01 sits higher than column 02). */
+function neighbours(c, r) {
+  const odd = c & 1;
+  const d = odd
+    ? [[1,0],[1,1],[-1,0],[-1,1],[0,-1],[0,1]]
+    : [[1,-1],[1,0],[-1,-1],[-1,0],[0,-1],[0,1]];
+  return d.map(([dc, dr]) => [c + dc, r + dr]);
+}
+function cube(c, r) { const x = c, z = r - (c - (c & 1)) / 2; return [x, -x - z, z]; }
+function dist(a, b) {
+  const p = cube(a[0], a[1]), q = cube(b[0], b[1]);
+  return Math.max(Math.abs(p[0]-q[0]), Math.abs(p[1]-q[1]), Math.abs(p[2]-q[2]));
+}
+/* sheet-local bounds */
+function inSheet(s, c, r) { return c >= s.c0 && c < s.c0 + SW && r >= s.r0 && r < s.r0 + SH; }
+function randIn(s, margin = 1) {
+  return [s.c0 + rr(margin, SW - 1 - margin), s.r0 + rr(margin, SH - 1 - margin)];
+}
+/* Grow a blob from a random start by adding random neighbours. */
+function blob(s, size, start) {
+  const st = start || randIn(s);
+  const out = [st], seen = new Set([st.join(',')]);
+  let guard = 0;
+  while (out.length < size && guard++ < size * 30) {
+    const from = pick(out);
+    const [c, r] = pick(neighbours(from[0], from[1]));
+    const k = c + ',' + r;
+    if (seen.has(k) || !inSheet(s, c, r)) continue;
+    seen.add(k); out.push([c, r]);
+  }
+  return out;
+}
+function scatter(s, t, count, min, max) {
+  for (let i = 0; i < count; i++) {
+    for (const [c, r] of blob(s, rr(min, max))) {
+      const x = G.cell[c][r];
+      if (x.t === T.clear) x.t = t;
+    }
+  }
+}
+function hills(s, count, min, max, peakShare) {
+  for (let i = 0; i < count; i++) {
+    const h = blob(s, rr(min, max));
+    const dry = ([c, r]) => G.cell[c][r].t !== T.w1 && G.cell[c][r].t !== T.w2;
+    h.filter(dry).forEach(([c, r]) => { G.cell[c][r].e = Math.max(G.cell[c][r].e, 1); });
+    const peak = Math.round(h.length * peakShare);
+    if (peak) blob(s, peak, h[0]).filter(([c, r]) => dry([c, r]) && G.cell[c][r].e >= 1)
+      .forEach(([c, r]) => { G.cell[c][r].e = 2; });
+  }
+}
+/* A river crosses the sheet left to right, stepping to one of the two
+   right-hand neighbours each column so it never breaks. */
+function river(s) {
+  let r = s.r0 + rr(4, SH - 5);
+  for (let c = s.c0; c < s.c0 + SW; c++) {
+    const x = G.cell[c][r];
+    x.t = R() < 0.25 ? T.w2 : T.w1; x.e = 0;
+    const nb = neighbours(c, r).filter(([nc, nr]) => nc === c + 1 && nr >= s.r0 + 2 && nr < s.r0 + SH - 2);
+    if (nb.length) r = pick(nb)[1];
+  }
+}
+function road(s) {
+  let r = s.r0 + rr(5, SH - 6);
+  for (let c = s.c0; c < s.c0 + SW; c++) {
+    G.cell[c][r].t = T.pave; G.cell[c][r].e = 0;
+    const nb = neighbours(c, r).filter(([nc, nr]) => nc === c + 1 && nr >= s.r0 + 3 && nr < s.r0 + SH - 3);
+    if (nb.length && R() < 0.5) r = pick(nb)[1];
+    else if (nb.length) r = nb.find(([, nr]) => Math.abs(nr - r) === 0)?.[1] ?? nb[0][1];
+  }
+}
+function buildings(s, count) {
+  const roadHexes = [];
+  for (let c = s.c0; c < s.c0 + SW; c++) for (let r = s.r0; r < s.r0 + SH; r++)
+    if (G.cell[c][r].t === T.pave) roadHexes.push([c, r]);
+  for (let i = 0; i < count; i++) {
+    const near = roadHexes.length ? pick(roadHexes) : randIn(s);
+    const start = pick(neighbours(near[0], near[1]).filter(([c, r]) => inSheet(s, c, r))) || near;
+    for (const [c, r] of blob(s, rr(1, 3), start)) {
+      if (G.cell[c][r].t === T.clear) { G.cell[c][r].t = T.bld; G.cell[c][r].e = 0; }
+    }
+  }
+}
+function lake(s) {
+  const h = blob(s, rr(12, 20), [s.c0 + rr(4, SW - 5), s.r0 + rr(5, SH - 6)]);
+  h.forEach(([c, r]) => { G.cell[c][r].t = T.w1; G.cell[c][r].e = 0; });
+  blob(s, Math.round(h.length * 0.35), h[0]).forEach(([c, r]) => { G.cell[c][r].t = T.w2; });
+}
+
+function buildMap(force, themeSel) {
+  const F = FORCES[force];
+  G = { w: F.cols * SW, h: F.rows * SH, cols: F.cols, rows: F.rows, cell: [], sheets: [] };
+  for (let c = 0; c < G.w; c++) { G.cell.push([]); for (let r = 0; r < G.h; r++) G.cell[c].push({ t: T.clear, e: 0 }); }
+  const keys = Object.keys(THEMES);
+  // a map reads as one place: most sheets share a main theme, some vary
+  const main = themeSel !== 'any' ? themeSel : pick(keys);
+  let i = 0;
+  for (let sr = 0; sr < F.rows; sr++) for (let sc = 0; sc < F.cols; sc++) {
+    const theme = (themeSel !== 'any' || i === 0 || R() < 0.5) ? main : pick(keys);
+    const s = { c0: sc * SW, r0: sr * SH, letter: 'ABCDEF'[i], theme };
+    THEMES[theme].make(s);
+    G.sheets.push(s); i++;
+  }
+}
+
+function hexId(c, r) {
+  const s = Math.floor(c / SW) + Math.floor(r / SH) * G.cols;
+  const p = n => String(n).padStart(2, '0');
+  return `${'ABCDEF'[s]} ${p(c % SW + 1)}${p(r % SH + 1)}`;
+}
+
+/* --- placing the scenario on the map -------------------------------------- */
+/* The long axis decides the home edges: two sheets side by side (30 x 17)
+   fight west to east, a 2 x 2 block (30 x 34) north to south. */
+function axis() { return G.w >= G.h ? 'we' : 'ns'; }
+/* t in 0..1 along the axis from your edge to theirs */
+function along(c, r, flip) {
+  const v = axis() === 'we' ? c / (G.w - 1) : r / (G.h - 1);
+  return flip ? 1 - v : v;
+}
+function edgeNames(flip) {
+  const [a, b] = axis() === 'we' ? ['west', 'east'] : ['north', 'south'];
+  return flip ? { you: b, opp: a } : { you: a, opp: b };
+}
+function sideEdges() { return axis() === 'we' ? ['north', 'south'] : ['west', 'east']; }
+
+function allHexes() { const out = []; for (let c = 0; c < G.w; c++) for (let r = 0; r < G.h; r++) out.push([c, r]); return out; }
+
+function placeMarks(spec, defSideFar, flip) {
+  if (!spec) return [];
+  const n = rr(spec.n[0], spec.n[1]);
+  const depth = FORCES[STATE.force].depth;
+  const ok = ([c, r]) => {
+    const x = G.cell[c][r];
+    if (x.t === T.w1 || x.t === T.w2) return false;
+    const a = along(c, r, flip);
+    const minEdge = Math.min(c, r, G.w - 1 - c, G.h - 1 - r);
+    if (minEdge < 2) return false;
+    const span = axis() === 'we' ? G.w : G.h;
+    const pad = (depth + 2) / span;
+    if (spec.where === 'centre') return a > 0.35 && a < 0.65;
+    // 'deep' sits in the defender's half, clear of its deployment strip
+    return defSideFar ? (a > 0.55 && a < 1 - pad) : (a < 0.45 && a > pad);
+  };
+  const pool = allHexes().filter(ok);
+  const out = [];
+  let guard = 0, gap = STATE.force === 'skirmish' ? 4 : 5;
+  while (out.length < n && pool.length && guard++ < 600) {
+    if (guard % 150 === 0 && gap > 2) gap--;      // relax the spacing rather than come up short
+    const h = pick(pool);
+    if (out.every(o => dist(o, h) >= gap)) out.push(h);
+  }
+  if (spec.where === 'centre' && out.length === 1) {
+    // a hold objective is better on a rise if there is one nearby
+    const [c0, r0] = out[0];
+    const up = pool.filter(h => dist(h, out[0]) <= 3 && G.cell[h[0]][h[1]].e > G.cell[c0][r0].e);
+    if (up.length) out[0] = pick(up);
+  }
+  return out.map((h, i) => ({ c: h[0], r: h[1], label: n > 1 ? `${spec.label} ${i + 1}` : spec.label }));
+}
+
+function zoneEdge(depth, side, flip) {   // side: 'you' | 'opp'
+  const far = (side === 'opp') !== !!flip;
+  return allHexes().filter(([c, r]) => {
+    if (axis() === 'we') return far ? c >= G.w - depth : c < depth;
+    return far ? r >= G.h - depth : r < depth;
+  });
+}
+function zoneSideEdge(depth, which, half, flip) {   // a strip on a side edge, in one half
+  return allHexes().filter(([c, r]) => {
+    const onEdge = axis() === 'we'
+      ? (which === 0 ? r < depth : r >= G.h - depth)
+      : (which === 0 ? c < depth : c >= G.w - depth);
+    const a = along(c, r, flip);
+    return onEdge && (half === 'you' ? a < 0.5 : a >= 0.5);
+  });
+}
+function zoneCorner(radius, side, flip) {
+  const corners = [[0, 0], [G.w - 1, G.h - 1], [G.w - 1, 0], [0, G.h - 1]];
+  const pair = STATE._cornerPair;     // 0: NW/SE, 1: NE/SW
+  const mine = corners[pair * 2 + (side === 'you' ? 0 : 1) ^ (flip ? 1 : 0)];
+  return allHexes().filter(h => dist(h, mine) <= radius);
+}
+function zoneAround(marks, radius, flip, defIsYou) {
+  if (!marks.length) {
+    return allHexes().filter(([c, r]) => { const a = along(c, r, flip); return defIsYou ? (a > 0.3 && a < 0.5) : (a > 0.5 && a < 0.7); });
+  }
+  return allHexes().filter(h => marks.some(m => dist(h, [m.c, m.r]) <= radius));
+}
+
+function hexes(n) {
+  return STATE.rules === 'as' ? `${n} hexes (${n * 2}" on a table)` : `${n} hexes`;
+}
+
+/* Build the deployment: zones for drawing, lines for reading. */
+function buildDeployment(mk, M, marks, flip, attIsYou) {
+  const depth = FORCES[STATE.force].depth;
+  const E = edgeNames(flip);
+  /* Sides carry their own grammar: "You set up", "The opposition sets up". */
+  const you = { n:'<span class="side-you">You</span>', you:true, its:'your' };
+  const opp = { n:'<span class="side-opp">The opposition</span>', you:false, its:'its' };
+  const oppL = '<span class="side-opp">the opposition</span>';
+  const v = (S, third, second) => `${S.n} ${S.you ? second : third}`;
+  const def = attIsYou ? opp : you;
+  const att = attIsYou ? you : opp;
+  const defEdge = attIsYou ? E.opp : E.you;
+  const attEdge = attIsYou ? E.you : E.opp;
+  const lines = [];
+  let zy = [], zo = [];
+  const side = sideEdges();
+
+  switch (mk) {
+    case 'edges':
+      zy = zoneEdge(depth, 'you', flip); zo = zoneEdge(depth, 'opp', flip);
+      lines.push(`${v(M.role === 'even' ? opp : def, 'sets up', 'set up')} first, within ${hexes(depth)} of the ${M.role === 'even' ? E.opp : defEdge} edge.`);
+      lines.push(`${v(M.role === 'even' ? you : att, 'then sets up', 'then set up')} within ${hexes(depth)} of the ${M.role === 'even' ? E.you : attEdge} edge.`);
+      lines.push('Roll initiative for turn 1 as normal.');
+      break;
+    case 'enter':
+      zy = zoneEdge(1, 'you', flip); zo = zoneEdge(1, 'opp', flip);
+      lines.push('Nobody sets up. Every unit moves on to the map during the turn 1 movement phase, entering by its home edge and paying the cost of the hex it enters.');
+      lines.push(`${you.n} enter from the ${E.you} edge. ${opp.n} enters from the ${E.opp} edge.`);
+      break;
+    case 'corners': {
+      const rad = depth + 2;
+      zy = zoneCorner(rad, 'you', flip); zo = zoneCorner(rad, 'opp', flip);
+      lines.push(`Each side sets up within ${hexes(rad)} of its corner, shown on the map. ${opp.n} sets up first.`);
+      lines.push('Both sides are already flanked by the board edge, so the first turn or two is about who turns to face whom.');
+      break;
+    }
+    case 'defcentre': {
+      const rad = marks.length ? 4 : 3;
+      const dz = zoneAround(marks, rad, flip, !attIsYou);
+      const az = zoneEdge(1, attIsYou ? 'you' : 'opp', flip);
+      if (attIsYou) { zo = dz; zy = az; } else { zy = dz; zo = az; }
+      lines.push(marks.length
+        ? `${v(def, 'sets up', 'set up')} first, every unit within ${hexes(rad)} of an objective.`
+        : `${v(def, 'sets up', 'set up')} first, in the shaded band in the middle of the map.`);
+      lines.push(`${v(att, 'does not set up', 'do not set up')}. Every unit moves on from the ${attEdge} edge during turn 1.`);
+      lines.push(`${v(def, 'may', 'may')} hold back up to half ${def.its} units and bring them on from the ${defEdge} edge at the start of turn 2.`);
+      break;
+    }
+    case 'flank': {
+      const which = ri(2);
+      const az = zoneEdge(1, attIsYou ? 'you' : 'opp', flip)
+        .concat(zoneSideEdge(1, which, attIsYou ? 'you' : 'opp', flip));
+      const dz = zoneEdge(depth + 1, attIsYou ? 'opp' : 'you', flip);
+      if (attIsYou) { zy = az; zo = dz; } else { zo = az; zy = dz; }
+      lines.push(`${v(def, 'sets up', 'set up')} first, within ${hexes(depth + 1)} of the ${defEdge} edge.`);
+      lines.push(`${v(att, 'splits', 'split')} ${att.its} force. Half moves on from the ${attEdge} edge in turn 1. The rest arrives at the start of turn 2 from the ${side[which]} edge, in ${att.its} own half of the map.`);
+      break;
+    }
+    case 'reinf': {
+      zy = zoneEdge(depth, 'you', flip); zo = zoneEdge(depth, 'opp', flip);
+      const late = M.role === 'defend' ? opp : (attIsYou ? opp : you);
+      const lateLow = late === opp ? oppL : 'you';
+      lines.push(`Both sides set up within ${hexes(depth)} of their home edge. ${v(def, 'sets up', 'set up')} first.`);
+      lines.push(`${v(late, 'starts', 'start')} with half ${late.its} force on the map. The rest arrives at the start of turn 3. Roll a d6 for where: 1 to 3, ${late.its} home edge; 4 or 5, the ${side[0]} edge; 6, the ${side[1]} edge.`);
+      lines.push(`Reinforcements for ${lateLow} enter during the movement phase and may not fire that turn.`);
+      break;
+    }
+    case 'breakthrough': {
+      // the attacker crosses the whole map; the defender holds the middle
+      const az = zoneEdge(1, attIsYou ? 'you' : 'opp', flip);
+      const dz = allHexes().filter(([c, r]) => { const a = along(c, r, flip); return attIsYou ? (a >= 0.45 && a <= 0.8) : (a >= 0.2 && a <= 0.55); });
+      if (attIsYou) { zy = az; zo = dz; } else { zo = az; zy = dz; }
+      lines.push(`${v(def, 'sets up', 'set up')} first, anywhere in the shaded band across the middle of the map.`);
+      lines.push(`${v(att, 'moves on', 'move on')} from the ${attEdge} edge during turn 1 and ${att.you ? 'are' : 'is'} trying to leave by the ${defEdge} edge.`);
+      break;
+    }
+  }
+  return { lines, zy, zo };
+}
+
+/* --- state, hash ----------------------------------------------------------- */
+const STATE = {
+  rules: 'classic', force: 'lance', mission: 'any', terrain: 'any', wx: false,
+  ms: 0, ps: 0,
+  camp: null,          // { n, name, type, tgt } when opened from the Campaign Tracker
+  _cornerPair: 0
+};
+let SCN = null;        // the rolled scenario
+
+function readHash() {
+  const p = new URLSearchParams((location.hash || '').replace(/^#/, ''));
+  const g = k => p.get(k);
+  if (g('r') === 'as' || g('r') === 'classic') STATE.rules = g('r');
+  if (FORCES[g('f')]) STATE.force = g('f');
+  if (MISSIONS[g('m')] || g('m') === 'any') STATE.mission = g('m');
+  if (THEMES[g('t')] || g('t') === 'any') STATE.terrain = g('t');
+  STATE.wx = g('w') === '1';
+  const s = /^(\d{1,10})\.(\d{1,10})$/.exec(g('s') || '');
+  if (s) { STATE.ms = +s[1]; STATE.ps = +s[2]; }
+  if (g('from') === 'campaign') {
+    const n = parseInt(g('cm'), 10);
+    const type = String(g('type') || '').slice(0, 40);
+    STATE.camp = {
+      n: n > 0 && n < 100 ? n : 0,
+      name: String(g('cn') || '').slice(0, 80),
+      type, tgt: String(g('tgt') || '').slice(0, 80)
+    };
+    STATE.rules = 'as';     // the Campaign Tracker is Alpha Strike
+    if (BY_NAME[type]) STATE.mission = BY_NAME[type];
+  }
+}
+function writeHash() {
+  const p = new URLSearchParams();
+  p.set('s', `${STATE.ms}.${STATE.ps}`);
+  p.set('r', STATE.rules); p.set('f', STATE.force);
+  p.set('m', STATE.mission); p.set('t', STATE.terrain);
+  if (STATE.wx) p.set('w', '1');
+  if (STATE.camp) {
+    p.set('from', 'campaign'); p.set('cm', STATE.camp.n);
+    p.set('cn', STATE.camp.name); p.set('type', STATE.camp.type); p.set('tgt', STATE.camp.tgt);
+  }
+  history.replaceState(null, '', '#' + p.toString());
+}
+/* The link stored on a campaign mission, without the campaign parameters so
+   opening it later does not try to attach again. */
+function shareHash() {
+  const p = new URLSearchParams();
+  p.set('s', `${STATE.ms}.${STATE.ps}`);
+  p.set('r', STATE.rules); p.set('f', STATE.force);
+  p.set('m', SCN ? SCN.key : STATE.mission); p.set('t', STATE.terrain);
+  if (STATE.wx) p.set('w', '1');
+  return '#' + p.toString();
+}
+
+/* --- rolling ---------------------------------------------------------------- */
+function rollScenario() {
+  // mission stream
+  R = mulberry32(STATE.ms);
+  const key = STATE.mission !== 'any' ? STATE.mission : pick(Object.keys(MISSIONS));
+  const M = MISSIONS[key];
+  let target;
+  if (STATE.camp && STATE.camp.tgt) target = STATE.camp.tgt;
+  else if (M.tgt === 'people') target = pick(PEOPLE);
+  else if (M.tgt === 'commander') target = pick(COMMANDERS);
+  else if (M.tgt === 'edge') target = pick(PLACES);
+  else target = pick(PLACES);
+  const line = pick(M.brief);
+  const complication = pick(COMPLICATIONS);
+  const shuffled = BONUS.slice().sort(() => R() - 0.5);
+  const bonus = { you: shuffled[0], opp: shuffled[1] };
+  const evenFlip = R() < 0.5;
+  const wx = { light: weighted(LIGHT), weather: weighted(WEATHER) };
+  const turns = M.turns + (STATE.force === 'company' ? 2 : STATE.force === 'skirmish' ? -2 : 0);
+
+  // battlefield stream
+  R = mulberry32(STATE.ps);
+  buildMap(STATE.force, STATE.terrain);
+  const flip = R() < 0.5;              // which end of the map is yours
+  STATE._cornerPair = ri(2);
+  const attIsYou = M.role === 'attack' || (M.role === 'even' && !evenFlip);
+  const defFar = attIsYou;             // the defender's half is the far one when you attack
+  const marks = placeMarks(M.marks, defFar, flip);
+  const dk = pick(M.deploy);
+  const dep = buildDeployment(dk, M, marks, flip, attIsYou);
+
+  $('status').textContent = '';
+  SCN = { key, M, target, line, complication, bonus, wx, turns, flip, attIsYou, marks, dk, dep,
+          edges: edgeNames(flip) };
+  render();
+}
+
+/* --- output ------------------------------------------------------------------ */
+function fill(s) {
+  const n = SCN.marks.length;
+  return s.replace(/\{tgt\}/g, esc(SCN.target))
+          .replace(/\{Tgt\}/g, esc(cap(SCN.target)))
+          .replace(/\{turns\}/g, SCN.turns)
+          .replace(/\{n\}/g, n)
+          .replace(/\{need\}/g, n <= 2 ? n : n - 1);
+}
+
+function objectiveLines() {
+  const S = SCN, E = S.edges, out = [];
+  const name = m => `<b>${esc(m.label)}</b> in hex ${hexId(m.c, m.r)}`;
+  switch (S.key) {
+    case 'raid': case 'denial':
+      S.marks.forEach(m => out.push(`${name(m)}. ${STATE.rules === 'as'
+        ? 'It takes 4 damage to destroy.' : 'It takes 40 points of damage to destroy.'} Shoot at it as an immobile target.`));
+      break;
+    case 'hold':
+      S.marks.forEach(m => out.push(`${name(m)}: ${esc(S.target)}.`));
+      break;
+    case 'recon':
+      S.marks.forEach(m => out.push(`${name(m)}.`));
+      out.push(`Scanned sites only count if the unit gets home: off the ${S.attIsYou ? E.you : E.opp} edge.`);
+      break;
+    case 'extract':
+      S.marks.forEach(m => out.push(`${name(m)}: ${esc(S.target)}.`));
+      break;
+    case 'breakthrough':
+      out.push(`Exit edge: the <b>${S.attIsYou ? E.opp : E.you}</b> edge.`); break;
+    case 'screen':
+      out.push(`The opposition is heading for the <b>${E.you}</b> edge, and ${esc(S.target)} behind it.`); break;
+    case 'hunt':
+      out.push(`The marked unit: ${esc(S.target)}. The opposition picks which of its units that is.`); break;
+    default:
+      out.push('No markers. The objective is the other force.');
+  }
+  return out;
+}
+
+function render() {
+  const S = SCN, M = S.M;
+  $('out').classList.remove('hide');
+  $('m-name').textContent = M.t;
+  const F = FORCES[STATE.force];
+  $('m-meta').textContent = `${STATE.rules === 'as' ? 'Alpha Strike' : 'Classic'} · `
+    + `${M.role === 'attack' ? 'You attack' : M.role === 'defend' ? 'You defend' : 'Even fight'} · `
+    + `${S.turns} turns · ${F.cols * F.rows} mapsheet${F.cols * F.rows > 1 ? 's' : ''}`;
+  $('m-brief').innerHTML = `${fill(S.line)} <span class="comp">${esc(S.complication)}</span>`;
+  $('m-win').innerHTML = `<p>${fill(M.win)}</p>`;
+  $('m-obj').innerHTML = objectiveLines().map(l => `<li>${l}</li>`).join('');
+  $('m-dep').innerHTML = S.dep.lines.map(l => `<li>${l}</li>`).join('');
+  $('m-bonus').innerHTML = `<li><span class="side-you">You:</span> ${esc(S.bonus.you)}</li>`
+    + `<li><span class="side-opp">Opposition:</span> ${esc(S.bonus.opp)}</li>`;
+  if (STATE.wx) {
+    $('wx-sec').classList.remove('hide');
+    $('m-wx').textContent = `${S.wx.light}, ${S.wx.weather}. Use your usual environment rules for it, or treat it as flavour.`;
+  } else $('wx-sec').classList.add('hide');
+
+  const layout = F.cols * F.rows === 1 ? 'one mapsheet'
+    : `${F.cols * F.rows} mapsheets, ${F.cols} across and ${F.rows} down`;
+  $('map-title').textContent = `Map · ${layout} · ${G.w} x ${G.h} hexes`;
+  $('sheets').innerHTML = G.sheets.map(s =>
+    `<li><b>Sheet ${s.letter}</b>: ${esc(THEMES[s.theme].name)}, ${esc(THEMES[s.theme].note)}.</li>`).join('');
+  drawMap();
+  $('btn-camp').classList.toggle('hide', !campTarget());
+  if (campTarget()) $('btn-camp').textContent = campTarget().label;
+}
+
+function drawMap() {
+  const s = 10, h = Math.sqrt(3) * s;
+  const W = 1.5 * s * G.w + 0.5 * s + 4, H = h * (G.h + 0.5) + 4;
+  const ctr = (c, r) => [2 + s + 1.5 * s * c, 2 + h / 2 + h * r + ((c & 1) ? h / 2 : 0)];
+  const poly = (c, r) => {
+    const [x, y] = ctr(c, r);
+    let p = '';
+    for (let i = 0; i < 6; i++) {
+      const a = Math.PI / 3 * i;
+      p += `${(x + s * Math.cos(a)).toFixed(1)},${(y + s * Math.sin(a)).toFixed(1)} `;
+    }
+    return p.trim();
+  };
+  const zy = new Set(SCN.dep.zy.map(h => h.join(',')));
+  const zo = new Set(SCN.dep.zo.map(h => h.join(',')));
+  let out = `<svg viewBox="0 0 ${W.toFixed(0)} ${H.toFixed(0)}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Generated map with terrain, deployment zones and objectives">`;
+  for (let c = 0; c < G.w; c++) for (let r = 0; r < G.h; r++) {
+    const x = G.cell[c][r];
+    let fill = FILL[x.t];
+    if (x.t === T.clear && x.e === 1) fill = '#5e5434';
+    if (x.t === T.clear && x.e === 2) fill = '#857348';
+    out += `<polygon points="${poly(c, r)}" fill="${fill}" stroke="${x.e ? '#a08a52' : '#151a10'}" stroke-width="${x.e ? 1.1 : 0.6}"/>`;
+    if (x.t === T.rough) { const [cx, cy] = ctr(c, r); out += `<circle cx="${cx - 3}" cy="${cy + 2}" r="1.2" fill="#2a2216"/><circle cx="${cx + 3}" cy="${cy - 1}" r="1.2" fill="#2a2216"/>`; }
+    if (x.e) { const [cx, cy] = ctr(c, r); out += `<text x="${cx}" y="${cy + 3}" font-size="8" text-anchor="middle" fill="#f1e3b5" font-family="monospace">${x.e}</text>`; }
+  }
+  // deployment overlays
+  for (const k of zy) { const [c, r] = k.split(',').map(Number); out += `<polygon points="${poly(c, r)}" fill="rgba(255,140,0,0.32)" stroke="none"/>`; }
+  for (const k of zo) { const [c, r] = k.split(',').map(Number); out += `<polygon points="${poly(c, r)}" fill="rgba(255,60,100,0.38)" stroke="none"/>`; }
+  // sheet borders and letters
+  for (const sh of G.sheets) {
+    const x0 = 2 + 1.5 * s * sh.c0, y0 = 2 + h * sh.r0;
+    out += `<rect x="${x0.toFixed(1)}" y="${y0.toFixed(1)}" width="${(1.5 * s * SW).toFixed(1)}" height="${(h * SH).toFixed(1)}" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="6 4" opacity="0.7"/>`;
+    out += `<text x="${x0 + 6}" y="${y0 + 18}" font-size="16" font-weight="700" fill="#fff" opacity="0.55" font-family="Rajdhani,sans-serif">${sh.letter}</text>`;
+  }
+  // objectives
+  SCN.marks.forEach((m, i) => {
+    const [x, y] = ctr(m.c, m.r);
+    out += `<circle cx="${x}" cy="${y}" r="${s * 0.9}" fill="#ffd24a" stroke="#000" stroke-width="2"/>`;
+    out += `<text x="${x}" y="${y + 4}" font-size="11" font-weight="700" text-anchor="middle" fill="#000" font-family="sans-serif">${SCN.marks.length > 1 ? i + 1 : '★'}</text>`;
+  });
+  out += '</svg>';
+  $('map').innerHTML = out;
+
+  const used = new Set(); for (let c = 0; c < G.w; c++) for (let r = 0; r < G.h; r++) used.add(G.cell[c][r].t);
+  let lg = LEGEND.filter(([k]) => used.has(k)).map(([k, n]) => `<span><i style="background:${FILL[k]}"></i>${n}</span>`).join('');
+  lg += '<span><i style="background:#857348;border-color:#a08a52"></i>Hill (level shown)</span>';
+  lg += '<span><i style="background:rgba(255,140,0,0.7)"></i>Your deployment</span>';
+  lg += '<span><i style="background:rgba(255,60,100,0.8)"></i>Opposition deployment</span>';
+  if (SCN.marks.length) lg += '<span><i style="background:#ffd24a;border-radius:50%"></i>Objective</span>';
+  $('legend').innerHTML = lg;
+}
+
+/* --- hand-offs ---------------------------------------------------------------- */
+function opforObjectives() {
+  const S = SCN;
+  if (S.key === 'meeting') return [];
+  if (S.marks.length) return S.marks.map(m => ({ type: S.M.obj, name: `${m.label}, hex ${hexId(m.c, m.r)}`.slice(0, 50) }));
+  if (S.key === 'breakthrough') return [{ type: 'hold', name: `The ${S.edges.opp} edge`.slice(0, 50) }];
+  if (S.key === 'screen') return [{ type: 'hold', name: `Break out off the ${S.edges.you} edge`.slice(0, 50) }];
+  return [{ type: S.M.obj, name: cap(S.target).slice(0, 50) }];
+}
+function sendOpFor() {
+  const obj = opforObjectives();
+  let url = `opfor-command.html#rules=${STATE.rules}`;
+  if (obj.length) url += `&obj=${encodeURIComponent(JSON.stringify(obj))}`;
+  const w = window.open(url, '_blank');
+  if (!w) location.href = url;
+}
+
+/* Which campaign mission, if any, this scenario can go to. */
+function liveCampaign() {
+  try {
+    const c = JSON.parse(localStorage.getItem('btCampaign') || 'null');
+    if (!c || !Array.isArray(c.missions)) return null;
+    const m = c.missions[(c.mission || 1) - 1];
+    if (!m || m.result) return null;
+    return { name: String(c.name || ''), n: m.n };
+  } catch (e) { return null; }
+}
+function campTarget() {
+  const live = liveCampaign();
+  if (!live) return null;
+  if (STATE.camp) {
+    if (STATE.camp.n !== live.n || STATE.camp.name !== live.name) return null;
+    return { ...live, replace: false, label: `Attach to campaign mission ${live.n}` };
+  }
+  return { ...live, replace: true, label: `Use as campaign mission ${live.n}` };
+}
+function plain(html) { const d = document.createElement('div'); d.innerHTML = html; return d.textContent.trim(); }
+
+function sendCampaign() {
+  const t = campTarget();
+  if (!t) { $('status').textContent = 'No campaign mission is waiting in this browser.'; return; }
+  if (t.replace && !confirm(`Replace campaign mission ${t.n} with this ${SCN.M.t}? The opposition stays the same; the mission, objective and briefing change.`)) return;
+  const F = FORCES[STATE.force];
+  const payload = {
+    v: 1, at: Date.now(), campaign: t.name, mission: t.n, replace: t.replace,
+    type: SCN.M.t, objective: SCN.M.obj, target: SCN.target,
+    brief: plain(fill(SCN.line)), complication: SCN.complication,
+    map: {
+      layout: `${F.cols * F.rows} mapsheet${F.cols * F.rows > 1 ? 's' : ''}, ${G.w} x ${G.h} hexes`,
+      sheets: G.sheets.map(s => `Sheet ${s.letter}: ${THEMES[s.theme].name}`),
+      objectives: objectiveLines().map(plain),
+      deploy: SCN.dep.lines.map(plain),
+      win: plain(fill(SCN.M.win)),
+      turns: SCN.turns,
+      link: shareHash()
+    }
+  };
+  try { localStorage.setItem('battletechScenario', JSON.stringify(payload)); }
+  catch (e) { $('status').textContent = 'Could not save to this browser.'; return; }
+  $('status').innerHTML = STATE.camp
+    ? 'Attached. Switch back to your Campaign Tracker tab, or <a href="campaign.html" style="color:var(--or)">open it here</a>.'
+    : 'Sent. <a href="campaign.html" style="color:var(--or)">Open the Campaign Tracker</a> to see it.';
+}
+
+function copyLink() {
+  const url = location.origin + location.pathname + shareHash();
+  const done = () => { $('status').textContent = 'Link copied. Anyone who opens it gets this exact scenario.'; };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, () => prompt('Copy this link:', url));
+  else prompt('Copy this link:', url);
+}
+
+/* --- wiring ------------------------------------------------------------------- */
+function syncFromControls() {
+  STATE.rules = $('o-rules').value; STATE.force = $('o-force').value;
+  STATE.mission = $('o-mission').value; STATE.terrain = $('o-terrain').value;
+  STATE.wx = $('o-wx').checked;
+}
+function syncToControls() {
+  $('o-rules').value = STATE.rules; $('o-force').value = STATE.force;
+  $('o-mission').value = STATE.mission; $('o-terrain').value = STATE.terrain;
+  $('o-wx').checked = STATE.wx;
+}
+
+function init() {
+  $('o-mission').insertAdjacentHTML('beforeend', Object.entries(MISSIONS)
+    .map(([k, m]) => `<option value="${k}">${esc(m.t)}</option>`).join(''));
+  $('o-terrain').insertAdjacentHTML('beforeend', Object.entries(THEMES)
+    .map(([k, t]) => `<option value="${k}">${esc(t.name)}</option>`).join(''));
+  readHash();
+  syncToControls();
+  if (STATE.camp) {
+    $('camp-banner').classList.remove('hide');
+    const known = !!BY_NAME[STATE.camp.type];
+    $('camp-line').innerHTML = `Mission ${STATE.camp.n || '?'} of ${esc(STATE.camp.name || 'your campaign')}: `
+      + `<b>${esc(STATE.camp.type || 'unknown mission')}</b>${STATE.camp.tgt ? ', ' + esc(STATE.camp.tgt) : ''}. `
+      + (known ? 'The mission is locked to match. Roll until you like the map, then attach it.'
+               : 'That mission type is not in this generator, so pick the closest one.');
+    if (known) $('o-mission').disabled = true;
+    $('o-rules').disabled = true;
+  }
+  $('btn-roll').addEventListener('click', () => {
+    syncFromControls(); STATE.ms = newSeed(); STATE.ps = newSeed(); writeHash(); rollScenario();
+  });
+  $('btn-map').addEventListener('click', () => {
+    syncFromControls();
+    if (!STATE.ms) STATE.ms = newSeed();
+    else if (SCN && STATE.mission === 'any') { STATE.mission = SCN.key; $('o-mission').value = SCN.key; }
+    STATE.ps = newSeed(); writeHash(); rollScenario();
+  });
+  $('btn-opfor').addEventListener('click', sendOpFor);
+  $('btn-camp').addEventListener('click', sendCampaign);
+  $('btn-link').addEventListener('click', copyLink);
+  $('btn-print').addEventListener('click', () => window.print());
+  window.addEventListener('storage', e => { if (e.key === 'btCampaign' && SCN) render(); });
+  // a scenario link pasted into a tab that already has the generator open
+  window.addEventListener('hashchange', () => {
+    const before = `${STATE.ms}.${STATE.ps}`;
+    readHash(); syncToControls();
+    if (STATE.ms && STATE.ps && `${STATE.ms}.${STATE.ps}` !== before) rollScenario();
+  });
+  if (STATE.ms && STATE.ps) rollScenario();
+  else if (STATE.camp) { STATE.ms = newSeed(); STATE.ps = newSeed(); writeHash(); rollScenario(); }
+}
+init();
+</script>
+</body>
+</html>

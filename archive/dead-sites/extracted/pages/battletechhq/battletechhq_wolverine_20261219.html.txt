@@ -1,0 +1,203 @@
+SOURCE: https://battletechhq.com/wolverine/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_wolverine_20261219.html
+TITLE: Wolverine: Variants Ranked & How to Play It | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Wolverine
+Wolverine
+55 tons · Inner Sphere · 23 variants · 2471 to 3143
+Fifty-five tons, jump jets, and a medium laser mounted in the head right next to the pilot. That last part is not a misprint.
+Somebody put a laser in the head.
+Not beside the head. In it. The WVR-6R carries its medium laser in a ball turret in the cockpit housing, a few centimetres from the pilot, and every Wolverine MechWarrior since has complained about the same two things: you cannot see out properly, and there is no room to move your elbows. Kallon had to wire in a fire-interrupt circuit so the pilot could not swing that turret round and shoot their own machine.
+And people loved it anyway.
+Norse BattleMech Works built the first one for the Federated Suns, who wanted a fast front-line medium, and the first four WVR-1Rs were delivered in 2471. The prototype ran a PPC that overheated badly enough to be a problem, so the team took it out and spent the weight on armour. That decision, armour over the big gun, is the whole Wolverine in one sentence.
+Kallon Industries produced the WVR-6R in 2575 for the brand-new Star League Defense Force. An autocannon/5 in the right arm, an SRM 6 on the shoulder, the head laser, and five jump jets on a 275 fusion engine. It walks five, runs eight and jumps five, which is light-mech mobility on a machine that can take a hit.
+That is the one in the box. If you bought A Game of Armored Combat, or the first Beginner Box before the Vindicator replaced it in 2022, you have a 6R on the shelf. It is a very good one to learn on, for reasons that have nothing to do with nostalgia.
+It does a bit of everything. The AC/5 reaches long range, the SRM 6 hits hard up close, and the jump jets let you choose where the fight happens. Nothing about it is exceptional. Nothing about it is bad. A new player learns range bands, heat, movement modifiers and terrain without the machine hiding any of it.
+Then there is the name. The Clans had a Clan Wolverine once, and they wiped it out so completely that they will not say the name. When Clan Wolf took Kallon's Thermopolis lines in 3142, the Wolverine name was considered tainted and the production line was renamed. Five centuries of service, and the chassis outlived its own name in one of its factories.
+What it is. Fifty-five tons, walking five and running eight on a 275-rated fusion engine, with five jump jets on almost every variant. 23 configurations on record, the earliest from 2471, the newest from 3143.
+2026 Core Rulebook: Ultra autocannons no longer jam, so the WVR-7D and WVR-9R can double-tap every turn. Rotary ACs on the WVR-8D, 9D and 10D now unjam in the Movement Phase without losing the turn, and ECM no longer shuts off the C3 on the WVR-8C and 9W. What changed in the new rules →
+Why it earns its tonnage
+Fifty-five tons at walk five, run eight, jump five. Most mediums of the Succession Wars get two of those three. The Shadow Hawk next to it in the box weighs the same and jumps too, but only three hexes. The Griffin jumps and runs, but it puts everything into one PPC. The Wolverine gets the movement, keeps the armour and still has three weapons that cover every range band.
+On the Alpha Strike card the 6R is 2/2/1. That is not a big number, and it does not need to be. You are paying for the fact that it can be anywhere on the map next turn and still be fighting when it gets there.
+What never changed. 21 of the 23 variants jump, and 17 keep an SRM 6 or a Streak SRM 6. Five centuries of refits, and almost nobody has been willing to take the missiles off it.
+Five centuries in front-line service
+The Federated Suns asked for it, and the design that won was the one Norse BattleMech Works sent them. Then Kallon made it a Star League machine. The 6R served in the Reunification War and became one of the most common mediums of the Succession Wars, with the Free Worlds League as the largest user.
+About a dozen companies built it over the centuries, Kallon, Gibson Federated, Free Worlds Defense Industries, Victory Industries and Taurus Territorial among them, which is why you see Wolverines in every House army and half the mercenary units in the Inner Sphere. When the Clans arrived, the Houses refitted it rather than replaced it: the 7D, 7K and 7M all date from 3050.
+Its original Technical Readout artwork was pulled from print in the 1990s, so for years the Wolverine was one of the "Unseen". It was redrawn and brought back with new variants, and since 2019 it has been a box mech.
+How these are rated
+Every verdict below is against other Wolverine configurations , almost always within the same era. These are separate builds, not OmniMech pods, so armour and structure genuinely differ from one variant to the next and the Trap test has something to work with.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 2 of the 23 Wolverine variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The variants worth arguing about
+All 23 are in the table further down. These are the ones that change how you think about the chassis.
+WVR-6R: the one in the box
+Worth it
+55 tons · BV 1101 · PV 30 · Skirmisher · 2575
+Walk 5 / Run 8 / Jump 5 · 12 Single · 275 Fusion Engine
+1x AC/5, 1x SRM 6, 1x Medium Laser
+The starter-box Wolverine. AC/5, SRM 6, head laser, five jump jets, twelve heat sinks that keep it all cool. Not the strongest Star League Wolverine, but nothing gives you more flexibility for the Battle Value.
+WVR-6K: no jump jets, more lasers
+Worth it
+55 tons · BV 1248 · PV 35 · Skirmisher · 2598
+Walk 5 / Run 8 / Jump 0 · 14 Single · 275 Fusion Engine
+1x Large Laser, 2x Medium Laser, 1x Small Laser, 1x SRM 6
+The Draconis Combine took the jump jets and the autocannon out and filled the space with a large laser, two mediums, a small and fourteen heat sinks. It loses long-range damage and gains a much harder punch at short and medium. The best brawler of the early Wolverines.
+WVR-7K: the Clan Invasion brawler
+Worth it
+55 tons · BV 1331 · PV 37 · Skirmisher · 3050
+Walk 5 / Run 8 / Jump 5 · 13 IS Double · 275 XL Engine
+1x Large Pulse Laser, 1x Small Pulse Laser, 2x SRM 6, 1x Medium Pulse Laser
+Large and small pulse lasers, a medium pulse and two SRM 6 racks on double heat sinks. Four damage at short and medium on the card, for barely more than a 7D. The hardest-hitting Clan Invasion Wolverine.
+WVR-9R: the best value in the record
+Worth it
+55 tons · BV 1481 · PV 39 · Skirmisher · 3089
+Walk 5 / Run 8 / Jump 5 · 10 IS Double · 275 XL Engine
+1x Ultra AC/10, 1x Streak SRM 6, 1x ER Medium Laser
+An Ultra AC/10, a Streak SRM 6 and an ER medium. Four, four and two on the card for under 1500 Battle Value. The 6R's idea, autocannon plus missiles plus laser, brought into the Republic era, and the best value Wolverine in the record.
+WVR-9W: built for a network
+Situational
+55 tons · BV 1404 · PV 48 · Striker · 3073
+Walk 5 / Run 8 / Jump 7 · 12 IS Double · 275 XL Engine
+1x MML 5, 2x Light PPC, 1x ER Medium Laser
+Twin light PPCs, an MML 5 and an improved C3 computer, with seven jump jets. Built for a C3i network and very good inside one.
+On the table
+Piloting one. Use the jump jets. A 6R that walks into a firefight is a slightly better armoured Shadow Hawk. A 6R that jumps behind cover, fires, and jumps out again is the reason the chassis is still here. Keep the AC/5 for long range, and save the SRM 6 for when you have closed to six hexes or less. You have twelve heat sinks. Fire everything and jump the full five and you build a little heat each turn, so pick your turns. Watch the ammunition: twenty autocannon rounds and one ton of missiles go faster than you expect.
+Opposing one. Do not chase it. You will not catch a Wolverine that wants to leave, and it will happily trade shots from behind a hill. Make it come to you, punish it when it lands in the open, and remember the 7-series and later fits run XL engines: a hit to the side torso costs them far more than it would cost a 6R. At 867 to 1925 Battle Value, a Wolverine is never free, but the old ones are cheap enough to take two.
+Against OpFor Command
+If you run solo games with our AI opponent , the Wolverine is about as consistent as a chassis gets. 20 of the 23 variants are tagged Skirmisher.
+The Skirmishers, including the WVR-6R , will use their movement and jump jets to keep repositioning rather than sit still and trade.
+The WVR-9W and WVR-9W2 are Strikers, and with seven jump jets they will close on anything already hurt.
+The WVR-10V2 is the only Sniper. It holds a lane with the Gauss rifle and does not come to you.
+The WVR-6K and WVR-9D cannot jump at all, which makes them much more predictable than the rest.
+A good opponent for a new player: the AI uses it the way the design intends, and it punishes you for standing in the open.
+All 23 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Wolverine WVR-6R, WVR-6K and WVR-7K side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Age of War |
+WVR-1R | 2471 | 885 | 23 | Skirmisher | 1x AC/5, 1x Medium Laser | 1/1/1 | Situational |
+WVR-3R | 2490 | 867 | 24 | Skirmisher | 1x AC/5, 1x SRM 6, 1x Medium Laser | 2/2/1 | Solid |
+Star League |
+WVR-6R | 2575 | 1101 | 30 | Skirmisher | 1x AC/5, 1x SRM 6, 1x Medium Laser | 2/2/1 | Worth it |
+WVR-6K | 2598 | 1248 | 35 | Skirmisher | 1x Large Laser, 2x Medium Laser, 1x Small Laser, 1x SRM 6 | 3/3/0 | Worth it |
+WVR-6D | 2612 | 1115 | 29 | Skirmisher | 1x AC/10, 1x Medium Laser | 2/2/0 | Solid |
+Early Succession War |
+WVR-6M | 2816 | 1291 | 32 | Skirmisher | 1x Large Laser, 2x Medium Laser, 1x SRM 6 | 2/2/0 | Solid |
+Clan Invasion |
+WVR-7D | 3050 | 1314 | 34 | Skirmisher | 1x Ultra AC/5, 1x SRM 6, 1x Medium Pulse Laser | 3/3/1 | Solid |
+WVR-7K | 3050 | 1331 | 37 | Skirmisher | 1x Large Pulse Laser, 1x Small Pulse Laser, 2x SRM 6, 1x Medium Pulse Laser | 4/4/0 | Worth it |
+WVR-7M | 3050 | 1673 | 34 | Skirmisher | 2x ER Large Laser, 1x SRM 6, 2x Medium Pulse Laser | 3/3/2 | Solid |
+Civil War |
+WVR-8K | 3064 | 1576 | 38 | Skirmisher | 1x ER PPC, 1x ER Medium Laser, 1x Streak SRM 6, 1x Medium Pulse Laser | 4/4/1 | Worth it |
+WVR-8D | 3066 | 1547 | 34 | Skirmisher | 1x Rotary AC/2, 1x Streak SRM 6, 1x ER Medium Laser | 3/3/1 | Trap beaten by WVR-8K |
+WVR-9D | 3066 | 1369 | 38 | Skirmisher | 1x Rotary AC/2, 1x Streak SRM 6, 2x Medium Pulse Laser, 1x TAG | 4/4/1 | Situational |
+WVR-8C | 3067 | 1447 | 39 | Skirmisher | 1x Large Pulse Laser, 1x Small Pulse Laser, 2x Streak SRM 6, 1x Medium Pulse Laser | 4/4/0 | Situational |
+Jihad |
+WVR-7M2 | 3072 | 1752 | 36 | Skirmisher | 1x Heavy PPC, 1x SRM 6, 2x Medium Pulse Laser | 3/4/2 | Trap beaten by WVR-9M |
+WVR-9M | 3073 | 1617 | 38 | Skirmisher | 1x Heavy PPC, 1x Streak SRM 6, 1x ER Medium Laser | 3/4/2 | Worth it |
+WVR-9W | 3073 | 1404 | 48 | Striker | 1x MML 5, 2x Light PPC, 1x ER Medium Laser | 3/3/2 | Situational |
+WVR-9K | 3074 | 1419 | 33 | Skirmisher | 1x Snub-Nose PPC, 3x Light Machine Gun, 1x Light Machine Gun Array, 2x Anti-BattleArmor Pods (B-Pods), 1x SRM 4 | 2/2/0 | Situational |
+WVR-9W2 | 3077 | 1480 | 49 | Striker | 1x MML 5, 1x ER Small Laser, 2x Light PPC, 1x ER Medium Laser | 3/3/2 | Situational |
+Early Republic |
+WVR-9R | 3089 | 1481 | 39 | Skirmisher | 1x Ultra AC/10, 1x Streak SRM 6, 1x ER Medium Laser | 4/4/2 | Worth it |
+Late Republic |
+WVR-10R | 3115 | 1791 | 45 | Skirmisher | 1x Snub-Nose PPC, 1x Streak SRM 6, 1x ER Medium Laser | 3/3/0 | Solid |
+WVR-11M | 3122 | 1778 | 35 | Skirmisher | 1x Heavy PPC, 1x SRM 6, 1x Medium X-Pulse Laser | 3/3/2 | Solid |
+Dark Age |
+WVR-10D | 3143 | 1925 | 37 | Skirmisher | 1x Rotary AC/5, 1x Streak SRM 6, 1x Medium X-Pulse Laser | 4/4/0 | Solid |
+WVR-10V2 | 3143 | 1747 | 31 | Sniper | 1x Gauss Rifle, 1x ER Medium Laser | 2/2/2 | Situational |
+Where and when you can field it
+Availability for the WVR-6R by era, straight off the Master Unit List.
+Era | Available to |
+Star League (2571 - 2780) | Capellan Confederation, Federated Suns, Free Worlds League, Rim Worlds Republic - Home Guard, Rim Worlds Republic - Terran Corps, Star League General, Taurian Concordat |
+Early Succession War (2781 - 2900) | Inner Sphere General, Mercenary, Star League in Exile, Taurian Concordat |
+Late Succession War - LosTech (2901 - 3019) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Late Succession War - Renaissance (3020 - 3049) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Clan Invasion (3050 - 3061) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Civil War (3062 - 3067) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General |
+Late Republic (3101 - 3130) | Draconis Combine, Escorpión Imperio, Federated Suns, Lyran Commonwealth, Mercenary, Periphery General |
+Dark Age (3131 - 3150) | Draconis Combine, Escorpión Imperio, Mercenary, Pirates, Scorpion Empire |
+ilClan (3151 - 9999) | Mercenary, Pirates, Scorpion Empire |
+Other medium machines doing a similar job
+Shadow Hawk
+55 tons · Inner Sphere · 26 variants · BV 851 to 1779
+Its stablemate in the starter box. Same weight, also jumps, shorter hops, and spreads its weapons across every range band the same way.
+Griffin
+55 tons · Inner Sphere · 24 variants · BV 1024 to 2249
+The other jumping medium everybody owns. Puts its weight into one long-range PPC instead of three weapons.
+Phoenix Hawk
+45 tons · Mixed · 31 variants · BV 1041 to 2187
+Ten tons lighter and faster, with a large laser. What you take when you want the Wolverine's mobility for less Battle Value.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Wolverine in the opposing force and let the AI drive it.
+Common questions
+What is the best Wolverine variant?
+For Succession Wars games, the WVR-6R is the reference point and the 6K is the pick if you want to brawl. Once Clan-era technology is allowed, the WVR-7K and WVR-8K hit much harder, and the WVR-9R is the best value in the whole record.
+Which Wolverine comes in the starter boxes?
+The WVR-6R. It is in A Game of Armored Combat, and it was in the first Beginner Box until 2022, when the Vindicator replaced it. Both boxes include its record sheet.
+Why does the Wolverine have a laser in its head?
+The WVR-6R mounts its medium laser in a ball turret in the cockpit housing. It frees up space in the arms and torso, but pilots complain about cramped cockpits and poor visibility, and Kallon had to fit a fire-interrupt circuit so the turret could not shoot the machine itself.
+Who builds the Wolverine?
+Norse BattleMech Works designed the original for the Federated Suns in 2471, and Kallon Industries introduced the WVR-6R in 2575. About a dozen others built it later, including Gibson Federated, Free Worlds Defense Industries, Victory Industries and Taurus Territorial.
+Is the Wolverine good for beginners?
+Yes. It covers every range band, jumps, and runs cool, so a new player learns movement, heat and range without the machine hiding any of them. It is also forgiving: the 6R carries enough armour to survive a mistake.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

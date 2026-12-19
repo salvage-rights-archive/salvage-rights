@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free Classic BattleTech dice roller for your phone: to-hit numbers, front, side and rear hit locations, cluster hits and critical hits from the rulebook tables.">
+    <meta name="keywords" content="BattleTech dice roller, BattleTech hit location table, cluster hits table, BattleTech critical hits, to-hit calculator, Classic BattleTech">
+    <title>BattleTech Dice and Hit Location Roller | BattleTech HQ</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="canonical" href="https://battletechhq.com/dice-roller">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://battletechhq.com/dice-roller">
+    <meta property="og:title" content="BattleTech Dice and Hit Location Roller">
+    <meta property="og:description" content="To-hit, hit locations, cluster hits and crits for Classic BattleTech. Big buttons, works offline, built for the table.">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BattleTech Dice and Hit Location Roller">
+    <meta name="twitter:description" content="To-hit, hit locations, cluster hits and crits for Classic BattleTech. Big buttons, works offline, built for the table.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <style>
+        .dr-wrap { max-width: 760px; margin: 0 auto; }
+        .dr-intro { color: #bbb; line-height: 1.7; margin: 0 0 18px; font-size: 1.02rem; }
+        .dr-tabs { display: grid; grid-template-columns: repeat(5, 1fr);
+                   gap: 4px; background: #0a0a0a; padding: 8px 0; margin: 0 0 14px; }
+        .dr-tabs button { font: 700 0.92rem/1.1 'Rajdhani', sans-serif; letter-spacing: 0.04em; text-transform: uppercase;
+                          background: #161616; color: #bbb; border: 1px solid #333; border-radius: 6px;
+                          padding: 12px 4px; cursor: pointer; min-height: 48px; }
+        .dr-tabs button[aria-selected="true"] { background: #ff8c00; color: #111; border-color: #ff8c00; }
+        .dr-panel { background: #141414; border: 1px solid #2a2a2a; border-radius: 10px; padding: 18px 16px; }
+        .dr-panel[hidden] { display: none; }
+        .dr-panel h2 { font-family: 'Rajdhani', sans-serif; color: #ff8c00; font-size: 1.35rem; margin: 0 0 4px; }
+        .dr-hint { color: #9a9a9a; font-size: 0.9rem; line-height: 1.55; margin: 0 0 14px; }
+        .dr-field { margin: 0 0 14px; }
+        .dr-label { display: block; font: 600 0.78rem/1 'Rajdhani', sans-serif; letter-spacing: 0.12em;
+                    text-transform: uppercase; color: #aaa; margin: 0 0 7px; }
+        .dr-seg { display: flex; flex-wrap: wrap; gap: 6px; }
+        .dr-seg button, .dr-chip { font: 600 0.98rem/1.1 'Rajdhani', sans-serif; background: #0e0e0e; color: #ddd;
+                    border: 1px solid #3a3a3a; border-radius: 6px; padding: 10px 12px; min-height: 44px;
+                    min-width: 44px; cursor: pointer; flex: 1 1 auto; }
+        .dr-seg button[aria-pressed="true"], .dr-chip[aria-pressed="true"] { border-color: #ff8c00; color: #ff8c00;
+                    background: rgba(255, 140, 0, 0.12); }
+        .dr-seg small { display: block; font-size: 0.72rem; color: #9a9a9a; margin-top: 2px; }
+        .dr-step { display: inline-flex; align-items: stretch; border: 1px solid #3a3a3a; border-radius: 6px; overflow: hidden; }
+        .dr-step button { background: #1c1c1c; color: #ff8c00; border: 0; width: 48px; min-height: 44px;
+                          font: 700 1.3rem/1 'Rajdhani', sans-serif; cursor: pointer; }
+        .dr-step output { min-width: 56px; display: flex; align-items: center; justify-content: center;
+                          font: 700 1.2rem/1 'Share Tech Mono', ui-monospace, monospace; color: #eee; background: #0e0e0e; }
+        .dr-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+        .dr-go { display: block; width: 100%; font: 700 1.25rem/1 'Rajdhani', sans-serif; letter-spacing: 0.08em;
+                 text-transform: uppercase; background: #ff8c00; color: #111; border: 0; border-radius: 8px;
+                 padding: 18px; min-height: 60px; cursor: pointer; margin: 6px 0 0; }
+        .dr-go:active { transform: scale(0.99); }
+        .dr-go.alt { background: #1c1c1c; color: #ff8c00; border: 1px solid #ff8c00; font-size: 1.05rem; padding: 14px; min-height: 50px; }
+        .dr-tn { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+                 background: #0e0e0e; border: 1px solid #2a2a2a; border-radius: 8px; padding: 12px 14px; margin: 4px 0 10px; }
+        .dr-tn .big { font: 700 2.4rem/1 'Share Tech Mono', ui-monospace, monospace; color: #ff8c00; }
+        .dr-tn .sub { color: #aaa; font-size: 0.92rem; }
+        .dr-break { font: 0.82rem/1.5 'Share Tech Mono', ui-monospace, monospace; color: #9a9a9a; margin: 0 0 10px; }
+        .dr-result { margin: 14px 0 0; min-height: 20px; }
+        .dr-out { background: #0e0e0e; border: 1px solid #2a2a2a; border-left: 4px solid #ff8c00;
+                  border-radius: 0 8px 8px 0; padding: 14px; }
+        .dr-out.hit { border-left-color: #3ad17a; }
+        .dr-out.miss { border-left-color: #ff4c4c; }
+        .dr-out .headline { font: 700 1.9rem/1.1 'Rajdhani', sans-serif; color: #eee; margin: 0 0 4px; }
+        .dr-out .headline.hit { color: #3ad17a; }
+        .dr-out .headline.miss { color: #ff6b6b; }
+        .dr-out p { margin: 6px 0 0; color: #bbb; line-height: 1.5; }
+        .dr-dice { display: inline-flex; gap: 6px; vertical-align: middle; margin-right: 8px; }
+        .dr-die { width: 40px; height: 40px; border-radius: 8px; background: #eee; color: #111; display: inline-flex;
+                  align-items: center; justify-content: center; font: 700 1.4rem/1 'Share Tech Mono', ui-monospace, monospace; }
+        .dr-die.red { background: #d32f2f; color: #fff; }
+        .dr-flag { display: inline-block; font: 700 0.8rem/1 'Rajdhani', sans-serif; letter-spacing: 0.08em; text-transform: uppercase;
+                   background: #d32f2f; color: #fff; border-radius: 4px; padding: 5px 8px; margin: 6px 6px 0 0; }
+        .dr-flag.warn { background: #ffc107; color: #111; }
+        .dr-list { list-style: none; padding: 0; margin: 10px 0 0; }
+        .dr-list li { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap;
+                      border-top: 1px solid #262626; padding: 9px 0; color: #ddd; }
+        .dr-list li b { color: #ff8c00; font-family: 'Share Tech Mono', ui-monospace, monospace; }
+        .dr-list button { font: 600 0.85rem/1 'Rajdhani', sans-serif; background: transparent; color: #ff8c00;
+                          border: 1px solid #3a3a3a; border-radius: 5px; padding: 8px 10px; cursor: pointer; }
+        .dr-table { width: 100%; border-collapse: collapse; margin: 16px 0 0; font-size: 0.9rem; }
+        .dr-table caption { text-align: left; color: #aaa; font: 600 0.78rem/1 'Rajdhani', sans-serif;
+                            letter-spacing: 0.12em; text-transform: uppercase; padding: 0 0 6px; }
+        .dr-table th, .dr-table td { border: 1px solid #262626; padding: 6px 5px; text-align: center; color: #ccc; }
+        .dr-table th { color: #ff8c00; font-family: 'Rajdhani', sans-serif; }
+        .dr-table tr.on td, .dr-table tr.on th { background: rgba(255, 140, 0, 0.18); color: #fff; }
+        .dr-table td.col { outline: 2px solid #ff8c00; outline-offset: -2px; }
+        .dr-hist { margin: 22px 0 0; }
+        .dr-hist h2 { font-family: 'Rajdhani', sans-serif; color: #ff8c00; font-size: 1.1rem; letter-spacing: 0.1em;
+                      text-transform: uppercase; margin: 0; }
+        .dr-hist-head { display: flex; justify-content: space-between; align-items: center; }
+        .dr-hist ol { list-style: none; padding: 0; margin: 8px 0 0; font-size: 0.9rem; }
+        .dr-hist li { border-top: 1px solid #222; padding: 7px 0; color: #bbb; display: flex; gap: 10px; }
+        .dr-hist li time { color: #8b8b8b; font-family: 'Share Tech Mono', ui-monospace, monospace; font-size: 0.8rem; flex: none; }
+        .dr-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 22px 0 0; }
+        .dr-rules { color: #9a9a9a; font-size: 0.88rem; line-height: 1.6; margin: 22px 0 0; }
+        .dr-rules summary { cursor: pointer; color: #ff8c00; font-family: 'Rajdhani', sans-serif; font-weight: 600; font-size: 1rem; }
+        @media (max-width: 520px) {
+            .dr-tabs button { font-size: 0.78rem; letter-spacing: 0; padding: 10px 2px; }
+            .dr-row { grid-template-columns: 1fr; }
+            .dr-table { font-size: 0.78rem; }
+            .dr-out .headline { font-size: 1.6rem; }
+        }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script defer src="/assets/js/dice-roller.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://battletechhq.com/dice-roller#app","name":"Dice and Hit Location Roller","url":"https://battletechhq.com/dice-roller","description":"Free Classic BattleTech dice roller for your phone: to-hit numbers, front, side and rear hit locations, cluster hits and critical hits from the rulebook tables.","applicationCategory":"GameApplication","operatingSystem":"Any (runs in a web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://battletechhq.com/assets/images/og-default.jpg","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"}},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools" aria-current="page">Tools</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<div class="container">
+<div class="dr-wrap">
+
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/tools">Tools</a> &rsaquo; Dice Roller</p>
+
+    <h1>Dice and Hit Location Roller</h1>
+    <p class="dr-intro">The Classic BattleTech tables you reach for every turn, on one screen: work out
+    the to-hit number, roll where the shot lands, roll the missiles that hit and check for crits.
+    Big buttons for a phone at the table, and it keeps working when the venue wifi does not.</p>
+
+    <div class="dr-tabs" role="tablist" aria-label="Roller">
+        <button role="tab" id="tab-tohit" aria-controls="p-tohit" aria-selected="true">To-Hit</button>
+        <button role="tab" id="tab-loc" aria-controls="p-loc" aria-selected="false" tabindex="-1">Location</button>
+        <button role="tab" id="tab-cluster" aria-controls="p-cluster" aria-selected="false" tabindex="-1">Missiles</button>
+        <button role="tab" id="tab-crit" aria-controls="p-crit" aria-selected="false" tabindex="-1">Crits</button>
+        <button role="tab" id="tab-dice" aria-controls="p-dice" aria-selected="false" tabindex="-1">Dice</button>
+    </div>
+
+    <!-- ── TO-HIT ─────────────────────────────────────────── -->
+    <section class="dr-panel" id="p-tohit" role="tabpanel" aria-labelledby="tab-tohit">
+        <h2>To-hit number</h2>
+        <p class="dr-hint">Set the modifiers, then roll 2d6. You need the target number or higher.
+        Updated for the 2026 Core Rulebook.</p>
+
+        <div class="dr-field">
+            <span class="dr-label">Attack</span>
+            <div class="dr-seg" data-seg="attack">
+                <button type="button" data-v="wpn" aria-pressed="true">Weapon</button>
+                <button type="button" data-v="punch" aria-pressed="false">Punch<small>&minus;1</small></button>
+                <button type="button" data-v="kick" aria-pressed="false">Kick<small>&minus;1</small></button>
+            </div>
+        </div>
+
+        <div class="dr-row">
+            <div class="dr-field" data-wpn-only>
+                <span class="dr-label" id="l-gun">Gunnery skill</span>
+                <div class="dr-step" data-step="gunnery" data-min="0" data-max="8" data-val="4" aria-labelledby="l-gun"></div>
+            </div>
+            <div class="dr-field" data-phys-only hidden>
+                <span class="dr-label" id="l-pil">Piloting skill</span>
+                <div class="dr-step" data-step="piloting" data-min="0" data-max="8" data-val="5" aria-labelledby="l-pil"></div>
+            </div>
+            <div class="dr-field">
+                <span class="dr-label" id="l-tmove">Target moved (hexes)</span>
+                <div class="dr-step" data-step="thexes" data-min="0" data-max="30" data-val="0" aria-labelledby="l-tmove"></div>
+            </div>
+        </div>
+
+        <div class="dr-field">
+            <span class="dr-label">You (attacker)</span>
+            <div class="dr-seg" data-seg="amove">
+                <button type="button" data-v="0" aria-pressed="true">Stood<small>+0</small></button>
+                <button type="button" data-v="1" aria-pressed="false">Walked<small>+1</small></button>
+                <button type="button" data-v="2" aria-pressed="false">Ran<small>+2</small></button>
+                <button type="button" data-v="3" aria-pressed="false">Jumped<small>+3</small></button>
+            </div>
+        </div>
+
+        <div class="dr-field">
+            <span class="dr-label">Target</span>
+            <div class="dr-seg" data-seg="tstate">
+                <button type="button" data-v="none" aria-pressed="true">Normal</button>
+                <button type="button" data-v="jumped" aria-pressed="false">Jumped<small>+1</small></button>
+                <button type="button" data-v="prone" aria-pressed="false">Prone<small>+1</small></button>
+                <button type="button" data-v="proneadj" aria-pressed="false">Prone, adjacent<small>&minus;2</small></button>
+                <button type="button" data-v="immobile" aria-pressed="false">Immobile<small>&minus;4</small></button>
+            </div>
+        </div>
+
+        <div class="dr-field" data-wpn-only>
+            <span class="dr-label">Range</span>
+            <div class="dr-seg" data-seg="range">
+                <button type="button" data-v="0" aria-pressed="true">Short<small>+0</small></button>
+                <button type="button" data-v="2" aria-pressed="false">Medium<small>+2</small></button>
+                <button type="button" data-v="4" aria-pressed="false">Long<small>+4</small></button>
+            </div>
+        </div>
+
+        <div class="dr-row" data-wpn-only>
+            <div class="dr-field">
+                <span class="dr-label" id="l-min">Weapon minimum range</span>
+                <div class="dr-step" data-step="minr" data-min="0" data-max="6" data-val="0" aria-labelledby="l-min"></div>
+            </div>
+            <div class="dr-field">
+                <span class="dr-label" id="l-dist">Distance to target (hexes)</span>
+                <div class="dr-step" data-step="dist" data-min="1" data-max="30" data-val="1" aria-labelledby="l-dist"></div>
+            </div>
+        </div>
+
+        <div class="dr-row">
+            <div class="dr-field">
+                <span class="dr-label" id="l-lw">Light woods in the way</span>
+                <div class="dr-step" data-step="lwoods" data-min="0" data-max="3" data-val="0" aria-labelledby="l-lw"></div>
+            </div>
+            <div class="dr-field">
+                <span class="dr-label" id="l-hw">Heavy woods in the way</span>
+                <div class="dr-step" data-step="hwoods" data-min="0" data-max="2" data-val="0" aria-labelledby="l-hw"></div>
+            </div>
+        </div>
+
+        <div class="dr-field">
+            <span class="dr-label">Your heat</span>
+            <div class="dr-seg" data-seg="heat">
+                <button type="button" data-v="0" aria-pressed="true">0&ndash;7<small>+0</small></button>
+                <button type="button" data-v="1" aria-pressed="false">8&ndash;12<small>+1</small></button>
+                <button type="button" data-v="2" aria-pressed="false">13&ndash;16<small>+2</small></button>
+                <button type="button" data-v="3" aria-pressed="false">17&ndash;23<small>+3</small></button>
+                <button type="button" data-v="4" aria-pressed="false">24+<small>+4</small></button>
+            </div>
+        </div>
+
+        <div class="dr-field">
+            <span class="dr-label">Secondary target</span>
+            <div class="dr-seg" data-seg="extra">
+                <button type="button" data-v="0" aria-pressed="true">No, first target</button>
+                <button type="button" data-v="1" aria-pressed="false">Yes<small>+1</small></button>
+            </div>
+        </div>
+
+        <div class="dr-row">
+            <div class="dr-field">
+                <span class="dr-label">Partial cover</span>
+                <div class="dr-seg" data-seg="cover">
+                    <button type="button" data-v="0" aria-pressed="true">No</button>
+                    <button type="button" data-v="1" aria-pressed="false">Yes<small>+1</small></button>
+                </div>
+            </div>
+            <div class="dr-field">
+                <span class="dr-label" id="l-other">Anything else</span>
+                <div class="dr-step" data-step="other" data-min="-6" data-max="8" data-val="0" data-signed="1" aria-labelledby="l-other"></div>
+            </div>
+        </div>
+
+        <div class="dr-tn" aria-live="polite">
+            <div><span class="dr-label">Target number</span><span class="big" id="tn-num">4</span></div>
+            <div class="sub" id="tn-odds">92% to hit</div>
+        </div>
+        <p class="dr-break" id="tn-break"></p>
+        <button type="button" class="dr-go" id="tohit-roll">Roll to hit</button>
+        <div class="dr-result" id="tohit-out" aria-live="polite"></div>
+    </section>
+
+    <!-- ── HIT LOCATION ─────────────────────────────────────────── -->
+    <section class="dr-panel" id="p-loc" role="tabpanel" aria-labelledby="tab-loc" hidden>
+        <h2>Hit location</h2>
+        <p class="dr-hint">BattleMech hit location tables. Pick the side the shot comes in from, measured
+        from where the target is facing.</p>
+        <div class="dr-field">
+            <span class="dr-label">Attack from</span>
+            <div class="dr-seg" data-seg="side">
+                <button type="button" data-v="front" aria-pressed="true">Front</button>
+                <button type="button" data-v="left" aria-pressed="false">Left side</button>
+                <button type="button" data-v="right" aria-pressed="false">Right side</button>
+                <button type="button" data-v="rear" aria-pressed="false">Rear</button>
+            </div>
+        </div>
+        <div class="dr-field">
+            <span class="dr-label">Attack type</span>
+            <div class="dr-seg" data-seg="table">
+                <button type="button" data-v="std" aria-pressed="true">Weapon<small>2d6</small></button>
+                <button type="button" data-v="punch" aria-pressed="false">Punch<small>1d6</small></button>
+                <button type="button" data-v="kick" aria-pressed="false">Kick<small>1d6</small></button>
+                <button type="button" data-v="aimed" aria-pressed="false">Aimed shot<small>4+ on 1d6</small></button>
+            </div>
+        </div>
+        <div class="dr-field" id="aim-field" hidden>
+            <span class="dr-label">Aiming at</span>
+            <div class="dr-seg" data-seg="aim">
+                <button type="button" data-v="HD" aria-pressed="false">Head</button>
+                <button type="button" data-v="CT" aria-pressed="true">CT</button>
+                <button type="button" data-v="LT" aria-pressed="false">LT</button>
+                <button type="button" data-v="RT" aria-pressed="false">RT</button>
+                <button type="button" data-v="LA" aria-pressed="false">LA</button>
+                <button type="button" data-v="RA" aria-pressed="false">RA</button>
+                <button type="button" data-v="LL" aria-pressed="false">LL</button>
+                <button type="button" data-v="RL" aria-pressed="false">RL</button>
+            </div>
+            <p class="dr-hint">Aimed shots need an immobile target or a targeting computer (no head shots with a targeting computer).</p>
+        </div>
+        <button type="button" class="dr-go" id="loc-roll">Roll location</button>
+        <div class="dr-result" id="loc-out" aria-live="polite"></div>
+        <div id="loc-table"></div>
+    </section>
+
+    <!-- ── CLUSTER ─────────────────────────────────────────── -->
+    <section class="dr-panel" id="p-cluster" role="tabpanel" aria-labelledby="tab-cluster" hidden>
+        <h2>Missiles and cluster hits</h2>
+        <p class="dr-hint">Roll this once the attack has hit. It rolls the Cluster Hits Table, splits the
+        damage into groups and rolls a location for each group, using the side set on the Location tab.</p>
+        <div class="dr-field">
+            <span class="dr-label">Weapon</span>
+            <div class="dr-seg" id="weapons"></div>
+        </div>
+        <div class="dr-field" id="rac-field" hidden>
+            <span class="dr-label" id="l-rac">Rotary AC shots fired</span>
+            <div class="dr-step" data-step="racshots" data-min="2" data-max="6" data-val="6" aria-labelledby="l-rac"></div>
+        </div>
+        <div class="dr-field">
+            <span class="dr-label">Modifiers</span>
+            <div class="dr-seg">
+                <button type="button" class="dr-chip" data-mod="artemis" aria-pressed="false">Artemis IV<small>+2</small></button>
+                <button type="button" class="dr-chip" data-mod="narc" aria-pressed="false">Narc<small>+2</small></button>
+                <button type="button" class="dr-chip" data-mod="ams" aria-pressed="false">Target AMS<small>&minus;4</small></button>
+            </div>
+        </div>
+        <p class="dr-hint">MRMs take &minus;1 and machine gun arrays +2 on the roll automatically.
+        Under the Core Rulebook AMS can fire twice a turn and can stop a whole flight; the &minus;4 here is the standard reduction.</p>
+        <p class="dr-break" id="cl-desc"></p>
+        <button type="button" class="dr-go" id="cl-roll">Roll cluster hits</button>
+        <div class="dr-result" id="cl-out" aria-live="polite"></div>
+    </section>
+
+    <!-- ── CRITS ─────────────────────────────────────────── -->
+    <section class="dr-panel" id="p-crit" role="tabpanel" aria-labelledby="tab-crit" hidden>
+        <h2>Critical hits</h2>
+        <p class="dr-hint">Roll when damage reaches internal structure, or on a through-armour critical
+        (a hit location roll of 2). It rolls the Determining Critical Hits table, then the slot for each
+        critical. Reroll a slot that is empty or already destroyed.</p>
+        <div class="dr-field">
+            <span class="dr-label">Location</span>
+            <div class="dr-seg" data-seg="critloc">
+                <button type="button" data-v="HD" aria-pressed="false">Head</button>
+                <button type="button" data-v="CT" aria-pressed="true">CT</button>
+                <button type="button" data-v="LT" aria-pressed="false">LT</button>
+                <button type="button" data-v="RT" aria-pressed="false">RT</button>
+                <button type="button" data-v="LA" aria-pressed="false">LA</button>
+                <button type="button" data-v="RA" aria-pressed="false">RA</button>
+                <button type="button" data-v="LL" aria-pressed="false">LL</button>
+                <button type="button" data-v="RL" aria-pressed="false">RL</button>
+            </div>
+        </div>
+        <button type="button" class="dr-go" id="crit-roll">Roll for criticals</button>
+        <div class="dr-result" id="crit-out" aria-live="polite"></div>
+        <table class="dr-table">
+            <caption>Determining Critical Hits</caption>
+            <thead><tr><th scope="col">2d6</th><th scope="col">Result</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">2&ndash;7</th><td>No critical hit</td></tr>
+                <tr><th scope="row">8&ndash;9</th><td>1 critical hit</td></tr>
+                <tr><th scope="row">10&ndash;11</th><td>2 critical hits</td></tr>
+                <tr><th scope="row">12</th><td>Head or limb blown off; 3 critical hits in a torso</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- ── PLAIN DICE ─────────────────────────────────────────── -->
+    <section class="dr-panel" id="p-dice" role="tabpanel" aria-labelledby="tab-dice" hidden>
+        <h2>Plain dice</h2>
+        <p class="dr-hint">For piloting skill rolls, consciousness rolls, ammo explosion checks and
+        anything else. Set a target number to see pass or fail.</p>
+        <div class="dr-field">
+            <span class="dr-label" id="l-ptn">Target number (0 = none)</span>
+            <div class="dr-step" data-step="plaintn" data-min="0" data-max="12" data-val="0" aria-labelledby="l-ptn"></div>
+        </div>
+        <div class="dr-row">
+            <button type="button" class="dr-go" id="roll-2d6">Roll 2d6</button>
+            <button type="button" class="dr-go alt" id="roll-1d6">Roll 1d6</button>
+        </div>
+        <div class="dr-result" id="dice-out" aria-live="polite"></div>
+    </section>
+
+    <section class="dr-hist" aria-labelledby="h-hist">
+        <div class="dr-hist-head">
+            <h2 id="h-hist">Recent rolls</h2>
+            <button type="button" class="dr-chip" id="hist-clear" style="flex:none">Clear</button>
+        </div>
+        <ol id="hist"></ol>
+    </section>
+
+    <details class="dr-rules">
+        <summary>Which rules this uses</summary>
+        <p>The tables follow the 2026 <a href="/articles/core-rulebook-changes"><em>BattleTech Core Rulebook</em></a>,
+        which replaced <em>Total Warfare</em> and the <em>BattleMech Manual</em>: the to-hit modifiers for
+        movement, range, terrain, heat and secondary targets (a flat +1), punches and kicks at &minus;1 off
+        your Piloting skill, the three BattleMech hit location tables, the punch table (front column now
+        reads the same way round as the standard table) and kick table, aimed shots (4+ on 1d6), the
+        Cluster Hits Table up to 40, and the Determining Critical Hits table. Torso hits from the rear land
+        on rear armour. Ultra autocannons no longer jam.</p>
+        <p>Cluster modifiers are added to the 2d6 roll and the total is held between 2 and 12. LRMs
+        and MRMs hit in groups of five, SRMs and Streaks do 2 points a missile and roll a location for
+        each, LB-X cluster pellets do 1 point each, and every Ultra or Rotary AC and machine gun array shot that hits rolls
+        its own location. MRMs take &minus;1 on the cluster roll and machine gun arrays +2. Streak launchers skip the cluster roll: if the attack hits, they all hit.</p>
+        <p>Not covered yet: vehicles, ProtoMechs, battle armour, charges, death from above and optional rules such as
+        floating criticals. Something wrong? <a href="/contact">Tell me</a>.</p>
+    </details>
+
+    <div class="dr-links">
+        <a class="read-more" href="/game-tracker">Open the Game Tracker &rarr;</a>
+        <a class="read-more" href="/tools">All the tools &rarr;</a>
+    </div>
+
+</div>
+</div><!-- /container -->
+</main>
+
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+</body>
+</html>

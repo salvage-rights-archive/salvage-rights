@@ -1,0 +1,80 @@
+SOURCE: https://battletechhq.com/opfor-command/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_opfor_command_20261219.html
+TITLE: OpFor Command · BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+OpFor Command
+Solo opposing-force controller
+Turn 1
+Playing
+Classic BattleTech
+Alpha Strike
+Lance
+Orders
+Generate a force
+Faction
+Era
+Weight
+Light
+Medium
+Heavy
+Assault
+Mixed
+Size
+2
+Lance 4
+Star 5
+Roll a force
+Add to current
+Or pick units yourself
+Chassis
+Variant
+Pilot or callsign (optional)
+Add unit
+Loading roster…
+Your forces
+Optional. Add your own mechs and the OpFor will target them for real — actual TMM, armour state and weight, not guesses.
+Chassis
+Variant
+Pilot or callsign (optional)
+Add my mech
+Export JSON
+Export CSV
+Import force
+Paste a force
+Roll pilots
+Roll temperaments
+Roll move order
+Clear all
+Load these units
+Cancel
+Set the situation, then read the order
+End turn and advance
+Enjoying OpFor Command?
+It's free and always will be. If it's kept your solo games moving, you can chuck a couple of bucks in the tip jar to help cover hosting. No pressure, the tools stay free either way.
+☕ Buy me a coffee
+How to read it. Each order is split into the two phases of the turn. The bold line in each block is the instruction, and the bullets under it are qualifiers on how to carry it out, not separate steps. The ladder shows what that exact variant does at each range band, and the order follows the ladder.
+Weapons. In Classic, each card shows the full loadout and heat sink count, so you know exactly what to roll on the record sheet without needing to know every variant by heart.
+Tracking. In Alpha Strike, tap the armour and structure pips and the condition updates itself. In Classic, your record sheet holds the hit locations, so just set the condition. A crippled unit gets ordered off the field either way.
+Unofficial fan tool. Not affiliated with Catalyst Game Labs or Topps. Force data lives in the page only and is lost on refresh, so use Export force to keep it.
+Built this force? There is more coming.
+I email when a tool ships or gets a real update. Roughly monthly, never more.
+Email address
+Keep me posted
+BattleTech HQ
+Tools
+Lance Builder
+Game Tracker
+Mech Guides
+Articles
+Search
+About

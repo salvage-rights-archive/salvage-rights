@@ -1,0 +1,184 @@
+SOURCE: https://battletechhq.com/vindicator/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_vindicator_20261219.html
+TITLE: Vindicator: Variants Ranked & How to Play It | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Vindicator
+Vindicator
+45 tons · Inner Sphere · 12 variants · 2826 to 3147
+Forty-five tons, a PPC in the right arm, and a head laser that early pilots wished had gone somewhere else.
+The Vindicator was designed by committee, and it shows.
+I mean that kindly. The Capellan Confederation came out of the First Succession War with half its factories gone and a lot of borders to hold. Ceres Metals Industries was told to build a medium that could come off the lines they still had, cheaply, in numbers, and be patched up in the field by whoever was available. The VND-1R entered service in 2826, and it did exactly that.
+It is a PPC with a BattleMech attached. The PPC sits in the right arm. A five-tube LRM rack in the left torso adds a little at range, and a medium laser in the head and a small laser in the left arm cover the close work. Four jump jets, sixteen single heat sinks, and walk four, run six on a 180 fusion engine.
+The head laser is the part every Vindicator pilot remembers. On early models the laser housing bulged into the cockpit and got in the way of the ejection system. Picture sitting in a seat you might need to leave in a hurry, with a weapon mount between you and the way out. Ceres fixed the layout before the War of 3039, which is a long time for a pilot to wait.
+And it never left home. Almost every Vindicator ever built went to the Capellan Confederation, with the St. Ives Compact and mercenaries as the only regular exceptions. Three centuries of service, and you will rarely see one outside a Capellan force list. That makes it one of the most loyal designs in the game.
+It is also the newer of the two machines in the Beginner Box. In late 2022 the Vindicator replaced the Wolverine alongside the Griffin, and I think it is a better teacher than people give it credit for. One big gun, enough heat sinks to fire it every turn, and jump jets that work without making the machine fragile.
+What it is. Forty-five tons, walking four and running six on a 180-rated fusion engine, with four jump jets on most variants. 12 configurations on record, the earliest from 2826, the newest from 3147.
+2026 Core Rulebook: ECM now only affects hostile units inside its radius, which narrows what the Guardian ECM on the VND-4L and 6L can do. Punches are now −1 to hit, which helps the triple-strength myomer on the 5L and 6L. What changed in the new rules →
+Why it earns its tonnage
+Forty-five tons is light for a medium, and the Vindicator does not pretend otherwise. It spends its weight on one long-range weapon and the heat sinks to fire it every turn. Sixteen single heat sinks against a PPC, an LRM 5, a medium and a small laser means you can fire nearly everything, jump, and still run cool enough to do it again.
+On the Alpha Strike card the 1R is 2/2/2. That flat line is the important part. It does the same damage at long range as it does up close, which is exactly what you want from a machine that is too slow to choose its fights.
+What never changed. 10 of the 12 variants walk four and jump four, and 10 of the 12 keep a PPC of some kind. Ceres found the formula in 2826 and spent the next three centuries improving the parts rather than the idea.
+Three centuries in Capellan service
+Capella had lost a lot of its industry by the 2820s, and the Vindicator was designed to make the most of what was left. It was cheap, easy to mass-produce and easy to repair. Those are not exciting qualities, but they kept it in production through the Succession Wars while more ambitious designs vanished.
+The St. Ives Compact took its own version, the 1SIC, when it broke away. The Clan Invasion brought the 3L, and the Capellan revival brought the stealth-armoured 4L and 6L for special operations. In the ilClan era the 7L is still coming off Capellan lines, with reinforced structure that makes it much tougher than any Vindicator before it.
+How these are rated
+Every verdict below is against other Vindicator configurations , almost always within the same era. These are separate builds, so armour and structure differ between variants and the Trap test has something to measure.
+One result is worth flagging up front. The Beginner Box VND-1R fails the Trap test, narrowly. The VND-1X from the same year matches it everywhere on the card and costs 16 less Battle Value. Play the 1R anyway. It is the one you have, and the difference is two machine guns.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 12 Vindicator variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The variants worth arguing about
+All 12 are in the table further down. These are the ones that change how you think about the chassis.
+VND-1R: the one in the Beginner Box
+Trap
+45 tons · BV 1024 · PV 27 · Brawler · 2826
+Walk 4 / Run 6 / Jump 4 · 16 Single · 180 Fusion Engine
+1x Small Laser, 1x PPC, 1x LRM 5, 1x Medium Laser
+The Beginner Box Vindicator. PPC, LRM 5, medium and small lasers, sixteen heat sinks. Cheap, cool and simple. Beaten outright by the VND-1X, which costs 16 less BV and gives up nothing it carries.
+VND-3L: the straight upgrade
+Worth it
+45 tons · BV 1105 · PV 27 · Brawler · 3051
+Walk 4 / Run 6 / Jump 4 · 15 IS Double · 180 Fusion Engine
+1x ER PPC, 1x LRM 5, 1x Medium Pulse Laser
+The Clan Invasion upgrade: an ER PPC, a medium pulse laser, double heat sinks and CASE for the missiles. Same mobility, same role, everything a little better. The Vindicator to take once the technology is allowed.
+VND-4L: the stealth one
+Situational
+45 tons · BV 1411 · PV 37 · Skirmisher · 3063
+Walk 5 / Run 8 / Jump 5 · 13 IS Double · 225 XL Engine
+1x ER PPC, 1x LRM 5, 1x ER Medium Laser, 1x Medium Pulse Laser
+An XL engine, Guardian ECM and stealth armour, built for Capellan special operations. Walk five, jump five. Very good at hiding, and half the structure of a 3L. Take it for the stealth or not at all.
+VND-7L: the one that will not fall over
+Worth it
+45 tons · BV 1566 · PV 34 · Brawler · 3147
+Walk 4 / Run 6 / Jump 4 · 12 IS Double · 180 Fusion Engine(IS)
+1x Small X-Pulse Laser, 1x ER PPC, 1x LRM 5, 1x ER Medium Laser
+A Clan ER PPC, an ER medium, an X-pulse laser and reinforced structure that doubles the Vindicator's internal toughness: structure 8 on the card against 4 for the original. The best Vindicator in the record, and a medium that is very hard to put down.
+Avenging Angel: the fast one that failed
+Situational
+45 tons · BV 966 · PV 23 · Skirmisher · 2863
+Walk 5 / Run 8 / Jump 5 · 16 Single · 225 Fusion Engine
+1x Small Laser, 1x PPC, 1x LRM 5, 1x Medium Laser
+A faster Vindicator, walk five and jump five, paid for by stripping out most of the armour. The record calls it a failure and the card agrees: armour 2 against 5 for every other variant of its era. Only for a player who wants speed above all.
+On the table
+Piloting one. Stay at range and fire the PPC every turn. You have the heat sinks for it. Use the jump jets to reach a hill or a building that gives you a clear shot, not to dive into a brawl, because at walk four you cannot get back out. Keep the head laser and the small laser for anything that gets close. The LRM 5 is a bonus, not a reason to stand somewhere.
+Opposing one. Close the distance. A Vindicator does its best work at long range. Inside three hexes the PPC starts to struggle with its minimum range, and the lasers that are left are not much to fear. It is slow, so a faster machine can pick the moment. At 966 to 1739 Battle Value it is cheap enough to come in pairs, and two PPCs on a hill are a real problem if you approach across open ground.
+Against OpFor Command
+If you run solo games with our AI opponent , the Vindicator splits into three behaviours.
+The VND-1R , VND-1X , VND-1SIC , VND-3L and VND-7L are Brawlers. They will hold their ground and trade, and with a PPC that usually means trading at range.
+The VND-4L , VND-5L , VND-6L , VND-3Lr and the Avenging Angel are Skirmishers and will keep moving.
+The VND-3LD (Dao) is the only Sniper. It holds a lane and waits.
+A Brawler-tagged Vindicator on a hill is a good test of whether you have learned to use cover on the way in.
+All 12 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Vindicator VND-1R, VND-1X and VND-3L side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Early Succession War |
+VND-1R | 2826 | 1024 | 27 | Brawler | 1x Small Laser, 1x PPC, 1x LRM 5, 1x Medium Laser | 2/2/2 | Trap beaten by VND-1X |
+VND-1X | 2826 | 1008 | 27 | Brawler | 2x Machine Gun, 1x PPC, 1x LRM 5, 1x Medium Laser | 2/2/2 | Solid |
+VND-1AA 'Avenging Angel' | 2863 | 966 | 23 | Skirmisher | 1x Small Laser, 1x PPC, 1x LRM 5, 1x Medium Laser | 2/2/2 | Situational |
+Late Succession War - Renaissance |
+VND-1R (Vong) | 3020 | 1024 | 27 | Brawler | 1x Medium Laser, 1x Small Laser, 1x PPC, 1x LRM 5 | 2/2/2 | Solid |
+VND-1SIC | 3031 | 1020 | 26 | Brawler | 1x Small Laser, 1x Large Laser, 1x LRM 10, 1x Medium Laser | 2/2/1 | Solid |
+Clan Invasion |
+VND-3L | 3051 | 1105 | 27 | Brawler | 1x ER PPC, 1x LRM 5, 1x Medium Pulse Laser | 2/2/2 | Worth it |
+VND-5L | 3060 | 1484 | 29 | Skirmisher | 1x ER PPC, 2x ER Medium Laser, 2x Medium Pulse Laser, 1x Small Laser, 1x Small Pulse Laser | 3/2/1 | Situational |
+Civil War |
+VND-4L | 3063 | 1411 | 37 | Skirmisher | 1x ER PPC, 1x LRM 5, 1x ER Medium Laser, 1x Medium Pulse Laser | 2/2/2 | Situational |
+Jihad |
+VND-6L | 3068 | 1739 | 31 | Skirmisher | 2x Rocket Launcher 10, 1x Plasma Rifle, 2x ER Medium Laser | 2/2/0 | Situational |
+VND-3Lr | 3077 | 1045 | 26 | Skirmisher | 1x Snub-Nose PPC, 1x MML 5, 1x ER Medium Laser | 3/2/0 | Solid |
+VND-3LD (Dao) | 3078 | 1639 | 33 | Sniper | 1x BattleMech Taser, 1x ER PPC, 1x Laser AMS | 2/2/2 | Situational |
+Dark Age |
+VND-7L | 3147 | 1566 | 34 | Brawler | 1x Small X-Pulse Laser, 1x ER PPC, 1x LRM 5, 1x ER Medium Laser | 3/3/2 | Worth it |
+Where and when you can field it
+Availability for the VND-1R by era, straight off the Master Unit List.
+Era | Available to |
+Early Succession War (2781 - 2900) | Capellan Confederation |
+Late Succession War - LosTech (2901 - 3019) | Capellan Confederation, Mercenary |
+Late Succession War - Renaissance (3020 - 3049) | Capellan Confederation, Mercenary, St. Ives Compact |
+Clan Invasion (3050 - 3061) | Capellan Confederation, Mercenary, St. Ives Compact |
+Civil War (3062 - 3067) | Capellan Confederation, Magistracy of Canopus, Marian Hegemony, Mercenary, St. Ives Compact, Taurian Concordat |
+Jihad (3068 - 3080) | Capellan Confederation, Fronc Reaches, Magistracy of Canopus, Marian Hegemony, Mercenary, Taurian Concordat |
+Early Republic (3081 - 3100) | Calderon Protectorate, Capellan Confederation, Fronc Reaches, Magistracy of Canopus, Marian Hegemony, Mercenary, Taurian Concordat |
+Late Republic (3101 - 3130) | Calderon Protectorate, Capellan Confederation, Fronc Reaches, Magistracy of Canopus, Marian Hegemony, Mercenary |
+Dark Age (3131 - 3150) | Calderon Protectorate, Capellan Confederation |
+Other medium machines doing a similar job
+Griffin
+55 tons · Inner Sphere · 24 variants · BV 1024 to 2249
+Its partner in the Beginner Box. Ten tons heavier, also built around a PPC and jump jets, and faster on the ground.
+Wolverine
+55 tons · Inner Sphere · 23 variants · BV 867 to 1925
+The machine it replaced in the Beginner Box. Heavier and quicker, with three weapons for three range bands instead of one big gun.
+Enforcer
+50 tons · Inner Sphere · 5 variants · BV 1032 to 1738
+Another fifty-ton Succession Wars medium with jump jets, built around an autocannon instead of a PPC.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Vindicator in the opposing force and let the AI drive it.
+Common questions
+What is the best Vindicator variant?
+For Succession Wars games, take the VND-1R and know it is a PPC on legs. Once Clan Invasion technology is allowed, the VND-3L is a straight upgrade with an ER PPC, double heat sinks and CASE. In the modern era, the VND-7L adds reinforced structure that makes it far harder to kill.
+Which Vindicator comes in the Beginner Box?
+The VND-1R. It replaced the Wolverine in the BattleTech Beginner Box from late 2022, alongside the Griffin.
+Why is the VND-1R rated a Trap?
+Only on the numbers. The VND-1X, from the same year, swaps the small laser for two machine guns, matches the 1R on every Alpha Strike value and costs 16 less Battle Value. It is a tiny difference, and the 1R is the one you own, so play it. The rating just tells you it is not the most efficient build of its era.
+Who builds the Vindicator?
+Ceres Metals Industries, for the Capellan Confederation, from 2826. It has stayed almost entirely Capellan, with the St. Ives Compact and mercenaries as the main exceptions.
+Is the Vindicator good for beginners?
+Yes. It has one main weapon to think about, the PPC, plus a small missile rack for long range and two lasers for close in. Sixteen heat sinks mean it rarely overheats, and the jump jets teach you how movement affects your shots without making the machine fragile.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

@@ -1,0 +1,162 @@
+SOURCE: https://battletechhq.com/pegasus/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_pegasus_20261219.html
+TITLE: Pegasus Hover Tank: Every Variant Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Vehicles › Pegasus
+Pegasus
+35 tons · Hover · Inner Sphere · 11 variants · 2791 to 3091
+Thirty-five tons, two SRM 6s, and eight hexes a turn on an air cushion.
+Two SRM 6s and a medium laser on a hovercraft that cruises at eight hexes and runs at twelve.
+The Pegasus is the scout of BattleTech's tank fleets, and it is in almost every army. It is fast enough to reach any point on the map in a turn or two, its target movement modifier makes it hard to hit, and its SRMs mean it can punish a damaged 'Mech that is left alone.
+The catch is that it is a hovercraft. Armour 3 and structure 2 on the Alpha Strike card, and hovercraft suffer worse from motive damage than any tracked tank. One unlucky hit and your fastest unit is sitting still. Hovercraft also cannot go into woods or rough ground.
+Exeter Organization, Scarborough Manufacturers and Valiant Systems built it from 2791, during the First Succession War. Its GM 105 combustion engine drives it at almost 130 kilometres an hour, and that speed has kept it in service ever since.
+What it is. Thirty-five tons on an air cushion, cruising at eight and running at twelve, with a three-man crew. 11 variants on record, from 2791 to 3091.
+Why it earns its tonnage
+Speed. Moving twelve hexes gives it a +4 target modifier in Classic BattleTech, and on the Alpha Strike card it moves 16 inches with a TMM of 3. That makes it one of the hardest units on the table to pin down, and it lets you put a spotter or a pair of SRM 6s exactly where you need them.
+What never changed. Every Pegasus moves at least eight, and the later versions go faster still. Armour and structure barely move across the whole line, apart from the 3091 MML which adds one point of armour.
+Everywhere, for three centuries
+The Pegasus is valued for its speed, decent armour for a scout and real firepower. It has been in nearly every military since the Succession Wars. The Missile variant swaps the laser for a third SRM 6. The Sensors variant adds reconnaissance gear and turned out to be a better buy than the standard.
+The Clan Invasion brought ECM, active probes, TAG and C3. Combined with its speed, that turned the Pegasus from a raider into the eyes of a C3 lance or an artillery battery.
+What changes when it is a tank
+No heat. A vehicle never builds heat, so it fires everything that reaches, every turn.
+Motive damage. Hits can damage the drive system, costing movement or leaving the vehicle immobile. Hovercraft like this one suffer it worse than any tracked tank, and side and rear hits are the most dangerous.
+Crew, not pilot. Critical hits can stun the crew, jam the turret or knock out weapons.
+The full picture, with how to field tanks next to 'Mechs and Battle Armor, is in our combined arms guide .
+How these are rated
+Every verdict below is against other Pegasus configurations , almost always within the same era. Vehicles use the same rating scale as our 'Mech guides, with one addition: because tank variants often change speed, a variant only counts as beaten if the cheaper one is at least as fast.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, artillery, anti-infantry weapons, experimental kit.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure and on movement, and carries every special ability it has.
+Only the Trap tier is calculated, from the variant data rather than by me. The other three are my opinion. 1 of the 11 Pegasus variants fail the Trap test. The full rating scale is here .
+The variants worth arguing about
+All 11 are in the table further down. These are the ones that change how you think about the chassis.
+Pegasus: the original
+Trap
+35 tons · BV 640 · PV 25 · Striker · 2791
+Cruise 8 / Flank 12 · Hover · AS 2/2/0, armour 3, structure 2
+2x SRM 6, Medium Laser
+Hard to fault in play, but on the card the Sensors variant matches it on every number and costs less BV. The card rounds away the details of the loadout, so if you play Classic check both record sheets before you decide.
+Pegasus (Sensors): the scout
+Worth it
+35 tons · BV 571 · PV 27 · Scout · 2798
+Cruise 8 / Flank 12 · Hover · AS 2/2/0, armour 3, structure 2
+2x SRM 6, sensor package
+Adds reconnaissance gear and costs less BV than the standard. Same speed, same damage on the card. The Succession Wars Pegasus to take.
+Pegasus (Missile): the raider
+Worth it
+35 tons · BV 678 · PV 30 · Striker · 2854
+Cruise 8 / Flank 12 · Hover · AS 3/3/0, armour 3, structure 2
+3x SRM 6
+A third SRM 6 replaces the laser. 3/3 on the card, more than any other early Pegasus. The best for hitting things.
+Pegasus (3058 Upgrade): the electronic warfare one
+Solid
+35 tons · BV 706 · PV 30 · Striker · 3058
+Cruise 9 / Flank 14 · Hover · AS 2/2/0, armour 3, structure 2
+SRMs, ECM, active probe, TAG
+ECM, an active probe and TAG on a hovercraft that now moves 18 inches on the card. A superb spotter for artillery and Arrow IV.
+Pegasus X: the fastest one
+Situational
+35 tons · BV 1119 · PV 38 · Striker · 3073
+Cruise 14 / Flank 21 · Hover · AS 3/3/0, armour 3, structure 2
+Experimental build with a C3 slave
+Twenty-eight inches of movement on the card, joint fastest Pegasus with the X-Pulse. 1119 BV is a lot for a scout, but nothing will catch it.
+On the table
+Crewing one. Move every turn, and move the full distance. Use the speed to spot for your LRMs, to grab objectives, and to reach the back of a 'Mech that is already fighting someone else. Do not stop in the open next to anything with a gun. Stay away from woods and rough ground: you cannot enter them, and getting boxed in kills hovercraft.
+Opposing one. Do not chase it with your heavies. Use cluster weapons, LB-X shot and SRMs that only need to hit once, and fire at it when it has to stop or turn. Any hit can damage its motive system, and a stranded Pegasus is easy prey.
+Against OpFor Command
+Our AI opponent fields vehicles too, and drives them by their Master Unit List role. The 11 Pegasus variants split into 8 Strikers, 3 Scouts. OpFor plays vehicles without heat and reminds you of motive damage on every order, so a Pegasus in the opposing force behaves like a tank, not a slow 'Mech.
+All 11 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0. Movement is cruise and flank in Classic BattleTech hexes.
+Variant | Intro | BV | PV | Role | Move | S/M/L | Arm/Str | Specials | Verdict |
+Early Succession War |
+Standard | 2791 | 640 | 25 | Striker | 8/12 | 2/2/0 | 3/2 | EE, SRCH, SRM1/1, TUR(2/2/-, SRM1/1) | Trap beaten by (Sensors) |
+(Sensors) | 2798 | 571 | 27 | Scout | 8/12 | 2/2/0 | 3/2 | EE, RCN, RSD1, SRCH, SRM1/1, TUR(2/2/-, SRM1/1) | Worth it |
+(Missile) | 2854 | 678 | 30 | Striker | 8/12 | 3/3/0 | 3/2 | EE, SRCH, SRM2/2, TUR(3/3/-, SRM2/2) | Worth it |
+(Unarmed) | 2873 | 317 | 15 | Scout | 8/12 | 0/0/0 | 3/2 | CT12, EE, ENE, SRCH | Situational |
+Clan Invasion |
+(3058 Upgrade) | 3058 | 706 | 30 | Striker | 9/14 | 2/2/0 | 3/2 | ECM, PRB, RCN, SRCH, SRM1/1, TAG, TUR(2/2, SRM1/1) | Solid |
+Civil War |
+(MRM) | 3063 | 781 | 29 | Striker | 9/14 | 2/2/0 | 3/2 | C3S, ECM, MHQ1, SRCH, TUR(2/2/-) | Solid |
+Jihad |
+(C3) | 3070 | 787 | 32 | Striker | 9/14 | 3/3/0 | 3/2 | C3S, MHQ1, SRCH, TUR(3/3/-) | Situational |
+X | 3073 | 1119 | 38 | Striker | 14/21 | 3/3/0 | 3/2 | C3S, MHQ1, SRCH, TUR(3/3/-) | Situational |
+(Sealed) | 3076 | 618 | 31 | Striker | 9/14 | 2/2/0* | 3/2 | ECM, IF0*, PRB, RCN, SEAL, SRCH, TAG, TUR(1/1/0*, IF0*) | Situational |
+Early Republic |
+(X-Pulse) | 3086 | 1119 | 38 | Striker | 14/21 | 3/3/0 | 3/2 | C3S, MHQ1, SRCH, TUR(3/3/-) | Situational |
+(MML) | 3091 | 906 | 38 | Scout | 11/17 | 3/2/1 | 4/2 | IF1, PRB, RCN, SRCH, TUR(2/2/1, IF1) | Solid |
+Other vehicles doing a similar job
+J. Edgar Light Hover Tank
+25 tons · Inner Sphere · 11 variants · BV 398 to 696
+The 25-ton hover raider. Even faster, lighter and cheaper.
+Saladin Assault Hover Tank
+35 tons · Inner Sphere · 6 variants · BV 150 to 955
+Same weight, built around an AC/20. A one-shot ambusher rather than a scout.
+Condor Heavy Hover Tank
+50 tons · Inner Sphere · 11 variants · BV 592 to 1252
+A 50-ton hover tank with an AC/10. Slower, tougher, and a front-line fighter.
+More vehicle guides: Demolisher , Manticore , Schrek PPC Carrier , Bulldog .
+Take it to the table
+⚙ Build a force around it
+Switch on combat vehicles in the Lance Builder, track BV and tonnage live, and print the roster.
+⚔ Track it in a game
+The Game Tracker handles vehicle armour, structure and motive damage alongside your 'Mechs.
+Common questions
+What is the best Pegasus variant?
+In the Succession Wars the Sensors variant for scouting and the Missile variant for fighting. From the Clan Invasion the 3058 Upgrade adds ECM, a probe and TAG, which makes it the best spotter.
+Can a Pegasus enter woods?
+No. Hovercraft cannot enter woods or rough terrain in Classic BattleTech. They can cross water, which most other ground units cannot.
+How fast is the Pegasus?
+It cruises at eight hexes and runs at twelve, almost 130 km/h. Later variants push that further.
+Stats on this page are generated from our vehicle database, which follows the Master Unit List for Battle Value, Point Value, introduction dates and Alpha Strike values. Weapon loadouts and history are from the Technical Readouts as summarised on Sarna.net . If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

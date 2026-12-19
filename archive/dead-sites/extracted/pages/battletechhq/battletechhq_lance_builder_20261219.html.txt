@@ -1,0 +1,1201 @@
+SOURCE: https://battletechhq.com/lance-builder/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_lance_builder_20261219.html
+TITLE: BattleTech Lance Builder and Force Planner | BattleTech HQ
+
+Skip to main content
+×
+' +
+'
+BATTLETECH LANCE SHEET
+' +
+safeText +
+' '
+);
+printWin.document.close();
+printWin.focus();
+printWin.print();
+}
+// ==================== COMBAT VEHICLES ====================
+/* Pulled from the Master Unit List QuickList endpoint, which serves the full
+Alpha Strike block as JSON: armour, structure, size, TMM, movement, damage
+at every range band, overheat and abilities. So vehicles are as complete as
+'Mechs here, with one exception noted below.
+Vehicle movement encodes motive type as a suffix: 8"t tracked, 12"h hover,
+16"w wheeled, 24"v VTOL, plus g WiGE, n naval, s submarine, j jump. That
+matters for play, so it is surfaced rather than buried. */
+const MOTIVE = { t:'Tracked', h:'Hover', w:'Wheeled', v:'VTOL',
+g:'WiGE', n:'Naval', s:'Submarine', j:'Jump' };
+function motiveOf(bfMove) {
+const m = /([a-z])\s*$/.exec(String(bfMove || ''));
+return m ? (MOTIVE[m[1]] || '') : 'Tracked';
+}
+const VEH_ERAS = [
+['Age of War', 2005, 2570], ['Star League', 2571, 2780],
+['Early Succession War', 2781, 2900],
+['Late Succession War - LosTech', 2901, 3019],
+['Late Succession War - Renaissance', 3020, 3049],
+['Clan Invasion', 3050, 3061], ['Civil War', 3062, 3067],
+['Jihad', 3068, 3080], ['Early Republic', 3081, 3100],
+['Late Republic', 3101, 3130], ['Dark Age', 3131, 3150],
+['ilClan', 3151, 9999]
+];
+function eraOfYear(y) {
+if (!y) return '';
+for (const [name, lo, hi] of VEH_ERAS) if (y >= lo && y r.ok ? r.json() : Promise.reject(new Error(r.status)))
+.then(data => {
+vehicleDatabase = (data || []).map(c => ({
+...c,
+isVehicle: true,
+era: eraOfYear(Math.min(...c.variants
+.map(v => v.date_introduced || 9999))),
+variants: c.variants.map(v => ({
+...v,
+isVehicle: true,
+motive: motiveOf(v.bf_move),
+// map the MUL field names onto what this tool already reads
+bf_armor: v.bf_armor, bf_structure: v.bf_structure,
+bf_damage: v.bf_damage, bf_overheat: v.bf_overheat,
+bf_abilities: v.bf_abilities
+}))
+}));
+const btn = document.getElementById('veh-toggle');
+if (btn) btn.disabled = false;
+updateVehicleToggleLabel();
+})
+.catch(err => {
+/* Say what went wrong rather than disappearing. A missing
+vehicles.json is a deployment mistake, and a button that
+silently vanishes gives nobody anything to act on. */
+const btn = document.getElementById('veh-toggle');
+if (btn) {
+btn.disabled = true;
+btn.textContent = 'COMBAT VEHICLES UNAVAILABLE';
+btn.title = 'vehicles.json could not be loaded. It needs to sit '
++ 'in the same folder as this page.';
+btn.style.opacity = '0.5';
+btn.style.cursor = 'not-allowed';
+}
+console.warn('Lance Builder: vehicles.json failed to load.', err);
+});
+}
+function unitPool() {
+return includeVehicles ? mechDatabase.concat(vehicleDatabase) : mechDatabase;
+}
+function updateVehicleToggleLabel() {
+const btn = document.getElementById('veh-toggle');
+if (!btn) return;
+const n = vehicleDatabase.length;
+btn.textContent = includeVehicles
+? `\u2713 COMBAT VEHICLES (${n})` : `+ COMBAT VEHICLES (${n})`;
+btn.style.borderColor = includeVehicles ? '#ff8c00' : '#555';
+btn.style.color = includeVehicles ? '#ff8c00' : '#888';
+const note = document.getElementById('veh-note');
+if (note) note.style.display = includeVehicles ? 'block' : 'none';
+}
+function toggleVehicles() {
+includeVehicles = !includeVehicles;
+updateVehicleToggleLabel();
+filterChassis();
+}
+// ==================== ADD & RANDOMIZE ====================
+function addSelectedVariant() {
+const chassis = document.getElementById('chassis-select').value;
+const c = unitPool().find(m => m.chassis === chassis);
+const vId = document.getElementById('variant-select').value;
+const v = c ? c.variants.find(x => x.id === vId) : null;
+if (!v || currentLance.length >= getMaxUnits()) return;
+const bgKeys = Object.keys(pilotBackgrounds()).filter(k => k !== CAMEO_PILOT.background);
+const randomBackground = bgKeys[Math.floor(Math.random() * bgKeys.length)];
+currentLance.push({
+id: v.id,
+// the MUL's own display name; do not reassemble it from parts
+name: v.full_name || `${c.chassis} ${v.name}`,
+chassis: c.chassis,
+/* Variant tonnage wins: same-named designs genuinely differ, e.g.
+Blackjack BJ-1 at 45t versus the BJ2-O Omni at 50t. */
+tons: (v.tons != null ? v.tons : c.tons),
+/* Read tech off the variant. Plenty of chassis are filed as Mixed while
+individual variants are pure Clan or pure Inner Sphere, and the
+chassis value mislabels those. */
+technology: v.technology || c.technology || 'Inner Sphere',
+bv: v.bv,
+pv: v.pv || Math.round(v.bv / 40),
+role: v.role,
+movement: v.movement,
+heatsinks: v.heatsinks,
+weapons: v.weapons,
+bf: { armor: v.bf_armor, structure: v.bf_structure, damage: v.bf_damage, overheat: v.bf_overheat, abilities: v.bf_abilities },
+isVehicle: !!v.isVehicle,
+motive: v.motive || '',
+gunnery: 4,
+piloting: 5,
+background: randomBackground,
+img: c.img
+});
+updateDisplay();
+}
+// ==================== IMPROVED RANDOM GENERATOR (Phase 4) ====================
+function randomizeThemedLance() {
+currentLance = [];
+const f = document.getElementById('faction-filter').value;
+const eraFilter = document.getElementById('era-filter').value;
+const maxTons = parseInt(document.getElementById('max-ton').value) || 200;
+const maxValue = parseInt(document.getElementById('max-bv').value) || 6000;
+// ── Build candidate pool ──────────────────────────────────────────────────
+// Check whether faction data has been enriched
+const hasEnrichedFactions = mechDatabase.some(m =>
+m.factions && m.factions.length > 0 &&
+!m.factions.includes('ALL')
+);
+let pool = mechDatabase;
+let usingFactionFilter = false;
+let usedFallback = false;
+// Era filter always applies.
+// MUL tracks availability PER ERA, so a mech is fieldable in every era its
+// availability map lists, not only the era it was introduced in. Falling
+// back to m.era keeps pre-MUL data working.
+if (eraFilter !== 'ALL') {
+pool = pool.filter(m =>
+m.availability ? Object.hasOwn(m.availability, eraFilter)
+: m.era === eraFilter
+);
+}
+if (f !== 'ALL') {
+if (hasEnrichedFactions) {
+// Hard filter: only mechs this faction can actually field
+// Scope the faction check to the selected era where possible, so a
+// faction only gets mechs it could field in THAT era.
+const factionPool = pool.filter(m => {
+if (m.availability && eraFilter !== 'ALL') {
+const inEra = m.availability[eraFilter];
+return Array.isArray(inEra) && inEra.includes(f);
+}
+return m.factions && m.factions.includes(f);
+});
+if (factionPool.length >= 4) {
+pool = factionPool;
+usingFactionFilter = true;
+} else {
+// Faction pool too small — fall back to tech-based filter
+usedFallback = true;
+const clanFactions = ['ClanWolf','ClanJadeFalcon','ClanGhostBear','ClanSmokeJaguar',
+'ClanNovacat','ClanDiamondShark','ClanSteelViper','ClanBloodSpirit','ClanCoyote',
+'ClanFireMandrill','ClanGoliathScorpion','ClanHellsHorses','ClanIceHellion',
+'ClanStarAdder','ClanWildCat','ClanWolverine'];
+const isClan = clanFactions.includes(f);
+pool = pool.filter(m =>
+isClan ? m.technology === 'Clan' || m.technology === 'Mixed'
+: m.technology === 'Inner Sphere' || m.technology === 'Mixed'
+);
+}
+} else {
+// No enriched data — use tech-based soft filter
+usedFallback = true;
+const clanFactions = ['ClanWolf','ClanJadeFalcon','ClanGhostBear','ClanSmokeJaguar',
+'ClanNovacat','ClanDiamondShark','ClanSteelViper','ClanBloodSpirit','ClanCoyote',
+'ClanFireMandrill','ClanGoliathScorpion','ClanHellsHorses','ClanIceHellion',
+'ClanStarAdder','ClanWildCat','ClanWolverine'];
+const isClan = clanFactions.includes(f);
+pool = pool.filter(m =>
+isClan ? m.technology === 'Clan' || m.technology === 'Mixed'
+: m.technology === 'Inner Sphere' || m.technology === 'Mixed'
+);
+}
+}
+if (pool.length === 0) {
+alert("⚠️ No 'Mechs available with the selected filters. Try relaxing the era or tonnage limits.");
+return;
+}
+// ── Role categorisation ───────────────────────────────────────────────────
+function getRoleCategory(roleStr) {
+const r = (roleStr || '').toLowerCase();
+if (r.includes('scout') || r.includes('recon') || r.includes('harasser')) return 'Scout';
+if (r.includes('striker')) return 'Striker';
+if (r.includes('brawler') || r.includes('melee') || r.includes('juggernaut')) return 'Brawler';
+if (r.includes('missile') || r.includes('boat') || r.includes('support')) return 'Support';
+if (r.includes('sniper')) return 'Sniper';
+return 'Flexible';
+}
+// ── Build balanced lance ──────────────────────────────────────────────────
+let currentTons = 0;
+let currentValue = 0;
+let usedCategories = new Set();
+let usedChassis = new Set();
+for (let attempt = 0; attempt Math.random() - 0.5);
+for (let mech of shuffled) {
+if (currentLance.length >= getMaxUnits()) break;
+// Avoid duplicate chassis in the same lance
+if (usedChassis.has(mech.chassis)) continue;
+// Pick a random variant from this chassis
+// For faction-filtered pools, prefer variants the faction can field
+// MUL flags one-off 'Mechs (hero units) as Unique with no faction
+// availability. They should never appear in a generated force.
+let eligibleVariants = mech.variants.filter(v => !v.unique);
+if (eligibleVariants.length === 0) eligibleVariants = mech.variants;
+if (eraFilter !== 'ALL') {
+const eraVariants = eligibleVariants.filter(v =>
+v.availability ? Object.hasOwn(v.availability, eraFilter)
+: (v.era || mech.era) === eraFilter
+);
+if (eraVariants.length > 0) eligibleVariants = eraVariants;
+}
+if (usingFactionFilter) {
+const factionVariants = eligibleVariants.filter(v => {
+if (v.availability && eraFilter !== 'ALL') {
+const inEra = v.availability[eraFilter];
+return Array.isArray(inEra) && inEra.includes(f);
+}
+return v.factions && v.factions.includes(f);
+});
+if (factionVariants.length > 0) eligibleVariants = factionVariants;
+}
+const variant = eligibleVariants[Math.floor(Math.random() * eligibleVariants.length)];
+const baseVal = currentMode === 'classic'
+? variant.bv
+: (variant.pv || Math.round(variant.bv / 40));
+const newTons = currentTons + mech.tons;
+const newValue = currentValue + baseVal;
+if (newTons > maxTons || newValue > maxValue) continue;
+const category = getRoleCategory(variant.role);
+// Prefer role variety, but don't get stuck — loosen after attempt 20
+if (usedCategories.has(category) && currentLance.length k !== CAMEO_PILOT.background);
+currentLance.push({
+id: variant.id,
+name: `${mech.chassis} ${variant.name}`,
+chassis: mech.chassis,
+tons: mech.tons,
+technology: variant.technology || mech.technology || 'Inner Sphere',
+bv: variant.bv,
+pv: variant.pv || Math.round(variant.bv / 40),
+role: variant.role,
+movement: variant.movement,
+heatsinks: variant.heatsinks,
+weapons: variant.weapons,
+bf: { armor: variant.bf_armor, structure: variant.bf_structure, damage: variant.bf_damage, overheat: variant.bf_overheat, abilities: variant.bf_abilities },
+gunnery: 4,
+piloting: 5,
+background: bgKeys[Math.floor(Math.random() * bgKeys.length)],
+img: mech.img,
+factionCanonical: usingFactionFilter // flag for display
+});
+currentTons = newTons;
+currentValue = newValue;
+usedCategories.add(category);
+usedChassis.add(mech.chassis);
+break;
+}
+}
+// ── Result feedback ───────────────────────────────────────────────────────
+if (currentLance.length === 0) {
+alert("⚠️ No 'Mechs fit within your tonnage and BV limits. Try raising the limits.");
+return;
+}
+if (currentLance.length {
+totalT += unit.tons;
+// Calculate adjusted value using pilot skills
+const baseValue = currentMode === 'classic' ? unit.bv : (unit.pv || Math.round(unit.bv / 40));
+const multiplier = currentMode === 'classic' ? getPilotMultiplier(unit.gunnery, unit.piloting) : 1;
+const adjustedValue = adjustedUnitValue(unit);
+totalValue += adjustedValue;
+const valueLabel = currentMode === 'classic' ? 'BV' : 'PV';
+roster.innerHTML += `
+${esc(unit.name)}
+${unit.tons}t | ${adjustedValue} ${valueLabel} ${currentMode === 'classic' ? `(${baseValue} base × ${multiplier.toFixed(2)})` : `(${baseValue} base at Skill 4)`}
+🎲 ${isClanFaction() ? 'Warrior' : 'Pilot'}
+Pilot:
+${currentMode === 'classic' ? `Gunnery
+/
+Piloting `
+: `Skill `}
+${isClanFaction() ? 'Service Record' : 'Background'}:
+${Object.keys(pilotBackgrounds()).map(bg => ` ${bg} `).join('')}
+Custom
+${unit.background === 'Custom' ? ` ` : ''}
+×
+`;
+});
+const valueLabel = currentMode === 'classic' ? 'BV' : 'PV';
+document.getElementById('stats-summary').innerText = `${totalT}t | ${totalValue} ${valueLabel}`;
+// Update feedback panel
+document.getElementById('lance-feedback').innerHTML = getLanceFeedback();
+}
+// ==================== REST OF THE FUNCTIONS ====================
+function updateVariants() {
+const chassis = document.getElementById('chassis-select').value;
+const c = unitPool().find(m => m.chassis === chassis);
+const varSelect = document.getElementById('variant-select');
+varSelect.innerHTML = '';
+if (c) {
+const previewImg = document.getElementById('mech-preview-img'); previewImg.src = c.img; previewImg.style.display = c.img ? 'block' : 'none';
+c.variants.forEach(v => {
+let opt = document.createElement('option');
+opt.value = v.id;
+opt.textContent = `${v.name} | ${v.bv} BV`;
+varSelect.appendChild(opt);
+});
+}
+syncPreview();
+}
+function syncPreview() {
+const chassis = document.getElementById('chassis-select').value;
+const c = unitPool().find(m => m.chassis === chassis);
+const vId = document.getElementById('variant-select').value;
+const v = c ? c.variants.find(x => x.id === vId) : null;
+document.getElementById('preview-label').innerText = v ? `${c.chassis} ${v.name} | ${c.tons}t | ${v.bv} BV` : "AWAITING TARGET DATA";
+}
+/* Chassis -> mech guide slug. Mirrors the "g" field build_compare_data.py
+writes into assets/data/compare.json; add new guides to both. */
+const GUIDE_PAGES = {"Archer":"archer","Atlas":"atlas","Awesome":"awesome","Axman":"axman","BattleMaster":"battlemaster","Black Hawk":"nova","Bushwacker":"bushwacker","Catapult":"catapult","Centurion":"centurion","Commando":"commando","Crusader":"crusader","Daishi":"dire-wolf","Dasher":"grendel","Enforcer":"enforcer","Gladiator":"executioner","Griffin":"griffin","Highlander":"highlander","Jenner":"jenner","Locust":"locust","Mad Cat":"timber-wolf","Marauder":"marauder","Ostroc":"ostroc","Phoenix Hawk":"phoenix-hawk","Puma":"adder","Rifleman":"rifleman","Shadow Hawk":"shadow-hawk","Thor":"summoner","Thunderbolt":"thunderbolt","Vindicator":"vindicator","Vulture":"mad-dog","Warhammer":"warhammer","Wolverine":"wolverine"};
+function modalLinks(chassis, variantId) {
+const links = [];
+const g = GUIDE_PAGES[chassis];
+if (g) links.push(` Read the ${esc(chassis)} guide → `);
+if (variantId) links.push(` Compare this variant → `);
+return links.length ? `
+${links.join('')}
+` : '';
+}
+function openModal() {
+const chassis = document.getElementById('chassis-select').value;
+const c = unitPool().find(m => m.chassis === chassis);
+const vId = document.getElementById('variant-select').value;
+const v = c ? c.variants.find(x => x.id === vId) : null;
+if (!v) return;
+document.getElementById('modal-title').innerText = `${c.chassis} ${v.name}`;
+const factionBadges = (v.factions && v.factions.length > 0)
+? v.factions.map(f => ` ${f} `).join('')
+: ' No faction data ';
+const statRow = (label, value) => value
+? `
+${label}
+${value}
+`
+: '';
+const textBlock = (label, text) => text
+? `
+${label}
+${text}
+`
+: '';
+document.getElementById('modal-body').innerHTML = `
+SPECIFICATIONS
+${statRow('Tonnage', c.tons + 't')}
+${statRow('Technology', v.technology || c.technology)}
+${statRow('Era', v.era || c.era)}
+${statRow('Introduced', v.date_introduced || '—')}
+${statRow('Source', v.source || '—')}
+${statRow('Config', v.config || '—')}
+${statRow('Engine', v.engine || '—')}
+${statRow('Role', v.role)}
+${statRow('Movement', v.movement)}
+${statRow('Heat Sinks', v.heatsinks)}
+${statRow('BV', v.bv)}
+${statRow('PV', v.pv || '—')}
+WEAPONS
+${v.weapons && v.weapons.length
+? v.weapons.map(w =>
+`
+${w}
+`
+).join('')
+: '
+No weapon data
+'
+}
+FACTION AVAILABILITY
+${factionBadges}
+${modalLinks(c.chassis, v.id)}
+${textBlock('OVERVIEW', v.overview)}
+${textBlock('CAPABILITIES', v.capabilities)}
+${textBlock('DEPLOYMENT NOTES', v.deployment)}
+⚑ Report incorrect data for this 'Mech
+`;
+document.getElementById('infoModal').style.display = "block";
+}
+function closeModal() { document.getElementById('infoModal').style.display = "none"; }
+function removeUnit(i) {
+currentLance.splice(i, 1);
+updateDisplay();
+}
+function clearLance() {
+currentLance = [];
+updateDisplay();
+}
+window.onload = () => {
+updateFormationUI();
+const chassisGrid = document.getElementById('chassis-grid');
+if (chassisGrid) {
+chassisGrid.innerHTML = '
+Loading mech database...
+';
+}
+/* Bump CATALOGUE_V whenever mechs.json changes. Without a version key a
+returning visitor can sit on a cached copy indefinitely, which is how the
+old floored Run MP values survived a data fix. v2 = run rounding fix. */
+const CATALOGUE_V = '2';
+fetch('mechs.json?v=' + CATALOGUE_V)
+.then(r => {
+if (!r.ok) throw new Error('Failed to load mechs.json (' + r.status + ')');
+return r.json();
+})
+.then(data => {
+mechDatabase = data;
+loadVehicles();
+// Populate era dropdown from database
+const eraSelect = document.getElementById('era-filter');
+const ERA_ORDER = ['Age of War','Star League','Early Succession War',
+'Late Succession War - LosTech','Late Succession War - Renaissance',
+'Clan Invasion','Civil War','Jihad','Early Republic','Late Republic',
+'Dark Age','ilClan'];
+const eraSet = new Set();
+mechDatabase.forEach(m => {
+if (m.availability) Object.keys(m.availability).forEach(e => eraSet.add(e));
+else if (m.era) eraSet.add(m.era);
+});
+const uniqueEras = [...eraSet].sort((a, b) => {
+const ia = ERA_ORDER.indexOf(a), ib = ERA_ORDER.indexOf(b);
+return (ia All Eras ';
+uniqueEras.forEach(era => {
+const opt = document.createElement('option');
+opt.value = era;
+opt.textContent = era;
+eraSelect.appendChild(opt);
+});
+filterChassis();
+refreshSavedList();
+checkSharedForce();
+})
+.catch(err => {
+console.error('Could not load mech database:', err);
+if (chassisGrid) {
+chassisGrid.innerHTML =
+'
+' +
+' ⚠ Could not load mech database
+' +
+err.message + '
+' +
+'Make sure mechs.json is in the same folder as this HTML file ' +
+'and you are serving via a web server, not opening the file directly.' +
+'
+';
+}
+});
+};
+// ==================== SAVE / LOAD SYSTEM ====================
+function saveLance() {
+if (currentLance.length === 0) {
+alert(isClanFaction() ? "Star is empty, Technician. Assign units first." : "Nothing to save – add some 'Mechs first!");
+return;
+}
+const name = prompt("Enter a name for this lance:", "Lance " + new Date().toLocaleDateString());
+if (!name) return;
+let saved = safeParse('battletechLances', {});
+saved[name] = JSON.parse(JSON.stringify(currentLance)); // deep copy
+safeSave('battletechLances', saved);
+refreshSavedList();
+alert(`✅ Lance saved as "${name}"`);
+}
+function loadLance(name) {
+const saved = safeParse('battletechLances', {});
+if (saved[name]) {
+currentLance = JSON.parse(JSON.stringify(saved[name]));
+updateDisplay();
+alert(`✅ Loaded "${name}"`);
+}
+}
+function deleteSavedLance(name) {
+if (!confirm(`Delete "${name}" permanently?`)) return;
+let saved = safeParse('battletechLances', {});
+delete saved[name];
+safeSave('battletechLances', saved);
+refreshSavedList();
+}
+function refreshSavedList() {
+const container = document.getElementById('saved-list');
+const saved = safeParse('battletechLances', {});
+let html = '';
+Object.keys(saved).sort().forEach(name => {
+html += `
+📋 ${name} (${saved[name].length} mechs)
+×
+`;
+});
+container.innerHTML = html || ' No saved lances yet. Save one above! ';
+}
+// ==================== EXPORT OPTIONS (Phase 5) ====================
+function copyLanceToClipboard() {
+if (currentLance.length === 0) {
+alert(`No ${getUnitLabel().toLowerCase()} to copy!`);
+return;
+}
+let text = `**BATTLETECH LANCE – ${currentMode.toUpperCase()}**\n`;
+text += `Generated: ${new Date().toLocaleString()}\n\n`;
+currentLance.forEach((unit, i) => {
+const base = currentMode === 'classic' ? unit.bv : (unit.pv || Math.round(unit.bv / 40));
+const mult = currentMode === 'classic' ? getPilotMultiplier(unit.gunnery, unit.piloting) : 1;
+const adj = adjustedUnitValue(unit);
+text += `${i+1}. **${unit.name}** (${unit.tons}t)\n`;
+text += currentMode === 'classic'
+? ` BV: ${adj} (${base} base × ${mult.toFixed(2)})\n`
+: ` PV: ${adj} (${base} base, Skill ${unit.gunnery})\n`;
+text += ` Pilot: ${unit.pilotName ? unit.pilotName + ' | ' : ''}` + (currentMode === 'classic' ? `Gunnery ${unit.gunnery} / Piloting ${unit.piloting}` : `Skill ${unit.gunnery}`) + `\n`;
+text += ` Background: ${unit.background}\n`;
+text += ` Role: ${unit.role || '—'}\n\n`;
+});
+const totalTons = currentLance.reduce((sum, u) => sum + u.tons, 0);
+const totalValue = currentLance.reduce((sum, u) => {
+return sum + adjustedUnitValue(u);
+}, 0);
+text += `**TOTAL:** ${totalTons}t | ${totalValue} ${currentMode.toUpperCase()}\n`;
+text += `Built with BattleTech HQ Lance Builder → https://battletechhq.com`;
+navigator.clipboard.writeText(text).then(() => {
+alert("✅ Lance copied to clipboard! Ready to paste into Reddit/Discord/forums.");
+});
+}
+// Builds the lance CSV. Shared by the file export and the OpFor Command hand-off.
+function buildLanceCSV() {
+let csv = "Name,Tonnage,Role,Base Value,Adjusted Value,Gunnery,Piloting,Background\n";
+currentLance.forEach(unit => {
+const base = currentMode === 'classic' ? unit.bv : (unit.pv || Math.round(unit.bv / 40));
+const adj = adjustedUnitValue(unit);
+csv += [csvCell(unit.name), unit.tons, csvCell(unit.role || ''), base, adj, unit.gunnery, unit.piloting, csvCell(unit.background)].join(',') + "\n";
+});
+return csv;
+}
+// Hands the current lance straight to OpFor Command as the enemy force.
+function playAgainstLance() {
+if (currentLance.length === 0) {
+alert(`Build a lance first, then you can play against it.`);
+return;
+}
+const rules = currentMode === 'classic' ? 'classic' : 'alpha';
+const url = 'opfor-command.html#force=' + encodeURIComponent(buildLanceCSV()) + '&rules=' + rules;
+window.open(url, '_blank');
+}
+function exportLanceToCSV() {
+if (currentLance.length === 0) {
+alert(`No ${getUnitLabel().toLowerCase()} to export!`);
+return;
+}
+const csv = buildLanceCSV();
+const blob = new Blob([csv], { type: 'text/csv' });
+const url = URL.createObjectURL(blob);
+const a = document.createElement('a');
+a.href = url;
+a.download = `lance_${currentMode}_${new Date().toISOString().slice(0,10)}.csv`;
+a.click();
+URL.revokeObjectURL(url);
+alert("✅ CSV exported! Open it in Excel or Google Sheets.");
+}
+// ==================== UPDATED FILTER + SORTING ====================
+let currentSort = 'tons';
+// ==================== FACTION LOGOS ====================
+const factionLogos = {
+// Great Houses
+'Davion': 'assets/images/factions/davion.jpg',
+'FedSuns': 'assets/images/factions/davion.jpg',
+'FedCom': 'assets/images/factions/davion.jpg',
+'Steiner': 'assets/images/factions/steiner.jpg',
+'LyranAlliance': 'assets/images/factions/steiner.jpg',
+'Kurita': 'assets/images/factions/kurita.jpg',
+'Marik': 'assets/images/factions/marik.jpg',
+'Liao': 'assets/images/factions/liao.jpg',
+'StIvesCompact': 'assets/images/factions/stives.jpg',
+// Inner Sphere States
+'ComStar': 'assets/images/factions/comstar.jpg',
+'WordOfBlake': 'assets/images/factions/comstar.jpg',
+'StarLeague': 'assets/images/factions/starleague.jpg',
+'FreeRasalhague': 'assets/images/factions/rasalhague.jpg',
+'TrinityAlliance': 'assets/images/factions/trinityalliance.jpg',
+// Periphery
+'Taurian': 'assets/images/factions/taurian.jpg',
+'Canopus': 'assets/images/factions/cannopus.jpg',
+'Outworlds': 'assets/images/factions/outworlds.jpg',
+'Marian': 'assets/images/factions/marian.jpg',
+'Illyrian': 'assets/images/factions/illyrian.jpg',
+'Circinus': 'assets/images/factions/circinus.jpg',
+'Tortuga': 'assets/images/factions/tortuga.jpg',
+// Other
+'Mercenaries': 'assets/images/factions/mercenary.jpg',
+'Pirates': 'assets/images/factions/pirates.jpg',
+'Independent': 'assets/images/factions/independent.jpg',
+// Clans
+'ClanWolf': 'assets/images/factions/clanwolf.jpg',
+'ClanJadeFalcon': 'assets/images/factions/clanjadefalcon.jpg',
+'ClanGhostBear': 'assets/images/factions/clanghostbear.jpg',
+'ClanSmokeJaguar': 'assets/images/factions/clansmokejaguar.jpg',
+'ClanNovacat': 'assets/images/factions/clannovacat.jpg',
+'ClanDiamondShark': 'assets/images/factions/clandiamondshark.jpg',
+'ClanSteelViper': 'assets/images/factions/clansteelviper.jpg',
+'ClanBloodSpirit': 'assets/images/factions/clanbloodspirit.jpg',
+'ClanCoyote': 'assets/images/factions/clancoyote.jpg',
+'ClanFireMandrill': 'assets/images/factions/clanfiremandrill.jpg',
+'ClanGoliathScorpion': 'assets/images/factions/clangoliathscorpion.jpg',
+'ClanHellsHorses': 'assets/images/factions/clanhellshorses.jpg',
+'ClanIceHellion': 'assets/images/factions/clanicehellion.jpg',
+'ClanStarAdder': 'assets/images/factions/clanstaradder.jpg',
+'ClanWildCat': 'assets/images/factions/clanwidowmaker.jpg',
+'ClanWolverine': 'assets/images/factions/clanwolverine.jpg',
+};
+function updateFactionLogo(faction) {
+const layer = document.getElementById('faction-bg-layer');
+if (!layer) return;
+const logo = factionLogos[faction];
+if (logo) {
+layer.style.backgroundImage = 'url(' + logo + ')';
+layer.style.opacity = '0.18';
+} else {
+layer.style.backgroundImage = 'none';
+layer.style.opacity = '0';
+}
+}
+function filterChassis() {
+const searchTerm = (document.getElementById('chassis-search').value || "").toLowerCase().trim();
+const faction = document.getElementById('faction-filter').value;
+const eraFilter = document.getElementById('era-filter').value;
+// When faction changes, reset backgrounds on existing units to appropriate defaults
+const defaultBg = Object.keys(pilotBackgrounds())[0];
+const clanBgs = Object.keys(CLAN_PILOT_BACKGROUNDS);
+const isBgs = Object.keys(IS_PILOT_BACKGROUNDS);
+currentLance.forEach(unit => {
+// If the unit has a background that belongs to the wrong faction type, reset it
+const isClan = isClanFaction();
+const bgIsClan = clanBgs.includes(unit.background);
+const bgIsIS = isBgs.includes(unit.background);
+if (isClan && bgIsIS) unit.background = defaultBg;
+if (!isClan && bgIsClan) unit.background = defaultBg;
+});
+// Update faction background logo
+updateFactionLogo(faction);
+updateFormationUI();
+let filtered = unitPool();
+// Era and Faction filtering
+// Note: 'era' in the database reflects when a chassis was introduced,
+// not when every faction fielded it. Era filtering alone is most useful
+// when browsing all factions. When a specific faction is selected,
+// faction availability is the primary filter.
+if (faction !== "ALL") {
+const isClanFaction = faction.startsWith("Clan");
+filtered = filtered.filter(m => {
+/* The MUL exposes vehicle faction availability only through a
+separate per-faction query we have not pulled yet, so vehicles
+carry no faction list. Keep them visible and say so in the note
+rather than silently emptying the list. */
+if (m.isVehicle) return true;
+const factions = m.factions || [];
+// Must list this faction
+if (!factions.includes("ALL") && !factions.includes(faction)) return false;
+// Exclude Clan-majority designs when an IS faction is selected
+// (prevents Clan OmniMechs appearing in IS faction lists)
+if (!isClanFaction) {
+const clanCount = factions.filter(f => f.startsWith("Clan")).length;
+const isCount = factions.filter(f => !f.startsWith("Clan") && f !== "ALL").length;
+if (clanCount > isCount) return false;
+}
+// Exclude IS-only designs when a Clan faction is selected
+if (isClanFaction) {
+const clanCount = factions.filter(f => f.startsWith("Clan")).length;
+if (clanCount === 0) return false;
+}
+return true;
+});
+} else if (eraFilter !== "ALL") {
+// Era filter only applies when no specific faction is selected
+filtered = filtered.filter(m => m.era === eraFilter);
+}
+// Match the alternate name too: the MUL records dual-named Clan designs
+// as "Mad Cat (Timber Wolf)", and searching the half we do not store as
+// the chassis name should still find the machine.
+if (searchTerm) filtered = filtered.filter(function (m) {
+if (m.chassis.toLowerCase().includes(searchTerm)) return true;
+return (m.aliases || []).some(function (a) {
+return String(a).toLowerCase().includes(searchTerm);
+});
+});
+// Apply sort
+if (currentSort === 'tons') filtered.sort((a,b) => a.tons - b.tons);
+else if (currentSort === 'value') {
+filtered.sort((a,b) => {
+const va = a.variants[0][currentMode === 'classic' ? 'bv' : 'pv'] || 0;
+const vb = b.variants[0][currentMode === 'classic' ? 'bv' : 'pv'] || 0;
+return va - vb;
+});
+}
+else if (currentSort === 'role') {
+filtered.sort((a,b) => (a.variants[0].role || "").localeCompare(b.variants[0].role || ""));
+}
+const select = document.getElementById('chassis-select');
+select.innerHTML = ' -- Select Chassis -- ';
+filtered.forEach(m => {
+let opt = document.createElement('option');
+opt.value = m.chassis;
+// Show the alternate name where there is one, so a search for
+// "Timber Wolf" does not return a row that only says "Mad Cat".
+// The option value stays the chassis name: nothing downstream changes.
+const label = (m.aliases && m.aliases.length)
+? `${m.chassis} / ${m.aliases[0]}`
+: m.chassis;
+opt.textContent = m.isVehicle
+? `${label} (${m.tons}t) \u2013 ${m.variants[0].motive || 'vehicle'}`
+: `${label} (${m.tons}t)`;
+select.appendChild(opt);
+});
+updateVariants();
+updateSortUI(); // visual feedback
+}
+function sortChassis(type) {
+currentSort = type;
+filterChassis();
+}
+function updateSortUI() {
+document.querySelectorAll('.active-sort').forEach(el => el.classList.remove('active-sort'));
+const activeEl = document.getElementById('sort-' + currentSort);
+if (activeEl) activeEl.classList.add('active-sort');
+}
+// ==================== EVENT LISTENERS ====================
+document.addEventListener('DOMContentLoaded', function() {
+const factionFilter = document.getElementById('faction-filter');
+const eraFilter = document.getElementById('era-filter');
+const chassisSearch = document.getElementById('chassis-search');
+if (factionFilter) factionFilter.addEventListener('change', filterChassis);
+if (eraFilter) eraFilter.addEventListener('change', filterChassis);
+if (chassisSearch) chassisSearch.addEventListener('keyup', filterChassis);
+});
+// ==================== FORCE BUILDER ====================
+// Force = array of saved lances, persisted in localStorage. Reuses roster unit fields.
+const AMAZON_TAG = "battletechhq-20"; // Amazon Associates tag
+const AMAZON_DOMAIN = "www.amazon.com";
+let currentForce = safeParse('battletechForce', []);
+// Verified Force Pack contents (Catalyst ForcePacks + Mercenary line).
+// Add `amazon` product URL to turn a search link into a direct Buy button.
+const FORCE_PACKS = [
+{name:"Inner Sphere Command Lance", mechs:["Marauder","Archer","Valkyrie","Stinger"], amazon:""},
+{name:"Inner Sphere Battle Lance", mechs:["Warhammer","Rifleman","Phoenix Hawk","Wasp"], amazon:""},
+{name:"Inner Sphere Direct Fire Lance", mechs:["Atlas","Marauder II","Orion","Crusader"], amazon:""},
+{name:"Inner Sphere Heavy Lance", mechs:["Banshee","Grasshopper","Centurion","Hatchetman"], amazon:""},
+{name:"Inner Sphere Striker Lance", mechs:["Blackjack","Jenner","Panther","Wolfhound"], amazon:""},
+{name:"Inner Sphere Fire Lance", mechs:["Longbow","Stalker","Zeus","Trebuchet"], amazon:""},
+{name:"Inner Sphere Heavy Battle Lance",mechs:["Nightstar","Cataphract","Axeman","Bushwacker"], amazon:""},
+{name:"Inner Sphere Urban Lance", mechs:["Victor","Enforcer","Hunchback","Raven"], amazon:""},
+{name:"Inner Sphere Support Lance", mechs:["Cyclops","Thug","Dragon","Spider"], amazon:""},
+{name:"Inner Sphere Assault Lance", mechs:["Pillager","Goliath","Shogun","Hoplite"], amazon:""},
+{name:"Inner Sphere Recon Lance", mechs:["Firestarter","Ostscout","Spector","Javelin"], amazon:""},
+{name:"UrbanMech Lance", mechs:["UrbanMech"], amazon:""},
+{name:"Clan Command Star", mechs:["Dire Wolf","Stormcrow","Shadow Cat","Mist Lynx","Summoner"], amazon:""},
+{name:"Clan Heavy Striker Star", mechs:["Gargoyle","Hellbringer","Mad Dog","Ice Ferret","Viper"], amazon:""},
+{name:"Clan Fire Star", mechs:["Warhawk","Nova Cat","Cougar","Kit Fox","Fire Moth"], amazon:""},
+{name:"Clan Heavy Star", mechs:["Stone Rhino","Supernova","Marauder IIC","Warhammer IIC","Hunchback IIC"], amazon:""},
+{name:"Clan Support Star", mechs:["Night Gyr","Arctic Cheetah","Linebacker","Battle Cobra","Black Lanner"], amazon:""},
+{name:"Clan Heavy Battle Star", mechs:["Turkina","Kingfisher","Ebony Jaguar","Crossbow","Huntsman"], amazon:""},
+{name:"Clan Striker Star", mechs:["Vapor Eagle","Conjurer","Horned Owl","Incubus","Piranha"], amazon:""},
+{name:"Clan Ad Hoc Star", mechs:["Kodiak","Pack Hunter","Hellion","Fire Falcon","Howler"], amazon:""},
+{name:"Wolf's Dragoons Assault Star", mechs:["Annihilator","Timber Wolf","Rifleman","Archer","Blackjack"], amazon:""},
+{name:"Eridani Light Horse Hunter Lance", mechs:["Sagittaire","Banshee","Cyclops","Thunderbolt"], amazon:""},
+{name:"Hansen's Roughriders Battle Lance", mechs:["Penetrator","Atlas","Enforcer","Hatchetman"], amazon:""},
+{name:"Northwind Highlanders Command Lance", mechs:["Gunslinger","Highlander","Grasshopper","Warhammer"], amazon:""}
+];
+// DB chassis spelled differently than the pack's name -> pack spelling.
+const CHASSIS_ALIASES = { "Axman": "Axeman" };
+function forceUnitChassis(u) {
+let c = u.chassis || (u.name || '').replace(/\s+\S+$/, '').trim();
+return CHASSIS_ALIASES[c] || c;
+}
+function forceUnitValue(u) {
+return adjustedUnitValue(u); // skill-adjusted BV in classic; base PV in Alpha Strike
+}
+function saveForceState() { safeSave('battletechForce', currentForce); }
+function amazonSearchLink(terms) {
+return `https://${AMAZON_DOMAIN}/s?k=${encodeURIComponent(terms)}&tag=${AMAZON_TAG}`;
+}
+// Unmatched 'Mechs: target CGL's single-mini Salvage Box line, not a generic search.
+function salvageBoxLink(chassis) {
+return amazonSearchLink(`BattleTech ${chassis} Salvage Box ForcePack Catalyst miniature`);
+}
+// Determine Star vs Lance from what's actually in the roster, not the
+// (possibly since-changed) faction filter dropdown. Majority Clan-tech
+// wins; a tie falls back to roster size (Stars run 5, Lances run 4).
+// Aggregate label for the force panel: reflects what's actually in currentForce,
+// not the live faction dropdown. "Formations" covers a mixed Star+Lance force.
+function forceUnitLabel(force) {
+if (!force.length) return 'Lances';
+const stars = force.filter(L => L.type === 'Star').length;
+if (stars === 0) return 'Lances';
+if (stars === force.length) return 'Stars';
+return 'Formations';
+}
+function lanceIsClan(units) {
+if (!units || !units.length) return isClanFaction();
+let clanCount = 0;
+units.forEach(u => { if ((u.technology || 'Inner Sphere').startsWith('Clan')) clanCount++; });
+const isCount = units.length - clanCount;
+if (clanCount !== isCount) return clanCount > isCount;
+return units.length > 4; // even split: size is the next-best signal
+}
+function addLanceToForce() {
+if (currentLance.length === 0) {
+alert(isClanFaction() ? "Star is empty, Technician." : "Add some 'Mechs to the lance first!");
+return;
+}
+const clan = lanceIsClan(currentLance);
+const def = (clan ? 'Star ' : 'Lance ') + (currentForce.length + 1);
+const name = prompt("Name this " + (clan ? 'Star' : 'lance') + ":", def);
+if (name === null) return;
+currentForce.push({
+name: name || def,
+type: clan ? 'Star' : 'Lance',
+units: JSON.parse(JSON.stringify(currentLance))
+});
+saveForceState();
+renderForce();
+document.getElementById('force-panel').scrollIntoView({behavior:'smooth', block:'nearest'});
+}
+function removeForceLance(i) { currentForce.splice(i, 1); saveForceState(); renderForce(); }
+function renameForceLance(i, v) { if (!currentForce[i]) return; currentForce[i].name = v; saveForceState(); }
+function clearForce() {
+if (currentForce.length && !confirm("Clear the entire force?")) return;
+currentForce = []; saveForceState(); renderForce();
+}
+function renderForce() {
+const panel = document.getElementById('force-panel');
+if (!panel) return;
+if (currentForce.length === 0) { panel.innerHTML = ''; return; }
+const valueLabel = currentMode === 'classic' ? 'BV' : 'PV';
+let totalUnits = 0, totalTons = 0, totalValue = 0;
+const lanceCards = currentForce.map((L, i) => {
+const lt = L.units.reduce((s,u)=>s+u.tons, 0);
+const lv = L.units.reduce((s,u)=>s+forceUnitValue(u), 0);
+totalUnits += L.units.length; totalTons += lt; totalValue += lv;
+return `
+${L.type ? L.type.toUpperCase() : 'LANCE'}
+×
+${L.units.map(u=>`
+${esc(u.name)} ${u.tons}t · ${forceUnitValue(u)} ${valueLabel}
+`).join('')}
+${lt}t ${lv} ${valueLabel}
+`;
+}).join('');
+panel.innerHTML = `
+FORCE ROSTER
+⚔ PLAY — Game Tracker
+🔗 SHARE
+Clear Force
+${currentForce.length}
+${forceUnitLabel(currentForce)}
+${totalUnits}
+'Mechs
+${totalTons}
+Tonnage
+${totalValue.toLocaleString()}
+Total ${valueLabel}
+${lanceCards}
+${renderShoppingList()}`;
+}
+function renderShoppingList() {
+const need = {};
+currentForce.forEach(L => L.units.forEach(u => {
+const c = forceUnitChassis(u); need[c] = (need[c]||0) + 1;
+}));
+const totalMechs = Object.values(need).reduce((a,b)=>a+b, 0);
+if (totalMechs === 0) return '';
+let remaining = {...need};
+const chosen = [];
+while (true) {
+let best = null, bestHits = [];
+for (const p of FORCE_PACKS) {
+const hits = p.mechs.filter(m => remaining[m] > 0);
+if (hits.length > bestHits.length) { best = p; bestHits = hits; }
+}
+if (!best || bestHits.length === 0) break;
+chosen.push({pack: best, covers: bestHits});
+bestHits.forEach(m => { remaining[m]--; if (remaining[m] s+remaining[m], 0);
+const packRows = chosen.map(c => {
+const direct = !!c.pack.amazon;
+const link = direct ? c.pack.amazon : amazonSearchLink(c.pack.name + " BattleTech ForcePack");
+return `
+${c.pack.name}
+Gives you: ${esc(c.covers.join(', '))}
+${direct?'Buy →':'Find on Amazon →'}
+`;
+}).join('');
+const singleRows = leftover.map(m =>
+`
+${esc(m)}
+Single mini (Salvage Box)
+Find on Amazon →
+`).join('');
+return `
+Field this force
+Shopping List
+${chosen.length} pack${chosen.length!==1?'s':''} cover ${covered} of ${totalMechs} 'Mechs${leftover.length?` · ${leftover.length} sold as single minis`:''}.
+${packRows}
+${leftover.length ? `
+Single 'Mechs — sold individually
+${singleRows}` : ''}
+As an Amazon Associate I earn from qualifying purchases. Single 'Mechs link to Salvage Box / individual minis where available.
+`;
+}
+(function hookModeToggle(){
+const orig = window.updateDisplay;
+if (typeof orig === 'function') {
+window.updateDisplay = function(){ orig.apply(this, arguments); if (currentForce.length) renderForce(); };
+}
+})();
+document.addEventListener('DOMContentLoaded', renderForce);
+// ================== END FORCE BUILDER ==================
+// ==================== CUSTOM MECHS ====================
+// House rules, refits and player designs. Saved designs live in
+// localStorage ('battletechCustomMechs') as a personal library.
+function toggleCustomPanel() {
+const p = document.getElementById('custom-panel');
+p.style.display = p.style.display === 'none' ? 'block' : 'none';
+if (p.style.display === 'block') renderCustomLibrary();
+}
+function cmVal(id) { return document.getElementById(id).value.trim(); }
+function cmNum(id) { const v = parseInt(cmVal(id)); return isNaN(v) ? null : v; }
+function buildCustomUnit() {
+const name = cmVal('cm-name');
+const tons = cmNum('cm-tons');
+const bv = cmNum('cm-bv');
+if (!name || !tons || !bv) {
+alert("Name, tonnage and BV are required — that's enough for force building.");
+return null;
+}
+const walk = cmNum('cm-walk');
+const jump = cmNum('cm-jump') || 0;
+const sinks = cmNum('cm-sinks');
+const weapons = cmVal('cm-weapons').split('\n').map(s => s.trim()).filter(Boolean);
+const asA = cmNum('cm-as-a'), asS = cmNum('cm-as-s');
+const hasAS = asA != null && asS != null;
+return {
+id: 'custom-' + name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, ''),
+name: name,
+chassis: cmVal('cm-chassis') || name.split(' ')[0],
+technology: cmVal('cm-technology') || 'Inner Sphere',
+tons: tons,
+bv: bv,
+pv: cmNum('cm-pv') || Math.round(bv / 40),
+role: 'Custom',
+movement: walk != null ? `Walk ${walk} / Run ${Math.ceil(walk * 1.5)} / Jump ${jump}` : '',
+heatsinks: sinks != null ? `${sinks} ${cmVal('cm-sinktype') || 'Single'}` : '',
+weapons: weapons,
+bf: hasAS ? {
+armor: asA, structure: asS,
+damage: { short: cmNum('cm-as-ds') ?? 0, medium: cmNum('cm-as-dm') ?? 0, long: cmNum('cm-as-dl') ?? 0, extreme: cmNum('cm-as-de') ?? 0 },
+overheat: cmNum('cm-as-ov') ?? 0,
+abilities: cmVal('cm-as-ab')
+} : null,
+gunnery: 4, piloting: 5,
+background: 'Custom design',
+img: '',
+custom: true
+};
+}
+function pushCustomToLance(unit) {
+if (currentLance.length >= getMaxUnits()) {
+alert(isClanFaction() ? "Star is full, Technician." : "Lance is full! Remove a 'Mech first.");
+return false;
+}
+currentLance.push(JSON.parse(JSON.stringify(unit)));
+updateDisplay();
+return true;
+}
+function addCustomMech(saveToLibrary) {
+const unit = buildCustomUnit();
+if (!unit) return;
+if (!pushCustomToLance(unit)) return;
+if (saveToLibrary) {
+const lib = getCustomLibrary();
+const existing = lib.findIndex(m => m.id === unit.id);
+if (existing >= 0) lib[existing] = unit; else lib.push(unit);
+safeSave('battletechCustomMechs', lib);
+renderCustomLibrary();
+}
+['cm-name','cm-chassis','cm-tons','cm-bv','cm-pv','cm-walk','cm-jump','cm-sinks','cm-weapons','cm-as-a','cm-as-s','cm-as-ds','cm-as-dm','cm-as-dl','cm-as-de','cm-as-ov','cm-as-ab'].forEach(id => { document.getElementById(id).value = ''; });
+document.getElementById('cm-technology').value = 'Inner Sphere';
+}
+function getCustomLibrary() {
+try { return JSON.parse(localStorage.getItem('battletechCustomMechs') || '[]'); }
+catch(e) { return []; }
+}
+function addSavedCustom(i) {
+const lib = getCustomLibrary();
+if (lib[i]) pushCustomToLance(lib[i]);
+}
+function deleteSavedCustom(i) {
+const lib = getCustomLibrary();
+if (!confirm(`Delete "${lib[i].name}" from your saved 'Mechs?`)) return;
+lib.splice(i, 1);
+safeSave('battletechCustomMechs', lib);
+renderCustomLibrary();
+}
+function renderCustomLibrary() {
+const el = document.getElementById('custom-library');
+if (!el) return;
+const lib = getCustomLibrary();
+if (!lib.length) { el.innerHTML = ''; return; }
+el.innerHTML = `
+My saved 'Mechs
+` +
+lib.map((m, i) => `
+${esc(m.name)}
+${m.tons}t · BV ${m.bv}${m.bf ? ' · AS ✓' : ''}${m.weapons && m.weapons.length ? ' · ' + m.weapons.length + ' wpn' : ''}
+＋ lance
+✕
+`).join('');
+}
+// ================== END CUSTOM MECHS ==================
+// ==================== SHAREABLE FORCE LINKS ====================
+// Stock units encode as just their variant id (tiny); custom units and
+// anything unresolvable inline the full object. Base64url over the URL.
+function b64uEncode(s) { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''); }
+function b64uDecode(s) { s = s.replace(/-/g,'+').replace(/_/g,'/'); while (s.length % 4) s += '='; return decodeURIComponent(escape(atob(s))); }
+function unitToShare(u) {
+if (u.custom || !u.id) {
+// try resolving a missing id by name so it can still travel light
+if (!u.custom) {
+for (const m of mechDatabase) {
+const v = m.variants.find(v => `${m.chassis} ${v.name}` === u.name);
+if (v) return v.id;
+}
+}
+const c = JSON.parse(JSON.stringify(u)); // inline (custom or unresolvable)
+delete c.background;
+return c;
+}
+// non-default pilots travel as [id, gunnery, piloting]
+if ((u.gunnery ?? 4) !== 4 || (u.piloting ?? 5) !== 5) return [u.id, u.gunnery ?? 4, u.piloting ?? 5];
+return u.id;
+}
+function shareForce() {
+if (!currentForce.length) { alert("Add at least one lance to the force first!"); return; }
+const compact = currentForce.map(L => ({ n: L.name, t: L.type, u: L.units.map(unitToShare) }));
+const url = location.origin + location.pathname + '?force=' + b64uEncode(JSON.stringify(compact));
+if (url.length > 8000) { alert("This force is too large to share as a link (lots of custom 'Mechs). Trim it down and try again."); return; }
+const done = () => {
+const btn = document.getElementById('share-force-btn');
+if (btn) { const old = btn.textContent; btn.textContent = 'COPIED ✓'; setTimeout(()=>{ btn.textContent = old; }, 1600); }
+};
+if (navigator.clipboard && navigator.clipboard.writeText) {
+navigator.clipboard.writeText(url).then(done).catch(() => prompt("Copy your force link:", url));
+} else {
+prompt("Copy your force link:", url);
+}
+}
+/* ?add=
+Mech Compare and Mech Finder send their picks here. Unlike ?force= it
+appends a lance instead of replacing the force, so it never asks first. */
+function checkAddedLance() {
+const p = new URLSearchParams(location.search).get('add');
+if (!p) return false;
+let req;
+try { req = JSON.parse(b64uDecode(p)); } catch(e) { console.error('Bad add link', e); return false; }
+history.replaceState(null, '', location.pathname);
+if (!req || !Array.isArray(req.u) || !req.u.length) return true;
+const byId = {}, byName = {};
+mechDatabase.forEach(m => m.variants.forEach(v => {
+byId[v.id] = { m, v };
+byName[`${m.chassis} ${v.name}`.toLowerCase()] = { m, v };
+}));
+const units = req.u.map(key => byId[key] || byName[String(key).toLowerCase()]).filter(Boolean)
+.slice(0, 6).map(({ m, v }) => ({
+id: v.id, name: `${m.chassis} ${v.name}`, chassis: m.chassis, tons: m.tons,
+technology: v.technology || m.technology || 'Inner Sphere',
+bv: v.bv, pv: v.pv || Math.round(v.bv / 40), role: v.role,
+movement: v.movement, heatsinks: v.heatsinks, weapons: v.weapons,
+bf: { armor: v.bf_armor, structure: v.bf_structure, damage: v.bf_damage, overheat: v.bf_overheat, abilities: v.bf_abilities },
+gunnery: 4, piloting: 5, background: String(req.n || 'Added unit').slice(0, 60), img: m.img
+}));
+if (!units.length) return true;
+currentForce.push({ name: String(req.n || 'New Lance').slice(0, 60), type: units.length >= 5 ? 'Star' : 'Lance', units });
+saveForceState();
+renderForce();
+const panel = document.getElementById('force-panel');
+if (panel) panel.scrollIntoView({ behavior:'smooth', block:'start' });
+return true;
+}
+function checkSharedForce() {
+if (checkAddedLance()) return;
+const p = new URLSearchParams(location.search).get('force');
+if (!p) return;
+let compact;
+try { compact = JSON.parse(b64uDecode(p)); } catch(e) { console.error('Bad share link', e); return; }
+if (!Array.isArray(compact) || !compact.length) return;
+// id -> {chassis data, variant} lookup
+const byId = {};
+mechDatabase.forEach(m => m.variants.forEach(v => { byId[v.id] = { m, v }; }));
+let mechCount = 0, missing = 0;
+const loaded = compact.map(L => ({
+name: L.n || 'Shared Lance',
+type: L.t === 'Star' ? 'Star' : 'Lance',
+units: (L.u || []).map(entry => {
+let g = 4, p = 5;
+if (Array.isArray(entry)) { g = entry[1] ?? 4; p = entry[2] ?? 5; entry = entry[0]; }
+else if (typeof entry === 'object' && entry) { mechCount++; return entry; } // inlined custom
+const hit = byId[entry];
+if (!hit) { missing++; return null; }
+mechCount++;
+const { m, v } = hit;
+return {
+id: v.id, name: `${m.chassis} ${v.name}`, chassis: m.chassis, tons: m.tons,
+technology: v.technology || m.technology || 'Inner Sphere',
+bv: v.bv, pv: v.pv || Math.round(v.bv / 40), role: v.role,
+movement: v.movement, heatsinks: v.heatsinks, weapons: v.weapons,
+bf: { armor: v.bf_armor, structure: v.bf_structure, damage: v.bf_damage, overheat: v.bf_overheat, abilities: v.bf_abilities },
+gunnery: g, piloting: p, background: 'Shared force', img: m.img
+};
+}).filter(Boolean)
+})).filter(L => L.units.length);
+if (!loaded.length) return;
+const msg = `Load this shared force? ${loaded.length} ${loaded.length===1?'lance':'lances'}, ${mechCount} 'Mechs.` +
+(missing ? ` (${missing} unit${missing>1?'s':''} couldn't be found and will be skipped.)` : '') +
+(currentForce.length ? `\n\nThis replaces your current force.` : '');
+if (!confirm(msg)) { history.replaceState(null, '', location.pathname); return; }
+currentForce = loaded;
+saveForceState();
+renderForce();
+history.replaceState(null, '', location.pathname); // clean the URL so refresh doesn't re-prompt
+document.getElementById('force-panel').scrollIntoView({ behavior:'smooth', block:'nearest' });
+}
+// ================== END SHAREABLE FORCE LINKS ==================
+Enjoying the Lance Builder?
+It's free and always will be. If it's saved you some time or helped you field a force, you can chuck a couple of bucks in the tip jar to help cover hosting. No pressure — the tools stay free either way.
+☕ Buy me a coffee
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

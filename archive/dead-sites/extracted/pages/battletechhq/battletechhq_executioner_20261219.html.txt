@@ -1,0 +1,188 @@
+SOURCE: https://battletechhq.com/executioner/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_executioner_20261219.html
+TITLE: Executioner (Gladiator): Configurations Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Executioner
+Executioner
+95 tons · Clan OmniMech · 16 configurations · 3001 to 3142
+Ninety-five tons that jumps. Every warrior who faces one remembers that the first time it leaves the ground.
+Ninety-five tons. It jumps.
+Those two facts together are the Executioner. The Inner Sphere had assault machines before the invasion. They did not have assault machines that could cross a river, land on a hill and fire a Gauss rifle from the top of it. The first time a warrior from the Inner Sphere watches one leave the ground, their plan for the battle usually changes.
+Clan Ghost Bear built it. The design schematics were won in a Trial with Clan Burrock, and at first the Bears tried to develop it alongside the Kodiak as one project. The two designs did not fit together and were separated. Production began in 3001.
+It is also fast. Walk four, run six, jump four, and MASC that pushes it faster still for short bursts. Few assault machines manage walk four at all. The Executioner manages it with nine points of armour on the card and a Gauss rifle and two ER large lasers in the Prime.
+The Inner Sphere calls it the Gladiator, which is also the name of one of their own very old designs. Some of their unit lists, ours included, file the two together. This page ranks only the OmniMech.
+What it is. Ninety-five tons. Walk four, run six, jump four, on a 380 extralight engine with MASC. Every one of the 16 configurations below shares that frame, those legs and that armour. What changes is in the pods.
+A note on this one. Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.
+2026 Core Rulebook: Ultra autocannons no longer jam, so the B, C and H can double-tap their Ultra AC/20s every turn. A failed MASC roll is now one critical check on a random leg instead of two automatic crits, which makes sprinting much less risky for every Executioner. What changed in the new rules →
+Why it earns its tonnage
+Ninety-five tons, walk four, run six, jump four, with nine points of armour on the card. Their own assault machines walk three, rarely jump, and carry about the same armour. The Executioner pays for the extra movement with a large extralight engine and still carries more firepower than most of what it fights.
+On the Alpha Strike card the Prime is 4/4/4. That is not the most of any Executioner, and it does not need to be. What makes it dangerous is that it can be anywhere. Terrain that would stop an Atlas does not stop an Executioner.
+Understand the pods and you understand the machine. The frame, the engine, the armour, the MASC and the jump jets are fixed. Everything that fires is pod-mounted. Every Executioner on this page carries the same nine points of armour and five of structure.
+A Ghost Bear machine
+It was a Ghost Bear design from the start, and the Bears used it through the invasion and after. At Tukayyid in 3052 one of the temporary configurations fielded there, the TC, worked well enough to become a standard configuration afterwards.
+The Home Clans withdrew it after the Wars of Reaving, possibly because of its association with the Ghost Bears and the other Clans that had settled in the Inner Sphere. In the Inner Sphere it stayed in service, and new configurations kept appearing into the Dark Age.
+How these are rated
+Every verdict below is against other Executioner configurations . They share the same armour, structure and movement, so the Trap test compares firepower and Battle Value alone. It finds one: the H, which the E beats for less.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 16 Executioner variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The configurations worth arguing about
+All 16 are in the table further down. These are the ones that change what you are actually facing.
+Prime: the one in the box
+Solid
+95 tons · BV 2749 · PV 51 · Sniper · 3001
+Walk 4 / Run 6 / Jump 4 · 19 Clan Double · 380 XL (Clan) Engine
+1x Gauss Rifle, 2x ER Large Laser, 2x Machine Gun
+A Gauss rifle, two ER large lasers and two machine guns. Four damage at every range band. The configuration in the Clan Invasion box, and a steady long-range machine, but others hit harder for less.
+D: the best value
+Worth it
+95 tons · BV 2698 · PV 62 · Skirmisher · 3001
+Walk 4 / Run 6 / Jump 4 · 19 Clan Double · 380 XL (Clan) Engine
+2x SRM 6, 1x Large Pulse Laser, 3x Medium Pulse Laser, 5x Small Pulse Laser, 1x ER Small Laser
+Two SRM 6s, a large pulse, three medium pulses and five small pulses. Seven damage at short and medium, the most of any original configuration, for the lowest Battle Value of them. The best value Executioner.
+TC: the Tukayyid configuration
+Worth it
+95 tons · BV 3363 · PV 63 · Skirmisher · 3052
+Walk 4 / Run 6 / Jump 4 · 18 Clan Double · 380 XL (Clan) Engine
+1x ER PPC, 3x ER Small Laser, 2x Large Pulse Laser
+The temporary configuration from Tukayyid that became standard: an ER PPC, two large pulse lasers and three ER smalls, with an active probe. Six, six and five. Expensive, and worth it.
+E: the Clan Invasion refit
+Worth it
+95 tons · BV 2988 · PV 58 · Skirmisher · 3060
+Walk 4 / Run 6 / Jump 4 · 17 Clan Double · 380 XL (Clan) Engine
+2x ATM 9, 2x ER Large Laser, 2x Heavy Medium Laser, 1x Heavy Small Laser
+Two ATM 9s, two ER large lasers, two heavy mediums and a heavy small. Six, five and four, for less than the H. The pick of the Clan Invasion refits.
+L: the long-range one
+Worth it
+95 tons · BV 3132 · PV 56 · Sniper · 3119
+Walk 4 / Run 6 / Jump 4 · 16 Clan Double · 380 XL (Clan) Engine
+2x Streak LRM 15, 2x ER Large Laser
+Two Streak LRM 15s and two ER large lasers, with CASE II. Five damage at every range, for nearly 500 less than the F. The best long-range Executioner.
+On the table
+Fielding one. Use the jump jets to reach positions an assault machine should not be able to reach: a hilltop, the far side of a river, the flank of a slow enemy. Then use the armour. Nine points means you can afford to trade fire, but the extralight engine means a side-torso loss is fatal. Keep the MASC for the turn it matters, not for every turn.
+Opposing one. If you are reading this from the Inner Sphere: you cannot outrun it, and you cannot hide behind terrain it cannot cross. Focus fire. Its armour is high but its engine is an extralight, so put your damage into one side torso. At 2558 to 3825 Battle Value, an Executioner is often a third of the force facing you, and destroying it is usually worth the losses.
+Against OpFor Command
+If you run solo games with our AI opponent , the Executioner is mostly aggressive. 10 of the 16 configurations are tagged Skirmisher.
+All 16 jump, so the engine will use terrain and elevation with every Executioner it fields.
+The Prime , F , L and T are Snipers. They hold a lane and fire from range.
+The C is a Missile Boat and stays back.
+The J is a Juggernaut. It comes straight at you.
+A ninety-five ton machine that the AI will happily jump onto your flank is a good reason to keep a reserve.
+All 16 configurations
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Executioner Prime, D and E side by side? Open them in Mech Compare , then swap in any other configuration.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Late Succession War - LosTech |
+A | 3001 | 3112 | 57 | Skirmisher | 3x Large Pulse Laser, 4x ER Medium Laser, 2x Machine Gun | 5/5/4 | Solid |
+B | 3001 | 2940 | 54 | Skirmisher | 1x Ultra AC/20, 1x ER PPC, 1x Anti-Missile System, 1x ER Medium Laser | 5/5/2 | Solid |
+C | 3001 | 2740 | 54 | Missile Boat | 1x LRM 20, 1x Ultra AC/20, 1x ER Small Laser | 5/5/2 | Solid |
+D | 3001 | 2698 | 62 | Skirmisher | 2x SRM 6, 1x Large Pulse Laser, 3x Medium Pulse Laser, 5x Small Pulse Laser, 1x ER Small Laser | 7/7/2 | Worth it |
+Prime | 3001 | 2749 | 51 | Sniper | 1x Gauss Rifle, 2x ER Large Laser, 2x Machine Gun | 4/4/4 | Solid |
+Clan Invasion |
+TC | 3052 | 3363 | 63 | Skirmisher | 1x ER PPC, 3x ER Small Laser, 2x Large Pulse Laser | 6/6/5 | Worth it |
+H | 3059 | 3059 | 53 | Skirmisher | 1x Ultra AC/20, 1x Heavy Large Laser, 1x Flamer, 2x ER Medium Laser | 5/5/0 | Trap beaten by E |
+E | 3060 | 2988 | 58 | Skirmisher | 2x ATM 9, 2x ER Large Laser, 2x Heavy Medium Laser, 1x Heavy Small Laser | 6/5/4 | Worth it |
+Jihad |
+K | 3068 | 3125 | 59 | Skirmisher | 1x HAG/20, 2x ER Large Laser, 3x ER Medium Laser | 5/5/4 | Solid |
+P | 3069 | 3052 | 58 | Skirmisher | 1x Plasma Cannon, 1x HAG/30, 3x Heavy Medium Laser, 1x LRM 10 | 5/5/3 | Situational |
+Early Republic |
+F | 3089 | 3606 | 57 | Sniper | 1x ER PPC, 2x Large Pulse Laser | 5/5/5 | Situational |
+G | 3100 | 3825 | 66 | Skirmisher | 1x ER PPC, 1x Streak LRM 15, 6x ER Medium Laser | 6/6/4 | Solid |
+Late Republic |
+I | 3101 | 3339 | 58 | Skirmisher | 2x Streak SRM 6, 2x Improved Heavy Large Laser | 6/6/0 | Solid |
+J | 3104 | 2891 | 55 | Juggernaut | 3x SRM 6, 1x HAG/40 | 6/5/3 | Situational |
+L | 3119 | 3132 | 56 | Sniper | 2x Streak LRM 15, 2x ER Large Laser | 5/5/5 | Worth it |
+Dark Age |
+T | 3142 | 2558 | 49 | Sniper | 1x LB 10-X AC, 2x ER Large Pulse Laser, 2x Machine Gun | 4/3/3 | Solid |
+Where and when you can field it
+Availability for the Prime by era, straight off the Master Unit List.
+Era | Available to |
+Late Succession War - LosTech (2901 - 3019) | HW Clan General |
+Late Succession War - Renaissance (3020 - 3049) | HW Clan General |
+Clan Invasion (3050 - 3061) | HW Clan General, IS Clan General, Wolf's Dragoons |
+Civil War (3062 - 3067) | HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Society, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Clan Diamond Shark, Clan Hell's Horses, Clan Jade Falcon, Clan Nova Cat, Clan Wolf, Escorpión Imperio, Rasalhague Dominion, Republic of the Sphere |
+Late Republic (3101 - 3130) | Clan Hell's Horses, Clan Jade Falcon, Clan Nova Cat, Clan Sea Fox, Clan Wolf, Escorpión Imperio, Rasalhague Dominion, Republic of the Sphere |
+Dark Age (3131 - 3150) | Clan Hell's Horses, Clan Jade Falcon, Clan Nova Cat, Clan Sea Fox, Clan Wolf, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf's Dragoons |
+ilClan (3151 - 9999) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Mercenary, Rasalhague Dominion, Raven Alliance, Star League (Clan Jade Falcon), Star League (Clan Smoke Jaguar), Star League (Clan Wolf), Wolf's Dragoons |
+Related machines
+Daishi
+100 tons · Clan · 15 variants · BV 2609 to 3610
+The Dire Wolf. Five tons heavier, much slower, and carries far more firepower. The other big Clan assault in most collections.
+Black Hawk
+50 tons · Clan · 18 variants · BV 1413 to 2761
+The Nova. Its partner in the Clan Invasion box, and the medium that carries the Elementals.
+Atlas
+100 tons · Mixed · 28 variants · BV 1787 to 2789
+What their side brings to the same fight. Five tons heavier, walk three, no jump jets.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Executioner in the opposing force and let the AI drive it.
+Common questions
+What is the best Executioner configuration?
+The D, for value: seven damage at short and medium range for the lowest Battle Value of any configuration from its era. The E is the pick of the Clan Invasion refits, and the L is the best long-range Executioner. The Prime in the Clan Invasion box is solid but not the strongest.
+Why is the Executioner called the Gladiator?
+Gladiator is the code name the Inner Sphere gave it during the invasion. It is also the name of a much older Inner Sphere BattleMech, which is why some unit lists, including our own data, file the two together. This page covers only the Clan OmniMech.
+Who built the Executioner?
+Clan Ghost Bear. The design schematics came from a Trial with Clan Burrock, and the first machines entered production in 3001. It started as a joint design with the Kodiak, and the two were split when they proved incompatible.
+How fast is the Executioner?
+Walk four, run six, jump four, which is already quick for ninety-five tons. Its MASC lets it sprint faster for short bursts, at the risk of damaging its legs.
+What is the TC configuration?
+A temporary configuration first used at the Battle of Tukayyid in 3052. It worked well enough that it became a standard configuration afterwards.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

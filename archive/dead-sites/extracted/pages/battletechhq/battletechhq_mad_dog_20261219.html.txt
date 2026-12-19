@@ -1,0 +1,188 @@
+SOURCE: https://battletechhq.com/mad-dog/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_mad_dog_20261219.html
+TITLE: Mad Dog (Vulture): Every Configuration Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Mad Dog
+Mad Dog
+60 tons · Clan OmniMech · 15 configurations · 2963 to 3144
+The shoulder-mounted missile silhouette that made this chassis recognisable, on a machine named as an insult by the Clan that built it.
+Clan Smoke Jaguar named this one to insult two other Clans at once, and my caste has never pretended otherwise. Clan Wolf's Timber Wolf and Clan Coyote's Lupus both contributed moulds and design lineage to this chassis, and the Jaguars repaid that contribution by naming the result Mad Dog. It is not subtle, and it was not meant to be.
+The irony is that the insult did not stop the machine from working. It spread to near every touman in existence within a generation, favoured especially by Clan Ghost Bear, and the Inner Sphere's own nickname for it is a plain physical description rather than a targeting error or a named battle: the reverse-jointed legs, the slumping posture and the raised cockpit read as a bird of prey, and Vulture is what they called it.
+What it is. Sixty tons, walk five, run eight, on a 300 extralight engine, with twenty-eight tons of pod space over eight and a half tons of ferro-fibrous armour. Introduced in 2963, and it has been a fire-support fixture in Clan lines ever since.
+And what almost none of the 15 configurations do. Exactly one of them carries a jump jet. Not most, the way a Timber Wolf spreads jump capability across several loadouts. One. And that one configuration is also the only one built entirely around weapons that need no ammunition at all, which is not a coincidence worth ignoring.
+A note on this one. Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.
+Why it earns its tonnage
+Sixty tons, walk five, run eight, and twenty-eight tons of that spent on pod space rather than armour or engine. The Prime carries twin large pulse lasers, twin medium pulse lasers and twin LRM 20s, both launchers indirect-capable, for 4/4/4 on the Alpha Strike card: a flat four at every range band. That shoulder-mounted missile silhouette is the reason this chassis is recognisable at a glance.
+The insult in the name. Clan Smoke Jaguar built this as a second-generation OmniMech derived from Clan Coyote's Lupus, and it shares tooling with Clan Wolf's Timber Wolf besides. Naming the result Mad Dog, after borrowing so directly from both Clans, was a deliberate slight, and the fact that the machine went on to serve in nearly every touman in existence has not softened the insult with time. It has just made it a very widely repeated one.
+One jump jet in fifteen configurations. The S is the only one, and it is not built that way by accident. Twin ER PPCs and three medium pulse lasers draw on no ammunition supply whatsoever, so the single configuration that can reposition under fire is also the single configuration that never has to worry about running dry while doing it. Every other configuration on this page stays on the ground and, in several cases, stays dependent on a magazine.
+What that trade buys. Fourteen of fifteen configurations spend the tonnage a jump jet would cost on more pod space instead: more missile tubes, more ballistic weight, more dedicated ammunition. This chassis was built to sit at range and put ordnance downrange, not to manoeuvre for an angle, and the numbers bear that out consistently across a hundred and eighty-one years of refits.
+A name chosen to insult its own family tree
+Clan Smoke Jaguar designed this as a second-generation OmniMech, built from the bones of Clan Coyote's Lupus and sharing production moulds with Clan Wolf's Timber Wolf. Both of those Clans could reasonably claim some credit for the result. Neither got any. The Jaguars named it Mad Dog specifically as a slight against both, and the choice was deliberate enough that period sources describe it outright as an obtuse insult rather than a coincidence of naming.
+The Inner Sphere's own name arrived by simple observation rather than any deeper reasoning. The reverse-jointed legs, the slumped stance and the raised, prominent cockpit resemble a carrion bird closely enough that Vulture was the label from first contact onward, and it never needed revising.
+Production spread quickly and widely. Introduced in 2963, this chassis reached near ubiquity across the Clan touman within a generation, though Clan Ghost Bear in particular favoured it, and later took over manufacture at Bergan Industries after their move into the Inner Sphere. The most recent configuration on this page, dated 3144, comes from that continuing production line.
+How these are rated
+Every verdict below is against other Mad Dog configurations . As with every OmniMech on this site, the Trap test finds nothing on armour, frame or engine, since all fifteen share them. The tiers are judgement, not arithmetic.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 0 of the 15 Mad Dog variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The configurations worth arguing about
+All 15 are in the table further down. These are the ones that change what you are actually facing.
+Prime: the signature twin-LRM 20 silhouette
+Worth it
+60 tons · BV 2351 · PV 42 · Missile Boat · 2963
+Walk 5 / Run 8 / Jump 0 · 12 Clan Double · 300 XL (Clan) Engine
+2x Large Pulse Laser, 2x Medium Pulse Laser, 2x LRM 20
+Twin large pulse lasers, twin medium pulse lasers and twin LRM 20s, both launchers on indirect fire. A flat four points of damage at every range band, and the exact silhouette that made this chassis recognisable: shoulders that carry the missiles, not the arms.
+C: twin Gauss, nothing else, cheapest in the chassis
+Worth it
+60 tons · BV 1892 · PV 33 · Sniper · 2963
+Walk 5 / Run 8 / Jump 0 · 12 Clan Double · 300 XL (Clan) Engine
+2x Gauss Rifle
+Two Gauss rifles, nothing else. Three points of damage at short, medium and long range, dead level, at zero overheat. The cheapest configuration here, and one of the cleanest: no ammunition surprises, no heat surprises, just two guns that always hit for the same number.
+S: the only one that jumps
+Worth it
+60 tons · BV 2676 · PV 42 · Skirmisher · 3052
+Walk 5 / Run 8 / Jump 5 · 16 Clan Double · 300 XL (Clan) Engine
+2x ER PPC, 3x Medium Pulse Laser
+The only configuration in the entire chassis that carries a jump jet, and it is not a coincidence that it is also the only one built entirely around energy weapons. Twin ER PPCs and three medium pulse lasers need no ammunition at all, which means the one Mad Dog that can reposition is also the one that never has to worry about running dry.
+D: the highest short-range damage here
+Worth it
+60 tons · BV 2447 · PV 48 · Skirmisher · 3059
+Walk 5 / Run 8 / Jump 0 · 13 Clan Double · 300 XL (Clan) Engine
+2x ER Medium Laser, 2x ER Small Laser, 2x ATM 12, 2x Medium Pulse Laser
+Twin ER mediums, twin ER smalls, twin ATM 12 launchers and twin medium pulse lasers, for eight points of damage at short range, the highest figure in the entire chassis. The ATM launchers let a warrior pick the ammunition to suit the range on the day.
+V: the dedicated artillery platform
+Situational
+60 tons · BV 2182 · PV 50 · Missile Boat · 3098
+Walk 5 / Run 8 / Jump 0 · 13 Clan Double · 300 XL (Clan) Engine
+2x ER Medium Laser, 2x Medium Pulse Laser, 1x Arrow IV, 1x LRM 20
+An Arrow IV launcher with two tons of dedicated ammunition, an LRM 20, and pulse and ER medium lasers in each arm for self-defence. A genuine artillery platform, not a front-line combatant, and it should not be fielded as one.
+U: the only one that goes underwater
+Situational
+60 tons · BV 2488 · PV 42 · Skirmisher · 3077
+Walk 5 / Run 8 / Jump 0 · 12 Clan Double · 300 XL (Clan) Engine
+2x ER Medium Laser, 2x Medium Pulse Laser, 2x LRT 15
+Underwater myomer, torpedo tubes instead of missile racks, twin ER mediums and twin medium pulse lasers above the waterline. The weakest damage figures in the chassis on dry land, and the only configuration that can fight from a lake bed. The same trade-off this chassis's own cousins make with their U configurations.
+On the table
+Fielding one. Pick the range band before the engagement starts, because fourteen of the fifteen configurations cannot change their mind about it once committed. This is a fire-support chassis first. Let something else hold the front while it puts ordnance downrange.
+Opposing one. At 1892 to 2676 Battle Value, close the distance with confidence. Only the S can follow you over terrain a walking machine cannot cross, and every other configuration here is fighting the range band it was built for or nothing at all.
+What I observe going wrong. Warriors treat every Clan OmniMech as though it might jump, and spend a turn preparing for a manoeuvre that fourteen out of fifteen Mad Dogs are physically unable to make. Confirm the configuration before you plan around a jump jet that probably is not there.
+Against OpFor Command
+If you run solo games with our AI opponent , the Mad Dog closes out the pattern this trio of Clan pages has been building.
+Only the S configuration carries a jump jet. The engine will hold ground and shoot at range in every other build, which makes this chassis a predictable, honest fire-support threat rather than a mobility puzzle.
+4 of the 15 configurations are tagged Missile Boat, more than any single role in either the Dire Wolf or the Summoner. Expect the AI to hang back and let the launchers do the work whenever it draws one of these.
+Field a Mad Dog when you want the AI to sit at range and force your own force to close the distance. That is a genuinely different problem to solve than either of its Clan cousins on this site.
+All 15 configurations
+Damage figures are the Alpha Strike short, medium and long values. Every configuration shares the same engine, frame and armour, so only the pods change.
+Want to see the Mad Dog C, Prime and S side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Late Succession War - LosTech |
+A | 2963 | 1923 | 42 | Skirmisher | 1x LB 5-X AC, 1x ER PPC, 6x SRM 6 | 5/5/2 | Situational |
+B | 2963 | 2284 | 41 | Skirmisher | 2x ER Large Laser, 3x Medium Pulse Laser, 1x LRM 20, 2x Streak SRM 6 | 4/4/2 | Situational |
+C | 2963 | 1892 | 33 | Sniper | 2x Gauss Rifle | 3/3/3 | Worth it |
+Prime | 2963 | 2351 | 42 | Missile Boat | 2x Large Pulse Laser, 2x Medium Pulse Laser, 2x LRM 20 | 4/4/4 | Worth it |
+Clan Invasion |
+DD | 3050 | 1970 | 41 | Brawler | 2x LB 2-X AC, 3x Medium Pulse Laser, 1x LRM 20, 1x Streak SRM 6 | 5/5/2 | Solid |
+S | 3052 | 2676 | 42 | Skirmisher | 2x ER PPC, 3x Medium Pulse Laser | 4/4/3 | Worth it |
+D | 3059 | 2447 | 48 | Skirmisher | 2x ER Medium Laser, 2x ER Small Laser, 2x ATM 12, 2x Medium Pulse Laser | 8/6/2 | Worth it |
+H | 3059 | 2097 | 48 | Missile Boat | 3x Heavy Medium Laser, 1x Heavy Large Laser, 2x LRM 15 | 6/6/3 | Worth it |
+Jihad |
+E | 3069 | 2031 | 33 | Sniper | 2x HAG/30 | 3/3/3 | Situational |
+F | 3069 | 2300 | 43 | Skirmisher | 2x HAG/20, 4x ER Medium Laser | 6/5/3 | Worth it |
+U | 3077 | 2488 | 42 | Skirmisher | 2x ER Medium Laser, 2x Medium Pulse Laser, 2x LRT 15 | 3/3/0 | Situational |
+Early Republic |
+G | 3093 | 2503 | 39 | Brawler | 1x ER PPC, 3x ER Medium Pulse Laser, 1x Streak LRM 15, 2x Streak SRM 6 | 4/4/3 | Solid |
+V | 3098 | 2182 | 50 | Missile Boat | 2x ER Medium Laser, 2x Medium Pulse Laser, 1x Arrow IV, 1x LRM 20 | 4/4/2 | Situational |
+Dark Age |
+T | 3142 | 2555 | 43 | Missile Boat | 2x ER Large Laser, 2x ER Medium Laser, 2x LRM 20 | 4/4/4 | Solid |
+I | 3144 | 2042 | 33 | Sniper | 1x ER PPC, 2x Rotary AC/2 | 3/3/3 | Solid |
+Where and when you can field it
+Availability for the Prime by era, straight off the Master Unit List.
+Era | Available to |
+Late Succession War - LosTech (2901 - 3019) | HW Clan General |
+Late Succession War - Renaissance (3020 - 3049) | HW Clan General |
+Clan Invasion (3050 - 3061) | HW Clan General, IS Clan General, Wolf's Dragoons |
+Civil War (3062 - 3067) | Draconis Combine, HW Clan General, IS Clan General, Wolf's Dragoons |
+Jihad (3068 - 3080) | Draconis Combine, Escorpión Imperio, HW Clan General, IS Clan General, Society, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Clan Diamond Shark, Clan Hell's Horses, Clan Jade Falcon, Clan Wolf (in Exile), Draconis Combine, Escorpión Imperio, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf's Dragoons |
+Late Republic (3101 - 3130) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Clan Wolf (in Exile), Draconis Combine, Escorpión Imperio, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf's Dragoons |
+Dark Age (3131 - 3150) | Clan Hell's Horses, Clan Jade Falcon, Clan Wolf (in Exile), Escorpión Imperio, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Scorpion Empire, Wolf's Dragoons |
+ilClan (3151 - 9999) | Clan Hell's Horses, Rasalhague Dominion, Raven Alliance, Scorpion Empire, Star League (Clan Smoke Jaguar), Star League (Clan Wolf) |
+Related designs
+Mad Cat Mk II
+90 tons · Clan · 6 variants · BV 2491 to 3168
+Ninety tons, from Clan Diamond Shark rather than Smoke Jaguar, and a different lineage entirely despite the naming echo.
+Other machines that do the same job
+Catapult
+65 tons · Inner Sphere · 19 variants · BV 1242 to 1880
+The Inner Sphere’s own shoulder-launcher missile boat, and the closest thing to a direct silhouette match this chassis has outside the Clans.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Mad Dog in the opposing force and let the AI drive it.
+Common questions
+Why is the Mad Dog called that?
+Clan Smoke Jaguar chose the name deliberately, as a slight against Clan Wolf and Clan Coyote. The chassis borrows production moulds from Clan Wolf's Timber Wolf and descends from Clan Coyote's Lupus, and Mad Dog was picked to mock both contributions rather than credit them.
+Why is the Mad Dog called the Vulture in the Inner Sphere?
+Plain physical resemblance. The reverse-jointed legs, the slumped posture and the raised, prominent cockpit read as a bird of prey on first contact, and the Inner Sphere name stuck without needing any further justification.
+Does the Mad Dog have jump jets?
+Only one of the fifteen configurations, the S, and it is also the only configuration built entirely around weapons that use no ammunition. The other fourteen stay on the ground.
+What is the best Mad Dog configuration?
+The C for a clean, zero-overheat all-rounder with the cheapest price tag in the chassis, the D for the highest short-range damage figure here, and the H for the configuration closest to the chassis's classic reputation. The Prime carries the name recognition but several other configurations outperform it.
+How do you beat a Mad Dog?
+Close the distance. At 1892 to 2676 Battle Value, only one of fifteen configurations can follow you anywhere a walking machine cannot, so forcing a fight inside its preferred range band removes most of what makes the chassis dangerous.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

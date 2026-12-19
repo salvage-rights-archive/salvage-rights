@@ -1,0 +1,186 @@
+SOURCE: https://battletechhq.com/dice-roller/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_dice_roller_20261219.html
+TITLE: BattleTech Dice and Hit Location Roller | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Tools › Dice Roller
+Dice and Hit Location Roller
+The Classic BattleTech tables you reach for every turn, on one screen: work out
+the to-hit number, roll where the shot lands, roll the missiles that hit and check for crits.
+Big buttons for a phone at the table, and it keeps working when the venue wifi does not.
+To-Hit
+Location
+Missiles
+Crits
+Dice
+To-hit number
+Set the modifiers, then roll 2d6. You need the target number or higher.
+Updated for the 2026 Core Rulebook.
+Attack
+Weapon
+Punch −1
+Kick −1
+Gunnery skill
+Piloting skill
+Target moved (hexes)
+You (attacker)
+Stood +0
+Walked +1
+Ran +2
+Jumped +3
+Target
+Normal
+Jumped +1
+Prone +1
+Prone, adjacent −2
+Immobile −4
+Range
+Short +0
+Medium +2
+Long +4
+Weapon minimum range
+Distance to target (hexes)
+Light woods in the way
+Heavy woods in the way
+Your heat
+0–7 +0
+8–12 +1
+13–16 +2
+17–23 +3
+24+ +4
+Secondary target
+No, first target
+Yes +1
+Partial cover
+No
+Yes +1
+Anything else
+Target number 4
+92% to hit
+Roll to hit
+Hit location
+BattleMech hit location tables. Pick the side the shot comes in from, measured
+from where the target is facing.
+Attack from
+Front
+Left side
+Right side
+Rear
+Attack type
+Weapon 2d6
+Punch 1d6
+Kick 1d6
+Aimed shot 4+ on 1d6
+Aiming at
+Head
+CT
+LT
+RT
+LA
+RA
+LL
+RL
+Aimed shots need an immobile target or a targeting computer (no head shots with a targeting computer).
+Roll location
+Missiles and cluster hits
+Roll this once the attack has hit. It rolls the Cluster Hits Table, splits the
+damage into groups and rolls a location for each group, using the side set on the Location tab.
+Weapon
+Rotary AC shots fired
+Modifiers
+Artemis IV +2
+Narc +2
+Target AMS −4
+MRMs take −1 and machine gun arrays +2 on the roll automatically.
+Under the Core Rulebook AMS can fire twice a turn and can stop a whole flight; the −4 here is the standard reduction.
+Roll cluster hits
+Critical hits
+Roll when damage reaches internal structure, or on a through-armour critical
+(a hit location roll of 2). It rolls the Determining Critical Hits table, then the slot for each
+critical. Reroll a slot that is empty or already destroyed.
+Location
+Head
+CT
+LT
+RT
+LA
+RA
+LL
+RL
+Roll for criticals
+Determining Critical Hits
+2d6 | Result |
+2–7 | No critical hit |
+8–9 | 1 critical hit |
+10–11 | 2 critical hits |
+12 | Head or limb blown off; 3 critical hits in a torso |
+Plain dice
+For piloting skill rolls, consciousness rolls, ammo explosion checks and
+anything else. Set a target number to see pass or fail.
+Target number (0 = none)
+Roll 2d6
+Roll 1d6
+Recent rolls
+Clear
+Which rules this uses
+The tables follow the 2026 BattleTech Core Rulebook ,
+which replaced Total Warfare and the BattleMech Manual : the to-hit modifiers for
+movement, range, terrain, heat and secondary targets (a flat +1), punches and kicks at −1 off
+your Piloting skill, the three BattleMech hit location tables, the punch table (front column now
+reads the same way round as the standard table) and kick table, aimed shots (4+ on 1d6), the
+Cluster Hits Table up to 40, and the Determining Critical Hits table. Torso hits from the rear land
+on rear armour. Ultra autocannons no longer jam.
+Cluster modifiers are added to the 2d6 roll and the total is held between 2 and 12. LRMs
+and MRMs hit in groups of five, SRMs and Streaks do 2 points a missile and roll a location for
+each, LB-X cluster pellets do 1 point each, and every Ultra or Rotary AC and machine gun array shot that hits rolls
+its own location. MRMs take −1 on the cluster roll and machine gun arrays +2. Streak launchers skip the cluster roll: if the attack hits, they all hit.
+Not covered yet: vehicles, ProtoMechs, battle armour, charges, death from above and optional rules such as
+floating criticals. Something wrong? Tell me .
+Open the Game Tracker →
+All the tools →
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Regimental BattleTech paint schemes with colours matched to Citadel, Vallejo Model Color and Army Painter, plus a five-step guide including cockpit gemming.">
+    <meta name="keywords" content="BattleTech paint schemes, BattleTech colour schemes, Citadel paint match, Vallejo Model Color, Army Painter, painting BattleMechs">
+    <title>BattleTech Paint Schemes Matched to Real Paints | BattleTech HQ</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="canonical" href="https://battletechhq.com/paint-tool">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://battletechhq.com/paint-tool">
+    <meta property="og:title" content="BattleTech Paint Schemes: Colours Matched to Real Paints">
+    <meta property="og:description" content="Regimental schemes with primary, secondary and accent colours matched to Citadel, Vallejo Model Color and Army Painter, plus a five-step painting guide.">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BattleTech Paint Schemes: Colours Matched to Real Paints">
+    <meta name="twitter:description" content="Regimental schemes with primary, secondary and accent colours matched to Citadel, Vallejo Model Color and Army Painter, plus a five-step painting guide.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script defer src="assets/js/paint-tool.js"></script>
+    <style>
+        /* ── Intro ──────────────────────────────────────── */
+        .ps-intro {
+            color: #c8c8c8;
+            line-height: 1.75;
+            max-width: var(--measure);
+            margin: 0 0 14px;
+        }
+        .ps-caveat {
+            color: #8b8b8b;
+            line-height: 1.7;
+            max-width: var(--measure);
+            font-size: 0.9rem;
+            margin: 0 0 30px;
+        }
+        .ps-section-label {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.75rem;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #8b8b8b;
+            margin: 0 0 12px;
+        }
+
+        /* ── Faction filter ─────────────────────────────── */
+        #ps-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 0 0 26px;
+        }
+        .ps-filter {
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 600;
+            font-size: 0.85rem;
+            letter-spacing: 0.04em;
+            background: transparent;
+            border: 1px solid #333;
+            color: #c8c8c8;
+            border-radius: 20px;
+            padding: 0 16px;
+            min-height: 40px;
+            cursor: pointer;
+        }
+        .ps-filter:hover { border-color: #ff8c00; color: #ff8c00; }
+        .ps-filter[aria-pressed="true"] {
+            background: rgba(255, 140, 0, 0.14);
+            border-color: #ff8c00;
+            color: #ff8c00;
+        }
+
+        /* ── Scheme cards ───────────────────────────────── */
+        #ps-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+            gap: 14px;
+            margin: 0 0 50px;
+        }
+        .ps-card {
+            display: block;
+            text-align: left;
+            background: rgba(20, 20, 20, 0.96);
+            border: 1px solid #2a2a2a;
+            border-radius: 10px;
+            padding: 0;
+            overflow: hidden;
+            cursor: pointer;
+            font: inherit;
+            color: inherit;
+        }
+        .ps-card:hover { border-color: #555; }
+        .ps-card.is-active { border-color: #ff8c00; }
+        .ps-card-bars { display: flex; height: 54px; }
+        .ps-card-bar { flex: 1; }
+        .ps-card-body { display: block; padding: 12px 14px 14px; }
+        .ps-card-unit {
+            display: block;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #ececec;
+            line-height: 1.3;
+        }
+        .ps-card.is-active .ps-card-unit { color: #ff8c00; }
+        .ps-card-faction {
+            display: block;
+            font-size: 0.78rem;
+            color: #8b8b8b;
+            margin-top: 3px;
+        }
+        .ps-empty { color: #8b8b8b; }
+
+        /* ── Detail panel ───────────────────────────────── */
+        #ps-detail {
+            background: rgba(20, 20, 20, 0.96);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #ff8c00;
+            border-radius: 10px;
+            padding: 30px;
+            scroll-margin-top: 110px;
+        }
+        #ps-detail-unit {
+            font-family: 'Rajdhani', sans-serif;
+            color: #ff8c00;
+            font-size: 1.7rem;
+            margin: 0 0 4px;
+        }
+        #ps-detail-meta {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #8b8b8b;
+            margin: 0 0 16px;
+        }
+        #ps-detail-notes {
+            color: #c8c8c8;
+            line-height: 1.75;
+            max-width: var(--measure);
+            margin: 0 0 14px;
+        }
+        .ps-source {
+            font-size: 0.82rem;
+            line-height: 1.6;
+            margin: 0 0 30px;
+            padding: 9px 13px;
+            border-radius: 0 6px 6px 0;
+            max-width: var(--measure);
+        }
+        .ps-source.is-sourced {
+            color: #9ad6a8;
+            background: rgba(90, 200, 120, 0.07);
+            border-left: 3px solid #4f9a63;
+        }
+        .ps-source.is-unsourced {
+            color: #d8bd7a;
+            background: rgba(255, 180, 60, 0.07);
+            border-left: 3px solid #a8822f;
+        }
+
+        /* ── Colour rows ────────────────────────────────── */
+        #ps-colours {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 18px;
+            margin: 0 0 40px;
+        }
+        .ps-colour {
+            background: rgba(255, 255, 255, 0.025);
+            border: 1px solid #262626;
+            border-radius: 8px;
+            padding: 16px 18px;
+        }
+        .ps-colour-head { display: flex; gap: 14px; align-items: center; margin-bottom: 14px; }
+        .ps-swatch {
+            display: inline-block;
+            width: 18px;
+            height: 18px;
+            border-radius: 3px;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            flex: none;
+            vertical-align: -3px;
+        }
+        .ps-swatch--lg { width: 46px; height: 46px; border-radius: 5px; }
+        .ps-colour-titles { min-width: 0; }
+        .ps-colour-role {
+            display: block;
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: #8b8b8b;
+        }
+        .ps-colour-label {
+            display: block;
+            font-family: 'Rajdhani', sans-serif;
+            font-weight: 700;
+            font-size: 1.05rem;
+            color: #ececec;
+        }
+        .ps-colour-hex {
+            display: block;
+            font-family: 'Courier New', monospace;
+            font-size: 0.75rem;
+            color: #8b8b8b;
+        }
+        .ps-colour-note {
+            color: #8b8b8b;
+            font-size: 0.8rem;
+            line-height: 1.6;
+            margin: 12px 0 0;
+        }
+        .ps-brands { display: grid; gap: 8px; }
+        .ps-brand {
+            display: grid;
+            grid-template-columns: 8.5rem 1fr;
+            gap: 10px;
+            align-items: baseline;
+            font-size: 0.88rem;
+        }
+        .ps-brand-name {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.72rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #8b8b8b;
+        }
+        .ps-brand-match { display: flex; gap: 7px; align-items: baseline; flex-wrap: wrap; }
+        .ps-brand-paint { color: #dcdcdc; }
+        .ps-brand-fit {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.07em;
+            text-transform: uppercase;
+            padding: 1px 7px;
+            border-radius: 10px;
+            cursor: help;
+        }
+        .ps-fit-close { color: #9ad6a8; background: rgba(90, 200, 120, 0.12); }
+        .ps-fit-near  { color: #d8bd7a; background: rgba(255, 180, 60, 0.12); }
+        .ps-fit-loose { color: #d89a8a; background: rgba(255, 120, 90, 0.12); }
+        @media (max-width: 420px) {
+            .ps-brand { grid-template-columns: 1fr; gap: 2px; }
+        }
+
+        /* ── Painting guide ─────────────────────────────── */
+        .ps-guide-head {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            align-items: baseline;
+            justify-content: space-between;
+            border-top: 1px solid #262626;
+            padding-top: 26px;
+            margin-bottom: 6px;
+        }
+        .ps-guide-head h3 {
+            font-family: 'Rajdhani', sans-serif;
+            color: #ff8c00;
+            font-size: 1.25rem;
+            margin: 0;
+        }
+        .ps-brand-picker {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            font-size: 0.85rem;
+            color: #8b8b8b;
+        }
+        .ps-brand-picker select {
+            background: #111;
+            border: 1px solid #333;
+            color: #dcdcdc;
+            border-radius: 5px;
+            padding: 9px 11px;
+            min-height: 42px;
+            font-size: 0.9rem;
+            font-family: inherit;
+        }
+        .ps-guide-intro {
+            color: #a9a9a9;
+            line-height: 1.7;
+            font-size: 0.92rem;
+            max-width: var(--measure);
+            margin: 0 0 22px;
+        }
+        .ps-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+        .ps-step { display: grid; grid-template-columns: 2.2rem 1fr; gap: 14px; }
+        .ps-step-n {
+            font-family: 'Orbitron', monospace;
+            font-size: 1.1rem;
+            color: #ff8c00;
+            line-height: 1.4;
+        }
+        .ps-step-main { min-width: 0; }
+        .ps-step-title {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 1.1rem;
+            color: #ececec;
+            margin: 0 0 5px;
+        }
+        .ps-step-body {
+            color: #c8c8c8;
+            line-height: 1.7;
+            margin: 0 0 10px;
+            max-width: var(--measure);
+            font-size: 0.95rem;
+        }
+        .ps-step-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+        .ps-chip {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid #2e2e2e;
+            border-radius: 20px;
+            padding: 6px 13px;
+            font-size: 0.85rem;
+            color: #dcdcdc;
+        }
+        .ps-chip-note {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.68rem;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #8b8b8b;
+            font-style: normal;
+        }
+        .ps-footnote {
+            color: #8b8b8b;
+            font-size: 0.85rem;
+            line-height: 1.7;
+            max-width: var(--measure);
+            margin: 34px 0 0;
+            padding-top: 20px;
+            border-top: 1px solid #262626;
+        }
+        .ps-footnote a { color: #a9a9a9; }
+    </style>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://battletechhq.com/paint-tool#app","name":"Paint Scheme Planner","url":"https://battletechhq.com/paint-tool","description":"Regimental BattleTech paint schemes with colours matched to Citadel, Vallejo Model Color and Army Painter, plus a five-step guide including cockpit gemming.","applicationCategory":"GameApplication","operatingSystem":"Any (runs in a web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://battletechhq.com/assets/images/og-default.jpg","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"}},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools" aria-current="page">Tools</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<div class="container">
+
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/tools">Tools</a> &rsaquo; Paint Schemes</p>
+
+    <h1>Paint Schemes</h1>
+    <p class="ps-intro">Pick a unit and you get its primary, secondary and accent colours matched
+    to a real pot in three ranges, plus the five steps to put them on a model. There is no colour
+    picker here on purpose: the question a painter actually has is <em>which pots do I buy, and in
+    what order do I use them</em>, and that is answerable from a table.</p>
+    <p class="ps-caveat">Paint hexes are approximations used for matching, not manufacturer
+    specifications &mdash; paint on plastic under a lamp never matches a backlit screen. Treat a
+    match as a starting point and check it against a real pot or a printed swatch card.</p>
+
+    <p class="ps-section-label" id="ps-cards-label">Choose a scheme</p>
+    <div id="ps-filters" role="group" aria-label="Filter schemes by faction"></div>
+    <div id="ps-cards" role="group" aria-labelledby="ps-cards-label"></div>
+
+    <section id="ps-detail" hidden>
+        <h2 id="ps-detail-unit"></h2>
+        <p id="ps-detail-meta"></p>
+        <p id="ps-detail-notes"></p>
+        <p id="ps-detail-source" class="ps-source"></p>
+
+        <p class="ps-section-label">Colours and paint matches</p>
+        <div id="ps-colours"></div>
+
+        <div class="ps-guide-head">
+            <h3>Painting it</h3>
+            <label class="ps-brand-picker">
+                Paints
+                <select id="ps-brand-select"></select>
+            </label>
+        </div>
+        <div id="ps-guide"></div>
+
+        <p class="ps-footnote">Schemes marked as an interpretation have not been checked against a
+        sourcebook &mdash; the colours are a reasonable reading of general canon, not a citation.
+        If you have the plate for one of them and the colours are wrong,
+        <a href="mailto:DaveAsp81@gmail.com">tell me</a> and I will fix the data: the whole list
+        lives in one JSON file.</p>
+    </section>
+
+    <div class="support-strip">
+        <div class="support-copy">
+            <h4>Built a lance to paint?</h4>
+            <p>The Lance Builder gives you the roster and a print sheet. This page gives you the
+            shopping list of pots for it.</p>
+        </div>
+        <a class="tool-hero-cta" href="/lance-builder">Open Lance Builder &rarr;</a>
+    </div>
+
+</div><!-- /container -->
+</main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+</body>
+</html>

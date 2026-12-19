@@ -1,0 +1,164 @@
+SOURCE: https://battletechhq.com/manticore/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_manticore_20261219.html
+TITLE: Manticore Heavy Tank: Every Variant Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Vehicles › Manticore
+Manticore
+60 tons · Tracked · Inner Sphere · 10 variants · 2575 to 3117
+A PPC, an LRM 10, an SRM 6 and a medium laser, all on a fusion engine.
+A PPC, an LRM 10, an SRM 6 and a medium laser. A tank that fights at every range.
+The Manticore is the best general-purpose tank of the Succession Wars. It is heavily armoured for sixty tons, it runs on a fusion engine so its PPC and laser never need ammunition, and its weapons cover long, medium and short range in one turret. On the Alpha Strike card it reads 3/3/2, which is better than most medium 'Mechs.
+The catch is the engine. Fusion engines were rare and expensive for most of BattleTech's history, and a Manticore costs more Battle Value than a combustion-engined tank of the same weight. It can also be outgunned by the super-heavies, the Demolisher and the Behemoth.
+TechniCorp developed it during the Reunification War. When the Amaris Coup destroyed TechniCorp's head office on Terra, other companies took over its factories and the design spread across the Inner Sphere. By the Clan Invasion it was being built by Defiance, Bulldog Enterprises, Quikscell, Jalastar, Majesty Metals and the New Earth Trading Company.
+What it is. Sixty tons on tracks, a Pitban 240 fusion engine, cruising at four hexes and running at six. 10 variants on record, from 2575 to 3117.
+Why it earns its tonnage
+Most tanks do one thing. The Manticore can stand off and trade at long range with the PPC and LRMs, then close to finish with the SRM 6 and laser. That makes it forgiving: whatever the scenario throws at you, it has something to fire.
+What never changed. Every Manticore keeps armour 6 and structure 3 on the card, and all but the custom Ballista keep the 240 engine's four and six. The variants mostly change what sits in the turret.
+Built to fight 'Mechs
+The Manticore was designed to fight BattleMechs in support of infantry, and it shows. The PPC gives it the reach to hurt a heavy 'Mech, and the missiles let it finish what the PPC starts. Its early PPC draws power straight from the fusion reactor.
+The Clan Invasion brought a wave of upgrades. Defiance swapped the PPC for a large pulse laser in the 3055 Upgrade, NETC built an LB-X version to fight battle armour, and Bulldog Enterprises added C3 to make the Manticore a lance leader. A 70-ton Manticore II followed from Defiance in the thirty-second century.
+What changes when it is a tank
+No heat. A vehicle never builds heat, so it fires everything that reaches, every turn.
+Motive damage. Hits can damage the drive system, costing movement or leaving the vehicle immobile. Tracked vehicles like this one are the least likely to suffer it.
+Crew, not pilot. Critical hits can stun the crew, jam the turret or knock out weapons.
+The full picture, with how to field tanks next to 'Mechs and Battle Armor, is in our combined arms guide .
+How these are rated
+Every verdict below is against other Manticore configurations , almost always within the same era. Vehicles use the same rating scale as our 'Mech guides, with one addition: because tank variants often change speed, a variant only counts as beaten if the cheaper one is at least as fast.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, artillery, anti-infantry weapons, experimental kit.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure and on movement, and carries every special ability it has.
+Only the Trap tier is calculated, from the variant data rather than by me. The other three are my opinion. 0 of the 10 Manticore variants fail the Trap test. The full rating scale is here .
+The variants worth arguing about
+All 10 are in the table further down. These are the ones that change how you think about the chassis.
+Manticore: the original
+Worth it
+60 tons · BV 993 · PV 28 · Brawler · 2575
+Cruise 4 / Flank 6 · Tracked · AS 3/3/2, armour 6, structure 3
+PPC, LRM 10, SRM 6, Medium Laser
+Every range covered, a fusion engine, armour 6 on the card. 993 BV for the best all-rounder in the Succession Wars.
+Manticore (3055 Upgrade): the pulse laser refit
+Solid
+60 tons · BV 957 · PV 29 · Brawler · 3055
+Cruise 4 / Flank 6 · Tracked · AS 3/4/1, armour 6, structure 3
+Large Pulse Laser, Artemis IV LRM 10 and SRM 6, Streak SRM 2
+The PPC makes way for a large pulse laser and the missiles get Artemis IV. It hits harder at medium range and loses some reach. Cheaper than the original, and a fair trade.
+Manticore (LB-X): the battle armour killer
+Situational
+60 tons · BV 961 · PV 26 · Brawler · 3060
+Cruise 4 / Flank 6 · Tracked · AS 3/3/1, armour 6, structure 3
+LB 10-X AC, Streak SRM 6, Medium Pulse Laser
+NETC built it to support the fight against Clan battle armour, and the LB 10-X can also fire flak at aircraft. It hits less hard than the original at range. Take it if your opponent fields infantry or VTOLs.
+Manticore (RAC): the brawler
+Solid
+60 tons · BV 1241 · PV 28 · Brawler · 3069
+Cruise 4 / Flank 6 · Tracked · AS 4/4/0, armour 6, structure 3
+RAC/5, SRM 6, 2x ER Medium Laser
+A rotary autocannon makes it the hardest-hitting Manticore up close, 4/4 on the card, but it gives up all long-range damage.
+Manticore (XL): the modern Manticore
+Worth it
+60 tons · BV 1191 · PV 31 · Brawler · 3117
+Cruise 4 / Flank 6 · Tracked · AS 4/4/2, armour 6, structure 3
+ER PPC, Enhanced LRM 10, Streak SRM 6, Medium Laser, CASE
+An XL engine pays for an ER PPC, an enhanced LRM 10, Streaks and CASE. 4/4/2 on the card. The best Manticore in the record.
+On the table
+Crewing one. Use the range. Open up with the PPC and LRMs at long range, keep the hull facing the enemy, and only close when something is already damaged. Four hexes cruising is not fast, so move early and pick a spot with cover in front. The turret lets you fire while the hull points where it needs to go.
+Opposing one. Get to its side or rear. The front armour is thick for sixty tons, but the sides are thinner and a motive hit will slow or stop it. Close fast if you are a brawler: inside three hexes the PPC's minimum range makes it less dangerous, though the SRM 6 still bites.
+Against OpFor Command
+Our AI opponent fields vehicles too, and drives them by their Master Unit List role. The 10 Manticore variants split into 8 Brawlers, 1 Sniper, 1 Missile Boat. OpFor plays vehicles without heat and reminds you of motive damage on every order, so a Manticore in the opposing force behaves like a tank, not a slow 'Mech.
+All 10 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0. Movement is cruise and flank in Classic BattleTech hexes.
+Variant | Intro | BV | PV | Role | Move | S/M/L | Arm/Str | Specials | Verdict |
+Star League |
+Standard | 2575 | 993 | 28 | Brawler | 4/6 | 3/3/2 | 6/3 | IF1, SRCH, TUR(2/3/2, IF1) | Worth it |
+Early Succession War |
+EC | 2823 | 1147 | 28 | Brawler | 4/6 | 3/3/2 | 6/3 | IF1, SRCH, TUR(3/3/2, IF1) | Situational |
+Clan Invasion |
+(3055 Upgrade) | 3055 | 957 | 29 | Brawler | 4/6 | 3/4/1 | 6/3 | IF1, SRCH, TUR(3/3/1, IF1) | Solid |
+(LB-X) | 3060 | 961 | 26 | Brawler | 4/6 | 3/3/1 | 6/3 | FLK1/1/1, SRCH, TUR(2/2/1, FLK1/1/1) | Situational |
+Civil War |
+(C3M) | 3063 | 958 | 34 | Brawler | 4/6 | 2/3/2 | 6/3 | C3M, IF1, MHQ5, SRCH, TAG, TUR(2/2/2, IF1) | Situational |
+(C3S) | 3063 | 1008 | 31 | Brawler | 4/6 | 3/3/2 | 6/3 | C3S, IF1, MHQ1, SRCH, TUR(2/3/2, IF1) | Situational |
+Jihad |
+(RAC) | 3069 | 1241 | 28 | Brawler | 4/6 | 4/4/0 | 6/3 | SRCH, TUR(3/3/-) | Solid |
+(HPPC) | 3074 | 1149 | 30 | Sniper | 4/6 | 3/3/3 | 6/3 | AMS, IF0*, SRCH, TUR(3/3/3, AMS, IF0*) | Solid |
+"The Ballista" | 3076 | 1135 | 30 | Missile Boat | 5/8 | 1/2/2 | 6/3 | C3S, CASE, ES, IF1, MHQ1, SRCH, TUR(2/3/2, IF1) | Situational |
+Late Republic |
+(XL) | 3117 | 1191 | 31 | Brawler | 4/6 | 4/4/2 | 6/3 | CASE, IF1, SRCH, TUR(3/3/2, IF1) | Worth it |
+Other vehicles doing a similar job
+Bulldog Medium Tank
+60 tons · Inner Sphere · 8 variants · BV 556 to 999
+The same weight on a combustion engine. Cheaper, simpler, and far less dangerous.
+Rommel Tank
+65 tons · Inner Sphere · 5 variants · BV 933 to 1507
+The Lyran 65-tonner with an AC/20. Slower, harder hitting up close, no reach.
+Patton Tank
+65 tons · Inner Sphere · 5 variants · BV 961 to 1468
+Same hull as the Rommel with an AC/10. A better match for the Manticore's range.
+More vehicle guides: Demolisher , Schrek PPC Carrier , Bulldog , Pegasus .
+Take it to the table
+⚙ Build a force around it
+Switch on combat vehicles in the Lance Builder, track BV and tonnage live, and print the roster.
+⚔ Track it in a game
+The Game Tracker handles vehicle armour, structure and motive damage alongside your 'Mechs.
+Common questions
+What is the best Manticore variant?
+The original is excellent for any Succession Wars game. The 3055 Upgrade is a fair alternative in the Clan Invasion era, and the Republic-era XL is the best Manticore overall.
+Is the Manticore better than a medium 'Mech?
+On the Alpha Strike card the standard Manticore reads 3/3/2 with armour 6, which is better than most medium 'Mechs at a similar cost. It cannot jump, and a motive hit can stop it, which is where the 'Mech wins back ground.
+Who builds the Manticore?
+TechniCorp originally. After the Amaris Coup the design passed to many companies, including Defiance Industries, Bulldog Enterprises, Quikscell, Jalastar Aerospace, Majesty Metals and Manufacturing, and the New Earth Trading Company.
+Does the Manticore need ammunition for its PPC?
+No. The PPC and medium laser run off the fusion engine. Only the LRM 10 and SRM 6 use ammunition.
+Stats on this page are generated from our vehicle database, which follows the Master Unit List for Battle Value, Point Value, introduction dates and Alpha Strike values. Weapon loadouts and history are from the Technical Readouts as summarised on Sarna.net . If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

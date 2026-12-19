@@ -1,0 +1,169 @@
+SOURCE: https://nwa.org.au/el-presidente-wants-an-ogre/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/nwa/nwa_el_presidente_wants_an_ogre_20261219.html
+TITLE: El Presidente Wants an Ogre. - Nunawading Wargames Association
+
+Skip to content
+Home
+About Us
+Expand
+Committee
+Contact Us
+Where & When
+Expand
+Club Calendar
+Tournaments & Events
+Find a Game
+Membership
+Expand
+Member Benefits
+Join or Renew
+Member Hub
+Expand
+My Membership Card
+Share a Game Highlight
+Club Blog
+Shop
+Login
+Cart
+Toggle Menu
+Battletech | Uncategorised
+El Presidente Wants an Ogre.
+By NWAadmin
+30/01/2024 04/12/2026
+The NWA is made keen to have an Ogre and play in the NWA Alpha Strike Tournament . The Ogre maybe from an alternative universe but the Battletech universe does have a 175 Super Heavy Tank in the Şoarece. This force is built out of the Inner Sphere Striker force pack with a few 3D printed miniatures.
+Force Registry
+Using MUL I have created a 12 unit force with a PV of 399 which fulfils the force criteria as follows:
+Force
+Unit | Type | Role | Ammo | Base PV  | Skill | Final PV  | HMMf
+PV/5 |
+Blackjack BJ-2 | BattleMech | Sniper | AC Precision (2/2/-)
+Melee CASE | 30 | 3 | 36 | 8 |
+Catapult CPLT-C1 | BattleMech | Missile Boat | LRM Dead Fire (2/2/-)
+IF1 CASE | 32 | 3 | 38 | 8 |
+Jenner JR7-F | BattleMech  | Striker | Energy | 32 | 3 | 38 | 8 |
+Panther PNT-8Z | BattleMech  | Brawler | | 20 | 4 | 20 | 4 |
+Rifleman RFL-5D | BattleMech | Brawler | Energy | 32 | 2 | 44 | 9 |
+Wolfhound WLF-2 | BattleMech  | Striker | Energy | 28 | 3 | 38 | 7 |
+Demolisher Heavy Tank (MRM) | Combat Vehicle  | Juggernaut | | 38 | 4 | 38 | 8 |
+Demolisher Heavy Tank (MRM) | Combat Vehicle  | Juggernaut | | 38 | 4 | 38 | 8 |
+Şoarece Superheavy MBT  | Combat Vehicle  | Juggernaut | AC Precision (3/3/-) | 66 | 4 | 66 | 14 |
+Karnov UR Transport  | Combat Vehicle  | Scout | | 11 | 4 | 11 | 3 |
+Gray Death Strike Suit (Sqd5) | Infantry  | Ambusher | | 17 | 4 | 17 | 4 |
+Gray Death Strike Suit (Sqd5) | Infantry  | Ambusher | | 17 | 4 | 17 | 4 |
+| | | | | | 397 | 85 |
+Formations
+Formation | Formation Type | Notes |
+1 | Battle Lance | Blackjack
+Catapult
+Rifleman
+5 points of Lucky SPA |
+2 | Striker Lance | Jenner
+Panther- Speed Demon SPA
+Wolfhound – Speed Demon SPA |
+3 | Support Lance | Demolisher
+Demolisher
+Şoarece
+Karnov
+Strike Suit Squad
+Strike Suit Squad
+3 points of Lucky SPA |
+Special Pilot
+Unit | Pilot Skill | SPA 1 | SPA 2 |
+Rifleman RFL-5D | 2 | Sniper | Medium Range Master |
+| | (SPA Cost:3 ) | (SPA Cost:2 ) |
+Scenario Tactics
+El Presidente is very keen on armour infantry and minimal mechs and this posed a challenge in fielding a tournament legal and hopefully effective force. The two small battlemech lances and large combat vehicle / infantry lance will require some focus and finesse to work. I am sure that with his depth of experience and lucky dice will see him through.
+This force has plenty of size (26) with lots of units and decent speed. Concentrating the Blackjack, Catapult and Rifleman into a battle lance maximises the potential of the damage dealing mechs. The short striker lance has the good all round speed, damage and armour required by this formation. These two lances in combination bring the flexibility needed to adapt to the tactical situation on the battlefield. This leaves the large support lance which is really 2 sections. The first is the Karnov with the 2 strike suit units, which bring minimal damage potential but speed, range and an annoying few points of damage to remove so they can’t claim or contest objectives. The second is the Şoarece and two Demolishers, which provide the force with 16 damage at S and M ranges, a combined size 12 and enough armour to give survive most of the battle.
+The finesse required with this force is how to launch the scout suits into advantageous positions without losing the Karnov to a lucky shot. As a VTOL moves 22″ in level flight with a TMM of 4 with the +1 when airborne, but the strike suits are 6″ foot so the Karnov needs to land to deploy them cutting the move to 20″ (an alternative build which is not tournament legal is to take scout units with 8″ jump, that can deploy via ziplines, anywhere along the line of movement without the Karnov having to land, gaining a +3 target modifier on landing). So a one strike suit has the potential to deploy almost anywhere on the battlefield in turn 2 and the Karnov can still go back and pick up the other sprinting forwards at 9″ per turn. With 2/2/- damage and AM a rear attacking strike suit is still dangerous and get in quick for finding out who has a price on their head’s in Bounty Hunting or spotting for the Catapult. With 2 strike suits and the Karnov, you have a lot of spotting ability.
+Your tanks have no finesse at all, needing clear lines of movement and firing lanes to maximum their damage potential. The challenge to your opponent is whether to focus fire on them at all in favour of concentrating on the battlemechs. Or can you do enough damage to gain Heavy Metal Mayhem (HMM) points before the battlemech as in position to be a nuisance around objectives. Alternatively will the tanks force your opponent to hide and slow their advance to avoid 16 damage dice.
+2 Auto Cannons armed units with Precision Ammo is probably sufficient for high TMM threats and 5 out of your 6 mechs will shrug off the double 1 critical hits due to CASE and Energy weapons.
+Overall this is force might not be a contender for the top table, but anyone facing it will have to make some really good decisions or they will find that the “Ogre” might spoil their day!
+Post Tags:
+# Alpha Strike # Battletech # DBA
+Post navigation
+Previous
+Previous
+3 Box 400 PV Force
+Next
+Continue
+The Right Mech For The Job
+Similar Posts
+Battletech | Events
+Hotspots Melbourne 2026 Wrap-Up
+28/03/2026 28/03/2026
+We are done for our third year! This year we had eight tables and sixteen players in game on the day at any time. Lots…
+Read More Hotspots Melbourne 2026 Wrap-Up
+Continue
+Club Information
+NWA Despatches – April 2023
+02/05/2023 28/11/2024
+Medieval May May is themed this year: Ancients and Medieval May. We strongly encourage members to pull out their sword and spear armies that may…
+Read More NWA Despatches – April 2023
+Continue
+Club Information | Uncategorised
+January 2024 Despatches
+17/01/2024 04/12/2026
+Welcome to another fantastic year of games and events at NWA! We’ve had our first and well-attended meeting of 2024 at Blackburn, and the three-day…
+Read More January 2024 Despatches
+Continue
+Club Information
+NWA Despatches – August
+05/09/2023 05/09/2023
+August has passed us by, and our biggest collective effort as a club has been successfully completed. Games Day ’23 was a great day, and…
+Read More NWA Despatches – August
+Continue
+Uncategorised
+Bagging and Tagging (goods for the Bring and Buy)
+11/07/2026 02/08/2026
+One of the things that really helps us out on the Bring and Buy is a good clear method of tagging your items. The other…
+Read More Bagging and Tagging (goods for the Bring and Buy)
+Continue
+Club Information | Events | General Wargaming | Participation Games | Victorius
+The Victorius Guide To Hosting A Great Participation Game
+12/04/2025 04/12/2026
+Table of Contents Introduction Defining Your Goals as a Host Designing an Engaging Participation Game Setting Up an Attractive & Functional Table Running the Table:…
+Read More The Victorius Guide To Hosting A Great Participation Game
+Continue
+Nunawading Wargames Association
+Supporting and promoting tabletop wargaming in Melbourne’s east since 1977.
+Historical, fantasy and science-fiction gaming in a friendly, inclusive club.
+New players and visitors always welcome.
+Get Involved
+Club Calendar
+Tournaments & Events
+Find a Game
+Join or Renew
+Member Hub
+Club Information
+Contact Us
+Code of Conduct
+Club Constitution
+© 2026 Nunawading Wargames Association Inc. | Established 1977
+ABN 27 573 375 791 | Victorian Incorporation No. A0011203M
+Facebook
+Instagram
+Facebook Group
+Discord
+Home
+About Us Toggle child menu
+Expand
+Committee
+Contact Us
+Where & When Toggle child menu
+Expand
+Club Calendar
+Tournaments & Events
+Find a Game
+Membership Toggle child menu
+Expand
+Member Benefits
+Join or Renew
+Member Hub Toggle child menu
+Expand
+My Membership Card
+Share a Game Highlight
+Club Blog
+Shop
+Login
+Cart

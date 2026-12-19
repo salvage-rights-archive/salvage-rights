@@ -1,0 +1,112 @@
+SOURCE: https://battletechhq.com/scenario-generator/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_scenario_generator_20261219.html
+TITLE: BattleTech Scenario Generator: Missions and Maps | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Tools › Scenario Generator
+Scenario Generator
+One tap rolls the mission, the objectives, how to lay out the map sheets and where each side deploys.
+Play it with a friend, hand it to OpFor Command to play solo,
+or attach it to a mission in the Campaign Tracker .
+From your campaign
+Rules
+Classic BattleTech
+Alpha Strike
+Force size
+Skirmish: 1 or 2 a side
+Lance or Star: 4 or 5 a side
+Two lances: 8 to 10 a side
+Company: 12 or more a side
+Mission
+Any mission
+Terrain
+Mixed, at random
+Roll weather and light
+Roll a scenario
+Re-roll the map only
+Victory
+Objectives
+Deployment
+Bonus objectives
+Conditions
+Map
+Use any mapsheet that matches the description, or build
+it from terrain on a hex mat. The picture is a guide to where things go, not a copy of a
+published sheet. Hex numbers read sheet, then column and row, as on a printed mapsheet.
+Play it
+Play solo in OpFor Command
+Attach to campaign
+Copy link
+Print
+OpFor Command opens in a new tab with the objectives already set.
+Add the force it commands there, or bring one from the Lance Builder. The link reproduces this exact
+scenario, so you can send it to your opponent before game night.
+How it works
+Every scenario has four parts: a mission with a clear way to win, a map, a deployment and a turn
+limit. The generator picks a mission, sizes the map to the forces you said you are bringing, lays
+terrain across each sheet, then places the objectives and deployment zones so they make sense
+together. A raid puts its targets deep in the defender's half. A breakthrough gives the attacker
+the long way across. A hold mission puts the prize in the middle.
+Map size follows the usual table habit: one mapsheet for a duel, two side by side for a lance on
+each side, four for two lances and six for a company. A standard mapsheet is 15 hexes wide and 17
+tall. In Alpha Strike the deployment depths are also given in inches, at two inches to the hex.
+Playing it solo
+Play solo in OpFor Command sends the mission objectives across, with their hex
+numbers, so the enemy works the objective rather than just walking at you. Set up its force there
+as normal.
+From the Campaign Tracker , use Roll map and deployment on
+the current mission. The generator keeps the campaign's mission and target, rolls a battlefield for
+it, and Attach to campaign puts the map and deployment on that mission's briefing.
+Open the generator on its own with a campaign running and you can also swap the campaign's next
+mission for the one you just rolled.
+Scenario rules are suggestions
+Target strength, turn limits and bonus objectives are scenario rules written for this tool, not
+rules from a Catalyst book. They are there to give the game an ending. Change anything that does
+not suit your table. Weather and light are off by default; if you turn them on, use whatever
+environment rules you normally play with, or treat them as flavour.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

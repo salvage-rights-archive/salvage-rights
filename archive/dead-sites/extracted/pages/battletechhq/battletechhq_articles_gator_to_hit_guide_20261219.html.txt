@@ -1,0 +1,156 @@
+SOURCE: https://battletechhq.com/articles/gator-to-hit-guide/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_articles_gator_to_hit_guide_20261219.html
+TITLE: BattleTech GATOR: How to Calculate To-Hit Numbers | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+BattleTech GATOR: How to Calculate To-Hit Numbers
+By David White Updated 24 September 2026 First published 13 July 2026
+You will do this calculation more than anything else in BattleTech. Every weapon, every attack, every turn. Get it wrong and you either miss a shot you should have landed or take one you had no business taking. Get it right and the whole game speeds up.
+The good news is that it is not complicated once it clicks. There is a mnemonic for it, GATOR, and by your third or fourth game you will be running the numbers without thinking about it.
+What GATOR Stands For
+Every to-hit number in Classic BattleTech is built from five things. Add them together, and the result is the number you need to roll or beat on 2d6.
+G = Gunnery skill (your pilot's base number)
+A = Attacker movement (what your 'Mech did this turn)
+T = Target movement (how far the enemy moved)
+O = Other modifiers (terrain, heat, damage, all the rest)
+R = Range (which bracket the target sits in)
+That is it. Five numbers, added up. The order in the mnemonic is not the order you have to calculate in, it just makes it easy to remember so you do not forget one. Forgetting the range modifier is the classic new-player mistake.
+G: Gunnery Skill
+Your starting point. A standard pilot has Gunnery 4, and that is the baseline the game is balanced around. Green pilots run 5, veterans 3, and elite pilots 2 or better.
+Lower is better, and the difference is enormous. A Gunnery 3 pilot is not slightly better than a Gunnery 4 pilot. Because you are rolling 2d6, every single point shifts your odds dramatically. Look at the odds table further down and it becomes obvious why people pay so much Battle Value for good pilots.
+A: Attacker Movement
+What your own 'Mech did in the movement phase. Shooting while standing still is easy. Shooting while sprinting across broken ground is not.
+Stationary: +0
+Walked: +1
+Ran: +2
+Jumped: +3
+This is the modifier players most often eat without thinking. Running to a slightly better position and then taking a +2 on every shot is frequently a worse deal than standing still and firing clean. Jumping is worse again. Sometimes the position is worth it. Often it is not, and you should do the maths before you commit.
+T: Target Movement
+How far the enemy moved, counted in hexes. This is called the Target Movement Modifier, or TMM, and it is the reason light 'Mechs survive.
+0 to 2 hexes: +0
+3 to 4 hexes: +1
+5 to 6 hexes: +2
+7 to 9 hexes: +3
+10 to 17 hexes: +4
+18 to 24 hexes: +5
+25 or more hexes: +6
+On top of that, if the target jumped , add another +1 . And if the target is immobile , shut down, or the pilot is unconscious, you get -4 instead of any TMM at all. That is not a typo. Immobile targets are free hits, which is exactly why a shutdown 'Mech is in so much trouble.
+This is the single biggest reason a Locust is not a waste of tonnage. It cannot take a hit, but a Locust that has run 12 hexes is sitting at +4 before you have added anything else. Speed is armour.
+O: Other Modifiers
+This is the catch-all bucket, and it is where most of the arguments at the table happen. The common ones:
+Heat. Your own heat gives you a to-hit penalty. At heat 8 you take +1, at 13 you take +2, at 17 you take +3, and at 24 you take +4. Read our heat management guide for the full scale.
+Light woods: +1 per hex, including the target's own hex.
+Heavy woods: +2 per hex. These stack, so two hexes of heavy woods between you and the target is +4 and your shot is probably gone.
+Partial cover: +1, and any hit that would have landed on a leg misses instead.
+Minimum range: if you fire a weapon inside its minimum range, add 1 for every hex you are inside it, plus one. An LRM with a minimum range of 6 firing at a target 4 hexes away takes a +3. This is why brawling with an LRM boat is a bad idea.
+Damage: sensor hits, shoulder and arm actuator hits all add penalties.
+There are more, and the full list lives in the Core Rulebook, which replaced Total Warfare in 2026. But heat, woods and range are the ones you will actually hit in a normal game.
+R: Range
+Which bracket the target falls into for the weapon you are firing. Note that this is per weapon, not per 'Mech, which is the part that trips people up.
+Short range: +0
+Medium range: +2
+Long range: +4
+A medium laser at 6 hexes is at long range and eating a +4. A PPC at 6 hexes is at short range and taking nothing. Same target, same turn, completely different numbers. When you are working out a shot, you have to do it weapon by weapon.
+Worked Example
+Your Warhammer WHM-6R walked this turn. You are firing a PPC at an Atlas that ran 5 hexes, sitting 10 hexes away (medium range for a PPC), with one hex of light woods in the way. Your pilot is a standard Gunnery 4, and your 'Mech is running at heat 3.
+G unnery: 4
+A ttacker walked: +1
+T arget moved 5 hexes: +2
+O ther (light woods): +1 (heat 3 is below the threshold, so nothing there)
+R ange (medium): +2
+Total: 4 + 1 + 2 + 1 + 2 = 10 . You need a 10 or better on 2d6, which is a 17% shot. That is a bad shot. If you had stood still and skipped the walk, it would be a 9, which is 28%. Standing still nearly doubled your chances.
+2d6 Odds Table
+This is the table worth committing to memory, because it turns your to-hit number into an actual decision. The jump from 7 to 8 is where shots start feeling bad.
+2+: 100%
+3+: 97%
+4+: 92%
+5+: 83%
+6+: 72%
+7+: 58%
+8+: 42%
+9+: 28%
+10+: 17%
+11+: 8%
+12+: 3%
+13 or higher: impossible
+Anything needing 13 or more cannot be rolled on 2d6. If your maths gets you there, that shot is simply not happening and you should be firing something else, or moving somewhere better.
+The Tactical Point
+Once GATOR is second nature, it stops being arithmetic and starts being strategy. You begin to see the game differently.
+You will notice that standing still is underrated. That closing to short range often beats staying safe at long range, because +0 versus +4 is worth more than the extra armour you keep by hanging back. That chasing a fast light 'Mech with a slow assault is a losing proposition, because you are eating the movement penalty while it racks up TMM. That a shutdown 'Mech at -4 needs to be killed right now, before it stands back up.
+That is the real value of learning it. Not the sums, the decisions.
+Let the tool do the maths. Our free Game Tracker has a GATOR calculator built into every 'Mech card. Your attacker movement and heat penalty fill themselves in automatically, so you only set target movement and range, and it gives you the target number and your odds on 2d6 instantly. Open the tracker →
+Common Mistakes
+Forgetting range is per weapon. Your PPC and your medium laser are almost never in the same bracket. Work them out separately.
+Forgetting your own heat. It creeps up on you, and suddenly every shot is +2 worse and you have not noticed.
+Forgetting the target jumped. That extra +1 gets dropped constantly.
+Counting the target's hex twice in woods. The target's own hex counts once, along with each intervening hex.
+Taking bad shots anyway. If it is a 10+, ask whether holding fire and cooling off, or repositioning next turn, would be better. Often it would be.
+Where to Go Next
+GATOR and heat are the two systems that decide most BattleTech games. If you have got your head around this one, the other half of the puzzle is understanding what your heat curve lets you actually fire.
+Have a read of the heat management guide next, and if you are still working out how to put a force together in the first place, start with the lance building guide .
+📬 Stay in the Loop
+New guides, tool updates and BattleTech content. No spam.
+More in Gameplay & Strategy
+Lance Building Guide
+Alpha Strike vs Classic BattleTech
+Heat Management Explained
+All guides and articles →
+🔧 Free Tools
+Lance Builder & Force Planner
+Game Tracker (Classic & Alpha Strike)
+Paint Scheme Planner
+🔥 Popular Guides
+Beginner's Guide
+Heat Management
+Lance Building Guide
+Alpha Strike vs Classic
+⚡ Quick Links
+Sarna.net Wiki
+Official Store
+MegaMek Software
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

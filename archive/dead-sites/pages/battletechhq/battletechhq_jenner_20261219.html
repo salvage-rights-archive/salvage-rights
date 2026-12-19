@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Jenner variant ranked by a MechTech. The Combine&#x27;s four-laser raider, the armour it gave up for speed, and the named refits worth knowing.">
+    <meta name="keywords" content="Jenner BattleTech, best Jenner variant, JR7-D, JR7-F, JR7-K, Draconis Combine, Diplan Mechyards, Inner Sphere Striker Lance, BattleTech light mech">
+    <title>Jenner: Every Variant Ranked and How to Play It | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/jenner">
+    <meta property="og:title" content="Jenner: Every Variant Ranked and How to Play It">
+    <meta property="og:description" content="All 14 Jenner variants ranked, from the JR7-D to the JR7-N, and how to get four medium lasers onto a target and out again.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/jenner">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/jenner.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jenner: Every Variant Ranked and How to Play It">
+    <meta name="twitter:description" content="All 14 Jenner variants ranked, from the JR7-D to the JR7-N, and how to get four medium lasers onto a target and out again.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/jenner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/jenner#article","headline":"Jenner: Every Variant Ranked and How to Play It","description":"Every Jenner variant ranked by a MechTech. The Combine's four-laser raider, the armour it gave up for speed, and the named refits worth knowing.","image":"https://battletechhq.com/assets/images/og/jenner.jpg","url":"https://battletechhq.com/jenner","mainEntityOfPage":"https://battletechhq.com/jenner","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","breadcrumb":{"@id":"https://battletechhq.com/jenner#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/jenner#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Jenner","item":"https://battletechhq.com/jenner"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Jenner</p>
+
+        <div class="mech-hero">
+            <h1>Jenner</h1>
+            <p class="sub">35 tons &middot; Inner Sphere &middot; 14 variants &middot; 2779 to 3120</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/jenner-schematic.webp" type="image/webp">
+                    <img src="assets/images/jenner-schematic.png"
+                         alt="Illustration of a Jenner BattleMech, the bird-like light chassis with laser mounts on both sides of its torso"
+                         width="309" height="418" loading="eager" decoding="async">
+                </picture>
+                <figcaption>Thirty-five tons, four medium lasers, and armour you could cut with a tin opener.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>Four medium lasers on a thirty-five ton machine that runs eleven and jumps five.</p>
+                <p>That is the Jenner, and that is why people are scared of it. The Draconis Combine built it as a raider: get in fast, put four lasers and an SRM 4 into something, and jump out before the enemy can answer. For a 35-ton machine, that is a lot of firepower.</p>
+                <p><strong>The catch is the armour.</strong> The JR7-D carries about four tons of it. That is very little for its weight, and anyone who has piloted one knows the feeling of watching a single autocannon hit take off half a leg. The design also runs hot. Four lasers on ten single heat sinks is a lot of heat if you fire them all and jump.</p>
+                <p>Diplan 'Mechyards introduced it for the Combine in the 2780s, and it became the standard light machine of the Draconis Combine Mustered Soldiery when the First Succession War broke out. Its reputation was badly damaged by the Kentares Massacre, and its production history is rough: a mineral shortage stopped the line in 2815, it restarted in 2823 and reached 1,350 machines a year by 2830, and the last factory was destroyed in 2848.</p>
+                <p>For two hundred years after that, every Jenner in the Combine was an old one. Luthien Armor Works only got production going again in 3046, just in time for the Clans.</p>
+                <p><strong>What it is.</strong> Thirty-five tons, walking seven and running eleven on a 245-rated fusion engine, with five jump jets on most variants. 14 configurations on record, the earliest from 2779, the newest from 3120.</p>
+            </div>
+            </div>
+        </div>
+
+        
+
+        <aside class="rules-update" aria-label="Rules update">
+            <p><strong>2026 Core Rulebook:</strong> C3 networks are no longer switched off by ECM, which helps the JR7-C, C2, C3 and C4 stay linked. The Angel ECM on the JR10-X now only affects hostile units inside its radius. <a href="/articles/core-rulebook-changes">What changed in the new rules &rarr;</a></p>
+        </aside>
+
+        <div class="mech-body">
+
+                        <h2>Why it earns its tonnage</h2>
+            <p>Thirty-five tons, walk seven, run eleven, jump five. That is fast enough to reach any target on the map and get away from most of what is chasing you. On top of that the Jenner carries four medium lasers, the same as many fifty-ton machines.</p>
+            <p>On the Alpha Strike card the JR7-D is 2/2/0, and its armour is 2. That pair of numbers is the Jenner. It hits as hard as a medium at short range and dies like a light.</p>
+            <p><strong>What never changed.</strong> All 14 variants keep the 245 engine's walk seven, and 12 of the 14 jump. The Combine never wanted it to be anything except fast.</p>
+
+                        <h2>Two hundred years of old machines</h2>
+            <p>The Jenner was the Combine's workhorse light from the start of the First Succession War. After the last factory fell in 2848, the DCMS kept its surviving Jenners running for two centuries, many of them still in service during the War of 3039.</p>
+            <p>When Luthien Armor Works reopened the line in 3046, the new Jenners started to change. The JR7-K added CASE. The C-series added C3, which suited the Combine's networked lances. The JR10-X tried stealth armour, and the Republic-era JR7-N finally gave it the firepower and sensors a modern raider needs.</p>
+
+                        <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Jenner configurations</strong>, almost always within the same era. Armour and structure genuinely differ between these builds, so the Trap test has something to measure. On this chassis it finds nothing: every Jenner gives you something the others do not.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 0 of the 14 Jenner variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+
+                        <h2>The variants worth arguing about</h2>
+            <p>All 14 are in the table further down. These are the ones that change how you think about the chassis.</p>
+
+            <div class="vcard">
+  <div class="vcard-head">
+    <h3>JR7-D: the classic raider</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">35 tons &middot; BV 875 &middot; PV 26 &middot; Striker &middot; 2785<br>
+  Walk 7 / Run 11 / Jump 5 &middot; 10 Single &middot; 245 Fusion Engine<br>
+  4x Medium Laser, 1x SRM 4</p>
+  <p>The classic: four medium lasers, an SRM 4 and five jump jets. Cheap, fast and very fragile. If you own one Jenner, this is probably it.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>JR7-F: the one with armour</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">35 tons &middot; BV 1011 &middot; PV 32 &middot; Striker &middot; 2784<br>
+  Walk 7 / Run 11 / Jump 5 &middot; 10 Single &middot; 245 Fusion Engine<br>
+  4x Medium Laser</p>
+  <p>The missiles come out and armour goes in: four medium lasers and double the JR7-D&#x27;s armour on the card. Costs more, and survives long enough to use the lasers. My pick of the early Jenners.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>JR7-K: the classic with CASE</h3>
+    <span class="tier tier-solid">Solid</span>
+  </div>
+  <p class="vstats">35 tons &middot; BV 889 &middot; PV 26 &middot; Striker &middot; 3047<br>
+  Walk 7 / Run 11 / Jump 5 &middot; 10 Single &middot; 245 Fusion Engine<br>
+  4x Medium Laser, 1x SRM 4</p>
+  <p>The JR7-D&#x27;s loadout with CASE protecting the missile ammunition. The sensible way to build the classic once CASE is available.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>JR10-X: seven ever built</h3>
+    <span class="tier tier-situational">Situational</span>
+  </div>
+  <p class="vstats">35 tons &middot; BV 1269 &middot; PV 35 &middot; Striker &middot; 3072<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 10 IS Double &middot; 245 XL Engine<br>
+  6x Medium Laser</p>
+  <p>Six medium lasers, Angel ECM and null-signature stealth on an XL engine. Only seven were built. Hard to see, impossible to hit hard, and easy to destroy with structure 1.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>JR7-N: the modern Jenner</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">35 tons &middot; BV 1233 &middot; PV 38 &middot; Striker &middot; 3120<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 11 IS Double &middot; 245 XL Engine<br>
+  4x ER Medium Laser, 1x SRM 4</p>
+  <p>Four ER medium lasers, an SRM 4, an active probe and seven jump jets. Three and three on the card, the most of any Jenner. The best Jenner in the record.</p>
+</div>
+
+                        <h2>On the table</h2>
+            <p><strong>Piloting one.</strong> Hit and leave. Jump in behind something, fire the lasers into its back, and get out of sight. Never stand where two enemies can shoot you. Watch your heat: four medium lasers and a jump will push ten single heat sinks hard. Fire three and jump, or fire four and stay put, but think before you do both.</p>
+            <p><strong>Opposing one.</strong> Anything that hits it will hurt it. Keep your heavy machines close together so a Jenner cannot find a lonely back to shoot, and keep a weapon ready for when it lands. At 702 to 1269 Battle Value, they come cheap and in numbers, so expect more than one.</p>
+
+                        <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Jenner splits three ways.</p>
+            <ul>
+                <li>8 of the 14 are Strikers, including the <strong>JR7-D</strong>. They will close on anything already damaged, and fast.</li>
+                <li>The <strong>JR7-A</strong>, <strong>Grace</strong> and <strong>Grace II</strong> are Scouts. They hang back, spot and avoid a fair fight.</li>
+                <li>The <strong>Samuli</strong>, <strong>JR7-C2</strong> and <strong>JR7-C4</strong> are Missile Boats and keep their distance.</li>
+            </ul>
+            <p>A pair of Striker Jenners is a good test of whether you have learned to protect your damaged units.</p>
+
+                        <h2>All 14 variants</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.</p>
+            <p>Want to see the Jenner JR7-D, JR7-F and JR7-N side by side? <a href="/compare?m=jenner-jr7-d,jenner-jr7-f,jenner-jr7-n" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other variant.</p>
+
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Star League</th></tr>
+<tr><td class="vname">JR7-A</td><td>2779</td><td>712</td><td>20</td><td>Scout</td><td class="wpn">1x Large Laser</td><td class="num">1/1/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Succession War</th></tr>
+<tr><td class="vname">JR7-F</td><td>2784</td><td>1011</td><td>32</td><td>Striker</td><td class="wpn">4x Medium Laser</td><td class="num">2/2/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">JR7-D</td><td>2785</td><td>875</td><td>26</td><td>Striker</td><td class="wpn">4x Medium Laser, 1x SRM 4</td><td class="num">2/2/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Succession War - Renaissance</th></tr>
+<tr><td class="vname">JR7-F (Smith)</td><td>3030</td><td>1070</td><td>33</td><td>Striker</td><td class="wpn">6x Medium Laser</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">JR7-K (Grace)</td><td>3039</td><td>702</td><td>25</td><td>Scout</td><td class="wpn">2x Medium Laser, 1x Narc</td><td class="num">1/1/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">JR7-K</td><td>3047</td><td>889</td><td>26</td><td>Striker</td><td class="wpn">4x Medium Laser, 1x SRM 4</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">JR7-C</td><td>3050</td><td>832</td><td>28</td><td>Striker</td><td class="wpn">3x Medium Laser, 1x SRM 4</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">JR7-K (Samuli)</td><td>3060</td><td>1001</td><td>26</td><td>Missile Boat</td><td class="wpn">4x Medium Laser, 1x LRM 15</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Civil War</th></tr>
+<tr><td class="vname">JR7-K (Grace II)</td><td>3067</td><td>787</td><td>24</td><td>Scout</td><td class="wpn">2x Light PPC, 1x Narc</td><td class="num">1/1/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">JR7-C3</td><td>3068</td><td>1069</td><td>31</td><td>Striker</td><td class="wpn">4x ER Medium Laser</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">JR7-C2</td><td>3071</td><td>769</td><td>35</td><td>Missile Boat</td><td class="wpn">3x MML 5</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">JR10-X</td><td>3072</td><td>1269</td><td>35</td><td>Striker</td><td class="wpn">6x Medium Laser</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">JR7-C4</td><td>3077</td><td>703</td><td>32</td><td>Missile Boat</td><td class="wpn">2x MML 5</td><td class="num">2/1/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Republic</th></tr>
+<tr><td class="vname">JR7-N</td><td>3120</td><td>1233</td><td>38</td><td>Striker</td><td class="wpn">4x ER Medium Laser, 1x SRM 4</td><td class="num">3/3/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Where and when you can field it</h2>
+            <p>Availability for the JR7-D by era, straight off the Master Unit List.</p>
+
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Early Succession War (2781 - 2900)</td><td>Draconis Combine, Federated Suns, Mercenary, Outworlds Alliance</td></tr>
+<tr><td class="vname">Late Succession War - LosTech (2901 - 3019)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Late Succession War - Renaissance (3020 - 3049)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Clan Nova Cat, Draconis Combine, Escorpión Imperio, Federated Suns, Lyran Commonwealth, Mercenary, Periphery General</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Clan Nova Cat, Escorpión Imperio, Mercenary, Periphery General</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Other light machines doing a similar job</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Commando</h3>
+  <p class="vstats">25 tons &middot; Inner Sphere &middot; 24 variants &middot; BV 458 to 1105</p>
+  <p>Ten tons lighter, slower and no jump jets, but the same idea: a light that hits harder than it should.</p>
+</div>
+<div class="fam">
+  <h3>Locust</h3>
+  <p class="vstats">20 tons &middot; Inner Sphere &middot; 24 variants &middot; BV 424 to 956</p>
+  <p>The other cheap light everybody owns. Faster on the ground, and nowhere near as dangerous.</p>
+</div>
+<div class="fam">
+  <h3>Panther</h3>
+  <p class="vstats">35 tons &middot; Inner Sphere &middot; 17 variants &middot; BV 726 to 1291</p>
+  <p>Its partner in the Striker Lance ForcePack. Same weight, slower, built around a PPC, and much better armoured.</p>
+</div>
+</div>
+
+                        <h2>Take it to the table</h2>
+
+
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Jenner in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+                        <h2>Common questions</h2>
+
+
+            <div class="faq">
+                <h3>What is the best Jenner variant?</h3>
+                <p>For Succession Wars games, the JR7-D is the classic and the JR7-F trades its missiles for more armour, which is usually the better deal. In the Clan Invasion era the JR7-K adds CASE for the same loadout. The JR7-N is the best modern Jenner by a distance.</p>
+
+                <h3>Is the Jenner in a starter box?</h3>
+                <p>No, but it is in the Inner Sphere Striker Lance ForcePack with the Blackjack, Panther and Wolfhound, which is where most players get theirs.</p>
+
+                <h3>Why does the Jenner have so little armour?</h3>
+                <p>The JR7-D carries only about four tons of armour. The Draconis Combine wanted a fast raider that could hit hard with four medium lasers and an SRM 4, and they paid for the speed, jump jets and guns with protection. Several later variants, the JR7-F included, put some of it back.</p>
+
+                <h3>Who builds the Jenner?</h3>
+                <p>Diplan 'Mechyards and Luthien Armor Works, both for the Draconis Combine. Production stopped when the last factory was destroyed in 2848, and Luthien only got it going again in 3046.</p>
+
+                <h3>What is the JR10-X?</h3>
+                <p>An experimental Jenner built on New Samarkand in 3072. It dropped the missiles for six medium lasers and added an Angel ECM suite and null-signature stealth. Only seven were built.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Jenner variant?",
+      "acceptedAnswer": {"@type": "Answer", "text": "For Succession Wars games, the JR7-D is the classic and the JR7-F trades its missiles for more armour, which is usually the better deal. In the Clan Invasion era the JR7-K adds CASE for the same loadout. The JR7-N is the best modern Jenner by a distance."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Jenner in a starter box?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No, but it is in the Inner Sphere Striker Lance ForcePack with the Blackjack, Panther and Wolfhound, which is where most players get theirs."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the Jenner have so little armour?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The JR7-D carries only about four tons of armour. The Draconis Combine wanted a fast raider that could hit hard with four medium lasers and an SRM 4, and they paid for the speed, jump jets and guns with protection. Several later variants, the JR7-F included, put some of it back."}
+    },
+    {
+      "@type": "Question",
+      "name": "Who builds the Jenner?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Diplan 'Mechyards and Luthien Armor Works, both for the Draconis Combine. Production stopped when the last factory was destroyed in 2848, and Luthien only got it going again in 3046."}
+    },
+    {
+      "@type": "Question",
+      "name": "What is the JR10-X?",
+      "acceptedAnswer": {"@type": "Answer", "text": "An experimental Jenner built on New Samarkand in 3072. It dropped the missiles for six medium lasers and added an Angel ECM suite and null-signature stealth. Only seven were built."}
+    }
+  ]
+}
+</script>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'jenner';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Grendel (Mongrel) configuration ranked. The fast jumping Clan Invasion box medium, why the Prime is a Trap, and how to fight one.">
+    <meta name="keywords" content="Grendel BattleTech, Mongrel BattleTech, best Grendel configuration, Grendel Prime, Clan Diamond Shark, OmniMech, Clan Invasion box, BattleTech medium mech">
+    <title>Grendel (Mongrel): Every Configuration Ranked | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/grendel">
+    <meta property="og:title" content="Grendel (Mongrel): Every Configuration Ranked">
+    <meta property="og:description" content="All 13 Grendel configurations ranked, from the Tukayyid Prime to the T, and how to use a medium that runs eleven and jumps seven.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/grendel">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/grendel.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Grendel (Mongrel): Every Configuration Ranked">
+    <meta name="twitter:description" content="All 13 Grendel configurations ranked, from the Tukayyid Prime to the T, and how to use a medium that runs eleven and jumps seven.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/grendel.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/grendel#article","headline":"Grendel (Mongrel): Every Configuration Ranked","description":"Every Grendel (Mongrel) configuration ranked. The fast jumping Clan Invasion box medium, why the Prime is a Trap, and how to fight one.","image":"https://battletechhq.com/assets/images/og/grendel.jpg","url":"https://battletechhq.com/grendel","mainEntityOfPage":"https://battletechhq.com/grendel","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","breadcrumb":{"@id":"https://battletechhq.com/grendel#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/grendel#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Grendel","item":"https://battletechhq.com/grendel"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Grendel</p>
+
+        <div class="mech-hero">
+            <h1>Grendel</h1>
+            <p class="sub">45 tons &middot; Clan OmniMech &middot; 13 configurations &middot; 3052 to 3142</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/grendel-schematic.webp" type="image/webp">
+                    <img src="assets/images/grendel-schematic.png"
+                         alt="Illustration of a Grendel (Mongrel) OmniMech crashing through a wall, the missile launcher on its shoulder and weapons in both arms"
+                         width="395" height="409" loading="eager" decoding="async">
+                </picture>
+                <figcaption>Forty-five tons, running at eleven, jumping seven, and very rarely in the workshop.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>My caste likes this machine.</p>
+                <p>Not for its firepower, which is good, or its speed, which is very good. We like it because it rarely needs us. The Grendel can go a long time between maintenance cycles, and a machine that stays in the field without a technician beside it is worth more to a Clan than its numbers show.</p>
+                <p>Clan Diamond Shark built it. At Tukayyid in 3052, the Inner Sphere saw it leading light Stars into battle, and gave it the name Mongrel. Production began in 3053.</p>
+                <p><strong>Then the Sharks did something only the Sharks would do.</strong> Rather than defend the design in Trial after Trial, they sold production runs and licensed it to other Clans. The Grendel spread through the Clans by trade, the Hell's Horses kept using it after the Wars of Reaving, and in the Dark Age it is still being built in the Khanates of Clan Sea Fox.</p>
+                <p><strong>What it is.</strong> Forty-five tons. Walk seven, run eleven, jump seven, on a 315 extralight engine with endo steel and ferro-fibrous armour. Every one of the 13 configurations below shares that frame, those legs and that armour. What changes is in the pods.</p>
+            </div>
+            </div>
+        </div>
+
+        <p class="voice-note"><strong>A note on this one.</strong> Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.</p>
+
+        <aside class="rules-update" aria-label="Rules update">
+            <p><strong>2026 Core Rulebook:</strong> Ultra autocannons no longer jam, so the B can double-tap its Ultra AC/5 every turn. Anti-missile systems can now fire twice a turn, which helps the C, and the M's rotary AC/2 now unjams in the Movement Phase without losing the turn. <a href="/articles/core-rulebook-changes">What changed in the new rules &rarr;</a></p>
+        </aside>
+
+        <div class="mech-body">
+
+                        <h2>Why it earns its tonnage</h2>
+            <p>Forty-five tons. Walk seven, run eleven, jump seven. That is the movement of a Jenner on a machine ten tons heavier, carrying the firepower of a Clan medium. Their mediums of the period walk five and jump five, when they jump at all.</p>
+            <p>On the Alpha Strike card the Prime is 4/4/1. The armour is 5 and the structure 2, which is light for a medium, so the Grendel survives by not being hit. With seven jump jets, that is usually possible.</p>
+            <p><strong>Understand the pods and you understand the machine.</strong> The frame, the engine, the armour and the jump jets are fixed. Everything that fires is pod-mounted. Every Grendel on this page moves at seven, jumps at seven and carries five points of armour.</p>
+
+                        <h2>Sold, not defended</h2>
+            <p>Most Clans guard their designs. The Diamond Sharks treat theirs as goods. After Tukayyid, instead of fighting Trials of Possession over the Grendel, they sold production runs and licences, and the machine spread to Clans that never designed anything like it.</p>
+            <p>The configurations show it. The A is a missile boat, the E carries ATMs, the G is a dedicated scout with a Watchdog suite, and the J is a Streak boat. The frame is so fast and so reliable that each Clan found its own use for it.</p>
+
+                        <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Grendel configurations</strong>. They share the same armour, structure and movement, so the Trap test compares firepower and Battle Value alone, and here it finds three.</p>
+            <p>One of them is the Prime, the configuration in the Clan Invasion box. The E, from 3061, matches or beats it everywhere on the card for nearly 500 less Battle Value. Field the Prime anyway if that is the model you own. The rating only tells you it is not the most efficient Grendel of its era.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 3 of the 13 Grendel variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+
+                        <h2>The configurations worth arguing about</h2>
+            <p>All 13 are in the table further down. These are the ones that change what you are actually facing.</p>
+
+            <div class="vcard">
+  <div class="vcard-head">
+    <h3>Prime: the one in the box</h3>
+    <span class="tier tier-trap">Trap</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 2290 &middot; PV 46 &middot; Striker &middot; 3052<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 12 Clan Double &middot; 315 XL (Clan) Engine<br>
+  3x ER Medium Laser, 1x ER Large Laser, 1x ER Small Laser, 1x Streak SRM 6</p>
+  <p>An ER large laser, three ER mediums, an ER small and a Streak SRM 6. Four and four on the card. The configuration in the Clan Invasion box. Beaten outright by the E, which costs 484 less BV and gives up nothing it carries.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>E: the best value</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1806 &middot; PV 46 &middot; Striker &middot; 3061<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 10 Clan Double &middot; 315 XL (Clan) Engine<br>
+  1x Medium Pulse Laser, 1x ER Small Laser, 2x ATM 6</p>
+  <p>Two ATM 6s, a medium pulse laser and an ER small. Five damage at short range and four at medium, for under 1810 Battle Value. The best value Grendel.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>A: the missile boat</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 2031 &middot; PV 48 &middot; Missile Boat &middot; 3053<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 10 Clan Double &middot; 315 XL (Clan) Engine<br>
+  1x Medium Pulse Laser, 1x ER Small Laser, 2x LRM 15</p>
+  <p>Two LRM 15s, a medium pulse laser and an ER small. Four, four and two, with strong indirect fire. The best long-range Grendel.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>G: the scout</h3>
+    <span class="tier tier-situational">Situational</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 2209 &middot; PV 47 &middot; Scout &middot; 3090<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 10 Clan Double &middot; 315 XL (Clan) Engine<br>
+  5x Micro Pulse Laser, 4x Medium Pulse Laser</p>
+  <p>Five micro pulse lasers, four medium pulses, ECM, a light probe and a Watchdog suite. A Scout built to find things and fight anything that comes close.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>J: the Streak boat</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1811 &middot; PV 46 &middot; Striker &middot; 3140<br>
+  Walk 7 / Run 11 / Jump 7 &middot; 10 Clan Double &middot; 315 XL (Clan) Engine<br>
+  2x Improved Heavy Small Laser, 3x Streak SRM 6, 1x ER Small Pulse Laser</p>
+  <p>Three Streak SRM 6s, two improved heavy small lasers and an ER small pulse. Five damage at short range. The strongest modern Grendel up close.</p>
+</div>
+
+                        <h2>On the table</h2>
+            <p><strong>Fielding one.</strong> Move every turn, and jump whenever you can. Seven jump jets mean you can reach almost any position on the map, fire, and leave. Never stand still in the open: five points of armour and an extralight engine will not survive a focused volley. Use the speed to reach the flank or the rear of a slow enemy, then move again.</p>
+            <p><strong>Opposing one.</strong> If you are reading this from the Inner Sphere: do not chase it. You will not catch it. Keep your force together, keep weapons ready for the turn it lands, and make every shot count. At 1465 to 2290 Battle Value it is not cheap, and once it is damaged it is easy to destroy.</p>
+
+                        <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Grendel is aggressive. 11 of the 13 configurations are tagged Striker.</p>
+            <ul>
+                <li>All 13 jump seven, so the engine will use terrain and elevation with every Grendel it fields.</li>
+                <li>The Strikers will close on anything already damaged, and they get there very fast.</li>
+                <li>The <strong>A</strong> is a Missile Boat and stays back. The <strong>G</strong> is a Scout and avoids a fair fight.</li>
+            </ul>
+            <p>Two Striker Grendels arriving behind your line in one turn is a good lesson in keeping a reserve.</p>
+
+                        <h2>All 13 configurations</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.</p>
+            <p>Want to see the Grendel Prime, E and A side by side? <a href="/compare?m=grendel-prime,grendel-e,grendel-a" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other configuration.</p>
+
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">Prime</td><td>3052</td><td>2290</td><td>46</td><td>Striker</td><td class="wpn">3x ER Medium Laser, 1x ER Large Laser, 1x ER Small Laser, 1x Streak SRM 6</td><td class="num">4/4/1</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by E</span></td></tr>
+<tr><td class="vname">A</td><td>3053</td><td>2031</td><td>48</td><td>Missile Boat</td><td class="wpn">1x Medium Pulse Laser, 1x ER Small Laser, 2x LRM 15</td><td class="num">4/4/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">B</td><td>3053</td><td>1903</td><td>45</td><td>Striker</td><td class="wpn">2x Medium Pulse Laser, 1x Ultra AC/5, 1x ER Medium Laser, 1x ER Small Laser</td><td class="num">4/4/1</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by E</span></td></tr>
+<tr><td class="vname">C</td><td>3053</td><td>1465</td><td>36</td><td>Striker</td><td class="wpn">1x ER Medium Laser, 1x LB 10-X AC, 1x Anti-Missile System</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">D</td><td>3053</td><td>2212</td><td>43</td><td>Striker</td><td class="wpn">1x ER Medium Laser, 1x Medium Pulse Laser, 1x Small Pulse Laser, 1x SRM 6, 1x ER PPC</td><td class="num">3/3/2</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by A</span></td></tr>
+<tr><td class="vname">E</td><td>3061</td><td>1806</td><td>46</td><td>Striker</td><td class="wpn">1x Medium Pulse Laser, 1x ER Small Laser, 2x ATM 6</td><td class="num">5/4/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Civil War</th></tr>
+<tr><td class="vname">H</td><td>3064</td><td>1965</td><td>45</td><td>Striker</td><td class="wpn">2x ER Medium Laser, 1x Heavy Large Laser, 1x Streak SRM 4, 1x ER Small Laser</td><td class="num">4/4/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">F</td><td>3069</td><td>1997</td><td>34</td><td>Striker</td><td class="wpn">2x Plasma Cannon, 1x ATM 6</td><td class="num">2/1/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Republic</th></tr>
+<tr><td class="vname">M</td><td>3086</td><td>1744</td><td>36</td><td>Striker</td><td class="wpn">1x Rotary AC/2, 1x ER Large Laser</td><td class="num">2/2/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">G</td><td>3090</td><td>2209</td><td>47</td><td>Scout</td><td class="wpn">5x Micro Pulse Laser, 4x Medium Pulse Laser</td><td class="num">4/3/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Dark Age</th></tr>
+<tr><td class="vname">I</td><td>3140</td><td>1675</td><td>39</td><td>Striker</td><td class="wpn">1x ProtoMech AC/4, 1x ER Medium Laser, 1x Plasma Rifle</td><td class="num">3/3/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">J</td><td>3140</td><td>1811</td><td>46</td><td>Striker</td><td class="wpn">2x Improved Heavy Small Laser, 3x Streak SRM 6, 1x ER Small Pulse Laser</td><td class="num">5/4/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">T</td><td>3142</td><td>1936</td><td>44</td><td>Striker</td><td class="wpn">2x Improved Heavy Medium Laser, 1x Large Pulse Laser, 1x Improved Heavy Small Laser, 1x SRM 6, 1x ER Small Laser</td><td class="num">4/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Where and when you can field it</h2>
+            <p>Availability for the Prime by era, straight off the Master Unit List.</p>
+
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>Clan Burrock, Clan Cloud Cobra, Clan Diamond Shark, Clan Fire Mandrill, Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Smoke Jaguar, Clan Snow Raven, Clan Star Adder, Clan Steel Viper</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>Clan Cloud Cobra, Clan Coyote, Clan Diamond Shark, Clan Fire Mandrill, Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Snow Raven, Clan Star Adder, Clan Steel Viper</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Clan Burrock, Clan Cloud Cobra, Clan Coyote, Clan Diamond Shark, Clan Fire Mandrill, Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Snow Raven, Clan Star Adder, Clan Steel Viper, Clan Stone Lion</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Clan Diamond Shark, Clan Hell&#x27;s Horses, Clan Jade Falcon, Kell Hounds, Mercenary, Raven Alliance, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Sea Fox, Kell Hounds, Mercenary, Raven Alliance, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Dark Age (3131 - 3150)</td><td>Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Sea Fox, Kell Hounds, Mercenary, Raven Alliance, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">ilClan (3151 - 9999)</td><td>Alyina Mercantile League, Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Protectorate, Clan Sea Fox, Rasalhague Dominion, Raven Alliance, Scorpion Empire, Star League (Clan Smoke Jaguar), Wolf&#x27;s Dragoons</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Related machines</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Puma</h3>
+  <p class="vstats">35 tons &middot; Clan &middot; 14 variants &middot; BV 1222 to 2182</p>
+  <p>The Adder. Its partner in the Clan Invasion box. Ten tons lighter, slower, and it does not jump.</p>
+</div>
+<div class="fam">
+  <h3>Black Hawk</h3>
+  <p class="vstats">50 tons &middot; Clan &middot; 18 variants &middot; BV 1413 to 2761</p>
+  <p>The Nova. Five tons heavier, slower, and carries far more lasers.</p>
+</div>
+<div class="fam">
+  <h3>Mongrel</h3>
+  <p class="vstats">50 tons &middot; Inner Sphere &middot; 2 variants &middot; BV 1860 to 1949</p>
+  <p>A later standard BattleMech that shares the Inner Sphere name. A different machine, fifty tons, built in the Republic era.</p>
+</div>
+</div>
+
+                        <h2>Take it to the table</h2>
+
+
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Grendel in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+                        <h2>Common questions</h2>
+
+
+            <div class="faq">
+                <h3>What is the best Grendel configuration?</h3>
+                <p>The E. Two ATM 6s, a medium pulse laser and an ER small give five damage at short range, and it beats both the Prime and the B on the numbers for less Battle Value. The A is the best long-range Grendel, and the J is the strongest modern one.</p>
+
+                <h3>Why is the Grendel Prime rated a Trap?</h3>
+                <p>Only on the numbers. The E, which appeared in 3061, matches or beats the Prime on every Alpha Strike value and costs nearly 500 less Battle Value. The Prime is the configuration in the Clan Invasion box and it is still a good machine, but it is not the most efficient Grendel of its era.</p>
+
+                <h3>Why is the Grendel called the Mongrel?</h3>
+                <p>Mongrel is the code name the Inner Sphere gave it after facing it at Tukayyid. Grendel is the Clan name, and it is the name on the Clan Invasion box miniature.</p>
+
+                <h3>Who built the Grendel?</h3>
+                <p>Clan Diamond Shark. After Tukayyid the Sharks sold production runs and licensed the design to other Clans, which is how it spread. In the Dark Age most production is in the Khanates of Clan Sea Fox, the Diamond Sharks' later name.</p>
+
+                <h3>How fast is the Grendel?</h3>
+                <p>Walk seven, run eleven, jump seven. That is light-mech speed on a forty-five ton machine, and every configuration keeps it.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Grendel configuration?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The E. Two ATM 6s, a medium pulse laser and an ER small give five damage at short range, and it beats both the Prime and the B on the numbers for less Battle Value. The A is the best long-range Grendel, and the J is the strongest modern one."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the Grendel Prime rated a Trap?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Only on the numbers. The E, which appeared in 3061, matches or beats the Prime on every Alpha Strike value and costs nearly 500 less Battle Value. The Prime is the configuration in the Clan Invasion box and it is still a good machine, but it is not the most efficient Grendel of its era."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the Grendel called the Mongrel?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Mongrel is the code name the Inner Sphere gave it after facing it at Tukayyid. Grendel is the Clan name, and it is the name on the Clan Invasion box miniature."}
+    },
+    {
+      "@type": "Question",
+      "name": "Who built the Grendel?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Clan Diamond Shark. After Tukayyid the Sharks sold production runs and licensed the design to other Clans, which is how it spread. In the Dark Age most production is in the Khanates of Clan Sea Fox, the Diamond Sharks' later name."}
+    },
+    {
+      "@type": "Question",
+      "name": "How fast is the Grendel?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Walk seven, run eleven, jump seven. That is light-mech speed on a forty-five ton machine, and every configuration keeps it."}
+    }
+  ]
+}
+</script>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'grendel';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+</body>
+</html>

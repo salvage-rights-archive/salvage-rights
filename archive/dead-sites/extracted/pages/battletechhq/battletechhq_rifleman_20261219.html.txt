@@ -1,0 +1,219 @@
+SOURCE: https://battletechhq.com/rifleman/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_rifleman_20261219.html
+TITLE: Rifleman: Every Variant Ranked and How to Play It | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Rifleman
+Rifleman
+60 tons · Inner Sphere · 23 variants · 2504 to 3133
+That wing across the top is the Garret T11-A comms array. A superb radio, and it tended to draw fire.
+Everyone knows the Rifleman runs hot. I think what almost nobody mentions is that it was never supposed to fight the way people use it.
+It's an anti-aircraft mech. Kallon built the first one in 2504, which makes it one of the oldest designs anybody still fields: of the chassis on this site, only the Thunderbolt and the Locust are older. The version everyone pictures, the RFL-3N, arrived in 2770.
+What you've got. Two large lasers and two AC/5s in arms that swivel, two medium lasers either side of the cockpit, and a Garret D2j targeting system that's genuinely one of the best ever fitted to a mech. It can flip its arms over to shoot behind itself. And it has 10 heat sinks and seven and a half tons of armour.
+Now do the maths. Fire everything while walking and you make 25 heat against 10 sinks. That's 15 points of heat every single turn. It looks like a design mistake until you remember what it was for. Anti-aircraft work comes in bursts. You fire on the pass, the fighter turns round for another go, and you cool down while it's doing that.
+So what went wrong? Three hundred years of war. Commanders ran short of mechs and started using Riflemans on the front line, where there's no pause between passes and the enemy's a sixty-ton heavy standing in front of you. There, with thin armour and no hands, it's genuinely bad. The reputation is real. It's just attached to the wrong job.
+If you're choosing one: the RFL-3N is the classic, the RFL-3C is the better front-line machine, the RFL-8D is the one that fixed its reputation, and the Clan C 3 is the 3N with every part upgraded.
+2026 Core Rulebook: Ultra autocannons no longer jam, so the RFL-5M and the C 3 can double-tap their Ultra AC/5s every turn with only heat and ammo to worry about. What changed in the new rules →
+Why it earns its tonnage
+Everything about the 3N makes sense once you picture aircraft coming over. Long-range guns only, because fighters don't come close. Arms that swivel and even flip over backwards, so you can track something that's passed overhead. A targeting system good enough to hold a lock on a fast-moving target. And a heat budget built around firing in bursts with breaks in between.
+The Garret electronics deserve a mention. The D2j targeting-tracking system held its reputation for centuries, and when the Free Worlds League rebuilt the Rifleman as the 5M in 3049 they left it alone. The T11-A comms array was just as good, although its wing-shaped housing tended to draw fire.
+What it can't do is brawl. Seven and a half tons of armour, a particularly thin rear, no hands or lower arm actuators, and a torso that only twists forty degrees. Against a lighter mech its size carries it through. Against something its own weight, standing and trading, it loses, and the commander who put it there was told as much by the design.
+One last engineering detail: both autocannons feed off a single twenty-round magazine. Enough for short, sharp bursts. Not enough for a long fight.
+The heat maths on the 3N
+What you fire | Heat made | After 10 sinks |
+Both AC/5s, walking | 3 | Cooling |
+Both large lasers, walking | 17 | +7 a turn |
+Everything, walking | 25 | +15 a turn |
+Against aircraft you fire one pass and cool on the next. Against a mech standing in front of you there is no next pass, and that one row at the bottom is the Rifleman's entire reputation.
+Six centuries in the wrong job
+The early Riflemans were a struggle. The 1N overheated badly enough that Kallon went back to the drawing board, and the 2N fifty years later was better and still ran too hot. The 3N in 2770 swapped some of the heat-hungry energy weapons for autocannons, and that's the one that stuck.
+Kallon still wasn't happy with it, and within a few years they'd built a replacement: the JagerMech, meant to fix the Rifleman's heat, armour and endurance. It never replaced it. The two ended up serving side by side for centuries, which tells you the Rifleman was doing something right.
+When the Star League fell, Riflemans ended up in every Successor State army, with House Davion holding the most and using them hard against the Combine. That's where the front-line habit started, as losses forced them into roles they weren't built for. Hanse Davion himself designed two variants, the 4D and the 3C, trying to make it a better line mech.
+By the FedCom Civil War it had a poor reputation, and then something odd happened. The 7th FedCom RCT blockaded Kallon's factory on Talon, cutting off JagerMech production, so Kallon pushed its experimental RFL-8D into full production as a stopgap. The 8D was good. Both sides of the civil war ended up fielding it, and the Rifleman's name recovered on the back of a blockade.
+A bit of trivia to finish on: the Rifleman's look was borrowed from the Destroid Defender in the anime Macross, which makes it one of the original Unseen designs.
+How these are rated
+Every verdict below is against other Riflemans available in the same era . One variant fails the Trap test, a rushed ComStar build from Tukayyid.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 23 Rifleman variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The variants worth arguing about
+All 23 are in the table further down. These are the ones that change how the machine plays.
+RFL-3N: the anti-aircraft original
+Worth it
+60 tons · BV 1039 · PV 26 · Sniper · 2770
+Walk 4 / Run 6 / Jump 0 · 10 Single · 240 Fusion Engine
+2x Large Laser, 2x AC/5, 2x Medium Laser
+The 2770 Rifleman everybody pictures. Two large lasers and two AC/5s in swivelling arms, two mediums by the cockpit, a superb Garret targeting system, and only 10 heat sinks. Brilliant at shooting down aircraft and not built for much else.
+RFL-3C: Hanse Davion’s line mech
+Worth it
+60 tons · BV 1066 · PV 28 · Brawler · 3026
+Walk 4 / Run 6 / Jump 0 · 10 Single · 240 Fusion Engine
+2x AC/10, 2x Medium Laser
+Davion's second go: two AC/10s instead of the lasers and AC/5s, and an extra ton of armour. Cooler, harder-hitting up close, and far better suited to the front-line work Riflemans kept getting.
+RFL-5M: the sensible rebuild
+Worth it
+60 tons · BV 1227 · PV 31 · Brawler · 3049
+Walk 4 / Run 6 / Jump 0 · 12 IS Double · 240 XL Engine
+2x Large Laser, 2x Ultra AC/5, 2x Medium Laser
+The 3049 Free Worlds rebuild: Ultra AC/5s, twelve doubles, CASE on the ammo and an extra ton of plate, all paid for with an XL engine. They kept the Garret electronics, because why would you replace those.
+RFL-8D: the blockade baby
+Worth it
+60 tons · BV 1777 · PV 35 · Skirmisher · 3064
+Walk 4 / Run 6 / Jump 4 · 11 IS Double · 240 XL Engine
+2x Rotary AC/5, 2x ER Medium Laser
+The one that saved the name. Two rotary AC/5s, four ER mediums, twelve tons of armour and jump jets. Kallon rushed it into production when their JagerMech line was blockaded, and both sides of the FedCom Civil War ended up using it.
+MUSE WIND: two hyper-assault Gauss rifles
+Worth it
+60 tons · BV 2012 · PV 38 · Sniper · 3076
+Walk 4 / Run 6 / Jump 4 · 10 IS Double · 240 XL Engine(IS)
+2x HAG/20, 2x Medium Pulse Laser
+Nigel Griffin's mixed-tech experiment: a hyper-assault Gauss 20 in each arm, Clan pulse lasers and Clan armour. Ridiculous on paper and very good on the table.
+Rifleman C 3: the 3N, upgraded
+Worth it
+60 tons · BV 1871 · PV 38 · Sniper · 3132
+Walk 4 / Run 6 / Jump 0 · 14 Clan Double · 240 Fusion (Clan) Engine
+2x ER Large Laser, 2x Ultra AC/5, 2x ER Medium Laser
+Clan Sea Fox's version: ER large lasers and Ultra AC/5s with integrated CASE, ER mediums, fourteen doubles. The 3N's layout with every piece upgraded.
+On the table
+Piloting one. Fire in bursts. Pick a weapon group, fire, and let the heat settle before the next big turn. If there are aircraft or VTOLs in the scenario, you're the best thing on the table for them. If there aren't, stay at range and let heavier mechs take the hits, because you can't.
+Fighting one. Close in and stay close. Past its long-range sweet spot a 3N has nothing but thin armour and a heat problem. Its rear is especially thin, but don't assume you're safe behind it, because those arms can flip over and fire backwards.
+What I see go wrong. People fire everything every turn because it's all long range and everything's in reach. Two turns later they're at thirty heat, sluggish and missing, and the enemy walks straight up to them. The Rifleman rewards patience more than anything else here.
+Against OpFor Command
+If you run solo games with our AI opponent , the Rifleman is split: 11 Snipers, 7 Brawlers and 5 Skirmishers.
+The 3N and most long-range variants are Snipers and will hold their distance.
+The autocannon-heavy variants like the RFL-3C and RFL-5M are Brawlers and will push in.
+The fast, jump-capable late builds such as the RFL-8D and C 2 play as Skirmishers.
+Give the engine an aircraft to shoot at and a sniper Rifleman does exactly what it was built for.
+All 23 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Rifleman RFL-3N, RFL-3C and RFL-5M side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Age of War |
+RFL-1N | 2504 | 931 | 22 | Brawler | 2x Large Laser, 2x Medium Laser | 2/2/0 | Situational |
+RFL-2N | 2556 | 1093 | 26 | Sniper | 2x PPC, 4x Medium Laser | 2/3/2 | Situational |
+Star League |
+RFL-3N | 2770 | 1039 | 26 | Sniper | 2x Large Laser, 2x AC/5, 2x Medium Laser | 2/2/1 | Worth it |
+Early Succession War |
+C | 2826 | 1335 | 26 | Sniper | 2x Large Pulse Laser, 2x LB 5-X AC | 2/2/2 | Solid |
+Late Succession War - Renaissance |
+RFL-4D | 3021 | 1173 | 27 | Sniper | 2x PPC, 2x Large Laser | 2/2/2 | Situational |
+RFL-3C | 3026 | 1066 | 28 | Brawler | 2x AC/10, 2x Medium Laser | 3/3/0 | Worth it |
+Clan Invasion |
+RFL-5M | 3049 | 1227 | 31 | Brawler | 2x Large Laser, 2x Ultra AC/5, 2x Medium Laser | 4/4/2 | Worth it |
+RFL-5D | 3050 | 1395 | 32 | Brawler | 2x ER PPC, 2x Large Laser, 2x Medium Laser | 4/4/2 | Worth it |
+RFL-5CS | 3052 | 1303 | 35 | Sniper | 2x Large Laser, 2x Ultra AC/5 | 3/4/2 | Trap beaten by RFL-5M |
+Civil War |
+RFL-6X | 3063 | 1464 | 35 | Sniper | 2x LB 10-X AC, 2x ER Medium Laser, 2x ER Small Laser | 3/3/2 | Solid |
+RFL-8D | 3064 | 1777 | 35 | Skirmisher | 2x Rotary AC/5, 2x ER Medium Laser | 5/5/0 | Worth it |
+RFL-7M | 3066 | 1521 | 34 | Brawler | 2x Light Gauss Rifle, 6x ER Medium Laser, 1x Small Laser | 4/4/2 | Solid |
+Jihad |
+RFL-8X | 3068 | 1798 | 38 | Skirmisher | 2x ER PPC, 4x ER Medium Laser | 3/3/2 | Solid |
+RFL-6D | 3069 | 1274 | 35 | Skirmisher | 4x Light AC/5, 2x ER Medium Laser | 3/3/0 | Solid |
+RFL-3Cr | 3071 | 1129 | 28 | Brawler | 2x AC/10, 2x Medium Laser | 3/3/0 | Solid |
+RFL-9T | 3071 | 1503 | 35 | Brawler | 2x Light PPC, 2x Light AC/5, 2x ER Medium Laser | 3/3/2 | Solid |
+RFL-X3 MUSE WIND | 3076 | 2012 | 38 | Sniper | 2x HAG/20, 2x Medium Pulse Laser | 5/4/3 | Worth it |
+Early Republic |
+RFL-7X | 3081 | 1645 | 30 | Skirmisher | 2x Snub-Nose PPC, 2x Light PPC | 3/2/1 | Situational |
+C 2 | 3083 | 2150 | 45 | Skirmisher | 2x ER Large Laser, 2x Improved Heavy Medium Laser | 3/3/2 | Worth it |
+RFL-7G | 3086 | 1302 | 28 | Sniper | 2x Silver Bullet Gauss Rifle, 2x ER Medium Laser | 3/3/2 | Solid |
+Dark Age |
+C 3 | 3132 | 1871 | 38 | Sniper | 2x ER Large Laser, 2x Ultra AC/5, 2x ER Medium Laser | 4/4/4 | Worth it |
+RFL-7N | 3133 | 1398 | 32 | Sniper | 2x ER Large Laser, 2x LB 5-X AC, 2x ER Medium Laser | 3/3/3 | Solid |
+RFL-7N2 | 3133 | 1452 | 32 | Sniper | 2x LB 10-X AC, 2x Light PPC, 2x ER Medium Laser | 3/3/3 | Solid |
+Where and when you can field it
+Availability for the RFL-3N by era, straight off the Master Unit List.
+Era | Available to |
+Star League (2571 - 2780) | Draconis Combine, Free Worlds League, Rim Worlds Republic - Home Guard, Rim Worlds Republic - Terran Corps, Star League Regular, Taurian Concordat, Terran Hegemony |
+Early Succession War (2781 - 2900) | Inner Sphere General, Mercenary, Periphery General |
+Late Succession War - LosTech (2901 - 3019) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Late Succession War - Renaissance (3020 - 3049) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Clan Invasion (3050 - 3061) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Civil War (3062 - 3067) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General |
+Late Republic (3101 - 3130) | Escorpión Imperio, Federated Suns, Free Worlds League (Duchy of Tamarind-Abbey), Free Worlds League (Marik-Stewart Commonwealth), Free Worlds League (Non-Aligned Worlds), Lyran Commonwealth, Periphery General |
+Dark Age (3131 - 3150) | Escorpión Imperio, Periphery General, Scorpion Empire |
+ilClan (3151 - 9999) | Periphery General |
+Related designs
+JagerMech
+65 tons · Inner Sphere · 12 variants · BV 901 to 1774
+Built by Kallon to replace the Rifleman. It never did, and the two served together for centuries.
+Rifleman II
+80 tons · Inner Sphere · 1 variants · BV 1543 to 1543
+The SLDF Royals’ upgrade, twenty tons heavier.
+Rifleman IIC
+65 tons · Clan · 9 variants · BV 1345 to 2794
+The Clan rebuild: five tons heavier, four large pulse lasers, jump jets and an active probe.
+Other machines that do the same job
+Quickdraw
+60 tons · Inner Sphere · 13 variants · BV 1192 to 2224
+The front-line heavy Technicron actually built for the job, rather than the anti-aircraft mech commanders kept mistaking for one.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Rifleman in the opposing force and let the AI drive it.
+Common questions
+Why does the Rifleman overheat so badly?
+The RFL-3N makes 25 heat on a walking alpha against 10 heat sinks. It was designed as an anti-aircraft platform, expected to fire on a fighter's pass and cool down while the aircraft turned around. Used as a front-line mech with no breaks between turns, it overheats quickly.
+What is the best Rifleman variant?
+The RFL-3N at BV 1039 is the classic anti-aircraft mech. The RFL-3C is better in a line fight, the RFL-8D is the most complete Inner Sphere version, and the Clan-built Rifleman C 3 upgrades every part of the 3N layout.
+Is the Rifleman a bad mech?
+Not at its intended job. It has excellent targeting electronics, swivelling arms that can even fire behind it, and strong long-range weapons. Its poor reputation comes from being used as a front-line mech, where its thin armour and heat problems show.
+What replaced the Rifleman?
+Kallon built the JagerMech to fix the Rifleman's heat, armour and endurance, but it never replaced it. The two served together for centuries. Technicron's Quickdraw was also pitched as a front-line alternative.
+Why is the Rifleman associated with House Davion?
+The Federated Suns held the largest concentration of Riflemans through the Succession Wars and used them heavily against the Draconis Combine. Hanse Davion personally designed two variants, the RFL-4D and RFL-3C.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

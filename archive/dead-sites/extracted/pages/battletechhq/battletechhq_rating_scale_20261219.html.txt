@@ -1,0 +1,88 @@
+SOURCE: https://battletechhq.com/rating-scale/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_rating_scale_20261219.html
+TITLE: How We Rate Mech Variants | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mech Guides › Rating Scale
+How we rate mech variants
+Short version: every rating compares a variant against other variants of the same chassis, available in the same era . Not against the rest of the game.
+"Which Marauder should I take" and "is a Marauder better than a Warhammer" are different questions. Mixing them is how variant ratings turn to mush, so they are kept apart. The second question gets its own section on each chassis page.
+The four tiers
+Worth it
+Nothing in its era does the chassis's job better for the money. If you are fielding this chassis in this era and have no specific reason to do otherwise, take this one.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is nothing wrong with this one and no reason to talk you out of it if you own the model.
+Situational
+Only earns its Battle Value if you specifically need what it carries. A C3 network, stealth armour, a command console, flak capability, jump jets. Correct when you need that thing, overpriced when you do not.
+Trap
+Strictly beaten. Another variant gives you everything this one does and more, for no more money. This is the only tier that is calculated rather than judged.
+The Trap test, in full
+A variant is a Trap if another variant of the same chassis, available in the same era, meets all of these:
+Costs no more than 3 percent above its Battle Value
+Matches or beats it on every Alpha Strike damage band
+Matches or beats it on armour
+Matches or beats it on structure
+Carries every special ability it has (ECM, C3, CASE, TAG, stealth and so on)
+Does not lose jump capability it has
+Is better on at least one of those, or simply cheaper
+The 3 percent tolerance exists because a six point Battle Value gap is noise, and without it a variant can dodge the test on a rounding difference.
+This tier is computed from the variant data when the page is built. I do not assign it by hand, which means I cannot quietly spare a variant I happen to like.
+Worked example
+The MAD-7D at BV 1986 is rated a Trap. The MAD-5R costs 109 less Battle Value, matches it on every damage band, matches it on armour and structure, keeps CASE and ECM, and adds a C3 slave and a command module on top.
+There is no configuration of a force where the MAD-7D is the better buy. I originally rated it the pick of its era by feel. The test caught me, and the rating changed.
+What this does not measure
+It uses Alpha Strike card values. Damage bands, armour, structure and special abilities are a coarse summary of a Classic BattleTech machine. They are good enough to catch a variant that is strictly beaten. They are not good enough to rank two close variants, which is why the other three tiers are judgement and not maths.
+It ignores the pilot. Gunnery and piloting skill change Battle Value and change what a machine can do. Everything here assumes a regular pilot on both sides.
+It ignores the scenario. Terrain, objectives, map size and range bands at deployment matter enormously. A long-range variant rated highly here can be the wrong pick on a city map.
+It ignores quirks and rules level. Design quirks, and whether your group plays with Advanced or Experimental rules, will move some of these calls.
+It compares within one chassis. Every rating answers 'which Marauder', never 'is a Marauder any good'. That second question gets its own section on each page.
+How to challenge a rating
+The Trap tier is deliberately falsifiable. To argue with one, name something the cheaper variant gives up: a damage band, armour, structure, an ability, jump capability. If you can name it, the rating is wrong and I will change it. If you cannot, the rating stands even if the variant is a favourite. That is the whole point of writing the test down instead of going on feel.
+Corrections to the underlying data are just as welcome. Battle Value, introduction dates and per-era faction availability are reconciled against the Master Unit List, and if something is wrong there it is wrong on the page too. Tell me and I will fix it.
+Back to the mech guides →
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

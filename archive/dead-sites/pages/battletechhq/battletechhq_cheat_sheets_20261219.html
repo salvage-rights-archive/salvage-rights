@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free printable one-page BattleTech cheat sheets: the 2026 Core Rulebook turn, to-hit, heat and physical attacks, plus Alpha Strike on a second page.">
+    <meta name="keywords" content="BattleTech cheat sheet, BattleTech quick reference, Alpha Strike quick reference, BattleTech heat scale, BattleTech to-hit modifiers, printable BattleTech rules">
+    <title>Printable BattleTech Rules Cheat Sheets | BattleTech HQ</title>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="canonical" href="https://battletechhq.com/cheat-sheets">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://battletechhq.com/cheat-sheets">
+    <meta property="og:title" content="Printable BattleTech Rules Cheat Sheets">
+    <meta property="og:description" content="Classic BattleTech (2026 Core Rulebook) and Alpha Strike, one printed page each. Turn order, to-hit, heat, crits and physical attacks.">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Printable BattleTech Rules Cheat Sheets">
+    <meta name="twitter:description" content="Classic BattleTech (2026 Core Rulebook) and Alpha Strike, one printed page each. Turn order, to-hit, heat, crits and physical attacks.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+    <style>
+        .cs-wrap { max-width: 1100px; margin: 0 auto; }
+        .cs-intro { color: #bbb; line-height: 1.7; margin: 0 0 14px; font-size: 1.02rem; max-width: 760px; }
+        .cs-bar { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 8px; }
+        .cs-bar button { font: 700 1rem/1 'Rajdhani', sans-serif; letter-spacing: 0.06em; text-transform: uppercase;
+                         background: #ff8c00; color: #111; border: 0; border-radius: 8px; padding: 14px 18px;
+                         min-height: 48px; cursor: pointer; }
+        .cs-bar button.alt { background: #1c1c1c; color: #ff8c00; border: 1px solid #ff8c00; }
+        .cs-tip { color: #9a9a9a; font-size: 0.88rem; line-height: 1.55; margin: 0 0 22px; }
+        .cs-jump a { color: #ff8c00; }
+        .cs-jump { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 0 0 22px; font-family: 'Rajdhani', sans-serif; font-weight: 600; }
+        .sheet { background: #141414; border: 1px solid #2a2a2a; border-radius: 10px; padding: 18px 18px 10px; margin: 0 0 28px; }
+        .sheet-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap;
+                      border-bottom: 2px solid #ff8c00; padding: 0 0 8px; margin: 0 0 12px; }
+        .sheet-head h2 { font-family: 'Rajdhani', sans-serif; color: #ff8c00; font-size: 1.5rem; margin: 0; letter-spacing: 0.02em; }
+        .sheet-head p { margin: 0; color: #9a9a9a; font-size: 0.85rem; }
+        .sheet-cols { columns: 3 300px; column-gap: 22px; }
+        .blk { break-inside: avoid; margin: 0 0 14px; }
+        .blk h3 { font: 700 0.95rem/1.2 'Rajdhani', sans-serif; letter-spacing: 0.1em; text-transform: uppercase;
+                  color: #ff8c00; margin: 0 0 5px; padding: 0 0 3px; border-bottom: 1px solid #333; }
+        .blk p, .blk li { color: #ccc; font-size: 0.86rem; line-height: 1.45; margin: 0 0 4px; }
+        .blk ol, .blk ul { margin: 0 0 4px; padding-left: 18px; }
+        .blk b { color: #eee; }
+        .blk table { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin: 2px 0 4px; }
+        .blk th, .blk td { border: 1px solid #2e2e2e; padding: 2px 5px; text-align: left; color: #ccc; vertical-align: top; }
+        .blk th { background: #1c1c1c; color: #eee; font-weight: 600; }
+        .blk td.n, .blk th.n { text-align: center; white-space: nowrap; }
+        .blk .tight td, .blk .tight th { padding: 1px 3px; text-align: center; }
+        .blk .table-wrap { margin: 2px 0 4px; box-shadow: none; border-radius: 0; overflow: visible; }
+        .blk .table-wrap::after { display: none; }
+        .new { color: #ff8c00; font-weight: 700; }
+        .sheet-foot { color: #8b8b8b; font-size: 0.78rem; line-height: 1.5; margin: 6px 0 4px; border-top: 1px solid #2a2a2a; padding-top: 6px; }
+        .cs-notes { color: #9a9a9a; font-size: 0.9rem; line-height: 1.65; max-width: 760px; }
+        .cs-notes h2 { font-family: 'Rajdhani', sans-serif; color: #ff8c00; font-size: 1.3rem; margin: 0 0 6px; }
+        .cs-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 0; }
+        @media (max-width: 520px) {
+            .sheet { padding: 14px 12px 6px; }
+            .blk .tight { font-size: 0.74rem; }
+        }
+
+        /* ── Print: one sheet per page, black on white ── */
+        @page { margin: 8mm; }
+        @media print {
+            body { background: #fff !important; color: #000; }
+            header, footer, .skip-link, .breadcrumb, .cs-wrap > h1, .cs-intro, .cs-hide, .cs-bar, .cs-tip, .cs-jump, .cs-notes, .cs-links,
+            .newsletter-box { display: none !important; }
+            main, .container, .cs-wrap { margin: 0 !important; padding: 0 !important; max-width: none !important; background: #fff !important; }
+            body.only-classic #as, body.only-as #classic { display: none !important; }
+            .sheet { background: #fff; border: 0; border-radius: 0; padding: 0; margin: 0; color: #000; }
+            #classic + #as { break-before: page; }
+            .sheet-head { border-bottom: 1.5pt solid #000; padding: 0 0 3pt; margin: 0 0 6pt; }
+            .sheet-head h2 { color: #000; font-size: 13pt; }
+            .sheet-head p { color: #333; font-size: 7pt; }
+            .sheet-cols { columns: 3; column-gap: 9pt; }
+            .blk { margin: 0 0 6pt; }
+            .blk h3 { color: #000; font-size: 7.8pt; border-bottom: 0.75pt solid #000; margin: 0 0 2pt; padding: 0 0 1pt; }
+            .blk p, .blk li { color: #000; font-size: 6.9pt; line-height: 1.3; margin: 0 0 1.5pt; }
+            .blk ol, .blk ul { padding-left: 10pt; margin: 0 0 1.5pt; }
+            .blk b { color: #000; }
+            .blk table { font-size: 6.6pt; margin: 0; }
+            .blk .table-wrap { margin: 1pt 0 2pt; }
+            .blk th, .blk td { border: 0.5pt solid #777; padding: 0.6pt 2.5pt; color: #000; }
+            .blk th { background: #e6e6e6; color: #000; }
+            .blk .tight td, .blk .tight th { padding: 0.4pt 1pt; }
+            #as .blk p, #as .blk li { font-size: 8.2pt; line-height: 1.35; }
+            #as .blk table { font-size: 7.8pt; }
+            #as .blk h3 { font-size: 9pt; }
+            #as .blk { margin: 0 0 9pt; }
+            .new { color: #000; }
+            .sheet-foot { color: #333; font-size: 6pt; border-top: 0.5pt solid #999; margin: 3pt 0 0; padding-top: 2pt; }
+            a { color: #000 !important; text-decoration: none; }
+        }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://battletechhq.com/cheat-sheets#webpage","url":"https://battletechhq.com/cheat-sheets","name":"Printable BattleTech Rules Cheat Sheets","description":"Free printable one-page BattleTech cheat sheets: the 2026 Core Rulebook turn, to-hit, heat and physical attacks, plus Alpha Strike on a second page.","isPartOf":{"@id":"https://battletechhq.com/#website"}},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools" aria-current="page">Tools</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<div class="container">
+<div class="cs-wrap">
+
+    <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/tools">Tools</a> &rsaquo; Cheat Sheets</p>
+
+    <h1>Printable Rules Cheat Sheets</h1>
+    <p class="cs-intro">The tables you look up every game, on one printed page each. One sheet for
+    Classic BattleTech under the 2026 Core Rulebook, one for Alpha Strike. Print them, slide them
+    into a sheet protector and keep the rulebook shut.</p>
+
+    <div class="cs-bar">
+        <button type="button" data-print="classic">Print Classic sheet</button>
+        <button type="button" data-print="as">Print Alpha Strike sheet</button>
+        <button type="button" class="alt" data-print="both">Print both</button>
+    </div>
+    <p class="cs-tip">Each sheet fits one A4 or US Letter page in portrait. If your printer adds
+    a header and footer with the web address, switch them off in the print dialog. Or choose
+    &ldquo;Save as PDF&rdquo; to keep a copy on your phone.</p>
+
+    <p class="cs-jump"><a href="#classic">Classic BattleTech</a> <a href="#as">Alpha Strike</a> <a href="#notes">Where these come from</a></p>
+
+    <!-- ══ CLASSIC ══════════════════════════════════════════════ -->
+    <section class="sheet" id="classic" aria-labelledby="h-classic">
+        <div class="sheet-head">
+            <h2 id="h-classic">Classic BattleTech Quick Reference</h2>
+            <p>2026 Core Rulebook &middot; <span class="new">&#9733;</span> = changed from Total Warfare &middot; battletechhq.com/cheat-sheets</p>
+        </div>
+        <div class="sheet-cols">
+
+            <div class="blk">
+                <h3>Turn sequence</h3>
+                <ol>
+                    <li><b>Initiative.</b> Each side rolls 2D6, re-roll ties. The loser moves a unit first, then sides alternate. Uneven unit counts: the bigger side moves extra units at the start of each round <span class="new">&#9733;</span>.</li>
+                    <li><b>Movement.</b> Each unit stands still, walks, runs or jumps.</li>
+                    <li><b>Ranged Attack</b> <span class="new">&#9733;</span> (was Weapon Attack). Declare all attacks in initiative order, then resolve. Damage takes effect at the end of the phase.</li>
+                    <li><b>Physical Attack.</b> Punches, kicks, charges, DFA, pushes and clubs, all simultaneous <span class="new">&#9733;</span>.</li>
+                    <li><b>Heat.</b> Add heat built, subtract dissipation, apply the heat scale.</li>
+                    <li><b>End.</b> Consciousness rolls, shutdowns and clean-up.</li>
+                </ol>
+                <p>Torso twists and arm flips can be declared in the Ranged or Physical phase <span class="new">&#9733;</span>.</p>
+            </div>
+
+            <div class="blk">
+                <h3>To-hit number</h3>
+                <p><b>Gunnery skill</b> (4 for a regular pilot) + all modifiers. Roll 2D6, equal or higher hits. A target number over 12 cannot hit.</p>
+                <table>
+                    <tr><th>Range</th><th class="n">Mod</th></tr>
+                    <tr><td>Short / Medium / Long</td><td class="n">+0 / +2 / +4</td></tr>
+                    <tr><td>Inside minimum range</td><td class="n">+1 per hex inside</td></tr>
+                </table>
+                <table>
+                    <tr><th>Attacker moved</th><th class="n">Mod</th></tr>
+                    <tr><td>Stood still / walked / ran</td><td class="n">+0 / +1 / +2</td></tr>
+                    <tr><td>Jumped</td><td class="n">+3</td></tr>
+                    <tr><td>Attacker prone</td><td class="n">+2</td></tr>
+                </table>
+                <table class="tight">
+                    <tr><th>Target moved (hexes)</th><th>0&ndash;2</th><th>3&ndash;4</th><th>5&ndash;6</th><th>7&ndash;9</th><th>10&ndash;17</th><th>18&ndash;24</th><th>25+</th></tr>
+                    <tr><td>Modifier</td><td>0</td><td>+1</td><td>+2</td><td>+3</td><td>+4</td><td>+5</td><td>+6</td></tr>
+                </table>
+                <table>
+                    <tr><th>Target and terrain</th><th class="n">Mod</th></tr>
+                    <tr><td>Target jumped</td><td class="n">+1 more</td></tr>
+                    <tr><td>Target prone: adjacent / further</td><td class="n">&minus;2 / +1</td></tr>
+                    <tr><td>Target immobile or shut down</td><td class="n">&minus;4</td></tr>
+                    <tr><td>Light woods, each hex between and target&rsquo;s hex</td><td class="n">+1</td></tr>
+                    <tr><td>Heavy woods, same</td><td class="n">+2</td></tr>
+                    <tr><td>Partial cover (incl. depth 1 water)</td><td class="n">+1</td></tr>
+                    <tr><td>Each target after the first <span class="new">&#9733;</span></td><td class="n">+1</td></tr>
+                </table>
+                <p>3+ points of woods between you (light 1, heavy 2) block line of sight.</p>
+                <table>
+                    <tr><th>Attacker heat / damage</th><th class="n">Mod</th></tr>
+                    <tr><td>Heat 8+ / 13+ / 17+ / 24+</td><td class="n">+1 / +2 / +3 / +4</td></tr>
+                    <tr><td>Sensor hit (2nd hit: no shooting)</td><td class="n">+2</td></tr>
+                    <tr><td>Shoulder hit, that arm&rsquo;s weapons</td><td class="n">+4</td></tr>
+                    <tr><td>Upper or lower arm actuator, each</td><td class="n">+1</td></tr>
+                </table>
+                <p><b>Aimed shot</b> (immobile target or targeting computer): lands in the chosen location on 4+ on 1D6 <span class="new">&#9733;</span>.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Hit location (2D6)</h3>
+                <table class="tight">
+                    <tr><th>2D6</th><th>Left side</th><th>Front / rear</th><th>Right side</th></tr>
+                    <tr><td>2*</td><td>LT</td><td>CT</td><td>RT</td></tr>
+                    <tr><td>3</td><td>LL</td><td>RA</td><td>RL</td></tr>
+                    <tr><td>4</td><td>LA</td><td>RA</td><td>RA</td></tr>
+                    <tr><td>5</td><td>LA</td><td>RL</td><td>RA</td></tr>
+                    <tr><td>6</td><td>LL</td><td>RT</td><td>RL</td></tr>
+                    <tr><td>7</td><td>LT</td><td>CT</td><td>RT</td></tr>
+                    <tr><td>8</td><td>CT</td><td>LT</td><td>CT</td></tr>
+                    <tr><td>9</td><td>RT</td><td>LL</td><td>LT</td></tr>
+                    <tr><td>10</td><td>RA</td><td>LA</td><td>LA</td></tr>
+                    <tr><td>11</td><td>RL</td><td>LA</td><td>LL</td></tr>
+                    <tr><td>12</td><td>Head</td><td>Head</td><td>Head</td></tr>
+                </table>
+                <p>* A 2 also rolls for a critical hit, even through armour. Rear hits on a torso use rear armour. <b>Kick (1D6):</b> front or rear 1&ndash;3 right leg, 4&ndash;6 left leg; from the side, the leg on that side.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Cluster hits (2D6)</h3>
+                <table class="tight">
+                    <tr><th>Size</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr>
+                    <tr><th>2</th><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td></tr>
+                    <tr><th>4</th><td>1</td><td>2</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td><td>3</td><td>3</td><td>4</td><td>4</td></tr>
+                    <tr><th>5</th><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td><td>3</td><td>3</td><td>4</td><td>4</td><td>5</td><td>5</td></tr>
+                    <tr><th>6</th><td>2</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td><td>4</td><td>5</td><td>5</td><td>6</td><td>6</td></tr>
+                    <tr><th>10</th><td>3</td><td>3</td><td>4</td><td>6</td><td>6</td><td>6</td><td>6</td><td>8</td><td>8</td><td>10</td><td>10</td></tr>
+                    <tr><th>15</th><td>5</td><td>5</td><td>6</td><td>9</td><td>9</td><td>9</td><td>9</td><td>12</td><td>12</td><td>15</td><td>15</td></tr>
+                    <tr><th>20</th><td>6</td><td>6</td><td>9</td><td>12</td><td>12</td><td>12</td><td>12</td><td>16</td><td>16</td><td>20</td><td>20</td></tr>
+                </table>
+                <p>LRMs: 1 damage each, in groups of 5. SRMs: 2 damage each, own location. Streaks skip the roll: all hit or none. MRMs: &minus;1 on this roll, no to-hit penalty <span class="new">&#9733;</span>.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Critical hits</h3>
+                <p>Roll 2D6 when damage reaches internal structure: <b>2&ndash;7</b> none, <b>8&ndash;9</b> one crit, <b>10&ndash;11</b> two, <b>12</b> three in a torso, or the limb or head is blown off. Pick the slot: in a 12-slot location roll 1D6 for the upper or lower half (1&ndash;3 / 4&ndash;6), then 1D6 for the slot. Re-roll empty or destroyed slots.</p>
+                <p>Autocannons ignore their first crit <span class="new">&#9733;</span>. Ultra ACs never jam <span class="new">&#9733;</span>.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Movement</h3>
+                <p><b>Run</b> = Walk &times; 1.5, rounded up. No running backwards. <b>Jump</b>: 1 MP a hex in any direction, ignores terrain, face any way.</p>
+                <table>
+                    <tr><th>Entering a hex</th><th class="n">MP</th></tr>
+                    <tr><td>Clear or paved</td><td class="n">1</td></tr>
+                    <tr><td>Rough or rubble</td><td class="n">2</td></tr>
+                    <tr><td>Light woods / heavy woods</td><td class="n">2 / 3</td></tr>
+                    <tr><td>Water depth 1 / depth 2+ <span class="new">&#9733;</span></td><td class="n">+1 / +2</td></tr>
+                    <tr><td>Each level up or down (max 2 a hex)</td><td class="n">+1</td></tr>
+                    <tr><td>Facing change, per hexside</td><td class="n">1</td></tr>
+                    <tr><td>Go prone / stand up</td><td class="n">1 / 2</td></tr>
+                </table>
+                <p>Along a road, level changes cost 1 less <span class="new">&#9733;</span>. Running into water needs a Piloting roll; walking in does not <span class="new">&#9733;</span>. No skidding <span class="new">&#9733;</span>. A destroyed leg leaves Walk 1, Run 2 <span class="new">&#9733;</span>.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Heat</h3>
+                <p><b>Built:</b> walk +1, run +2, jump +1 a hex (minimum 3), weapons as listed, engine hit +5 each. Standing up builds none <span class="new">&#9733;</span>. <b>Shed:</b> 1 per single heat sink, 2 per double.</p>
+                <table>
+                    <tr><th class="n">Heat</th><th>Effect</th></tr>
+                    <tr><td class="n">30</td><td>Automatic shutdown</td></tr>
+                    <tr><td class="n">28</td><td>Ammo explosion, avoid on 8+</td></tr>
+                    <tr><td class="n">26</td><td>Shutdown, avoid on 10+</td></tr>
+                    <tr><td class="n">25</td><td>&minus;5 MP</td></tr>
+                    <tr><td class="n">24</td><td>+4 to-hit</td></tr>
+                    <tr><td class="n">23</td><td>Ammo explosion, avoid on 6+</td></tr>
+                    <tr><td class="n">22</td><td>Shutdown, avoid on 8+</td></tr>
+                    <tr><td class="n">20</td><td>&minus;4 MP</td></tr>
+                    <tr><td class="n">19</td><td>Ammo explosion, avoid on 4+</td></tr>
+                    <tr><td class="n">18</td><td>Shutdown, avoid on 6+</td></tr>
+                    <tr><td class="n">17</td><td>+3 to-hit</td></tr>
+                    <tr><td class="n">15</td><td>&minus;3 MP</td></tr>
+                    <tr><td class="n">14</td><td>Shutdown, avoid on 4+</td></tr>
+                    <tr><td class="n">13</td><td>+2 to-hit</td></tr>
+                    <tr><td class="n">10</td><td>&minus;2 MP</td></tr>
+                    <tr><td class="n">8</td><td>+1 to-hit</td></tr>
+                    <tr><td class="n">5</td><td>&minus;1 MP</td></tr>
+                </table>
+                <p>Damaged life support: 1 pilot hit at 10+ heat, 2 at 20+ <span class="new">&#9733;</span>.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Physical attacks</h3>
+                <p>To-hit: <b>Piloting skill</b> + the modifier below + movement, terrain and damage modifiers. A limb that fired this turn can&rsquo;t attack.</p>
+                <table>
+                    <tr><th>Attack</th><th class="n">Mod</th><th>Damage</th></tr>
+                    <tr><td>Punch <span class="new">&#9733;</span></td><td class="n">&minus;1</td><td>Tons &divide; 10, per arm, punch table</td></tr>
+                    <tr><td>Kick <span class="new">&#9733;</span></td><td class="n">&minus;1</td><td>Tons &divide; 5, kick table. Target rolls Piloting; a miss makes you roll</td></tr>
+                    <tr><td>Club</td><td class="n">&minus;1</td><td>Tons &divide; 5. Target rolls Piloting <span class="new">&#9733;</span></td></tr>
+                    <tr><td>Push</td><td class="n">&minus;1</td><td>None. Target moves 1 hex, both arms</td></tr>
+                    <tr><td>Charge <span class="new">&#9733;</span></td><td class="n">+0</td><td>Set by your target movement modifier, not hexes moved. You take target tons &divide; 10. A miss doesn&rsquo;t move you</td></tr>
+                    <tr><td>Death from above</td><td class="n">+0</td><td>Tons &divide; 10 &times; 3, punch table. You take tons &divide; 5 to the legs, then roll Piloting +2 <span class="new">&#9733;</span>. A miss and you fall</td></tr>
+                </table>
+                <p>Round damage up. Missing hand actuator +1. Lower or upper arm actuator +2 each and halves punch damage. No shoulder, no punch.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Piloting rolls and falls</h3>
+                <p><b>Roll when:</b> 20+ damage in one phase (+1); kicked, pushed, charged or hit by DFA; leg, hip, gyro or actuator crit; standing up (&minus;1 <span class="new">&#9733;</span>); running into water. Gyro hit +2 <span class="new">&#9733;</span>, hip hit +1 <span class="new">&#9733;</span>, foot hits no modifier <span class="new">&#9733;</span>.</p>
+                <p><b>Falling:</b> tons &divide; 10 &times; (levels fallen + 1) in 5-point groups on the front table. Rear table only on a 1 on 1D6 <span class="new">&#9733;</span>. Pilot rolls Piloting or takes a hit.</p>
+            </div>
+
+            <div class="blk">
+                <h3>MechWarrior hits</h3>
+                <table class="tight">
+                    <tr><th>Hits</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th></tr>
+                    <tr><td>Stay awake on</td><td>3+</td><td>5+</td><td>7+</td><td>10+</td><td>11+</td><td>Dead</td></tr>
+                </table>
+                <p>One hit for any head hit, a fall you fail to save, or an ammo explosion (one hit, not two <span class="new">&#9733;</span>). Internal explosions cap at 20 damage <span class="new">&#9733;</span>.</p>
+            </div>
+
+        </div>
+        <p class="sheet-foot">Unofficial fan reference from BattleTech HQ. BattleTech is a trademark of Topps Company, Inc. Check your rulebook and the current errata if anything here doesn&rsquo;t match.</p>
+    </section>
+
+    <!-- ══ ALPHA STRIKE ═════════════════════════════════════════ -->
+    <section class="sheet" id="as" aria-labelledby="h-as">
+        <div class="sheet-head">
+            <h2 id="h-as">Alpha Strike Quick Reference</h2>
+            <p>Standard rules for &rsquo;Mechs, in inches (on hexes, 1 hex = 2&Prime;) &middot; battletechhq.com/cheat-sheets</p>
+        </div>
+        <div class="sheet-cols">
+
+            <div class="blk">
+                <h3>Turn sequence</h3>
+                <ol>
+                    <li><b>Initiative.</b> Each side rolls 2D6, re-roll ties. Higher roll wins.</li>
+                    <li><b>Movement.</b> The initiative loser moves a unit first, then sides alternate.</li>
+                    <li><b>Combat.</b> The loser resolves all its attacks, then the winner. Damage is simultaneous: destroyed units still fire this turn.</li>
+                    <li><b>End.</b> Heat, shutdowns and restarts, remove destroyed units.</li>
+                </ol>
+                <p>A unit makes either a weapon attack or one physical attack in a turn, not both.</p>
+            </div>
+
+            <div class="blk">
+                <h3>To-hit number</h3>
+                <p><b>Skill</b> (4 for a regular pilot) + Range + Attacker + Target + Other. Roll 2D6, equal or higher hits.</p>
+                <table>
+                    <tr><th>Range</th><th class="n">Distance</th><th class="n">Mod</th></tr>
+                    <tr><td>Short</td><td class="n">up to 6&Prime;</td><td class="n">+0</td></tr>
+                    <tr><td>Medium</td><td class="n">over 6&Prime; to 24&Prime;</td><td class="n">+2</td></tr>
+                    <tr><td>Long</td><td class="n">over 24&Prime; to 42&Prime;</td><td class="n">+4</td></tr>
+                </table>
+                <table>
+                    <tr><th>Attacker</th><th class="n">Mod</th></tr>
+                    <tr><td>Stood still (moved under 1&Prime;) or immobile</td><td class="n">&minus;1</td></tr>
+                    <tr><td>Ground move or sprint</td><td class="n">+0</td></tr>
+                    <tr><td>Jumped</td><td class="n">+2</td></tr>
+                </table>
+                <table>
+                    <tr><th>Target</th><th class="n">Mod</th></tr>
+                    <tr><td>Stood still</td><td class="n">+0</td></tr>
+                    <tr><td>Ground move or sprint</td><td class="n">TMM</td></tr>
+                    <tr><td>Jumped</td><td class="n">TMM +1</td></tr>
+                    <tr><td>Immobile or shut down</td><td class="n">&minus;4</td></tr>
+                </table>
+                <table>
+                    <tr><th>Terrain and other</th><th class="n">Mod</th></tr>
+                    <tr><td>Woods, between you or under the target</td><td class="n">+1</td></tr>
+                    <tr><td>Partial cover (incl. depth 1&Prime; water)</td><td class="n">+1</td></tr>
+                    <tr><td>Attacker&rsquo;s heat level (weapons only)</td><td class="n">+1 to +3</td></tr>
+                    <tr><td>Each Fire Control hit (weapons only)</td><td class="n">+2</td></tr>
+                    <tr><td>Charge / Death from above</td><td class="n">+1 / +1</td></tr>
+                </table>
+            </div>
+
+            <div class="blk">
+                <h3>TMM from movement</h3>
+                <table class="tight">
+                    <tr><th>Move</th><th>0&ndash;4&Prime;</th><th>5&ndash;8&Prime;</th><th>9&ndash;12&Prime;</th><th>13&ndash;18&Prime;</th><th>19&ndash;34&Prime;</th><th>35&Prime;+</th></tr>
+                    <tr><td>TMM</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+                </table>
+                <p>Already on the unit card. Here for when an MP hit or heat changes it.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Damage</h3>
+                <p>Deal the card&rsquo;s <b>S / M / L</b> value for the range band. Armour goes first, then structure. Damage past the last structure point destroys the unit.</p>
+                <p><b>0*</b> (minimal damage): after a hit, roll 1D6. On 4+ it does 1 damage, otherwise none and no crit check.</p>
+                <p><b>Overheat (OV):</b> before rolling, add up to your OV to the damage at short or medium range. You take that much heat in the End Phase.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Heat</h3>
+                <table>
+                    <tr><th class="n">Level</th><th>Effect next turn</th></tr>
+                    <tr><td class="n">1</td><td>+1 to-hit, &minus;2&Prime; Move</td></tr>
+                    <tr><td class="n">2</td><td>+2 to-hit, &minus;4&Prime; Move, TMM &minus;1</td></tr>
+                    <tr><td class="n">3</td><td>+3 to-hit, &minus;6&Prime; Move, TMM &minus;1</td></tr>
+                    <tr><td class="n">4 (S)</td><td>Shutdown: no moving or attacking, target is immobile (&minus;4)</td></tr>
+                </table>
+                <p>Jump Move and jumping TMM ignore heat.</p>
+                <p><b>End Phase, in order:</b> add the Overheat you used; &minus;1 if in water; clear all heat if you made no weapon attack; a shut-down unit clears all heat and restarts; add outside heat. A unit that overheated this turn doesn&rsquo;t cool down.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Critical hits</h3>
+                <p>Roll 2D6 when a hit damages structure, or on an attack roll of a natural 12.</p>
+                <table>
+                    <tr><th class="n">2D6</th><th>Result</th></tr>
+                    <tr><td class="n">2</td><td><b>Ammo hit:</b> destroyed, unless CASE (+1 damage) or CASEII / ENE (no effect)</td></tr>
+                    <tr><td class="n">3, 11</td><td><b>Engine hit:</b> +1 heat whenever it fires. A second destroys it</td></tr>
+                    <tr><td class="n">4, 10</td><td><b>Fire Control hit:</b> +2 to-hit on weapon attacks, cumulative</td></tr>
+                    <tr><td class="n">5, 9</td><td>No critical hit</td></tr>
+                    <tr><td class="n">6, 8</td><td><b>Weapon hit:</b> &minus;1 to every damage value (minimum 0)</td></tr>
+                    <tr><td class="n">7</td><td><b>MP hit:</b> halve Move (lose at least 2&Prime;) and TMM (lose at least 1)</td></tr>
+                    <tr><td class="n">12</td><td>Unit destroyed</td></tr>
+                </table>
+            </div>
+
+            <div class="blk">
+                <h3>Movement</h3>
+                <p>Move up to the card&rsquo;s <b>MV</b> in inches. <b>Sprint</b>: MV &times; 1.5, rounded up, and do nothing else that turn. <b>Jump</b> (j): ignores terrain costs; you can jump into water but not out. A mobile unit can always move 2&Prime;.</p>
+                <table>
+                    <tr><th>Terrain, per inch</th><th class="n">Cost</th></tr>
+                    <tr><td>Clear</td><td class="n">1&Prime;</td></tr>
+                    <tr><td>Rough, rubble, woods or water</td><td class="n">+1&Prime;</td></tr>
+                    <tr><td>Changing elevation, per inch up or down</td><td class="n">+1&Prime;</td></tr>
+                </table>
+                <p>Costs add together, e.g. climbing into water.</p>
+            </div>
+
+            <div class="blk">
+                <h3>Physical attacks</h3>
+                <p>To-hit uses Skill and the usual modifiers, but not heat or Fire Control.</p>
+                <table>
+                    <tr><th>Attack</th><th>Needs</th><th>Damage</th></tr>
+                    <tr><td>Standard</td><td>Within 1&Prime;, in front arc</td><td>Size</td></tr>
+                    <tr><td>Melee</td><td>MEL special, within 2&Prime;</td><td>Size +1</td></tr>
+                    <tr><td>Charge (+1)</td><td>Declare while moving, target has already moved</td><td>Size + half your TMM. You take half your TMM, +1 if the target is Size 3+</td></tr>
+                    <tr><td>Death from above (+1)</td><td>Jumping move</td><td>Charge +1, and a crit roll. You take your Size, or Size +1 on a miss</td></tr>
+                </table>
+                <p>Size: 1 Light, 2 Medium, 3 Heavy, 4 Assault. Round halves down.</p>
+            </div>
+
+        </div>
+        <p class="sheet-foot">Unofficial fan reference from BattleTech HQ. BattleTech and Alpha Strike are trademarks of Topps Company, Inc. Special abilities and Commander&rsquo;s Edition options are not covered.</p>
+    </section>
+
+    <section class="cs-notes" id="notes">
+        <h2>Where these come from</h2>
+        <p>The Classic sheet uses the September 2026 <em>BattleTech Core Rulebook</em>, which
+        replaced <em>Total Warfare</em> and the <em>BattleMech Manual</em>. Every line marked
+        &#9733; is a change from the old rules, taken from Catalyst&rsquo;s published master changelog.
+        If your group still plays <em>Total Warfare</em>, the biggest differences are kicks at &minus;2
+        and punches at +0, the old multiple-target penalty and standing-up heat. The full list is in
+        <a href="/articles/core-rulebook-changes">what changed in the new Core Rulebook</a>.</p>
+        <p>The Alpha Strike sheet covers the standard rules for &rsquo;Mechs from the boxed set
+        rules. Vehicles, infantry, special abilities and the optional rules in <em>Alpha Strike:
+        Commander&rsquo;s Edition</em> are left out to keep it to one page.</p>
+        <p>Spotted a mistake? <a href="/contact">Tell me</a> and I&rsquo;ll fix it.</p>
+    </section>
+
+    <div class="cs-links">
+        <a class="read-more" href="/dice-roller">Roll it on your phone with the Dice Roller &rarr;</a>
+        <a class="read-more" href="/articles/gator-to-hit-guide">How to-hit numbers work &rarr;</a>
+        <a class="read-more" href="/articles/alpha-strike-vs-classic">Alpha Strike or Classic? &rarr;</a>
+        <a class="read-more" href="/tools">All the tools &rarr;</a>
+    </div>
+
+</div>
+</div><!-- /container -->
+<script>
+(function () {
+    var body = document.body;
+    function clear() { body.classList.remove('only-classic', 'only-as'); }
+    document.querySelectorAll('[data-print]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            clear();
+            var which = btn.getAttribute('data-print');
+            if (which === 'classic') body.classList.add('only-classic');
+            if (which === 'as') body.classList.add('only-as');
+            window.print();
+        });
+    });
+    window.addEventListener('afterprint', clear);
+})();
+</script>
+</main>
+
+
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+</body>
+</html>

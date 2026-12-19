@@ -1,0 +1,262 @@
+SOURCE: https://battletechhq.com/cheat-sheets/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_cheat_sheets_20261219.html
+TITLE: Printable BattleTech Rules Cheat Sheets | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Tools › Cheat Sheets
+Printable Rules Cheat Sheets
+The tables you look up every game, on one printed page each. One sheet for
+Classic BattleTech under the 2026 Core Rulebook, one for Alpha Strike. Print them, slide them
+into a sheet protector and keep the rulebook shut.
+Print Classic sheet
+Print Alpha Strike sheet
+Print both
+Each sheet fits one A4 or US Letter page in portrait. If your printer adds
+a header and footer with the web address, switch them off in the print dialog. Or choose
+“Save as PDF” to keep a copy on your phone.
+Classic BattleTech Alpha Strike Where these come from
+Classic BattleTech Quick Reference
+2026 Core Rulebook · ★ = changed from Total Warfare · battletechhq.com/cheat-sheets
+Turn sequence
+Initiative. Each side rolls 2D6, re-roll ties. The loser moves a unit first, then sides alternate. Uneven unit counts: the bigger side moves extra units at the start of each round ★ .
+Movement. Each unit stands still, walks, runs or jumps.
+Ranged Attack ★ (was Weapon Attack). Declare all attacks in initiative order, then resolve. Damage takes effect at the end of the phase.
+Physical Attack. Punches, kicks, charges, DFA, pushes and clubs, all simultaneous ★ .
+Heat. Add heat built, subtract dissipation, apply the heat scale.
+End. Consciousness rolls, shutdowns and clean-up.
+Torso twists and arm flips can be declared in the Ranged or Physical phase ★ .
+To-hit number
+Gunnery skill (4 for a regular pilot) + all modifiers. Roll 2D6, equal or higher hits. A target number over 12 cannot hit.
+Range | Mod |
+Short / Medium / Long | +0 / +2 / +4 |
+Inside minimum range | +1 per hex inside |
+Attacker moved | Mod |
+Stood still / walked / ran | +0 / +1 / +2 |
+Jumped | +3 |
+Attacker prone | +2 |
+Target moved (hexes) | 0–2 | 3–4 | 5–6 | 7–9 | 10–17 | 18–24 | 25+ |
+Modifier | 0 | +1 | +2 | +3 | +4 | +5 | +6 |
+Target and terrain | Mod |
+Target jumped | +1 more |
+Target prone: adjacent / further | −2 / +1 |
+Target immobile or shut down | −4 |
+Light woods, each hex between and target’s hex | +1 |
+Heavy woods, same | +2 |
+Partial cover (incl. depth 1 water) | +1 |
+Each target after the first ★ | +1 |
+3+ points of woods between you (light 1, heavy 2) block line of sight.
+Attacker heat / damage | Mod |
+Heat 8+ / 13+ / 17+ / 24+ | +1 / +2 / +3 / +4 |
+Sensor hit (2nd hit: no shooting) | +2 |
+Shoulder hit, that arm’s weapons | +4 |
+Upper or lower arm actuator, each | +1 |
+Aimed shot (immobile target or targeting computer): lands in the chosen location on 4+ on 1D6 ★ .
+Hit location (2D6)
+2D6 | Left side | Front / rear | Right side |
+2* | LT | CT | RT |
+3 | LL | RA | RL |
+4 | LA | RA | RA |
+5 | LA | RL | RA |
+6 | LL | RT | RL |
+7 | LT | CT | RT |
+8 | CT | LT | CT |
+9 | RT | LL | LT |
+10 | RA | LA | LA |
+11 | RL | LA | LL |
+12 | Head | Head | Head |
+* A 2 also rolls for a critical hit, even through armour. Rear hits on a torso use rear armour. Kick (1D6): front or rear 1–3 right leg, 4–6 left leg; from the side, the leg on that side.
+Cluster hits (2D6)
+Size | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+2 | 1 | 1 | 1 | 1 | 1 | 1 | 2 | 2 | 2 | 2 | 2 |
+4 | 1 | 2 | 2 | 2 | 2 | 3 | 3 | 3 | 3 | 4 | 4 |
+5 | 1 | 2 | 2 | 3 | 3 | 3 | 3 | 4 | 4 | 5 | 5 |
+6 | 2 | 2 | 3 | 3 | 4 | 4 | 4 | 5 | 5 | 6 | 6 |
+10 | 3 | 3 | 4 | 6 | 6 | 6 | 6 | 8 | 8 | 10 | 10 |
+15 | 5 | 5 | 6 | 9 | 9 | 9 | 9 | 12 | 12 | 15 | 15 |
+20 | 6 | 6 | 9 | 12 | 12 | 12 | 12 | 16 | 16 | 20 | 20 |
+LRMs: 1 damage each, in groups of 5. SRMs: 2 damage each, own location. Streaks skip the roll: all hit or none. MRMs: −1 on this roll, no to-hit penalty ★ .
+Critical hits
+Roll 2D6 when damage reaches internal structure: 2–7 none, 8–9 one crit, 10–11 two, 12 three in a torso, or the limb or head is blown off. Pick the slot: in a 12-slot location roll 1D6 for the upper or lower half (1–3 / 4–6), then 1D6 for the slot. Re-roll empty or destroyed slots.
+Autocannons ignore their first crit ★ . Ultra ACs never jam ★ .
+Movement
+Run = Walk × 1.5, rounded up. No running backwards. Jump : 1 MP a hex in any direction, ignores terrain, face any way.
+Entering a hex | MP |
+Clear or paved | 1 |
+Rough or rubble | 2 |
+Light woods / heavy woods | 2 / 3 |
+Water depth 1 / depth 2+ ★ | +1 / +2 |
+Each level up or down (max 2 a hex) | +1 |
+Facing change, per hexside | 1 |
+Go prone / stand up | 1 / 2 |
+Along a road, level changes cost 1 less ★ . Running into water needs a Piloting roll; walking in does not ★ . No skidding ★ . A destroyed leg leaves Walk 1, Run 2 ★ .
+Heat
+Built: walk +1, run +2, jump +1 a hex (minimum 3), weapons as listed, engine hit +5 each. Standing up builds none ★ . Shed: 1 per single heat sink, 2 per double.
+Heat | Effect |
+30 | Automatic shutdown |
+28 | Ammo explosion, avoid on 8+ |
+26 | Shutdown, avoid on 10+ |
+25 | −5 MP |
+24 | +4 to-hit |
+23 | Ammo explosion, avoid on 6+ |
+22 | Shutdown, avoid on 8+ |
+20 | −4 MP |
+19 | Ammo explosion, avoid on 4+ |
+18 | Shutdown, avoid on 6+ |
+17 | +3 to-hit |
+15 | −3 MP |
+14 | Shutdown, avoid on 4+ |
+13 | +2 to-hit |
+10 | −2 MP |
+8 | +1 to-hit |
+5 | −1 MP |
+Damaged life support: 1 pilot hit at 10+ heat, 2 at 20+ ★ .
+Physical attacks
+To-hit: Piloting skill + the modifier below + movement, terrain and damage modifiers. A limb that fired this turn can’t attack.
+Attack | Mod | Damage |
+Punch ★ | −1 | Tons ÷ 10, per arm, punch table |
+Kick ★ | −1 | Tons ÷ 5, kick table. Target rolls Piloting; a miss makes you roll |
+Club | −1 | Tons ÷ 5. Target rolls Piloting ★ |
+Push | −1 | None. Target moves 1 hex, both arms |
+Charge ★ | +0 | Set by your target movement modifier, not hexes moved. You take target tons ÷ 10. A miss doesn’t move you |
+Death from above | +0 | Tons ÷ 10 × 3, punch table. You take tons ÷ 5 to the legs, then roll Piloting +2 ★ . A miss and you fall |
+Round damage up. Missing hand actuator +1. Lower or upper arm actuator +2 each and halves punch damage. No shoulder, no punch.
+Piloting rolls and falls
+Roll when: 20+ damage in one phase (+1); kicked, pushed, charged or hit by DFA; leg, hip, gyro or actuator crit; standing up (−1 ★ ); running into water. Gyro hit +2 ★ , hip hit +1 ★ , foot hits no modifier ★ .
+Falling: tons ÷ 10 × (levels fallen + 1) in 5-point groups on the front table. Rear table only on a 1 on 1D6 ★ . Pilot rolls Piloting or takes a hit.
+MechWarrior hits
+Hits | 1 | 2 | 3 | 4 | 5 | 6 |
+Stay awake on | 3+ | 5+ | 7+ | 10+ | 11+ | Dead |
+One hit for any head hit, a fall you fail to save, or an ammo explosion (one hit, not two ★ ). Internal explosions cap at 20 damage ★ .
+Unofficial fan reference from BattleTech HQ. BattleTech is a trademark of Topps Company, Inc. Check your rulebook and the current errata if anything here doesn’t match.
+Alpha Strike Quick Reference
+Standard rules for ’Mechs, in inches (on hexes, 1 hex = 2″) · battletechhq.com/cheat-sheets
+Turn sequence
+Initiative. Each side rolls 2D6, re-roll ties. Higher roll wins.
+Movement. The initiative loser moves a unit first, then sides alternate.
+Combat. The loser resolves all its attacks, then the winner. Damage is simultaneous: destroyed units still fire this turn.
+End. Heat, shutdowns and restarts, remove destroyed units.
+A unit makes either a weapon attack or one physical attack in a turn, not both.
+To-hit number
+Skill (4 for a regular pilot) + Range + Attacker + Target + Other. Roll 2D6, equal or higher hits.
+Range | Distance | Mod |
+Short | up to 6″ | +0 |
+Medium | over 6″ to 24″ | +2 |
+Long | over 24″ to 42″ | +4 |
+Attacker | Mod |
+Stood still (moved under 1″) or immobile | −1 |
+Ground move or sprint | +0 |
+Jumped | +2 |
+Target | Mod |
+Stood still | +0 |
+Ground move or sprint | TMM |
+Jumped | TMM +1 |
+Immobile or shut down | −4 |
+Terrain and other | Mod |
+Woods, between you or under the target | +1 |
+Partial cover (incl. depth 1″ water) | +1 |
+Attacker’s heat level (weapons only) | +1 to +3 |
+Each Fire Control hit (weapons only) | +2 |
+Charge / Death from above | +1 / +1 |
+TMM from movement
+Move | 0–4″ | 5–8″ | 9–12″ | 13–18″ | 19–34″ | 35″+ |
+TMM | 0 | 1 | 2 | 3 | 4 | 5 |
+Already on the unit card. Here for when an MP hit or heat changes it.
+Damage
+Deal the card’s S / M / L value for the range band. Armour goes first, then structure. Damage past the last structure point destroys the unit.
+0* (minimal damage): after a hit, roll 1D6. On 4+ it does 1 damage, otherwise none and no crit check.
+Overheat (OV): before rolling, add up to your OV to the damage at short or medium range. You take that much heat in the End Phase.
+Heat
+Level | Effect next turn |
+1 | +1 to-hit, −2″ Move |
+2 | +2 to-hit, −4″ Move, TMM −1 |
+3 | +3 to-hit, −6″ Move, TMM −1 |
+4 (S) | Shutdown: no moving or attacking, target is immobile (−4) |
+Jump Move and jumping TMM ignore heat.
+End Phase, in order: add the Overheat you used; −1 if in water; clear all heat if you made no weapon attack; a shut-down unit clears all heat and restarts; add outside heat. A unit that overheated this turn doesn’t cool down.
+Critical hits
+Roll 2D6 when a hit damages structure, or on an attack roll of a natural 12.
+2D6 | Result |
+2 | Ammo hit: destroyed, unless CASE (+1 damage) or CASEII / ENE (no effect) |
+3, 11 | Engine hit: +1 heat whenever it fires. A second destroys it |
+4, 10 | Fire Control hit: +2 to-hit on weapon attacks, cumulative |
+5, 9 | No critical hit |
+6, 8 | Weapon hit: −1 to every damage value (minimum 0) |
+7 | MP hit: halve Move (lose at least 2″) and TMM (lose at least 1) |
+12 | Unit destroyed |
+Movement
+Move up to the card’s MV in inches. Sprint : MV × 1.5, rounded up, and do nothing else that turn. Jump (j): ignores terrain costs; you can jump into water but not out. A mobile unit can always move 2″.
+Terrain, per inch | Cost |
+Clear | 1″ |
+Rough, rubble, woods or water | +1″ |
+Changing elevation, per inch up or down | +1″ |
+Costs add together, e.g. climbing into water.
+Physical attacks
+To-hit uses Skill and the usual modifiers, but not heat or Fire Control.
+Attack | Needs | Damage |
+Standard | Within 1″, in front arc | Size |
+Melee | MEL special, within 2″ | Size +1 |
+Charge (+1) | Declare while moving, target has already moved | Size + half your TMM. You take half your TMM, +1 if the target is Size 3+ |
+Death from above (+1) | Jumping move | Charge +1, and a crit roll. You take your Size, or Size +1 on a miss |
+Size: 1 Light, 2 Medium, 3 Heavy, 4 Assault. Round halves down.
+Unofficial fan reference from BattleTech HQ. BattleTech and Alpha Strike are trademarks of Topps Company, Inc. Special abilities and Commander’s Edition options are not covered.
+Where these come from
+The Classic sheet uses the September 2026 BattleTech Core Rulebook , which
+replaced Total Warfare and the BattleMech Manual . Every line marked
+★ is a change from the old rules, taken from Catalyst’s published master changelog.
+If your group still plays Total Warfare , the biggest differences are kicks at −2
+and punches at +0, the old multiple-target penalty and standing-up heat. The full list is in
+what changed in the new Core Rulebook .
+The Alpha Strike sheet covers the standard rules for ’Mechs from the boxed set
+rules. Vehicles, infantry, special abilities and the optional rules in Alpha Strike:
+Commander’s Edition are left out to keep it to one page.
+Spotted a mistake? Tell me and I’ll fix it.
+Roll it on your phone with the Dice Roller →
+How to-hit numbers work →
+Alpha Strike or Classic? →
+All the tools →
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

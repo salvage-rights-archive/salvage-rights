@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Griffin variant ranked. The heat maths of the GRF-1N, why jumping and firing the PPC is the mistake, and which later fit is actually worth the Battle Value.">
+    <meta name="keywords" content="Griffin BattleTech, GRF-1N, GRF-3M, GRF-6S, GRF-3N, Griffin C, best Griffin variant, Griffin heat, Griffin IIC">
+    <title>Griffin: Every Variant Ranked and How to Play It | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/griffin">
+    <meta property="og:title" content="Griffin: Every Variant Ranked and How to Play It">
+    <meta property="og:description" content="All 24 Griffin variants ranked, with the heat maths on the GRF-1N and which later fit is worth the Battle Value.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/griffin">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/griffin.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Griffin: Every Variant Ranked and How to Play It">
+    <meta name="twitter:description" content="All 24 Griffin variants ranked, with the heat maths on the GRF-1N and which later fit is worth the Battle Value.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/griffin.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/griffin#article","headline":"Griffin: Every Variant Ranked and How to Play It","description":"Every Griffin variant ranked. The heat maths of the GRF-1N, why jumping and firing the PPC is the mistake, and which later fit is actually worth the Battle Value.","image":"https://battletechhq.com/assets/images/og/griffin.jpg","url":"https://battletechhq.com/griffin","mainEntityOfPage":"https://battletechhq.com/griffin","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","datePublished":"2026-09-28","dateModified":"2026-12-18","breadcrumb":{"@id":"https://battletechhq.com/griffin#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/griffin#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Griffin","item":"https://battletechhq.com/griffin"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Griffin</p>
+
+        <div class="mech-hero">
+            <h1>Griffin</h1>
+            <p class="sub">55 tons &middot; Inner Sphere &middot; 24 variants &middot; 2465 to 3144</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/griffin-schematic.webp" type="image/webp">
+                    <img src="assets/images/griffin-schematic.png"
+                         alt="Illustration of a Griffin BattleMech, PPC in the right fist and the LRM drum over the right shoulder"
+                         width="309" height="418" loading="eager" decoding="async">
+                </picture>
+                <figcaption>PPC's in the right fist. The launcher and the ammunition are both in the right torso. Show them your left.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>Maxwell put the first one together in 2465, and it was a heavy. Sixty tons of primitive components, a prototype particle cannon, a five-tube missile rack, and three jump jets, which were still a new idea and not one everybody trusted. Earthwerks swallowed Maxwell, and the machine I actually get asked to keep running left the line in 2492. Five tons lighter. A Fusigon PPC, in a gun the pilot can dump if it takes a hit, on the right arm. A Delta Dart ten-rack in a drum over the right shoulder. Five Rawlings 55 jump jets in the rear torso, good for about a hundred and fifty metres. They were still calling it a heavy. Then the weight classes got redrawn, it became a medium, and the work changed with the paperwork, from walking into a fight to standing off and shooting.</p>
+                <p><strong>What you've got</strong> on that one is an Earthwerks GRF frame, a CoreTek 275, Starshield A armour, a Neil 6000 comms set and an Octagon Tartrac tracker. The Fusigon and the Delta Dart are both on the right, and so are the missiles, two tons of them under the drum. That's the only thing on the machine that can explode. The left arm is a fist. I tell pilots to keep that side towards whoever is shooting at them, because if the right torso goes, the arm goes with it, and then I'm looking at a Griffin with nothing left that shoots. Later refits started pulling the CoreTek out to hang a bigger rack on. Different machine to work on. Usually a shorter career.</p>
+                <p><strong>If you're choosing one,</strong> the Succession Wars machine is the <strong>GRF-1N</strong>, and it's the one I still sign out without an argument. Once the Clans turned up, the <strong>GRF-3M</strong> started coming out with an XL engine, and I want the pilot told what one torso hit does to it before it leaves the bay. The <strong>GRF-6S</strong> is the Phoenix rebuild. Light engine. I can put one of those back together after a bad day. The <strong>GRF-3N</strong> went back to a proper fusion plant, which is what I want when the recovery crew is a day out. The <strong>Griffin C</strong> is for people who've stopped asking what it costs.</p>
+            </div>
+            </div>
+        </div>
+
+        <div class="mech-body">
+
+            <h2>Why it earns its tonnage</h2>
+            <p>In Classic the PPC reaches 18 hexes and the LRM 10 reaches 21, and the missiles will fire indirect if somebody else can see the target. Five jump jets put fifty-five tons on the hill everyone else is walking around. The sheet also gives it Battlefists on both arms, Rugged, and Ubiquitous. Parts are everywhere, which is why these things stay in service, and once a fight gets inside the PPC's minimum of three hexes the fists are better than a medium's usually are. On the Alpha Strike card the indirect fire is the IF1, and the damage prints 1/2/2. Same machine. The card is just a shorter way of saying it doesn't do much up close.</p>
+            <p>The thing the record sheet doesn't shout about is that the jump, the PPC and the missiles are not meant to happen on the same turn. I've had more 1Ns come back for heat than for armour.</p>
+
+            <div class="heat-callout">
+                <h3>The heat maths on the GRF-1N</h3>
+                <p>Twelve single heat sinks. A PPC is 10 heat. An LRM 10 is 4. Jumping costs 1 heat per hex, minimum 3, and it replaces the walking heat rather than stacking on top of it. The columns below are the change from whatever you started the turn on. Heat does not go below zero.</p>
+                <table class="heat-table">
+                    <thead>
+                        <tr><th>What you did</th><th>Heat in</th><th>Sinks</th><th>Change</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Stand still, both guns</td><td>14</td><td>12</td><td>+2</td></tr>
+                        <tr><td>Walk, both guns</td><td>15</td><td>12</td><td>+3</td></tr>
+                        <tr><td>Run, both guns</td><td>16</td><td>12</td><td>+4</td></tr>
+                        <tr><td>Jump 5, LRM only</td><td>9</td><td>12</td><td>&minus;3</td></tr>
+                        <tr><td>Jump 5, PPC only</td><td>15</td><td>12</td><td>+3</td></tr>
+                        <tr><td>Jump 5, both guns</td><td>19</td><td>12</td><td class="bad">+7</td></tr>
+                    </tbody>
+                </table>
+                <p>Pilots will tell you the Griffin runs hot. The 1N doesn't. They do. Jump five and fire the LRM: that's 5 heat for the jump and 4 for the missiles, against 12 sinks, so you come off the turn cooler than you went in. Jump and fire the PPC and you're up 3, which a pilot can live with. Jump and fire both and you're up 7. From a cold start that's a movement penalty and not yet a gunnery one. Do it again and you finish on 14: +2 to hit, a worse movement penalty, and a shutdown roll you avoid on a 4.</p>
+                <p>Standing still and firing both isn't free either. It's +2 a turn. You get away with it twice. The third time leaves you on 6, and the movement penalty is waiting the next time you want to leave the ridge. What actually works is dull, and I have said it to a lot of pilots. Both guns when you're cold and planted. PPC on its own once you're warm. LRM on its own when you had to jump. Inside three hexes, stop firing the PPC and punch. Double heat sinks on the later machines buy a lot of this back. An ER PPC is still 15 heat before you've moved.</p>
+            </div>
+
+            <h2>Is it better than a Shadow Hawk?</h2>
+            <p>People put a Griffin, a <a href="/shadow-hawk" style="color:#ff8c00;">Shadow Hawk</a> and a Wolverine in the same lance and talk like they bought three of the same medium. They didn't. This is the 3025 game, Classic, where you can actually see what's in each torso.</p>
+            <p>The SHD-2H carries an AC/5, a medium laser, an LRM 5 and an SRM 2, on three jump jets. BV 1064. The ammunition is split across all three torsos, and I've seen what that does to a machine that was otherwise fine. The Wolverine WVR-6R carries an AC/5, an SRM 6 and a medium laser, on five jump jets. BV 1101. It can stand in the middle of a fight. The 1N is the Fusigon and the Delta Dart, also on five jets, BV 1272. That's 208 more than the Hawk and 171 more than the Wolverine, and most of it is the particle cannon. It still reaches at eighteen hexes, and it doesn't cook off if the magazine goes. You're not paying the Wolverine's price for the jets. You've already got the same five. I just wouldn't want to be the one in the cockpit once they get in close. The Delta Dart is inside its minimum from six hexes in, the Fusigon joins it at three, and from there it's the fists. Good fists. The Wolverine still has the SRM 6.</p>
+            <p>On the Alpha Strike cards that same gap prints as 2/2/1 for the Hawk and the Wolverine, and 1/2/2 for the Griffin. Useful shorthand. It isn't the record sheet. If what you wanted was jump and missiles, a Dervish DV-6M brings two LRM 10s, two SRM 2s and two medium lasers, jump five, BV 1146, and it never had a PPC to get the pilot in trouble. A Vindicator VND-1R is the same idea on 45 tons: PPC, LRM 5, a medium and a small, movement 4/6/4, BV 1024. It gets to the hill later. If I already know which ridge the pilot is standing on, I sign out the Griffin. If the map's a mess and the fight could land anywhere, I sign out the Wolverine.</p>
+
+            <h2>Built to walk in, kept to stand off</h2>
+            <p>The GRF-1A is the 2465 machine, Maxwell's, and the only reason to roll one out is a fight early enough that a prototype is the point. Sixty tons, three jump jets, a prototype particle cannon that builds heat just sitting there, a five-tube rack, eleven single sinks, fourteen and a half tons of primitive armour. The original brief was close assault, plugging the gap between a Mackie and the little recon machines. It did that until heavier machines showed up that were actually built to walk into people. Earthwerks had absorbed Maxwell by then and kept the line open because pilots liked the thing. Liking it is not the same as it being good. I wouldn't put a 1A on the field next to a 1N.</p>
+            <p>The 2492 machine is the one that lasted. Fifty-five tons, the Fusigon, the Delta Dart, five Rawlings jets, and a top speed around eighty-six kilometres an hour. Still being called a heavy when it left the line. Once the weight classes were standardised it was a medium, and the job on the order sheet changed with the class: long-range fire support for a medium lance. The 1A is in the table so the early date is honest. If somebody orders "a Griffin" they do not mean the 1A.</p>
+            <p>After that it stopped being one factory's machine. Earthwerks had it on Keystone. Defiance picked it up on Hesperus II, Kallon on Talon, Brigadier on Oliver, Norse on Marduk, later under the Victory name, and Vandenberg on Illiushin. The Capellans never tooled up. They bought a limited run off the Taurians, which is what you do when the design has already walked off and you still need the parts. In the Fourth Succession War the Combine took Marduk and the Lyrans took Oliver, and whatever variant was on the line went with the building. After that, "it's a Kurita Griffin" stopped telling me whose lance I was looking at.</p>
+            <p>The Royal is the GRF-2N, 2751, and people assume a Star League Griffin is a better 1N. It isn't. They pulled the LRM 10, hung two SRM 6s and an ER PPC, and fitted ECM, CASE, double heat sinks, ferro-fibrous and endo steel. In Classic that's a machine that wants the fight inside medium range, where the SRMs work and the ER PPC still reaches. The Alpha Strike card prints 3/3/1. Long range got worse. You're paying 334 BV over a 1N for that, plus the ECM. Production died with the Star League. ComStar kept some, the Clans parked some in solahma units, and the New Dallas Memory Core put it back on a line in the Jihad. A 3025 list doesn't have one. A Jihad list might, and it still doesn't play like a 1N.</p>
+            <p>The 1S is Defiance on Hesperus II from 2857, and for a long stretch it was the only Griffin still being built. PPC out. A large laser and two mediums in, the rack cut to an LRM 5, four extra heat sinks so it can shoot those lasers and jump in the same turn. The 1N cannot do that. They weren't frightened of the PPC's heat. The 1N had nothing for you inside three hexes except fists, and the Succession Wars were full of people who got inside three hexes. In Classic it's a medium-range brawler. The Alpha Strike card is 2/2/0, so don't take it to do the 1N's job. A Lyran player in 3025 isn't wrong to want it. It's nineteen BV cheaper and it can still shoot when the fight arrives.</p>
+            <p>Helm and the Clan Invasion produced the usual pile of refits, and there were two of them in 3049, not one. Defiance, Kallon and Norse built the GRF-1DS as the new FedCom standard: LRM 20, large pulse laser, XL engine. Then the Combine took Marduk and inherited the line, which is why a "FedCom" Griffin turns up in Kurita colours. Earthwerks and Brigadier built the GRF-3M for Marik the same year: ER PPC, LRM 20, also on an XL. Then FedCom took Oliver and inherited that one. I have had both on the same bay floor. They are not the same repair, and neither of them is "the" Invasion Griffin.</p>
+            <p>Project Phoenix is the first time somebody redesigned it instead of swapping a gun between battles. Defiance and Kallon built the GRF-6S. Victory joined after Wolf's Dragoons sold the light fusion engine to the Combine and the Free Worlds League, which is also why a League update exists. ComStar had the 6CS built, C3i and ECM on an XL, and it started showing up in Word of Blake units. If a ComStar machine is suddenly in Blakist hands, I assume the worst and I'm usually right. Of that generation the 6S is the one I'd want in the bay: ER PPC, LRM 15, two ER mediums, light engine. A side torso doesn't end the day.</p>
+            <p>Two rows in the table are people, not production. Sparky is Elle Bennett's, Fifth Donegal Guards. She had the LRM pulled and five medium lasers put in, and she kept the PPC. Francine was the Dragoon who pulled the rebuilt Black Widow Company out at the Royal Pass of the Ridges in 3070. Her 6S had the ER PPC swapped for a snub-nose, an extra ER medium, and a small laser facing aft. Francine II is the experimental follow-up, and the write-up says the mix of old frame and captured gear gave it heat trouble and jump-jet trouble. I believe the write-up. Mixed tech on a Griffin frame always means I'm going to be in it up to my elbows. They're on the list because the Master Unit List has them. I wouldn't requisition either.</p>
+
+            <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Griffins available in the same era</strong>. Not against the Shadow Hawk. The trap test is worked out on the Alpha Strike cards, same as every other guide on this site. The notes under the cards are the Classic record sheet, which is the game most of you are actually playing.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 0 of the 24 Griffin variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+            <p>Zero failures, on a list this long, surprised me. The variants keep changing what the machine is for, instead of doing the same thing worse. Jets pulled and a laser boat left behind, a stealth fit, a C3 node, a sixty-ton primitive. None of those is a worse 1N. The closest call was the GRF-3RG against the GRF-1RG. Same Alpha Strike damage, neither of them jumps, CASE on the newer one, forty-six BV between them. Forty-six is more than three percent of 1167, so the old one doesn't fail the test. I ran it twice. On paper the 3RG should have buried it.</p>
+
+            <h2>The variants worth arguing about</h2>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-1A: the heavy that didn't last</h3>
+                    <span class="tier tier-situational">Situational</span>
+                </div>
+                <p class="vstats">60 tons &middot; BV 1024 &middot; PV 25 &middot; Sniper &middot; 2465<br>
+                Walk 4 / Run 6 / Jump 3 &middot; 11 Single &middot; 290 Fusion Engine<br>
+                1x Primitive Prototype PPC, 1x LRM 5</p>
+                <p>The 2465 prototype, and the only Griffin that isn't fifty-five tons. Walk four, jump three, a prototype PPC, an LRM 5. Field it when the scenario is early enough that a prototype is the point. Next to a 1N, in any era they share, you're paying for less gun and less jump.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-1N: the one on the ridge</h3>
+                    <span class="tier tier-pick">Worth it</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 1272 &middot; PV 31 &middot; Sniper &middot; 2492<br>
+                Walk 5 / Run 8 / Jump 5 &middot; 12 Single &middot; 275 Fusion Engine<br>
+                1x PPC, 1x LRM 10</p>
+                <p>The one they mean when they say Griffin. PPC in the right arm, LRM 10 and both bins in the right torso, jump five, standard 275, BV 1272. Nothing else in the Succession Wars gives you an 18-hex gun and jump five for less, and the machines that beat it show up centuries later and cost more. Read the heat block before you fire both off a hill. Missile while you're moving, PPC once you've stopped, fists inside three hexes. The sheet gives you Battlefists for a reason.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-2N: the Royal</h3>
+                    <span class="tier tier-solid">Solid</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 1606 &middot; PV 38 &middot; Skirmisher &middot; 2751<br>
+                Walk 5 / Run 8 / Jump 5 &middot; 11 IS Double &middot; 275 Fusion Engine<br>
+                1x ER PPC, 2x SRM 6</p>
+                <p>Star League Royal, and not a better 1N. ER PPC, two SRM 6s, ECM, CASE, doubles. In Classic it wants to be close enough for the SRMs, which is the opposite of what you brought a Griffin for. The Alpha Strike card is 3/3/1. Long range got worse, and you're up 334 BV. It also wasn't on anybody's line for most of the Succession Wars. New Dallas put it back in the Jihad. If your list is 3025, you don't have one. If you do have one, don't play it like the PPC-and-LRM machine.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-1S: the Lyran who took the PPC out</h3>
+                    <span class="tier tier-solid">Solid</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 1253 &middot; PV 31 &middot; Skirmisher &middot; 2857<br>
+                Walk 5 / Run 8 / Jump 5 &middot; 16 Single &middot; 275 Fusion Engine<br>
+                1x Large Laser, 2x Medium Laser, 1x LRM 5</p>
+                <p>Hesperus II, 2857, and for years the only new Griffin coming off a line. PPC gone. Large laser, two mediums, an LRM 5, sixteen single sinks. It can jump and fire the lasers without the spiral a 1N gets for being greedy. They were giving it a close gun, not fixing the heat. Alpha Strike damage is 2/2/0. Don't take it to snipe. Take it when you know the fight is going to come to you. Nineteen BV under the 1N.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-3M: the invasion answer</h3>
+                    <span class="tier tier-pick">Worth it</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 1521 &middot; PV 33 &middot; Sniper &middot; 3049<br>
+                Walk 5 / Run 8 / Jump 5 &middot; 13 IS Double &middot; 275 XL Engine<br>
+                1x ER PPC, 1x Small Laser, 1x LRM 20</p>
+                <p>Marik ordered it in 3049, Earthwerks and Brigadier. FedCom ended up with a pile once they took Oliver. ER PPC, LRM 20, a small laser for when they get close, double sinks, BV 1521. In Classic the Hermes 275 XL is what kills it: one side torso and I'm writing the machine off. Alpha Strike gives it 2/3/3, which is the reach the 1N was stretching for. Invasion or Civil War, if the pilot accepts the engine, this is the one I sign out.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-6S: Project Phoenix, finished</h3>
+                    <span class="tier tier-pick">Worth it</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 1781 &middot; PV 37 &middot; Sniper &middot; 3066<br>
+                Walk 5 / Run 8 / Jump 5 &middot; 10 IS Double &middot; 275 Light Engine<br>
+                2x ER Medium Laser, 1x ER PPC, 1x LRM 15</p>
+                <p>Vicore's rebuild. ER PPC, LRM 15, two ER medium lasers, light engine, BV 1781. The line to read is the engine. A light engine is not an XL. I can lose a side torso on this and still have a Griffin to patch. Alpha Strike lists the structure at 3, the same number it gives the XL fits, which is the card leaving out the bit that matters. Open the record sheet.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>GRF-3N: the one that kept the engine</h3>
+                    <span class="tier tier-pick">Worth it</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 1560 &middot; PV 34 &middot; Sniper &middot; 3093<br>
+                Walk 5 / Run 8 / Jump 5 &middot; 11 IS Double &middot; 275 Fusion Engine<br>
+                1x ER PPC, 1x Enhanced LRM 10</p>
+                <p>3093, Earthwerks on Tiber, built for Marik-Stewart and then it turned up everywhere. ER PPC, enhanced LRM 10, CASE II, and a standard 275. That's the line I care about. A side torso is a week in the bay, not a replacement machine. Alpha Strike says 2/2/2, armour 6, structure 5, BV 1560. That's a damage bracket back from the 6S and 221 BV less. From the Republic on, if you want one that still behaves while it's hurt, this is the one I'd put my name on.</p>
+            </div>
+
+            <div class="vcard">
+                <div class="vcard-head">
+                    <h3>Griffin C: the bill</h3>
+                    <span class="tier tier-pick">Worth it</span>
+                </div>
+                <p class="vstats">55 tons &middot; BV 2131 &middot; PV 45 &middot; Sniper &middot; 3144<br>
+                Walk 6 / Run 9 / Jump 9 &middot; 11 IS Double &middot; 330 XL Engine<br>
+                1x ER PPC, 1x Streak LRM 10</p>
+                <p>3144 refit, and not one house's private toy. Clan ER PPC, Streak LRM 10, jump nine, XL. In Classic the Streak means you stop throwing missiles into misses, and jump nine will cook you if you use it the way the 1N pilots already misuse jump five. Alpha Strike prints 3/3/3 at BV 2131. That's more than a stock Atlas AS7-D at 1897, on a fifty-five ton frame, and the engine is an XL again. Field it if the force can. If I'm the one recovering it, I'd rather see a 6S.</p>
+            </div>
+
+            <h3>The rest of the list</h3>
+            <p>The GRF-1RG and the GRF-3RG pull the jump jets. What's left is a laser boat, and on the Alpha Strike card that's 4/3/0, no reach at all. Fine if that was the order. Useless if you wanted a Griffin. The 1RG has an excuse: a pair of them stand by the Archon's throne, and nobody is jumping in a throne room, so the jets came out and the short guns went in. The Master Unit List has it from 2597. Sarna calls it a Succession Wars skirmisher, which is later than the sheet. The GRF-1DS is the FedCom LRM 20 and large pulse on an XL. It works, including for the Combine after they took Marduk. Just don't expect me to put the side torso back on. The GRF-5M is a Free Worlds light Gauss. It stays cool and it doesn't hit very hard. The GRF-5K is the Combine machine, jump eight and a light PPC. Right one if the map is hills. Wrong one if you needed the big gun.</p>
+            <p>The GRF-5L is Capellan and Canopian stealth armour. The GRF-6R is the Republic stealth fit with a Thunderbolt 10. The GRF-6CS is the ComStar machine, and the Word of Blake's, with C3i and an ECM suite on an XL. The GRF-6S2 carries a C3 slave and a targeting computer. You know before you look at the guns whether your force uses any of that. If it doesn't, you're paying Battle Value for a box I have to keep powered and that you will never switch on. The GRF-4R and the GRF-4N are strikers. They close, and they're done with the long range, so don't park them on the ridge. Sparky, Sparky 2.0, Francine, Francine II and the Almstedt are somebody's personal machine. Sparky 2.0 is the only one of those I'd call Solid off the sheet. The others are Situational because you brought a pilot, not a production variant.</p>
+
+            <h2>On the table</h2>
+            <p><strong>Piloting one.</strong> Pick the ridge before you need it. At 5/8/5 you can get there, and every hex you jump costs heat the PPC wanted. Land, plant, and fire both if you're cold. If you have to keep moving, walk. If you have to jump, fire the LRM and leave the PPC until the turn you stop. Partial cover suits it. Keep the right side off their best gun. The PPC, the launcher and the only ammunition are all over there. A torso hit on a 1N isn't the mess it is on a <a href="/shadow-hawk" style="color:#ff8c00;">Shadow Hawk</a>, one bin instead of three, but it's still the bin, and it's the bin that takes the arm with it.</p>
+            <p><strong>Fighting one.</strong> Make it jump, then make it jump again. A Griffin that's jumping isn't firing both guns, and two turns of that puts a 1N on a shutdown roll. Get inside six hexes. The LRM is in minimum range the whole way, and inside three the PPC joins it. Then you're fighting fists. Good fists, but fists. Take the right arm and the PPC is gone. Take the right torso and the arm goes too, along with the missiles. Against the XL fits, the 3M and the 1DS and the ones like them, ignore the arm and take a side torso. That's the kill. Against a 1N or a 3N you have to actually finish it, standard engine, and the legs are worth shooting on any of them. A Griffin that can't jump is a 5/8 PPC with a missile rack. There are cheaper ways to get that.</p>
+            <p><strong>What I see go wrong.</strong> Pilots jump and alpha every turn, hit the teens, and tell the table the Griffin runs hot. The sheet doesn't. They do. The other one is treating every variant as a 1N with different paint. A 4R will walk into your face. A 5L won't be on the sensors you were using. Read the engine before you decide where to stand. An XL changes which torso I tell you to shoot.</p>
+
+            <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Griffin does not have one behaviour. The engine reads the role tag on the variant, and this chassis splits almost in half: 10 Skirmishers and 9 Snipers, with 3 Missile Boats and 2 Strikers making up the rest of the 24.</p>
+            <ul>
+                <li>The <strong>GRF-1N</strong>, the <strong>GRF-3M</strong>, the <strong>GRF-6S</strong> and the <strong>GRF-3N</strong> are Snipers. They hold a lane and they do not come and get you.</li>
+                <li>The <strong>GRF-2N</strong> and the laser boats play as Skirmisher, and they will spend the movement the snipers hoard.</li>
+                <li>The <strong>GRF-1DS</strong> and the <strong>GRF-5M</strong> are Missile Boats. They are happy at the back, and the 1DS in particular will try to keep the LRM 20 in arc rather than use the jump jets for anything heroic.</li>
+                <li>The <strong>GRF-4R</strong> and the <strong>GRF-4N</strong> are Strikers. They close.</li>
+            </ul>
+            <p>Swapping a 1N for a 4R does not give you "a Griffin that is a bit different." It changes the shape of the game. The sniper wants you to walk into a firing lane you should have refused. The striker comes and finds you.</p>
+
+            <h2>All 24 variants</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0. Grouped by the era the variant was introduced, not by every era it can still be fielded.</p>
+            <p>Want to see the Griffin GRF-1N, GRF-3M and GRF-6S side by side? <a href="/compare?m=griffin-grf-1n,griffin-grf-3m,griffin-grf-6s" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other variant.</p>
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Age of War</th></tr>
+<tr><td class="vname">GRF-1A</td><td>2465</td><td class="num">1024</td><td class="num">25</td><td>Sniper</td><td class="wpn">1x Primitive Prototype PPC, 1x LRM 5</td><td class="num">1/1/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-1N</td><td>2492</td><td class="num">1272</td><td class="num">31</td><td>Sniper</td><td class="wpn">1x PPC, 1x LRM 10</td><td class="num">1/2/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Star League</th></tr>
+<tr><td class="vname">GRF-1RG</td><td>2597</td><td class="num">1167</td><td class="num">33</td><td>Skirmisher</td><td class="wpn">1x Large Laser, 3x Medium Laser, 2x Small Laser, 2x Machine Gun</td><td class="num">4/3/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-2N</td><td>2751</td><td class="num">1606</td><td class="num">38</td><td>Skirmisher</td><td class="wpn">1x ER PPC, 2x SRM 6</td><td class="num">3/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Succession War</th></tr>
+<tr><td class="vname">GRF-1S</td><td>2857</td><td class="num">1253</td><td class="num">31</td><td>Skirmisher</td><td class="wpn">1x Large Laser, 2x Medium Laser, 1x LRM 5</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Succession War</th></tr>
+<tr><td class="vname">GRF-1E &#x27;Sparky&#x27;</td><td>3035</td><td class="num">1449</td><td class="num">34</td><td>Skirmisher</td><td class="wpn">5x Medium Laser, 1x PPC</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-3RG</td><td>3048</td><td class="num">1213</td><td class="num">33</td><td>Skirmisher</td><td class="wpn">1x Large Pulse Laser, 1x Medium Laser, 2x Medium Pulse Laser, 2x Small Pulse Laser, 2x Machine Gun</td><td class="num">4/3/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">GRF-1DS</td><td>3049</td><td class="num">1285</td><td class="num">32</td><td>Missile Boat</td><td class="wpn">1x Large Pulse Laser, 1x LRM 20</td><td class="num">2/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">GRF-3M</td><td>3049</td><td class="num">1521</td><td class="num">33</td><td>Sniper</td><td class="wpn">1x ER PPC, 1x Small Laser, 1x LRM 20</td><td class="num">2/3/3</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">GRF-1DS (Almstedt)</td><td>&mdash;</td><td class="num">1204</td><td class="num">29</td><td>Skirmisher</td><td class="wpn">1x Large Pulse Laser, 1x LRM 15</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Civil War</th></tr>
+<tr><td class="vname">GRF-5M</td><td>3066</td><td class="num">1224</td><td class="num">29</td><td>Missile Boat</td><td class="wpn">1x Light Gauss Rifle, 1x Small Laser, 1x LRM 10</td><td class="num">2/2/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">GRF-6S</td><td>3066</td><td class="num">1781</td><td class="num">37</td><td>Sniper</td><td class="wpn">2x ER Medium Laser, 1x ER PPC, 1x LRM 15</td><td class="num">2/3/3</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">GRF-6CS</td><td>3067</td><td class="num">1695</td><td class="num">41</td><td>Sniper</td><td class="wpn">2x ER Medium Laser, 1x ER PPC, 1x LRM 15</td><td class="num">3/3/3</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">GRF-5L</td><td>3070</td><td class="num">1742</td><td class="num">44</td><td>Skirmisher</td><td class="wpn">3x Medium Laser, 1x Plasma Rifle, 1x MML 5</td><td class="num">3/3/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-6S (Francine)</td><td>3070</td><td class="num">1778</td><td class="num">36</td><td>Skirmisher</td><td class="wpn">3x ER Medium Laser, 1x Snub-Nose PPC, 1x Small Laser, 1x LRM 15</td><td class="num">2/3/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-5K</td><td>3071</td><td class="num">1390</td><td class="num">40</td><td>Missile Boat</td><td class="wpn">1x Light PPC, 1x LRM 10, 1x ER Medium Laser</td><td class="num">2/2/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">GRF-6S (Francine II)</td><td>3071</td><td class="num">2249</td><td class="num">33</td><td>Skirmisher</td><td class="wpn">3x ER Medium Laser, 1x Snub-Nose PPC, 1x LRM 15</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-1E2 &#x27;Sparky 2.0&#x27;</td><td>3074</td><td class="num">1862</td><td class="num">36</td><td>Skirmisher</td><td class="wpn">1x ER PPC, 3x ER Medium Laser, 2x Medium Laser</td><td class="num">3/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">GRF-4R</td><td>3076</td><td class="num">1412</td><td class="num">39</td><td>Striker</td><td class="wpn">1x Snub-Nose PPC, 1x ER Medium Laser, 1x MML 5</td><td class="num">3/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Republic</th></tr>
+<tr><td class="vname">GRF-4N</td><td>3083</td><td class="num">1591</td><td class="num">28</td><td>Striker</td><td class="wpn">1x Plasma Rifle, 3x ER Medium Laser</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-6R</td><td>3085</td><td class="num">1515</td><td class="num">40</td><td>Sniper</td><td class="wpn">1x Rotary AC/2, 1x ER Small Laser, 1x Thunderbolt 10</td><td class="num">2/2/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">GRF-3N</td><td>3093</td><td class="num">1560</td><td class="num">34</td><td>Sniper</td><td class="wpn">1x ER PPC, 1x Enhanced LRM 10</td><td class="num">2/2/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Republic</th></tr>
+<tr><td class="vname">GRF-6S2</td><td>3123</td><td class="num">1870</td><td class="num">36</td><td>Sniper</td><td class="wpn">1x ER PPC, 1x LRM 15, 1x ER Medium Laser</td><td class="num">2/2/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Dark Age</th></tr>
+<tr><td class="vname">Griffin C</td><td>3144</td><td class="num">2131</td><td class="num">45</td><td>Sniper</td><td class="wpn">1x ER PPC, 1x Streak LRM 10</td><td class="num">3/3/3</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>Where and when you can field it</h2>
+            <p>Availability for the GRF-1N, straight off the Master Unit List. It is not a house machine. From the Star League through the early Republic it is filed as Inner Sphere general issue, and after that it retreats to mercenaries, the Periphery, the Raven Alliance and the Scorpion Empire. The Capellans who bought theirs rather than building them are inside "Inner Sphere General" for most of that run, which is why they do not get a line of their own.</p>
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Star League (2571 - 2780)</td><td>Inner Sphere General, Mercenary, Periphery General, Star League General</td></tr>
+<tr><td class="vname">Early Succession War (2781 - 2900)</td><td>Clan Cloud Cobra, Clan Ice Hellion, Clan Jade Falcon, Inner Sphere General, Mercenary, Periphery General, Star League in Exile</td></tr>
+<tr><td class="vname">Late Succession War - LosTech (2901 - 3019)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Late Succession War - Renaissance (3020 - 3049)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General, Raven Alliance</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Escorpión Imperio, Mercenary, Periphery General, Raven Alliance</td></tr>
+<tr><td class="vname">Dark Age (3131 - 3150)</td><td>Escorpión Imperio, Mercenary, Periphery General, Raven Alliance, Scorpion Empire</td></tr>
+<tr><td class="vname">ilClan (3151 - 9999)</td><td>Mercenary, Periphery General, Raven Alliance, Scorpion Empire</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h2>Related designs</h2>
+            <div class="fam-grid">
+                <div class="fam">
+                    <h3>Griffin IIC</h3>
+                    <p class="vstats">40 tons &middot; Clan &middot; 8 variants &middot; BV 1106 to 1952</p>
+                    <p>Introduced in 2852. Fifteen tons lighter. The Clans kept the jump-and-shoot idea and rebuilt it as a second-line machine. Cousin, not a row in the table above.</p>
+                </div>
+            </div>
+
+            <h2>Other machines that do the same job</h2>
+            <div class="fam-grid">
+                <div class="fam">
+                    <h3><a href="/shadow-hawk" style="color:#e8e8e8;">Shadow Hawk</a></h3>
+                    <p class="vstats">55 tons &middot; Inner Sphere &middot; 26 variants &middot; BV 851 to 1779</p>
+                    <p>The lance mate, not the same job. Cheaper, shorter reach, and an ammunition bin in every torso. The comparison is in the section above.</p>
+                </div>
+                <div class="fam">
+                    <h3>Wolverine</h3>
+                    <p class="vstats">55 tons &middot; Inner Sphere &middot; 23 variants &middot; BV 867 to 1925</p>
+                    <p>The other fifty-five tonner people put in the same lance. Jump five, and a machine you can drop in the middle of a fight before you've decided what the fight is. The comparison is in the section above.</p>
+                </div>
+                <div class="fam">
+                    <h3>Vindicator</h3>
+                    <p class="vstats">45 tons &middot; Inner Sphere &middot; 12 variants &middot; BV 966 to 1739</p>
+                    <p>Forty-five tons and the same idea with less of everything. PPC, LRM 5, a medium and a small, jump four. The VND-1R is BV 1024 and it moves 4/6/4, so it does the Griffin's work more slowly and for less money. It also has a gun that still works up close, which the 1N doesn't.</p>
+                </div>
+            </div>
+
+            <h2>Take it to the table</h2>
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Griffin in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+            <h2>Common questions</h2>
+            <div class="faq">
+                <h3>What is the best Griffin variant?</h3>
+                <p>In a Succession Wars or 3025 game, the GRF-1N at BV 1272. Once the Clans are on the map, the GRF-3M, if you can live with the XL. From the Civil War on, the GRF-6S has the better guns and a light engine, and the GRF-3N is the one that kept a standard engine. The Griffin C is the strongest card on the chassis and it costs BV 2131.</p>
+
+                <h3>Why does the Griffin overheat?</h3>
+                <p>On the GRF-1N, it doesn't, unless the pilot jumps and fires both guns. A PPC is 10 heat and an LRM 10 is 4, against 12 single sinks. A five-hex jump is another 5, and it replaces the walking heat rather than stacking on it. One of those turns ends on 7, a movement penalty. A second ends on 14: +2 to hit, a worse movement penalty, and a shutdown roll avoided on a 4. Fire the LRM while you jump. Fire the PPC once you've stopped. Inside three hexes, punch.</p>
+
+                <h3>Is the Griffin a good mech for beginners?</h3>
+                <p>Yes. One long-range gun, one missile launcher, jump jets, and a heat problem you can see on the sheet. It teaches bracketing and what movement actually costs, without a twelve-weapon record sheet in the way. Read the heat section once before the first game.</p>
+
+                <h3>Is the Griffin better than a Shadow Hawk?</h3>
+                <p>Not in Classic, and not as a straight swap. The 1N is a PPC and an LRM 10, jump five, BV 1272. The SHD-2H is an AC/5, a medium laser, an LRM 5 and an SRM 2, jump three, BV 1064, with ammunition in all three torsos. You're paying 208 BV for 18 hexes of PPC and two more hexes of jump. Inside three hexes the Griffin is down to its fists and the Hawk is still shooting. On the Alpha Strike cards that's 1/2/2 against 2/2/1. They end up in the same lance because they aren't doing the same work.</p>
+
+                <h3>Was the Griffin originally a heavy mech?</h3>
+                <p>Yes. The GRF-1A of 2465 is a sixty-ton primitive heavy. The 2492 production model is fifty-five tons, and it was still called a heavy when it came out, built for close assaults. Bigger machines took that job. Earthwerks kept building it, and once the weight classes were standardised it was a medium, tasked with long-range fire support. Every Griffin after the 1A is fifty-five tons.</p>
+
+                <h3>What is the Griffin IIC?</h3>
+                <p>A forty-ton Clan machine introduced in 2852, not a variant of the fifty-five ton Griffin. It keeps the general idea, jump jets and a reach weapon, and shares very little else. It has its own eight variants and it is not ranked in the table on this page.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'griffin';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Griffin variant?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In a Succession Wars or 3025 game, the GRF-1N at BV 1272. Once the Clans are on the map, the GRF-3M, if you can live with the XL. From the Civil War on, the GRF-6S has the better guns and a light engine, and the GRF-3N is the one that kept a standard engine. The Griffin C is the strongest card on the chassis and it costs BV 2131."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the Griffin overheat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "On the GRF-1N, it doesn't, unless the pilot jumps and fires both guns. A PPC is 10 heat and an LRM 10 is 4, against 12 single sinks. A five-hex jump is another 5, and it replaces the walking heat rather than stacking on it. One of those turns ends on 7, a movement penalty. A second ends on 14: +2 to hit, a worse movement penalty, and a shutdown roll avoided on a 4. Fire the LRM while you jump. Fire the PPC once you've stopped. Inside three hexes, punch."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Griffin a good mech for beginners?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. One long-range gun, one missile launcher, jump jets, and a heat problem you can see on the sheet. It teaches bracketing and what movement actually costs, without a twelve-weapon record sheet in the way. Read the heat section once before the first game."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Griffin better than a Shadow Hawk?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not in Classic, and not as a straight swap. The 1N is a PPC and an LRM 10, jump five, BV 1272. The SHD-2H is an AC/5, a medium laser, an LRM 5 and an SRM 2, jump three, BV 1064, with ammunition in all three torsos. You're paying 208 BV for 18 hexes of PPC and two more hexes of jump. Inside three hexes the Griffin is down to its fists and the Hawk is still shooting. On the Alpha Strike cards that's 1/2/2 against 2/2/1. They end up in the same lance because they aren't doing the same work."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Was the Griffin originally a heavy mech?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The GRF-1A of 2465 is a sixty-ton primitive heavy. The 2492 production model is fifty-five tons, and it was still called a heavy when it came out, built for close assaults. Bigger machines took that job. Earthwerks kept building it, and once the weight classes were standardised it was a medium, tasked with long-range fire support. Every Griffin after the 1A is fifty-five tons."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Griffin IIC?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A forty-ton Clan machine introduced in 2852, not a variant of the fifty-five ton Griffin. It keeps the general idea, jump jets and a reach weapon, and shares very little else. It has its own eight variants and it is not ranked in the table on this page."
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

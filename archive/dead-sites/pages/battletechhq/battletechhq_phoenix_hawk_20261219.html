@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Phoenix Hawk variant ranked by a MechTech. The jumping 45-ton recon benchmark, the hand-held large laser, and which of its 31 refits to take.">
+    <meta name="keywords" content="Phoenix Hawk BattleTech, best Phoenix Hawk variant, PXH-1, PXH-1K, PXH-3K, Orguss Industries, Inner Sphere Battle Lance, BattleTech medium mech">
+    <title>Phoenix Hawk: Variants Ranked &amp; How to Play It | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/phoenix-hawk">
+    <meta property="og:title" content="Phoenix Hawk: Variants Ranked &amp; How to Play It">
+    <meta property="og:description" content="All 31 Phoenix Hawk variants ranked, from the 2568 PXH-1 to the Dark Age, and why it set the standard for reconnaissance BattleMechs.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/phoenix-hawk">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/phoenix-hawk.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Phoenix Hawk: Variants Ranked &amp; How to Play It">
+    <meta name="twitter:description" content="All 31 Phoenix Hawk variants ranked, from the 2568 PXH-1 to the Dark Age, and why it set the standard for reconnaissance BattleMechs.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/phoenix-hawk.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/phoenix-hawk#article","headline":"Phoenix Hawk: Variants Ranked & How to Play It","description":"Every Phoenix Hawk variant ranked by a MechTech. The jumping 45-ton recon benchmark, the hand-held large laser, and which of its 31 refits to take.","image":"https://battletechhq.com/assets/images/og/phoenix-hawk.jpg","url":"https://battletechhq.com/phoenix-hawk","mainEntityOfPage":"https://battletechhq.com/phoenix-hawk","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","breadcrumb":{"@id":"https://battletechhq.com/phoenix-hawk#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/phoenix-hawk#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Phoenix Hawk","item":"https://battletechhq.com/phoenix-hawk"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Phoenix Hawk</p>
+
+        <div class="mech-hero">
+            <h1>Phoenix Hawk</h1>
+            <p class="sub">45 tons &middot; Inner Sphere &middot; 31 variants &middot; 2568 to 3142</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/phoenix-hawk-schematic.webp" type="image/webp">
+                    <img src="assets/images/phoenix-hawk-schematic.png"
+                         alt="Illustration of a Phoenix Hawk BattleMech holding its large laser like a rifle, jump jet housings on its back"
+                         width="309" height="418" loading="eager" decoding="async">
+                </picture>
+                <figcaption>Forty-five tons, six jump jets, and a large laser it carries like a rifle and can, in theory, drop.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>It carries its main gun in its hand.</p>
+                <p>Not built into the forearm the way almost every other BattleMech does it. The Phoenix Hawk's large laser is a hand-held weapon, a rifle in a fist, and the design is one of the very few with a quirk that lets the pilot throw it away. I have never seen anybody actually do it. I have seen a lot of people pose the miniature like they are about to.</p>
+                <p><strong>It was built to look first.</strong> The Terran Hegemony introduced the PXH-1 in 2568 as a reconnaissance machine, and the idea behind it is credited to Orguss Industries: take the light Stinger's chassis, reinforce it, and scale it up to forty-five tons. The result walked six, ran nine and jumped six, with a large laser, two medium lasers, two machine guns and good communications gear for passing back what it saw.</p>
+                <p>It became the benchmark. For a long time, when someone wrote down what a reconnaissance BattleMech should be, they were describing a Phoenix Hawk. The Star League Defense Force built recon lances around it, and when the Star League fell, the Phoenix Hawk carried on in every House army that could still get parts.</p>
+                <p>Its look has a history of its own. The original artwork was licensed from a Japanese animated series, and when that became a legal problem in the 1990s the art was pulled. For years the Phoenix Hawk was one of the "Unseen": still in the rules, with no picture. It has since been redrawn, and that redrawn machine is the one you will find in the Inner Sphere Battle Lance ForcePack.</p>
+                <p><strong>What it is.</strong> Forty-five tons, walking six and running nine on a 270-rated fusion engine, with six jump jets on almost every variant. 31 configurations on record, the earliest from 2568, the newest from 3142.</p>
+            </div>
+            </div>
+        </div>
+
+        
+
+        <aside class="rules-update" aria-label="Rules update">
+            <p><strong>2026 Core Rulebook:</strong> Ultra autocannons no longer jam, so the Clan-built C can double-tap its twin Ultra AC/2s every turn. A failed MASC roll is now one critical check on a random leg instead of two automatic crits, which makes the PXH-3S and 7S much safer to push. <a href="/articles/core-rulebook-changes">What changed in the new rules &rarr;</a></p>
+        </aside>
+
+        <div class="mech-body">
+
+                        <h2>Why it earns its tonnage</h2>
+            <p>Forty-five tons, walk six, run nine, jump six. Most mediums of the Succession Wars run at five and jump less, if they jump at all. The Phoenix Hawk gets light-mech mobility and still carries a large laser, which was the whole point: a scout that can see something and then do something about it.</p>
+            <p>On the Alpha Strike card the PXH-1 is 2/2/0. The price for the movement is armour. With 4 on the card, it takes hits like a much lighter machine, and a Phoenix Hawk that stands still is a Phoenix Hawk that is about to leave the game.</p>
+            <p><strong>What never changed.</strong> 29 of the 31 variants keep the jump jets, and 27 of them keep the 270 engine's walk six. Almost every refit changes the guns and leaves the legs alone.</p>
+
+                        <h2>Five centuries of scouting</h2>
+            <p>The Star League Defense Force used it as the standard recon medium, and its good communications gear made it a natural command machine for light lances. When the Star League fell, the Phoenix Hawk stayed in every House army, and its quirks still include Command BattleMech, Improved Communications and Ubiquitous, which says a lot about how it was used.</p>
+            <p>The Clan Invasion brought a wave of upgrades. Achernar BattleMechs built the PXH-3D with endo steel and two ER large lasers, MASC went into the 3S and the Lyran 7S, and the Draconis Combine built the jumpless 2K. Later the Capellans added stealth armour, C3 versions appeared, and somebody in the Dark Age built the PXH-99, a nearly immobile armoured box that only shares the name.</p>
+
+                        <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Phoenix Hawk configurations</strong>, almost always within the same era. These are separate builds with different armour and structure, so the Trap test has something to measure. It finds one: the PXH-3D (Jiemin), which the PXH-3PL beats for less.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 31 Phoenix Hawk variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+
+                        <h2>The variants worth arguing about</h2>
+            <p>All 31 are in the table further down. These are the ones that change how you think about the chassis.</p>
+
+            <div class="vcard">
+  <div class="vcard-head">
+    <h3>PXH-1: the original recon benchmark</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1041 &middot; PV 26 &middot; Skirmisher &middot; 2568<br>
+  Walk 6 / Run 9 / Jump 6 &middot; 10 Single &middot; 270 Fusion Engine<br>
+  2x Medium Laser, 2x Machine Gun, 1x Large Laser</p>
+  <p>The original. Large laser, two mediums, two machine guns, six jump jets. Light on armour and heat sinks, but it is one of the most mobile mediums of its era and the template every later variant works from.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>PXH-1K: no jump jets, more armour</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1073 &middot; PV 29 &middot; Skirmisher &middot; 2603<br>
+  Walk 6 / Run 9 / Jump 0 &middot; 13 Single &middot; 270 Fusion Engine<br>
+  2x Medium Laser, 1x Large Laser, 1x Small Laser</p>
+  <p>House Kurita took the jump jets out and spent the weight on armour, a small laser and three heat sinks. It cannot fly any more, but it hits harder at short range than any early Phoenix Hawk and costs less than a PXH-1D.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>PXH-3K: the Clan Invasion upgrade</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1359 &middot; PV 32 &middot; Striker &middot; 3050<br>
+  Walk 6 / Run 9 / Jump 6 &middot; 12 IS Double &middot; 270 XL Engine<br>
+  2x ER Large Laser, 2x Medium Pulse Laser</p>
+  <p>Two ER large lasers and two medium pulse lasers, keeping the jump jets. Three, three and two on the card. If you want a jumping Phoenix Hawk in the Clan Invasion era, take this one.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>PXH-3PL: the best value of the Civil War</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1244 &middot; PV 34 &middot; Striker &middot; 3067<br>
+  Walk 6 / Run 9 / Jump 6 &middot; 12 IS Double &middot; 270 XL Engine<br>
+  2x Medium Pulse Laser, 1x Large Pulse Laser, 2x ER Small Laser</p>
+  <p>A large pulse laser, two medium pulses and two ER small lasers. Four damage at short and medium for under 1250 Battle Value. The best value Phoenix Hawk of the Civil War.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>PXH-99: the one that should not exist</h3>
+    <span class="tier tier-situational">Situational</span>
+  </div>
+  <p class="vstats">45 tons &middot; BV 1444 &middot; PV 26 &middot; Juggernaut &middot; 3134<br>
+  Walk 1 / Run 2 / Jump 2 &middot; 10 IS Double &middot; 45 Fusion Engine<br>
+  2x ER Medium Laser, 2x ER Small Laser, 1x Large X-Pulse Laser</p>
+  <p>A failed Dark Age experiment: walk one, armour 11, and almost no reason to exist. Field it for the joke.</p>
+</div>
+
+                        <h2>On the table</h2>
+            <p><strong>Piloting one.</strong> Jump every turn you can. The six jump jets are your armour. A Phoenix Hawk that jumps behind something, shoots the large laser and jumps away gives the enemy a terrible target. One that walks into the open has four points of armour and will be gone in two turns. Use it to spot for your heavier machines, take the shots that come to you, and never trade fire with something bigger.</p>
+            <p><strong>Opposing one.</strong> Hit it once and keep hitting it. It is fragile, and every point of damage counts. Do not waste long shots on it while it is jumping. Wait until it lands in the open, then put everything you have into it. At 1041 to 2187 Battle Value, the old ones are cheap enough to come in pairs.</p>
+
+                        <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Phoenix Hawk is mostly an aggressive machine: 22 of the 31 variants are tagged Striker.</p>
+            <ul>
+                <li>The Strikers will close on anything already hurt, and with six jump jets they get there fast.</li>
+                <li>The 8 Skirmishers, including the original <strong>PXH-1</strong>, keep moving and reposition rather than chase.</li>
+                <li>The <strong>PXH-99</strong> is a Juggernaut that walks one hex a turn. It will not be coming for you.</li>
+                <li>The <strong>PXH-1K</strong> and <strong>PXH-2K</strong> cannot jump, which makes them much easier to predict.</li>
+            </ul>
+            <p>A Striker Phoenix Hawk diving onto a damaged unit is a good lesson in keeping your wounded machines covered.</p>
+
+                        <h2>All 31 variants</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.</p>
+            <p>Want to see the Phoenix Hawk PXH-1, PXH-1K and PXH-3K side by side? <a href="/compare?m=phoenix-hawk-pxh-1,phoenix-hawk-pxh-1k,phoenix-hawk-pxh-3k" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other variant.</p>
+
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Age of War</th></tr>
+<tr><td class="vname">PXH-1</td><td>2568</td><td>1041</td><td>26</td><td>Skirmisher</td><td class="wpn">2x Medium Laser, 2x Machine Gun, 1x Large Laser</td><td class="num">2/2/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Star League</th></tr>
+<tr><td class="vname">PXH-1D</td><td>2586</td><td>1083</td><td>26</td><td>Skirmisher</td><td class="wpn">2x Medium Laser, 1x Large Laser</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-2</td><td>2599</td><td>1145</td><td>30</td><td>Striker</td><td class="wpn">2x Medium Laser, 1x Large Laser</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-1K</td><td>2603</td><td>1073</td><td>29</td><td>Skirmisher</td><td class="wpn">2x Medium Laser, 1x Large Laser, 1x Small Laser</td><td class="num">3/2/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">PXH-1b &#x27;Special&#x27;</td><td>2760</td><td>1512</td><td>28</td><td>Skirmisher</td><td class="wpn">2x Medium Laser, 2x Machine Gun, 1x ER PPC, 1x ER Large Laser</td><td class="num">2/2/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-1c &#x27;Special&#x27;</td><td>2765</td><td>1443</td><td>31</td><td>Striker</td><td class="wpn">2x Medium Laser, 2x Machine Gun, 1x Snub-Nose PPC, 1x ER Large Laser</td><td class="num">3/2/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Succession War</th></tr>
+<tr><td class="vname">PXH-1-EC</td><td>2819</td><td>1206</td><td>29</td><td>Skirmisher</td><td class="wpn">2x Prototype ER Medium Laser (CP), 1x Improved Large Laser, 1x Anti-Missile System</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">C</td><td>2831</td><td>1396</td><td>31</td><td>Striker</td><td class="wpn">2x Medium Pulse Laser, 2x Ultra AC/2, 2x Machine Gun</td><td class="num">3/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Succession War - Renaissance</th></tr>
+<tr><td class="vname">PXH-3S</td><td>3042</td><td>1237</td><td>37</td><td>Striker</td><td class="wpn">2x Medium Laser, 2x Machine Gun, 1x Large Pulse Laser, 1x Anti-Missile System</td><td class="num">3/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-3M</td><td>3045</td><td>1307</td><td>27</td><td>Striker</td><td class="wpn">2x ER Large Laser, 2x Medium Pulse Laser, 1x Machine Gun, 1x Anti-Missile System</td><td class="num">2/2/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-3D</td><td>3048</td><td>1315</td><td>30</td><td>Striker</td><td class="wpn">2x ER Large Laser, 2x Medium Pulse Laser, 1x Anti-Missile System</td><td class="num">3/3/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">PXH-2K</td><td>3050</td><td>1271</td><td>34</td><td>Striker</td><td class="wpn">4x Medium Laser, 1x ER Large Laser, 1x Small Laser</td><td class="num">4/3/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">PXH-3K</td><td>3050</td><td>1359</td><td>32</td><td>Striker</td><td class="wpn">2x ER Large Laser, 2x Medium Pulse Laser</td><td class="num">3/3/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">PXH-3M (Masters)</td><td>3051</td><td>1154</td><td>30</td><td>Striker</td><td class="wpn">2x SRM 4, 2x Medium Pulse Laser, 1x Machine Gun, 1x ER Large Laser, 1x Anti-Missile System</td><td class="num">3/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-1bC</td><td>3052</td><td>1174</td><td>27</td><td>Skirmisher</td><td class="wpn">2x Medium Laser, 1x Narc, 1x ER Large Laser, 1x Flamer</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Civil War</th></tr>
+<tr><td class="vname">PXH-3D (Jiemin)</td><td>3065</td><td>1322</td><td>34</td><td>Striker</td><td class="wpn">1x Medium X-Pulse Laser, 1x Large X-Pulse Laser</td><td class="num">2/2/0</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by PXH-3PL</span></td></tr>
+<tr><td class="vname">PXH-4L</td><td>3066</td><td>1282</td><td>35</td><td>Striker</td><td class="wpn">2x ER Medium Laser, 2x Machine Gun, 1x ER Large Laser</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-3PL</td><td>3067</td><td>1244</td><td>34</td><td>Striker</td><td class="wpn">2x Medium Pulse Laser, 1x Large Pulse Laser, 2x ER Small Laser</td><td class="num">4/4/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">PXH-6D</td><td>3067</td><td>1665</td><td>33</td><td>Striker</td><td class="wpn">4x ER Medium Laser, 1x ER PPC</td><td class="num">3/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-7CS</td><td>3067</td><td>1281</td><td>31</td><td>Skirmisher</td><td class="wpn">2x ER Medium Laser, 1x ER Large Laser, 1x iNarc</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-7S</td><td>3067</td><td>1496</td><td>40</td><td>Striker</td><td class="wpn">4x Medium Laser, 1x Large Pulse Laser, 1x Small Laser</td><td class="num">3/3/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">PXH-4L (Sante)</td><td>3068</td><td>1442</td><td>36</td><td>Striker</td><td class="wpn">2x ER Medium Laser, 2x Machine Gun, 1x ER Large Laser, 1x TAG</td><td class="num">2/2/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-5L</td><td>3069</td><td>1530</td><td>34</td><td>Skirmisher</td><td class="wpn">2x ER Medium Laser, 1x Plasma Rifle</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-7K</td><td>3070</td><td>1241</td><td>35</td><td>Striker</td><td class="wpn">1x ER Medium Laser, 1x Snub-Nose PPC</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">PXH-4W</td><td>3079</td><td>1395</td><td>35</td><td>Striker</td><td class="wpn">2x Light PPC, 2x ER Medium Laser</td><td class="num">2/2/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-8CS</td><td>3080</td><td>1442</td><td>37</td><td>Striker</td><td class="wpn">2x Snub-Nose PPC</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Republic</th></tr>
+<tr><td class="vname">PXH-4M</td><td>3087</td><td>1327</td><td>31</td><td>Striker</td><td class="wpn">2x Light PPC, 2x Medium X-Pulse Laser, 2x Small X-Pulse Laser</td><td class="num">3/3/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Dark Age</th></tr>
+<tr><td class="vname">PXH-99</td><td>3134</td><td>1444</td><td>26</td><td>Juggernaut</td><td class="wpn">2x ER Medium Laser, 2x ER Small Laser, 1x Large X-Pulse Laser</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">C 2</td><td>3140</td><td>2187</td><td>43</td><td>Striker</td><td class="wpn">2x Medium Pulse Laser, 2x AP Gauss Rifle, 1x Large Pulse Laser</td><td class="num">4/4/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">PXH-9</td><td>3140</td><td>1244</td><td>37</td><td>Striker</td><td class="wpn">2x Medium Laser, 2x Light Machine Gun, 1x Large X-Pulse Laser</td><td class="num">3/3/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">PXH-7KJ &#x27;Jasmine&#x27;</td><td>3142</td><td>1513</td><td>29</td><td>Striker</td><td class="wpn">2x ER Medium Laser, 1x Snub-Nose PPC, 1x Rocket Launcher 10</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Where and when you can field it</h2>
+            <p>Availability for the PXH-1 by era, straight off the Master Unit List.</p>
+
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Star League (2571 - 2780)</td><td>Draconis Combine, Federated Suns, Free Worlds League, Lyran Commonwealth, Mercenary, Periphery General, Star League General</td></tr>
+<tr><td class="vname">Early Succession War (2781 - 2900)</td><td>Clan Ghost Bear, Clan Ice Hellion, Clan Jade Falcon, Inner Sphere General, Mercenary, Periphery General, Star League in Exile</td></tr>
+<tr><td class="vname">Late Succession War - LosTech (2901 - 3019)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Late Succession War - Renaissance (3020 - 3049)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Escorpión Imperio, Federated Suns, Filtvelt Coalition, Free Worlds League (Non-Aligned Worlds), Free Worlds League (Oriente Protectorate), Free Worlds League (Regulan Fiefs), Free Worlds League (Rim Commonality), Lyran Commonwealth, Marian Hegemony, Mercenary, Taurian Concordat</td></tr>
+<tr><td class="vname">Dark Age (3131 - 3150)</td><td>Escorpión Imperio, Filtvelt Coalition, Marian Hegemony, Mercenary, Scorpion Empire</td></tr>
+<tr><td class="vname">ilClan (3151 - 9999)</td><td>Filtvelt Coalition, Marian Hegemony, Mercenary, Scorpion Empire</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Other machines doing a similar job</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Stinger</h3>
+  <p class="vstats">20 tons &middot; Mixed &middot; 17 variants &middot; BV 341 to 754</p>
+  <p>The light scout whose chassis the Phoenix Hawk was built from. Half the weight, the same job, and a lot less armour.</p>
+</div>
+<div class="fam">
+  <h3>Wolverine</h3>
+  <p class="vstats">55 tons &middot; Inner Sphere &middot; 23 variants &middot; BV 867 to 1925</p>
+  <p>Ten tons heavier and a little slower. Carries more armour and three weapons for three range bands.</p>
+</div>
+<div class="fam">
+  <h3>Griffin</h3>
+  <p class="vstats">55 tons &middot; Inner Sphere &middot; 24 variants &middot; BV 1024 to 2249</p>
+  <p>Another jumping medium, built around one long-range PPC. Heavier and slower, but much harder to kill.</p>
+</div>
+</div>
+
+                        <h2>Take it to the table</h2>
+
+
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Phoenix Hawk in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+                        <h2>Common questions</h2>
+
+
+            <div class="faq">
+                <h3>What is the best Phoenix Hawk variant?</h3>
+                <p>For Succession Wars games, the PXH-1 is the reference point and the PXH-1K is the pick if you would rather brawl than jump. Once Clan Invasion technology is allowed, the PXH-2K and PXH-3K both hit much harder. The PXH-3PL is the best value of the Civil War refits.</p>
+
+                <h3>Is the Phoenix Hawk in a starter box?</h3>
+                <p>No, but it is in the Inner Sphere Battle Lance ForcePack, alongside the Warhammer, Rifleman and Wasp, which is how most players end up owning one.</p>
+
+                <h3>Can the Phoenix Hawk really drop its gun?</h3>
+                <p>Yes. The large laser is built as a hand-held weapon, and the design carries the Jettison-Capable Weapon quirk for it. It is the only Phoenix Hawk quirk most players ever notice, and it almost never comes up in a game.</p>
+
+                <h3>Why is the Phoenix Hawk one of the &quot;Unseen&quot;?</h3>
+                <p>Its original artwork was licensed from a Japanese animated series. When that licence became a legal problem in the 1990s, the art was pulled and the design spent years without an official picture. Catalyst later redrew it, and the Phoenix Hawk you see today is that newer design.</p>
+
+                <h3>Who builds the Phoenix Hawk?</h3>
+                <p>The Terran Hegemony introduced it in 2568, and the idea of building it on a reinforced Stinger chassis is credited to Orguss Industries. Over the centuries it was built by many others, including Achernar BattleMechs, Alshain Weapons, Ceres Metals Industries and Earthwerks Incorporated.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Phoenix Hawk variant?",
+      "acceptedAnswer": {"@type": "Answer", "text": "For Succession Wars games, the PXH-1 is the reference point and the PXH-1K is the pick if you would rather brawl than jump. Once Clan Invasion technology is allowed, the PXH-2K and PXH-3K both hit much harder. The PXH-3PL is the best value of the Civil War refits."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Phoenix Hawk in a starter box?",
+      "acceptedAnswer": {"@type": "Answer", "text": "No, but it is in the Inner Sphere Battle Lance ForcePack, alongside the Warhammer, Rifleman and Wasp, which is how most players end up owning one."}
+    },
+    {
+      "@type": "Question",
+      "name": "Can the Phoenix Hawk really drop its gun?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. The large laser is built as a hand-held weapon, and the design carries the Jettison-Capable Weapon quirk for it. It is the only Phoenix Hawk quirk most players ever notice, and it almost never comes up in a game."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the Phoenix Hawk one of the \"Unseen\"?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Its original artwork was licensed from a Japanese animated series. When that licence became a legal problem in the 1990s, the art was pulled and the design spent years without an official picture. Catalyst later redrew it, and the Phoenix Hawk you see today is that newer design."}
+    },
+    {
+      "@type": "Question",
+      "name": "Who builds the Phoenix Hawk?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The Terran Hegemony introduced it in 2568, and the idea of building it on a reinforced Stinger chassis is credited to Orguss Industries. Over the centuries it was built by many others, including Achernar BattleMechs, Alshain Weapons, Ceres Metals Industries and Earthwerks Incorporated."}
+    }
+  ]
+}
+</script>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'phoenix-hawk';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+</body>
+</html>

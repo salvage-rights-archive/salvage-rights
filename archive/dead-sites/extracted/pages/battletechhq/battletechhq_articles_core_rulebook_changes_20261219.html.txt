@@ -1,0 +1,179 @@
+SOURCE: https://battletechhq.com/articles/core-rulebook-changes/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_articles_core_rulebook_changes_20261219.html
+TITLE: New BattleTech Core Rulebook: What Changed | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+The New BattleTech Core Rulebook: What Changed and What It Means for Your Force
+By David White Updated 18 December 2026 First published 18 December 2026
+In September 2026 Catalyst released the BattleTech Core Rulebook, the centrepiece of the line refresh they called Refit & Redeployment. It's a 272-page hardcover, and it replaces both Total Warfare and the BattleMech Manual as the book you play from. It came out alongside the new Starter Box and Core Box, after six months of public playtesting with five playtest packets.
+The first thing to say is the most reassuring one. This is not a new edition. Your miniatures, your mapsheets and your Technical Readouts all still work. Catalyst's own figure is that fewer than 0.05% of record sheets need any change at all, and those are only the units carrying Watchdog CEWS or Bombast lasers. If you've got a folder of printed sheets, keep it.
+What did change is a long list of small things, and a handful of them shift how particular 'Mechs play. Catalyst published a master changelog of well over a hundred line items. I've gone through it and pulled out the ones you'll actually notice at the table, then what they mean for the 'Mechs on this site.
+The Short Version
+If you only read one section, read this one. These are the changes most likely to come up in an ordinary game:
+Ultra autocannons no longer jam. Double-tap as often as your ammo and heat allow.
+Autocannons survive their first critical hit. The first crit no longer knocks out the gun.
+Standing up is easier. Standing attempts get a −1 to the Piloting roll, and they no longer build heat.
+Legs, hips and gyros hurt less. Smaller Piloting penalties across the board, and a destroyed leg still leaves you Walk 1 / Run 2.
+MechWarriors take less damage. An ammo explosion is one pilot hit instead of two, and internal explosions cap at 20 damage.
+Punches and kicks are both −1 to hit. Punches got easier, kicks got a little harder.
+ECM got narrower and C3 got tougher. ECM only affects units inside its bubble, and it no longer shuts a C3 network off completely.
+Skidding is gone. So is the Construction Factor for buildings, replaced by a simpler threshold system.
+The Weapon Attack Phase is now the Ranged Attack Phase. Same phase, new name, and you'll hear it a lot.
+Movement, Falling and Getting Back Up
+The theme here is less time lying on the ground. The old rules punished leg damage so hard that a 'Mech with one bad hit often spent the rest of the game falling over. The new book softens nearly all of it.
+Standing: standing attempts get −1 to the Piloting Skill Roll (it was 0), and each attempt no longer adds a point of heat.
+Leg damage: a 'Mech with a destroyed leg moves Walk 1 / Run 2 (it was Run 1), and leg damage can never drop you below that. One leg's damage causes at most one Piloting roll, unless both legs are gone.
+Hips: a hip hit now costs 1 MP and makes level changes harder, instead of halving your movement. The Piloting modifier dropped from +2 to +1. Hip crutching is gone because it isn't needed.
+Gyro: a gyro hit is +2 to Piloting rolls (it was +3), and gyro or leg damage only forces a running roll if you actually moved a hex.
+Feet: foot actuator hits no longer cause or modify Piloting rolls at all.
+Water: depth 2+ costs 2 MP instead of 3, and walking into water no longer forces a roll. Running in still does.
+Backward level changes are now a standard rule rather than an option.
+Roads cut the cost of level changes by 1 MP for units moving along them.
+Falls: rear damage from a fall now only happens on a 1 on a D6, and the Facing After Fall table has been deleted.
+Shutting down no longer needs an immediate +3 Piloting roll.
+Two things left core. Skidding is gone, which will make urban players very happy, and Mechanical Jump Boosters moved out of the core book.
+Shooting
+The to-hit system itself, the one we cover in GATOR: How To-Hit Numbers Work , is the same. A few of the modifiers around it moved:
+Multiple targets: each target beyond the first is now a flat +1. The extra penalty for a secondary target outside your front arc is gone.
+Aimed shots (the ones you get against an immobile target or with a targeting computer) now hit the location you chose on a 4+ on one D6. It used to be 6 to 8 on 2D6, so this is a big jump, from 44% to 50%, and simpler to remember.
+Torso twists and arm flips can be declared in either the Ranged or the Physical Attack Phase.
+Area-effect weapons and artillery no longer get the −4 for an immobile target.
+Weapon and Equipment Changes
+This is where your force can actually feel different. Here are the changes to the weapons you're most likely to own:
+Weapon or system | What changed |
+Ultra autocannons | No longer jam. At all. |
+All autocannons | The first critical hit no longer disables the gun |
+Rotary autocannons | Unjamming happens in the Movement Phase and doesn't stop the 'Mech doing anything else. Rounds no longer get stuck in a jam |
+Heavy and Improved Heavy Gauss | No Piloting roll for firing |
+PPC with capacitor | No longer burns out on an attack roll of 2 |
+Extended-range LRMs | No longer halve their cluster result at minimum range, and can use Artemis |
+MRMs | The +1 to-hit penalty is gone, replaced by −1 on the Cluster Hits roll |
+Machine gun arrays | +2 on the Cluster Hits roll |
+Flamers | The BattleMech Manual's enhanced flamer rule is now standard |
+Anti-Missile System | Can fire twice a turn and can stop a flight of missiles completely. The roll is reversed, so high is now good |
+Artillery (including Arrow IV) | A fixed +4 to hit, using the standard indirect fire rules |
+Armour-piercing and precision AC ammo | More shots per ton (AP goes from half a ton's worth to 80%, precision to 60%), and AP has no to-hit penalty |
+MASC | A failed roll is now one critical check on a random leg, instead of two automatic leg crits |
+CASE II | Works differently: locations it protects get −1 on critical checks |
+Laser-reflective armour | No longer halves heat damage |
+The Bombast laser was rewritten completely, which is why its record sheets are among the few that need a tweak. And there are two brand new weapons, the light and heavy plasma rifles. Artillery cannons, the Radical Heat Sink System and the Blue Shield Particle Field Damper moved into core from the advanced books.
+Physical Attacks
+Physical combat got a real overhaul, mostly in the direction of making it simpler and more predictable.
+Punches are now −1 to hit (they were 0), and the punch hit location table now reads the same way round as the standard one.
+Kicks are now −1 (they were −2). Firing a leg weapon only stops you kicking with that leg.
+Everything resolves at once. Punches, kicks, charges, death from above and pushes all happen simultaneously, so being pushed out of a hex no longer cancels your own attack.
+Charges deal damage based on your Target Movement Modifier instead of hexes moved. A light 'Mech sprinting the length of the map hits a lot less hard than it used to. A missed charge no longer moves you, and an interrupted charge can switch to another physical attack.
+Death from above: the attacker's Piloting roll after a successful DFA is +2, down from +4.
+Clubs force a Piloting roll on a hit, can hit prone 'Mechs, and picking one up only takes the Ranged Attack Phase.
+Lances and claws lose their +1 to hit, and maces no longer make you roll when you miss.
+Heat, Ammo Explosions and Your MechWarrior
+The heat scale itself works the same way. What changed is how much it hurts the pilot inside and what happens when things go bang.
+Internal explosions deal one MechWarrior hit instead of two, and are capped at 20 points of damage. CASE and CASE II have new results to match.
+A new "component explosion" category covers equipment that explodes, as opposed to ammunition. Those do a fixed 2 damage for every slot the item takes up.
+Heat explosions use a simpler rule for picking which ammo slot cooks off.
+Life support damage got harsher. With a damaged life support system you take a pilot hit from 10 heat (it was 15), and two from 20 (it was 26).
+Consciousness rolls only use the highest number when several pilot hits land in the same phase.
+Electronics: ECM, C3 and Probes
+ECM now only affects hostile units directly inside its radius. You no longer trace a line of sight through the bubble.
+C3 networks are no longer switched off by ECM. Instead, half of the to-hit bonus is lost. A C3 lance is now much harder to shut down.
+Active probes cancel smoke's to-hit and line of sight effects within their range.
+Command consoles no longer give an initiative bonus.
+Terrain, Buildings and the Battlefield
+The core book now includes a lot that used to live in Tactical Operations: fog, foliage, ice, mud, sand, snow, swamp and unstable ground; fire and smoke; and night, gravity, low visibility, snowfall and wind. Jungle now counts as woods. Water no longer blocks line of sight, but you can't shoot across the water line.
+Buildings lose the old Construction Factor. Instead, an attack has to beat the building's threshold and then pass a destroy check to turn the hex to rubble. The new civilian buildings collapse the moment they take damage or a 'Mech walks in.
+Battlefield Support assets now move in the normal initiative order instead of before the 'Mechs, and they roll to hit separately for each damage cluster.
+Missions and Building a Force
+The genuinely new chapter is Missions, a framework for setting up a pick-up game without anyone writing a scenario. Forces are built to a Scale, and each step of Scale is 2,000 Battle Value. Catalyst recommend Scale 3, so 6,000 BV a side. Your BV is adjusted for pilot skill using a table in the book, so an elite crew costs you more. There are a dozen scenarios with random complications, six of which are balanced for larger games.
+Unequal numbers games now use front-loaded initiative as standard, and an optional initiative die has been added. The Lance Builder already shows BV per 'Mech, which makes hitting a Scale target quick.
+What It Means for Your Force
+Most 'Mechs play almost exactly as they did. A few don't, and if you own any of these, it's worth knowing:
+Ultra autocannon 'Mechs are the big winners. The jam was the entire cost of a double-tap. Without it, a Rifleman RFL-5M , a Shadow Hawk SHD-5M or a Dire Wolf Prime can fire twice every turn and only worry about heat and ammo. The Ultra AC/20 on the Timber Wolf W becomes a far more reliable threat.
+Heavy Gauss 'Mechs get steadier. No Piloting roll to fire means no more falling over from your own gun. The Highlander HGN-694 , the Crusader CRD-8S and 9S and the Atlas AS7-S2 and AS8-S all benefit.
+Brawlers keep fighting longer. Softer leg, hip and gyro rules and fewer pilot hits mean an assault 'Mech that takes an early crit isn't out of the game. That helps slow, heavy designs more than anything.
+Fast chargers lose some punch. Charge damage no longer scales with hexes moved, so the light 'Mech that sprints in and rams is less of a threat. Death from above, on the other hand, is safer to attempt, which suits a Highlander .
+MASC is less frightening. A Locust with MASC lit now risks one critical check on a leg rather than two guaranteed crits. And punching a Locust that's got too close is now easier.
+Arrow IV is simpler and more predictable. A flat +4 under the normal indirect fire rules, which matters for the Catapult CPLT-C3 and C5 .
+MRM boats hit more often. Losing the +1 to hit is worth more than the small cluster penalty. Good news for the Catapult CPLT-K5 and the Crusader CRD-5K.
+C3 lances got stronger and ECM got weaker. If your plan was to switch off an enemy C3 network with one Guardian suite, that plan no longer works.
+Watch your life support. Once it's damaged, a hot-running 'Mech starts hurting its pilot from 10 heat. Hot designs like the Marauder or the Warhammer need more care once that crit lands.
+Do You Need to Buy It?
+If you play regularly with other people, yes, eventually. It's the rulebook everyone else will be using, and it's the one events and new players will start from. If you already own the BattleMech Manual, nothing stops you finishing a campaign on the old rules, and your miniatures and record sheets carry straight over.
+If you play on MegaMek, the switch has already happened. Since version 0.51 in August 2026, the Core rules are MegaMek's default, and Total Warfare is an option you pick in the game settings. Our MegaMek guide covers getting set up.
+Want the new numbers at the table? The printable Classic cheat sheet puts the turn sequence, to-hit modifiers, heat scale and physical attacks on one page, with every change above marked.
+Where This Comes From
+Everything above comes from Catalyst's published master changelog for the Core Rulebook, their Refit & Redeployment announcement , and the errata released since. Some rules got small adjustments between the playtest and print, so if something here doesn't match your copy, trust the book, check the official errata , and tell me so I can fix it.
+More in Gameplay & Strategy
+Lance Building Guide
+Alpha Strike vs Classic BattleTech
+Heat Management Explained
+All guides and articles →
+Building to a Scale? The Missions chapter builds forces in 2,000 BV steps. The Lance Builder totals BV as you go.
+📬 Stay in the Loop
+New guides, lore deep-dives, and lance builder updates — straight to your inbox. No spam, unsubscribe any time.
+First name
+Email address
+Subscribe Free →
+Privacy Policy
+📺 BattleTech Down Under
+Video lore, battle reports, and painting guides.
+▶ Watch on YouTube
+Questions? Drop me a line.
+🔥 Popular Guides
+Beginner's Guide
+Painting Tutorial
+Lance Building Guide
+Where to Buy
+🔧 Free Tools
+Lance Builder & Force Planner
+Game Tracker (Classic & Alpha Strike)
+Paint Scheme Planner
+⚡ Quick Links
+Sarna.net Wiki
+Official Store
+MegaMek Software
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

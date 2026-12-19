@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Wolverine variant ranked by a MechTech. The starter-box WVR-6R, the laser in its head, the Kurita refit with no jump jets, and how to play one.">
+    <meta name="keywords" content="Wolverine BattleTech, best Wolverine variant, WVR-6R, WVR-6K, Norse BattleMech Works, Kallon Industries, A Game of Armored Combat, BattleTech medium mech">
+    <title>Wolverine: Variants Ranked &amp; How to Play It | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/wolverine">
+    <meta property="og:title" content="Wolverine: Variants Ranked &amp; How to Play It">
+    <meta property="og:description" content="All 23 Wolverine variants ranked, from the 2471 original to the WVR-10D, and why the starter-box 6R is still the one to learn on.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/wolverine">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/wolverine.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wolverine: Variants Ranked &amp; How to Play It">
+    <meta name="twitter:description" content="All 23 Wolverine variants ranked, from the 2471 original to the WVR-10D, and why the starter-box 6R is still the one to learn on.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/wolverine.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/wolverine#article","headline":"Wolverine: Variants Ranked & How to Play It","description":"Every Wolverine variant ranked by a MechTech. The starter-box WVR-6R, the laser in its head, the Kurita refit with no jump jets, and how to play one.","image":"https://battletechhq.com/assets/images/og/wolverine.jpg","url":"https://battletechhq.com/wolverine","mainEntityOfPage":"https://battletechhq.com/wolverine","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","breadcrumb":{"@id":"https://battletechhq.com/wolverine#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/wolverine#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Wolverine","item":"https://battletechhq.com/wolverine"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Wolverine</p>
+
+        <div class="mech-hero">
+            <h1>Wolverine</h1>
+            <p class="sub">55 tons &middot; Inner Sphere &middot; 23 variants &middot; 2471 to 3143</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/wolverine-schematic.webp" type="image/webp">
+                    <img src="assets/images/wolverine-schematic.png"
+                         alt="Illustration of a Wolverine BattleMech, the autocannon in its right forearm and the missile launcher on its shoulder"
+                         width="309" height="418" loading="eager" decoding="async">
+                </picture>
+                <figcaption>Fifty-five tons, jump jets, and a medium laser mounted in the head right next to the pilot. That last part is not a misprint.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>Somebody put a laser in the head.</p>
+                <p>Not beside the head. In it. The WVR-6R carries its medium laser in a ball turret in the cockpit housing, a few centimetres from the pilot, and every Wolverine MechWarrior since has complained about the same two things: you cannot see out properly, and there is no room to move your elbows. Kallon had to wire in a fire-interrupt circuit so the pilot could not swing that turret round and shoot their own machine.</p>
+                <p><strong>And people loved it anyway.</strong></p>
+                <p>Norse BattleMech Works built the first one for the Federated Suns, who wanted a fast front-line medium, and the first four WVR-1Rs were delivered in 2471. The prototype ran a PPC that overheated badly enough to be a problem, so the team took it out and spent the weight on armour. That decision, armour over the big gun, is the whole Wolverine in one sentence.</p>
+                <p>Kallon Industries produced the WVR-6R in 2575 for the brand-new Star League Defense Force. An autocannon/5 in the right arm, an SRM 6 on the shoulder, the head laser, and five jump jets on a 275 fusion engine. It walks five, runs eight and jumps five, which is light-mech mobility on a machine that can take a hit.</p>
+                <p>That is the one in the box. If you bought A Game of Armored Combat, or the first Beginner Box before the Vindicator replaced it in 2022, you have a 6R on the shelf. It is a very good one to learn on, for reasons that have nothing to do with nostalgia.</p>
+                <p><strong>It does a bit of everything.</strong> The AC/5 reaches long range, the SRM 6 hits hard up close, and the jump jets let you choose where the fight happens. Nothing about it is exceptional. Nothing about it is bad. A new player learns range bands, heat, movement modifiers and terrain without the machine hiding any of it.</p>
+                <p>Then there is the name. The Clans had a Clan Wolverine once, and they wiped it out so completely that they will not say the name. When Clan Wolf took Kallon's Thermopolis lines in 3142, the Wolverine name was considered tainted and the production line was renamed. Five centuries of service, and the chassis outlived its own name in one of its factories.</p>
+                <p><strong>What it is.</strong> Fifty-five tons, walking five and running eight on a 275-rated fusion engine, with five jump jets on almost every variant. 23 configurations on record, the earliest from 2471, the newest from 3143.</p>
+            </div>
+            </div>
+        </div>
+
+        
+
+        <aside class="rules-update" aria-label="Rules update">
+            <p><strong>2026 Core Rulebook:</strong> Ultra autocannons no longer jam, so the WVR-7D and WVR-9R can double-tap every turn. Rotary ACs on the WVR-8D, 9D and 10D now unjam in the Movement Phase without losing the turn, and ECM no longer shuts off the C3 on the WVR-8C and 9W. <a href="/articles/core-rulebook-changes">What changed in the new rules &rarr;</a></p>
+        </aside>
+
+        <div class="mech-body">
+
+                        <h2>Why it earns its tonnage</h2>
+            <p>Fifty-five tons at walk five, run eight, jump five. Most mediums of the Succession Wars get two of those three. The Shadow Hawk next to it in the box weighs the same and jumps too, but only three hexes. The Griffin jumps and runs, but it puts everything into one PPC. The Wolverine gets the movement, keeps the armour and still has three weapons that cover every range band.</p>
+            <p>On the Alpha Strike card the 6R is 2/2/1. That is not a big number, and it does not need to be. You are paying for the fact that it can be anywhere on the map next turn and still be fighting when it gets there.</p>
+            <p><strong>What never changed.</strong> 21 of the 23 variants jump, and 17 keep an SRM 6 or a Streak SRM 6. Five centuries of refits, and almost nobody has been willing to take the missiles off it.</p>
+
+                        <h2>Five centuries in front-line service</h2>
+            <p>The Federated Suns asked for it, and the design that won was the one Norse BattleMech Works sent them. Then Kallon made it a Star League machine. The 6R served in the Reunification War and became one of the most common mediums of the Succession Wars, with the Free Worlds League as the largest user.</p>
+            <p>About a dozen companies built it over the centuries, Kallon, Gibson Federated, Free Worlds Defense Industries, Victory Industries and Taurus Territorial among them, which is why you see Wolverines in every House army and half the mercenary units in the Inner Sphere. When the Clans arrived, the Houses refitted it rather than replaced it: the 7D, 7K and 7M all date from 3050.</p>
+            <p>Its original Technical Readout artwork was pulled from print in the 1990s, so for years the Wolverine was one of the "Unseen". It was redrawn and brought back with new variants, and since 2019 it has been a box mech.</p>
+
+                        <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Wolverine configurations</strong>, almost always within the same era. These are separate builds, not OmniMech pods, so armour and structure genuinely differ from one variant to the next and the Trap test has something to work with.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 2 of the 23 Wolverine variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+
+                        <h2>The variants worth arguing about</h2>
+            <p>All 23 are in the table further down. These are the ones that change how you think about the chassis.</p>
+
+            <div class="vcard">
+  <div class="vcard-head">
+    <h3>WVR-6R: the one in the box</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">55 tons &middot; BV 1101 &middot; PV 30 &middot; Skirmisher &middot; 2575<br>
+  Walk 5 / Run 8 / Jump 5 &middot; 12 Single &middot; 275 Fusion Engine<br>
+  1x AC/5, 1x SRM 6, 1x Medium Laser</p>
+  <p>The starter-box Wolverine. AC/5, SRM 6, head laser, five jump jets, twelve heat sinks that keep it all cool. Not the strongest Star League Wolverine, but nothing gives you more flexibility for the Battle Value.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>WVR-6K: no jump jets, more lasers</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">55 tons &middot; BV 1248 &middot; PV 35 &middot; Skirmisher &middot; 2598<br>
+  Walk 5 / Run 8 / Jump 0 &middot; 14 Single &middot; 275 Fusion Engine<br>
+  1x Large Laser, 2x Medium Laser, 1x Small Laser, 1x SRM 6</p>
+  <p>The Draconis Combine took the jump jets and the autocannon out and filled the space with a large laser, two mediums, a small and fourteen heat sinks. It loses long-range damage and gains a much harder punch at short and medium. The best brawler of the early Wolverines.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>WVR-7K: the Clan Invasion brawler</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">55 tons &middot; BV 1331 &middot; PV 37 &middot; Skirmisher &middot; 3050<br>
+  Walk 5 / Run 8 / Jump 5 &middot; 13 IS Double &middot; 275 XL Engine<br>
+  1x Large Pulse Laser, 1x Small Pulse Laser, 2x SRM 6, 1x Medium Pulse Laser</p>
+  <p>Large and small pulse lasers, a medium pulse and two SRM 6 racks on double heat sinks. Four damage at short and medium on the card, for barely more than a 7D. The hardest-hitting Clan Invasion Wolverine.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>WVR-9R: the best value in the record</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">55 tons &middot; BV 1481 &middot; PV 39 &middot; Skirmisher &middot; 3089<br>
+  Walk 5 / Run 8 / Jump 5 &middot; 10 IS Double &middot; 275 XL Engine<br>
+  1x Ultra AC/10, 1x Streak SRM 6, 1x ER Medium Laser</p>
+  <p>An Ultra AC/10, a Streak SRM 6 and an ER medium. Four, four and two on the card for under 1500 Battle Value. The 6R&#x27;s idea, autocannon plus missiles plus laser, brought into the Republic era, and the best value Wolverine in the record.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>WVR-9W: built for a network</h3>
+    <span class="tier tier-situational">Situational</span>
+  </div>
+  <p class="vstats">55 tons &middot; BV 1404 &middot; PV 48 &middot; Striker &middot; 3073<br>
+  Walk 5 / Run 8 / Jump 7 &middot; 12 IS Double &middot; 275 XL Engine<br>
+  1x MML 5, 2x Light PPC, 1x ER Medium Laser</p>
+  <p>Twin light PPCs, an MML 5 and an improved C3 computer, with seven jump jets. Built for a C3i network and very good inside one.</p>
+</div>
+
+                        <h2>On the table</h2>
+            <p><strong>Piloting one.</strong> Use the jump jets. A 6R that walks into a firefight is a slightly better armoured Shadow Hawk. A 6R that jumps behind cover, fires, and jumps out again is the reason the chassis is still here. Keep the AC/5 for long range, and save the SRM 6 for when you have closed to six hexes or less. You have twelve heat sinks. Fire everything and jump the full five and you build a little heat each turn, so pick your turns. Watch the ammunition: twenty autocannon rounds and one ton of missiles go faster than you expect.</p>
+            <p><strong>Opposing one.</strong> Do not chase it. You will not catch a Wolverine that wants to leave, and it will happily trade shots from behind a hill. Make it come to you, punish it when it lands in the open, and remember the 7-series and later fits run XL engines: a hit to the side torso costs them far more than it would cost a 6R. At 867 to 1925 Battle Value, a Wolverine is never free, but the old ones are cheap enough to take two.</p>
+
+                        <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Wolverine is about as consistent as a chassis gets. 20 of the 23 variants are tagged Skirmisher.</p>
+            <ul>
+                <li>The Skirmishers, including the <strong>WVR-6R</strong>, will use their movement and jump jets to keep repositioning rather than sit still and trade.</li>
+                <li>The <strong>WVR-9W</strong> and <strong>WVR-9W2</strong> are Strikers, and with seven jump jets they will close on anything already hurt.</li>
+                <li>The <strong>WVR-10V2</strong> is the only Sniper. It holds a lane with the Gauss rifle and does not come to you.</li>
+                <li>The <strong>WVR-6K</strong> and <strong>WVR-9D</strong> cannot jump at all, which makes them much more predictable than the rest.</li>
+            </ul>
+            <p>A good opponent for a new player: the AI uses it the way the design intends, and it punishes you for standing in the open.</p>
+
+                        <h2>All 23 variants</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.</p>
+            <p>Want to see the Wolverine WVR-6R, WVR-6K and WVR-7K side by side? <a href="/compare?m=wolverine-wvr-6r,wolverine-wvr-6k,wolverine-wvr-7k" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other variant.</p>
+
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Age of War</th></tr>
+<tr><td class="vname">WVR-1R</td><td>2471</td><td>885</td><td>23</td><td>Skirmisher</td><td class="wpn">1x AC/5, 1x Medium Laser</td><td class="num">1/1/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">WVR-3R</td><td>2490</td><td>867</td><td>24</td><td>Skirmisher</td><td class="wpn">1x AC/5, 1x SRM 6, 1x Medium Laser</td><td class="num">2/2/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Star League</th></tr>
+<tr><td class="vname">WVR-6R</td><td>2575</td><td>1101</td><td>30</td><td>Skirmisher</td><td class="wpn">1x AC/5, 1x SRM 6, 1x Medium Laser</td><td class="num">2/2/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">WVR-6K</td><td>2598</td><td>1248</td><td>35</td><td>Skirmisher</td><td class="wpn">1x Large Laser, 2x Medium Laser, 1x Small Laser, 1x SRM 6</td><td class="num">3/3/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">WVR-6D</td><td>2612</td><td>1115</td><td>29</td><td>Skirmisher</td><td class="wpn">1x AC/10, 1x Medium Laser</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Succession War</th></tr>
+<tr><td class="vname">WVR-6M</td><td>2816</td><td>1291</td><td>32</td><td>Skirmisher</td><td class="wpn">1x Large Laser, 2x Medium Laser, 1x SRM 6</td><td class="num">2/2/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">WVR-7D</td><td>3050</td><td>1314</td><td>34</td><td>Skirmisher</td><td class="wpn">1x Ultra AC/5, 1x SRM 6, 1x Medium Pulse Laser</td><td class="num">3/3/1</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">WVR-7K</td><td>3050</td><td>1331</td><td>37</td><td>Skirmisher</td><td class="wpn">1x Large Pulse Laser, 1x Small Pulse Laser, 2x SRM 6, 1x Medium Pulse Laser</td><td class="num">4/4/0</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">WVR-7M</td><td>3050</td><td>1673</td><td>34</td><td>Skirmisher</td><td class="wpn">2x ER Large Laser, 1x SRM 6, 2x Medium Pulse Laser</td><td class="num">3/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Civil War</th></tr>
+<tr><td class="vname">WVR-8K</td><td>3064</td><td>1576</td><td>38</td><td>Skirmisher</td><td class="wpn">1x ER PPC, 1x ER Medium Laser, 1x Streak SRM 6, 1x Medium Pulse Laser</td><td class="num">4/4/1</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">WVR-8D</td><td>3066</td><td>1547</td><td>34</td><td>Skirmisher</td><td class="wpn">1x Rotary AC/2, 1x Streak SRM 6, 1x ER Medium Laser</td><td class="num">3/3/1</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by WVR-8K</span></td></tr>
+<tr><td class="vname">WVR-9D</td><td>3066</td><td>1369</td><td>38</td><td>Skirmisher</td><td class="wpn">1x Rotary AC/2, 1x Streak SRM 6, 2x Medium Pulse Laser, 1x TAG</td><td class="num">4/4/1</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">WVR-8C</td><td>3067</td><td>1447</td><td>39</td><td>Skirmisher</td><td class="wpn">1x Large Pulse Laser, 1x Small Pulse Laser, 2x Streak SRM 6, 1x Medium Pulse Laser</td><td class="num">4/4/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">WVR-7M2</td><td>3072</td><td>1752</td><td>36</td><td>Skirmisher</td><td class="wpn">1x Heavy PPC, 1x SRM 6, 2x Medium Pulse Laser</td><td class="num">3/4/2</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by WVR-9M</span></td></tr>
+<tr><td class="vname">WVR-9M</td><td>3073</td><td>1617</td><td>38</td><td>Skirmisher</td><td class="wpn">1x Heavy PPC, 1x Streak SRM 6, 1x ER Medium Laser</td><td class="num">3/4/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">WVR-9W</td><td>3073</td><td>1404</td><td>48</td><td>Striker</td><td class="wpn">1x MML 5, 2x Light PPC, 1x ER Medium Laser</td><td class="num">3/3/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">WVR-9K</td><td>3074</td><td>1419</td><td>33</td><td>Skirmisher</td><td class="wpn">1x Snub-Nose PPC, 3x Light Machine Gun, 1x Light Machine Gun Array, 2x Anti-BattleArmor Pods (B-Pods), 1x SRM 4</td><td class="num">2/2/0</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">WVR-9W2</td><td>3077</td><td>1480</td><td>49</td><td>Striker</td><td class="wpn">1x MML 5, 1x ER Small Laser, 2x Light PPC, 1x ER Medium Laser</td><td class="num">3/3/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Republic</th></tr>
+<tr><td class="vname">WVR-9R</td><td>3089</td><td>1481</td><td>39</td><td>Skirmisher</td><td class="wpn">1x Ultra AC/10, 1x Streak SRM 6, 1x ER Medium Laser</td><td class="num">4/4/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Republic</th></tr>
+<tr><td class="vname">WVR-10R</td><td>3115</td><td>1791</td><td>45</td><td>Skirmisher</td><td class="wpn">1x Snub-Nose PPC, 1x Streak SRM 6, 1x ER Medium Laser</td><td class="num">3/3/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">WVR-11M</td><td>3122</td><td>1778</td><td>35</td><td>Skirmisher</td><td class="wpn">1x Heavy PPC, 1x SRM 6, 1x Medium X-Pulse Laser</td><td class="num">3/3/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Dark Age</th></tr>
+<tr><td class="vname">WVR-10D</td><td>3143</td><td>1925</td><td>37</td><td>Skirmisher</td><td class="wpn">1x Rotary AC/5, 1x Streak SRM 6, 1x Medium X-Pulse Laser</td><td class="num">4/4/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">WVR-10V2</td><td>3143</td><td>1747</td><td>31</td><td>Sniper</td><td class="wpn">1x Gauss Rifle, 1x ER Medium Laser</td><td class="num">2/2/2</td><td><span class="tier tier-situational">Situational</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Where and when you can field it</h2>
+            <p>Availability for the WVR-6R by era, straight off the Master Unit List.</p>
+
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Star League (2571 - 2780)</td><td>Capellan Confederation, Federated Suns, Free Worlds League, Rim Worlds Republic - Home Guard, Rim Worlds Republic - Terran Corps, Star League General, Taurian Concordat</td></tr>
+<tr><td class="vname">Early Succession War (2781 - 2900)</td><td>Inner Sphere General, Mercenary, Star League in Exile, Taurian Concordat</td></tr>
+<tr><td class="vname">Late Succession War - LosTech (2901 - 3019)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Late Succession War - Renaissance (3020 - 3049)</td><td>ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Escorpión Imperio, Inner Sphere General, Mercenary, Periphery General</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Draconis Combine, Escorpión Imperio, Federated Suns, Lyran Commonwealth, Mercenary, Periphery General</td></tr>
+<tr><td class="vname">Dark Age (3131 - 3150)</td><td>Draconis Combine, Escorpión Imperio, Mercenary, Pirates, Scorpion Empire</td></tr>
+<tr><td class="vname">ilClan (3151 - 9999)</td><td>Mercenary, Pirates, Scorpion Empire</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Other medium machines doing a similar job</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Shadow Hawk</h3>
+  <p class="vstats">55 tons &middot; Inner Sphere &middot; 26 variants &middot; BV 851 to 1779</p>
+  <p>Its stablemate in the starter box. Same weight, also jumps, shorter hops, and spreads its weapons across every range band the same way.</p>
+</div>
+<div class="fam">
+  <h3>Griffin</h3>
+  <p class="vstats">55 tons &middot; Inner Sphere &middot; 24 variants &middot; BV 1024 to 2249</p>
+  <p>The other jumping medium everybody owns. Puts its weight into one long-range PPC instead of three weapons.</p>
+</div>
+<div class="fam">
+  <h3>Phoenix Hawk</h3>
+  <p class="vstats">45 tons &middot; Mixed &middot; 31 variants &middot; BV 1041 to 2187</p>
+  <p>Ten tons lighter and faster, with a large laser. What you take when you want the Wolverine&#x27;s mobility for less Battle Value.</p>
+</div>
+</div>
+
+                        <h2>Take it to the table</h2>
+
+
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Wolverine in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+                        <h2>Common questions</h2>
+
+
+            <div class="faq">
+                <h3>What is the best Wolverine variant?</h3>
+                <p>For Succession Wars games, the WVR-6R is the reference point and the 6K is the pick if you want to brawl. Once Clan-era technology is allowed, the WVR-7K and WVR-8K hit much harder, and the WVR-9R is the best value in the whole record.</p>
+
+                <h3>Which Wolverine comes in the starter boxes?</h3>
+                <p>The WVR-6R. It is in A Game of Armored Combat, and it was in the first Beginner Box until 2022, when the Vindicator replaced it. Both boxes include its record sheet.</p>
+
+                <h3>Why does the Wolverine have a laser in its head?</h3>
+                <p>The WVR-6R mounts its medium laser in a ball turret in the cockpit housing. It frees up space in the arms and torso, but pilots complain about cramped cockpits and poor visibility, and Kallon had to fit a fire-interrupt circuit so the turret could not shoot the machine itself.</p>
+
+                <h3>Who builds the Wolverine?</h3>
+                <p>Norse BattleMech Works designed the original for the Federated Suns in 2471, and Kallon Industries introduced the WVR-6R in 2575. About a dozen others built it later, including Gibson Federated, Free Worlds Defense Industries, Victory Industries and Taurus Territorial.</p>
+
+                <h3>Is the Wolverine good for beginners?</h3>
+                <p>Yes. It covers every range band, jumps, and runs cool, so a new player learns movement, heat and range without the machine hiding any of them. It is also forgiving: the 6R carries enough armour to survive a mistake.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Wolverine variant?",
+      "acceptedAnswer": {"@type": "Answer", "text": "For Succession Wars games, the WVR-6R is the reference point and the 6K is the pick if you want to brawl. Once Clan-era technology is allowed, the WVR-7K and WVR-8K hit much harder, and the WVR-9R is the best value in the whole record."}
+    },
+    {
+      "@type": "Question",
+      "name": "Which Wolverine comes in the starter boxes?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The WVR-6R. It is in A Game of Armored Combat, and it was in the first Beginner Box until 2022, when the Vindicator replaced it. Both boxes include its record sheet."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the Wolverine have a laser in its head?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The WVR-6R mounts its medium laser in a ball turret in the cockpit housing. It frees up space in the arms and torso, but pilots complain about cramped cockpits and poor visibility, and Kallon had to fit a fire-interrupt circuit so the turret could not shoot the machine itself."}
+    },
+    {
+      "@type": "Question",
+      "name": "Who builds the Wolverine?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Norse BattleMech Works designed the original for the Federated Suns in 2471, and Kallon Industries introduced the WVR-6R in 2575. About a dozen others built it later, including Gibson Federated, Free Worlds Defense Industries, Victory Industries and Taurus Territorial."}
+    },
+    {
+      "@type": "Question",
+      "name": "Is the Wolverine good for beginners?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Yes. It covers every range band, jumps, and runs cool, so a new player learns movement, heat and range without the machine hiding any of them. It is also forgiving: the 6R carries enough armour to survive a mistake."}
+    }
+  ]
+}
+</script>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'wolverine';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+</body>
+</html>

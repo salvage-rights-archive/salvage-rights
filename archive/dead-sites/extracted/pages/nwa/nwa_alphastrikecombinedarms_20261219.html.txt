@@ -1,0 +1,170 @@
+SOURCE: https://nwa.org.au/alphastrikecombinedarms/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/nwa/nwa_alphastrikecombinedarms_20261219.html
+TITLE: AlphaStrikeCombinedArms - Nunawading Wargames Association
+
+Skip to content
+Home
+About Us
+Expand
+Committee
+Contact Us
+Where & When
+Expand
+Club Calendar
+Tournaments & Events
+Find a Game
+Membership
+Expand
+Member Benefits
+Join or Renew
+Member Hub
+Expand
+My Membership Card
+Share a Game Highlight
+Club Blog
+Shop
+Login
+Cart
+Toggle Menu
+Battletech | Science Fiction & Fantasy
+AlphaStrikeCombinedArms
+By NWAadmin
+11/01/2024 04/12/2026
+Alpha Strike 400 PV Tournament
+Inner Sphere Combined Arms
+A 400 PV combined arms force is a viable option in the Alpha Strike Tournament. It just takes a little finesse to build a force within the tournament restrictions.
+Force Registry
+Using MUL I have created a 11 unit force with a PV of 400. This force fulfils the criteria as follows:
+Force
+Unit | Type | Role | Ammo | Base PV  | Skill | Final PV  | HMMf
+PV/5 |
+Alacorn Heavy Tank Mk. VI  | Combat Vehicle  | Sniper | | 39 | 3 | 47 | 10 |
+Alacorn Heavy Tank Mk. VI  | Combat Vehicle  | Sniper | | 39 | 3 | 47 | 10 |
+Archer ARC-2R  | BattleMech  | Missile Boat | LRM Dead Fire (2/3/-)  | 39 | 4 | 39 | 8 |
+Atlas AS7-D | BattleMech  | Juggernaut | LRM Dead Fire (2/2/-)
+AC Precision (2/2/-) | 48 | 4 | 48 | 11 |
+Awesome AWS-8R  | BattleMech  | Missile Boat | LRM Dead Fire (2/2/-)  | 38 | 4 | 38 | 8 |
+Locust LCT-1E  | BattleMech  | Scout | | 19 | 3 | 23 | 5 |
+LRM Carrier  | Combat Vehicle  | Missile Boat | LRM Dead Fire (24/-)  | 22 | 4 | 22 | 5 |
+Manticore Heavy Tank (HPPC)  | Combat Vehicle  | Sniper | | 30 | 4 | 30 | 6 |
+Marauder MAD-3R  | BattleMech  | Sniper | | 35 | 4 | 35 | 7 |
+Thunderbolt TDR-5D  | BattleMech  | Brawler | LRM Dead Fire (2/2/-)
+AC Precision (2/2/-) | 35 | 4 | 35 | 7 |
+Wolverine WVR-6M  | BattleMech  | Skirmisher | | 32 | 4 | 32 | 7 |
+| | | | | | 400 | 84 |
+Formations
+Formation | Formation Type | Notes |
+1 | Assault | Archer Atlas
+Marauder
+1 gets Demoraliser each turn |
+2 | Fire | Alacorn Mk V1 (A) Alacorn Mk V1 (B)
+Manticore LRM Carrier
+2 get Sniper each turn |
+3 | Support | Awesome – Sniper
+Thunderbolt – Sniper
+Wolverine Locust
+Supports Fire Lance |
+Special Pilot
+Unit | Pilot Skill | SPA 1 | SPA 2 |
+Locust LCT-1E  | 3 | Speed Demon | Float Like a Butterfly (2) |
+| | (SPA Cost:2 ) | (SPA Cost:2 ) |
+Where is that pesky little Locust disappeared off too.
+Scenario Tactics
+With only 2 units with a MV >= 10″ this force is not fast and therefore needs to play the long game with objectives. Its style of play rewards focusing maximum damage to achieve 50 Heavy Metal Mayhem (HMM) points within the first 3 turns, blasting units of objectives and hoping to get 50 objective points before turn 6.
+With 11 units this force can play the initiative game moving the units which can’t do more than move forward first.
+On a 3×4′ board long range is not always that important, but this force has lots of long range capability with Sniper. So as long as you have LOS, nothing is safe and this is going to force your opponent to make choices on where to move. Base Assault , is your scenario, you can cripple 1-2 mechs per turn for Bounty Hunting and you have sufficient size to win Domination if you can get into the zone fast enough. The challenge in Interception will be getting that 3rd zone to take you to 100 combined points, so you will be hoping for denial!
+Give your Thunderbolt Precision Ammo to deal with high TMM targets, and Dead Fire Missiles provide your LRM armed units additional hitting power at Short and Medium Ranges. Finally you also have sufficient Indirect Fire to target hiding units if you can get you Locust, Wasp or Wolverine with LOS.
+Finally 6 turns and 90min means you can’t dawdle and take your time during turns 1-3. You need to have time left to play to your strengths in turns 3-6 so don’t let time get away from you.
+Ammo Insights
+With lots of LRMs and Autocannons you can load up an ammo bin with alternative ammunition for specific circumstances.
+The Thunderbolt and Atlas can take precision ammo for their auto cannon to help deal with high TMM targets like light mechs, VTOL and WIGE combat vehicles. As the scenarios are as much about points denial as capture, precision ammo might make the difference on a critical turn.
+5 units have LRMs including the Atlas and Thunderbolt. Given the 4×3″ playing area, most fighting is in short and medium range brackets which is where Dead Fire Ammo comes into its own as it increases damage at this ranges by one but reduces the L attacks to 0. Up close you want to deal as much damage as possible so these missiles are a great option.
+Post Tags:
+# Alpha Strike # Battletech
+Post navigation
+Previous
+Previous
+Alpha Strike Sample Tournament List
+Next
+Continue
+January 2024 Despatches
+Similar Posts
+Club Information
+January ’25 Despatches
+17/01/2025 17/01/2025
+January will see another large Napoleonic game, using the General d’Armeé system, take place at Blackburn on Sunday 19 Jan. While this is a pre-arranged game…
+Read More January ’25 Despatches
+Continue
+General Wargaming | How‑To / Tutorial | Science Fiction & Fantasy
+Quick & Easy Aeldari Painting Recipe (No Brushes Required!)
+12/04/2026 04/12/2026
+Learn how to quickly paint a bold, tabletop‑ready Aeldari army using Montana Black sprays, AK Playmarker pens, and Army Painter Quickshade. A fast, affordable method perfect for Warhammer 40K hobbyists.
+Read More Quick & Easy Aeldari Painting Recipe (No Brushes Required!)
+Continue
+Club Information | Uncategorised
+February ’24 Despatches
+14/02/2024 04/12/2026
+Half way through February and we have already seen plenty of games, smiling faces and a really good atmosphere at Friday night and Saturday afternoon…
+Read More February ’24 Despatches
+Continue
+Saga Age of Magic
+The Otherworld in Saga Age of Magic
+04/06/2019 04/01/2023
+Things that go bump in the night, the monsters under your bed and the night terrors that the worst of dreams are made of. The…
+Read More The Otherworld in Saga Age of Magic
+Continue
+Battletech | Uncategorised
+The Right Mech For The Job
+05/02/2024 09/01/2026
+This post is about unit efficiency and spotting a threat. In teaching others to play they can lack the BattleTech Encyclopaedia imprinted on my brain…
+Read More The Right Mech For The Job
+Continue
+Battletech | Science Fiction & Fantasy | Uncategorised
+3 Box 400 PV Force
+21/01/2024 04/12/2026
+400 PV force using off the shelf Inner Sphere lance boxes. One of the primary aims of the force construction rules for the NWA Alpha…
+Read More 3 Box 400 PV Force
+Continue
+Nunawading Wargames Association
+Supporting and promoting tabletop wargaming in Melbourne’s east since 1977.
+Historical, fantasy and science-fiction gaming in a friendly, inclusive club.
+New players and visitors always welcome.
+Get Involved
+Club Calendar
+Tournaments & Events
+Find a Game
+Join or Renew
+Member Hub
+Club Information
+Contact Us
+Code of Conduct
+Club Constitution
+© 2026 Nunawading Wargames Association Inc. | Established 1977
+ABN 27 573 375 791 | Victorian Incorporation No. A0011203M
+Facebook
+Instagram
+Facebook Group
+Discord
+Home
+About Us Toggle child menu
+Expand
+Committee
+Contact Us
+Where & When Toggle child menu
+Expand
+Club Calendar
+Tournaments & Events
+Find a Game
+Membership Toggle child menu
+Expand
+Member Benefits
+Join or Renew
+Member Hub Toggle child menu
+Expand
+My Membership Card
+Share a Game Highlight
+Club Blog
+Shop
+Login
+Cart

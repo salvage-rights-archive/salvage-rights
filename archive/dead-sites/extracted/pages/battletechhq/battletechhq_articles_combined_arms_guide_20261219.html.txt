@@ -1,0 +1,121 @@
+SOURCE: https://battletechhq.com/articles/combined-arms-guide/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_articles_combined_arms_guide_20261219.html
+TITLE: Combined Arms in BattleTech: Tanks and Battle Armor | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Combined Arms in BattleTech: Tanks, Battle Armor and Infantry
+By David White Updated 18 December 2026 First published 18 December 2026
+Most of us start BattleTech with 'Mechs and stay there. That is fine. The game is called BattleTech, the 'Mechs are the stars, and the starter boxes are full of them. But in the setting, 'Mechs were never fighting alone. They fought next to tanks, hover scouts, infantry in buildings and, from 3050, Clan Elementals jumping onto their backs.
+Adding a few of those to your force changes the game more than any single 'Mech will. This guide covers what is different about each, what they are good at, and two forces you can put on the table tonight.
+Why bother with tanks
+Value. A combat vehicle gives you more armour and more guns per point than a 'Mech of the same weight, because it does not pay for legs, jump jets or a heat system. The Demolisher fires two AC/20s for 981 Battle Value. The Manticore carries a PPC, an LRM 10 and an SRM 6 on a fusion engine for 993. On the Alpha Strike card the Manticore reads 3/3/2 with armour 6, which is better than most medium 'Mechs at the same price.
+The price you pay is fragility of a different kind. A 'Mech that loses a leg can still fire. A tank that loses its drive becomes a sitting target, and a well-placed critical hit can stun its crew or jam its turret. Vehicles reward the player who picks their ground carefully and punish the one who does not.
+What changes when it is a vehicle
+No heat. Vehicles have no heat scale. A Schrek with three PPCs fires all three every turn without a second thought.
+Motive damage. Hits can damage the drive system. Depending on the roll, the vehicle handles worse, loses movement, drops to half speed, or is left immobile. Hovercraft and wheeled vehicles are more vulnerable to this than tracked ones, and hits from the side and rear are worse than hits from the front.
+Immobile means easy to hit. An immobile unit is much easier to hit. A stranded tank still has its guns, though, so do not walk up to one.
+Different hit locations. Front, sides, rear and turret. Most tank designs put their thickest armour on the front, so facing matters even more than it does for a 'Mech.
+Terrain depends on the motive type. Tracked vehicles are slow but can push into light woods and rough ground. Wheeled vehicles are quick on roads and struggle everywhere else. Hovercraft are the fastest and can cross water, but cannot enter woods or rough terrain at all.
+In Alpha Strike , vehicles check for motive damage when they are hit, and the card tells you the motive type with a letter after the movement: t for tracked, w for wheeled, h for hover.
+Rules details vary a little between Total Warfare, the 2026 Core Rulebook and Alpha Strike, so check the motive damage table in the book you play from. The principle is the same everywhere: protect the tracks.
+The five tanks to start with
+If you want to try vehicles, these five cover every job between them. Each one has a full guide with every variant ranked.
+Pegasus , the 35-ton hover scout. Eight hexes cruising, two SRM 6s. Use it to spot, grab objectives and hit damaged 'Mechs from behind.
+Bulldog , the cheap 60-ton tank. Not good on its own, very useful in pairs as a screen.
+Manticore , the 60-ton all-rounder. Fights at every range. If you buy one tank, buy this one.
+Demolisher , the 80-ton ambusher. Two AC/20s that will end any 'Mech that comes too close.
+Schrek PPC Carrier , the 80-ton gun platform. Three PPCs at long range, and it needs protecting.
+Battle Armor
+Battle Armor is infantry in powered suits. The Clans brought it to the Inner Sphere in 3050, in the shape of the Elemental: a warrior bred for size and strength, in a suit with a small laser or machine gun, an anti-personnel weapon, a two-shot SRM 2 pack and jump jets. Clan Battle Armor fights in Points of five troopers. Inner Sphere armies answered with their own suits, usually in squads of four.
+What makes Battle Armor dangerous is that it can attack 'Mechs directly. In Classic BattleTech a squad can make a leg attack , trying to cripple a leg, or a swarm attack , climbing onto the 'Mech and attacking it from there until the pilot knocks them off. Clan OmniMechs can carry a Point of Elementals into battle on their hull, which gets slow infantry to the fight at 'Mech speed.
+Battle Armor is also hard to kill. Each hit lands on one trooper, and damage beyond what that trooper can take does not carry over to the next one. That means a big gun like an AC/20 wastes most of its damage. Medium-sized hits, PPCs and large lasers, kill troopers more efficiently, and that is why many Clan Invasion era Inner Sphere tanks were rebuilt with anti-infantry weapons.
+Using it. Hide it in woods and buildings, where it is hard to see and harder to dig out. Move it with transports or OmniMechs, and drop it where the enemy has to walk past. A squad of Battle Armor in a building next to an objective forces your opponent to spend turns clearing it out.
+Facing it. Keep moving so swarming troopers cannot catch you, keep your 'Mechs together so a friend can knock troopers off, and treat a Point of Elementals as a real threat rather than a nuisance.
+Conventional infantry
+Ordinary foot and jump infantry are the cheapest units in the game, and in the open they die very fast, especially to machine guns and flamers, which do extra damage to unarmoured troops. In a city they are a different matter. Infantry in a building are hard to hit and have to be dug out a hex at a time. If your scenario has buildings and an objective, a platoon or two is excellent value.
+How to fight combined arms
+Pair long and short. A Schrek on a hill with a Demolisher below it is the classic combination. The Schrek forces the enemy to close, and the Demolisher punishes them when they do.
+Pick ground for each motive type. Tracked tanks go in the woods and rough ground, hovercraft on the open flanks and across rivers. Never leave a tank where its only way out is through terrain it cannot enter.
+Scout and spot. A fast hover tank with sensors or TAG makes your LRM carriers and artillery much more dangerous. In Alpha Strike, a unit with the RCN or PRB special is worth having in any force that fires indirectly.
+Watch the flanks. Tanks are weaker from the side and rear, and those hits are more likely to damage the drive. Keep your 'Mechs where they cover the tanks' flanks.
+Let the 'Mechs move. 'Mechs jump, climb and recover from damage that would stop a tank. Use them as the mobile part of the force and let the tanks hold ground.
+Two forces to try
+The Succession Wars tank lance. Pegasus (Sensors) 571, Manticore 993, Demolisher Mk. II 981, Schrek PPC Carrier 935. That is 3,480 Battle Value, close to an Atlas AS7-D and a Marauder MAD-3R together at 3,260. Instead of two 'Mechs you get a scout, a medium-range fighter, an ambusher and a long-range gun, and four units on the table instead of two.
+The mixed lance. Shadow Hawk SHD-2H 1,064, Manticore 993, Demolisher Mk. II 981, Pegasus (Missile) 678, for 3,716 BV. The Shadow Hawk jumps to where the fight is, the Pegasus harasses, the Manticore supports and the Demolisher holds the middle.
+Both work in the Lance Builder : press + Combat Vehicles and they appear next to the 'Mechs, with Battle Value and Point Value counted. The Game Tracker tracks vehicle damage during play, and OpFor Command will drive vehicles in a solo game.
+Battle Value and Alpha Strike figures here are from the Master Unit List. Unit details are from the Technical Readouts as summarised on Sarna.net . If anything here doesn't match your rulebook, trust the book and tell me so I can fix it.
+More in Gameplay & Strategy
+What Changed in the New Core Rulebook
+Lance Building Guide
+Alpha Strike vs Classic BattleTech
+All guides and articles →
+Building to a Scale? The Missions chapter builds forces in 2,000 BV steps. The Lance Builder totals BV as you go.
+📬 Stay in the Loop
+New guides, lore deep-dives, and lance builder updates — straight to your inbox. No spam, unsubscribe any time.
+First name
+Email address
+Subscribe Free →
+Privacy Policy
+📺 BattleTech Down Under
+Video lore, battle reports, and painting guides.
+▶ Watch on YouTube
+Questions? Drop me a line.
+🔥 Popular Guides
+Beginner's Guide
+Painting Tutorial
+Lance Building Guide
+Where to Buy
+🔧 Free Tools
+Lance Builder & Force Planner
+Game Tracker (Classic & Alpha Strike)
+Paint Scheme Planner
+⚡ Quick Links
+Sarna.net Wiki
+Official Store
+MegaMek Software
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

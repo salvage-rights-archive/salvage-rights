@@ -1,0 +1,163 @@
+SOURCE: https://battletechhq.com/tools/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_tools_20261219.html
+TITLE: Free BattleTech Tools: Lance Builder and Trackers | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Tools
+Tools
+Ten tools, all free, all in the browser. Nothing to install and no
+account to make. They were built because I wanted them at my own table and they did not exist.
+Everything saves to the device you are on, so a refresh mid-game will
+not lose your place. Nothing is uploaded anywhere.
+Before you buy
+Mech Finder
+New and not sure which 'Mech is yours? Five quick questions on size, fighting
+style, era and faction, and it suggests the 'Mechs that fit, the variant to start
+with, and the ForcePack to buy. Tell it which boxes you already own and it works
+from your shelf first.
+Only suggests 'Mechs you can buy in plastic or already have
+Era and faction checked against Master Unit List availability
+Knows what is in the Starter Box, Core Box and the older boxed sets
+Shareable link to your results
+Open Mech Finder
+Before the game
+Lance Builder
+The force planner built for the table rather than the wiki. Filter by faction
+and era, watch Battle Value and tonnage as you go, and print or export the roster
+when you are done.
+620 chassis and over 3,700 variants from the Master Unit List
+Battle Value and tonnage totals as you build
+Classic and Alpha Strike
+Print sheet, CSV, clipboard, and MegaMek export
+What changed in the last update →
+Open Lance Builder
+Before the game · choosing a variant
+Mech Compare
+Two or three variants side by side, so you can see what the extra Battle Value
+actually buys. Speed, weapons, heat, Alpha Strike damage and armour, with the best
+in each row marked and the chassis guide's verdict alongside.
+Every variant in the Lance Builder, searchable by chassis, Clan or IS name, or model code
+Heat if every weapon fires, standing still and moving flat out
+Guide verdicts and links for every chassis with a guide
+Shareable link for any comparison
+Open Mech Compare
+Before the game · the battlefield
+Scenario Generator
+One tap rolls a mission, the objectives, the map sheet layout and both
+deployment zones, sized to the forces you are bringing. You get a picture of
+the map with every objective marked by hex number, and a link that gives your
+opponent the exact same scenario.
+Nine mission types, from meeting engagements to breakthroughs and raids
+One to six mapsheets with terrain, deployment zones and objectives
+Classic and Alpha Strike
+Sends objectives to OpFor Command and attaches maps to Campaign Tracker missions
+Open Scenario Generator
+During the game · your force
+Game Tracker
+Heat, armour and ammo for the 'Mechs you are piloting. It keeps a full lance
+straight across a long game so you are not rubbing out pencil marks between turns.
+Classic and Alpha Strike
+Imports a force straight from the Lance Builder, a .mul file, or pasted text
+Keeps the screen awake while you play
+Survives a refresh
+Open Game Tracker
+During the game · every roll
+Dice and Hit Location Roller
+The Classic tables you reach for every turn, on your phone. Work out the to-hit
+number, roll where the shot lands, roll how many missiles hit and where, and check
+for crits, without flipping through the rulebook.
+To-hit calculator with the odds shown before you roll
+Front, side and rear hit locations, plus punch and kick tables
+Cluster hits for LRM, SRM, Streak, MRM, LB-X, Ultra and Rotary ACs
+Critical hit checks with the slot rolled for you
+Open Dice Roller
+During the game · their force
+OpFor Command
+A weapon-aware opponent, so you can play a real game with nobody on the other
+side of the table. It reads the actual variant you are facing, works out the range
+band that 'Mech wants to fight at, and gives you movement and fire orders each turn.
+Reads the real loadout, not a generic profile
+Movement and fire orders every turn
+Classic and Alpha Strike
+Open OpFor Command
+Across many games
+Campaign Tracker
+Roll a campaign of five to ten missions and run it solo. You get a company of
+twelve with named pilots and you pick a lance for each mission. Damage carries
+between missions, salvage pays for repairs and replacements, wrecks can be
+recovered off the field, and pilots can die. Alpha Strike.
+Persistent company roster with named pilots
+Damage, salvage and repair economy between missions
+Feeds straight into the Game Tracker and OpFor Command
+Open Campaign Tracker
+Away from the table
+Paint Scheme Planner
+Try a faction scheme on a 'Mech before you commit paint to plastic. Canonical
+colours for the Houses and Clans, with the nearest matches across the common
+paint ranges.
+Canonical faction colours
+Matches across Citadel, Vallejo and Army Painter
+Shareable link for a scheme you like
+Open Paint Tool
+At the table · on paper
+Rules Cheat Sheets
+Not a tool exactly, but the thing I reach for most. One printed page for
+Classic BattleTech under the 2026 Core Rulebook and one for Alpha Strike: turn
+order, to-hit, heat, crits and physical attacks, with every rule that changed
+in the new book marked.
+Fits one A4 or US Letter page each, black on white
+Hit location, cluster hits and heat scale tables
+Save as PDF for your phone
+Open Cheat Sheets
+Works at the club
+Add BattleTech HQ to your home screen and any tool you have opened before will
+open again without a connection. On Android that is Install app in the
+browser menu; on iPhone it is Share , then
+Add to Home Screen . Open the tools you want once while you still have
+signal and they will be there when the venue wifi gives up halfway through a game.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

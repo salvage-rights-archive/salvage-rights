@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Every Executioner (Gladiator) configuration ranked. The jumping 95-ton Ghost Bear assault OmniMech from the Clan Invasion box, and how to fight one.">
+    <meta name="keywords" content="Executioner BattleTech, Gladiator BattleTech, best Executioner configuration, Executioner Prime, Clan Ghost Bear, OmniMech, Clan Invasion box, BattleTech assault mech">
+    <title>Executioner (Gladiator): Configurations Ranked | BattleTech HQ</title>
+    <link rel="canonical" href="https://battletechhq.com/executioner">
+    <meta property="og:title" content="Executioner (Gladiator): Configurations Ranked">
+    <meta property="og:description" content="All 16 Executioner configurations ranked, from the Gauss-armed Prime to the T, and why a 95-ton assault machine that jumps is so dangerous.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://battletechhq.com/executioner">
+    <meta property="og:image" content="https://battletechhq.com/assets/images/og/executioner.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:site_name" content="BattleTech HQ">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Executioner (Gladiator): Configurations Ranked">
+    <meta name="twitter:description" content="All 16 Executioner configurations ranked, from the Gauss-armed Prime to the T, and why a 95-ton assault machine that jumps is so dangerous.">
+    <meta name="twitter:image" content="https://battletechhq.com/assets/images/og/executioner.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+    <style>
+        .mech-hero {
+            background: linear-gradient(135deg, rgba(255,140,0,0.12), rgba(20,20,20,0.98));
+            border: 2px solid #ff8c00;
+            border-radius: 12px;
+            padding: 36px;
+            margin: 40px 0 30px;
+        }
+        .mech-hero h1 { color: #ff8c00; font-size: 2.2rem; margin: 0 0 6px; }
+        .mech-hero-grid {
+            display: flex;
+            gap: 34px;
+            align-items: flex-start;
+            flex-wrap: wrap;
+        }
+        .mech-hero-grid .verdict-box { flex: 1; min-width: 300px; }
+        .mech-schematic {
+            flex: 0 0 240px;
+            margin: 0;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 18px 18px 14px;
+        }
+        .mech-schematic img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-schematic figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.74rem;
+            line-height: 1.5;
+            letter-spacing: 0.02em;
+            color: #777;
+            margin-top: 14px;
+            border-top: 1px solid #262626;
+            padding-top: 10px;
+        }
+        @media (max-width: 640px) {
+            .mech-schematic { flex: 0 0 100%; max-width: 260px; margin: 0 auto; }
+        }
+        .mech-hero .sub {
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 22px;
+        }
+        .verdict-box {
+            background: rgba(0,0,0,0.35);
+            border-left: 3px solid #ff8c00;
+            padding: 20px 24px;
+            border-radius: 0 8px 8px 0;
+        }
+        .verdict-box p { color: #ddd; line-height: 1.75; margin: 0 0 12px; }
+        .verdict-box p:last-child { margin-bottom: 0; }
+
+        .breadcrumb {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.8rem;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: #777;
+            margin: 24px 0 0;
+        }
+        .breadcrumb a { color: #ff8c00; text-decoration: none; }
+
+        .mech-body h2 {
+            color: #ff8c00;
+            font-size: 1.5rem;
+            margin: 48px 0 16px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #2a2a2a;
+        }
+        .mech-body h3 { color: #e8e8e8; font-size: 1.12rem; margin: 0; }
+        .mech-body p { color: #c8c8c8; line-height: 1.8; margin: 0 0 18px; max-width: 800px; }
+        .mech-body ul { color: #c8c8c8; line-height: 1.8; max-width: 800px; }
+        .mech-body li { margin-bottom: 8px; }
+
+        .heat-callout {
+            background: rgba(176,58,36,0.10);
+            border: 1px solid rgba(176,58,36,0.45);
+            border-radius: 10px;
+            padding: 24px 28px;
+            margin: 26px 0;
+        }
+        .heat-callout h3 { color: #e07a5f; margin-bottom: 14px; }
+        .heat-table { width: 100%; border-collapse: collapse; margin-top: 14px; font-size: 0.92rem; }
+        .heat-table th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.75rem;
+            color: #999;
+            padding: 8px 10px;
+            border-bottom: 1px solid #333;
+        }
+        .heat-table td { padding: 8px 10px; border-bottom: 1px solid #222; color: #ccc; }
+        .heat-table td.bad { color: #e07a5f; font-weight: 600; }
+
+        .vcard {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            margin-bottom: 18px;
+        }
+        .vcard-head { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 8px; }
+        .vstats {
+            font-family: 'Courier New', monospace;
+            font-size: 0.82rem;
+            color: #8a8a8a;
+            line-height: 1.7;
+            margin: 0 0 12px;
+        }
+        .vcard p:last-child { margin-bottom: 0; }
+
+        .tier {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 3px 11px;
+            border-radius: 20px;
+            white-space: nowrap;
+        }
+        .tier-pick { background: rgba(90,160,90,0.18); border: 1px solid rgba(90,160,90,0.5); color: #7fbf7f; }
+        .tier-solid { background: rgba(255,140,0,0.15); border: 1px solid rgba(255,140,0,0.45); color: #ff8c00; }
+        .tier-situational { background: rgba(140,140,140,0.15); border: 1px solid rgba(140,140,140,0.4); color: #aaa; }
+        .tier-trap { background: rgba(176,58,36,0.18); border: 1px solid rgba(176,58,36,0.5); color: #e07a5f; }
+
+        .rubric {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            padding: 8px 24px;
+            margin: 20px 0 14px;
+        }
+        .rubric-row {
+            display: flex;
+            gap: 18px;
+            align-items: flex-start;
+            padding: 16px 0;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        .rubric-row:last-child { border-bottom: none; }
+        .rubric-row .tier { flex: 0 0 96px; text-align: center; margin-top: 3px; }
+        .rubric-row p { margin: 0; color: #bbb; font-size: 0.94rem; line-height: 1.65; }
+        .rubric-note {
+            font-size: 0.87rem !important;
+            color: #888 !important;
+            line-height: 1.7 !important;
+            border-left: 2px solid #333;
+            padding-left: 16px;
+        }
+
+        .table-wrap { overflow-x: auto; margin: 22px 0 10px; }        .vtable { width: 100%; border-collapse: collapse; font-size: 0.86rem; min-width: 900px; }
+        .vtable th {
+            text-align: left;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            font-size: 0.72rem;
+            color: #999;
+            padding: 10px;
+            border-bottom: 1px solid #333;
+            position: sticky;
+            top: 0;
+            background: #0e0e0e;
+        }
+        .vtable td { padding: 9px 10px; border-bottom: 1px solid #1e1e1e; color: #bbb; vertical-align: top; }
+        .vtable tr.era-row th {
+            color: #ff8c00;
+            background: rgba(255,140,0,0.07);
+            font-size: 0.75rem;
+            position: static;
+        }
+        .vtable td.vname { color: #e8e8e8; font-weight: 600; white-space: nowrap; }
+        .vtable td.wpn { color: #999; font-size: 0.82rem; }
+        .vtable td.num { font-family: 'Courier New', monospace; white-space: nowrap; }
+        .beaten {
+            display: block;
+            margin-top: 6px;
+            font-size: 0.72rem;
+            color: #8a6a5f;
+            font-family: 'Rajdhani', sans-serif;
+            letter-spacing: 0.03em;
+            white-space: nowrap;
+        }
+
+        .fam {
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-top: 3px solid #3d7ea6;
+            border-radius: 8px;
+            padding: 20px 22px;
+        }
+        .fam-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; margin: 22px 0; }
+
+        .tool-cta {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+            margin: 30px 0 10px;
+        }
+        .tool-cta a {
+            display: block;
+            background: rgba(20,20,20,0.98);
+            border: 1px solid #2a2a2a;
+            border-left: 3px solid #ff8c00;
+            border-radius: 8px;
+            padding: 22px 24px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+        .tool-cta a:hover { border-color: #ff8c00; background: rgba(255,140,0,0.06); }
+        .tool-cta strong { color: #ff8c00; display: block; margin-bottom: 6px; font-size: 1.05rem; }
+        .tool-cta span { color: #999; font-size: 0.9rem; line-height: 1.6; }
+
+        .faq h3 { color: #ff8c00; font-size: 1.05rem; margin: 26px 0 8px; }
+
+        .srcnote {
+            font-size: 0.82rem;
+            color: #777;
+            border-top: 1px solid #2a2a2a;
+            padding-top: 18px;
+            margin-top: 44px;
+            line-height: 1.7;
+            max-width: 800px;
+        }
+        .mech-plate {
+            margin: 28px 0;
+            padding: 0;
+            background: #0d0d0d;
+            border: 1px solid #2a2a2a;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .mech-plate img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-width: 100%;
+        }
+        .mech-plate figcaption {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 0.76rem;
+            line-height: 1.6;
+            color: #777;
+            padding: 12px 18px 14px;
+            border-top: 1px solid #262626;
+        }
+        .voice-note {
+            background: rgba(61,126,166,0.08);
+            border-left: 3px solid #3d7ea6;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 20px;
+            margin: 26px 0 0;
+            color: #9db4c4;
+            font-size: 0.92rem;
+            line-height: 1.7;
+            max-width: 820px;
+        }
+        .voice-note strong { color: #bcd4e4; }
+    </style>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://battletechhq.com/executioner#article","headline":"Executioner (Gladiator): Configurations Ranked","description":"Every Executioner (Gladiator) configuration ranked. The jumping 95-ton Ghost Bear assault OmniMech from the Clan Invasion box, and how to fight one.","image":"https://battletechhq.com/assets/images/og/executioner.jpg","url":"https://battletechhq.com/executioner","mainEntityOfPage":"https://battletechhq.com/executioner","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"},"isPartOf":{"@id":"https://battletechhq.com/#website"},"inLanguage":"en","breadcrumb":{"@id":"https://battletechhq.com/executioner#breadcrumb"},"articleSection":"Mech Guides"},{"@type":"BreadcrumbList","@id":"https://battletechhq.com/executioner#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://battletechhq.com/"},{"@type":"ListItem","position":2,"name":"Mechs","item":"https://battletechhq.com/mechs"},{"@type":"ListItem","position":3,"name":"Executioner","item":"https://battletechhq.com/executioner"}]},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools">Tools</a></li>
+                <li><a href="/mechs" aria-current="page">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+
+    <div class="container">
+
+        <p class="breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/mechs">Mechs</a> &rsaquo; Executioner</p>
+
+        <div class="mech-hero">
+            <h1>Executioner</h1>
+            <p class="sub">95 tons &middot; Clan OmniMech &middot; 16 configurations &middot; 3001 to 3142</p>
+            <div class="mech-hero-grid">
+            <figure class="mech-schematic">
+                <picture>
+                    <source srcset="assets/images/executioner-schematic.webp" type="image/webp">
+                    <img src="assets/images/executioner-schematic.png"
+                         alt="Illustration of an Executioner (Gladiator) OmniMech on a hex-tiled floor beside pipes, its Gauss rifle arm raised"
+                         width="544" height="502" loading="eager" decoding="async">
+                </picture>
+                <figcaption>Ninety-five tons that jumps. Every warrior who faces one remembers that the first time it leaves the ground.</figcaption>
+            </figure>
+            <div class="verdict-box">
+                <p>Ninety-five tons. It jumps.</p>
+                <p>Those two facts together are the Executioner. The Inner Sphere had assault machines before the invasion. They did not have assault machines that could cross a river, land on a hill and fire a Gauss rifle from the top of it. The first time a warrior from the Inner Sphere watches one leave the ground, their plan for the battle usually changes.</p>
+                <p>Clan Ghost Bear built it. The design schematics were won in a Trial with Clan Burrock, and at first the Bears tried to develop it alongside the Kodiak as one project. The two designs did not fit together and were separated. Production began in 3001.</p>
+                <p><strong>It is also fast.</strong> Walk four, run six, jump four, and MASC that pushes it faster still for short bursts. Few assault machines manage walk four at all. The Executioner manages it with nine points of armour on the card and a Gauss rifle and two ER large lasers in the Prime.</p>
+                <p>The Inner Sphere calls it the Gladiator, which is also the name of one of their own very old designs. Some of their unit lists, ours included, file the two together. This page ranks only the OmniMech.</p>
+                <p><strong>What it is.</strong> Ninety-five tons. Walk four, run six, jump four, on a 380 extralight engine with MASC. Every one of the 16 configurations below shares that frame, those legs and that armour. What changes is in the pods.</p>
+            </div>
+            </div>
+        </div>
+
+        <p class="voice-note"><strong>A note on this one.</strong> Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.</p>
+
+        <aside class="rules-update" aria-label="Rules update">
+            <p><strong>2026 Core Rulebook:</strong> Ultra autocannons no longer jam, so the B, C and H can double-tap their Ultra AC/20s every turn. A failed MASC roll is now one critical check on a random leg instead of two automatic crits, which makes sprinting much less risky for every Executioner. <a href="/articles/core-rulebook-changes">What changed in the new rules &rarr;</a></p>
+        </aside>
+
+        <div class="mech-body">
+
+                        <h2>Why it earns its tonnage</h2>
+            <p>Ninety-five tons, walk four, run six, jump four, with nine points of armour on the card. Their own assault machines walk three, rarely jump, and carry about the same armour. The Executioner pays for the extra movement with a large extralight engine and still carries more firepower than most of what it fights.</p>
+            <p>On the Alpha Strike card the Prime is 4/4/4. That is not the most of any Executioner, and it does not need to be. What makes it dangerous is that it can be anywhere. Terrain that would stop an Atlas does not stop an Executioner.</p>
+            <p><strong>Understand the pods and you understand the machine.</strong> The frame, the engine, the armour, the MASC and the jump jets are fixed. Everything that fires is pod-mounted. Every Executioner on this page carries the same nine points of armour and five of structure.</p>
+
+                        <h2>A Ghost Bear machine</h2>
+            <p>It was a Ghost Bear design from the start, and the Bears used it through the invasion and after. At Tukayyid in 3052 one of the temporary configurations fielded there, the TC, worked well enough to become a standard configuration afterwards.</p>
+            <p>The Home Clans withdrew it after the Wars of Reaving, possibly because of its association with the Ghost Bears and the other Clans that had settled in the Inner Sphere. In the Inner Sphere it stayed in service, and new configurations kept appearing into the Dark Age.</p>
+
+                        <h2>How these are rated</h2>
+            <p>Every verdict below is against <strong>other Executioner configurations</strong>. They share the same armour, structure and movement, so the Trap test compares firepower and Battle Value alone. It finds one: the H, which the E beats for less.</p>
+
+            <div class="rubric">
+                <div class="rubric-row">
+                    <span class="tier tier-pick">Worth it</span>
+                    <p>Nothing in its era does the chassis's job better for the money.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-solid">Solid</span>
+                    <p>Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-situational">Situational</span>
+                    <p>Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.</p>
+                </div>
+                <div class="rubric-row">
+                    <span class="tier tier-trap">Trap</span>
+                    <p>Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.</p>
+                </div>
+            </div>
+            <p class="rubric-note">Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 1 of the 16 Executioner variants fail the Trap test. <a href="/rating-scale" style="color:#ff8c00;">The full rating scale is here</a>, including what it deliberately does not measure.</p>
+
+                        <h2>The configurations worth arguing about</h2>
+            <p>All 16 are in the table further down. These are the ones that change what you are actually facing.</p>
+
+            <div class="vcard">
+  <div class="vcard-head">
+    <h3>Prime: the one in the box</h3>
+    <span class="tier tier-solid">Solid</span>
+  </div>
+  <p class="vstats">95 tons &middot; BV 2749 &middot; PV 51 &middot; Sniper &middot; 3001<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 19 Clan Double &middot; 380 XL (Clan) Engine<br>
+  1x Gauss Rifle, 2x ER Large Laser, 2x Machine Gun</p>
+  <p>A Gauss rifle, two ER large lasers and two machine guns. Four damage at every range band. The configuration in the Clan Invasion box, and a steady long-range machine, but others hit harder for less.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>D: the best value</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">95 tons &middot; BV 2698 &middot; PV 62 &middot; Skirmisher &middot; 3001<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 19 Clan Double &middot; 380 XL (Clan) Engine<br>
+  2x SRM 6, 1x Large Pulse Laser, 3x Medium Pulse Laser, 5x Small Pulse Laser, 1x ER Small Laser</p>
+  <p>Two SRM 6s, a large pulse, three medium pulses and five small pulses. Seven damage at short and medium, the most of any original configuration, for the lowest Battle Value of them. The best value Executioner.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>TC: the Tukayyid configuration</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">95 tons &middot; BV 3363 &middot; PV 63 &middot; Skirmisher &middot; 3052<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 18 Clan Double &middot; 380 XL (Clan) Engine<br>
+  1x ER PPC, 3x ER Small Laser, 2x Large Pulse Laser</p>
+  <p>The temporary configuration from Tukayyid that became standard: an ER PPC, two large pulse lasers and three ER smalls, with an active probe. Six, six and five. Expensive, and worth it.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>E: the Clan Invasion refit</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">95 tons &middot; BV 2988 &middot; PV 58 &middot; Skirmisher &middot; 3060<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 17 Clan Double &middot; 380 XL (Clan) Engine<br>
+  2x ATM 9, 2x ER Large Laser, 2x Heavy Medium Laser, 1x Heavy Small Laser</p>
+  <p>Two ATM 9s, two ER large lasers, two heavy mediums and a heavy small. Six, five and four, for less than the H. The pick of the Clan Invasion refits.</p>
+</div>
+<div class="vcard">
+  <div class="vcard-head">
+    <h3>L: the long-range one</h3>
+    <span class="tier tier-pick">Worth it</span>
+  </div>
+  <p class="vstats">95 tons &middot; BV 3132 &middot; PV 56 &middot; Sniper &middot; 3119<br>
+  Walk 4 / Run 6 / Jump 4 &middot; 16 Clan Double &middot; 380 XL (Clan) Engine<br>
+  2x Streak LRM 15, 2x ER Large Laser</p>
+  <p>Two Streak LRM 15s and two ER large lasers, with CASE II. Five damage at every range, for nearly 500 less than the F. The best long-range Executioner.</p>
+</div>
+
+                        <h2>On the table</h2>
+            <p><strong>Fielding one.</strong> Use the jump jets to reach positions an assault machine should not be able to reach: a hilltop, the far side of a river, the flank of a slow enemy. Then use the armour. Nine points means you can afford to trade fire, but the extralight engine means a side-torso loss is fatal. Keep the MASC for the turn it matters, not for every turn.</p>
+            <p><strong>Opposing one.</strong> If you are reading this from the Inner Sphere: you cannot outrun it, and you cannot hide behind terrain it cannot cross. Focus fire. Its armour is high but its engine is an extralight, so put your damage into one side torso. At 2558 to 3825 Battle Value, an Executioner is often a third of the force facing you, and destroying it is usually worth the losses.</p>
+
+                        <h2>Against OpFor Command</h2>
+            <p>If you run solo games with our <a href="/opfor-command" style="color:#ff8c00;">AI opponent</a>, the Executioner is mostly aggressive. 10 of the 16 configurations are tagged Skirmisher.</p>
+            <ul>
+                <li>All 16 jump, so the engine will use terrain and elevation with every Executioner it fields.</li>
+                <li>The <strong>Prime</strong>, <strong>F</strong>, <strong>L</strong> and <strong>T</strong> are Snipers. They hold a lane and fire from range.</li>
+                <li>The <strong>C</strong> is a Missile Boat and stays back.</li>
+                <li>The <strong>J</strong> is a Juggernaut. It comes straight at you.</li>
+            </ul>
+            <p>A ninety-five ton machine that the AI will happily jump onto your flank is a good reason to keep a reserve.</p>
+
+                        <h2>All 16 configurations</h2>
+            <p>Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.</p>
+            <p>Want to see the Executioner Prime, D and E side by side? <a href="/compare?m=gladiator-prime,gladiator-d,gladiator-e" style="color:#ff8c00;">Open them in Mech Compare</a>, then swap in any other configuration.</p>
+
+            <div class="table-wrap">
+                <table class="vtable">
+                    <thead>
+                        <tr><th>Variant</th><th>Intro</th><th>BV</th><th>PV</th><th>Role</th><th>Weapons</th><th>S/M/L</th><th>Verdict</th></tr>
+                    </thead>
+                    <tbody>
+<tr class="era-row"><th colspan="8">Late Succession War - LosTech</th></tr>
+<tr><td class="vname">A</td><td>3001</td><td>3112</td><td>57</td><td>Skirmisher</td><td class="wpn">3x Large Pulse Laser, 4x ER Medium Laser, 2x Machine Gun</td><td class="num">5/5/4</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">B</td><td>3001</td><td>2940</td><td>54</td><td>Skirmisher</td><td class="wpn">1x Ultra AC/20, 1x ER PPC, 1x Anti-Missile System, 1x ER Medium Laser</td><td class="num">5/5/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">C</td><td>3001</td><td>2740</td><td>54</td><td>Missile Boat</td><td class="wpn">1x LRM 20, 1x Ultra AC/20, 1x ER Small Laser</td><td class="num">5/5/2</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">D</td><td>3001</td><td>2698</td><td>62</td><td>Skirmisher</td><td class="wpn">2x SRM 6, 1x Large Pulse Laser, 3x Medium Pulse Laser, 5x Small Pulse Laser, 1x ER Small Laser</td><td class="num">7/7/2</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">Prime</td><td>3001</td><td>2749</td><td>51</td><td>Sniper</td><td class="wpn">1x Gauss Rifle, 2x ER Large Laser, 2x Machine Gun</td><td class="num">4/4/4</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Clan Invasion</th></tr>
+<tr><td class="vname">TC</td><td>3052</td><td>3363</td><td>63</td><td>Skirmisher</td><td class="wpn">1x ER PPC, 3x ER Small Laser, 2x Large Pulse Laser</td><td class="num">6/6/5</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr><td class="vname">H</td><td>3059</td><td>3059</td><td>53</td><td>Skirmisher</td><td class="wpn">1x Ultra AC/20, 1x Heavy Large Laser, 1x Flamer, 2x ER Medium Laser</td><td class="num">5/5/0</td><td><span class="tier tier-trap">Trap</span><span class="beaten">beaten by E</span></td></tr>
+<tr><td class="vname">E</td><td>3060</td><td>2988</td><td>58</td><td>Skirmisher</td><td class="wpn">2x ATM 9, 2x ER Large Laser, 2x Heavy Medium Laser, 1x Heavy Small Laser</td><td class="num">6/5/4</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Jihad</th></tr>
+<tr><td class="vname">K</td><td>3068</td><td>3125</td><td>59</td><td>Skirmisher</td><td class="wpn">1x HAG/20, 2x ER Large Laser, 3x ER Medium Laser</td><td class="num">5/5/4</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">P</td><td>3069</td><td>3052</td><td>58</td><td>Skirmisher</td><td class="wpn">1x Plasma Cannon, 1x HAG/30, 3x Heavy Medium Laser, 1x LRM 10</td><td class="num">5/5/3</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr class="era-row"><th colspan="8">Early Republic</th></tr>
+<tr><td class="vname">F</td><td>3089</td><td>3606</td><td>57</td><td>Sniper</td><td class="wpn">1x ER PPC, 2x Large Pulse Laser</td><td class="num">5/5/5</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">G</td><td>3100</td><td>3825</td><td>66</td><td>Skirmisher</td><td class="wpn">1x ER PPC, 1x Streak LRM 15, 6x ER Medium Laser</td><td class="num">6/6/4</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr class="era-row"><th colspan="8">Late Republic</th></tr>
+<tr><td class="vname">I</td><td>3101</td><td>3339</td><td>58</td><td>Skirmisher</td><td class="wpn">2x Streak SRM 6, 2x Improved Heavy Large Laser</td><td class="num">6/6/0</td><td><span class="tier tier-solid">Solid</span></td></tr>
+<tr><td class="vname">J</td><td>3104</td><td>2891</td><td>55</td><td>Juggernaut</td><td class="wpn">3x SRM 6, 1x HAG/40</td><td class="num">6/5/3</td><td><span class="tier tier-situational">Situational</span></td></tr>
+<tr><td class="vname">L</td><td>3119</td><td>3132</td><td>56</td><td>Sniper</td><td class="wpn">2x Streak LRM 15, 2x ER Large Laser</td><td class="num">5/5/5</td><td><span class="tier tier-pick">Worth it</span></td></tr>
+<tr class="era-row"><th colspan="8">Dark Age</th></tr>
+<tr><td class="vname">T</td><td>3142</td><td>2558</td><td>49</td><td>Sniper</td><td class="wpn">1x LB 10-X AC, 2x ER Large Pulse Laser, 2x Machine Gun</td><td class="num">4/3/3</td><td><span class="tier tier-solid">Solid</span></td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Where and when you can field it</h2>
+            <p>Availability for the Prime by era, straight off the Master Unit List.</p>
+
+            <div class="table-wrap">
+                <table class="vtable" style="min-width:600px;">
+                    <thead><tr><th>Era</th><th>Available to</th></tr></thead>
+                    <tbody>
+<tr><td class="vname">Late Succession War - LosTech (2901 - 3019)</td><td>HW Clan General</td></tr>
+<tr><td class="vname">Late Succession War - Renaissance (3020 - 3049)</td><td>HW Clan General</td></tr>
+<tr><td class="vname">Clan Invasion (3050 - 3061)</td><td>HW Clan General, IS Clan General, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Civil War (3062 - 3067)</td><td>HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Jihad (3068 - 3080)</td><td>Escorpión Imperio, HW Clan General, Inner Sphere General, IS Clan General, Kell Hounds, Mercenary, Society, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">Early Republic (3081 - 3100)</td><td>Clan Diamond Shark, Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Nova Cat, Clan Wolf, Escorpión Imperio, Rasalhague Dominion, Republic of the Sphere</td></tr>
+<tr><td class="vname">Late Republic (3101 - 3130)</td><td>Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Nova Cat, Clan Sea Fox, Clan Wolf, Escorpión Imperio, Rasalhague Dominion, Republic of the Sphere</td></tr>
+<tr><td class="vname">Dark Age (3131 - 3150)</td><td>Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Nova Cat, Clan Sea Fox, Clan Wolf, Mercenary, Rasalhague Dominion, Raven Alliance, Republic of the Sphere, Wolf&#x27;s Dragoons</td></tr>
+<tr><td class="vname">ilClan (3151 - 9999)</td><td>Clan Hell&#x27;s Horses, Clan Jade Falcon, Clan Sea Fox, Mercenary, Rasalhague Dominion, Raven Alliance, Star League (Clan Jade Falcon), Star League (Clan Smoke Jaguar), Star League (Clan Wolf), Wolf&#x27;s Dragoons</td></tr>
+                    </tbody>
+                </table>
+            </div>
+
+                        <h2>Related machines</h2>
+
+
+            <div class="fam-grid">
+<div class="fam">
+  <h3>Daishi</h3>
+  <p class="vstats">100 tons &middot; Clan &middot; 15 variants &middot; BV 2609 to 3610</p>
+  <p>The Dire Wolf. Five tons heavier, much slower, and carries far more firepower. The other big Clan assault in most collections.</p>
+</div>
+<div class="fam">
+  <h3>Black Hawk</h3>
+  <p class="vstats">50 tons &middot; Clan &middot; 18 variants &middot; BV 1413 to 2761</p>
+  <p>The Nova. Its partner in the Clan Invasion box, and the medium that carries the Elementals.</p>
+</div>
+<div class="fam">
+  <h3>Atlas</h3>
+  <p class="vstats">100 tons &middot; Mixed &middot; 28 variants &middot; BV 1787 to 2789</p>
+  <p>What their side brings to the same fight. Five tons heavier, walk three, no jump jets.</p>
+</div>
+</div>
+
+                        <h2>Take it to the table</h2>
+
+
+            <div class="tool-cta">
+                <a href="/lance-builder">
+                    <strong>&#9881; Build a lance around it</strong>
+                    <span>Filter by faction and era, track BV and tonnage live, and print the roster.</span>
+                </a>
+                <a href="/opfor-command">
+                    <strong>&#9876; Fight one solo</strong>
+                    <span>Put a Executioner in the opposing force and let the AI drive it.</span>
+                </a>
+            </div>
+
+                        <h2>Common questions</h2>
+
+
+            <div class="faq">
+                <h3>What is the best Executioner configuration?</h3>
+                <p>The D, for value: seven damage at short and medium range for the lowest Battle Value of any configuration from its era. The E is the pick of the Clan Invasion refits, and the L is the best long-range Executioner. The Prime in the Clan Invasion box is solid but not the strongest.</p>
+
+                <h3>Why is the Executioner called the Gladiator?</h3>
+                <p>Gladiator is the code name the Inner Sphere gave it during the invasion. It is also the name of a much older Inner Sphere BattleMech, which is why some unit lists, including our own data, file the two together. This page covers only the Clan OmniMech.</p>
+
+                <h3>Who built the Executioner?</h3>
+                <p>Clan Ghost Bear. The design schematics came from a Trial with Clan Burrock, and the first machines entered production in 3001. It started as a joint design with the Kodiak, and the two were split when they proved incompatible.</p>
+
+                <h3>How fast is the Executioner?</h3>
+                <p>Walk four, run six, jump four, which is already quick for ninety-five tons. Its MASC lets it sprint faster for short bursts, at the risk of damaging its legs.</p>
+
+                <h3>What is the TC configuration?</h3>
+                <p>A temporary configuration first used at the Battle of Tukayyid in 3052. It worked well enough that it became a standard configuration afterwards.</p>
+            </div>
+
+            <p class="srcnote">Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">tell me</a> and I will fix it.</p>
+
+        </div>
+    </div>
+
+    </main>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>BattleTech HQ</h4>
+            <p>Guides, tools and opinions for the modern MechWarrior, from the
+            <a href="https://www.youtube.com/@DaveAsp81" target="_blank" rel="noopener" style="color:#ff8c00;">BattleTech Down Under</a>
+            YouTube channel. Something wrong or missing?
+            <a href="mailto:DaveAsp81@gmail.com" style="color:#ff8c00;">Tell me</a>.</p>
+            <p style="margin-top:14px;"><a class="bmc-button" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">&#9749; Buy me a coffee</a></p>
+        </div>
+        <div class="footer-section">
+            <h4>Tools</h4>
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/game-tracker">Game Tracker</a></li>
+                <li><a href="/dice-roller">Dice Roller</a></li>
+                <li><a href="/opfor-command">OpFor Command</a></li>
+                <li><a href="/campaign">Campaign Tracker</a></li>
+                <li><a href="/scenario-generator">Scenario Generator</a></li>
+                <li><a href="/paint-tool">Paint Tool</a></li>
+                <li><a href="/compare">Mech Compare</a></li>
+                <li><a href="/mech-finder">Mech Finder</a></li>
+                <li><a href="/tools">All tools &rarr;</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Reading</h4>
+            <ul>
+                <li><a href="/articles/battletech-beginner-guide">Start here</a></li>
+                <li><a href="/cheat-sheets">Rules cheat sheets</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/units">Famous units</a></li>
+                <li><a href="/guides">All guides &amp; articles</a></li>
+                <li><a href="/rating-scale">How guides are rated</a></li>
+                <li><a href="/search">Search the site</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Elsewhere</h4>
+            <ul>
+                <li><a href="https://www.sarna.net" target="_blank" rel="noopener">Sarna.net &mdash; BattleTech Wiki</a></li>
+                <li><a href="https://www.masterunitlist.info" target="_blank" rel="noopener">Master Unit List</a></li>
+                <li><a href="https://megamek.org" target="_blank" rel="noopener">MegaMek &mdash; free digital BT</a></li>
+                <li><a href="https://store.catalystgamelabs.com" target="_blank" rel="noopener">Catalyst Game Labs</a></li>
+                <li><a href="https://battletech.com" target="_blank" rel="noopener">Official BattleTech</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><a href="/about">About</a> &middot; <a href="/contact">Contact</a> &middot;
+           <a href="/privacy">Privacy</a> &middot;
+           <a href="/affiliate-disclosure">Affiliate disclosure</a> &middot;
+           <a href="/image-credits">Image credits</a></p>
+        <p>&copy; 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.</p>
+        <p class="affiliate-note">As an Amazon Associate I earn from qualifying purchases.</p>
+    </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the best Executioner configuration?",
+      "acceptedAnswer": {"@type": "Answer", "text": "The D, for value: seven damage at short and medium range for the lowest Battle Value of any configuration from its era. The E is the pick of the Clan Invasion refits, and the L is the best long-range Executioner. The Prime in the Clan Invasion box is solid but not the strongest."}
+    },
+    {
+      "@type": "Question",
+      "name": "Why is the Executioner called the Gladiator?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Gladiator is the code name the Inner Sphere gave it during the invasion. It is also the name of a much older Inner Sphere BattleMech, which is why some unit lists, including our own data, file the two together. This page covers only the Clan OmniMech."}
+    },
+    {
+      "@type": "Question",
+      "name": "Who built the Executioner?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Clan Ghost Bear. The design schematics came from a Trial with Clan Burrock, and the first machines entered production in 3001. It started as a joint design with the Kodiak, and the two were split when they proved incompatible."}
+    },
+    {
+      "@type": "Question",
+      "name": "How fast is the Executioner?",
+      "acceptedAnswer": {"@type": "Answer", "text": "Walk four, run six, jump four, which is already quick for ninety-five tons. Its MASC lets it sprint faster for short bursts, at the risk of damaging its legs."}
+    },
+    {
+      "@type": "Question",
+      "name": "What is the TC configuration?",
+      "acceptedAnswer": {"@type": "Answer", "text": "A temporary configuration first used at the Battle of Tukayyid in 3052. It worked well enough that it became a standard configuration afterwards."}
+    }
+  ]
+}
+</script>
+
+<script>
+/* Click tracking. Answers the question the pageview count cannot: does a
+   reader of this page go on to use a tool? Fails silently if gtag is absent
+   or blocked, and never interferes with the navigation itself. */
+(function () {
+    var CHASSIS = 'executioner';
+    var TOOLS = {
+        'lance-builder': 'lance-builder',
+        'opfor-command': 'opfor-command',
+        'game-tracker': 'game-tracker',
+        'campaign': 'campaign-tracker',
+        'paint-tool': 'paint-tool'
+    };
+
+    /* The site serves clean URLs (/opfor-command) but pages may also link
+       with an extension (opfor-command.html). Reduce both to the slug so the
+       lookup works either way, and tolerate a trailing slash. */
+    function slug(href) {
+        var path = href.split('?')[0].split('#')[0];
+        if (path.charAt(path.length - 1) === '/') {
+            path = path.slice(0, -1);
+        }
+        var last = path.split('/').pop().toLowerCase();
+        if (last.slice(-5) === '.html') {
+            last = last.slice(0, -5);
+        }
+        return last;
+    }
+
+    function send(name, params) {
+        if (typeof gtag !== 'function') return;
+        try { gtag('event', name, params); } catch (err) { /* never block */ }
+    }
+
+    function strip(host) {
+        host = (host || '').toLowerCase();
+        return host.indexOf('www.') === 0 ? host.slice(4) : host;
+    }
+
+    document.addEventListener('click', function (ev) {
+        var el = ev.target;
+        if (!el || typeof el.closest !== 'function') return;
+        var a = el.closest('a');
+        if (!a) return;
+
+        var href = a.getAttribute('href') || '';
+        if (!href || href.charAt(0) === '#') return;
+
+        var file = slug(href);
+        if (TOOLS[file]) {
+            send('tool_handoff', {
+                tool: TOOLS[file],
+                chassis: CHASSIS,
+                placement: a.closest('.tool-cta') ? 'cta' : 'inline'
+            });
+            return;
+        }
+
+        var lower = href.toLowerCase();
+        if (lower.indexOf('http://') === 0 || lower.indexOf('https://') === 0) {
+            var host = '';
+            try { host = new URL(href, window.location.href).hostname; }
+            catch (err) { host = 'unknown'; }
+            host = strip(host);
+            if (host && host !== strip(window.location.hostname)) {
+                send('outbound_click', { destination: host, chassis: CHASSIS });
+            }
+            return;
+        }
+
+        if (href.indexOf('mailto:') === 0) {
+            send('feedback_click', { chassis: CHASSIS });
+        }
+    }, true);
+})();
+</script>
+
+</body>
+</html>

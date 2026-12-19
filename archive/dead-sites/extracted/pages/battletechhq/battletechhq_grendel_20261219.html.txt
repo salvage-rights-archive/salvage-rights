@@ -1,0 +1,181 @@
+SOURCE: https://battletechhq.com/grendel/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_grendel_20261219.html
+TITLE: Grendel (Mongrel): Every Configuration Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Grendel
+Grendel
+45 tons · Clan OmniMech · 13 configurations · 3052 to 3142
+Forty-five tons, running at eleven, jumping seven, and very rarely in the workshop.
+My caste likes this machine.
+Not for its firepower, which is good, or its speed, which is very good. We like it because it rarely needs us. The Grendel can go a long time between maintenance cycles, and a machine that stays in the field without a technician beside it is worth more to a Clan than its numbers show.
+Clan Diamond Shark built it. At Tukayyid in 3052, the Inner Sphere saw it leading light Stars into battle, and gave it the name Mongrel. Production began in 3053.
+Then the Sharks did something only the Sharks would do. Rather than defend the design in Trial after Trial, they sold production runs and licensed it to other Clans. The Grendel spread through the Clans by trade, the Hell's Horses kept using it after the Wars of Reaving, and in the Dark Age it is still being built in the Khanates of Clan Sea Fox.
+What it is. Forty-five tons. Walk seven, run eleven, jump seven, on a 315 extralight engine with endo steel and ferro-fibrous armour. Every one of the 13 configurations below shares that frame, those legs and that armour. What changes is in the pods.
+A note on this one. Clan machines on this site are written from the perspective of a Clan technician rather than the Inner Sphere MechTech who narrates the rest. Same research, same data, different chair.
+2026 Core Rulebook: Ultra autocannons no longer jam, so the B can double-tap its Ultra AC/5 every turn. Anti-missile systems can now fire twice a turn, which helps the C, and the M's rotary AC/2 now unjams in the Movement Phase without losing the turn. What changed in the new rules →
+Why it earns its tonnage
+Forty-five tons. Walk seven, run eleven, jump seven. That is the movement of a Jenner on a machine ten tons heavier, carrying the firepower of a Clan medium. Their mediums of the period walk five and jump five, when they jump at all.
+On the Alpha Strike card the Prime is 4/4/1. The armour is 5 and the structure 2, which is light for a medium, so the Grendel survives by not being hit. With seven jump jets, that is usually possible.
+Understand the pods and you understand the machine. The frame, the engine, the armour and the jump jets are fixed. Everything that fires is pod-mounted. Every Grendel on this page moves at seven, jumps at seven and carries five points of armour.
+Sold, not defended
+Most Clans guard their designs. The Diamond Sharks treat theirs as goods. After Tukayyid, instead of fighting Trials of Possession over the Grendel, they sold production runs and licences, and the machine spread to Clans that never designed anything like it.
+The configurations show it. The A is a missile boat, the E carries ATMs, the G is a dedicated scout with a Watchdog suite, and the J is a Streak boat. The frame is so fast and so reliable that each Clan found its own use for it.
+How these are rated
+Every verdict below is against other Grendel configurations . They share the same armour, structure and movement, so the Trap test compares firepower and Battle Value alone, and here it finds three.
+One of them is the Prime, the configuration in the Clan Invasion box. The E, from 3061, matches or beats it everywhere on the card for nearly 500 less Battle Value. Field the Prime anyway if that is the model you own. The rating only tells you it is not the most efficient Grendel of its era.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 3 of the 13 Grendel variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The configurations worth arguing about
+All 13 are in the table further down. These are the ones that change what you are actually facing.
+Prime: the one in the box
+Trap
+45 tons · BV 2290 · PV 46 · Striker · 3052
+Walk 7 / Run 11 / Jump 7 · 12 Clan Double · 315 XL (Clan) Engine
+3x ER Medium Laser, 1x ER Large Laser, 1x ER Small Laser, 1x Streak SRM 6
+An ER large laser, three ER mediums, an ER small and a Streak SRM 6. Four and four on the card. The configuration in the Clan Invasion box. Beaten outright by the E, which costs 484 less BV and gives up nothing it carries.
+E: the best value
+Worth it
+45 tons · BV 1806 · PV 46 · Striker · 3061
+Walk 7 / Run 11 / Jump 7 · 10 Clan Double · 315 XL (Clan) Engine
+1x Medium Pulse Laser, 1x ER Small Laser, 2x ATM 6
+Two ATM 6s, a medium pulse laser and an ER small. Five damage at short range and four at medium, for under 1810 Battle Value. The best value Grendel.
+A: the missile boat
+Worth it
+45 tons · BV 2031 · PV 48 · Missile Boat · 3053
+Walk 7 / Run 11 / Jump 7 · 10 Clan Double · 315 XL (Clan) Engine
+1x Medium Pulse Laser, 1x ER Small Laser, 2x LRM 15
+Two LRM 15s, a medium pulse laser and an ER small. Four, four and two, with strong indirect fire. The best long-range Grendel.
+G: the scout
+Situational
+45 tons · BV 2209 · PV 47 · Scout · 3090
+Walk 7 / Run 11 / Jump 7 · 10 Clan Double · 315 XL (Clan) Engine
+5x Micro Pulse Laser, 4x Medium Pulse Laser
+Five micro pulse lasers, four medium pulses, ECM, a light probe and a Watchdog suite. A Scout built to find things and fight anything that comes close.
+J: the Streak boat
+Worth it
+45 tons · BV 1811 · PV 46 · Striker · 3140
+Walk 7 / Run 11 / Jump 7 · 10 Clan Double · 315 XL (Clan) Engine
+2x Improved Heavy Small Laser, 3x Streak SRM 6, 1x ER Small Pulse Laser
+Three Streak SRM 6s, two improved heavy small lasers and an ER small pulse. Five damage at short range. The strongest modern Grendel up close.
+On the table
+Fielding one. Move every turn, and jump whenever you can. Seven jump jets mean you can reach almost any position on the map, fire, and leave. Never stand still in the open: five points of armour and an extralight engine will not survive a focused volley. Use the speed to reach the flank or the rear of a slow enemy, then move again.
+Opposing one. If you are reading this from the Inner Sphere: do not chase it. You will not catch it. Keep your force together, keep weapons ready for the turn it lands, and make every shot count. At 1465 to 2290 Battle Value it is not cheap, and once it is damaged it is easy to destroy.
+Against OpFor Command
+If you run solo games with our AI opponent , the Grendel is aggressive. 11 of the 13 configurations are tagged Striker.
+All 13 jump seven, so the engine will use terrain and elevation with every Grendel it fields.
+The Strikers will close on anything already damaged, and they get there very fast.
+The A is a Missile Boat and stays back. The G is a Scout and avoids a fair fight.
+Two Striker Grendels arriving behind your line in one turn is a good lesson in keeping a reserve.
+All 13 configurations
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Grendel Prime, E and A side by side? Open them in Mech Compare , then swap in any other configuration.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Clan Invasion |
+Prime | 3052 | 2290 | 46 | Striker | 3x ER Medium Laser, 1x ER Large Laser, 1x ER Small Laser, 1x Streak SRM 6 | 4/4/1 | Trap beaten by E |
+A | 3053 | 2031 | 48 | Missile Boat | 1x Medium Pulse Laser, 1x ER Small Laser, 2x LRM 15 | 4/4/2 | Worth it |
+B | 3053 | 1903 | 45 | Striker | 2x Medium Pulse Laser, 1x Ultra AC/5, 1x ER Medium Laser, 1x ER Small Laser | 4/4/1 | Trap beaten by E |
+C | 3053 | 1465 | 36 | Striker | 1x ER Medium Laser, 1x LB 10-X AC, 1x Anti-Missile System | 2/2/1 | Situational |
+D | 3053 | 2212 | 43 | Striker | 1x ER Medium Laser, 1x Medium Pulse Laser, 1x Small Pulse Laser, 1x SRM 6, 1x ER PPC | 3/3/2 | Trap beaten by A |
+E | 3061 | 1806 | 46 | Striker | 1x Medium Pulse Laser, 1x ER Small Laser, 2x ATM 6 | 5/4/1 | Worth it |
+Civil War |
+H | 3064 | 1965 | 45 | Striker | 2x ER Medium Laser, 1x Heavy Large Laser, 1x Streak SRM 4, 1x ER Small Laser | 4/4/0 | Solid |
+Jihad |
+F | 3069 | 1997 | 34 | Striker | 2x Plasma Cannon, 1x ATM 6 | 2/1/1 | Situational |
+Early Republic |
+M | 3086 | 1744 | 36 | Striker | 1x Rotary AC/2, 1x ER Large Laser | 2/2/2 | Solid |
+G | 3090 | 2209 | 47 | Scout | 5x Micro Pulse Laser, 4x Medium Pulse Laser | 4/3/0 | Situational |
+Dark Age |
+I | 3140 | 1675 | 39 | Striker | 1x ProtoMech AC/4, 1x ER Medium Laser, 1x Plasma Rifle | 3/3/0 | Solid |
+J | 3140 | 1811 | 46 | Striker | 2x Improved Heavy Small Laser, 3x Streak SRM 6, 1x ER Small Pulse Laser | 5/4/0 | Worth it |
+T | 3142 | 1936 | 44 | Striker | 2x Improved Heavy Medium Laser, 1x Large Pulse Laser, 1x Improved Heavy Small Laser, 1x SRM 6, 1x ER Small Laser | 4/3/2 | Solid |
+Where and when you can field it
+Availability for the Prime by era, straight off the Master Unit List.
+Era | Available to |
+Clan Invasion (3050 - 3061) | Clan Burrock, Clan Cloud Cobra, Clan Diamond Shark, Clan Fire Mandrill, Clan Hell's Horses, Clan Jade Falcon, Clan Smoke Jaguar, Clan Snow Raven, Clan Star Adder, Clan Steel Viper |
+Civil War (3062 - 3067) | Clan Cloud Cobra, Clan Coyote, Clan Diamond Shark, Clan Fire Mandrill, Clan Hell's Horses, Clan Jade Falcon, Clan Snow Raven, Clan Star Adder, Clan Steel Viper |
+Jihad (3068 - 3080) | Clan Burrock, Clan Cloud Cobra, Clan Coyote, Clan Diamond Shark, Clan Fire Mandrill, Clan Hell's Horses, Clan Jade Falcon, Clan Snow Raven, Clan Star Adder, Clan Steel Viper, Clan Stone Lion |
+Early Republic (3081 - 3100) | Clan Diamond Shark, Clan Hell's Horses, Clan Jade Falcon, Kell Hounds, Mercenary, Raven Alliance, Wolf's Dragoons |
+Late Republic (3101 - 3130) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Kell Hounds, Mercenary, Raven Alliance, Wolf's Dragoons |
+Dark Age (3131 - 3150) | Clan Hell's Horses, Clan Jade Falcon, Clan Sea Fox, Kell Hounds, Mercenary, Raven Alliance, Wolf's Dragoons |
+ilClan (3151 - 9999) | Alyina Mercantile League, Clan Hell's Horses, Clan Jade Falcon, Clan Protectorate, Clan Sea Fox, Rasalhague Dominion, Raven Alliance, Scorpion Empire, Star League (Clan Smoke Jaguar), Wolf's Dragoons |
+Related machines
+Puma
+35 tons · Clan · 14 variants · BV 1222 to 2182
+The Adder. Its partner in the Clan Invasion box. Ten tons lighter, slower, and it does not jump.
+Black Hawk
+50 tons · Clan · 18 variants · BV 1413 to 2761
+The Nova. Five tons heavier, slower, and carries far more lasers.
+Mongrel
+50 tons · Inner Sphere · 2 variants · BV 1860 to 1949
+A later standard BattleMech that shares the Inner Sphere name. A different machine, fifty tons, built in the Republic era.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Grendel in the opposing force and let the AI drive it.
+Common questions
+What is the best Grendel configuration?
+The E. Two ATM 6s, a medium pulse laser and an ER small give five damage at short range, and it beats both the Prime and the B on the numbers for less Battle Value. The A is the best long-range Grendel, and the J is the strongest modern one.
+Why is the Grendel Prime rated a Trap?
+Only on the numbers. The E, which appeared in 3061, matches or beats the Prime on every Alpha Strike value and costs nearly 500 less Battle Value. The Prime is the configuration in the Clan Invasion box and it is still a good machine, but it is not the most efficient Grendel of its era.
+Why is the Grendel called the Mongrel?
+Mongrel is the code name the Inner Sphere gave it after facing it at Tukayyid. Grendel is the Clan name, and it is the name on the Clan Invasion box miniature.
+Who built the Grendel?
+Clan Diamond Shark. After Tukayyid the Sharks sold production runs and licensed the design to other Clans, which is how it spread. In the Dark Age most production is in the Khanates of Clan Sea Fox, the Diamond Sharks' later name.
+How fast is the Grendel?
+Walk seven, run eleven, jump seven. That is light-mech speed on a forty-five ton machine, and every configuration keeps it.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

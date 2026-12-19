@@ -1,0 +1,162 @@
+SOURCE: https://battletechhq.com/demolisher/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_demolisher_20261219.html
+TITLE: Demolisher Heavy Tank: Every Variant Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Vehicles › Demolisher
+Demolisher
+80 tons · Tracked · Inner Sphere · 8 variants · 2823 to 3144
+Eighty tons, two AC/20s, and a turret that does not care which way the hull is pointing.
+Two AC/20s in a turret. That is the whole design, and it is enough.
+The Demolisher is the tank every 'Mech pilot learns to fear. Forty points of damage in one volley will take a leg off almost anything, and it can destroy a light 'Mech outright. Aldis Industries built it to destroy any 'Mech it met, and hundreds were bought by worlds that could not afford 'Mechs of their own.
+The catch is getting there. It crawls along at three hexes a turn, five flat out, and AC/20s only reach nine hexes. A Demolisher that has to cross open ground to find a target will be shot to pieces on the way. A Demolisher parked in a city block, hull down behind a building, is the most dangerous thing on the map.
+The Succession Wars Demolisher on the Master Unit List is the Mk. II, dated 2823. It descends from a Star League design whose first version ran its guns so hot that crews wore coolant suits. The Mk. II fixed the cooling, and that is the tank that stayed in production for three centuries.
+What it is. Eighty tons on tracks, a GM 240 combustion engine, about ten tons of armour, and two 185mm ChemJet AC/20s. No secondary weapons at all. 8 variants on record, from 2823 to 3144.
+Why it earns its tonnage
+On the Alpha Strike card the Mk. II reads 4/4/0, armour 5, structure 4, and it costs 27 Point Value. A Jenner JR7-D costs 26 and hits 2/2/0. For about the price of a light 'Mech you get double the damage and far more armour. That is the vehicle bargain in one line, and the Demolisher is its purest form.
+What never changed. Every Demolisher on record keeps the turret, structure 4 on the card and a cruising speed of three. Only the Fuel Cell model goes faster.
+A tank for worlds without 'Mechs
+The Demolisher was popular through the Succession Wars for a simple reason. 'Mechs were scarce, factories were rare, and a heavy tank could be built and repaired by planets that could never run a 'Mech line. Aldis Industries, Lüneburg Vehicle Corporation and Trellshire Heavy Industries all built it.
+Its sister design, the Schrek PPC Carrier, came from the same company and the same hull. Where the Demolisher waits for targets to come close, the Schrek reaches out to them. The two were often fielded together.
+When the Clans took the factory on Sudeten, Defiance Industries answered with the 100-ton Demolisher II, which swapped the combustion engine for a Vlar 300 fusion plant and carried an Ultra AC/20 and an LB 20-X.
+What changes when it is a tank
+No heat. A vehicle never builds heat, so it fires everything that reaches, every turn.
+Motive damage. Hits can damage the drive system, costing movement or leaving the vehicle immobile. Tracked vehicles like this one are the least likely to suffer it.
+Crew, not pilot. Critical hits can stun the crew, jam the turret or knock out weapons.
+The full picture, with how to field tanks next to 'Mechs and Battle Armor, is in our combined arms guide .
+How these are rated
+Every verdict below is against other Demolisher configurations , almost always within the same era. Vehicles use the same rating scale as our 'Mech guides, with one addition: because tank variants often change speed, a variant only counts as beaten if the cheaper one is at least as fast.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, artillery, anti-infantry weapons, experimental kit.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure and on movement, and carries every special ability it has.
+Only the Trap tier is calculated, from the variant data rather than by me. The other three are my opinion. 0 of the 8 Demolisher variants fail the Trap test. The full rating scale is here .
+The variants worth arguing about
+All 8 are in the table further down. These are the ones that change how you think about the chassis.
+Demolisher Mk. II: the classic
+Worth it
+80 tons · BV 981 · PV 27 · Juggernaut · 2823
+Cruise 3 / Flank 5 · Tracked · AS 4/4/0, armour 5, structure 4
+2x AC/20 (turret)
+Two AC/20s and nothing else. It is the reason the chassis has a reputation, and at 981 BV it is still the cheapest way to put forty points of damage on the table.
+Demolisher (Defensive): the field refit
+Situational
+80 tons · BV 891 · PV 26 · Juggernaut · 2823
+Cruise 3 / Flank 5 · Tracked · AS 5/4/0, armour 4, structure 4
+2x AC/20 (turret), small rear-facing weapon
+Crews stripped some armour and bolted on a small weapon to cover the back of the tank against infantry. It costs less, has less armour, and the extra gun barely registers. Worth it only if your opponent is fielding infantry.
+Demolisher (Gauss): the long-range one
+Solid
+80 tons · BV 1529 · PV 34 · Sniper · 3053
+Cruise 3 / Flank 5 · Tracked · AS 4/4/3, armour 7, structure 4
+2x Gauss Rifle, 2x Medium Laser
+Twin Gauss rifles give it long range for the first time and armour 7 on the card. It loses the AC/20 punch up close, and at 1529 BV it is no longer a bargain.
+Demolisher (MRM): the wall of missiles
+Worth it
+80 tons · BV 1242 · PV 38 · Juggernaut · 3060
+Cruise 3 / Flank 5 · Tracked · AS 6/6/0, armour 6, structure 4
+3x MRM 30, C3 slave
+Ninety missiles a turn, a C3 slave, and 6/6 on the card, joint best of any Demolisher. Much cheaper than the Clan and Gauss builds of the same era.
+Demolisher (Cell): the one that moves
+Worth it
+80 tons · BV 1585 · PV 38 · Juggernaut · 3111
+Cruise 4 / Flank 6 · Tracked · AS 6/6/0, armour 7, structure 4
+2x Ultra AC/20, CASE, fuel cell engine
+Two Ultra AC/20s, CASE, and a fuel cell engine with a supercharger. Walk four instead of three, armour 7, and 6/6 damage. The modern Demolisher, and the best of the lot.
+On the table
+Crewing one. Pick your ground first. Set it up in a city block, behind a hill, or at the end of a road the enemy has to use. Keep the turret pointed at the gap and let them come to you. Never drive it across open ground in front of long-range guns: three hexes a turn means two or three turns of free shots for the other side.
+Opposing one. Stay out of six hexes and it cannot hurt you much. Long-range fire, LRMs and PPCs will strip it while it closes. Hit it from the side or behind where the armour is thinner, and remember a single motive hit can leave it stranded. An immobile Demolisher is easy to hit, but it still has its guns, so keep your distance until it is dead.
+Against OpFor Command
+Our AI opponent fields vehicles too, and drives them by their Master Unit List role. The 8 Demolisher variants split into 5 Juggernauts, 2 Snipers, 1 Missile Boat. OpFor plays vehicles without heat and reminds you of motive damage on every order, so a Demolisher in the opposing force behaves like a tank, not a slow 'Mech.
+All 8 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0. Movement is cruise and flank in Classic BattleTech hexes.
+Variant | Intro | BV | PV | Role | Move | S/M/L | Arm/Str | Specials | Verdict |
+Early Succession War |
+(Defensive) | 2823 | 891 | 26 | Juggernaut | 3/5 | 5/4/0 | 4/4 | AC4/4/-, EE, REAR0*/-/-, SRCH, TUR(4/4/-, AC4/4/-) | Situational |
+Mk. II | 2823 | 981 | 27 | Juggernaut | 3/5 | 4/4/0 | 5/4 | AC4/4/-, EE, SRCH, TUR(4/4/-, AC4/4/-) | Worth it |
+Clan Invasion |
+(Gauss) | 3053 | 1529 | 34 | Sniper | 3/5 | 4/4/3 | 7/4 | SRCH, TUR(4/4/3) | Solid |
+(Clan) | 3058 | 1563 | 33 | Juggernaut | 3/5 | 6/5/0 | 6/4 | CASE, FLK3/3/-, SRCH, TUR(5/5/-, FLK3/3/-) | Solid |
+(MRM) | 3060 | 1242 | 38 | Juggernaut | 3/5 | 6/6/0 | 6/4 | C3S, MHQ1, SRCH, TUR(6/6/-) | Worth it |
+Civil War |
+(Arrow IV) | 3062 | 1297 | 42 | Missile Boat | 3/5 | 1/1/0 | 5/4 | ARTAIS-2, TUR(ARTAIS-2), SRCH | Situational |
+Late Republic |
+(Cell) | 3111 | 1585 | 38 | Juggernaut | 4/6 | 6/6/0 | 7/4 | CASE, FC, SRCH, TUR(6/6/-) | Worth it |
+Dark Age |
+(Reinforced) | 3144 | 1434 | 31 | Sniper | 3/5 | 3/3/3 | 6/4 | BRA, SRCH, TUR(3/3/3) | Solid |
+Other vehicles doing a similar job
+Schrek PPC Carrier
+80 tons · Inner Sphere · 6 variants · BV 881 to 1258
+The same hull with three PPCs instead of autocannons. Reaches out where the Demolisher waits.
+Demolisher II Heavy Tank
+100 tons · Inner Sphere · 4 variants · BV 1397 to 2336
+The 100-ton fusion successor from Defiance. More armour, an Ultra AC/20 and an LB 20-X.
+Behemoth Heavy Tank
+100 tons · Inner Sphere · 8 variants · BV 1130 to 1789
+The other super-heavy of the Succession Wars. Slower, heavier, and built to soak damage.
+More vehicle guides: Manticore , Schrek PPC Carrier , Bulldog , Pegasus .
+Take it to the table
+⚙ Build a force around it
+Switch on combat vehicles in the Lance Builder, track BV and tonnage live, and print the roster.
+⚔ Track it in a game
+The Game Tracker handles vehicle armour, structure and motive damage alongside your 'Mechs.
+Common questions
+What is the best Demolisher variant?
+For Succession Wars games the Mk. II is the only real choice and it is a very good one. In the Clan Invasion era the MRM version gives the most damage for the BV. The Fuel Cell Demolisher of 3111 is the best overall: faster, better armoured, and just as deadly.
+How much damage does a Demolisher do?
+The standard Mk. II fires two AC/20s for 40 points at up to nine hexes in Classic BattleTech. In Alpha Strike that is 4 at short and medium range.
+Who builds the Demolisher?
+Aldis Industries, Lüneburg Vehicle Corporation and Trellshire Heavy Industries during the Succession Wars. Defiance Industries built its successor, the Demolisher II, from 3059.
+Why is the Demolisher so slow?
+It carries a 240-rated combustion engine on an 80-ton hull. That gives it three hexes of cruising movement and five flat out. The weight went into the guns and armour instead.
+Stats on this page are generated from our vehicle database, which follows the Master Unit List for Battle Value, Point Value, introduction dates and Alpha Strike values. Weapon loadouts and history are from the Technical Readouts as summarised on Sarna.net . If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

@@ -1,0 +1,138 @@
+SOURCE: https://battletechhq.com/articles/wolfs-dragoons/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_articles_wolfs_dragoons_20261219.html
+TITLE: Wolf's Dragoons: History, Lance and Paint Scheme | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Wolf's Dragoons: The Mercenaries Who Came From the Clans
+By David White Published 18 December 2026
+Part of Famous Units : the history, a ready-made lance and the paint scheme for the Inner Sphere's best-known commands.
+Arrived
+3005, at Delos IV
+Founders
+Jaime and Joshua Wolf
+Home
+Outreach, from 3030
+Colours
+Black on red; the Black Widows in black and bone
+Best era to field
+3025 to 3052
+No mercenary unit in BattleTech is more famous, and none hid a bigger secret. Wolf's Dragoons arrived in the Inner Sphere in 3005 with five regiments of superbly maintained 'Mechs, a habit of winning, and no explanation of where they had come from. Over the next twenty-three years they fought for every one of the five Great Houses in turn. Then, in 3051, Jaime Wolf stood up at the Outreach summit and told the Inner Sphere the truth: the Dragoons had been sent by the Clans to scout it for invasion.
+That twist is why the Dragoons work so well on the table. In 3025 they are the best mercenaries money can buy. From 3050 they are the only people in the Inner Sphere who know how the Clans fight.
+Where They Came From
+The Dragoons left Clan space in 3004. The mission was a reconnaissance in force: find out what the Inner Sphere had become since Kerensky's Exodus, and report back. Brothers Jaime and Joshua Wolf led it and gave the unit its name. They landed at Delos IV in April 3005 and took their first contract with House Davion the same year.
+From there the contract history reads like a tour of the Successor States: the Federated Suns (3005 to 3009), the Capellan Confederation (3010 to 3014), a stint with Duke Anton Marik's rebellion, the Free Worlds League proper (3015 to 3019), the Lyran Commonwealth (3020 to 3022) and finally the Draconis Combine (3023 to 3028). Every employer got a close look at their enemies, which was exactly what the Clans wanted.
+Misery and the Break With Kurita
+The Combine contract ended in disaster. The Dragoons' Kurita liaison, Minobu Tetsuhara, had become a genuine friend of Jaime Wolf. When the relationship with the Combine collapsed in 3028, it was Tetsuhara who led Combine troops against them on Misery. The Dragoons won, but Tetsuhara asked to die by seppuku and asked Wolf to act as his second. Robert N. Charrette's novel Wolves on the Border tells the story, and it is still one of the best in the line.
+Coordinator Takashi Kurita answered the Dragoons' departure with his infamous "Death to Mercenaries" order. It stood for over twenty years.
+Outreach
+In 3030 the Dragoons asked Hanse Davion for a world of their own, and he gave them Outreach, an old Star League training planet. They turned it into the mercenary capital of the Inner Sphere, opening a hiring hall there in 3032. If your campaign has mercenaries looking for work, Outreach is where they go.
+The Truth, and Luthien
+When the Clans invaded in 3050, the Dragoons chose the Inner Sphere. Jaime Wolf revealed their origin at the Outreach summit in 3051 and shared everything they knew about Clan tactics and technology. Late in 3051 they went to Luthien, the Combine capital, alongside the Kell Hounds to help defend it against Clans Smoke Jaguar and Nova Cat. They saved the world that had sworn to kill them, and Takashi Kurita lifted his order. It cost them dearly: the Dragoons went into the Clan Invasion with five regiments and came out with about two and a half.
+Civil War, the Jihad and After
+The Dragoons tore themselves apart in the 3050s, when a faction deposed Jaime Wolf after the death of his son MacKenzie. Wolf won control back, but the unit never quite recovered. The Word of Blake finished the job: during the Jihad, Outreach was bombarded from orbit at the end of 3067 and the Dragoons all but ceased to exist. Survivors were rescued by Clan Wolf-in-Exile in 3068.
+The name survived. In the Dark Age a rebuilt Dragoons served the Lyran Commonwealth against the Jade Falcons and later the Draconis Combine. In the ilClan era they split, part of the unit rejoining Clan Wolf, and took heavy losses in the fighting around Terra in 3151.
+Signature 'Mechs
+Warhammer . Natasha Kerensky, the Black Widow, piloted a black Warhammer marked with a red widow spider, and that one 'Mech is probably the most copied paint job in the hobby. Her Black Widow Company was the Dragoons' elite. Natasha was herself Clan-born and later returned to Clan Wolf.
+Archer . Jaime Wolf commanded from an Archer. The record carries an ARC-2W built for the Dragoons and a later "Archer (Wolf)". The Archer guide has the full story behind that entry.
+Marauder and Shadow Hawk . The Dragoons fought with the same Star League designs as everyone else in 3025, just better maintained and better piloted. A heavy, sniper-heavy line is the classic Dragoon look.
+Timber Wolf . After 3050, a Dragoon force can field Clan OmniMechs with a straight face. The Black Widow Company ran a Timber Wolf, and nobody else in the Inner Sphere had a better claim to one.
+Ready-Made Lance
+Dragoons Heavy Lance (3025). A Succession Wars heavy lance built around the Black Widow's Warhammer and Jaime Wolf's Archer variant. Every 'Mech here is legal in 3025 and widely available as a miniature. For a Clan Invasion game, swap the Shadow Hawk for a Timber Wolf .
+'Mech | Variant | Tons | Move (W/R/J) | BV | PV |
+Warhammer | WHM-6R | 70 | 4/6/0 | 1,299 | 32 |
+Archer | ARC-2W | 70 | 4/6/0 | 1,338 | 35 |
+Marauder | MAD-3R | 75 | 4/6/0 | 1,363 | 35 |
+Shadow Hawk | SHD-2H | 55 | 5/8/3 | 1,064 | 30 |
+Total | | 270 | | 5,064 | 132 |
+Load this lance in the Lance Builder
+BV and PV are at the default 4/5 Gunnery/Piloting. The link loads the lance into your force so you can change pilots, swap variants and print record sheets.
+Paint Scheme
+The Paint Tool's Dragoon scheme is Natasha Kerensky's Black Widow Warhammer from FASA's Camo Specs (1988): black armour, a bone secondary, and the red spider. The wider unit is usually described as black on red, so a regular Dragoon line can swap the bone for a deep red and keep the black.
+Dragoon black primary · #111111
+Bone secondary · #e8e0cc
+Spider red accent · #cc2200
+Canopy cockpit · #00aaff
+Open this scheme in the Paint Tool More unit colour schemes
+Scheme source: Camo Specs (FASA, 1988), plate 30 — Natasha Kerensky's Warhammer. The Paint Tool matches each colour to Citadel, Vallejo and Army Painter paints.
+How to Play Them
+Play the Dragoons as what they were: the best-trained unit on the table. Set your pilots to 3/4 Gunnery/Piloting, or better for the Black Widow's Warhammer, and accept that you will be outnumbered. Two long-range heavies (the Archer and Marauder) anchor the line while the Warhammer and Shadow Hawk move up to close the deal.
+In a campaign, the Dragoons are an excellent choice if you want to switch employers. Their history gives you a reason to fight for any House, and from 3050 a reason to fight Clans with unusually good intelligence.
+Sources and Further Reading
+Wolf's Dragoons on Sarna
+Battle of Misery (3028) on Sarna
+The Succession Wars and The Clan Invasion on this site, for the wars around them.
+More in Famous Units
+Kell Hounds
+Northwind Highlanders
+Eridani Light Horse
+All guides and articles →
+Want another unit? Famous Units has the history, a lance and the paint scheme for each.
+📬 Stay in the Loop
+New guides, lore deep-dives, and lance builder updates — straight to your inbox. No spam, unsubscribe any time.
+First name
+Email address
+Subscribe Free →
+Privacy Policy
+📺 BattleTech Down Under
+Video lore, battle reports, and painting guides.
+▶ Watch on YouTube
+Questions? Drop me a line.
+🔥 Popular Guides
+Beginner's Guide
+Painting Tutorial
+Lance Building Guide
+Where to Buy
+🔧 Free Tools
+Lance Builder & Force Planner
+Game Tracker (Classic & Alpha Strike)
+Paint Scheme Planner
+⚡ Quick Links
+Sarna.net Wiki
+Official Store
+MegaMek Software
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OpFor Command · BattleTech HQ</title>
+<meta name="description" content="A solo opponent for BattleTech: OpFor Command reads the real loadout you face and gives movement and fire orders every turn, for Classic and Alpha Strike.">
+<link rel="canonical" href="https://battletechhq.com/opfor-command">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://battletechhq.com/opfor-command">
+<meta property="og:title" content="OpFor Command">
+<meta property="og:description" content="A solo opponent for BattleTech: OpFor Command reads the real loadout you face and gives movement and fire orders every turn, for Classic and Alpha Strike.">
+<meta property="og:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:site_name" content="BattleTech HQ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="OpFor Command">
+<meta name="twitter:description" content="A solo opponent for BattleTech: OpFor Command reads the real loadout you face and gives movement and fire orders every turn, for Classic and Alpha Strike.">
+<meta name="twitter:image" content="https://battletechhq.com/assets/images/og-default.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+    <meta name="theme-color" content="#ff8c00">
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --stock:#E4E2DB; --card:#F0EEE8; --card-2:#E9E7E0;
+  --ink:#191C1F; --ink-2:#565A59; --ink-3:#8B8E88;
+  --rule:#B9B7AE; --rule-2:#CFCDC5;
+  --stamp:#9E2B1E; --draft:#24506E; --amber:#9C6A12;
+  --disp:'Saira Condensed',sans-serif;
+  --body:'IBM Plex Sans',sans-serif;
+  --mono:'IBM Plex Mono',monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--stock);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;
+  padding:0 0 96px;
+  background-image:repeating-linear-gradient(0deg,rgba(25,28,31,.014) 0 1px,transparent 1px 3px)}
+.wrap{max-width:660px;margin:0 auto;padding:0 16px}
+
+.mast{border-bottom:2px solid var(--ink);padding:18px 0 10px}
+.mast-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+h1{font-family:var(--disp);font-weight:700;font-size:33px;line-height:.92;letter-spacing:.035em;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--stamp)}
+.mast-sub{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-2);margin-top:5px}
+.turn{font-family:var(--disp);font-weight:600;font-size:12px;letter-spacing:.12em;text-transform:uppercase;
+  border:1.5px solid var(--ink);padding:3px 9px;white-space:nowrap}
+.turn b{font-family:var(--mono);font-size:14px;margin-left:5px}
+.rulebar{display:flex;align-items:center;gap:9px;margin-top:11px;flex-wrap:wrap}
+.rulebar .lbl{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2)}
+
+.tabs{display:flex;border-bottom:1.5px solid var(--rule);margin-bottom:20px}
+.tab{flex:1;font-family:var(--disp);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;
+  padding:11px 4px;background:none;border:0;border-bottom:3px solid transparent;color:var(--ink-3);cursor:pointer}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--stamp)}
+.tab:focus-visible{outline:2px solid var(--draft);outline-offset:-2px}
+
+.eyebrow{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--ink-3);margin-bottom:7px}
+.hr{height:1px;background:var(--rule-2);margin:14px 0}
+label.fl{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--ink-2);margin-bottom:5px}
+select,input[type=text],input[type=search]{width:100%;font-family:var(--body);font-size:15px;padding:9px 10px;background:var(--card);
+  border:1.5px solid var(--rule);border-radius:2px;color:var(--ink)}
+select:focus,input:focus{outline:2px solid var(--draft);outline-offset:1px;border-color:var(--draft)}
+
+.btn{font-family:var(--disp);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;
+  padding:10px 16px;background:var(--ink);color:var(--stock);border:0;border-radius:2px;cursor:pointer}
+.btn:hover{background:#2b2f33}
+.btn:focus-visible{outline:2px solid var(--draft);outline-offset:2px}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+.btn.ghost:hover{background:rgba(25,28,31,.07)}
+.btn.sm{font-size:12px;padding:7px 11px}
+.btn.stamp{background:var(--stamp)}
+.btn.stamp:hover{background:#b23423}
+.row{display:flex;gap:9px;flex-wrap:wrap}
+.grow{flex:1;min-width:0}
+
+.unit{background:var(--card);border:1.5px solid var(--ink);border-radius:2px;margin-bottom:16px;
+  box-shadow:2px 2px 0 rgba(25,28,31,.10)}
+.unit.dead{opacity:.42}
+.unit-hd{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;padding:11px 13px 9px;
+  border-bottom:1.5px solid var(--ink)}
+.unit-name{font-family:var(--disp);font-weight:700;font-size:21px;line-height:1;letter-spacing:.02em;text-transform:uppercase}
+.unit-var{font-family:var(--mono);font-size:12px;color:var(--stamp);font-weight:600;letter-spacing:.04em}
+.unit-meta{font-family:var(--mono);font-size:10.5px;color:var(--ink-2);letter-spacing:.07em;text-transform:uppercase;margin-top:4px}
+.vitals{display:flex;align-items:center;gap:9px;margin-top:6px;flex-wrap:wrap}
+.vit{display:flex;align-items:center;gap:3px}
+.vit-l{font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2)}
+.vit-pips{display:flex;gap:1.5px;flex-wrap:wrap;max-width:130px}
+.vit-pips .pip{width:9px;height:9px;border-width:1px}
+.vit-n{font-family:var(--mono);font-size:10px;font-weight:600;color:var(--ink-2)}
+.unit-bd{padding:12px 13px 13px}
+.pill{font-family:var(--mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
+  border:1.2px solid var(--rule);padding:2px 6px;border-radius:2px;color:var(--ink-2);white-space:nowrap}
+.pill.on{border-color:var(--ink);color:var(--ink);background:var(--card-2)}
+
+.ladder{border:1.5px solid var(--rule);border-radius:2px;background:var(--card-2);padding:8px 9px 7px}
+.loadout{border:1.5px solid var(--rule);border-radius:2px;background:var(--card-2);padding:10px 11px;margin-top:10px}
+.loadout-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px;gap:8px}
+.loadout-t{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2)}
+.loadout-hs{font-family:var(--mono);font-size:9.5px;color:var(--ink-2)}
+.loadout-list{display:flex;flex-direction:column;gap:3px}
+.wep-row{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:3px 0;
+  border-bottom:1px dashed var(--rule)}
+.wep-row:last-child{border-bottom:0}
+.wep-n{font-family:var(--mono);font-weight:600;color:var(--stamp);min-width:20px}
+.wep-name{flex:1}
+.ladder-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px;gap:8px}
+.ladder-t{font-family:var(--mono);font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2)}
+.ladder-want{font-family:var(--mono);font-size:9px;letter-spacing:.05em;color:var(--stamp);font-weight:600;text-align:right}
+.bands{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;align-items:end;height:42px}
+.band{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.bar{background:var(--ink-3);border:1.2px solid var(--ink-2);border-bottom:0;border-radius:1px 1px 0 0;min-height:3px}
+.band.pref .bar{background:var(--stamp);border-color:var(--stamp)}
+.band.here .bar{background:var(--ink);border-color:var(--ink)}
+.band.here.pref .bar{background:var(--stamp);border-color:var(--ink);border-width:2px}
+.bar-n{font-family:var(--mono);font-size:11px;font-weight:600;text-align:center;line-height:1;margin-bottom:2px}
+.band.zero .bar-n{color:var(--ink-3)}
+.axis{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;border-top:1.5px solid var(--ink);padding-top:4px}
+.ax{text-align:center;font-family:var(--mono);font-size:8.5px;letter-spacing:.03em;color:var(--ink-2)}
+.ax b{display:block;font-family:var(--disp);font-weight:700;font-size:11.5px;letter-spacing:.07em;color:var(--ink)}
+.mk{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:3px}
+.mk span{text-align:center;font-family:var(--mono);font-size:8px;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--ink-3);min-height:11px}
+.mk span.you{color:var(--ink);font-weight:600}
+.mk span.want{color:var(--stamp);font-weight:600}
+
+.order{border-left:3px solid var(--stamp);padding:2px 0 2px 11px;margin-top:13px}
+.order-h{font-family:var(--disp);font-weight:700;font-size:19px;line-height:1.1;text-transform:uppercase;letter-spacing:.02em}
+.order-w{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--stamp);margin-bottom:3px}
+.order-mission{font-family:var(--mono);font-size:11px;font-weight:600;color:var(--stock);
+  background:var(--stamp);display:inline-block;padding:2px 8px;border-radius:2px;margin-bottom:5px;letter-spacing:.03em}
+.obj-wrap{border:1.4px solid var(--ink);border-radius:2px;background:var(--card-2);padding:11px 13px;margin-bottom:14px}
+.obj-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:9px}
+.obj-hd-l{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--stock);background:var(--ink);padding:2px 8px;border-radius:2px}
+.obj-hd-note{font-size:11.5px;color:var(--ink-3)}
+.obj-empty{font-size:12.5px;color:var(--ink-3);padding:2px 0 6px}
+.obj-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 0;border-top:1px dashed var(--rule)}
+.obj-off{opacity:.5}
+.obj-type{font-weight:600;font-size:13.5px}
+.obj-name{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.obj-btns{margin-left:auto;display:flex;gap:6px}
+.obj-add-l{font-family:'Share Tech Mono',ui-monospace,monospace;font-size:.62rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--dim,#7c7566);align-self:center}
+.obj-add{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px;padding-top:9px;border-top:1.2px solid var(--rule)}
+.obj-add select{flex:1;min-width:180px}
+.obj-add input{flex:1;min-width:150px}
+.pf-section{margin-top:20px;padding-top:16px;border-top:2px solid var(--ink)}
+.pf-hd{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin-bottom:11px}
+.pf-hd-l{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--stock);background:var(--ink);padding:3px 9px;border-radius:2px}
+.pf-hd-note{font-size:11.5px;color:var(--ink-3);flex:1;min-width:200px}
+.pf-pilot{font-family:var(--mono);font-size:11px;color:var(--ink-3);font-weight:400}
+.punit{border:1.2px solid var(--rule);border-radius:2px;background:var(--card);padding:10px 12px;margin-top:8px}
+.punit.dead{opacity:.45}
+.punit-ctl{display:flex;flex-wrap:wrap;gap:14px;margin-top:9px;padding-top:9px;border-top:1px dashed var(--rule)}
+.seg.pill.sm button{font-size:11px;padding:3px 8px}
+.focus-fire{border:1.6px solid var(--stamp);border-radius:2px;background:var(--card);
+  padding:11px 13px;margin-bottom:14px;box-shadow:2px 2px 0 var(--stamp)}
+.ff-l{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--stock);background:var(--stamp);display:inline-block;padding:2px 8px;border-radius:2px;margin-bottom:7px}
+.ff-main{font-size:15px;line-height:1.5;font-weight:600}
+.ff-main b{color:var(--stamp)}
+.ff-why{font-size:13px;color:var(--ink-2);margin-top:4px}
+.ff-called{font-size:12.5px;color:var(--ink-2);margin-top:7px;padding-top:7px;border-top:1px dashed var(--rule)}
+.order-why{font-size:14px;color:var(--ink-2);margin-top:5px}
+.last-turn{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);margin-top:5px;font-style:italic}
+.turn-summary{font-family:var(--mono);font-size:12px;color:var(--ink-2);background:var(--card-2);
+  border:1.2px solid var(--rule);border-radius:2px;padding:8px 12px;margin-bottom:12px;line-height:1.5}
+.turn-summary .ts-l{font-weight:700;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;font-size:10.5px}
+.heat-cooled{font-family:var(--mono);font-size:10px;color:var(--stamp);margin-top:4px}
+ol.steps{list-style:none;margin-top:11px;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding-left:25px;margin-bottom:7px;font-size:14.5px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:1px;font-family:var(--mono);
+  font-size:10.5px;font-weight:600;color:var(--stock);background:var(--ink);width:17px;height:17px;
+  display:grid;place-items:center;border-radius:2px}
+.tgt{margin-top:11px;padding:9px 10px;background:var(--card-2);border:1.2px solid var(--rule);border-radius:2px}
+.tgt-l{font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:4px}
+.tgt-v{font-size:14.5px;font-weight:500}
+.tgt-alt{font-size:12.5px;color:var(--ink-2);margin-top:3px}
+.notes{margin-top:10px;display:flex;flex-direction:column;gap:5px}
+.note{font-size:13px;color:var(--ink-2);padding-left:16px;position:relative}
+.note::before{content:"▸";position:absolute;left:0;color:var(--stamp);font-size:11px;top:1px}
+.roll{font-family:var(--mono);font-size:10px;letter-spacing:.09em;color:var(--ink-3);margin-top:11px;
+  padding-top:8px;border-top:1px dashed var(--rule)}
+
+/* damage tracking */
+.track{margin-top:12px;padding-top:11px;border-top:1px solid var(--rule-2)}
+.trk-row{display:flex;align-items:center;gap:9px;margin-bottom:7px;flex-wrap:wrap}
+.trk-l{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-2);
+  min-width:62px}
+.pips{display:flex;gap:3px;flex-wrap:wrap;flex:1}
+.pip{width:15px;height:15px;border:1.4px solid var(--ink-2);border-radius:50%;background:transparent;
+  padding:0;cursor:pointer}
+.pip.gone{background:var(--ink);border-color:var(--ink)}
+.pip.st{border-radius:2px;border-color:var(--stamp)}
+.pip.st.gone{background:var(--stamp);border-color:var(--stamp)}
+.pip:focus-visible{outline:2px solid var(--draft);outline-offset:1px}
+.trk-hint{font-family:var(--body);font-size:12px;color:var(--ink-3);margin:-2px 0 7px}
+.trk-n{font-family:var(--mono);font-size:11px;font-weight:600;min-width:40px;text-align:right;color:var(--ink-2)}
+.cond{font-family:var(--disp);font-weight:700;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  border:1.5px solid var(--ink);padding:2px 7px;border-radius:2px;display:inline-block}
+.cond.hurt{border-color:var(--amber);color:var(--amber)}
+.cond.crip{border-color:var(--stamp);color:var(--stamp)}
+
+.heat{display:flex;align-items:center;gap:9px;margin-top:9px}
+.hpips{display:flex;gap:2px;flex:1}
+.hpip{flex:1;height:13px;border:1.2px solid var(--rule);border-radius:1px;background:transparent}
+.hpip.on{background:var(--ink);border-color:var(--ink)}
+.hpip.warn{background:var(--amber);border-color:var(--amber)}
+.hpip.crit{background:var(--stamp);border-color:var(--stamp)}
+.heat-fx{font-family:var(--mono);font-size:10.5px;color:var(--stamp);margin-top:5px;letter-spacing:.05em}
+
+.ctl{background:var(--card-2);border:1.2px solid var(--rule);border-radius:2px;padding:9px;margin-bottom:9px}
+.seg{display:flex;border:1.5px solid var(--ink);border-radius:2px;overflow:hidden}
+.seg button{flex:1;font-family:var(--mono);font-size:11px;font-weight:500;padding:9px 3px;background:var(--card);
+  border:0;border-right:1px solid var(--rule);color:var(--ink-2);cursor:pointer;line-height:1.25}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--stock);font-weight:600}
+.seg button:focus-visible{outline:2px solid var(--draft);outline-offset:-3px;position:relative;z-index:2}
+.seg.sm button{font-size:10.5px;padding:7px 3px}
+.seg.tiny button{font-size:10px;padding:5px 8px}
+.seg.rng button{padding:5px 2px;font-size:10px;line-height:1.15}
+.seg.rng button small{display:block;font-size:8px;font-weight:400;opacity:.68;letter-spacing:0}
+.seg.pill{border-radius:14px;overflow:hidden;flex:0 0 auto}
+.seg.pill button{flex:0 0 auto;padding:4px 10px;font-size:10px}
+.ctl-lbl{font-family:var(--mono);font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:4px}
+.sitrow{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-top:8px}
+.sit{display:flex;align-items:center;gap:6px}
+.sit-l{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);white-space:nowrap}
+.persona-sel{width:auto;font-family:var(--mono);font-size:10px;padding:3px 6px;border:1.5px solid var(--ink);
+  border-radius:14px;background:var(--card);color:var(--ink);cursor:pointer}
+.hd-btns{display:flex;gap:6px;align-items:flex-start;flex:0 0 auto}
+.phase{margin-top:11px;border:1.2px solid var(--rule);border-radius:2px;background:var(--card-2);padding:9px 11px 10px}
+.phase-l{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--stock);background:var(--ink);display:inline-block;padding:2px 7px;border-radius:2px;margin-bottom:7px}
+.phase-main{font-size:14.5px;line-height:1.5;font-weight:600}
+.phase-sub{list-style:none;margin:7px 0 0;padding:0}
+.phase-sub li{position:relative;padding-left:14px;font-size:13.5px;line-height:1.55;color:var(--ink-2);margin-top:4px}
+.phase-sub li::before{content:'';position:absolute;left:3px;top:9px;width:4px;height:4px;
+  background:var(--ink-3);border-radius:50%}
+.phase-sub li b{color:var(--ink);font-weight:600}
+.abil-row{margin-top:8px;gap:4px}
+.fold-peek{padding:9px 14px 12px;font-family:var(--disp);font-weight:700;font-size:15px;
+  letter-spacing:.04em;color:var(--ink-2);border-top:1.2px dashed var(--rule)}
+
+details.gen{border:1.5px solid var(--ink);border-radius:2px;background:var(--card);margin-bottom:16px}
+details.gen>summary{font-family:var(--disp);font-weight:600;font-size:15px;letter-spacing:.09em;text-transform:uppercase;
+  padding:11px 13px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+details.gen>summary::-webkit-details-marker{display:none}
+details.gen>summary::after{content:"+";font-family:var(--mono);font-size:17px;color:var(--stamp)}
+details.gen[open]>summary::after{content:"–"}
+details.gen[open]>summary{border-bottom:1.5px solid var(--ink)}
+.gen-bd{padding:12px 13px 13px}
+
+.empty{border:1.5px dashed var(--rule);border-radius:2px;padding:26px 18px;text-align:center}
+.empty p{color:var(--ink-2);font-size:14px;margin-bottom:13px}
+.empty .eh{font-family:var(--disp);font-weight:600;font-size:17px;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
+.foot{margin-top:26px;padding-top:14px;border-top:1.5px solid var(--rule);font-family:var(--mono);font-size:10.5px;
+  color:var(--ink-3);letter-spacing:.05em;line-height:1.7}
+.support{margin-top:22px;border:1.5px solid var(--ink);border-radius:2px;background:var(--card);
+  padding:15px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  box-shadow:2px 2px 0 rgba(25,28,31,.10)}
+.support h4{font-family:var(--disp);font-weight:700;font-size:17px;letter-spacing:.05em;
+  text-transform:uppercase;margin-bottom:4px}
+.support p{font-family:var(--body);font-size:13px;color:var(--ink-2);line-height:1.6;max-width:430px;letter-spacing:0}
+.bmc{font-family:var(--disp);font-weight:700;font-size:13px;letter-spacing:.09em;text-transform:uppercase;
+  background:var(--stamp);color:var(--stock);text-decoration:none;padding:10px 16px;border-radius:2px;
+  white-space:nowrap;flex:0 0 auto}
+.bmc:hover{background:#b23423}
+.bmc:focus-visible{outline:2px solid var(--draft);outline-offset:2px}
+.foot b{color:var(--ink-2);font-weight:600}
+.stamp-tag{font-family:var(--disp);font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--stamp);border:1.5px solid var(--stamp);padding:2px 7px;border-radius:2px;display:inline-block}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.status{font-family:var(--mono);font-size:10.5px;color:var(--ink-3);margin-top:9px;letter-spacing:.05em}
+.status.warn{color:var(--stamp)}
+.hide{display:none!important}
+@media (max-width:430px){
+  h1{font-size:27px}.unit-name{font-size:18px}.order-h{font-size:17px}.bands{height:64px}
+  .trk-l{min-width:100%}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-T2794K8B9W"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-T2794K8B9W');
+    </script>
+    <link rel="manifest" href="/site.webmanifest">
+    <script defer src="/assets/js/site.js"></script>
+    <script type="application/ld+json" data-sd="site">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://battletechhq.com/opfor-command#app","name":"OpFor Command","url":"https://battletechhq.com/opfor-command","description":"A solo opponent for BattleTech: OpFor Command reads the real loadout you face and gives movement and fire orders every turn, for Classic and Alpha Strike.","applicationCategory":"GameApplication","operatingSystem":"Any (runs in a web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"image":"https://battletechhq.com/assets/images/og-default.jpg","author":{"@id":"https://battletechhq.com/about#david-white"},"publisher":{"@id":"https://battletechhq.com/#organization"}},{"@type":"Person","@id":"https://battletechhq.com/about#david-white","name":"David White","url":"https://battletechhq.com/about","sameAs":["https://www.youtube.com/@DaveAsp81","https://www.reddit.com/user/daveasp1981"]},{"@type":"Organization","@id":"https://battletechhq.com/#organization","name":"BattleTech HQ","url":"https://battletechhq.com/","logo":{"@type":"ImageObject","url":"https://battletechhq.com/assets/images/icon-512.png","width":512,"height":512},"sameAs":["https://www.youtube.com/@DaveAsp81"]}]}</script>
+</head>
+<body data-wake-lock>
+<a class="skip-link" href="#main">Skip to main content</a>
+<style>
+  .bt-nav { background:#0d0d0d; border-bottom:1px solid #222; padding:10px 16px; }
+  .bt-nav .header-content { max-width:1200px; margin:0 auto; display:flex;
+      align-items:center; gap:18px; flex-wrap:wrap; }
+  .bt-nav .logo { color:#ff8c00; font-weight:700; text-decoration:none;
+      font-family:'Rajdhani',sans-serif; letter-spacing:0.04em; font-size:1rem; }
+  .bt-nav nav ul { list-style:none; display:flex; gap:14px; margin:0; padding:0;
+      flex-wrap:wrap; }
+  .bt-nav nav a { color:#999; text-decoration:none; font-size:0.8rem;
+      font-family:'Rajdhani',sans-serif; letter-spacing:0.04em;
+      text-transform:uppercase; }
+  .bt-nav nav a:hover { color:#ff8c00; }
+  /* Site links, scoped: this page carries its own theme. */
+  .bt-foot { max-width:1200px; margin:24px auto 40px; padding:16px 16px 0;
+      border-top:1px solid var(--rule-2); display:flex; flex-wrap:wrap;
+      gap:8px 18px; align-items:center; }
+  .bt-foot a { color:var(--ink-2); text-decoration:none; font-size:0.82rem;
+      font-family:'Saira Condensed',sans-serif; letter-spacing:0.05em;
+      text-transform:uppercase; display:inline-block; padding:10px 0;
+      min-height:40px; }
+  .bt-foot a:hover, .bt-foot a:focus-visible { color:var(--stamp); }
+  .bt-back { display:inline-block; margin:14px 0 0 0; color:#ff8c00;
+      text-decoration:underline; font-size:0.85rem; }
+
+  /* This page carries its own light "paper" theme and does not load
+     assets/css/style.css, so the shared chrome needs local rules. */
+  .skip-link { position:absolute; left:-9999px; top:0; z-index:2000;
+      background:#ff8c00; color:#000; padding:12px 20px; font-weight:700;
+      font-family:'Saira Condensed',sans-serif; text-decoration:none; }
+  .skip-link:focus { left:0; }
+  :focus-visible { outline:3px solid #9C6A12; outline-offset:2px; }
+  .bt-nav .nav-toggle { display:none; background:none; border:1px solid #ff8c00;
+      color:#ff8c00; font-family:'Saira Condensed',sans-serif; font-weight:600;
+      letter-spacing:0.06em; text-transform:uppercase; font-size:0.85rem;
+      min-height:44px; padding:0 14px; border-radius:4px; cursor:pointer; }
+  .bt-nav .nav-toggle:focus-visible { outline:3px solid #ff8c00; outline-offset:2px; }
+  .bt-nav nav a { display:inline-block; padding:11px 2px; }
+  .bt-nav nav a[aria-current="page"] { color:#ff8c00; }
+  .bt-nav .nav-search { border:1px solid rgba(255,140,0,0.5); border-radius:6px;
+      padding:9px 12px; color:#ff8c00; }
+  @media (max-width:768px) {
+    .bt-nav .nav-toggle { display:inline-flex; align-items:center; gap:6px; }
+    .bt-nav .header-content { flex-wrap:wrap; row-gap:10px; }
+    .bt-nav nav { flex:1 0 100%; }
+    .bt-nav nav ul { display:none; flex-direction:column; gap:0; }
+    .bt-nav nav ul.open { display:flex; }
+    .bt-nav nav ul li a { display:block; padding:12px 0; min-height:44px; }
+  }
+  .to-top { position:fixed; right:18px; bottom:18px; z-index:900; width:48px;
+      height:48px; border-radius:50%; border:1px solid #B9B7AE;
+      background:rgba(240,238,232,0.95); color:#191C1F; font-size:1.3rem;
+      cursor:pointer; opacity:0; pointer-events:none; transition:opacity .2s ease; }
+  .to-top.is-visible { opacity:1; pointer-events:auto; }
+  .wake-chip { position:fixed; left:14px; bottom:14px; z-index:900;
+      font-family:'Saira Condensed',sans-serif; font-size:0.78rem; font-weight:600;
+      letter-spacing:0.06em; text-transform:uppercase; min-height:40px;
+      padding:0 16px; border-radius:20px; cursor:pointer; border:1px solid #B9B7AE;
+      background:rgba(240,238,232,0.95); color:#565A59; }
+  .wake-chip.is-on { border-color:#9C6A12; color:#9C6A12; }
+  .table-wrap { overflow-x:auto; -webkit-overflow-scrolling:touch; position:relative; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { transition-duration:0.01ms !important;
+        animation-duration:0.01ms !important; }
+  }
+</style>
+<header class="bt-nav">
+    <div class="header-content">
+        <a href="/" class="logo">BattleTech HQ</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+            <span aria-hidden="true">&#9776;</span> Menu
+        </button>
+        <nav id="site-nav" aria-label="Main">
+            <ul>
+                <li><a href="/lance-builder">Lance Builder</a></li>
+                <li><a href="/tools" aria-current="page">Tools</a></li>
+                <li><a href="/mechs">Mech Guides</a></li>
+                <li><a href="/guides">Articles</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a class="nav-search" href="/search"><span aria-hidden="true">&#9906;</span> Search</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<main id="main">
+<div class="wrap">
+
+<header class="mast">
+  <div class="mast-row">
+    <div>
+      <h1>OpFor <em>Command</em></h1>
+      <div class="mast-sub" id="subtitle">Solo opposing-force controller</div>
+    </div>
+    <div class="turn">Turn <b id="turnNo">1</b></div>
+  </div>
+  <div class="rulebar">
+    <span class="lbl">Playing</span>
+    <div class="seg tiny" style="flex:0 0 auto">
+      <button id="rsClassic" aria-pressed="true">Classic BattleTech</button>
+      <button id="rsAS" aria-pressed="false">Alpha Strike</button>
+    </div>
+  </div>
+</header>
+
+<div class="tabs" role="tablist">
+  <button class="tab" role="tab" aria-selected="true" data-tab="lance">Lance</button>
+  <button class="tab" role="tab" aria-selected="false" data-tab="orders">Orders</button>
+</div>
+
+<section id="pane-lance">
+
+  <details class="gen">
+    <summary>Generate a force</summary>
+    <div class="gen-bd">
+      <div class="row">
+        <div class="grow" style="min-width:230px">
+          <label class="fl" for="genFaction">Faction</label>
+          <select id="genFaction"></select>
+        </div>
+        <div class="grow" style="min-width:180px">
+          <label class="fl" for="genEra">Era</label>
+          <select id="genEra"></select>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <div class="grow" style="min-width:200px">
+          <div class="ctl-lbl">Weight</div>
+          <div class="seg sm" id="genWeight">
+            <button data-w="Light" aria-pressed="false">Light</button>
+            <button data-w="Medium" aria-pressed="false">Medium</button>
+            <button data-w="Heavy" aria-pressed="false">Heavy</button>
+            <button data-w="Assault" aria-pressed="false">Assault</button>
+            <button data-w="Mixed" aria-pressed="true">Mixed</button>
+          </div>
+        </div>
+        <div style="min-width:150px">
+          <div class="ctl-lbl">Size</div>
+          <div class="seg sm" id="genSize">
+            <button data-n="2" aria-pressed="false">2</button>
+            <button data-n="4" aria-pressed="true">Lance 4</button>
+            <button data-n="5" aria-pressed="false">Star 5</button>
+          </div>
+        </div>
+      </div>
+      <div class="row" style="margin-top:11px">
+        <button class="btn stamp grow" id="btnGen">Roll a force</button>
+        <button class="btn ghost" id="btnGenAdd">Add to current</button>
+      </div>
+      <div class="status" id="genStatus"></div>
+    </div>
+  </details>
+
+  <div class="eyebrow">Or pick units yourself</div>
+  <div class="ctl">
+    <div class="row">
+      <div class="grow" style="min-width:180px">
+        <label class="fl" for="chassisFind">Chassis</label>
+        <input id="chassisFind" type="search" placeholder="Type to filter, e.g. atlas" autocomplete="off">
+        <select id="selChassis" size="1"></select>
+      </div>
+      <div class="grow" style="min-width:130px">
+        <label class="fl" for="selVariant">Variant</label>
+        <select id="selVariant"></select>
+      </div>
+    </div>
+    <div class="row" style="margin-top:10px;align-items:flex-end">
+      <div class="grow" style="min-width:150px">
+        <label class="fl" for="inpPilot">Pilot or callsign <span style="text-transform:none;letter-spacing:0">(optional)</span></label>
+        <input type="text" id="inpPilot" placeholder="e.g. Star Captain Nadia" autocomplete="off">
+      </div>
+      <button class="btn stamp" id="btnAdd">Add unit</button>
+    </div>
+    <div class="status" id="dataStatus">Loading roster…</div>
+  </div>
+
+  <div id="lanceList"></div>
+
+  <div class="pf-section">
+    <div class="pf-hd">
+      <span class="pf-hd-l">Your forces</span>
+      <span class="pf-hd-note">Optional. Add your own mechs and the OpFor will target them for real — actual TMM, armour state and weight, not guesses.</span>
+    </div>
+    <div class="ctl">
+      <div class="row">
+        <div class="grow" style="min-width:180px">
+          <label class="fl" for="pChassisFind">Chassis</label>
+          <input id="pChassisFind" type="search" placeholder="Type to filter, e.g. marauder" autocomplete="off">
+          <select id="pSelChassis" size="1"></select>
+        </div>
+        <div class="grow" style="min-width:130px">
+          <label class="fl" for="pSelVariant">Variant</label>
+          <select id="pSelVariant"></select>
+        </div>
+      </div>
+      <div class="row" style="margin-top:10px;align-items:flex-end">
+        <div class="grow" style="min-width:150px">
+          <label class="fl" for="pInpPilot">Pilot or callsign <span style="text-transform:none;letter-spacing:0">(optional)</span></label>
+          <input type="text" id="pInpPilot" placeholder="e.g. Sergeant Cole" autocomplete="off">
+        </div>
+        <button class="btn stamp" id="pBtnAdd">Add my mech</button>
+      </div>
+    </div>
+    <div id="playerList"></div>
+  </div>
+
+  <div class="tools">
+    <button class="btn ghost sm" id="btnExport">Export JSON</button>
+    <button class="btn ghost sm" id="btnExportCsv">Export CSV</button>
+    <button class="btn ghost sm" id="btnImport">Import force</button>
+    <button class="btn ghost sm" id="btnPaste">Paste a force</button>
+    <button class="btn ghost sm" id="btnRollPilots">Roll pilots</button>
+    <button class="btn ghost sm" id="btnRollPersona">Roll temperaments</button>
+    <button class="btn ghost sm" id="btnMoveOrder">Roll move order</button>
+    <button class="btn ghost sm" id="btnClear">Clear all</button>
+    <input type="file" id="fileIn" accept=".mul,.json,.csv,application/xml,text/xml,application/json,text/csv" class="hide">
+  </div>
+  <div id="pasteWrap" class="hide" style="margin-top:10px">
+    <textarea id="pasteBox" rows="6" spellcheck="false"
+      style="width:100%;box-sizing:border-box;font-family:ui-monospace,monospace;font-size:12px;
+             padding:8px;border:1px solid var(--line,#444);border-radius:4px;
+             background:transparent;color:inherit"
+      placeholder="Paste a MegaMek .mul file, a CSV, a JSON force, or just one 'Mech per line:&#10;Atlas AS7-D&#10;Warhammer WHM-6R"></textarea>
+    <div style="margin-top:6px">
+      <button class="btn ghost sm" id="btnPasteGo">Load these units</button>
+      <button class="btn ghost sm" id="btnPasteCancel">Cancel</button>
+    </div>
+  </div>
+  <div class="status" id="impStatus"></div>
+</section>
+
+<section id="pane-orders" class="hide">
+  <div class="eyebrow">Set the situation, then read the order</div>
+  <div id="objectiveBar"></div>
+  <div id="orderList"></div>
+  <div class="row" style="margin-top:18px">
+    <button class="btn grow" id="btnEndTurn">End turn and advance</button>
+  </div>
+</section>
+
+<div class="support">
+  <div>
+    <h4>Enjoying OpFor Command?</h4>
+    <p>It's free and always will be. If it's kept your solo games moving, you can chuck a couple of bucks in the tip jar to help cover hosting. No pressure, the tools stay free either way.</p>
+  </div>
+  <a class="bmc" href="https://buymeacoffee.com/daveasp" target="_blank" rel="noopener">☕ Buy me a coffee</a>
+</div>
+
+</main>
+
+<footer class="foot">
+  <b>How to read it.</b> Each order is split into the two phases of the turn. The bold line in each block is the instruction, and the bullets under it are qualifiers on how to carry it out, not separate steps. The ladder shows what that exact variant does at each range band, and the order follows the ladder.<br><br>
+  <b>Weapons.</b> In Classic, each card shows the full loadout and heat sink count, so you know exactly what to roll on the record sheet without needing to know every variant by heart.<br><br>
+  <b>Tracking.</b> In Alpha Strike, tap the armour and structure pips and the condition updates itself. In Classic, your record sheet holds the hit locations, so just set the condition. A crippled unit gets ordered off the field either way.<br><br>
+  Unofficial fan tool. Not affiliated with Catalyst Game Labs or Topps. Force data lives in the page only and is lost on refresh, so use <b>Export force</b> to keep it.
+</footer>
+
+</div>
+
+<script defer src="assets/js/opfor-command.v1.js"></script>
+
+<style>
+  .nl-box { max-width:1100px; margin:34px auto 8px; padding:18px 20px;
+    border:1px solid rgba(255,140,0,.28); border-radius:10px;
+    background:linear-gradient(135deg, rgba(255,140,0,.06), rgba(20,20,20,.9));
+    display:flex; gap:18px; align-items:center; flex-wrap:wrap; }
+  .nl-copy { flex:1; min-width:240px; line-height:1.6; }
+  .nl-copy strong { display:block; color:#ff8c00; font-family:'Rajdhani',sans-serif;
+    font-size:1.02rem; letter-spacing:.02em; }
+  .nl-copy span { color:#8b8578; font-size:.82rem; }
+  .nl-form { display:flex; gap:8px; flex-wrap:wrap; }
+  .nl-form input { background:#111; border:1px solid #333; color:#ddd;
+    padding:11px 14px; border-radius:4px; font-size:.92rem; min-width:200px; }
+  .nl-form button { background:#ff8c00; color:#000; border:none; padding:11px 20px;
+    border-radius:4px; font-weight:700; font-family:'Rajdhani',sans-serif;
+    letter-spacing:.05em; text-transform:uppercase; cursor:pointer; white-space:nowrap; }
+  .nl-form button:hover { background:#ffa333; }
+  @media (max-width:620px){ .nl-form, .nl-form input, .nl-form button { width:100%; } }
+</style>
+
+<!-- ── newsletter ─────────────────────────────────────────────── -->
+<div class="nl-box">
+  <div class="nl-copy">
+    <strong>Built this force? There is more coming.</strong>
+    <span>I email when a tool ships or gets a real update. Roughly monthly, never more.</span>
+  </div>
+  <form class="nl-form" action="https://battletechhq.us19.list-manage.com/subscribe/post?u=76039b4cbf83da28f7d3f0bfd&amp;id=b634226e1c&amp;f_id=008c82e4f0" method="post" data-mc-ajax>
+    <label class="sr-only" for="nl-email-1">Email address</label><input type="email" name="EMAIL" required placeholder="Email address" id="nl-email-1" autocomplete="email">
+    <div style="position:absolute;left:-5000px" aria-hidden="true">
+      <input type="text" name="b_76039b4cbf83da28f7d3f0bfd_b634226e1c" tabindex="-1" value="">
+    </div>
+    <button type="submit">Keep me posted</button>
+  </form>
+</div>
+<nav class="bt-foot" aria-label="Site">
+  <a href="/">BattleTech HQ</a>
+  <a href="/tools">Tools</a>
+  <a href="/lance-builder">Lance Builder</a>
+  <a href="/game-tracker">Game Tracker</a>
+  <a href="/mechs">Mech Guides</a>
+  <a href="/guides">Articles</a>
+  <a href="/search">Search</a>
+  <a href="/about">About</a>
+</nav>
+
+</body>
+</html>

@@ -1,0 +1,221 @@
+SOURCE: https://battletechhq.com/shadow-hawk/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_shadow_hawk_20261219.html
+TITLE: Shadow Hawk: Variants Ranked & How to Play It | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Mechs › Shadow Hawk
+Shadow Hawk
+55 tons · Inner Sphere · 26 variants · 2467 to 3141
+Three torso locations, three separate ammo bins. That's the whole story on this page.
+Sarna ran a whole article calling this thing a bad 'Mech. The comment section spent months arguing back.
+That's the whole Shadow Hawk experience in miniature: put ten pilots in a room and you'll get eleven opinions, and at least two of them will get personal about it. Lang Industries built it in 2467, and it's one of the original ten machines from the very first BattleTech box, back in 1984, when the game was called Battledroids and George Lucas hadn't yet decided he owned the word "droid."
+What you've got is an AC/5, a medium laser, an LRM 5, an SRM 2, three jump jets and 12 single heat sinks. Four weapons for four range bands, and not one of them ends an argument on its own. Less duelist, more someone who brought a little of everything to the potluck and is hoping it adds up to enough.
+Here's the part that actually matters, and it's not the guns. The Shadow Hawk carries ammunition in all three torso sections, which means there isn't really a direction you can get hit from that doesn't come with a small chance of something going very wrong. SLDF training covered exactly one response to a breached torso panel: get a hand over the hole, or eject. Not "assess the situation." Not "reroute power." Get a hand over the hole.
+The pose is unmistakable once you've seen it. Fifty-five tons folded in on itself, one manipulator clamped over a black tear in the armour like a man trying to keep his insides in. The joke in the barracks was that you weren't covering a wound. You were covering a magazine, and hoping the bin hadn't already voted.
+I've never had to give that order myself, and I intend to keep it that way. By the time a Shadow Hawk is clutching its own guts, the fight has usually already finished deciding itself without you.
+And yet. Pilots swore by the Sparrow 300J life-support rig, comfortable enough that plenty of them called it the best cockpit in the business, which means you get to be genuinely relaxed right up until you aren't. "Jack of all trades, master of none" isn't really an insult here, it's the actual business plan. That's why this thing turns up in more lances, on more worlds and from more manufacturers than almost anything else its age. It's never the best tool in the shed. It's just the one that's already out of the crate.
+If you're choosing one, the SHD-2H is still the honest baseline, the SHD-2Hb Royal fixes the two real weaknesses in one pass, and the SHD-5M is the one that finally makes people stop laughing.
+2026 Core Rulebook: Ultra autocannons no longer jam, which makes the SHD-5M's Ultra AC/5 a free double-tap every turn. Rotary ACs on the SHD-5D also unjam in the Movement Phase now, without costing the turn. What changed in the new rules →
+Why it earns its tonnage
+Four weapons, four range bands, and not one of them wins the fight by itself. The AC/5 and LRM 5 carry the long conversation, the medium laser and SRM 2 take over once somebody gets impolite and closes the distance. It's a sound plan on paper. Then you look at where the ammunition for that plan actually lives, and the plan gets a lot less sound.
+An AC/5, an LRM 5 and an SRM 2 each need their own bin, and the original layout scattered them one per torso, left, right, centre. That's not a design compromise, that's three separate bombs wearing the same paint job. SLDF training was blunt about what to do when one of those panels opened up: get a hand over the hole, physically, or eject before you find out the hard way what happens next. I still think that's a strange thing to drill into a soldier, and a stranger thing to actually need in the field, and I've heard enough stories from techs who serviced these to believe every word of it.
+Here's the part that almost makes up for it. Two heat sinks more than the maths strictly demands means a 2H can fire everything it owns while jumping and land a point of cooling margin to spare, which most mediums its age can only dream about. Pair that with the Sparrow 300J life-support system, reportedly good enough that pilots called it the single most comfortable cockpit built, and you get a machine that's genuinely pleasant to sit inside right up until something finds the wrong panel. Comfortable and combustible in the same breath. That's the Shadow Hawk in one sentence.
+Sarna called it a bad 'Mech. I'd have argued too.
+In 2025 Sarna ran the Shadow Hawk through its "Bad 'Mechs" column, the site's own satirical teardown series, mostly on the ammunition problem above and the lack of any single standout weapon. Within a day the comment section had turned into a genuine scrap: long-time players lining up to defend it as a proven workhorse, pointing at its record, its parts availability, the plain fact that it's still rolling off lines nearly seven centuries later.
+Nobody won, and I don't think anybody was ever going to. It's not the best 'Mech at any one thing, and it never has been. It's just rarely the wrong choice, and out here that's worth more than being the right one occasionally.
+One of the ten machines that started the hobby
+Rodger Taylor designed the Shadow Hawk for Lang Industries on Caph in 2467, part of the Star League Defense Force's habit of staying one step ahead of an Inner Sphere that had just finished stealing its BattleMech technology. The original SHD-1R had a real fault, not a rumour: armour plating that could sever the leg myomer under serious damage, the kind of thing that gets a chassis quietly pulled off the line and rethought.
+That rethink landed in 2550 as the SHD-2H, the version everyone actually pictures. Better armour killed the leg fault and shed weight doing it, two extra heat sinks meant it could fight and jump at the same time without flinching, and the whole package caught on well enough to earn a place as one of ten machines included as playing pieces in the original 1984 Battledroids boxed set, the game's first release, before the rename and before this chassis and its box-mates became the Unseen. Its face comes from Fang of the Sun Dougram, the same anime that gave the hobby several of its founding silhouettes, which makes the Shadow Hawk older than the game it's technically part of.
+When the Star League fell and Lang's factories went with it, the Great Houses did what the Great Houses always do: upgraded what they had with whatever was on the shelf. Davion's SHD-2D gave up nearly half the armour for more close-range teeth, a trade most people still consider a straightforward mistake. Kurita went the other way entirely, stripping the SHD-2K down to a single PPC. Lyran MechWarriors called it a "Griffin knockoff" like it was supposed to sting. It became one of the more successful Succession Wars redesigns of the whole chassis anyway, insult and all.
+The Helm Memory Core changed the conversation in 3048. Earthwerks' SHD-5M kept the old four-weapon philosophy and simply replaced every part of it with something better: an Ultra AC/5, an LRM 20, an XL engine, doubles. For the first time the Shadow Hawk had teeth worth the name. Production kept rolling from there, eventually spread across at least eight manufacturers, which is about as good a measure of ubiquity as this hobby offers. Its parts were common enough that when the Capellan Confederation needed a new heavy 'Mech built from whatever its remaining factories could actually produce, the Cataphract went together partly out of Shadow Hawk components. Even its leftovers built things.
+The most recent version, the SHD-6D, finally kills the thing that's dogged this chassis since 2550: one ammunition bin, protected by CASE II, instead of three scattered across the torso waiting for a bad day. Five hundred and ninety-one years is a long time to spend learning not to store your own bombs in every room of the house, but the Shadow Hawk got there in the end.
+How these are rated
+Every verdict below is against other Shadow Hawks available in the same era . No variant fails the Trap test here, which fits a chassis whose whole reputation is about never being the wrong pick rather than ever being the standout one.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, stealth, a command console, flak, jump jets.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure, and carries every special ability it has. Nothing gained, something lost, no dearer.
+Only the Trap tier is calculated. It is worked out from the variant data rather than decided by me, which means it is falsifiable: to argue with it you only have to name something the cheaper machine gives up. The other three are my opinion and you should treat them that way. 0 of the 26 Shadow Hawk variants fail the Trap test. The full rating scale is here , including what it deliberately does not measure.
+The variants worth arguing about
+All 26 are in the table further down. These are the ones that change how the machine plays.
+SHD-2H: the classic
+Worth it
+55 tons · BV 1064 · PV 30 · Skirmisher · 2550
+Walk 5 / Run 8 / Jump 3 · 12 Single · 275 Fusion Engine
+1x Medium Laser, 1x AC/5, 1x LRM 5, 1x SRM 2
+The 2550 fix, and the one everybody means. AC/5, medium laser, LRM 5, SRM 2, 12 single sinks, three jump jets. Fires everything mid-jump and still has a point of heat to spare. Doesn't hit hard anywhere. Doesn't leave a gap anywhere either. That's the whole pitch, take it or leave it.
+SHD-2Hb: the Royal fix
+Worth it
+55 tons · BV 1354 · PV 34 · Skirmisher · 2752
+Walk 5 / Run 8 / Jump 3 · 11 IS Double · 275 Fusion Engine
+2x Medium Laser, 1x LB 10-X AC, 2x Streak SRM 2
+The SLDF Royal from 2752, and the version that makes the standard 2H look like a rough draft. Drops the AC/5 for an LB 10-X, doubles the medium lasers, swaps the single SRM for twin Streaks, doubles the heat sinks, adds CASE so a lucky hit stops being a death sentence. Better than the standard in every direction that counts, which is just what a Royal is supposed to do.
+SHD-2K: the "Griffin knockoff"
+Worth it
+55 tons · BV 1147 · PV 30 · Sniper · 2803
+Walk 5 / Run 8 / Jump 3 · 17 Single · 275 Fusion Engine
+1x PPC, 1x LRM 5
+Kurita's answer, 2803, and the one Lyran pilots loved to mock. Strips the laser, autocannon and SRM down to a single PPC and five extra heat sinks, and got called a "Griffin knockoff" for its trouble. The insult didn't stick. It became one of the more successful Succession Wars redesigns of the whole chassis, knockoff or not.
+SHD-5M: the Helm Memory Core rebuild
+Worth it
+55 tons · BV 1430 · PV 35 · Missile Boat · 3048
+Walk 5 / Run 8 / Jump 5 · 10 IS Double · 275 XL Engine
+1x Medium Laser, 1x Ultra AC/5, 1x LRM 20, 1x Streak SRM 2
+The one the Helm Memory Core paid for, 3048, and the moment this chassis stopped apologising. Ultra AC/5, an LRM 20 where the old LRM 5 used to sit, a Streak, an XL engine, doubles. Six shots of ammo on that LRM 20, so it rewards a trigger finger with actual patience behind it. This is a Shadow Hawk that means it.
+SHD-2Ht: the Elemental hunter
+Worth it
+55 tons · BV 1453 · PV 37 · Skirmisher · 3052
+Walk 5 / Run 8 / Jump 5 · 10 IS Double · 275 Fusion Engine
+2x Medium Laser, 1x Large Laser, 5x Streak SRM 2
+ComStar's Tukayyid special, purpose-built to hunt Elementals. Large laser, two mediums, five Streak SRM 2s, jump five. Clan forces kept mistaking it for a plain 2H and closing to short range, which is precisely the mistake this thing was built to punish.
+SHD-6D: the ammo problem, finally solved
+Worth it
+55 tons · BV 1371 · PV 36 · Skirmisher · 3141
+Walk 5 / Run 8 / Jump 5 · 11 IS Double · 275 Fusion Engine
+1x Medium Re-engineered Laser, 1x Large Re-engineered Laser, 1x MML 5, 1x Streak SRM 2 (I-OS)
+The newest here, 3141, and the one that finally learned the lesson. Re-engineered lasers that punch through modern reflective armour, an MML 5, a single one-shot Streak SRM 2 for anti-infantry work, and every bit of ammunition it carries lives in one CASE II-protected bin instead of three scattered across the torso. Five hundred and ninety-one years to fix the one thing this chassis has always been bad at, and it finally got there.
+On the table
+Piloting one. Use everything you've got, because there's rarely a range where you're standing there empty-handed. Keep the torso pointed at whatever's shooting at you where you can, since any of the three locations going down risks the ammunition sitting behind it. On the 2H specifically, jump and fire freely and don't second-guess it, the heat margin exists precisely for that.
+Fighting one. Any solid torso hit is a real shot at a sympathetic detonation, so don't write off a called shot at the side or centre just because the armour reads thick on paper. It's quick for its weight and jump-capable on most builds, so don't expect it to stand still and trade blows like it owes you money.
+What I see go wrong. People walk in expecting a brawler or a sniper and get neither, then judge it against machines built to specialise in one thing. It was never trying to win the range band it's fighting in. It's trying to never be the one standing there with nothing to say.
+Against OpFor Command
+If you run solo games with our AI opponent , the Shadow Hawk splits wide: 9 Skirmishers, 6 Missile Boats and 6 Snipers make up most of the 26 variants.
+The classic four-weapon builds like the SHD-2H play as Skirmisher, repositioning rather than committing hard to one range.
+The SHD-5M and the later LRM-heavy builds play as Missile Boat and will happily hold distance.
+The PPC-focused late variants like SHD-4H and SHD-12C play as Sniper.
+A genuinely flexible mid-tier filler, and useful precisely because it never commits the AI to one obvious plan.
+All 26 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0.
+Want to see the Shadow Hawk SHD-2H, SHD-2Hb and SHD-2K side by side? Open them in Mech Compare , then swap in any other variant.
+Variant | Intro | BV | PV | Role | Weapons | S/M/L | Verdict |
+Age of War |
+SHD-1R | 2467 | 851 | 22 | Sniper | 1x Medium Laser, 1x AC/5 | 1/1/1 | Situational |
+SHD-2H | 2550 | 1064 | 30 | Skirmisher | 1x Medium Laser, 1x AC/5, 1x LRM 5, 1x SRM 2 | 2/2/1 | Worth it |
+Star League |
+SHD-2Hb | 2752 | 1354 | 34 | Skirmisher | 2x Medium Laser, 1x LB 10-X AC, 2x Streak SRM 2 | 3/3/1 | Worth it |
+SHD-3H | 2752 | 1043 | 30 | Skirmisher | 1x Medium Laser, 1x AC/5, 1x LRM 5, 2x Machine Gun | 2/2/1 | Solid |
+SHD-3H2 | 2775 | 1112 | 29 | Brawler | 3x SRM 4, 2x Small Laser, 1x Medium Laser, 1x AC/5, 2x Vehicular Grenade Launcher, 1x LRM 5, 2x Machine Gun | 3/2/1 | Situational |
+Early Succession War |
+SHD-2D | 2796 | 899 | 26 | Striker | 2x Medium Laser, 1x AC/5, 1x LRM 5, 2x SRM 2 | 2/3/1 | Situational |
+SHD-2K | 2803 | 1147 | 30 | Sniper | 1x PPC, 1x LRM 5 | 1/2/2 | Worth it |
+C | 2826 | 1309 | 30 | Skirmisher | 1x ER Medium Laser, 1x LB 5-X AC, 1x LRM 5, 1x Streak SRM 2 | 2/2/1 | Solid |
+Late Succession War - Renaissance |
+SHD-5M | 3048 | 1430 | 35 | Missile Boat | 1x Medium Laser, 1x Ultra AC/5, 1x LRM 20, 1x Streak SRM 2 | 2/3/2 | Worth it |
+Clan Invasion |
+SHD-2D2 | 3049 | 1049 | 29 | Brawler | 2x Medium Laser, 1x AC/5, 1x LRM 5, 2x Streak SRM 2 | 3/3/1 | Solid |
+SHD-2Ht | 3052 | 1453 | 37 | Skirmisher | 2x Medium Laser, 1x Large Laser, 5x Streak SRM 2 | 4/4/0 | Worth it |
+SHD-5S | 3054 | 1590 | 43 | Scout | 1x Medium Pulse Laser, 1x TAG, 1x Large Laser, 4x Medium Laser | 4/4/0 | Solid |
+Civil War |
+SHD-5D | 3066 | 1684 | 39 | Skirmisher | 2x Medium Laser, 1x Rotary AC/5, 1x Streak SRM 4 | 4/4/0 | Worth it |
+SHD-7CS | 3066 | 1496 | 39 | Missile Boat | 2x ER Medium Laser, 1x Ultra AC/5, 1x LRM 15 | 3/3/2 | Solid |
+SHD-7M | 3066 | 1447 | 35 | Missile Boat | 1x Medium Laser, 1x Light Gauss Rifle, 1x LRM 15, 1x Streak SRM 2 | 2/3/2 | Worth it |
+Jihad |
+SHD-11CS | 3068 | 1700 | 38 | Missile Boat | 2x ER Medium Laser, 1x Snub-Nose PPC, 1x LRM 15 | 2/3/2 | Worth it |
+SHD-5D (Sandy) | 3068 | 1517 | 31 | Sniper | 1x Light PPC, 1x Heavy PPC, 1x TAG | 2/2/2 | Solid |
+SHD-9D | 3070 | 1313 | 37 | Skirmisher | 1x Medium Pulse Laser, 2x MML 5, 1x Light AC/5 | 3/3/1 | Solid |
+SHD-3K | 3075 | 1591 | 37 | Sniper | 1x ER Medium Laser, 1x Heavy PPC, 1x MML 5 | 2/3/2 | Worth it |
+SHD-11CS2 | 3076 | 1779 | 39 | Missile Boat | 2x ER Medium Laser, 1x Snub-Nose PPC, 1x LRM 15 | 2/3/2 | Solid |
+SHD-12C | 3079 | 1574 | 36 | Sniper | 1x ER Medium Laser, 1x Heavy PPC, 1x MML 7 | 3/3/2 | Worth it |
+SHD-8L | 3079 | 1536 | 44 | Striker | 1x Medium VSP Laser, 1x Plasma Rifle, 1x MML 5 | 3/3/0 | Situational |
+Early Republic |
+SHD-5R | 3087 | 1296 | 33 | Missile Boat | 1x ER Medium Laser, 1x Light AC/5, 5x Thunderbolt 5, 1x Streak SRM 2 | 3/3/2 | Situational |
+SHD-4H | 3097 | 1569 | 33 | Sniper | 1x Light PPC, 1x Heavy PPC | 2/2/2 | Worth it |
+Late Republic |
+SHD-7H | 3101 | 1394 | 30 | Skirmisher | 1x ER Medium Laser, 1x LB 10-X AC, 1x Enhanced LRM 5, 1x SRM 2 | 2/2/1 | Solid |
+Dark Age |
+SHD-6D | 3141 | 1371 | 36 | Skirmisher | 1x Medium Re-engineered Laser, 1x Large Re-engineered Laser, 1x MML 5, 1x Streak SRM 2 (I-OS) | 3/3/0 | Worth it |
+Where and when you can field it
+Availability for the SHD-2H by era, straight off the Master Unit List.
+Era | Available to |
+Star League (2571 - 2780) | Inner Sphere General, Mercenary, Periphery General, Star League General |
+Early Succession War (2781 - 2900) | Inner Sphere General, Mercenary, Periphery General, Star League in Exile |
+Late Succession War - LosTech (2901 - 3019) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Late Succession War - Renaissance (3020 - 3049) | ComStar, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Clan Invasion (3050 - 3061) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Civil War (3062 - 3067) | Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Jihad (3068 - 3080) | Escorpión Imperio, Inner Sphere General, Kell Hounds, Mercenary, Periphery General, Wolf's Dragoons |
+Early Republic (3081 - 3100) | Capellan Confederation, Escorpión Imperio, Federated Suns, Free Worlds League (Duchy of Andurien), Free Worlds League (Duchy of Tamarind-Abbey), Free Worlds League (Marik-Stewart Commonwealth), Free Worlds League (Non-Aligned Worlds), Free Worlds League (Oriente Protectorate), Free Worlds League (Regulan Fiefs), Free Worlds League (Rim Commonality), Mercenary, Periphery General, Raven Alliance, Republic of the Sphere |
+Late Republic (3101 - 3130) | Escorpión Imperio, Free Worlds League (Duchy of Tamarind-Abbey), Free Worlds League (Non-Aligned Worlds), Free Worlds League (Regulan Fiefs), Free Worlds League (Rim Commonality), Mercenary, Periphery General, Raven Alliance |
+Dark Age (3131 - 3150) | Mercenary, Periphery General |
+ilClan (3151 - 9999) | Mercenary, Periphery General |
+Related designs
+Cataphract
+70 tons · Inner Sphere · 14 variants · BV 1216 to 2322
+Built partly from Shadow Hawk components when the Capellan Confederation needed a new heavy from whatever its factories could still produce.
+Other machines that do the same job
+Griffin
+55 tons · Inner Sphere · 24 variants · BV 1024 to 2249
+The other Dougram-derived medium of the same generation, built for one hard-hitting range band rather than four soft ones.
+Wolverine
+55 tons · Inner Sphere · 23 variants · BV 867 to 1925
+The third of the classic 55-ton trio, and the one most players rate above both the others.
+Warhammer
+70 tons · Mixed · 31 variants · BV 1299 to 2772
+Not a rival in size, but the machine on the actual box cover since the very first release this chassis also shipped in.
+Take it to the table
+⚙ Build a lance around it
+Filter by faction and era, track BV and tonnage live, and print the roster.
+⚔ Fight one solo
+Put a Shadow Hawk in the opposing force and let the AI drive it.
+Common questions
+What is the best Shadow Hawk variant?
+The SHD-2H at BV 1064 is the honest baseline everyone means by the name. The SHD-2Hb Royal beats it in every direction if your era allows it, and the SHD-5M is the one that turns it into a genuine threat once Star League technology is back on the table.
+Why is the Shadow Hawk considered dangerous to its own pilot?
+Its three ammunition-dependent weapons, the autocannon, the LRM launcher and the SRM launcher, each carry their own bin, and on the classic design those bins sit in all three torso locations. A solid hit from nearly any angle risks a sympathetic detonation. SLDF pilots were trained to cover torso breaches with the mech's own hands, and to eject if they couldn't reach the hole in time.
+Is the Shadow Hawk a good mech?
+It's genuinely contested, and I don't think there's a clean answer. It rarely wins a fight outright, and the ammunition problem above is real. But it's rarely the wrong 'Mech to have either, which is why it's stayed in continuous production since 2467. When Sarna's own "Bad 'Mechs" column tried to settle the question, the comment section argued back for months instead.
+Was the Shadow Hawk in the original BattleTech box set?
+Yes. It was one of ten 'Mechs included as playing pieces in the very first release, Battledroids, in 1984, alongside the Warhammer, Marauder, Archer, Crusader and others. All ten later became the Unseen after a rights dispute over their Japanese anime-derived designs.
+What does the Griffin knockoff comment mean?
+It's what Lyran MechWarriors called the Draconis Combine's SHD-2K variant, which strips the Shadow Hawk down to a single PPC, mocking its resemblance to a proper Griffin. The insult didn't stop the 2K from becoming one of the more successful Succession Wars-era redesigns of the chassis.
+Stats on this page are generated directly from our variant database, which is reconciled against the Master Unit List for Battle Value, introduction dates and per-era faction availability. Alpha Strike damage values are the standard card figures. If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.

@@ -1,0 +1,159 @@
+SOURCE: https://battletechhq.com/bulldog/
+LIVE FETCH: 20261219100000 UTC
+FILE: pages/battletechhq/battletechhq_bulldog_20261219.html
+TITLE: Bulldog Medium Tank: Every Variant Ranked | BattleTech HQ
+
+Skip to main content
+BattleTech HQ
+☰ Menu
+Lance Builder
+Tools
+Mech Guides
+Articles
+About
+⚲ Search
+Home › Vehicles › Bulldog
+Bulldog
+60 tons · Tracked · Inner Sphere · 8 variants · 2673 to 3146
+Sixty tons, a large laser, two SRM 4s and a machine gun for the driver.
+A large laser, two SRM 4s and a machine gun on sixty tons. Cheap, common and easy to fix.
+The Bulldog is the jack of all trades of BattleTech's tank fleets. It does not hit very hard, it is not fast, and it is not well armoured. What it is, is cheap. 605 Battle Value for the original, and its parts were easy to find for three hundred years.
+The catch is everything else. Armour 3 on the Alpha Strike card is thin for sixty tons, and critics have long called the large laser a waste of tonnage on a combustion-engined vehicle. Bulldog Enterprises built it hoping to sell to the Star League, but the heavy tank market was already full and sales were poor.
+It survived anyway. Quikscell licensed it in 2700, and through the Succession Wars it was cheap enough and simple enough that militaries kept buying it. In the Republic era it was finally rebuilt properly, with fuel cell engines, Artemis IV and heavier armour.
+What it is. Sixty tons on tracks, a 240 combustion engine, cruising at four and running at six, about six and a half tons of armour. 8 variants on record, from 2673 to 3146.
+Why it earns its tonnage
+It earns it in numbers. A Bulldog costs 17 Point Value. Five of them cost about the same as three Manticores, and every one of them is a 60-ton target the enemy has to deal with. In a game where you are short of 'Mechs or Battle Value, Bulldogs fill the gaps.
+What never changed. Every Bulldog keeps four and six on tracks and structure 3 on the card. The Republic-era rebuilds double the armour, which is the change it always needed.
+The tank nobody wanted, everywhere
+Bulldog Enterprises was a civilian vehicle maker trying to break into the military market. The SLDF build-up of the late twenty-sixth century should have been its chance, but the market for heavy tanks was already saturated.
+What kept it alive was the Succession Wars. When factories were being destroyed faster than they could be built, a tank that any mechanic could repair with common parts was worth more than a better tank nobody could fix.
+What changes when it is a tank
+No heat. A vehicle never builds heat, so it fires everything that reaches, every turn.
+Motive damage. Hits can damage the drive system, costing movement or leaving the vehicle immobile. Tracked vehicles like this one are the least likely to suffer it.
+Crew, not pilot. Critical hits can stun the crew, jam the turret or knock out weapons.
+The full picture, with how to field tanks next to 'Mechs and Battle Armor, is in our combined arms guide .
+How these are rated
+Every verdict below is against other Bulldog configurations , almost always within the same era. Vehicles use the same rating scale as our 'Mech guides, with one addition: because tank variants often change speed, a variant only counts as beaten if the cheaper one is at least as fast.
+Worth it
+Nothing in its era does the chassis's job better for the money.
+Solid
+Does the job competently. Another variant does it better or cheaper, but there is no reason to avoid this one.
+Situational
+Only earns its Battle Value if you specifically need what it carries. C3, artillery, anti-infantry weapons, experimental kit.
+Trap
+Another variant in the same era, at no more than 3 percent above its Battle Value, matches or beats it on every Alpha Strike damage band, on armour, on structure and on movement, and carries every special ability it has.
+Only the Trap tier is calculated, from the variant data rather than by me. The other three are my opinion. 0 of the 8 Bulldog variants fail the Trap test. The full rating scale is here .
+The variants worth arguing about
+All 8 are in the table further down. These are the ones that change how you think about the chassis.
+Bulldog: the original
+Solid
+60 tons · BV 605 · PV 17 · Brawler · 2673
+Cruise 4 / Flank 6 · Tracked · AS 3/2/0, armour 3, structure 3
+Large Laser, 2x SRM 4, Machine Gun
+Cheap and adequate. 3/2/0 on the card for 605 BV. It fills a slot and soaks shots, which is often what you need.
+Bulldog (LRM): the missile boat
+Worth it
+60 tons · BV 748 · PV 21 · Missile Boat · 2793
+Cruise 4 / Flank 6 · Tracked · AS 2/3/2, armour 3, structure 3
+LRM 20, 2x SRM 4, Machine Gun
+The LRM 20 replaces the large laser, which is the change most players wanted. 2/3/2 on the card and indirect fire. The best Succession Wars Bulldog.
+Bulldog (AC2): the cheapest one
+Situational
+60 tons · BV 556 · PV 17 · Brawler · 2812
+Cruise 4 / Flank 6 · Tracked · AS 2/2/0*, armour 3, structure 3
+2x AC/2, 2x SRM 4, Machine Gun
+Two AC/2s replace the laser. The SRMs keep the card at 2/2 up close, but the long-range damage is minimal. The cheapest Bulldog at 556 BV, and that is the only reason to take it.
+Bulldog (Cell): the one it should have been
+Worth it
+60 tons · BV 861 · PV 25 · Brawler · 3088
+Cruise 4 / Flank 6 · Tracked · AS 3/2/1, armour 6, structure 3
+Snub-nose PPC, 2x MML 5 with Artemis IV, Machine Gun, fuel cell engine
+From 3088 every Bulldog has double the armour on the card, a fuel cell engine and better weapons. The Cell is 3/2/1 for 861 BV, and it is the Bulldog finally worth its weight.
+Bulldog (Chemical): the fast one
+Solid
+60 tons · BV 999 · PV 29 · Brawler · 3146
+Cruise 5 / Flank 8 · Tracked · AS 3/2/0, armour 7, structure 3
+Large Chemical Laser, SRM 4s, hardened armour
+The Draconis Combine's 3146 rebuild. A fuel cell engine makes it a third faster, hardened armour gives it armour 7, the best of any Bulldog. Expensive for a Bulldog at 999 BV.
+On the table
+Crewing one. Use it as a wall. Put Bulldogs where the enemy has to go through them, in pairs, so one can fire while the other takes hits. Keep them out of long-range duels: they lose. In close terrain the two SRM 4s and the large laser are enough to punish anything that gets near.
+Opposing one. Shoot it first, because it dies fast. Armour 3 on the card means a medium 'Mech can kill one in a turn or two. Do not chase them across the map, though: they are cheap, and that is what your opponent wants you to do.
+Against OpFor Command
+Our AI opponent fields vehicles too, and drives them by their Master Unit List role. The 8 Bulldog variants split into 7 Brawlers, 1 Missile Boat. OpFor plays vehicles without heat and reminds you of motive damage on every order, so a Bulldog in the opposing force behaves like a tank, not a slow 'Mech.
+All 8 variants
+Damage figures are the Alpha Strike short, medium and long values. BV is Battle Value 2.0. Movement is cruise and flank in Classic BattleTech hexes.
+Variant | Intro | BV | PV | Role | Move | S/M/L | Arm/Str | Specials | Verdict |
+Star League |
+Standard | 2673 | 605 | 17 | Brawler | 4/6 | 3/2/0 | 3/3 | EE, SRCH, SRM1/1, TUR(2/2/-, SRM1/1) | Solid |
+Early Succession War |
+(LRM) | 2793 | 748 | 21 | Missile Boat | 4/6 | 2/3/2 | 3/3 | EE, IF1, LRM1/1/1, SRCH, SRM1/1, TUR(2/3/2, IF1, LRM1/1/1, SRM1/1) | Worth it |
+(AC2) | 2812 | 556 | 17 | Brawler | 4/6 | 2/2/0* | 3/3 | EE, SRCH, SRM1/1, TUR(2/2/0*, SRM1/1) | Situational |
+Early Republic |
+(Cell) | 3088 | 861 | 25 | Brawler | 4/6 | 3/2/1 | 6/3 | FC, IF1, SRCH, TUR(3/2/1, IF1) | Worth it |
+(ERLL) | 3098 | 842 | 24 | Brawler | 4/6 | 3/2/1 | 6/3 | CASE, FC, SRCH, TUR(2/2/1) | Solid |
+Late Republic |
+(LB-X) | 3110 | 855 | 24 | Brawler | 4/6 | 3/2/1 | 6/3 | CASE, FC, FLK1/1/1, SRCH, SRM1/1, TUR(2/2/1, FLK1/1/1, SRM1/1) | Solid |
+(Plasma) | 3115 | 977 | 25 | Brawler | 4/6 | 3/3/0 | 6/3 | CASE, FC, SRCH, TUR(3/3/-) | Solid |
+Dark Age |
+(Chemical) | 3146 | 999 | 29 | Brawler | 5/8 | 3/2/0 | 7/3 | CR, FC, SRCH, SRM1/1, TUR(2/2/-, SRM1/1) | Solid |
+Other vehicles doing a similar job
+Manticore Heavy Tank
+60 tons · Inner Sphere · 10 variants · BV 957 to 1241
+The same weight with a fusion engine and better guns. Costs much more and is worth it.
+Vedette Medium Tank
+50 tons · Inner Sphere · 15 variants · BV 458 to 1223
+The other cheap Succession Wars tank. Faster, lighter, and armed with an AC/5.
+Goblin Medium Tank
+45 tons · Inner Sphere · 5 variants · BV 527 to 886
+A 45-ton infantry support tank that can carry a squad. Similar job, smaller gun.
+More vehicle guides: Demolisher , Manticore , Schrek PPC Carrier , Pegasus .
+Take it to the table
+⚙ Build a force around it
+Switch on combat vehicles in the Lance Builder, track BV and tonnage live, and print the roster.
+⚔ Track it in a game
+The Game Tracker handles vehicle armour, structure and motive damage alongside your 'Mechs.
+Common questions
+What is the best Bulldog variant?
+For the Succession Wars the LRM variant, which swaps the large laser for an LRM 20. In the Republic era the Cell and ERLL rebuilds are much better tanks.
+Is the Bulldog any good?
+On its own, not really: it is thinly armoured for sixty tons and its damage is modest. In numbers, as a cheap screen, it is useful. It costs less than most light 'Mechs.
+Who builds the Bulldog?
+Bulldog Enterprises designed it, and the Quikscell Company licensed production in 2700.
+Stats on this page are generated from our vehicle database, which follows the Master Unit List for Battle Value, Point Value, introduction dates and Alpha Strike values. Weapon loadouts and history are from the Technical Readouts as summarised on Sarna.net . If you spot something wrong, tell me and I will fix it.
+BattleTech HQ
+Guides, tools and opinions for the modern MechWarrior, from the
+BattleTech Down Under
+YouTube channel. Something wrong or missing?
+Tell me .
+☕ Buy me a coffee
+Tools
+Lance Builder
+Game Tracker
+Dice Roller
+OpFor Command
+Campaign Tracker
+Scenario Generator
+Paint Tool
+Mech Compare
+Mech Finder
+All tools →
+Reading
+Start here
+Rules cheat sheets
+Mech Guides
+Famous units
+All guides & articles
+How guides are rated
+Search the site
+Elsewhere
+Sarna.net — BattleTech Wiki
+Master Unit List
+MegaMek — free digital BT
+Catalyst Game Labs
+Official BattleTech
+About · Contact ·
+Privacy ·
+Affiliate disclosure ·
+Image credits
+© 2026 BattleTech HQ. Unofficial fansite. BattleTech is a registered trademark of Topps Company, Inc.
+As an Amazon Associate I earn from qualifying purchases.
