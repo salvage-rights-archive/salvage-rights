@@ -1,0 +1,186 @@
+SOURCE: https://battletechsg.wordpress.com/
+LIVE FETCH: 20261219120000 UTC
+FILE: pages/battletechsg/battletechsg_home_20261219.html
+TITLE: A Singaporean Battletech Blog | An Anthology of Mechwarrior Tales from Singapore
+
+Home
+About
+Black Market
+Campaign
+Contracts
+Fan Works
+Gallery of Painted Models
+Gallery of Fan Art
+Library of Fan Fiction
+Merc Units
+MercNet
+3047
+3047 Tukayyid Campaign Rules
+Contracts in 3047
+Merc Units of Renown in 3047
+Notable MercNet News in 3047
+A Singaporean Battletech Blog
+An Anthology of Mechwarrior Tales from Singapore
+Stay updated via RSS
+Categories
+Categories
+Select Category
+3047
+Campaign Rules
+Contracts
+MercNet
+Uncategorized
+Units/Pilots
+Archives
+Archives
+Select Month
+March 2013
+February 2013
+December 2012
+November 2012
+October 2012
+September 2012
+August 2012
+April 2012
+March 2012
+February 2012
+January 2012
+December 2011
+November 2011
+October 2011
+September 2011
+August 2011
+July 2011
+January 1999
+Catalyst Game Lab's Official Classic Battletech Website
+Classic Battletech Forums
+Ironwind Metals - Battletech Models Online Store
+Camo Spec Online - A Guide to Regimental Paint Scheme
+All artwork on this blog is copyright (c) Ian Li
+Marik Treachery Foiled
+Posted: March 3, 2013 by Tamad in MercNet
+0
+On Chertan, House Marik mercenaries were given a taste of their own medicine when they were bloodied by the 16th Naraka. The Capellan merc outfit had been hired by the local ruling government, the United Union of Chertan, in a bid to put an end to the increasingly hostile encroachment by the Marik-affiliated forces on-planet. Originally arriving as part of an excavation party operating under the auspices of the United Union, the Marik-sponsored mercs soon began trespassing beyond their assigned holding area, aggravating the locals with their often unreasonable demands for supplies. Things came to a head when the mercs refused outright an ultimatum to vacate the planet upon the expiry of the 1-year excavation license.
+With tensions between both parties simmering,  the invitation issued to the local militia to participate in Operation Dancing in Chertan, an annual joint-military exercise was viewed with suspicion, prompting the United Union to bolster its forces with mercs of its own. The United Union’s concerns proved warranted as the Marik-affiliated mercs turned on their former allies halfway through the exercise, attacking the militia as they were setting up their base of operations. Unfortunately for the Free Worlders, the 16th Naraka proved to be a tougher opponent than expected, savaging the Marik lance through a brilliantly-executed rearguard action. The Free Worlders were eventually forced to retreat in shame, leaving behind an abandoned  Hunchback .
+The United Union has since vowed to bring up their grievances with regard to the Free Worlders’ treachery to MRBC, although given that the mercs were operating under the directions of their House Marik employers, it is unlikely that any further action will be taken.
+– MercNet
+Operation Firewall (Convoy Escort)
+Posted: February 17, 2013 by iior in Contracts
+0
+Where there is money to be made, one can always expect to find two types of people around – merchants and bandits. The recent boom in the manufacturing industry has buoyed the economy of Khun. Like bees to honey, merchants and manufacturers flocked to Khun to reap the sweet rewards of a booming economy. And with them came the less savoury but ever persistent bandits. Like parasites, these bandits hijack convoys of raw material and manufactured goods to sell on the black market for their personal gain. But of course, where there are bandits, there is work for mercenaries.
+Location: Khun, Rodigo
+Employer:  Vencore Manufacturing Inc.
+Contract Duration:  1 game turn.
+Mission Brief:  “This contract calls for the protection of all Vencore Manufacturing Inc. convoys travelling to and from Khun from the predation of bandits.”
+Threat Assessment: “The known bandit force operating in the region consists of a single lance of light and medium mechs.”
+Additional Intel: Additional intel can be obtained for 50,000 c-bills.
+Contract Payout:  1 million c-bills upon acceptance of the contract. 1 million c-bills and full salvage rights for a major victory; 500,000 c-bills and full salvage rights for a minor victory.
+PoW Options: Captured OpFor pilots can only be turned in for a reward.
+Deployment:  The battle is fought on a 2×2 board. The player picks a short board edge and deploys the convoy and his mechs up to 3 hexes from the board edge. The OpFor deploys on either or both of the long board edges.
+Mission Special Rules:
+Convoy Vehicles
+The player is escorting a convoy of 6 heavy-cargo trawlers. Each convoy vehicle should be represented by a tank model or appropriate marker. The convoy vehicle is a 50 ton wheeled I.C.E support vehicle with 8 points of armour and 4 points of internal structure on each side, and a BAR rating of 10. It has a Cruising MP of 3, Flank MP of 5 and is operated by a crew with a driving skill of 5. Each convoy vehicle has to remain within 2 hexes of another convoy vehicle. Neither the player nor the OpFor will willingly attack the convoy. However, the convoy vehicle can take damage as per normal if attacked, e.g by a failed skidding test resulting in an unintentional charge.
+Capturing Convoy Vehicles
+There must be at least one player mech within 2 hexes of a convoy vehicle at any time. At the start of a turn before initiative is rolled, if there are no player mechs within 2 hexes of a convoy vehicle, roll a D6. On a 5+, the OpFor controls the convoy vehicles for that turn. At the start of a turn, every convoy vehicle adjacent to an OpFor mech without a player mech within 2 hexes is considered captured by the OpFor and is under the control of the OpFor for that turn.
+OpFor’s objective: The OpFor’s objective is to move at least 3 convoy vehicles off the long board edges. The OpFor is subject to the Force Withdrawal rules. The OpFor has to retreat all its mechs once two of its mechs are destroyed, abandoned or retreating as per the Force Withdrawal rules. OpFor mechs retreat to either long board edges.
+Player’s Objective: The player’s objective is to move all convoy vehicles off the opposite short board edge. The Player is subjected to the Force Withdrawal rules. Player mechs retreat to either short board edges.
+Player’s Victory Conditions: The player scores a major victory if he successfully moves all 6 convoy vehicles off the opposite short board edge or forces the OpFor to retreat as per the Force Withdrawal rules without having any convoy vehicle destroyed or captured (i.e. moved off a long board edge). The player scores a minor victory if he successfully escorts at least 4 convoy vehicles off the opposite short board edge or forces the OpFor to retreat as per the Force Withdrawal rules while having less than 3 convoy vehicles destroyed or captured. Any other outcome is considered a loss for the player.
+Back to Contracts
+Operation Cross Country Run (Convoy Escort)
+Posted: February 15, 2013 by iior in Contracts
+0
+With the destruction of the Sons of the Dragon, large swaths of verdant mountainous regions once occupied by the Sons of the Dragon is now open for development. With such virgin territory open for development, the opportunity for raking in the cash has lured multiple companies to quickly survey the land for minerals and treasures. It is a cut throat industry with fierce competition. Profit often comes with the price of blood.
+Location: Kirchbach
+Employer: Lancore Inc.
+Contract Duration: 1 game turn.
+Mission Brief: “Now that Fullers & Stern Inc. is on the back foot, we need to press our advantage and send our surveyors deeper into the mountains. I have no doubt that Fullers & Stern Inc. will not take their last defeat lying down. It is likely that they will try a tit-for-tat measure. Protect the Surveyor’s Transport at all cost.”
+Threat Assessment: “Initial intel indicates that Fullers & Stern Inc. has hired the services of a new merc unit. We have yet to identify this merc unit, but gather that they consist of a lance of medium mechs.”
+Additional Intel: Players may purchase additional intel on the OpFor composition for 50,000 c-bills.
+Contract Payout: 3 million c-bills will be paid for a victory. 1 million c-bills will be paid for a partial victory. 50 percent of repairs will be covered up to a cap of 1 million c-bills irrespective of victory.
+PoW Options: OpFor pilots can only be turned in for a reward.
+Deployment: The battle is fought on a 2×2 board. 2 mapsheets joined along the short edge should create a long canyon. The other 2 mapsheets should have some high terrain features. The Player selects a short board edge to be his home edge. The other 3 edges are the OpFor’s home edges. Both OpFor and Player are given counters to represent their units (explained in Mission Special Rules). Both sides should write down on a piece of paper what each counter represents and indicate the unit’s facing. The Player deploys his units up to two hexes from his home edge. The OpFor deploys his mechs out of sight of any Player unit and at least 18 hexes away from any Player unit.
+Mission Special Rules:
+Counters – The high concentration of heavy minerals in the region wrecks havoc with a mech’s sensors. The counters represent unidentified units on both sides. When deployed, a facing must be identified and they then move according to the movement profile of the unit represented. Counters are revealed once a unit comes within direct line of sight (using the front arc) or the sensor range (3 hexes) of an opponent’s unit at the end of any movement phase. Counters may not be fired upon until revealed. A unit may use indirect fire even though it has not been revealed. In this case, it needs only declare the weapons it is firing.
+DC/BAP/ECM/EW Equipment – Scanning and detection of hidden units may be augmented by the use of DC/BAP/EW Equipment. In the same way, the abilities of these equipment may be countered by ECM/EW Equipment. For more detailed rules on these equipments, refer to the Campaign House Rules . A hidden unit that is detected by such equipment will only have its location revealed, but not be required to deploy immediately. When this happens, place a counter at its location to represent its signal and declare its facing. The player may fire on a counter only if it is normally able to do so.
+Surveyor’s Transport – The Surveyor’s Transport has the profile of an APC (Tracked). The crew has driving skill 5 and gunnery skill 4. The Surveyor’s Transport may not perform ramming attacks. An OpFor mech may only fire upon the Surveyor’s Transport if there is no player mech (not immobilised) within 9 hexes of it, or if it is adjacent to the Surveyor’s Transport.
+OpFor Objective: The OpFor’s objective is to destroy or force the Surveyor’s Transport to retreat. The Surveyor’s Transport will retreat if the entire Player Force is withdrawing. The OpFor is subject to the Force Withdrawal rules. The OpFor has to retreat all its units once two of its mechs are destroyed, abandoned or retreating as per the Force Withdrawal rules. The OpFor may not retreat until at least one of its mechs is destroyed, abandoned or retreating as per the Forced Withdrawal rules. OpFor units retreat to their home edges.
+Player’s Objective: The Player’s objective is to escort the Surveyor’s Transport to the opposite short edge. The Player is subject to the Force Withdrawal rules. Player units retreat to their home edge.
+Player’s Victory Conditions: The Player scores a victory if the Surveyor’s Transport successfully exits from the short edge opposite the Player’s home edge. The Player scores a partial victory if the Surveyor’s Transport retreats off the Player’s home edge without being destroyed. The Player loses if the Surveyor’s Transport is destroyed. The game ends once the Surveyor’s Transport is either destroyed or safely exits off either short board edge.
+Back to Contracts
+Operation Broken Statue (Ambush & Capture)
+Posted: February 8, 2013 by Tamad in Contracts
+0
+The persistence of the Blood of ’34 in their attempts to disrupt the Thun Trade Summit has been of great concern to the KungsArmé High Command. Originally dismissed as a low priority threat, the increasingly organised nature of the Blood’s attacks has led to calls in the media for greater action to be taken. In the meantime, the Combine has continued to offer whatever assistance is required in combating the terrorists. Our government has however turned the offer down, not wanting to incur further embarrassment over the perceived ineffectiveness of the KungsArmé thus far. Reacting to harsh public criticism, orders have been already been issued directly from the Överbefälhavare’s office for the terrorists’ main base of operations to be located and wiped out. With the Trade Summit entering the final phase of discussions, most of our available assets are still tied down on Thun. We have however determined the location of two terrorist cells and will need you to help capture one of their leaders for further interrogation. When the Trade Summit is over, we will be able to make use of the information to launch a full-scale assault on the terrorist base.
+Location: Thannhausen
+Employer: KungsArmé.
+Contract Duration: 1 game turn.
+Mission Brief: It pains me to rely on a merc to do what should be a soldier’s job, but what who am I to question my superiors. We have received intelligence that the terrorist lance will be making a crossing on the Streiber River tonight and that will be the best chance for us to strike. We will set up our mechs in ambush along the both sides of the bridge crossing and at the river bank. Once the signal to attack is given, our aerospace fighters will sweep in to bombard any terrorist mech that has not yet gotten on the bridge. We will have to deal with the rest ourselves. I’ve also received specific instructions to let you have access our stores. Don’t abuse it.
+Threat Assessment: The terrorists are believed to have a reinforced lance of light to medium mechs, including the cell leader’s assault mech.
+Additional Intel: Players may purchase additional intel on the OpFor composition for 50,000 c-bills.
+Contract Payout: Upon the successful completion of the contract, 500,000 c-bills will be paid for each OpFor mech that entered play. Excluding the leader’s mech and mechs that are destroyed whilst underwater, the player will also receive 50 percent salvage rights (rounding down). For secondary objective bonuses, see below.
+Access to Stores (FRR) – Prior to the start of the mission, the player may purchase any FRR-affiliated mech off the Black Market at a cost one-level lower than what he would normally have to pay (i.e. A rare FRR-affiliated mech can be purchased at the uncommon price etc).
+PoW Options: OpFor pilots can only be captured for ransom.
+Deployment: The battle is fought on a 3×1 board, with 2 of them being the Archipelago mapsheets. The short board edge ending in the non-Archipelago mapsheet is the player’s home edge. The opposite short board edge is the OpFor’s home edge.
+The player deploys all his mechs on any mapsheet using the Hidden Unit rules on page 259 of the Total Warfare rulebook.
+The OpFor starts his entire force in reserve and assigns a number from 1-6 for each mech. At the start of the first turn, the OpFor rolls a D6 to see which mech is selected. The mech deploys within 1 hex of his home edge and may move and fire as per normal in the same turn. At the start of every subsequent alternate turn (i.e. Turns 3, 5, 7 etc), the OpFor may deploy an additional mech in the same manner. Once throughout the game, the OpFor may choose to reroll a deployment roll. If the second result is the same as the original one, keep on rerolling until a different result appears.
+Until the first player or allied unit is revealed and deployed, all OpFor units must move toward the player’s home edge at running speed. They also cannot deviate from the road unless their sensors pick up a signal, following which they can close in to investigate.
+Mission Special Rules:
+In this mission, there will be an Allied Force (Hatchetman, Panther) supporting the player. The player and Allied Force are considered as one force for gaming purposes.
+Airstrike – The player may call down an airstrike at the start of any turn once throughout the game. When this is done, any OpFor mech that is still in reserve is no longer able to deploy and is considered as destroyed. Mechs destroyed in this manner however may not be considered for salvage. If the airstrike is called down prematurely before the cell leader’s mech appears, his mech and another mech of the OpFor’s choice will deploy together at the start of the next turn.
+Bridge – The bridge used for the crossing is extremely narrow and manoeuvring on it requires intense concentration. Any mech that moves on it suffers an additional +1 to-hit modifier for any attacks performed in the same turn.
+DC/BAP/ECM/EW Equipment – Scanning and detection of hidden units may be augmented by the use of DC/BAP/EW Equipment. In the same way, the abilities of these equipment may be countered by ECM/EW Equipment. For more detailed rules on these equipments, refer to the Campaign House Rules . A hidden unit that is detected by such equipment will only have its location revealed, but not be required to deploy immediately. When this happens, place a counter at its location to represent its signal and declare its facing. The player may fire on a counter only if it is normally able to do so.
+OpFor Objective: The OpFor’s objective is to ensure the cell leader’s mech retreats safely off the player’s home edge.
+Allied Force’s Objective: The Allied Force’s objective is to assist the player in the completion of his mission objectives.
+Player’s Objective: The player must ensure that the cell leader’s mech is destroyed or disabled. When this happens, the game immediately ends and all surviving terrorists surrender. OpFor mechs that surrender however cannot be considered for salvage nor can their pilots be ransomed. Player and Allied units are subject to forced withdrawal rules.
+Player’s Victory Conditions: The player scores a victory if he accomplishes his mission objective. He loses if the OpFor accomplishes his mission objective. If the cell leader is killed for any reason during the destruction of his mech, the player scores a partial victory and his salvage rights are forfeited.
+Secondary Objective: 50 percent of repairs will be covered up to a cap of 1 million c-bills if the player prevents any OpFor mech from escaping before the cell leader is captured.
+Operation Jungle Rat (Extraction)
+Posted: February 8, 2013 by Tamad in Contracts
+0
+The persistence of the Blood of ’34 in their attempts to disrupt the Thun Trade Summit has been of great concern to the KungsArmé High Command. Originally dismissed as a low priority threat, the increasingly organised nature of the Blood’s attacks has led to calls in the media for greater action to be taken. In the meantime, the Combine has continued to offer whatever assistance is required in combating the terrorists. Our government has however turned the offer down, not wanting to incur further embarrassment over the perceived ineffectiveness of the KungsArmé thus far. Reacting to harsh public criticism, orders have been already been issued directly from the Överbefälhavare’s office for the terrorists’ main base of operations to be located and wiped out. With the Trade Summit entering the final phase of discussions, most of our available assets are still tied down on Thun. We have however determined the location of two terrorist cells and will need you to help capture one of their leaders for further interrogation. When the Trade Summit is over, we will be able to make use of the information to launch a full-scale assault on the terrorist base.
+Location: Heiligendreuz
+Employer: KungsArmé.
+Contract Duration: 1 game turn.
+Mission Brief: Welcome merc. Although it is has not been made public, the DEST team which was assigned to assist in the Thun hostage rescue operations remains on standby should we require their assistance. High Command has decided that this operation will be the perfect opportunity for their skills to be put to good use. The location of the cell is well hidden inside the jungle and defended by at least a lance of mechs. We will need you to therefore lure the mechs out into the jungle so that the DEST team, which will be hiding in a captured terrorist vehicle, can infiltrate the base and capture the leader. Although we cannot provide additional mechs to assist you, you can speak to our quartermaster who has been instructed to give you free access to our stores.
+Threat Assessment: The terrorists are believed to have a full lance of medium to heavy mechs, including at least one assault mech.
+Additional Intel: Players may purchase additional intel on the OpFor composition for 50,000 c-bills.
+Contract Payout: 3 million c-bills will be paid upon the successful completion of the contract. 50 percent of repairs will be covered up to a cap of 1 million c-bills. For secondary objective bonuses, see below.
+Access to Stores (FRR) – Prior to the start of the mission, the player may purchase any FRR-affiliated mech off the Black Market at a cost one-level lower than what he would normally have to pay (i.e. A rare FRR-affiliated mech can be purchased at the uncommon price etc).
+PoW Options: OpFor pilots cannot be captured.
+Deployment: The battle is fought on a 2×2 board, with 2 heavy forest boards and 2 military base boards. The forested long board edge is the player’s home edge while the opposite long board edge is the OpFor’s home edge. Both OpFor and player are given counters to represent their units (explained in Mission Special Rules). Both sides should write down on a piece of paper what each counter represents. The OpFor deploys all his counters anywhere within the base.
+He also designates one building in the base to be the one that contains the cell’s leader and writes this down on a piece of paper. He must then identify to the player 3 buildings which are possible locations for the cell leader, including the building he has designated originally.
+The player then deploys up to 3 counters within 2 hexes of his home edge. The rest are held in reserve. For as long as these counters continue to remain stationary from the start of the mission, the OpFor must send at least 1 unit to get within 3 hexes of it. The moment one of these counters starts moving, any OpFor assigned to close in on it is free to move in any manner desired.
+In addition, the player controls the DEST team (see Mission Special Rules). This begins the game in reserve. At the start of any turn, the player may choose to deploy any part of his reserve within 1 hex of any forested edge. The reserve force may more and fire as per normal in the same turn.
+Mission Special Rules:
+Counters – The counters represent unidentified units on both sides. When deployed, a facing must be identified and they then move according to the movement profile of the unit represented. Counters are revealed once a unit comes within direct line of sight (using the front arc) or the sensor range (3 hexes) of an opponent’s unit at the end of any movement phase. Counters may not be fired upon until revealed. A unit may use indirect fire even though it has not been revealed. In this case, it need only declare the weapons it is firing.
+DEST – The DEST team (Gunnery Skill 4, Piloting Skill 4) has the profile of an APC (Wheeled) and is immediately revealed from the moment it is deployed. While it may fire as normal, it cannot perform ramming attacks. To storm a building, the DEST team must spend an entire turn motionless within 1 hex of the building. If the building contains the cell leader, he is considered to be captured. Until the alarm is activated, the DEST team cannot be fired upon and moves outside of the normal initiative sequence, after all other units have moved. It also cannot be fired upon as long as there is another friendly unit (not immobilised) within 3 hexes of it. Once the DEST team has captured the cell leader, its movement profile will change to 3/5.
+Alarm – The alarm is set off at the start of the following turn where one of the player’s counters (excluding the DEST team) has been identified, or the cell leader has been captured. When this happens, the DEST team has to once again move as part of the players’ force for the purpose of determining initiative. As long as the alarm is not set off, all OpFor units can only move at their walking speed when there are within the base’s perimeter.
+DC/BAP/ECM/EW Equipment – Scanning and detection of hidden units may be augmented by the use of DC/BAP/EW Equipment. In the same way, the abilities of these equipment may be countered by ECM/EW Equipment. For more detailed rules on these equipments, refer to the Campaign House Rules . A hidden unit that is detected by such equipment will only have its location revealed, but not be required to deploy immediately. When this happens, place a counter at its location to represent its signal and declare its facing. The player may fire on a counter only if it is normally able to do so.
+OpFor Objective: The OpFor’s objective is to prevent the capture of the cell’s leader by destroying the DEST team’s vehicle or subjecting the entire player force to the Forced Withdrawal rules before the cell leader is captured. The OpFor are defending their base and are not subject to forced withdrawal rules.
+Player’s Objective: The player must ensure that the DEST team captures the cell leader and escapes successfully off any forested edge. Player units are subject to forced to withdrawal rules. He must also retreat off the board as soon as possible once the DEST team vehicle has been destroyed or leaves the board.
+Player’s Victory Conditions: The player scores a victory if he accomplishes his mission objective. He loses if the OpFor accomplishes his mission objective. If DEST team’s vehicle is destroyed after the cell leader is captured, the player scores a partial victory, although his mission is recorded as a victory. For a partial victory, all payouts are halved.
+Secondary Objective: The player receives 500,000 c-bills if he successfully completes the mission without any of his counters being revealed.
+Older Entries
+Blog at WordPress.com.
+A Singaporean Battletech Blog
+Blog at WordPress.com.
+Privacy & Cookies: This site uses cookies. By continuing to use this website, you agree to their use.
+To find out more, including how to control cookies, see here:
+Cookie Policy
+Subscribe
+Subscribed
+A Singaporean Battletech Blog
+Sign me up
+Have a WordPress.com account? Log in now.
+A Singaporean Battletech Blog
+View site in Reader
+Manage subscriptions Sign up Log in
+Report this content
+Collapse this bar
+Loading Comments...
+Write a Comment...
+Email
+Name
+Website
+Create your own website, free on WordPress.com. Create your own website.
+Start free
