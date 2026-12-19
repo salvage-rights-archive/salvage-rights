@@ -121,12 +121,17 @@ export type LamSpecial = { code: "LAM"; ground: number; thrust: number } | { cod
 /** The Jumping MP the card's jump Move comes from: the jump jets less a shield's penalty, none when a large shield forbids jumping. */
 const jumpMPOf = (items: Item[], penalty: ReturnType<typeof movementPenalty>) => (penalty.noJump ? 0 : Math.max(0, jumpMP(items) - penalty.jump));
 
+/** How a design names its kept Land-Air body in `asDesigned.kept`: the start of the configuration check's message. */
+export const LAM_BODY = "The Land-Air 'Mech body";
+/** A fan-made Land-Air 'Mech whose body the "as designed" house rule keeps under its older book (docs/house-rule-solaris7-mechs.md): the current book bars its parts, so it cannot be copied there, and its card is read from its own figures. */
+const keepsLamBody = (record: MechRecord) => (record.rulesLevel === "fan-made" || record.rulesLevel === "unlimited") && record.asDesigned?.kept?.includes(LAM_BODY) === true;
+
 export function convertMovement(record: MechRecord, catalog: Catalog): Step<MovementResult> {
   const working: Working[] = [];
   const findings: Finding[] = [];
   const fail = (finding: Finding): Step<MovementResult> => ({ value: null, working, findings: [...findings, finding] });
 
-  if ((record.configuration === "lam" || record.configuration === "bimodal-lam") && lamModes(record, catalog)?.twoSkills === false) {
+  if ((record.configuration === "lam" || record.configuration === "bimodal-lam") && lamModes(record, catalog)?.twoSkills === false && !keepsLamBody(record)) {
     return fail({ code: "edition", part: "edition", message: "The Alpha Strike conversion reads the current construction rules' figures. This Land-Air 'Mech is built under an older edition: copy it to the current edition first, check its parts, then convert it.", cite: ASC_PAGES.lam });
   }
   const walk = walkMP(record);

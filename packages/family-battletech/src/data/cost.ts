@@ -11,6 +11,7 @@
 // book prints one cost for a part both tech bases share. Where the book does not say the Clan version costs the same, the
 // row says `assumed: true` and the result reports it in its notes instead of presenting it as printed.
 
+import { CLAN_ROTARY_CITE } from "./solaris7-mech-gear";
 import { LUXURY_BAY_PRICE, OPTICAL_PROBE_CITE } from "./solaris7-vehicle-gear";
 import type { Cite, Checked } from "./chassis";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_PRICES } from "./archaeology-sampson-figures";
@@ -625,6 +626,12 @@ export const EQUIPMENT_COST: PriceGroup[] = [
     cite: OPTICAL_PROBE_CITE,
     checked: "text",
     prices: { "advanced-optical-probe": 50_000, "luxury-passenger-bay": LUXURY_BAY_PRICE },
+  },
+  {
+    // The gear of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts). All ours: the one-shot Thunderbolt is half its launcher's price, the pod a Recon Camera's.
+    cite: CLAN_ROTARY_CITE,
+    checked: "text",
+    prices: { "rotary-ac-10": 400_000, "rotary-ac-20": 600_000, "thunderbolt-5-one-shot": 25_000, "recon-pod": 10_000 },
   },
   {
     // Environmental sealing on a vehicle: the rate TechManual p. 278 charges an IndustrialMech, 225 for each ton of the unit. Ours.

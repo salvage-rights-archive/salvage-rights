@@ -21,6 +21,7 @@ import {
   PLEIADES_AC12, PLEIADES_ALCYONE, PLEIADES_AMMO_FEED, PLEIADES_AUTOCANNONS, PLEIADES_BLUE_SAVIOUR, PLEIADES_BOOSTED_AMMO, PLEIADES_GRAB_BAG, PLEIADES_PERSONAL_ECM,
   PLEIADES_SMOKE_LAUNCHER, PLEIADES_SR1,
 } from "./pleiades-books";
+import { CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE } from "./solaris7-mech-gear";
 
 const SAMPSON = { book: SAMPSON_FIGURES_BOOK, page: 1, checked: "text" as const };
 const post = (book: string) => ({ book, page: 1, checked: "text" as const });
@@ -63,6 +64,10 @@ export const FAN_AS_WEAPON_TABLE: AsWeaponRow[] = [
   fan("ballistic", "Rotary Autocannon/20", 42, [8, 8, null, null], true, [], false, post(PLEIADES_AUTOCANNONS)),
   // The vehicle recoilless rifle: 3 damage at 2/4/6, as the canon Light Rifle's 0.3. Its 2D6 against infantry has no Alpha Strike rule.
   fan("ballistic", "Vehicle-Mounted Recoilless Rifle", 0, [0.3, 0.3, null, null], true, [], false, post(PLEIADES_GRAB_BAG)),
+  // The Clan rotaries of the old Solaris7 site: 4 x 10 at 6/12/18 and 4 x 20 at 4/8/12, heat 6 x 3 and 6 x 7. A one-shot launcher counts a tenth, as a rocket launcher does.
+  { ...fan("ballistic", "Rotary Autocannon/10", 18, [4, 4, 4, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
+  { ...fan("ballistic", "Rotary Autocannon/20", 42, [8, 8, null, null], true, [], false, post(CLAN_ROTARY_CITE.book)), tech: "clan" },
+  fan("missile", "Disposable Thunderbolt", 0, [0.029, 0.05, 0.05, null], false, ["Indirect Fire"], true, post(ONE_SHOT_THUNDERBOLT_CITE.book)),
 ];
 
 /** Abilities our fan-made equipment earns, as the book's equipment table (p. 117 on) gives them for canon items. The Stealth Cloak acts as an Angel
@@ -90,6 +95,7 @@ export const FAN_EQUIPMENT_SPECIALS: FanEquipmentSpecial[] = [
   { codes: ["XTUR"], ids: [...EXTENDABLE_TURRET_IDS], because: "an extendable turret (Thunder's idea)", cite: { book: EXTENDABLE_TURRET_BOOK, page: 1, checked: "text" } },
   // The vehicles of the old Solaris7 armories (data/solaris7-vehicle-gear.ts). Sealing also earns SOA with an engine that needs no air (rules/as-convert-vehicle.ts).
   { codes: ["RCN"], ids: ["advanced-optical-probe-is"], because: "an Advanced Optical Probe", cite: { book: OPTICAL_PROBE_CITE.book, page: 1, checked: "text" } },
+  { codes: ["RCN"], ids: ["recon-pod-is"], because: "a Recon Pod", cite: post(RECON_POD_CITE.book) },
   { codes: ["SEAL"], ids: ["vehicle-environmental-sealing-is"], because: "environmental sealing", cite: { book: VEHICLE_SEALING_CITE.book, page: 1, checked: "text" } },
   // Pleiades Mechworks. The personal ECM suite works in its own hex only: the book's Light ECM, "ECM with a 2-inch bubble".
   { codes: ["LECM"], ids: ["personal-ecm-suite-is"], because: "a \"Personal\" ECM Suite (ECM in its own hex only)", cite: post(PLEIADES_PERSONAL_ECM) },
@@ -150,6 +156,9 @@ export const FAN_WEAPON_ROW_OF: { id: string; tech: "is" | "clan"; name: string 
   { id: "rac-10-is", tech: "is", name: "Rotary Autocannon/10" },
   { id: "rac-20-is", tech: "is", name: "Rotary Autocannon/20" },
   { id: "recoilless-rifle-vehicle-is", tech: "is", name: "Vehicle-Mounted Recoilless Rifle" },
+  { id: "rotary-ac-10-clan", tech: "clan", name: "Rotary Autocannon/10" },
+  { id: "rotary-ac-20-clan", tech: "clan", name: "Rotary Autocannon/20" },
+  { id: "thunderbolt-5-one-shot-is", tech: "is", name: "Disposable Thunderbolt" },
 ];
 
 /** Our lines of the Heat-Generating Weaponry Table (p. 124): the heat each puts on its target at Short, Medium and Long, where its range reaches. */

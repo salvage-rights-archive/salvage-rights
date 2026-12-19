@@ -1,4 +1,4 @@
-// Every design of the old Solaris7 armories that the lists offer is built here as the app builds it: at its tonnage, within its weight, with every item
+// Every design of the old Solaris7 armories that the lists offer is built here as the app builds it: at its tonnage, within its weight or at what the house rule keeps, with every item
 // known, and with a complete Alpha Strike card exactly where the list says so.
 import { beforeAll, describe, expect, it } from "vitest";
 import { SOLARIS7_UNITS } from "../data/solaris7-units";
@@ -28,7 +28,7 @@ describe("the Solaris7 armories' 'Mechs", () => {
     expect(unitFileText(["x", "Atlas", "A", 100, "", [], 1], "Head:\n-*2\nSensors")).toBe("chassis:Atlas\nmodel:A\n\nHead:\n-Empty-\n-Empty-\nSensors\n");
   });
 
-  it("build at their tonnage, not over it, with a complete card exactly where the list says", async () => {
+  it("build at their tonnage, over it only where the house rule keeps that, with a complete card exactly where the list says", async () => {
     const wrong: unknown[] = [];
     for (const [id, chassis, model, tons, , , card] of SOLARIS7_UNITS) {
       const record = await solaris7MechOf(id, catalog);
@@ -39,8 +39,11 @@ describe("the Solaris7 armories' 'Mechs", () => {
       const { conflicts, unplaced, overflow } = layout(record, catalog.factsOf);
       const misplaced = conflicts.length + unplaced.length + overflow.length;
       const unknown = record.mounts.filter((mount) => mount.equipmentId === undefined).length;
-      const ok = record.id === id && record.editionId === SOLARIS7_UNIT_FILES[id]?.[7] && record.name.chassis === chassis && record.name.model === model && record.tons === tons && complete === (card === 1) && weight <= tons && weight >= tons - 2 && unknown === 0 && misplaced === 0;
-      if (!ok) wrong.push([id, record.name.chassis, record.name.model, record.tons, weight, complete, unknown, misplaced]);
+      const [, unused = 0, , , , , , , , designed] = SOLARIS7_UNIT_FILES[id] ?? [];
+      const { over = 0, kept = [] } = designed ?? {};
+      const atWeight = over > 0 ? Math.abs(weight - tons - over) < 0.011 : weight <= tons && weight >= tons - unused - 0.011;
+      const ok = record.id === id && record.editionId === SOLARIS7_UNIT_FILES[id]?.[7] && record.name.chassis === chassis && record.name.model === model && record.tons === tons && complete === (card === 1) && atWeight && unknown === 0 && (misplaced === 0 || kept.length > 0);
+      if (!ok) wrong.push([id, record.name.chassis, record.name.model, record.tons, weight, over, unused, complete, unknown, misplaced]);
       // The note on a unit must own up to every error the checks will show.
       const errors = runChecks(record, catalog).filter((finding) => finding.level === "error" && !finding.message.startsWith("This 'Mech needs a year"));
       const marks = SOLARIS7_UNIT_FILES[id]?.[0] ?? "";

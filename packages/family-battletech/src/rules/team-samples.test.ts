@@ -8,6 +8,7 @@ import { loadCatalog } from "./catalog";
 import { runChecks } from "./checks";
 import { checkAero } from "./aero-checks";
 import { checkVehicle } from "./vehicle/checks";
+import { weights } from "./mech";
 import { vehicleTally } from "./vehicle/vehicle";
 import { TEAM_SAMPLE_CARDS } from "./team-sample-cards";
 import { isUnofficialUnit, printCard, printRoster } from "./as-print";
@@ -23,7 +24,7 @@ const catalog = await loadCatalog();
 
 describe("the Salvage Rights Archive Team's samples", () => {
   it("builds a Classic record for every mode in both current editions, at Fan-made level, with Conversion Gear on every transformable", () => {
-    expect(TEAM_SAMPLES).toHaveLength(18);
+    expect(TEAM_SAMPLES).toHaveLength(19);
     for (const editionId of CURRENT_EDITIONS) {
       for (const spec of TEAM_SAMPLES) {
         const record = teamSampleRecordOf(spec.id, editionId, catalog);
@@ -54,7 +55,7 @@ describe("the Salvage Rights Archive Team's samples", () => {
     expect(offersTeamSamples("bcr-tm")).toBe(true);
     expect(offersTeamSamples("master-rules-revised")).toBe(false);
     expect(offersTeamSamples("fourth-edition")).toBe(false);
-    expect(teamSampleListFor("total-warfare")).toHaveLength(17);
+    expect(teamSampleListFor("total-warfare")).toHaveLength(18);
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-gabion-gbn-2s");
     expect(teamSampleListFor("bcr-tm").map((row) => row.id)).toContain("team-buttress-bts-1-mech");
     expect(teamSampleListFor("total-warfare").map((row) => row.id)).not.toContain("team-redoubt-rdt-1-shuttle");
@@ -180,19 +181,19 @@ describe("the Salvage Rights Archive Team's samples", () => {
     }
   });
 
-  it("puts all eighteen team cards in a readable Alpha Strike force and its printed roster", () => {
+  it("puts all nineteen team cards in a readable Alpha Strike force and its printed roster", () => {
     const units = sampleUnits().filter((u) => u.id.startsWith("sample-team-"));
-    expect(units).toHaveLength(18);
+    expect(units).toHaveLength(19);
     const force = { ...newAsForce("team-force", "Team force"), members: units.map((u) => ({ unitId: u.id, skill: 4 })) };
     const roster = printRoster(force, new Map(units.map((u) => [u.id, u])));
-    expect(roster.rows).toHaveLength(18);
+    expect(roster.rows).toHaveLength(19);
     expect(roster.missing).toBe(0);
     expect(roster.total).toBeGreaterThan(0);
     expect(roster.rows.every((r) => r.unofficial)).toBe(true);
     expect(new Set(roster.rows.map((r) => r.title)).size).toBeGreaterThanOrEqual(15);
   });
 
-  it("sets up an Aces game with all eighteen team cards on a side", () => {
+  it("sets up an Aces game with all nineteen team cards on a side", () => {
     const units = sampleUnits();
     const team = units.filter((u) => u.id.startsWith("sample-team-"));
     const records = acesSamples("2026-01-01T00:00:00Z");
@@ -209,7 +210,7 @@ describe("the Salvage Rights Archive Team's samples", () => {
       commandCards: commands,
     });
     expect(isAcesGame(game)).toBe(true);
-    expect(game.sides.player.units).toHaveLength(18);
+    expect(game.sides.player.units).toHaveLength(19);
     expect(game.sides.player.units.filter((u) => u.card.specials.some((s) => s.code === "CONV"))).toHaveLength(15);
     expect(game.sides.player.units.map((u) => u.name).filter((name) => name.includes("mode")).length).toBe(14);
   });
@@ -239,6 +240,16 @@ describe("the Salvage Rights Archive Team's samples", () => {
     }
     // Four theaters: the core unit's one and three added.
     expect(teamSampleCardOf("team-mash-truck-mk-ivsr", catalog).card.specials.map((special) => special.raw)).toEqual(expect.arrayContaining(["MASH4", "IT4", "CT12"]));
+  });
+
+  it("builds our version of a Land-Air 'Mech no book's slots can hold, with the original's armor", () => {
+    const id = "team-perigrine-falcon-pgfl-1sr";
+    const record = teamSampleRecordOf(id, "total-warfare", catalog) as MechRecord;
+    expect([record.configuration, weights(record, catalog.factsOf).total, record.chassis.heatSinks]).toEqual(["lam", 55, { type: "double", count: 10 }]);
+    expect(Object.values(record.armor).reduce((sum, entry) => sum + (entry?.front ?? 0) + (entry?.rear ?? 0), 0)).toBe(184);
+    const card = teamSampleCardOf(id, catalog);
+    expect(card.notes).toContain("User B.");
+    expect(card.card.specials.map((special) => special.code)).toEqual(expect.arrayContaining(["LAM", "ECM"]));
   });
 
   it("keeps Conversion Gear on offer as fan-made custom content for Mechs, vehicles and Small Craft", () => {

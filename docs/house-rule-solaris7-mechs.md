@@ -1,0 +1,87 @@
+# House rule: the players' 'Mechs of the old Solaris7 armories
+
+Players kept their own 'Mech designs in armories on the old Solaris7 site. The app builds them as they were
+designed. Most need no house rule, only the right rulebook. This page says which book each kind of design uses,
+why some of their parts are not allowed where the designer put them, and which rule and items we wrote to let
+them be played.
+
+The app reads the rules below from `packages/family-battletech/src/data/solaris7-mech-gear.ts`.
+
+## Which rulebook a design was built for
+
+The Battle Value a page prints is the best evidence, because the old and the new systems give different figures.
+After that come the checks, the program that made the design, and the day it was posted. A note on each unit gives
+the day and the book.
+
+- **Master Rules, Revised** for most of them, with Maximum Tech's fractional accounting where the weights need it.
+- **The current rules** for a design whose Battle Value is that of the current system, or that uses newer
+  equipment.
+
+## Why a part is not allowed in a place
+
+| Part | Master Rules, Revised, with Maximum Tech | The current rules (TechManual) |
+| --- | --- | --- |
+| CASE | Inner Sphere: torsos only. Clan: anywhere | Inner Sphere: torsos only |
+| A weapon split over two locations | Some heavy weapons, over two locations next to each other | A weapon of ten or more slots, over an arm and its side torso or a side torso and the center torso. Never a leg (p. 57) |
+| Stealth armor | Two slots in each arm, leg and side torso (p. 147) | The same |
+| Null-Signature System | One slot in each of seven places (Maximum Tech, p. 83) | The same places, as Experimental equipment |
+| Coolant pod | Torsos only (Maximum Tech, p. 77) | Torsos only |
+| Jump jets | Torsos and legs | Torsos and legs |
+| Land-Air 'Mechs | Not in the book. The app takes their rules from the BattleTech Compendium | Allowed, but not with an XL, light or XXL engine, armor or structure that takes up slots, or Clan parts (Interstellar Operations: Alternate Eras, p. 108) |
+
+Where the part only had no room in its place, we moved it to the nearest place that has it, and the unit's note
+says from where to where.
+
+## As designed (ours)
+
+A player's old design may be played as its designer made it where it breaks one of these rules:
+
+- it weighs more or less than its tonnage;
+- an item sits in a place its book bars;
+- there are too few slots for its structure, armor or heat sinks;
+- its body, or an item it carries, is not in the book it was built by.
+
+The check says what is wrong, as a note and not an error. Nothing else about the design changes: its armor, speed
+and Battle Value are those of its sheet. What is kept is written down for each design, so anything you change
+beyond that is checked as usual. Agree on it with your opponent before the game.
+
+The rule covers only what a design cannot lose without being redesigned. Other errors stay errors, such as
+equipment newer than the design's year, and the unit's note says that it has one.
+
+## The Land-Air 'Mechs
+
+Six Land-Air 'Mechs are built under Master Rules, Revised, with the Land-Air rules of the Compendium: the Stinger
+LAM STG-LAM2 and the GeoWing G3O-R6E by Lonely Coyote, the GN Flag Mk II and the Flag 1 by Tigershark, the
+Hippogriff HGF-3-IPD by Thunder and the Mindflayer MND-8A by Nightstalker666. We tried each under the current rules
+first. Those bar parts that make these designs what they are. Their Alpha Strike cards use the current conversion.
+
+The seventh, the Perigrine Falcon PGFL-1 by User B., needs 50 slots and has 39, so no edition can build it.
+We made our own version by the current rules, the Perigrine Falcon PGFL-1SR. It is in the Salvage Rights Archive
+Team's own TRO under "Rebuilt designs", which says what came from the page and what is ours.
+
+## Clan Rotary AC/10 and AC/20, from the old site's weapon list
+
+| | Tons | Slots | Heat a shot | Damage a shot | Range | Shots a ton | Battle Value | Ammunition |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Rotary AC/10 | 14 | 7 | 3 | 10 | 6/12/18 | 10 | 778 | 97 |
+| Rotary AC/20 | 16 | 10 | 7 | 20 | 4/8/12 | 5 | 878 | 110 |
+
+Both fire one to six shots a turn and jam as the other rotary autocannons do.
+
+**Ours:** the prices (400,000 and 600,000 C-bills), and the Battle Values, which we worked back from the figures
+printed for the designs that carry them.
+
+## Thunderbolt (OS), as Lonely Coyote used it
+
+1 ton, 1 slot. One Thunderbolt missile in a disposable launcher: heat 3, damage 5, minimum range 5, range 6/12/18.
+It fires once in a game.
+
+**Ours:** everything but the name, the weight and the slot. The figures are those of the Thunderbolt 5 (Maximum
+Tech, Revised, p. 84), with a fifth of its Battle Value (13) and half its price.
+
+## Recon Pod, by the armory Kinnetic Impact Weapons Industries
+
+Half a ton, 1 slot. A camera for all weathers that sees ultraviolet and infrared, with a range of 22/44/66 hexes.
+
+**Ours:** it works as the Recon Camera of Tactical Operations does and costs the same, it adds no Battle Value,
+and on an Alpha Strike card it gives Recon (RCN).

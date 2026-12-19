@@ -8,8 +8,26 @@ export const BATTLETECH_DISPATCHES: Dispatch[] = [
   {
     date: "2026-12-19",
     kind: "patched",
+    title: "Battle Value: CASE in a Clan arm and a wide engine",
+    text: "Ammunition in the arm of a Clan 'Mech with an XXL engine no longer takes points off its Battle Value. Clan 'Mechs have CASE in the arms, which stops the damage before it gets to the engine. The book can be read either way, and we now read it as Mordel and MegaMek do. Ammunition in a side torso still costs the points, and so it now does on a Clan 'Mech with an Inner Sphere XL engine. Thank you to Scott of Mordel.net for explaining it.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "added",
+    title: "Solaris7: the 'Mechs we had left out are playable",
+    text: "We had left out the old armories' 'Mechs that did not come to their weight, did not fit, or carried items we could not identify. They are in now, with six Land-Air 'Mechs among them, all in Classic and nearly all with an Alpha Strike card. Each opens under the book it was built for. Where a design breaks a rule that cannot be put right without redesigning it, our \"as designed\" house rule lets it be played as its designer made it, and a note on the unit says what is kept. Agree on it with your opponent. We also wrote up four items no book has: the Clan Rotary AC/10 and AC/20, the one-shot Thunderbolt and the Recon Pod. The rules are on the list of armories. One design cannot be built in any edition, the Perigrine Falcon PGFL-1 by User B., so we made our own version, the PGFL-1SR. It is in the Salvage Rights Archive Team's TRO under Rebuilt designs.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "patched",
+    title: "Missing configurations, and two faults in the 'Mech rules",
+    text: "Some armory 'Mechs had only part of their configurations, because we misread pages that print each name above its table. We have added 71 that were missing, for 35 designs. We also fixed two faults. Under Master Rules, Revised, compact and laser heat sinks placed on a 'Mech were weighed twice. And when an imported 'Mech file had two weapons of the same kind, each split between an arm and a side torso, the parts could be joined across the 'Mech. If you saved a 'Mech with either, open it again and check its weight, or import the file again.",
+  },
+  {
+    date: "2026-12-19",
+    kind: "patched",
     title: "Old fan sites: full names are now initials, and your rights in plain words",
-    text: "The old Solaris7 site printed whatever its players typed as their name, and some typed what looks like a full name. We now show those as initials, such as User J.B., on the armories, the designs and the list of commands. Handles stay as they were. Three armories also showed a long text their owner wrote as if it were a design; those texts are gone. If a bay, an armory or a site was yours and you want your name hidden further, or put back, tell us. A new page, Names, privacy and copyright, says how to ask and what the GDPR and copyright law do and do not cover. It is linked at the bottom of every page.",
+    text: "The old Solaris7 site printed whatever its players typed as their name, and some typed what looks like a full name. We now show those as initials, such as User J.B., on the armories, the designs and the list of commands, and in the page copies in our archive. Handles stay as they were. Three armories also showed a long text their owner wrote as if it were a design; those texts are gone. If a bay, an armory or a site was yours and you want your name hidden further, or put back, tell us. A new page, Names, privacy and copyright, says how to ask and what the GDPR and copyright law do and do not cover. It is linked at the bottom of every page.",
   },
   {
     date: "2026-12-19",

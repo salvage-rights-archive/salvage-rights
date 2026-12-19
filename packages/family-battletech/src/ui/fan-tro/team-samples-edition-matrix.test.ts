@@ -185,11 +185,14 @@ function builderCanOffer(name: string, editionId: string): boolean {
         canBuildVehicle(editionId, "vtol", 60) &&
         hasAll(["medium-laser-is", "machine-gun-is", "ammo-machine-gun-half-is", "tandem-rotor-is", "compartment-infantry-is", "cargo-standard-is"], vehicleEquipment(editionId, "vtol", 60, 6))
       );
-    // The two rebuilt designs are written up by the current rules, so only the current editions have them.
+    // The three rebuilt designs are written up by the current rules, so only the current editions have them.
     case "Duke":
       return CURRENT_EDITIONS.includes(editionId) && canBuildVehicle(editionId, "tracked", 55) && hasAll(["er-large-laser-is", "er-medium-laser-is", "small-pulse-laser-is", "machine-gun-is", "streak-srm-4-is", "case-is"], vehicleEquipment(editionId, "tracked", 55, 5));
     case "MASH Truck":
       return CURRENT_EDITIONS.includes(editionId) && canBuildVehicle(editionId, "wheeled", 51) && hasAll(["mash-core-unit-is", "mash-added-theater-is", "paramedic-equipment-is", "compartment-infantry-is", "cargo-standard-is"], vehicleEquipment(editionId, "wheeled", 51, 4));
+    // A Land-Air 'Mech of 3067: none is built any more in the year the other samples are from.
+    case "Perigrine Falcon":
+      return CURRENT_EDITIONS.includes(editionId) && configurationChoices({ ...subject(editionId, "lam", 55), year: 3067 }, "").some(([id]) => id === "lam") && hasAll(["er-medium-laser-is", "medium-pulse-laser-is", "er-small-laser-is", "guardian-ecm-suite-is", "jump-jet-is"], mechEquipment(editionId, "lam", 55));
     case "Redoubt":
       return (
         canBuildMech(editionId, "biped", 150) &&

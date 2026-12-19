@@ -1078,4 +1078,59 @@ export const TEAM_SAMPLE_CARDS: readonly TeamSampleCardEntry[] = [
       ]
     }
   },
+  {
+    "id": "team-perigrine-falcon-pgfl-1sr",
+    "unitId": "perigrine-falcon-pgfl-1sr",
+    "mode": "",
+    "name": "Perigrine Falcon PGFL-1SR",
+    "chassis": "Perigrine Falcon",
+    "model": "PGFL-1SR",
+    "year": 3067,
+    "card": {
+      "type": "BM",
+      "size": 2,
+      "tmm": 2,
+      "move": [
+        {
+          "inches": 10,
+          "mode": "j"
+        }
+      ],
+      "role": "Skirmisher",
+      "pv": 37,
+      "damage": {
+        "s": {
+          "value": 3
+        },
+        "m": {
+          "value": 3
+        },
+        "l": null
+      },
+      "ov": 0,
+      "armor": 6,
+      "structure": 5,
+      "specials": [
+        {
+          "code": "ECM",
+          "values": [],
+          "raw": "ECM"
+        },
+        {
+          "code": "ENE",
+          "values": [],
+          "raw": "ENE"
+        },
+        {
+          "code": "LAM",
+          "values": [
+            "30\"g",
+            "5a"
+          ],
+          "inner": [],
+          "raw": "LAM(30\"g/5a)"
+        }
+      ]
+    }
+  },
 ];

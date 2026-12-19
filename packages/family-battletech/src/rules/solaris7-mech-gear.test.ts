@@ -1,0 +1,85 @@
+// The gear and the "as designed" rule that the Solaris7 players' 'Mechs need (data/solaris7-mech-gear.ts, docs/house-rule-solaris7-mechs.md), tried on the designs that need them.
+import { beforeAll, describe, expect, it } from "vitest";
+import { SOLARIS7_MECH_GEAR, SOLARIS7_MECH_RULES } from "../data/solaris7-mech-gear";
+import { convertClassicMech } from "./as-convert-all";
+import { loadCatalog } from "./catalog";
+import type { Catalog } from "./catalog";
+import { runChecks } from "./checks";
+import type { MechRecord } from "./mech";
+import { solaris7Kept, solaris7MechOf } from "./solaris7-units";
+
+const MR = "master-rules-revised";
+const TW = "total-warfare";
+let catalog: Catalog;
+beforeAll(async () => {
+  catalog = await loadCatalog();
+});
+const open = async (id: string): Promise<MechRecord> => {
+  const record = await solaris7MechOf(id, catalog);
+  if (record === undefined) throw new Error(id);
+  return record;
+};
+const errors = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.level === "error").map((f) => f.message);
+const kept = (record: MechRecord) => runChecks(record, catalog).filter((f) => f.level === "note" && f.message.includes("house rule")).map((f) => f.message);
+
+describe("the fan-made gear", () => {
+  it("is offered to 'Mechs only, in both editions the designs use, with the old site's weights and slots", () => {
+    const ids = SOLARIS7_MECH_GEAR.flatMap((group) => group.items.map((item) => item.id));
+    for (const edition of [MR, TW]) {
+      const offered = (unit: "vehicle" | "mech") => new Set((["inner-sphere", "clan"] as const).flatMap((techBase) => catalog.offered(edition, { techBase, year: 3070, unit, level: "fan-made" }).map((row) => row.id)));
+      expect(ids.filter((id) => !offered("mech").has(id))).toEqual([]);
+      expect(ids.filter((id) => offered("vehicle").has(id))).toEqual([]);
+      const figures = (id: string) => [catalog.rowFor(id, edition)?.tons, catalog.rowFor(id, edition)?.slots];
+      expect([figures("rotary-ac-10-clan"), figures("rotary-ac-20-clan"), figures("thunderbolt-5-one-shot-is"), figures("recon-pod-is")]).toEqual([[14, 7], [16, 10], [1, 1], [0.5, 1]]);
+    }
+  });
+  it("has each item in the players' write-up", () => {
+    expect(SOLARIS7_MECH_RULES.map((rule) => rule.title)).toEqual(["As designed", "Clan Rotary AC/10", "Clan Rotary AC/20", "Thunderbolt (OS)", "Recon Pod"]);
+  });
+});
+
+describe("the \"as designed\" rule", () => {
+  it("keeps a design that is over its tonnage, by the tons it has and no more", async () => {
+    const record = await open("solaris7-10023");
+    expect([errors(record), kept(record).length]).toEqual([[], 1]);
+    expect(errors({ ...record, asDesigned: { overTons: 3 } })).toEqual(["The parts weigh 53.5 tons, over the 50 tons this 'Mech may weigh."]);
+    expect(record.notes["overview"]).toContain("it weighs 3.5 tons more than its tonnage");
+  });
+  it("keeps an item where its book bars it, and says so once for slots that are missing", async () => {
+    const pods = await open("solaris7-7684");
+    expect([errors(pods), kept(pods).every((message) => message.startsWith("Coolant Pod cannot go in"))]).toEqual([[], true]);
+    const short = await open("solaris7-6272");
+    expect([errors(short), kept(short).filter((message) => message.startsWith("Endo Steel")).length]).toEqual([[], 1]);
+    const plain = { ...short };
+    delete plain.asDesigned;
+    expect(errors(plain).filter((message) => message.startsWith("Endo Steel")).length).toBeGreaterThan(1);
+  });
+  it("holds for a fan-made design only", async () => {
+    const record = await open("solaris7-10023");
+    expect(errors({ ...record, rulesLevel: "experimental" })).toContain("The parts weigh 53.5 tons, over the 50 tons this 'Mech may weigh.");
+  });
+  it("gives a Land-Air 'Mech of the older book its card, and no other one of that book", async () => {
+    const record = await open("solaris7-2589");
+    expect([record.editionId, record.configuration, errors(record)]).toEqual([MR, "lam", []]);
+    const card = convertClassicMech(record, catalog).unit.card;
+    expect(card.pv ?? 0).toBeGreaterThan(0);
+    expect(card.specials?.map((special) => special.code)).toContain("LAM");
+    const plain = { ...record };
+    delete plain.asDesigned;
+    expect(convertClassicMech(plain, catalog).findings.some((finding) => finding.code === "edition")).toBe(true);
+    expect(errors(plain).some((message) => message.startsWith("The Land-Air 'Mech body is not in"))).toBe(true);
+  });
+  it("is told in plain words, and not where nothing is kept", () => {
+    expect(solaris7Kept({ over: 1, kept: ["CASE", "14 heat sinks are placed"] })).toBe("Our \"as designed\" house rule keeps what its book does not allow: it weighs 1 ton more than its tonnage, and it has CASE where the book does not allow it and heat sinks with no slots left.");
+    expect(solaris7Kept({})).toBe("");
+  });
+});
+
+describe("two weapons of one kind, each split over a side", () => {
+  it("are paired with the part beside them, not across the 'Mech", async () => {
+    const record = await open("solaris7-18933");
+    const snipers = record.mounts.filter((mount) => mount.split !== undefined);
+    expect(snipers.map((mount) => [mount.location, mount.split?.location].map((location) => location?.[0]).join(""))).toEqual(expect.arrayContaining(["LL", "RR"]));
+    expect(snipers).toHaveLength(2);
+  });
+});

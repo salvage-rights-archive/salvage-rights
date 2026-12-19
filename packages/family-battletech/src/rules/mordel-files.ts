@@ -304,12 +304,14 @@ function convertMtf(text: string, catalog: Catalog, editionId: string, now: stri
     });
     items.splice(items.indexOf(run), 1, ...pieces);
   }
+  const nextTo = (a: LocationCode, b: LocationCode): boolean => (a !== "CT" && b !== "CT" ? a.slice(0, -1) === b.slice(0, -1) : [a, b].some((x) => x === "LT" || x === "RT"));
   let pairs = 0;
   for (const a of items) {
     if (!a.short || a.pair !== undefined) continue;
     const size = a.short.size;
     const mates = items.filter((x) => x !== a && x.pair === undefined && x.short?.size === size && x.name === a.name && x.tech === a.tech && x.location !== a.location);
-    const b = mates.find((x) => x.slots + a.slots === size);
+    const whole = mates.filter((x) => x.slots + a.slots === size);
+    const b = whole.find((x) => nextTo(a.location, x.location)) ?? whole[0]; // two such weapons, one on each side: each run goes with the one beside it
     if (b) {
       a.pair = b.pair = ++pairs;
       continue;

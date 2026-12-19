@@ -460,11 +460,13 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
   defensiveEquipment += Math.min(retroStreak, retroStreakCap(items.map((i) => i.row)));
 
   // Explosive ammunition and Gauss weapons: points per critical slot, by where the slot is.
-  // A Clan 'Mech with an XXL engine loses points for explosive slots as an Inner Sphere XL does, and so does an Inner Sphere XXL (TO:AUE p. 193).
+  // A Clan 'Mech with an XXL engine loses points for explosive slots as an Inner Sphere XL does, and so does an Inner Sphere XXL (TO:AUE p. 193). The book says
+  // "in any location" (TM p. 302); we take Mordel's and MegaMek's reading (Scott, discussion #3, 2026-12-19; owner ruling the same day): CASE in an arm, a Clan
+  // 'Mech's automatic one too, stops the damage there, so only a slot whose damage can reach an engine of three or more side torso slots is exposed.
   // A large engine counts as its kind (TO:AUE p. 120: large engines play as their smaller equivalents).
   const xxl = ["xxl", "xxl-clan", "large-xxl", "large-xxl-clan"].includes(chassis.engine.type);
-  const clanMech = !xxl && automaticCase(record); // automatic CASE comes with a Clan internal structure, not a Clan engine (TM p.210); an explicit Clan CASE elsewhere protects only its own location
-  const xlInnerSphere = chassis.engine.type === "xl" || chassis.engine.type === "large-xl" || xxl;
+  const clanMech = automaticCase(record); // automatic CASE comes with a Clan internal structure, not a Clan engine (TM p.210); an explicit Clan CASE elsewhere protects only its own location
+  const openTorsos = chassis.engine.type === "xl" || chassis.engine.type === "large-xl" || xxl;
   const caseAt = (loc: LocationCode | null): number | undefined => {
     const found = items.filter((i) => i.mount.location === loc && own(CASE_ROWS, i.row.id) !== undefined);
     return found.length === 0 ? undefined : Math.max(...found.map((i) => CASE_ROWS[i.row.id] ?? 0));
@@ -475,14 +477,14 @@ export function battleValue(record: MechRecord, catalog: Catalog, pilot: PilotSk
     // CASE II: nothing is taken off for ammunition or Gauss weapons in its own location or one out (TO:AUE p. 193).
     const caseII = (at: LocationCode | undefined) => at !== undefined && items.some((i) => i.mount.location === at && CASE_II_IDS.includes(i.row.id));
     if (caseII(loc) || caseII(TRANSFERS_TO[loc])) return 0;
+    if (openTorsos && !ARMS.includes(loc)) return 1;
     if (clanMech) return ["LT", "RT", "LA", "RA"].includes(loc) ? 0 : 1; // Clan 'Mechs are assumed to have CASE (the book's footnote)
-    if (xlInnerSphere) return 1;
     const own1 = caseAt(loc);
     const prototype = (v: number | undefined) => (v === undefined ? 1 : v === 0 ? 0 : v / BV_METHOD.explosiveAmmoPerSlot);
     if (ARMS.includes(loc)) {
       // The penalty falls on arm ammunition "not protected by CASE in its location, or in the next location inward": CASE in
       // either place protects it, the better of the two counting.
-      return Math.min(prototype(own1), prototype(caseAt(INWARD[loc] ?? null)));
+      return openTorsos ? prototype(own1) : Math.min(prototype(own1), prototype(caseAt(INWARD[loc] ?? null)));
     }
     if (loc === "LT" || loc === "RT") return prototype(own1);
     return 1; // center torso, head and every leg

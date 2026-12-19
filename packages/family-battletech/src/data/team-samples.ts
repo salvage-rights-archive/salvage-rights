@@ -39,13 +39,13 @@ export interface TeamSampleBase {
   /** A second-mode record of a unit built once (as a 'Mech): the id of that build, whose sheet the unit is played on in every mode. Its weight is the build's. */
   modeSheetOf?: string;
   /** Our own version of a fan design whose original was never finished: what we took it from, printed on the sheet and the card, its archived page, and the
-   * Solaris7 armory (data/solaris7-armories.ts) that listed it, whose page then links here. */
+   * Solaris7 armory (data/solaris7-armories.ts) that listed it, whose page then links here ("" where that armory's list was not saved). */
   inspiredBy?: { readonly text: string; readonly original: string; readonly url: string; readonly armory: string };
 }
 
 export interface TeamMechSpec extends TeamSampleBase {
   family: "mech";
-  configuration?: "biped" | "tripod";
+  configuration?: "biped" | "tripod" | "lam";
   engine: number;
   engineType?: "standard" | "xl";
   gyro?: string;
@@ -53,6 +53,8 @@ export interface TeamMechSpec extends TeamSampleBase {
   /** The paper-doll variant for a VTOLAM 'Mech: its biped with the folded rotor across its back. */
   paperDoll?: "vtolam";
   heatSinks: number;
+  /** Single where none is named. */
+  heatSinkType?: "double";
   armorType?: string;
   armor: Armor;
   mounts: readonly TeamMechMount[];
@@ -297,6 +299,22 @@ export const TEAM_SAMPLES: readonly TeamSampleSpec[] = [
     mounts: [
       ["mash-core-unit-is", "b"], ["mash-added-theater-is", "b"], ["mash-added-theater-is", "b"], ["mash-added-theater-is", "b"],
       ["paramedic-equipment-is", "body"], ["paramedic-equipment-is", "body"], ["compartment-infantry-is", "body", 4], ["cargo-standard-is", "body", 12],
+    ],
+  },
+  // ---- Perigrine Falcon PGFL-1SR: Land-Air 'Mech, 55 tons, our version of the Perigrine Falcon PGFL-1 by User B., whose parts need more slots than it has ----
+  {
+    family: "mech", id: "team-perigrine-falcon-pgfl-1sr", unitId: "perigrine-falcon-pgfl-1sr", mode: "", name: "Perigrine Falcon PGFL-1SR", chassis: "Perigrine Falcon", model: "PGFL-1SR",
+    tons: 55, year: 3067, recordSheet: true,
+    sheetNote: "Our own version of the Perigrine Falcon PGFL-1 by User B., from the old Solaris7 site. From the original: 55 tons, ten double heat sinks, every armor value, the Guardian ECM Suite and the two ER medium lasers of its Laser configuration. Its XXL engine, endo steel, stealth armor and improved jump jets need 50 slots where 39 are free, and the current rules bar them on a Land-Air 'Mech. The standard engine, speed, plain armor and structure, the medium pulse lasers and the ER small laser are ours. Built by the current rules.",
+    inspiredBy: { text: "Our own version by the current rules, inspired by the Perigrine Falcon PGFL-1 by User B., Anti-Clan Technologies (Solaris7, 29 May 2008), whose parts need more slots than it has.", original: "Perigrine Falcon PGFL-1", url: "https://web.archive.org/web/20080531173005/http://www.solaris7.com:80/TRO/HTMLBattleMech/BattleMechInfo.asp?ID=10036", armory: "" },
+    configuration: "lam", engine: 275, heatSinks: 10, heatSinkType: "double", jump: 5,
+    armor: { HD: 8, CT: { front: 26, rear: 10 }, LT: { front: 20, rear: 6 }, RT: { front: 20, rear: 6 }, LA: 18, RA: 18, LL: 26, RL: 26 },
+    // The landing gear and avionics take the first free slot of their locations: one in the head, one in the center torso, two in each side torso.
+    mounts: [
+      ["er-medium-laser-is", "LA", 1, undefined, undefined, 4], ["er-medium-laser-is", "RA", 1, undefined, undefined, 4],
+      ["medium-pulse-laser-is", "LT", 1, undefined, undefined, 4], ["medium-pulse-laser-is", "RT", 1, undefined, undefined, 4],
+      ["guardian-ecm-suite-is", "LT", 1, undefined, undefined, 5], ["er-small-laser-is", "RT", 1, undefined, undefined, 5],
+      ["jump-jet-is", "LT", 2, undefined, undefined, 2], ["jump-jet-is", "RT", 2, undefined, undefined, 2], ["jump-jet-is", "CT", 1, undefined, undefined, 11],
     ],
   },
 ];

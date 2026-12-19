@@ -7,6 +7,7 @@
 // The equipment figures are keyed by catalog row id (rules/catalog.ts) and grouped, so a weapon and its ammunition are one
 // line. A catalog row with no line here has no printed BV: the rules module reports it as unvalued and does not guess.
 
+import { CLAN_ROTARY_CITE, ONE_SHOT_THUNDERBOLT_CITE, RECON_POD_CITE, SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { OPTICAL_PROBE_CITE, SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { SAMPSON_FIGURES_BOOK, SAMPSON_VALUES } from "./archaeology-sampson-figures";
 import type { SampsonValue } from "./archaeology-sampson-figures";
@@ -643,6 +644,9 @@ export const WEAPON_BV: BvGroup[] = [
     checked: "text",
     rows: [["light-ac-10-is", 103, 14], ["light-ac-20-is", 148, 20], ["rac-10-is", 421, 53], ["rac-20-is", 615, 77]],
   },
+  // The weapons of the old Solaris7 armories' 'Mechs (data/solaris7-mech-gear.ts).
+  { cite: CLAN_ROTARY_CITE, checked: "text", rows: ["rotary-ac-10-clan", "rotary-ac-20-clan"].map((id) => [id, SOLARIS7_MECH_GEAR_BV[id]?.[0] ?? 0, SOLARIS7_MECH_GEAR_BV[id]?.[1], { heat: "rotary" }]) },
+  { cite: ONE_SHOT_THUNDERBOLT_CITE, checked: "text", rows: [["thunderbolt-5-one-shot-is", SOLARIS7_MECH_GEAR_BV["thunderbolt-5-one-shot-is"]?.[0] ?? 0, undefined, { heat: "oneShot" }]] },
   {
     cite: { book: TM, page: 317 },
     checked: "page",
@@ -874,6 +878,7 @@ export const EQUIPMENT_BV: BvGroup[] = [
   { cite: { book: "Solaris7: Extendable turret, an idea by Thunder; house rule written by the Salvage Rights Archive Team", page: 1 }, checked: "text", rows: [["extendable-turret-is", 0], ["extendable-turret-clan", 0]] },
   // The gear of the old Solaris7 armories' vehicles: the probe's 35 is its designer's.
   { cite: OPTICAL_PROBE_CITE, checked: "text", rows: Object.entries(SOLARIS7_GEAR_BV).map(([id, bv]) => [id, bv, undefined, { defensive: true }]) },
+  { cite: RECON_POD_CITE, checked: "text", rows: [["recon-pod-is", 0, undefined, { defensive: true }]] },
   {
     cite: { book: TM, page: 317 },
     checked: "page",

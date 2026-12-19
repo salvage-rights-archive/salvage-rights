@@ -263,6 +263,9 @@ export interface MechRecord {
   alternativeRules?: string[];
   /** The swappable power packs of a reverse OmniMech (docs/house-rule-reverse-omnimech.md, Fan-made): exactly one, the installed pack, has no stored parts. Absent: the engine is built in, as on any other 'Mech. */
   powerPacks?: PowerPack[];
+  /** What our "as designed" house rule keeps of an old design that breaks its book's construction rules (docs/house-rule-solaris7-mechs.md, Fan-made): the tons it is over or under its
+   * tonnage, and the names its findings start with for an item in a barred place or slots that are missing ("CASE", "Endo Steel"). Read by the checks alone, at Fan-made and above. Absent: none. */
+  asDesigned?: { overTons?: number; unusedTons?: number; kept?: string[] };
   /** The play tier the design is built at, under an edition whose book grades its game (Battledroids: basic, advanced, expert; data/battledroids-tiers.ts). Absent: Expert, the tier of the design rules. */
   tier?: string;
   mounts: Mount[];
@@ -749,6 +752,9 @@ export function layout(record: MechRecord, factsOf: FactsOf): Layout {
 // Weights
 // ---------------------------------------------------------------------------------------------------------------
 
+/** A heat sink placed in a location: its weight is in the heat sinks line. Compact and laser sinks have a weight of their own in the catalog under Master Rules, Revised. */
+const PLACED_SINK = /^(?:double-|compact-|laser-)?heat-sink-(?:is|clan)$/;
+
 export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLine[]; total: number | null } {
   const { chassis } = record;
   const lines: WeightLine[] = [];
@@ -788,6 +794,7 @@ export function weights(record: MechRecord, factsOf: FactsOf): { lines: WeightLi
 
   let energyTons = 0;
   for (const mount of record.mounts) {
+    if (PLACED_SINK.test(mount.equipmentId ?? "")) continue; // the heat sinks line has weighed it
     if (mount.part || mount.heldIn !== undefined) continue; // its weight is in the structure or armor line, or in the hand-held weapon that holds it
     const facts = factsOf(mount, record);
     if (!facts) lines.push({ label: mount.name, tons: null });

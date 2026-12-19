@@ -73,7 +73,7 @@ function mechRecord(spec: TeamMechSpec, editionId: string, catalog: Catalog): Me
     tons: spec.tons,
     configuration: spec.configuration ?? "biped",
     engine: { type: spec.engineType ?? "standard", rating: spec.engine },
-    heatSinks: { type: "single", count: spec.heatSinks },
+    heatSinks: { type: spec.heatSinkType ?? "single", count: spec.heatSinks },
     armor: spec.armor,
     mounts: spec.id === "team-ravelin-rvl-1-mech" || spec.id === "team-glacis-glc-1-mech"
       ? placedMounts({ model: spec.model, editionId, catalog, items: spec.mounts.map(([id, location, count, rear, amount]) => [id, location, count, rear, amount] as PlacedItem), jump: spec.jump, heatSinks: spec.heatSinks - placedSinks(spec), engine: spec.engine, sideEngine: spec.engineType === "xl" ? 3 : 0 })

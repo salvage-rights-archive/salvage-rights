@@ -36,7 +36,7 @@ import { REAR_ARMOR_OWN_MAXIMUM, alternativeRule, alternativeRulesUsed, ruleCite
 import { ALL_EDITIONS, ARTEMIS_ON_ELRM, editionName, RETIRED_ERA_IDS } from "../data/editions";
 import { CLAN_CASE_IDS, clanCaseAllowed } from "./case";
 import { ammoFamily, heatSinkTypeOf, launcherFamily, locationsFor, mountableOn, mountsRequired, podMountable } from "./catalog";
-import { heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase, prototypeNote, raiseForPrototypes } from "./levels";
+import { DEFAULT_LEVEL, heatSinkMixAllowed, levelAtLeast, levelItems, levelOfRecord, levelRow, levelWords, mixedPhase, prototypeNote, raiseForPrototypes } from "./levels";
 import type { PrototypeMark } from "./levels";
 import { clanInTime, datesText, partIsPrototypeOnly, partPrototype, superheavyDates, superheavyPhase } from "./time";
 import type { Catalog, EquipmentRow } from "./catalog";
@@ -139,6 +139,24 @@ function podTons(record: MechRecord, catalog: Catalog): { pods: number; space: n
   return all === null || own === null ? undefined : { pods: tidy(all - own), space: tidy(record.tons - own) };
 }
 
+const AS_DESIGNED = " It is kept as its designer made it, under our \"as designed\" house rule: agree on it with your opponent.";
+/** What the "as designed" house rule keeps of this design (docs/house-rule-solaris7-mechs.md); it is Fan-made, so nothing below that level. */
+const designedOf = (record: MechRecord) => (levelAtLeast(record.rulesLevel ?? DEFAULT_LEVEL, "fan-made") ? record.asDesigned : undefined);
+const KEPT_CHECKS: readonly string[] = ["slots", "placement", "split", "configuration", "availability", "heat-sinks"];
+/** The errors of place, slots, body and availability that the rule keeps, as notes: those whose message starts with one of the kept names. */
+function keepDesigned(record: MechRecord, findings: Finding[]): Finding[] {
+  const kept = designedOf(record)?.kept ?? [];
+  if (kept.length === 0) return findings;
+  // Each slot that structure or armor lacks is a finding of its own with the same words: as a note, once is enough.
+  const said = new Set<string>();
+  return findings.map((f) => (f.level === "error" && KEPT_CHECKS.includes(f.check) && kept.some((name) => f.message.startsWith(name)) ? { ...f, level: "note" as const, message: `${f.message}${AS_DESIGNED}` } : f)).filter((f) => {
+    if (!f.message.endsWith(AS_DESIGNED)) return true;
+    const again = said.has(f.message);
+    said.add(f.message);
+    return !again;
+  });
+}
+
 function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   const out: Finding[] = [];
   const where = { field: "tons" };
@@ -177,6 +195,10 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
   } else if (total > record.tons) {
     const pods = record.omni && !record.omni.isBase ? podTons(record, catalog) : undefined;
     const podNote = pods === undefined ? "" : ` (the pods weigh ${tons(pods.pods)}; this chassis has ${tons(pods.space)} of pod space)`;
+    if (pods === undefined && tidy(total - record.tons) <= (designedOf(record)?.overTons ?? 0)) {
+      out.push(finding("weight", "note", `The parts weigh ${tons(tidy(total))}, ${tons(tidy(total - record.tons))} over this 'Mech's ${tons(record.tons)}.${AS_DESIGNED}`, { where }));
+      return out;
+    }
     out.push(finding(pods === undefined ? "weight" : "omni-overweight", "error", `The parts weigh ${tons(total)}, over the ${tons(record.tons)} this 'Mech may weigh${podNote}.`, { where, cite: tm(PAGE.weight) }));
   } else if (record.omni?.isBase) {
     // The unloaded base is not a legal unit: what it leaves is the pod space (TechManual pp.20, 58), not waste.
@@ -193,6 +215,10 @@ function weightCheck({ record, layout, catalog }: CheckInput): Finding[] {
     const underweight = rules?.underweight;
     if (rules !== undefined && underweight === undefined) return out;
     const base = `The parts weigh ${tons(total)} of ${tons(record.tons)}; ${unused} is unused`;
+    if (tidy(record.tons - total) <= (designedOf(record)?.unusedTons ?? 0)) {
+      out.push(finding("weight", "note", `${base}.${AS_DESIGNED}`, { where }));
+      return out;
+    }
     if (underweight === undefined || rules === undefined) {
       out.push(finding("weight", "warning", `${base}.`, { where, cite: tm(PAGE.weight) }));
     } else {
@@ -2078,7 +2104,7 @@ function checksOf(record: MechRecord, catalog: Catalog): Finding[] {
       }
     }
   }
-  const cited = citeToEdition(out, record.editionId);
+  const cited = citeToEdition(keepDesigned(record, out), record.editionId);
   // Unlimited: the check still says everything, but nothing it finds blocks the sheet.
   if (record.rulesLevel === "unlimited") return cited.map((f) => (f.level === "error" ? { ...f, level: "warning" as const } : f));
   return cited;

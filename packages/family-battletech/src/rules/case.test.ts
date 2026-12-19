@@ -34,6 +34,19 @@ describe("automatic Clan CASE", () => {
     expect(exposure(withChassis(unit({ techBase: "mixed", mounts }), { structureTech: "inner-sphere" }))).toBe(15);
   });
 
+  it("stops an arm's explosion from reaching an engine that three or more side torso slots open up, and nothing else does (Mordel's and MegaMek's reading)", () => {
+    const at = (loc: LocationCode, techBase: MechRecord["techBase"], type: string, ...more: MechRecord["mounts"]) =>
+      battleValue(withChassis(unit({ techBase, mounts: [ammoAt(loc), ...more] }), { engine: { type, rating: 200 } }), catalog).defensive.explosiveAmmo;
+    for (const type of ["xxl-clan", "large-xxl-clan", "xl"]) {
+      expect([type, at("LA", "clan", type), at("RT", "clan", type), at("LL", "clan", type)]).toEqual([type, 0, 15, 15]);
+    }
+    // A Clan XL has two slots in each side torso, so the automatic CASE holds there too.
+    expect([at("LA", "clan", "xl-clan"), at("RT", "clan", "xl-clan"), at("CT", "clan", "xl-clan")]).toEqual([0, 0, 15]);
+    // An Inner Sphere 'Mech's arm has no CASE: the torso's does not help where the engine is open, and does where it is not.
+    expect([at("LA", "inner-sphere", "xl"), at("LA", "inner-sphere", "xl", caseAt("LT")), at("LA", "inner-sphere", "standard", caseAt("LT"))]).toEqual([15, 15, 0]);
+    expect(at("LA", "mixed", "xl", caseAt("LA"))).toBe(0);
+  });
+
   it("is refused as an explicit mount on an Inner Sphere structure, which it protects only in its own location and still prices", () => {
     const mixed = unit({ techBase: "mixed", mounts: [ammoAt("LT"), ammoAt("RT"), caseAt("LT")] });
     const found = runChecks(mixed, catalog).filter((f) => f.check === "clan-case");

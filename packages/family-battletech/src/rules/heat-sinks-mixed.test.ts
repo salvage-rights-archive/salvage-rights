@@ -35,6 +35,16 @@ describe("an Inner Sphere and a Clan double heat sink together", () => {
     expect(heatSinkCapacity(record)).toBe(28);
   });
 
+  it("weighs a placed compact or laser sink once, under either edition", () => {
+    for (const [type, each] of [["compact", 1.5], ["laser", 1]] as const) {
+      for (const editionId of ["total-warfare", "master-rules-revised"]) {
+        const record = withSinks([type, 14], [], { editionId });
+        const { lines } = weights(record, catalog.factsOf);
+        expect([type, editionId, lines.filter((l) => /heat sink/i.test(l.label)).map((l) => l.tons)]).toEqual([type, editionId, [4 * each]]);
+      }
+    }
+  });
+
   // The rule in one place (heatSinkMixAllowed), and what the rules check says of it.
   eachRow<[string, [string, number], [string, number][], Partial<MechRecord>, RegExp | null, number?]>([
     ["a mixed record at Advanced", ["double", 10], [["double-clan", 4]], {}, null],

@@ -8,6 +8,7 @@
 //
 // An older edition declared against this one reads its own book's figures (plan 1998, task 10): `bv1Book` gives its title, its pages through the lineage's page map, and the TAG ids its note A
 // prints, and `bv1Entry`/`bv1AmmoEntry` print no figure for an item that edition's book dropped, however high the level that offers it again.
+import { SOLARIS7_MECH_GEAR_BV } from "./solaris7-mech-gear";
 import { SOLARIS7_GEAR_BV } from "./solaris7-vehicle-gear";
 import { bookPage, rulesetOf } from "./rulesets";
 import { SAMPSON_VALUES } from "./archaeology-sampson-figures";
@@ -396,8 +397,12 @@ function printedIn(id: string, editionId: string | undefined): boolean {
 export function bv1Entry(id: string, editionId?: string): Bv1Entry | undefined {
   return (printedIn(id, editionId) ? (BY_KEY.get(id) ?? BY_KEY.get(stemOf(id))) : undefined) ?? SAMPSON_BV1.get(id) ?? SOLARIS7_BV1.get(id);
 }
-/** The gear of the old Solaris7 armories' vehicles: fan-made, so it cites no page. */
-const SOLARIS7_BV1 = new Map<string, Bv1Entry>(Object.entries(SOLARIS7_GEAR_BV).map(([id, bv]) => [id, { bv, pages: [] }]));
+/** The gear of the old Solaris7 armories' vehicles and 'Mechs: fan-made, so it cites no page. */
+const SOLARIS7_BV1 = new Map<string, Bv1Entry>([
+  ...Object.entries(SOLARIS7_GEAR_BV).map(([id, bv]): [string, Bv1Entry] => [id, { bv, pages: [] }]),
+  ...Object.entries(SOLARIS7_MECH_GEAR_BV).map(([id, [bv, ammoBv]]): [string, Bv1Entry] => [id, { bv, ammoBv, pages: [] }]),
+]);
+const SOLARIS7_BV1_AMMO = new Map<string, Bv1AmmoEntry>(Object.entries(SOLARIS7_MECH_GEAR_BV).flatMap(([id, [, ammoBv]]): [string, Bv1AmmoEntry][] => (ammoBv === undefined ? [] : [[`ammo-${id}`, { ammoBv, pages: [] }]])));
 /** The Sampson rows (data/archaeology-sampson-figures.ts): BV1 is our figure, not a book's, so it holds under every edition that offers the row and cites no page. */
 const SAMPSON_BV1 = new Map<string, Bv1Entry>(Object.entries(SAMPSON_VALUES).filter(([id]) => !id.startsWith("ammo-")).map(([id, v]) => [id, { bv: v.bv, ammoBv: v.ammoBv1, pages: [] }]));
 const SAMPSON_BV1_AMMO = new Map<string, Bv1AmmoEntry>(
@@ -430,7 +435,7 @@ const AMMO_OF_THE_SAME_WEAPON: Record<string, string> = { "ammo-arrow-iv-homing"
 export const ARTEMIS_AMMO = { stem: "ammo-artemis-capable", page: 131, /** Maximum Tech p. 75: the Artemis V follows the Artemis IV rules, so its rounds count as the Artemis-capable round does. */ levelThreeStems: ["ammo-artemis-v-capable"] as readonly string[] };
 /** The ammunition entry of a catalog ammunition row, or undefined when the tables print no figure for it. */
 export function bv1AmmoEntry(id: string, editionId?: string): Bv1AmmoEntry | undefined {
-  const sampson = SAMPSON_BV1_AMMO.get(id);
+  const sampson = SAMPSON_BV1_AMMO.get(id) ?? SOLARIS7_BV1_AMMO.get(id);
   if (sampson !== undefined) return sampson;
   if (!printedIn(id, editionId)) return undefined;
   const base = /-(is|clan)$/.exec(id)?.[0] ?? "";
